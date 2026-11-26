@@ -815,7 +815,7 @@ h2,h3{ font-family:var(--font-mono); letter-spacing:.02em; }
 .rkinds{display:flex; flex-wrap:wrap; gap:10px; margin:8px 0; font-size:14px;} .reportdlg textarea{width:100%; box-sizing:border-box; padding:8px; border:2px solid var(--line); border-radius:10px; background:var(--surface); color:var(--fg); font:inherit;}
 .realplate{border:2px dashed var(--line); border-radius:10px; padding:6px 10px;} .realplate summary{cursor:pointer; font-weight:700; font-size:13px;}
 /* ---- Teacher home: search, subject chips, colour-coded folder tree ---- */
-.g-all{--gc:#3d4466;} .g-jp{--gc:#d6336c;} .g-mus{--gc:#7048e8;} .g-sci{--gc:#0c8599;} .g-fan{--gc:#e8590c;} .g-life{--gc:#2b8a3e;} .g-fly{--gc:#1f4fc0;}
+.g-all{--gc:#3d4466;} .g-his{--gc:#a0522d;} :root[data-theme="dark"] .g-his{--gc:#e8a87c;} .g-jp{--gc:#d6336c;} .g-mus{--gc:#7048e8;} .g-sci{--gc:#0c8599;} .g-fan{--gc:#e8590c;} .g-life{--gc:#2b8a3e;} .g-fly{--gc:#1f4fc0;}
 :root[data-theme="dark"] .g-all{--gc:#c9cede;} :root[data-theme="dark"] .g-jp{--gc:#f783ac;} :root[data-theme="dark"] .g-mus{--gc:#b197fc;} :root[data-theme="dark"] .g-sci{--gc:#66d9e8;}
 :root[data-theme="dark"] .g-fan{--gc:#ffa94d;} :root[data-theme="dark"] .g-life{--gc:#8ce99a;} :root[data-theme="dark"] .g-fly{--gc:#74c0fc;}
 .tree{gap:10px;}
@@ -868,6 +868,38 @@ h2,h3{ font-family:var(--font-mono); letter-spacing:.02em; }
 .hubsync{margin:0 2px 4px; font-size:12px; font-weight:700; color:var(--good);}
 .hubsearch{display:flex; gap:8px; margin-bottom:4px;} .hubsearch .tsearch{flex:1;}
 .hubsearch button{font:inherit; font-weight:800; padding:0 14px; border:2px solid var(--fg); background:var(--fg); color:var(--bg); border-radius:14px!important; cursor:pointer;}
+/* Moving battle maps: units march to their new spot and back, arrows draw, on a loop. */
+.bu{animation:bmove 6s ease-in-out 1.4s infinite;}
+@keyframes bmove{0%,12%{transform:translate(0,0);} 58%,88%{transform:translate(var(--dx),var(--dy));} 100%{transform:translate(0,0);}}
+svg .barrow{stroke-dasharray:1 1; animation:bdraw 6s ease-in-out 1.4s infinite;}
+@keyframes bdraw{0%,12%{stroke-dashoffset:1;} 58%,88%{stroke-dashoffset:0;} 100%{stroke-dashoffset:1;}}
+@media (prefers-reduced-motion: reduce){ .bu, svg .barrow{animation:none!important;} svg .barrow{stroke-dashoffset:0;} }
+/* Lesson pictures build themselves in (animateVisual). */
+@keyframes ainUp{from{opacity:0; transform:translateY(12px) scale(.97);} to{opacity:1; transform:none;}}
+@keyframes apop{0%{opacity:0; transform:scale(.3);} 70%{opacity:1; transform:scale(1.08);} 100%{opacity:1; transform:scale(1);}}
+@keyframes adraw{from{stroke-dashoffset:1;} to{stroke-dashoffset:0;}}
+@keyframes alabel{from{opacity:0; transform:translateY(5px);} to{opacity:1; transform:none;}}
+@keyframes afade{from{opacity:0;} to{opacity:1;}}
+.ain{animation:ainUp .5s cubic-bezier(.2,.8,.3,1.15) both;}
+svg .apop{transform-box:fill-box; transform-origin:center; animation:apop .45s ease-out both;}
+svg .adraw{stroke-dasharray:1 1; stroke-dashoffset:1; animation:adraw .8s ease-out forwards;}
+svg .alabel{transform-box:fill-box; animation:alabel .45s ease-out both;}
+svg .afade{animation:afade .5s ease-out both;}
+/* Study points as animated fact cards */
+.fact{position:relative;}
+.fdots{display:flex; gap:5px; margin:2px 0 10px;} .fdots i{flex:1; height:5px; background:var(--line); border-radius:3px!important;} .fdots i.done{background:var(--accent-2);} .fdots i.now{background:var(--accent); animation:afade .6s ease-out both;}
+.fhead{display:flex; align-items:center; gap:10px;}
+.fic{display:inline-flex; width:46px; height:46px; align-items:center; justify-content:center; background:var(--accent); color:var(--accent-fg); border-radius:14px!important; animation:apop .5s ease-out both, ffloat 3s ease-in-out .6s infinite;}
+.fic svg{width:28px; height:28px;}
+@keyframes ffloat{50%{transform:translateY(-3px) rotate(-3deg);}}
+.flbl{font-size:12px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; color:var(--accent);}
+.fmain{margin:12px 0 8px; font-size:22px; font-weight:800; line-height:1.3;}
+.fmain mark{color:inherit; background:linear-gradient(transparent 55%, color-mix(in srgb, #ffd166 75%, transparent) 55%) no-repeat 0 0 / 0% 100%; animation:fmark .9s ease-out .5s forwards; padding:0 2px;}
+@keyframes fmark{to{background-size:100% 100%;}}
+.fabout, .fwhy{margin:6px 0 0; font-size:14px; line-height:1.5;}
+.fabout small, .fwhy small{display:block; font-size:11px; font-weight:800; letter-spacing:.1em; text-transform:uppercase; color:var(--muted);}
+.fabout{color:var(--muted);}
+@media (prefers-reduced-motion: reduce){ .fic, .fmain mark, .fdots i.now{animation:none!important;} .fmain mark{background-size:100% 100%;} }
 .secgroup{margin:16px 0 4px; font-size:13px; letter-spacing:.1em; text-transform:uppercase; color:var(--accent-2);}
 .pedals{display:grid; grid-template-columns:repeat(auto-fill, minmax(140px, 1fr)); gap:8px;}
 .pedal{position:relative; display:flex; flex-direction:column; align-items:flex-start; gap:3px; text-align:left; padding:12px 10px 10px; border:3px solid #2b2d42; border-radius:14px; background:var(--pc); color:#2b2d42; font-family:inherit; cursor:pointer;}
@@ -2521,7 +2553,7 @@ function renderQuizSelect(){
   SUBJECTS.gk.questions.forEach(function(q){ if (Object.prototype.hasOwnProperty.call(gkAns, q.id)) gkAnswered++; });
   var more = document.getElementById("quizMore");
   more.innerHTML = "";
-  [["jp", "Japanese"], ["fan", "Fantasy & Anime"], ["music", "Music"], ["prod", "Music Production"], ["sci", "Science & World"], ["ani", "Animals"], ["tech", "Chips & Code"], ["life", "Life & Skills"]].forEach(function(x){
+  [["jp", "Japanese"], ["his", "History"], ["war", "War & Strategy"], ["geo", "Geography"], ["eco", "Economics"], ["fan", "Fantasy & Anime"], ["music", "Music"], ["prod", "Music Production"], ["sci", "Science & World"], ["ani", "Animals"], ["tech", "Chips & Code"], ["life", "Life & Skills"]].forEach(function(x){
     var sub = SUBJECTS[x[0]]; if (!sub) return;
     var ans = loadAnswers(sub), done = sub.questions.filter(function(q){ return Object.prototype.hasOwnProperty.call(ans, q.id); }).length;
     var b = document.createElement("button"); b.type = "button"; b.className = "hubcard";
@@ -3500,10 +3532,48 @@ function tutorPlayCurrent(){
   step(0);
 }
 
+/* Every lesson picture builds itself in: cards, chips and rows rise in one after another, shapes
+   pop, lines and arrows draw themselves, and labels fade up, in reading order, over about a second
+   and a half. Elements that already animate, or carry their own SVG transform, are left alone; a
+   very busy chart fades in as a whole. Off for people who ask their phone for less motion. */
+var ANIM_BLOCKS = ".crcard, .r5words > span, .lchip, .steplist li, .scifacts, .scitab tr, .chordbtn, .pedal, .pchip, .mtable > span, .eopt, .fhead, .fmain, .fabout, .fwhy, .ingr label, .persona, .obj, .jbw, .realplate, .sci-note, .hint, .waltzbox, .mctl";
+function animateVisual(root){
+  if (!root) return;
+  try{ if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return; }catch(e){}
+  var n = 0;
+  function next(){ var d = Math.min(1.6, 0.06 + n * 0.06); n++; return d.toFixed(2) + "s"; }
+  function free(el){ try{ return getComputedStyle(el).animationName === "none"; }catch(e){ return false; } }
+  Array.prototype.forEach.call(root.querySelectorAll(ANIM_BLOCKS + ", svg"), function(el){
+    if (el.tagName.toLowerCase() !== "svg"){
+      if (el.closest("svg") || !free(el)) return;
+      el.classList.add("ain"); el.style.animationDelay = next(); return;
+    }
+    var parts = el.querySelectorAll("rect, circle, ellipse, polygon, path, line, polyline, text");
+    if (parts.length > 260 || !free(el)){ if (free(el)){ el.classList.add("ain"); el.style.animationDelay = next(); } return; }
+    Array.prototype.forEach.call(parts, function(c){
+      if (c.closest("defs, marker, clipPath, mask") || c.hasAttribute("transform") || !free(c)) return;
+      var tag = c.tagName.toLowerCase(), fill = c.getAttribute("fill");
+      if (tag === "text"){ c.classList.add("alabel"); c.style.animationDelay = next(); return; }
+      var line = tag === "line" || tag === "polyline" || (tag === "path" && (!fill || fill === "none"));
+      if (line){
+        if (c.hasAttribute("stroke-dasharray") || c.hasAttribute("marker-end")){ c.classList.add("afade"); c.style.animationDelay = next(); return; }
+        c.setAttribute("pathLength", "1"); c.classList.add("adraw"); c.style.animationDelay = next(); return;
+      }
+      c.classList.add("apop"); c.style.animationDelay = next();
+    });
+  });
+}
+/* Once an entrance has played, it steps aside so pressed and highlighted states show as usual. */
+document.getElementById("teacherVisual").addEventListener("animationend", function(e){
+  var t = e.target, c = t && t.classList;
+  if (!c) return;
+  ["ain", "apop", "adraw", "alabel", "afade"].forEach(function(k){ if (c.contains(k)){ c.remove(k); t.style.animationDelay = ""; } });
+});
 function tutorRenderBeat(){
   var beat = TUTOR_LESSON[tutorIdx];
   musStop(); threeStop();
   document.getElementById("teacherVisual").innerHTML = beat.visual || "";
+  animateVisual(document.getElementById("teacherVisual"));
   window.scrollTo(0, 0);
   var nj = narrFor(beat.text);
   tutorTranscript.push(beat.text + (nj && nj[1] ? "\u0001" + nj[1] : ""));
@@ -3596,11 +3666,17 @@ function lessonHero(icon, title, sub, chips){
       return '<span class="lchip pop" style="animation-delay:' + (0.15 + i * 0.12).toFixed(2) + 's">' + esc_(c) + '</span>'; }).join('') + '</div>' : '') +
     '</div>';
 }
-/* A study point as a flashcard: the fact itself, not a multiple-choice question. */
+/* A study point as an animated fact card: the topic's icon pops in, the fact is written large and
+   highlighted, then what it's about and why. Not a quiz: the questions live in the Quiz section. */
 function pointVisual(q, i, n, name){
-  return '<div class="lcard"><div class="ctag">' + esc_(name) + ' \u00b7 Point ' + (i + 1) + ' of ' + n + '</div>' +
-    '<div class="examcard"><span class="elbl">Remember</span><div class="eq">' + esc_(q.q) + '</div>' +
-    '<div class="eopt pop ok" style="animation-delay:.15s"><span class="k">\u2713</span><span>' + esc_(q.choices[q.a]) + '</span></div></div></div>';
+  var about = String(q.q).replace(/[\s:…?.]+$/, "");
+  var dots = ""; for (var k = 0; k < n; k++) dots += '<i class="' + (k < i ? "done" : k === i ? "now" : "") + '"></i>';
+  return '<div class="lcard fact"><div class="ctag">' + esc_(name) + ' · Key point ' + (i + 1) + ' of ' + n + '</div>' +
+    '<div class="fdots" aria-hidden="true">' + dots + '</div>' +
+    '<div class="fhead"><span class="fic">' + ico(CAT_ICON[q.cat] || "book") + '</span><span class="flbl">Remember</span></div>' +
+    '<p class="fmain"><mark>' + esc_(q.choices[q.a]) + '</mark></p>' +
+    '<p class="fabout"><small>About</small>' + esc_(about) + '</p>' +
+    (q.explain ? '<p class="fwhy"><small>Why</small>' + esc_(q.explain) + '</p>' : '') + '</div>';
 }
 function examVisual(q, i, n, name){
   var L = ["A","B","C","D"];
@@ -6766,6 +6842,335 @@ infoSubject("tech", "Chips & Code", TECH);
 /* LIFE was already registered as a subject before the herbs lesson joined it. */
 infoSubject("life", "Life & Skills", LIFE);
 
+/* ---------- Round 7: Economics, Geography, History, War & Strategy ---------- */
+/* ---------- Round 7 drawings: battle maps that move, timelines, charts ---------- */
+var SIDE = {a: "#3a86ff", b: "#e63946", c: "#2b8a3e", n: "#8d99ae"};
+/* An animated battle map. o = {h, ground, units:[[x, y, w, h, side, label, dx, dy]], arrows:[[pathD, side]],
+   notes:[[x, y, text]], key:[[side, name]]}. Units with dx/dy march there and back on a loop; arrows draw. */
+function battleSvg(o){
+  var h = o.h || 220, b = '<defs>' + ["a", "b", "c", "n"].map(function(k){ return '<marker id="bah' + k + '" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7z" fill="' + SIDE[k] + '"/></marker>'; }).join("") + '</defs>';
+  b += '<rect x="2" y="2" width="336" height="' + (h - 4) + '" rx="12" fill="' + (o.ground || "#e9f5db") + '" stroke="#2b2d42" stroke-width="2"/>';
+  (o.terrain || []).forEach(function(t){ b += t; });
+  (o.arrows || []).forEach(function(a){ b += '<path class="barrow" pathLength="1" d="' + a[0] + '" fill="none" stroke="' + SIDE[a[1]] + '" stroke-width="3.5" stroke-linecap="round" marker-end="url(#bah' + a[1] + ')"/>'; });
+  (o.units || []).forEach(function(u){
+    var mv = u[6] || u[7];
+    b += '<g' + (mv ? ' class="bu" style="--dx:' + (u[6] || 0) + 'px;--dy:' + (u[7] || 0) + 'px"' : '') + '><rect x="' + u[0] + '" y="' + u[1] + '" width="' + u[2] + '" height="' + u[3] + '" rx="3" fill="' + SIDE[u[4]] + '" stroke="#2b2d42" stroke-width="1.5"/>' +
+      (u[5] ? '<text x="' + (u[0] + u[2] / 2) + '" y="' + (u[1] + u[3] / 2 + 3.5) + '" text-anchor="middle" font-size="9.5" font-weight="800" fill="#fff">' + esc_(u[5]) + '</text>' : '') + '</g>';
+  });
+  (o.notes || []).forEach(function(n){ b += svgT(n[0], n[1], n[2], {s: n[3] || 10.5}); });
+  var k = o.key || [];
+  k.forEach(function(x, i){ b += '<rect x="' + (12 + i * 160) + '" y="' + (h - 22) + '" width="12" height="12" rx="2" fill="' + SIDE[x[0]] + '"/>' + svgT(30 + i * 160, h - 12, x[1], {a: "start", s: 10.5}); });
+  return svgWrap(h, o.label || "Battle map", b);
+}
+/* A timeline that draws left to right, top to bottom: items [[year label, name, colour?]]. */
+function timelineSvg(items, label){
+  var per = 34, h = 20 + items.length * per, b = '<line x1="70" y1="14" x2="70" y2="' + (h - 10) + '" stroke="#2b2d42" stroke-width="3"/>';
+  items.forEach(function(it, i){ var y = 24 + i * per, c = it[2] || ZELDA[i % ZELDA.length];
+    b += svgT(62, y + 4, it[0], {a: "end", s: 10.5}) + '<circle cx="70" cy="' + y + '" r="7" fill="' + c + '" stroke="#2b2d42" stroke-width="2"/>' +
+      svgBox(86, y - 13, 246, 26, c, 8) + svgT(96, y + 4, it[1], {a: "start", s: 11}); });
+  return svgWrap(h, label || "Timeline", b);
+}
+/* Supply and demand, with an optional shift of supply (dx) to show a shortage. */
+function sdSvg(shift){
+  var b = svgBox(6, 6, 328, 196, "#fff");
+  b += '<line x1="40" y1="20" x2="40" y2="176" stroke="#2b2d42" stroke-width="2"/><line x1="40" y1="176" x2="320" y2="176" stroke="#2b2d42" stroke-width="2"/>';
+  b += svgT(24, 100, "price", {s: 10}) + svgT(290, 194, "amount", {s: 10});
+  b += '<line x1="60" y1="36" x2="290" y2="166" stroke="#e63946" stroke-width="4"/>' + svgT(296, 162, "demand", {a: "start", s: 10, c: "#c0392b"});
+  b += '<line x1="60" y1="166" x2="290" y2="36" stroke="#3a86ff" stroke-width="4"/>' + svgT(240, 30, "supply", {a: "start", s: 10, c: "#1d5fd1"});
+  b += '<circle cx="175" cy="101" r="8" fill="#ffd166" stroke="#2b2d42" stroke-width="2"/>' + svgT(175, 126, "market price", {s: 10.5});
+  if (shift){ b += '<line x1="60" y1="' + (166 - shift * 130 / 230) + '" x2="' + (290 - shift) + '" y2="36" stroke="#3a86ff" stroke-width="3" stroke-dasharray="6 4"/>' +
+    '<circle cx="' + (175 - shift / 2) + '" cy="' + (101 - shift * 0.28) + '" r="8" fill="#ff6b6b" stroke="#2b2d42" stroke-width="2"/>' + svgT(130, 34, "less supply: higher price", {s: 10, c: "#c0392b"}); }
+  return svgWrap(208, "Supply and demand curves crossing at the market price", b);
+}
+/* Plates meeting: an ocean plate sliding under a continent, with a volcano and an earthquake. */
+function platesSvg(){
+  var b = '<rect x="2" y="2" width="336" height="176" rx="12" fill="#cfe8ff" stroke="#2b2d42" stroke-width="2"/>';
+  b += '<path d="M2 70 L170 70 L330 150 L330 176 L2 176 Z" fill="#8d6e63" stroke="#2b2d42" stroke-width="2"/>';
+  b += '<path d="M170 70 L200 56 L338 56 L338 176 L330 176 L330 150 Z" fill="#a1887f" stroke="#2b2d42" stroke-width="2"/>';
+  b += '<path d="M236 56 L256 26 L276 56 Z" fill="#6d4c41" stroke="#2b2d42" stroke-width="2"/><path d="M256 26 L250 10 M256 26 L262 8 M256 26 L256 6" stroke="#ff6b6b" stroke-width="3" stroke-linecap="round"/>';
+  b += '<path class="barrow" pathLength="1" d="M40 110 L150 110" stroke="#2b2d42" stroke-width="3" fill="none" marker-end="url(#pa)"/><defs><marker id="pa" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7z" fill="#2b2d42"/></marker></defs>';
+  b += '<circle cx="210" cy="104" r="6" fill="#ffd166" stroke="#2b2d42" stroke-width="2"/><circle cx="210" cy="104" r="14" fill="none" stroke="#ffd166" stroke-width="2"/>';
+  b += svgT(80, 62, "ocean", {s: 10.5}) + svgT(90, 130, "ocean plate", {s: 10.5, c: "#fff"}) + svgT(290, 76, "continent", {s: 10.5}) + svgT(222, 124, "quake", {s: 10, a: "start"}) + svgT(300, 40, "volcano", {s: 10});
+  return svgWrap(180, "An ocean plate slides under a continent, making earthquakes and volcanoes", b);
+}
+/* A ladder of unit sizes: [[name, size, jp?]]. */
+function ladderSvg(rows, label){
+  var b = '', h = 12 + rows.length * 30;
+  rows.forEach(function(r, i){ var y = 8 + i * 30, w = 150 + i * (170 / Math.max(1, rows.length - 1));
+    b += svgBox(170 - w / 2, y, w, 24, ZELDA[i % ZELDA.length], 7) + svgT(170, y + 16, r[0] + "  ·  " + r[1], {s: 10.5}); });
+  return svgWrap(h, label || "Unit sizes", b);
+}
+/* Places on a simple drawn map: spots [[x, y, label, colour, r]]. */
+function spotMapSvg(h, shapes, spots, label){
+  var b = '<rect x="2" y="2" width="336" height="' + (h - 4) + '" rx="12" fill="#cfe8ff" stroke="#2b2d42" stroke-width="2"/>' + shapes;
+  spots.forEach(function(p){ b += '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="' + (p[4] || 6) + '" fill="' + (p[3] || "#ffd166") + '" stroke="#2b2d42" stroke-width="2"/>' + svgT(p[0], p[1] - (p[4] || 6) - 5, p[2], {s: 10.5}); });
+  return svgWrap(h, label || "Map", b);
+}
+
+var ECONOMICS = [
+ {id:"ec_supply", title:"Supply and demand", icon:"gauge", blurb:"Why prices go up and down: what buyers want, what sellers offer, and where they meet.",
+  beats:[
+   {text:"When lots of people want something and there's little of it, the price goes up. When there's plenty and few want it, the price goes down. That's supply and demand.", visual:function(){ return r5Words([["需要", "じゅよう", "demand"], ["供給", "きょうきゅう", "supply"], ["価格", "かかく", "price"], ["市場", "しじょう", "market"]]); }},
+   {text:"The demand line slopes down: the cheaper something is, the more people want to buy.", visual:function(){ return sdSvg(0); }},
+   {text:"The supply line slopes up: the higher the price, the more sellers want to make and sell.", visual:function(){ return sdSvg(0); }},
+   {text:"Where the two lines cross is the market price: the amount people want to buy matches the amount sellers offer.", visual:function(){ return sdSvg(0); }},
+   {text:"If supply falls, the supply line moves left and the price rises. In 2024 and 2025, tight rice supplies in Japan pushed supermarket rice prices up sharply.", visual:function(){ return sdSvg(60); }},
+   {text:"Prices are signals: a high price tells sellers to make more and buyers to use less, until the market settles again.", visual:function(){ return flowSvg(["Shortage", "Price rises", "Make more", "Buy less", "Settles"], ZELDA); }}],
+  quiz:[["When something is scarce and many want it, its price usually…", ["rises", "falls", "stays exactly the same", "disappears"], 0, "Supply and demand."],
+        ["The demand line slopes…", ["down: cheaper means more buyers", "up", "flat", "in a circle"], 0, "More people buy at lower prices."],
+        ["The market price is where…", ["supply and demand cross", "the government says", "the store opens", "prices are zero"], 0, "Amount wanted = amount offered."],
+        ["需要 means…", ["demand", "supply", "price", "tax"], 0, "供給 is supply."]]},
+ {id:"ec_money", title:"Money, inflation and interest", icon:"gauge", blurb:"What money does, why prices creep up, and how central banks steer with interest rates.",
+  beats:[
+   {text:"Money does three jobs: you trade with it, you measure prices with it, and you can save it for later.", visual:function(){ return crRow([{"e": "🔁", "name": "Trade with it", "jp": "", "ro": "", "facts": ["medium of exchange"], "c": "#8fd6ff"}, {"e": "📏", "name": "Measure prices", "jp": "", "ro": "", "facts": ["unit of account"], "c": "#a8e06c"}, {"e": "🏦", "name": "Save it", "jp": "", "ro": "", "facts": ["store of value"], "c": "#ffd166"}]); }},
+   {text:"Inflation is when prices in general rise, so the same money buys less. The Bank of Japan aims for inflation of about 2% a year.", visual:function(){ return crRow([{"e": "🎈", "name": "Inflation", "jp": "インフレ", "ro": "infure", "facts": ["prices rise", "money buys less"], "c": "#ffb3a7"}, {"e": "🎯", "name": "BOJ target", "jp": "物価目標", "ro": "bukka mokuhyō", "facts": ["about 2% a year"], "c": "#8fd6ff"}]); }},
+   {text:"Deflation is the opposite: prices fall. Japan had flat or falling prices for much of the late 1990s to the 2010s, and people waited to buy.", visual:function(){ return timelineSvg([["1990s", "Bubble bursts"], ["late 1990s", "Deflation sets in"], ["2013", "BOJ sets 2% target"], ["2024", "Negative rates end"]], "Japan's prices"); }},
+   {text:"Interest is the price of borrowing money. Borrow and you pay interest; save and the bank pays you.", visual:function(){ return r5Words([["金利", "きんり", "interest rate"], ["利息", "りそく", "interest paid"], ["預金", "よきん", "savings deposit"], ["借金", "しゃっきん", "debt"]]); }},
+   {text:"Central banks steer the economy with interest rates. Raising them cools borrowing and spending; lowering them encourages it. In March 2024 the Bank of Japan ended its negative interest rates.", visual:function(){ return flowSvg(["Rates up", "Borrow less", "Spend less", "Prices calm"], ZELDA); }}],
+  quiz:[["Inflation means…", ["prices in general rise", "prices in general fall", "money grows on trees", "taxes disappear"], 0, "Money buys less."],
+        ["The Bank of Japan's inflation target is about…", ["2% a year", "20% a year", "0%", "10% a month"], 0, "Price stability target."],
+        ["Raising interest rates usually…", ["cools borrowing and spending", "makes borrowing cheaper", "prints money", "stops all trade"], 0, "Higher price of borrowing."],
+        ["金利 means…", ["interest rate", "inflation", "tax", "salary"], 0, "利息 is the interest paid."]]},
+ {id:"ec_gdp", title:"GDP, jobs and government", icon:"gauge", blurb:"How we measure an economy, what a recession is, and where taxes go.",
+  beats:[
+   {text:"GDP, gross domestic product, is the value of all the final goods and services a country produces in a year. It's the usual measure of an economy's size.", visual:function(){ return r5Words([["国内総生産", "こくないそうせいさん", "GDP"], ["景気", "けいき", "the economy's mood"], ["不景気", "ふけいき", "a downturn"]]); }},
+   {text:"The United States and China have the two biggest economies by GDP.", visual:function(){ return crRow([{"e": "🇺🇸", "name": "United States", "jp": "アメリカ", "ro": "amerika", "facts": ["largest GDP"], "c": "#8fd6ff"}, {"e": "🇨🇳", "name": "China", "jp": "中国", "ro": "chūgoku", "facts": ["second largest"], "c": "#ffb3a7"}]); }},
+   {text:"Economies move in cycles: booms, when output and jobs grow, and recessions, when they shrink. A common rule of thumb calls two quarters of falling GDP in a row a recession.", visual:function(){ return flowSvg(["Boom", "Peak", "Recession", "Recovery"], ZELDA); }},
+   {text:"Governments collect taxes to pay for schools, roads, health care and pensions. In Japan the consumption tax is 10%, or 8% on most food.", visual:function(){ return crRow([{"e": "🏫", "name": "Schools", "jp": "", "ro": "", "facts": ["education"], "c": "#a8e06c"}, {"e": "🛣️", "name": "Roads", "jp": "", "ro": "", "facts": ["transport"], "c": "#ffd166"}, {"e": "🏥", "name": "Health", "jp": "", "ro": "", "facts": ["care and pensions"], "c": "#8fd6ff"}, {"e": "🧾", "name": "消費税", "jp": "しょうひぜい", "ro": "shōhizei", "facts": ["10%, food 8%"], "c": "#ffb3a7"}]); }},
+   {text:"Opportunity cost is what you give up when you choose. An hour of games costs the hour of study you didn't do. Every choice has one.", visual:function(){ return crRow([{"e": "🎮", "name": "Choose games", "jp": "", "ro": "", "facts": ["1 hour"], "c": "#d6c1ff"}, {"e": "📚", "name": "Give up study", "jp": "機会費用", "ro": "kikai hiyō", "facts": ["the cost of the choice"], "c": "#8fd6ff"}]); }}],
+  quiz:[["GDP measures…", ["the value of everything a country produces in a year", "the number of people", "the price of rice", "the size of the army"], 0, "Gross domestic product."],
+        ["A common rule of thumb for a recession is…", ["two quarters of falling GDP in a row", "one bad day on the stock market", "a new tax", "a holiday"], 0, "Output shrinking."],
+        ["Japan's consumption tax on most food is…", ["8%", "10%", "0%", "20%"], 0, "Most other things are 10%."],
+        ["Opportunity cost is…", ["what you give up when you choose", "the price on the tag", "a kind of tax", "a bank fee"], 0, "Every choice has one."]]},
+ {id:"ec_trade", title:"Trade, yen and the stock market", icon:"gauge", blurb:"Why countries trade, what a weak yen does, and what owning a share means.",
+  beats:[
+   {text:"Countries trade because each is relatively better at making different things. When each focuses on what it does best and trades, both can end up with more. Economists call it comparative advantage.", visual:function(){ return crRow([{"e": "🚗", "name": "Country A", "jp": "", "ro": "", "facts": ["better at cars"], "c": "#8fd6ff"}, {"e": "🍇", "name": "Country B", "jp": "", "ro": "", "facts": ["better at fruit"], "c": "#a8e06c"}, {"e": "🤝", "name": "Trade", "jp": "貿易", "ro": "bōeki", "facts": ["both gain"], "c": "#ffd166"}]); }},
+   {text:"Exchange rates set how much one currency buys of another. A weak yen makes imports like fuel and food pricier for Japan, but makes Japanese exports and trips to Japan cheaper for foreigners.", visual:function(){ return crRow([{"e": "⬇️", "name": "円安", "jp": "えんやす", "ro": "en'yasu", "facts": ["imports pricier", "exports cheaper abroad"], "c": "#ffb3a7"}, {"e": "⬆️", "name": "円高", "jp": "えんだか", "ro": "endaka", "facts": ["imports cheaper", "exports pricier abroad"], "c": "#8fd6ff"}]); }},
+   {text:"A share, or stock, is a small piece of a company. If the company does well, the share can rise in value and may pay a dividend; if it does badly, it can fall.", visual:function(){ return r5Words([["株", "かぶ", "share, stock"], ["株主", "かぶぬし", "shareholder"], ["配当", "はいとう", "dividend"], ["証券取引所", "しょうけんとりひきじょ", "stock exchange"]]); }},
+   {text:"The Nikkei 225 is an average of 225 big companies on the Tokyo Stock Exchange. When people say the Nikkei rose, they mean those shares rose on the whole.", visual:function(){ return flowSvg(["225 companies", "Average", "Nikkei 225"], ZELDA); }},
+   {text:"A company's profit is its revenue minus its costs. Revenue is the money coming in from sales; costs are wages, materials and rent.", visual:function(){ return flowSvg(["Revenue", "minus costs", "= Profit"], ZELDA); }}],
+  quiz:[["Comparative advantage says countries gain by…", ["specialising and trading", "making everything themselves", "never trading", "copying each other"], 0, "Both can end up with more."],
+        ["A weak yen makes imports for Japan…", ["more expensive", "cheaper", "free", "illegal"], 0, "And exports cheaper abroad."],
+        ["A share is…", ["a small piece of a company", "a loan to a bank", "a tax", "a coin"], 0, "Shareholders own part of it."],
+        ["Profit equals…", ["revenue minus costs", "costs minus revenue", "revenue plus costs", "tax"], 0, "Money in minus money out."]]}
+];
+infoSubject("eco", "Economics", ECONOMICS);
+
+var GEOGRAPHY = [
+ {id:"ge_earth", title:"Continents and oceans", icon:"globe", blurb:"The seven continents, the five oceans, and the biggest, longest and highest places on Earth.",
+  beats:[
+   {text:"Most people count seven continents: Asia, Africa, North America, South America, Antarctica, Europe and Oceania, with Australia.", visual:function(){ return spotMapSvg(224, "<ellipse cx=\"70\" cy=\"62\" rx=\"48\" ry=\"32\" fill=\"#a8e06c\" stroke=\"#2b2d42\" stroke-width=\"2\"/><ellipse cx=\"102\" cy=\"138\" rx=\"24\" ry=\"34\" fill=\"#a8e06c\" stroke=\"#2b2d42\" stroke-width=\"2\"/><ellipse cx=\"176\" cy=\"52\" rx=\"20\" ry=\"16\" fill=\"#a8e06c\" stroke=\"#2b2d42\" stroke-width=\"2\"/><ellipse cx=\"182\" cy=\"112\" rx=\"28\" ry=\"36\" fill=\"#a8e06c\" stroke=\"#2b2d42\" stroke-width=\"2\"/><ellipse cx=\"250\" cy=\"62\" rx=\"58\" ry=\"34\" fill=\"#a8e06c\" stroke=\"#2b2d42\" stroke-width=\"2\"/><ellipse cx=\"292\" cy=\"146\" rx=\"26\" ry=\"16\" fill=\"#a8e06c\" stroke=\"#2b2d42\" stroke-width=\"2\"/><rect x=\"40\" y=\"196\" width=\"260\" height=\"14\" rx=\"7\" fill=\"#fff\" stroke=\"#2b2d42\" stroke-width=\"2\"/>", [[70, 62, "N. America"], [102, 138, "S. America"], [176, 50, "Europe"], [182, 112, "Africa"], [250, 62, "Asia", "#ffd166", 9], [292, 146, "Oceania"], [170, 203, "Antarctica"]], "The seven continents") ; }},
+   {text:"Asia is the biggest continent, by area and by people: more than half the world's population lives there.", visual:function(){ return spotMapSvg(224, "<ellipse cx=\"70\" cy=\"62\" rx=\"48\" ry=\"32\" fill=\"#a8e06c\" stroke=\"#2b2d42\" stroke-width=\"2\"/><ellipse cx=\"102\" cy=\"138\" rx=\"24\" ry=\"34\" fill=\"#a8e06c\" stroke=\"#2b2d42\" stroke-width=\"2\"/><ellipse cx=\"176\" cy=\"52\" rx=\"20\" ry=\"16\" fill=\"#a8e06c\" stroke=\"#2b2d42\" stroke-width=\"2\"/><ellipse cx=\"182\" cy=\"112\" rx=\"28\" ry=\"36\" fill=\"#a8e06c\" stroke=\"#2b2d42\" stroke-width=\"2\"/><ellipse cx=\"250\" cy=\"62\" rx=\"58\" ry=\"34\" fill=\"#a8e06c\" stroke=\"#2b2d42\" stroke-width=\"2\"/><ellipse cx=\"292\" cy=\"146\" rx=\"26\" ry=\"16\" fill=\"#a8e06c\" stroke=\"#2b2d42\" stroke-width=\"2\"/><rect x=\"40\" y=\"196\" width=\"260\" height=\"14\" rx=\"7\" fill=\"#fff\" stroke=\"#2b2d42\" stroke-width=\"2\"/>", [[70, 62, "N. America"], [102, 138, "S. America"], [176, 50, "Europe"], [182, 112, "Africa"], [250, 62, "Asia", "#ffd166", 9], [292, 146, "Oceania"], [170, 203, "Antarctica"]], "The seven continents") ; }},
+   {text:"There are five oceans: the Pacific, the Atlantic, the Indian, the Southern and the Arctic. The Pacific is the biggest, bigger than all the land on Earth put together.", visual:function(){ return r5Words([["太平洋", "たいへいよう", "Pacific Ocean"], ["大西洋", "たいせいよう", "Atlantic Ocean"], ["インド洋", "インドよう", "Indian Ocean"], ["大陸", "たいりく", "continent"]]); }},
+   {text:"The highest mountain is Everest, 8,849 metres, on the border of Nepal and China. The longest rivers are the Nile and the Amazon; which one wins depends on how you measure.", visual:function(){ return crRow([{"e": "🏔️", "name": "Everest", "jp": "エベレスト", "ro": "eberesuto", "facts": ["8,849 m"], "c": "#8fd6ff"}, {"e": "🌊", "name": "Nile", "jp": "ナイル川", "ro": "nairu-gawa", "facts": ["Africa"], "c": "#a8e06c"}, {"e": "🌿", "name": "Amazon", "jp": "アマゾン川", "ro": "amazon-gawa", "facts": ["South America"], "c": "#ffd166"}]); }},
+   {text:"The biggest desert is Antarctica, because a desert means very little rain or snow. The biggest hot desert is the Sahara.", visual:function(){ return crRow([{"e": "🧊", "name": "Antarctica", "jp": "南極", "ro": "nankyoku", "facts": ["largest desert"], "c": "#cfe8ff"}, {"e": "🏜️", "name": "Sahara", "jp": "サハラ砂漠", "ro": "sahara sabaku", "facts": ["largest hot desert"], "c": "#ffd166"}]); }}],
+  quiz:[["The biggest continent is…", ["Asia", "Africa", "Europe", "Antarctica"], 0, "By area and population."],
+        ["The biggest ocean is the…", ["Pacific", "Atlantic", "Indian", "Arctic"], 0, "太平洋."],
+        ["Everest is about…", ["8,849 m", "3,776 m", "12,000 m", "1,000 m"], 0, "3,776 m is Mt Fuji."],
+        ["The largest desert of all is…", ["Antarctica", "the Sahara", "the Gobi", "Arabia"], 0, "A desert means little rain or snow."]]},
+ {id:"ge_japan", title:"Japan's geography", icon:"globe", blurb:"Islands, mountains, Mt Fuji, Lake Biwa and Japan's 47 prefectures.",
+  beats:[
+   {text:"Japan is a long chain of islands, over 14,000 of them. Four are the main islands: Hokkaido, Honshu, Shikoku and Kyushu.", visual:function(){ return spotMapSvg(232, "<ellipse cx=\"262\" cy=\"46\" rx=\"44\" ry=\"28\" fill=\"#a8e06c\" stroke=\"#2b2d42\" stroke-width=\"2\"/><path d=\"M236 84 C220 110 200 130 170 146 C140 160 112 166 92 172 L98 184 C130 178 170 168 200 150 C226 134 246 110 254 86 Z\" fill=\"#a8e06c\" stroke=\"#2b2d42\" stroke-width=\"2\"/><ellipse cx=\"132\" cy=\"190\" rx=\"22\" ry=\"9\" fill=\"#a8e06c\" stroke=\"#2b2d42\" stroke-width=\"2\"/><ellipse cx=\"70\" cy=\"196\" rx=\"20\" ry=\"22\" fill=\"#a8e06c\" stroke=\"#2b2d42\" stroke-width=\"2\"/><path d=\"M206 140 L214 124 L222 140 Z\" fill=\"#fff\" stroke=\"#2b2d42\" stroke-width=\"2\"/>", [[262, 46, "Hokkaido"], [214, 96, "Honshu", "#ffd166", 8], [132, 190, "Shikoku"], [70, 196, "Kyushu"], [214, 124, "Mt Fuji", "#fff", 4]], "Japan's four main islands (not to scale)") ; }},
+   {text:"About three quarters of Japan is mountains, so most people live on the plains and along the coast.", visual:function(){ return spotMapSvg(232, "<ellipse cx=\"262\" cy=\"46\" rx=\"44\" ry=\"28\" fill=\"#a8e06c\" stroke=\"#2b2d42\" stroke-width=\"2\"/><path d=\"M236 84 C220 110 200 130 170 146 C140 160 112 166 92 172 L98 184 C130 178 170 168 200 150 C226 134 246 110 254 86 Z\" fill=\"#a8e06c\" stroke=\"#2b2d42\" stroke-width=\"2\"/><ellipse cx=\"132\" cy=\"190\" rx=\"22\" ry=\"9\" fill=\"#a8e06c\" stroke=\"#2b2d42\" stroke-width=\"2\"/><ellipse cx=\"70\" cy=\"196\" rx=\"20\" ry=\"22\" fill=\"#a8e06c\" stroke=\"#2b2d42\" stroke-width=\"2\"/><path d=\"M206 140 L214 124 L222 140 Z\" fill=\"#fff\" stroke=\"#2b2d42\" stroke-width=\"2\"/>", [[262, 46, "Hokkaido"], [214, 96, "Honshu", "#ffd166", 8], [132, 190, "Shikoku"], [70, 196, "Kyushu"], [214, 124, "Mt Fuji", "#fff", 4]], "Japan's four main islands (not to scale)") ; }},
+   {text:"Mt Fuji is the highest mountain, 3,776 metres. It's a volcano that last erupted in 1707.", visual:function(){ return crRow([{"e": "🗻", "name": "Mt Fuji", "jp": "富士山", "ro": "fujisan", "facts": ["3,776 m", "last erupted 1707"], "c": "#8fd6ff"}]); }},
+   {text:"Lake Biwa in Shiga is the biggest lake, and the Shinano River is the longest river, 367 kilometres.", visual:function(){ return crRow([{"e": "💧", "name": "Lake Biwa", "jp": "琵琶湖", "ro": "biwako", "facts": ["largest lake", "Shiga"], "c": "#8fd6ff"}, {"e": "🏞️", "name": "Shinano River", "jp": "信濃川", "ro": "shinano-gawa", "facts": ["longest river", "367 km"], "c": "#a8e06c"}]); }},
+   {text:"Japan has 47 prefectures: one to, Tokyo; one dō, Hokkaido; two fu, Osaka and Kyoto; and 43 ken.", visual:function(){ return r5Words([["都", "と", "Tokyo-to"], ["道", "どう", "Hokkai-do"], ["府", "ふ", "Osaka-fu, Kyoto-fu"], ["県", "けん", "43 ken"]]); }}],
+  quiz:[["Japan's four main islands are Hokkaido, Honshu, Shikoku and…", ["Kyushu", "Okinawa", "Sado", "Awaji"], 0, "九州."],
+        ["Mt Fuji is…", ["3,776 m", "8,849 m", "1,707 m", "2,000 m"], 0, "A volcano, last erupted 1707."],
+        ["Japan's biggest lake is…", ["Lake Biwa", "Lake Kawaguchi", "Lake Towada", "Lake Suwa"], 0, "In Shiga."],
+        ["How many prefectures does Japan have?", ["47", "50", "43", "12"], 0, "1 to, 1 dō, 2 fu, 43 ken."]]},
+ {id:"ge_plates", title:"Plates, volcanoes and earthquakes", icon:"globe", blurb:"Why Japan shakes: moving plates, the Ring of Fire, tsunami and the shindo scale.",
+  beats:[
+   {text:"Earth's surface is broken into huge plates that move a few centimetres a year, about as fast as your fingernails grow.", visual:function(){ return platesSvg(); }},
+   {text:"Where an ocean plate slides under another, you get deep trenches, earthquakes and volcanoes. Japan sits where four plates meet.", visual:function(){ return platesSvg(); }},
+   {text:"The Pacific Ocean is ringed by volcanoes and earthquakes: the Ring of Fire. Japan has about 111 active volcanoes.", visual:function(){ return crRow([{"e": "🌋", "name": "Ring of Fire", "jp": "環太平洋火山帯", "ro": "kantaiheiyō kazantai", "facts": ["around the Pacific"], "c": "#ffb3a7"}, {"e": "🔥", "name": "Active volcanoes", "jp": "活火山", "ro": "kakkazan", "facts": ["about 111 in Japan"], "c": "#ffd166"}]); }},
+   {text:"Magnitude measures how much energy a quake releases. Japan's shindo scale, from 0 to 7, measures how strongly it shakes where you are.", visual:function(){ return r5Words([["地震", "じしん", "earthquake"], ["震度", "しんど", "shaking intensity, 0 to 7"], ["マグニチュード", "magunichūdo", "magnitude, energy"], ["津波", "つなみ", "tsunami"]]); }},
+   {text:"A quake under the sea can push up a tsunami. Near the coast, if you feel a strong quake, head for high ground at once without waiting for a warning.", visual:function(){ return flowSvg(["Strong quake", "Leave the coast", "High ground", "Stay until all clear"], ZELDA); }}],
+  quiz:[["Japan sits where how many plates meet?", ["Four", "One", "Ten", "None"], 0, "That's why it shakes."],
+        ["The ring of volcanoes around the Pacific is the…", ["Ring of Fire", "Ring of Ice", "Equator", "Prime meridian"], 0, "環太平洋火山帯."],
+        ["Japan's shindo scale goes from 0 to…", ["7", "10", "100", "3"], 0, "It measures shaking where you are."],
+        ["If you feel a strong quake by the sea, you should…", ["go to high ground at once", "go and look at the waves", "wait for a warning first", "stay on the beach"], 0, "Don't wait."]]},
+ {id:"ge_climate", title:"Climate, seasons and maps", icon:"globe", blurb:"Climate zones, Japan's rainy season and typhoons, time zones and map symbols.",
+  beats:[
+   {text:"Climate is the usual weather of a place over many years. The main zones go from tropical near the equator to dry, temperate, cold and polar.", visual:function(){ return flowSvg(["Tropical", "Dry", "Temperate", "Cold", "Polar"], ZELDA); }},
+   {text:"Most of Japan is temperate with four seasons. The rainy season, tsuyu, comes in June and July, and typhoons come most often in August and September.", visual:function(){ return crRow([{"e": "☔", "name": "Rainy season", "jp": "梅雨", "ro": "tsuyu", "facts": ["June to July"], "c": "#8fd6ff"}, {"e": "🌀", "name": "Typhoons", "jp": "台風", "ro": "taifū", "facts": ["most in Aug and Sep"], "c": "#d6c1ff"}]); }},
+   {text:"Lines of latitude run east to west and measure north or south of the equator. Lines of longitude run pole to pole and measure east or west of Greenwich in London.", visual:function(){ return r5Words([["緯度", "いど", "latitude"], ["経度", "けいど", "longitude"], ["赤道", "せきどう", "equator"]]); }},
+   {text:"The world has time zones. All of Japan uses one, UTC plus 9, so Tokyo is 9 hours ahead of London in winter.", visual:function(){ return crRow([{"e": "🕘", "name": "Japan", "jp": "日本標準時", "ro": "nihon hyōjunji", "facts": ["UTC+9", "one time zone"], "c": "#ffd166"}, {"e": "🕛", "name": "London", "jp": "", "ro": "", "facts": ["UTC+0 in winter"], "c": "#8fd6ff"}]); }},
+   {text:"Japanese maps use symbols: 〒 for a post office, ⛩ for a shrine, 卍 for a Buddhist temple, and 文 for a school.", visual:function(){ return r5Words([["〒", "ゆうびんきょく", "post office"], ["⛩", "じんじゃ", "shrine"], ["卍", "てら", "Buddhist temple"], ["文", "がっこう", "school"]]); }}],
+  quiz:[["Japan's rainy season, tsuyu, is in…", ["June and July", "December", "April only", "October"], 0, "Typhoons peak in Aug and Sep."],
+        ["Latitude measures…", ["north or south of the equator", "east or west of Greenwich", "height", "time"], 0, "Longitude is east-west."],
+        ["Japan's time zone is…", ["UTC+9", "UTC+0", "UTC-5", "it has five zones"], 0, "One zone for the whole country."],
+        ["卍 on a Japanese map means…", ["a Buddhist temple", "a post office", "a shrine", "a school"], 0, "⛩ is a shrine."]]}
+];
+infoSubject("geo", "Geography", GEOGRAPHY);
+
+var HISTORY = [
+ {id:"hi_japan", title:"Japan's history, era by era", icon:"book", blurb:"From Jōmon pottery to Reiwa: Japan's eras in order, and what each is known for.",
+  beats:[
+   {text:"Japanese history is divided into eras. Let's walk from the Jōmon people to today's Reiwa.", visual:function(){ return timelineSvg([["Jōmon", "縄文: pottery, hunting"], ["Yayoi", "弥生: rice farming"], ["Kofun", "古墳: great tombs"], ["Nara 710", "奈良: the Great Buddha"], ["Heian 794", "平安: Kyoto, Genji"], ["1185", "鎌倉: first shogunate"], ["1336", "室町 and 戦国"], ["1603", "江戸: Tokugawa peace"], ["1868", "明治: modern Japan"], ["2019", "令和: today"]], "Japan's eras"); }},
+   {text:"The Jōmon people made some of the world's oldest pottery, decorated with cord patterns, more than 10,000 years ago. In the Yayoi period, rice farming in flooded paddies spread from the continent.", visual:function(){ return r5Words([["縄文", "じょうもん", "cord-marked: Jōmon"], ["弥生", "やよい", "Yayoi"], ["土器", "どき", "pottery"], ["田んぼ", "たんぼ", "rice paddy"]]); }},
+   {text:"Rulers were buried in great keyhole-shaped tombs called kofun. Buddhism arrived from Korea in the 500s, and Prince Shōtoku promoted it.", visual:function(){ return crRow([{"e": "⛰️", "name": "Kofun", "jp": "古墳", "ro": "kofun", "facts": ["keyhole-shaped tombs"], "c": "#a8e06c"}, {"e": "🙏", "name": "Buddhism", "jp": "仏教", "ro": "bukkyō", "facts": ["arrives in the 500s"], "c": "#ffd166"}]); }},
+   {text:"Nara became the capital in 710, and the Great Buddha of Tōdai-ji was built there. In 794 the capital moved to Heian-kyō, today's Kyoto, where Murasaki Shikibu wrote The Tale of Genji.", visual:function(){ return crRow([{"e": "🛕", "name": "Nara", "jp": "奈良", "ro": "nara", "facts": ["capital from 710", "Great Buddha"], "c": "#ffd166"}, {"e": "📜", "name": "Heian-kyō", "jp": "平安京", "ro": "heiankyō", "facts": ["capital from 794", "The Tale of Genji"], "c": "#d6c1ff"}]); }},
+   {text:"In 1185 the Minamoto clan defeated the Taira, and Minamoto no Yoritomo set up the first shogunate in Kamakura. Samurai governments ruled for nearly 700 years.", visual:function(){ return r5Words([["源氏", "げんじ", "the Minamoto"], ["平氏", "へいし", "the Taira"], ["幕府", "ばくふ", "shogunate"], ["武士", "ぶし", "samurai"]]); }},
+   {text:"After a century of civil war, Tokugawa Ieyasu became shogun in 1603. The Edo period brought over 250 years of peace, with tightly limited contact abroad.", visual:function(){ return timelineSvg([["1467", "Ōnin War: Sengoku begins"], ["1600", "Sekigahara"], ["1603", "Ieyasu becomes shogun"], ["1868", "Edo period ends"]], "Into the Edo period"); }},
+   {text:"In 1868 the Meiji Restoration ended samurai rule and Japan modernised fast. Then came Taishō, Shōwa, Heisei, and since 2019, Reiwa.", visual:function(){ return timelineSvg([["1868", "明治 Meiji"], ["1912", "大正 Taishō"], ["1926", "昭和 Shōwa"], ["1989", "平成 Heisei"], ["2019", "令和 Reiwa"]], "Modern eras"); }}],
+  quiz:[["The first shogunate was set up in…", ["Kamakura", "Kyoto", "Edo", "Nara"], 0, "By Minamoto no Yoritomo, 1185."],
+        ["The Tale of Genji was written in the…", ["Heian period", "Edo period", "Jōmon period", "Meiji period"], 0, "By Murasaki Shikibu."],
+        ["The Edo period began in…", ["1603", "1185", "1868", "710"], 0, "Tokugawa Ieyasu became shogun."],
+        ["The era since 2019 is…", ["Reiwa", "Heisei", "Shōwa", "Meiji"], 0, "令和."]]},
+ {id:"hi_sengoku", title:"The Sengoku period", icon:"book", blurb:"The age of warring states: Nobunaga, Hideyoshi, Ieyasu, and rival lords Kenshin and Shingen.",
+  beats:[
+   {text:"The Ōnin War, from 1467 to 1477, wrecked Kyoto and began the Sengoku period, the age of warring states, when local lords called daimyō fought for land.", visual:function(){ return r5Words([["戦国時代", "せんごくじだい", "Sengoku period"], ["大名", "だいみょう", "daimyō, a lord"], ["応仁の乱", "おうにんのらん", "the Ōnin War"]]); }},
+   {text:"Oda Nobunaga rose by beating a much bigger Imagawa army at Okehazama in 1560, and he used guns on a large scale.", visual:function(){ return battleSvg({"h": 220, "units": [[40, 150, 200, 20, "b", "Imagawa camp (large)", 0, 0], [270, 30, 44, 22, "a", "Oda", -110, 100]], "arrows": [["M290 55 C 280 110, 220 130, 170 145", "a"]], "notes": [], "key": [["b", "Imagawa"], ["a", "Oda (small)"]], "terrain": ["<ellipse cx=\"110\" cy=\"70\" rx=\"90\" ry=\"40\" fill=\"#b5d99c\" stroke=\"#2b2d42\" stroke-width=\"1.5\"/>", "<line x1=\"30\" y1=\"20\" x2=\"24\" y2=\"32\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"30\" y1=\"70\" x2=\"24\" y2=\"82\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"30\" y1=\"120\" x2=\"24\" y2=\"132\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"68\" y1=\"20\" x2=\"62\" y2=\"32\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"68\" y1=\"70\" x2=\"62\" y2=\"82\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"68\" y1=\"120\" x2=\"62\" y2=\"132\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"106\" y1=\"20\" x2=\"100\" y2=\"32\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"106\" y1=\"70\" x2=\"100\" y2=\"82\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"106\" y1=\"120\" x2=\"100\" y2=\"132\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"144\" y1=\"20\" x2=\"138\" y2=\"32\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"144\" y1=\"70\" x2=\"138\" y2=\"82\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"144\" y1=\"120\" x2=\"138\" y2=\"132\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"182\" y1=\"20\" x2=\"176\" y2=\"32\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"182\" y1=\"70\" x2=\"176\" y2=\"82\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"182\" y1=\"120\" x2=\"176\" y2=\"132\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"220\" y1=\"20\" x2=\"214\" y2=\"32\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"220\" y1=\"70\" x2=\"214\" y2=\"82\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"220\" y1=\"120\" x2=\"214\" y2=\"132\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"258\" y1=\"20\" x2=\"252\" y2=\"32\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"258\" y1=\"70\" x2=\"252\" y2=\"82\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"258\" y1=\"120\" x2=\"252\" y2=\"132\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"296\" y1=\"20\" x2=\"290\" y2=\"32\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"296\" y1=\"70\" x2=\"290\" y2=\"82\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"296\" y1=\"120\" x2=\"290\" y2=\"132\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/>"], "label": "Okehazama: a surprise attack in the rain"}); }},
+   {text:"At Nagashino in 1575, Oda and Tokugawa troops fired muskets from behind wooden fences at the famous Takeda cavalry. The neat three-row volley of later stories is debated by historians.", visual:function(){ return battleSvg({"h": 220, "units": [[30, 80, 80, 60, "b", "Takeda cavalry", 120, 0], [250, 60, 30, 100, "a", "guns", 0, 0]], "arrows": [], "notes": [[236, 40, "fence"]], "key": [["b", "Takeda"], ["a", "Oda–Tokugawa"]], "terrain": ["<path d=\"M235 50 L235 170\" stroke=\"#8d6e63\" stroke-width=\"6\" stroke-dasharray=\"10 4\"/>"], "label": "Nagashino: guns behind a fence"}); }},
+   {text:"In 1582 Nobunaga was betrayed by his general Akechi Mitsuhide at Honnō-ji in Kyoto. Toyotomi Hideyoshi, who began as a humble foot soldier, avenged him and unified Japan by 1590.", visual:function(){ return timelineSvg([["1560", "Okehazama"], ["1575", "Nagashino"], ["1582", "Honnō-ji"], ["1590", "Hideyoshi unifies Japan"], ["1600", "Sekigahara"]], "Unifying Japan"); }},
+   {text:"After Hideyoshi died, Tokugawa Ieyasu won the Battle of Sekigahara in 1600 and became shogun in 1603. A famous poem sums it up: Nobunaga pounded the rice cake, Hideyoshi kneaded it, and Ieyasu sat down and ate it.", visual:function(){ return crRow([{"e": "🔨", "name": "Nobunaga", "jp": "織田信長", "ro": "oda nobunaga", "facts": ["pounded the rice"], "c": "#ffb3a7"}, {"e": "🙌", "name": "Hideyoshi", "jp": "豊臣秀吉", "ro": "toyotomi hideyoshi", "facts": ["kneaded it"], "c": "#ffd166"}, {"e": "🍡", "name": "Ieyasu", "jp": "徳川家康", "ro": "tokugawa ieyasu", "facts": ["sat and ate it"], "c": "#a8e06c"}]); }},
+   {text:"Uesugi Kenshin and Takeda Shingen fought five times at Kawanakajima. A well-loved legend says Kenshin sent salt to Shingen when his enemy's supply was cut off, which gave Japanese the saying 敵に塩を送る, to help a rival in trouble.", visual:function(){ return crRow([{"e": "⚔️", "name": "Kenshin", "jp": "上杉謙信", "ro": "uesugi kenshin", "facts": ["the Dragon of Echigo"], "c": "#8fd6ff"}, {"e": "🧂", "name": "敵に塩を送る", "jp": "てきにしおをおくる", "ro": "teki ni shio o okuru", "facts": ["help a rival (legend)"], "c": "#fff3bf"}, {"e": "🐯", "name": "Shingen", "jp": "武田信玄", "ro": "takeda shingen", "facts": ["the Tiger of Kai"], "c": "#ffb3a7"}]); }}],
+  quiz:[["The Sengoku period began with the…", ["Ōnin War", "Meiji Restoration", "Battle of Sekigahara", "Heian period"], 0, "1467–1477."],
+        ["At Okehazama in 1560, Nobunaga beat…", ["a much bigger Imagawa army", "the Mongols", "Tokugawa", "the Takeda at sea"], 0, "A surprise attack."],
+        ["Who unified Japan by 1590?", ["Toyotomi Hideyoshi", "Akechi Mitsuhide", "Uesugi Kenshin", "Minamoto no Yoritomo"], 0, "He began as a foot soldier."],
+        ["敵に塩を送る means…", ["helping a rival in trouble", "attacking at dawn", "cooking for soldiers", "a peace treaty"], 0, "From the Kenshin salt legend."]]},
+ {id:"hi_three", title:"The Three Kingdoms and Kongming", icon:"book", blurb:"Wei, Shu and Wu, the Battle of Red Cliffs, and Zhuge Liang: what's history and what's legend.",
+  beats:[
+   {text:"Around 200 CE, China's Han dynasty was falling apart. Three states rose: Wei, founded on Cao Cao's power in the north; Wu of Sun Quan in the south-east; and Shu of Liu Bei in the south-west.", visual:function(){ return crRow([{"e": "🟦", "name": "Wei", "jp": "魏", "ro": "gi", "facts": ["Cao Cao", "north"], "c": "#8fd6ff"}, {"e": "🟩", "name": "Wu", "jp": "呉", "ro": "go", "facts": ["Sun Quan", "south-east"], "c": "#a8e06c"}, {"e": "🟥", "name": "Shu", "jp": "蜀", "ro": "shoku", "facts": ["Liu Bei", "south-west"], "c": "#ffb3a7"}]); }},
+   {text:"Liu Bei visited the young scholar Zhuge Liang, known as Kongming, three times before he agreed to serve. Japanese still say 三顧の礼 for asking someone with great respect.", visual:function(){ return r5Words([["諸葛亮", "しょかつりょう", "Zhuge Liang"], ["孔明", "こうめい", "Kongming"], ["三顧の礼", "さんこのれい", "three humble visits"], ["劉備", "りゅうび", "Liu Bei"]]); }},
+   {text:"In 208, the allied forces of Sun Quan and Liu Bei beat Cao Cao's much larger fleet at Red Cliffs, with a fire attack on his ships.", visual:function(){ return battleSvg({"h": 220, "units": [[60, 40, 36, 18, "b", "", 0, 0], [104, 40, 36, 18, "b", "", 0, 0], [148, 40, 36, 18, "b", "", 0, 0], [192, 40, 36, 18, "b", "", 0, 0], [236, 40, 36, 18, "b", "", 0, 0], [280, 40, 36, 18, "b", "", 0, 0], [90, 170, 30, 16, "c", "fire", 0, -110], [170, 170, 30, 16, "c", "fire", 0, -110], [250, 170, 30, 16, "c", "fire", 0, -110]], "arrows": [], "notes": [[170, 30, "Cao Cao's fleet, chained"]], "key": [["b", "Cao Cao"], ["c", "Sun–Liu fire ships"]], "terrain": ["<rect x=\"2\" y=\"70\" width=\"336\" height=\"90\" fill=\"#8ecae6\"/>"], "label": "Red Cliffs: fire ships against a chained fleet"}); }},
+   {text:"Much of what we love comes from the novel Romance of the Three Kingdoms, written about 1,100 years later. In it, Kongming borrows 100,000 arrows by sending straw-covered boats into the fog. That story is fiction.", visual:function(){ return crRow([{"e": "📖", "name": "History", "jp": "正史", "ro": "seishi", "facts": ["Records of the Three Kingdoms"], "c": "#a8e06c"}, {"e": "🎭", "name": "The novel", "jp": "三国志演義", "ro": "sangokushi engi", "facts": ["drama and legend"], "c": "#d6c1ff"}]); }},
+   {text:"In the Empty Fort story, Kongming opens his gates and calmly plays the zither, and the wary enemy general Sima Yi retreats, fearing a trap. Historians doubt it happened, but it's a famous lesson in psychology.", visual:function(){ return crRow([{"e": "🏯", "name": "Empty Fort", "jp": "空城の計", "ro": "kūjō no kei", "facts": ["gates open", "zither playing"], "c": "#ffd166"}, {"e": "🤔", "name": "Sima Yi", "jp": "司馬懿", "ro": "shiba i", "facts": ["fears a trap", "retreats"], "c": "#8fd6ff"}]); }},
+   {text:"The real Zhuge Liang was a careful governor and planner. He led northern campaigns against Wei, designed supply carts called the wooden ox, and died in camp at the Wuzhang Plains in 234.", visual:function(){ return timelineSvg([["207", "Three visits"], ["208", "Red Cliffs"], ["221", "Shu founded"], ["228", "Northern campaigns begin"], ["234", "Dies at Wuzhang Plains"]], "Zhuge Liang's life"); }},
+   {text:"A saying recorded not long after: a dead Kongming put a living Zhongda to flight. When Shu's army turned to face Sima Yi after Kongming's death, Sima Yi pulled back, fearing another trick.", visual:function(){ return r5Words([["死せる孔明、生ける仲達を走らす", "しせるこうめい、いけるちゅうたつをはしらす", "a dead Kongming routs a living Zhongda"], ["仲達", "ちゅうたつ", "Sima Yi's courtesy name"]]); }}],
+  quiz:[["The three kingdoms were Wei, Shu and…", ["Wu", "Han", "Qin", "Tang"], 0, "呉, of Sun Quan."],
+        ["三顧の礼 comes from Liu Bei…", ["visiting Zhuge Liang three times", "winning three battles", "giving three gifts", "building three forts"], 0, "Asking with great respect."],
+        ["At Red Cliffs in 208, Cao Cao's fleet was beaten by…", ["a fire attack", "an earthquake", "a flood", "a plague only"], 0, "The Sun–Liu alliance."],
+        ["Kongming borrowing arrows with straw boats is…", ["from the novel, not history", "recorded fact", "from Sun Tzu", "a Japanese legend"], 0, "Romance of the Three Kingdoms."]]},
+ {id:"hi_world", title:"World history in big steps", icon:"globe", blurb:"Farming, writing, Greece and Rome, the Middle Ages, the Renaissance, factories and the modern world.",
+  beats:[
+   {text:"About 12,000 years ago people began farming, first in the Fertile Crescent of the Middle East, and villages grew.", visual:function(){ return timelineSvg([["10,000 BCE", "Farming begins"], ["3200 BCE", "Writing in Mesopotamia"], ["2560 BCE", "Great Pyramid"], ["500s BCE", "Athens' democracy"], ["27 BCE", "Roman Empire"], ["476", "Western Rome falls"], ["1450", "Printing press"], ["1760", "Industrial Revolution"], ["1945", "United Nations"]], "World history"); }},
+   {text:"Around 3200 BCE, people in Mesopotamia invented writing, called cuneiform. Egypt built the Great Pyramid of Giza around 2560 BCE.", visual:function(){ return crRow([{"e": "🔤", "name": "Cuneiform", "jp": "楔形文字", "ro": "kusabigata moji", "facts": ["first writing"], "c": "#ffd166"}, {"e": "🔺", "name": "Great Pyramid", "jp": "ピラミッド", "ro": "piramiddo", "facts": ["about 2560 BCE"], "c": "#ffb3a7"}]); }},
+   {text:"Ancient Greece gave us democracy in Athens and the Olympic Games. Rome built an empire around the Mediterranean, with roads and laws we still learn from.", visual:function(){ return crRow([{"e": "🏛️", "name": "Greece", "jp": "ギリシャ", "ro": "girisha", "facts": ["democracy", "Olympics"], "c": "#8fd6ff"}, {"e": "🛡️", "name": "Rome", "jp": "ローマ", "ro": "rōma", "facts": ["roads", "law"], "c": "#ffb3a7"}]); }},
+   {text:"In Europe, the Middle Ages lasted about a thousand years after Rome's western empire fell in 476. Castles, knights and monasteries belong here.", visual:function(){ return crRow([{"e": "🏰", "name": "Castles", "jp": "城", "ro": "shiro", "facts": ["defence"], "c": "#d6c1ff"}, {"e": "🐎", "name": "Knights", "jp": "騎士", "ro": "kishi", "facts": ["mounted warriors"], "c": "#8fd6ff"}, {"e": "⛪", "name": "Monasteries", "jp": "修道院", "ro": "shūdōin", "facts": ["books and learning"], "c": "#a8e06c"}]); }},
+   {text:"The Renaissance revived art and science, the printing press spread books from about 1450, and from the 1490s European ships crossed the oceans.", visual:function(){ return crRow([{"e": "🎨", "name": "Renaissance", "jp": "ルネサンス", "ro": "runesansu", "facts": ["art and science"], "c": "#ffd166"}, {"e": "📚", "name": "Printing", "jp": "活版印刷", "ro": "kappan insatsu", "facts": ["about 1450"], "c": "#a8e06c"}, {"e": "⛵", "name": "Ocean voyages", "jp": "大航海時代", "ro": "daikōkai jidai", "facts": ["from the 1490s"], "c": "#8fd6ff"}]); }},
+   {text:"From about 1760 the Industrial Revolution in Britain brought steam power and factories. In the 20th century came two world wars, then the United Nations, spaceflight, computers and the internet.", visual:function(){ return flowSvg(["Steam", "Factories", "World wars", "UN", "Internet"], ZELDA); }}],
+  quiz:[["Farming began about…", ["12,000 years ago", "500 years ago", "1 million years ago", "200 years ago"], 0, "In the Fertile Crescent."],
+        ["Cuneiform was…", ["early writing from Mesopotamia", "an Egyptian tomb", "a Roman road", "a Greek game"], 0, "Around 3200 BCE."],
+        ["Rome's western empire fell in…", ["476", "1066", "1868", "27 BCE"], 0, "The Middle Ages follow."],
+        ["The Industrial Revolution began in…", ["Britain, around 1760", "Japan, around 1600", "Egypt", "Greece"], 0, "Steam and factories."]]}
+];
+infoSubject("his", "History", HISTORY);
+
+var WARFARE = [
+ {id:"wa_form", title:"Battle formations through history", icon:"layers", blurb:"Phalanx, legion, tortoise, shield wall, pike and shot, and line infantry, with moving maps.",
+  beats:[
+   {text:"The Greek phalanx was a block of armoured spearmen, often eight ranks deep, with round shields overlapping to make a wall.", visual:function(){ return battleSvg({"h": 220, "units": [[40, 70, 80, 64, "a", "PHALANX", 90, 0], [250, 70, 60, 64, "b", "enemy", 0, 0]], "arrows": [], "notes": [[80, 58, "8 ranks deep, shields locked"]], "key": [["a", "Greek hoplites"], ["b", "Enemy"]], "terrain": [], "label": "A phalanx advancing"}); }},
+   {text:"Philip and Alexander of Macedon gave their phalanx long pikes, the sarissa, about five to six metres long, so several rows of points stuck out in front.", visual:function(){ return crRow([{"e": "🔱", "name": "Sarissa", "jp": "サリッサ", "ro": "sarissa", "facts": ["5 to 6 m pike"], "c": "#ffd166"}, {"e": "🛡️", "name": "Hoplite", "jp": "重装歩兵", "ro": "jūsō hohei", "facts": ["armoured spearman"], "c": "#8fd6ff"}]); }},
+   {text:"The Roman legion fought in three lines, hastati, principes and triarii, in a checkerboard, so tired troops could pull back and fresh ones step forward.", visual:function(){ return battleSvg({"h": 232, "units": [[30, 40, 22, 18, "a", "H", 40, 0], [30, 76, 22, 18, "a", "H", 40, 0], [30, 112, 22, 18, "a", "H", 40, 0], [30, 148, 22, 18, "a", "H", 40, 0], [30, 184, 22, 18, "a", "H", 40, 0], [110, 58, 22, 18, "a", "P", 0, 0], [110, 94, 22, 18, "a", "P", 0, 0], [110, 130, 22, 18, "a", "P", 0, 0], [110, 166, 22, 18, "a", "P", 0, 0], [190, 40, 22, 18, "a", "T", 0, 0], [190, 76, 22, 18, "a", "T", 0, 0], [190, 112, 22, 18, "a", "T", 0, 0], [190, 148, 22, 18, "a", "T", 0, 0], [190, 184, 22, 18, "a", "T", 0, 0], [262, 40, 50, 160, "b", "enemy", 0, 0]], "arrows": [], "notes": [[41, 30, "hastati"], [121, 30, "principes"], [201, 30, "triarii"]], "key": [["a", "Roman legion"], ["b", "Enemy"]], "terrain": [], "label": "The legion's three lines in a checkerboard"}); }},
+   {text:"In the testudo, the tortoise, Roman soldiers locked shields on the front, sides and over their heads against arrows and stones.", visual:function(){ return crRow([{"e": "🐢", "name": "Testudo", "jp": "亀甲隊形", "ro": "kikkō taikei", "facts": ["shields on all sides", "and overhead"], "c": "#a8e06c"}]); }},
+   {text:"In the 1500s, Spain's tercios mixed blocks of pikemen with musketeers: the pikes kept cavalry away while the guns fired.", visual:function(){ return crRow([{"e": "🔱", "name": "Pikes", "jp": "長槍", "ro": "nagayari", "facts": ["stop cavalry"], "c": "#ffd166"}, {"e": "🔫", "name": "Muskets", "jp": "鉄砲", "ro": "teppō", "facts": ["fire from the corners"], "c": "#8fd6ff"}]); }},
+   {text:"By the 1700s, soldiers with muskets stood in long lines two or three deep, so as many guns as possible could fire at once.", visual:function(){ return flowSvg(["Phalanx", "Legion", "Shield wall", "Pike and shot", "Line"], ZELDA); }}],
+  quiz:[["A Greek phalanx was usually about how many ranks deep?", ["8", "1", "100", "2"], 0, "Shields overlapping."],
+        ["The sarissa was…", ["a long Macedonian pike", "a Roman shield", "a Viking ship", "a Japanese sword"], 0, "5 to 6 metres."],
+        ["The Roman testudo protected soldiers…", ["with shields on all sides and overhead", "with horses", "with trenches", "with fire"], 0, "The tortoise."],
+        ["In pike and shot, the pikes mainly…", ["kept cavalry away", "fired bullets", "dug trenches", "carried food"], 0, "While muskets fired."]]},
+ {id:"wa_jpform", title:"Japanese formations: crane and fish scales", icon:"layers", blurb:"鶴翼, 魚鱗 and the eight formations of Sengoku armies, with moving maps.",
+  beats:[
+   {text:"Sengoku armies used named formations. Tradition says Japan's eight formations, 八陣, came from Zhuge Liang's own eight-formation plan.", visual:function(){ return r5Words([["八陣", "はちじん", "the eight formations"], ["陣形", "じんけい", "battle formation"], ["鶴翼", "かくよく", "crane's wings"], ["魚鱗", "ぎょりん", "fish scales"]]); }},
+   {text:"Kakuyoku, crane's wings, spreads the army in a wide V to wrap around the enemy. It suits the bigger army.", visual:function(){ return battleSvg({"h": 220, "units": [[110, 100, 26, 20, "a", "", 0, 0], [140, 64, 26, 20, "a", "", 30, 26], [170, 34, 26, 20, "a", "", 34, 30], [140, 136, 26, 20, "a", "", 30, -26], [170, 166, 26, 20, "a", "", 34, -30], [300, 100, 22, 18, "b", "", -110, 0], [316, 80, 22, 18, "b", "", -110, 0], [316, 120, 22, 18, "b", "", -110, 0]], "arrows": [], "notes": [[150, 22, "鶴翼: wings close in"]], "key": [["a", "Crane's wings"], ["b", "Enemy"]], "terrain": [], "label": "Crane's wings formation wrapping round an enemy"}); }},
+   {text:"Gyorin, fish scales, packs units into a pointed block to punch through one spot. It suits a smaller army that must break through.", visual:function(){ return battleSvg({"h": 220, "units": [[230, 34, 24, 22, "b", "", 0, 0], [230, 64, 24, 22, "b", "", 0, 0], [230, 94, 24, 22, "b", "", 0, 0], [230, 124, 24, 22, "b", "", 0, 0], [230, 154, 24, 22, "b", "", 0, 0], [60, 100, 22, 18, "a", "", 110, 0], [40, 82, 22, 18, "a", "", 110, 0], [40, 118, 22, 18, "a", "", 110, 0], [20, 64, 22, 18, "a", "", 110, 0], [20, 100, 22, 18, "a", "", 110, 0], [20, 136, 22, 18, "a", "", 110, 0]], "arrows": [], "notes": [[120, 40, "魚鱗: punch through one spot"]], "key": [["a", "Fish scales"], ["b", "Enemy line"]], "terrain": [], "label": "Fish-scale formation breaking a line"}); }},
+   {text:"At Mikatagahara in 1573, accounts say Takeda Shingen's fish scales crushed Tokugawa Ieyasu's crane's wings. Ieyasu fled, and a later legend says he kept a portrait of his frightened face to remember the lesson.", visual:function(){ return crRow([{"e": "🐟", "name": "Takeda: 魚鱗", "jp": "武田信玄", "ro": "takeda shingen", "facts": ["fish scales", "won"], "c": "#ffb3a7"}, {"e": "🦢", "name": "Tokugawa: 鶴翼", "jp": "徳川家康", "ro": "tokugawa ieyasu", "facts": ["crane's wings", "fled"], "c": "#8fd6ff"}]); }},
+   {text:"Other formations: chōda, the long snake, for marching; hōshi, the arrowhead, for a fast charge; and hōen, the circle, for defending on every side.", visual:function(){ return r5Words([["長蛇", "ちょうだ", "long snake: marching"], ["鋒矢", "ほうし", "arrowhead: fast charge"], ["方円", "ほうえん", "circle: all-round defence"]]); }},
+   {text:"Orders crossed the noisy field by flags, drums, gongs and conch-shell horns called horagai, and each warrior wore a small banner, a sashimono, on his back.", visual:function(){ return r5Words([["ほら貝", "ほらがい", "conch-shell horn"], ["太鼓", "たいこ", "drum"], ["指物", "さしもの", "back banner"], ["旗", "はた", "flag"]]); }}],
+  quiz:[["鶴翼 (crane's wings) is a…", ["wide V that wraps round the enemy", "pointed block that punches through", "long marching column", "circle"], 0, "Suits the bigger army."],
+        ["魚鱗 (fish scales) suits…", ["a smaller army breaking through", "a much bigger army", "ships", "castles"], 0, "Punch through one spot."],
+        ["At Mikatagahara in 1573, accounts say the winner was…", ["Takeda Shingen", "Tokugawa Ieyasu", "Oda Nobunaga", "Uesugi Kenshin"], 0, "Fish scales beat crane's wings."],
+        ["A horagai is…", ["a conch-shell horn for signals", "a spear", "a castle", "a type of armour"], 0, "Orders on a noisy field."]]},
+ {id:"wa_command", title:"Commanding an army", icon:"person", blurb:"Chains of command from Roman legions to Sengoku armies and modern divisions, and what makes leaders trusted.",
+  beats:[
+   {text:"An army works through a chain of command: orders go down, and reports come back up.", visual:function(){ return flowSvg(["Commander", "Officers", "Sergeants", "Soldiers"], ZELDA); }},
+   {text:"A Roman legion had about 5,000 men. Eight shared a tent, eighty made a century under a centurion, six centuries made a cohort, and ten cohorts a legion.", visual:function(){ return ladderSvg([["Tent group","8"],["Century","80"],["Cohort","480"],["Legion","about 5,000"]], "A Roman legion"); }},
+   {text:"A modern army builds up the same way: a squad of about ten, a platoon of about forty, a company of about 150, a battalion of several hundred, a brigade of a few thousand, and a division of ten to twenty thousand.", visual:function(){ return ladderSvg([["Squad","about 10"],["Platoon","about 40"],["Company","about 150"],["Battalion","several hundred"],["Brigade","a few thousand"],["Division","10,000 to 20,000"]], "Modern unit sizes"); }},
+   {text:"A Sengoku army had the daimyō at the top, generals under him, mounted samurai, and many ashigaru, foot soldiers with spears, bows and guns.", visual:function(){ return r5Words([["大名", "だいみょう", "the lord"], ["侍大将", "さむらいだいしょう", "general"], ["足軽", "あしがる", "foot soldier"], ["槍", "やり", "spear"]]); }},
+   {text:"Sergeants and veteran soldiers are often called the backbone of an army: they train the troops and hold small units together when plans fall apart.", visual:function(){ return crRow([{"e": "🎖️", "name": "Sergeants", "jp": "軍曹", "ro": "gunsō", "facts": ["train troops", "hold units together"], "c": "#ffd166"}]); }},
+   {text:"A commander's staff gathers intelligence, plans operations and handles supply. A well-known saying goes: amateurs talk tactics, professionals talk logistics.", visual:function(){ return crRow([{"e": "🔎", "name": "Intelligence", "jp": "情報", "ro": "jōhō", "facts": ["know the enemy"], "c": "#8fd6ff"}, {"e": "🗺️", "name": "Operations", "jp": "作戦", "ro": "sakusen", "facts": ["plan the moves"], "c": "#a8e06c"}, {"e": "📦", "name": "Logistics", "jp": "兵站", "ro": "heitan", "facts": ["food, ammunition, transport"], "c": "#ffd166"}]); }},
+   {text:"Leaders earn loyalty by sharing hardship, being fair and explaining the plan. Morale has decided many battles.", visual:function(){ return r5Words([["士気", "しき", "morale"], ["信頼", "しんらい", "trust"], ["指揮", "しき", "command"]]); }}],
+  quiz:[["A Roman century had about…", ["80 men", "8 men", "5,000 men", "1,000 men"], 0, "Led by a centurion."],
+        ["Which is biggest?", ["Division", "Platoon", "Squad", "Company"], 0, "10,000 to 20,000."],
+        ["足軽 were…", ["foot soldiers", "lords", "horses", "castles"], 0, "Spears, bows and guns."],
+        ["Logistics means…", ["supplying food, ammunition and transport", "drawing maps", "singing war songs", "choosing flags"], 0, "Amateurs talk tactics, professionals talk logistics."]]},
+ {id:"wa_knight", title:"A knight's life and training", icon:"person", blurb:"Page, squire, knight: armour, tournaments, chivalry, and how samurai trained too.",
+  beats:[
+   {text:"In medieval Europe, a noble boy could start at about seven as a page in a lord's household, learning manners, riding and serving at table.", visual:function(){ return flowSvg(["Page, about 7", "Squire, about 14", "Knight, about 21"], ZELDA); }},
+   {text:"At about fourteen he became a squire, serving a knight: caring for horses and armour, and training with sword, lance and shield.", visual:function(){ return crRow([{"e": "🐴", "name": "Horses", "jp": "", "ro": "", "facts": ["feed, groom, ride"], "c": "#ffd166"}, {"e": "⚔️", "name": "Sword and lance", "jp": "", "ro": "", "facts": ["daily practice"], "c": "#8fd6ff"}, {"e": "🛡️", "name": "Armour", "jp": "", "ro": "", "facts": ["clean and repair"], "c": "#a8e06c"}]); }},
+   {text:"Around twenty-one, if he could afford horse and armour, he might be dubbed a knight, often with a tap of a sword on the shoulder.", visual:function(){ return crRow([{"e": "🗡️", "name": "Dubbing", "jp": "叙任", "ro": "jonin", "facts": ["a tap on the shoulder"], "c": "#ffd166"}]); }},
+   {text:"Mail armour came first, then full plate by the 1400s. A full suit weighed about 15 to 25 kilograms spread over the body, so a fit knight could run, climb and get up on his own.", visual:function(){ return crRow([{"e": "⛓️", "name": "Mail", "jp": "鎖かたびら", "ro": "kusari katabira", "facts": ["rings of iron"], "c": "#8fd6ff"}, {"e": "🛡️", "name": "Plate", "jp": "板金よろい", "ro": "bankin yoroi", "facts": ["15 to 25 kg"], "c": "#ffd166"}]); }},
+   {text:"Tournaments and jousts kept knights in practice and won them fame and prizes. Chivalry was the ideal of bravery, loyalty, generosity and protecting the weak, though real knights didn't always live up to it.", visual:function(){ return r5Words([["騎士", "きし", "knight"], ["騎士道", "きしどう", "chivalry"], ["馬上槍試合", "ばじょうやりじあい", "joust"]]); }},
+   {text:"Japan's samurai trained in archery on horseback, the way of bow and horse, and later in swordsmanship. Bushidō as a written code was mostly described in the peaceful Edo period.", visual:function(){ return r5Words([["弓馬の道", "きゅうばのみち", "the way of bow and horse"], ["武士道", "ぶしどう", "bushidō"], ["剣術", "けんじゅつ", "swordsmanship"]]); }}],
+  quiz:[["A page started training at about…", ["7", "21", "40", "3"], 0, "Then squire, then knight."],
+        ["A full suit of plate armour weighed about…", ["15 to 25 kg", "100 kg", "2 kg", "60 kg"], 0, "Spread over the body."],
+        ["Being made a knight was called…", ["dubbing", "jousting", "squiring", "crowning"], 0, "A tap on the shoulder."],
+        ["Early samurai trained above all in…", ["archery on horseback", "fencing with rapiers", "naval gunnery", "chess"], 0, "弓馬の道."]]},
+ {id:"wa_strategy", title:"Strategy: Sun Tzu, politics and supply", icon:"bulb", blurb:"Know yourself and the enemy, win without fighting, 風林火山, Clausewitz, and why armies march on their stomachs.",
+  beats:[
+   {text:"Sun Tzu's Art of War, from ancient China, says: know the enemy and know yourself, and in a hundred battles you will never be in danger.", visual:function(){ return r5Words([["孫子", "そんし", "Sun Tzu"], ["彼を知り己を知れば百戦殆うからず", "かれをしりおのれをしればひゃくせんあやうからず", "know the enemy and yourself"]]); }},
+   {text:"Sun Tzu's highest skill is to win without fighting: break the enemy's plans and alliances before any battle.", visual:function(){ return flowSvg(["Break plans", "Break alliances", "Battle: last resort"], ZELDA); }},
+   {text:"Takeda Shingen's banner borrowed from Sun Tzu: swift as the wind, quiet as the forest, fierce as fire, unmoving as the mountain. In Japanese, 風林火山.", visual:function(){ return crRow([{"e": "💨", "name": "Wind", "jp": "風", "ro": "kaze", "facts": ["swift"], "c": "#8fd6ff"}, {"e": "🌲", "name": "Forest", "jp": "林", "ro": "hayashi", "facts": ["quiet"], "c": "#a8e06c"}, {"e": "🔥", "name": "Fire", "jp": "火", "ro": "hi", "facts": ["fierce"], "c": "#ffb3a7"}, {"e": "⛰️", "name": "Mountain", "jp": "山", "ro": "yama", "facts": ["unmoving"], "c": "#d6c1ff"}]); }},
+   {text:"The Prussian thinker Clausewitz wrote that war is the continuation of politics by other means: battles serve political aims, and peace terms decide who really won.", visual:function(){ return crRow([{"e": "🏛️", "name": "Politics", "jp": "政治", "ro": "seiji", "facts": ["the aim"], "c": "#8fd6ff"}, {"e": "⚔️", "name": "War", "jp": "戦争", "ro": "sensō", "facts": ["a tool for it"], "c": "#ffb3a7"}, {"e": "🕊️", "name": "Peace terms", "jp": "講和", "ro": "kōwa", "facts": ["the real result"], "c": "#a8e06c"}]); }},
+   {text:"Armies need food, water, fodder, and later fuel and ammunition. A saying often credited to Napoleon: an army marches on its stomach. Japanese says it too: you can't fight on an empty stomach.", visual:function(){ return r5Words([["兵站", "へいたん", "logistics"], ["補給", "ほきゅう", "supply"], ["腹が減っては戦はできぬ", "はらがへってはいくさはできぬ", "can't fight hungry"]]); }},
+   {text:"Alliances, marriages and diplomacy often decided wars before the fighting started. Sengoku lords married their families into rival clans to seal pacts.", visual:function(){ return crRow([{"e": "🤝", "name": "Alliance", "jp": "同盟", "ro": "dōmei", "facts": ["shared enemies"], "c": "#a8e06c"}, {"e": "💍", "name": "Marriage", "jp": "政略結婚", "ro": "seiryaku kekkon", "facts": ["seals pacts"], "c": "#ffb3a7"}, {"e": "📜", "name": "Diplomacy", "jp": "外交", "ro": "gaikō", "facts": ["win without fighting"], "c": "#8fd6ff"}]); }}],
+  quiz:[["Sun Tzu said that if you know the enemy and yourself…", ["in a hundred battles you will never be in danger", "you will lose half your battles", "you need more soldiers", "you should never fight"], 0, "知彼知己."],
+        ["風林火山 was on the banner of…", ["Takeda Shingen", "Oda Nobunaga", "Napoleon", "Zhuge Liang"], 0, "Borrowed from Sun Tzu."],
+        ["Clausewitz called war…", ["the continuation of politics by other means", "a game of chance only", "a sport", "the end of politics"], 0, "Battles serve political aims."],
+        ["Logistics is…", ["supplying an army", "a type of sword", "a formation", "a flag signal"], 0, "兵站."]]},
+ {id:"wa_tactics", title:"Classic tactics", icon:"layers", blurb:"Flanking, pincers, feigned retreats, ambush, high ground and combined arms, with moving maps.",
+  beats:[
+   {text:"Flanking: strike the enemy's side or rear, where they can't easily face you.", visual:function(){ return battleSvg({"h": 220, "units": [[180, 80, 60, 60, "b", "enemy", 0, 0], [90, 80, 40, 60, "a", "front", 30, 0], [60, 20, 40, 22, "a", "flank", 150, 40]], "arrows": [["M90 30 C 170 20, 240 30, 250 70", "a"]], "notes": [], "key": [["a", "You"], ["b", "Enemy"]], "terrain": [], "label": "A flanking attack on the enemy's side"}); }},
+   {text:"A pincer, or double envelopment, closes in from both sides at once.", visual:function(){ return battleSvg({"h": 232, "units": [[150, 85, 60, 50, "b", "enemy", 0, 0], [150, 20, 50, 22, "a", "", 10, 40], [150, 178, 50, 22, "a", "", 10, -40], [60, 90, 40, 40, "a", "", 40, 0]], "arrows": [["M120 30 C 180 20, 230 40, 220 80", "a"], ["M120 190 C 180 200, 230 180, 220 140", "a"]], "notes": [], "key": [["a", "You"], ["b", "Enemy"]], "terrain": [], "label": "A pincer closing from both sides"}); }},
+   {text:"Feigned retreat: pretend to run, then turn on enemies who break ranks to chase. The Normans used it at Hastings in 1066, and the Shimazu clan of Kyushu made it famous as tsuri-nobuse.", visual:function(){ return battleSvg({"h": 232, "units": [[170, 92, 40, 36, "a", "bait", -120, 0], [230, 88, 50, 44, "b", "chasers", -110, 0], [110, 22, 48, 22, "a", "hidden", 0, 40], [110, 182, 48, 22, "a", "hidden", 0, -40]], "arrows": [], "notes": [], "key": [["a", "You"], ["b", "Enemy"]], "terrain": ["<ellipse cx=\"110\" cy=\"30\" rx=\"60\" ry=\"20\" fill=\"#52b788\" stroke=\"#2b2d42\" stroke-width=\"1.5\"/>", "<ellipse cx=\"110\" cy=\"182\" rx=\"60\" ry=\"20\" fill=\"#52b788\" stroke=\"#2b2d42\" stroke-width=\"1.5\"/>"], "label": "Feigned retreat into an ambush"}); }},
+   {text:"Ambush: hide troops along the enemy's route, then strike while they're strung out on the march.", visual:function(){ return r5Words([["待ち伏せ", "まちぶせ", "ambush"], ["釣り野伏せ", "つりのぶせ", "Shimazu's lure and ambush"], ["挟み撃ち", "はさみうち", "pincer attack"]]); }},
+   {text:"High ground lets you see farther and makes attackers climb under fire. Rivers, woods and mud change battles too.", visual:function(){ return crRow([{"e": "⛰️", "name": "High ground", "jp": "", "ro": "", "facts": ["see farther", "enemy climbs"], "c": "#a8e06c"}, {"e": "🌊", "name": "Rivers", "jp": "", "ro": "", "facts": ["slow crossings"], "c": "#8fd6ff"}, {"e": "🌧️", "name": "Mud and rain", "jp": "", "ro": "", "facts": ["slow heavy troops"], "c": "#d6c1ff"}]); }},
+   {text:"Combined arms means using different troops together so each covers the others' weak spots: pikes guarding musketeers, or tanks working with infantry and aircraft.", visual:function(){ return flowSvg(["Infantry", "Cavalry or tanks", "Archers or artillery", "Together"], ZELDA); }}],
+  quiz:[["A pincer attack…", ["closes in from both sides", "attacks only the front", "is a retreat", "is a siege"], 0, "Double envelopment."],
+        ["釣り野伏せ was made famous by the…", ["Shimazu clan", "Takeda clan", "Romans", "Vikings"], 0, "A lure into an ambush."],
+        ["Why hold high ground?", ["See farther and make attackers climb", "It's warmer", "It has more food", "It's closer to the sea"], 0, "Attackers climb under fire."],
+        ["Combined arms means…", ["using different troops together", "using only cavalry", "fighting with bare hands", "two armies merging"], 0, "Each covers the others' weak spots."]]},
+ {id:"wa_victories", title:"Great victories and how they were won", icon:"star", blurb:"Cannae, Agincourt, Okehazama, Trafalgar and Tsushima, on moving maps.",
+  beats:[
+   {text:"At Cannae in 216 BCE, Hannibal let his centre bend back while his African troops and cavalry closed around the larger Roman army. It's history's classic double envelopment.", visual:function(){ return battleSvg({"h": 232, "units": [[40, 80, 110, 70, "b", "Romans", 40, 0], [200, 80, 20, 70, "a", "Gauls", 30, 0], [180, 30, 50, 22, "a", "Africans", -30, 36], [180, 178, 50, 22, "a", "Africans", -30, -36], [290, 24, 40, 20, "a", "cavalry", -260, 60]], "arrows": [["M300 40 C 220 0, 60 0, 30 70", "a"]], "notes": [], "key": [["b", "Rome (bigger)"], ["a", "Hannibal"]], "terrain": [], "label": "Cannae: the classic double envelopment"}); }},
+   {text:"At Agincourt in 1415, Henry V's English army, mostly longbowmen, held a narrow muddy field between woods. The French knights struggled through the mud under showers of arrows.", visual:function(){ return battleSvg({"h": 232, "units": [[30, 85, 90, 60, "b", "French", 110, 0], [250, 90, 60, 50, "a", "English", 0, 0]], "arrows": [["M250 100 C 220 70, 190 70, 170 95", "a"], ["M250 130 C 220 160, 190 160, 170 130", "a"]], "notes": [[150, 170, "mud"]], "key": [["b", "French knights"], ["a", "English bowmen"]], "terrain": ["<ellipse cx=\"170\" cy=\"24\" rx=\"150\" ry=\"16\" fill=\"#52b788\" stroke=\"#2b2d42\" stroke-width=\"1.5\"/>", "<ellipse cx=\"170\" cy=\"196\" rx=\"150\" ry=\"16\" fill=\"#52b788\" stroke=\"#2b2d42\" stroke-width=\"1.5\"/>"], "label": "Agincourt: a narrow muddy field between woods"}); }},
+   {text:"At Okehazama in 1560, Oda Nobunaga's small force struck Imagawa Yoshimoto's much larger army while it rested, in a sudden storm, and Yoshimoto was killed.", visual:function(){ return battleSvg({"h": 220, "units": [[40, 150, 200, 20, "b", "Imagawa camp (large)", 0, 0], [270, 30, 44, 22, "a", "Oda", -110, 100]], "arrows": [["M290 55 C 280 110, 220 130, 170 145", "a"]], "notes": [], "key": [["b", "Imagawa"], ["a", "Oda (small)"]], "terrain": ["<ellipse cx=\"110\" cy=\"70\" rx=\"90\" ry=\"40\" fill=\"#b5d99c\" stroke=\"#2b2d42\" stroke-width=\"1.5\"/>", "<line x1=\"30\" y1=\"20\" x2=\"24\" y2=\"32\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"30\" y1=\"70\" x2=\"24\" y2=\"82\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"30\" y1=\"120\" x2=\"24\" y2=\"132\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"68\" y1=\"20\" x2=\"62\" y2=\"32\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"68\" y1=\"70\" x2=\"62\" y2=\"82\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"68\" y1=\"120\" x2=\"62\" y2=\"132\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"106\" y1=\"20\" x2=\"100\" y2=\"32\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"106\" y1=\"70\" x2=\"100\" y2=\"82\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"106\" y1=\"120\" x2=\"100\" y2=\"132\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"144\" y1=\"20\" x2=\"138\" y2=\"32\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"144\" y1=\"70\" x2=\"138\" y2=\"82\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"144\" y1=\"120\" x2=\"138\" y2=\"132\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"182\" y1=\"20\" x2=\"176\" y2=\"32\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"182\" y1=\"70\" x2=\"176\" y2=\"82\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"182\" y1=\"120\" x2=\"176\" y2=\"132\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"220\" y1=\"20\" x2=\"214\" y2=\"32\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"220\" y1=\"70\" x2=\"214\" y2=\"82\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"220\" y1=\"120\" x2=\"214\" y2=\"132\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"258\" y1=\"20\" x2=\"252\" y2=\"32\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"258\" y1=\"70\" x2=\"252\" y2=\"82\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"258\" y1=\"120\" x2=\"252\" y2=\"132\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"296\" y1=\"20\" x2=\"290\" y2=\"32\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"296\" y1=\"70\" x2=\"290\" y2=\"82\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/><line x1=\"296\" y1=\"120\" x2=\"290\" y2=\"132\" stroke=\"#4361ee\" stroke-width=\"1.5\" opacity=\".55\" stroke-dasharray=\"2 0\"/>"], "label": "Okehazama: a surprise attack in the rain"}); }},
+   {text:"At Trafalgar in 1805, Admiral Nelson split his fleet into two columns that cut through the French and Spanish line. Britain won, though Nelson was killed.", visual:function(){ return battleSvg({"h": 220, "units": [[150, 30, 18, 12, "b", "", 0, 0], [174, 56, 18, 12, "b", "", 0, 0], [198, 82, 18, 12, "b", "", 0, 0], [222, 108, 18, 12, "b", "", 0, 0], [246, 134, 18, 12, "b", "", 0, 0], [270, 160, 18, 12, "b", "", 0, 0], [294, 186, 18, 12, "b", "", 0, 0], [20, 60, 18, 12, "a", "", 150, 40], [20, 150, 18, 12, "a", "", 160, -10], [0, 60, 18, 12, "a", "", 150, 40], [0, 150, 18, 12, "a", "", 160, -10]], "arrows": [["M40 66 C 100 70, 150 90, 180 106", "a"], ["M40 156 C 120 150, 180 140, 220 140", "a"]], "notes": [], "key": [["a", "Nelson's columns"], ["b", "French and Spanish line"]], "terrain": [], "label": "Trafalgar: two columns cutting the line", "ground": "#cfe8ff"}); }},
+   {text:"At Tsushima in 1905, Admiral Tōgō's fleet crossed in front of the Russian fleet's column and destroyed most of it, a turning point of the Russo-Japanese War.", visual:function(){ return battleSvg({"h": 220, "units": [[40, 180, 18, 10, "b", "", 40, -30], [66, 162, 18, 10, "b", "", 40, -30], [92, 144, 18, 10, "b", "", 40, -30], [118, 126, 18, 10, "b", "", 40, -30], [144, 108, 18, 10, "b", "", 40, -30], [120, 40, 18, 10, "a", "", 40, 0], [146, 40, 18, 10, "a", "", 40, 0], [172, 40, 18, 10, "a", "", 40, 0], [198, 40, 18, 10, "a", "", 40, 0], [224, 40, 18, 10, "a", "", 40, 0]], "arrows": [["M120 30 L280 30", "a"]], "notes": [[200, 70, "crossing in front"]], "key": [["b", "Russian fleet"], ["a", "Tōgō's fleet"]], "terrain": [], "label": "Tsushima: crossing in front of the enemy column", "ground": "#cfe8ff"}); }},
+   {text:"Notice the pattern: surprise, ground, timing, and using your strengths against the enemy's weak spot win more often than numbers alone.", visual:function(){ return crRow([{"e": "⚡", "name": "Surprise", "jp": "奇襲", "ro": "kishū", "facts": ["Okehazama"], "c": "#ffd166"}, {"e": "🌳", "name": "Ground", "jp": "地形", "ro": "chikei", "facts": ["Agincourt"], "c": "#a8e06c"}, {"e": "⏱️", "name": "Timing", "jp": "", "ro": "", "facts": ["Cannae"], "c": "#8fd6ff"}]); }}],
+  quiz:[["Hannibal's victory at Cannae is the classic…", ["double envelopment", "siege", "naval battle", "night raid"], 0, "216 BCE."],
+        ["At Agincourt the English were mostly…", ["longbowmen", "knights on horses", "musketeers", "pikemen"], 0, "On a muddy field."],
+        ["At Okehazama, Nobunaga's army was…", ["much smaller than Imagawa's", "much bigger than Imagawa's", "on ships", "Portuguese"], 0, "A surprise attack in a storm."],
+        ["At Trafalgar, Nelson's fleet…", ["cut the enemy line in two columns", "stayed in port", "was defeated", "used submarines"], 0, "1805."]]},
+ {id:"wa_inspire", title:"Inspiring stories of courage", icon:"star", blurb:"Thermopylae, Hannibal's Alps, Joan of Arc, Kusunoki Masashige, Sanada Yukimura and Kongming's memorial.",
+  beats:[
+   {text:"At Thermopylae in 480 BCE, King Leonidas and his 300 Spartans, with several thousand other Greeks at first, held a narrow pass for three days against the huge Persian army.", visual:function(){ return battleSvg({"h": 220, "units": [[160, 92, 48, 46, "a", "Greeks", 0, 0], [20, 70, 110, 90, "b", "Persians", 20, 0]], "arrows": [], "notes": [[250, 40, "mountains"], [250, 190, "sea"]], "key": [], "terrain": ["<path d=\"M2 2 L338 2 L338 80 L200 90 L160 80 L2 60 Z\" fill=\"#adb5bd\" stroke=\"#2b2d42\" stroke-width=\"1.5\"/>", "<path d=\"M2 170 L160 150 L200 150 L338 160 L338 216 L2 216 Z\" fill=\"#8ecae6\"/>"], "label": "Thermopylae: a narrow pass between mountain and sea"}); }},
+   {text:"In 218 BCE Hannibal led his army, with war elephants, over the Alps into Italy, a march no one in Rome thought possible.", visual:function(){ return crRow([{"e": "🐘", "name": "Hannibal", "jp": "ハンニバル", "ro": "hannibaru", "facts": ["war elephants", "crossed the Alps"], "c": "#ffd166"}]); }},
+   {text:"In 1429, Joan of Arc, a seventeen-year-old farm girl, helped lift the siege of Orléans and turned the tide for France.", visual:function(){ return crRow([{"e": "⚜️", "name": "Joan of Arc", "jp": "ジャンヌ・ダルク", "ro": "jannu daruku", "facts": ["age 17", "Orléans, 1429"], "c": "#8fd6ff"}]); }},
+   {text:"In 1333, Kusunoki Masashige held Chihaya Castle against a far bigger army. The war tale Taiheiki says he used straw dummies, rolled logs and rocks down on attackers, and kept the siege going until his side won.", visual:function(){ return crRow([{"e": "🏯", "name": "Kusunoki Masashige", "jp": "楠木正成", "ro": "kusunoki masashige", "facts": ["Chihaya Castle, 1333", "clever defence"], "c": "#a8e06c"}]); }},
+   {text:"At Osaka in 1615, Sanada Yukimura led a charge right into Tokugawa Ieyasu's headquarters. A Shimazu letter afterwards called him the finest warrior in Japan, 日本一の兵.", visual:function(){ return crRow([{"e": "🔴", "name": "Sanada Yukimura", "jp": "真田幸村", "ro": "sanada yukimura", "facts": ["Osaka, 1615", "日本一の兵"], "c": "#ffb3a7"}]); }},
+   {text:"Before his northern campaign, Zhuge Liang wrote a memorial to the young emperor, the 出師表, so moving that people said anyone who could read it without tears wasn't truly loyal.", visual:function(){ return r5Words([["出師表", "すいしのひょう", "Zhuge Liang's memorial"], ["忠義", "ちゅうぎ", "loyalty"], ["勇気", "ゆうき", "courage"]]); }}],
+  quiz:[["At Thermopylae, the Spartans were led by…", ["King Leonidas", "Hannibal", "Caesar", "Alexander"], 0, "480 BCE."],
+        ["Hannibal crossed the Alps with…", ["war elephants", "tanks", "ships", "camels only"], 0, "218 BCE."],
+        ["Joan of Arc helped lift the siege of…", ["Orléans", "Rome", "Osaka", "London"], 0, "1429, aged 17."],
+        ["日本一の兵 was said of…", ["Sanada Yukimura", "Akechi Mitsuhide", "Tokugawa Ieyasu", "Imagawa Yoshimoto"], 0, "Osaka, 1615."]]},
+ {id:"wa_modern", title:"Armies of the World Wars", icon:"layers", blurb:"Trenches, the first tanks, combined arms, aircraft carriers and D-Day, and why peace matters.",
+  beats:[
+   {text:"In the First World War, from 1914 to 1918, armies on the Western Front dug lines of trenches. Machine guns and artillery made attacking across no man's land deadly, and the front barely moved for years.", visual:function(){ return battleSvg({"h": 220, "units": [[150, 110, 24, 18, "a", "", 40, 0]], "arrows": [], "notes": [[170, 26, "no man's land"]], "key": [["a", "Trench line"], ["b", "Enemy trench"]], "terrain": ["<path d=\"M40 30 L60 60 L40 90 L60 120 L40 150 L60 180\" fill=\"none\" stroke=\"#3a86ff\" stroke-width=\"6\"/>", "<path d=\"M280 30 L300 60 L280 90 L300 120 L280 150 L300 180\" fill=\"none\" stroke=\"#e63946\" stroke-width=\"6\"/>", "<path d=\"M110 40 l8 8 m0 -8 l-8 8\" stroke=\"#2b2d42\" stroke-width=\"1.5\"/><path d=\"M140 40 l8 8 m0 -8 l-8 8\" stroke=\"#2b2d42\" stroke-width=\"1.5\"/><path d=\"M170 40 l8 8 m0 -8 l-8 8\" stroke=\"#2b2d42\" stroke-width=\"1.5\"/><path d=\"M200 40 l8 8 m0 -8 l-8 8\" stroke=\"#2b2d42\" stroke-width=\"1.5\"/><path d=\"M230 40 l8 8 m0 -8 l-8 8\" stroke=\"#2b2d42\" stroke-width=\"1.5\"/>"], "label": "Trenches facing each other across no man's land"}); }},
+   {text:"Tanks were first used in battle in 1916, at the Somme, built to cross trenches and barbed wire.", visual:function(){ return crRow([{"e": "🛡️", "name": "First tanks", "jp": "戦車", "ro": "sensha", "facts": ["1916, the Somme", "cross trenches"], "c": "#a8e06c"}]); }},
+   {text:"In the Second World War, from 1939 to 1945, armies combined tanks, aircraft, artillery and infantry, coordinated by radio, to move much faster.", visual:function(){ return flowSvg(["Radio", "Tanks", "Aircraft", "Infantry", "Fast moves"], ZELDA); }},
+   {text:"At sea, aircraft carriers became the key ships. At Midway in 1942, US carrier planes sank four Japanese carriers, a turning point in the Pacific.", visual:function(){ return crRow([{"e": "🛳️", "name": "Aircraft carriers", "jp": "航空母艦", "ro": "kōkū bokan", "facts": ["planes at sea"], "c": "#8fd6ff"}, {"e": "🌊", "name": "Midway", "jp": "ミッドウェー海戦", "ro": "middowē kaisen", "facts": ["1942", "four carriers sunk"], "c": "#ffd166"}]); }},
+   {text:"On D-Day, 6 June 1944, the Allies landed in Normandy in the largest seaborne invasion in history.", visual:function(){ return crRow([{"e": "⚓", "name": "D-Day", "jp": "ノルマンディー上陸作戦", "ro": "norumandī jōriku sakusen", "facts": ["6 June 1944"], "c": "#a8e06c"}]); }},
+   {text:"Tens of millions of people died in these wars, most of them civilians in the Second. Studying them is also learning why peace and diplomacy matter.", visual:function(){ return crRow([{"e": "🕊️", "name": "Peace", "jp": "平和", "ro": "heiwa", "facts": ["never again"], "c": "#cfe8ff"}, {"e": "🤝", "name": "Diplomacy", "jp": "外交", "ro": "gaikō", "facts": ["talk first"], "c": "#a8e06c"}]); }}],
+  quiz:[["The First World War lasted from…", ["1914 to 1918", "1939 to 1945", "1868 to 1912", "1600 to 1603"], 0, "Trenches on the Western Front."],
+        ["Tanks were first used in battle in…", ["1916, at the Somme", "1066", "1805", "1942"], 0, "To cross trenches."],
+        ["At Midway in 1942, Japan lost…", ["four aircraft carriers", "one rowing boat", "the war that day", "nothing"], 0, "A turning point in the Pacific."],
+        ["D-Day was the landing in…", ["Normandy, 6 June 1944", "Okinawa", "Midway", "Tsushima"], 0, "The largest seaborne invasion."]]}
+];
+infoSubject("war", "War & Strategy", WARFARE);
+
 var TEACHER_SECTIONS = [
   {id:"japan", title:"Japan Travel", icon:"torii", blurb:"Phrases for your trip, polite or casual, in standard Japanese, Osaka-ben or Kyoto-ben. Aoi says every one.",
    modules:function(){ var d = JP_LEARN.dialect;
@@ -6820,6 +7225,14 @@ var TEACHER_SECTIONS = [
    modules:function(){ return infoModules(TECH, "tech", "Tech"); }},
   {id:"life", title:"Life & Skills", icon:"heart", blurb:"Dance a waltz, write a cheque, get moving with an exercise timer, and herbs and teas, safely.",
    modules:function(){ return infoModules(LIFE, "life", "Life"); }},
+  {id:"history", title:"History", icon:"book", blurb:"Japan's eras, the Sengoku period, the Three Kingdoms and Kongming, and world history in big steps.",
+   modules:function(){ return infoModules(HISTORY, "his", "History"); }},
+  {id:"war", title:"War & Strategy", icon:"layers", blurb:"Formations, commanding armies, a knight's training, Sun Tzu, classic tactics, great victories and inspiring stories, on moving battle maps.",
+   modules:function(){ return infoModules(WARFARE, "war", "Strategy"); }},
+  {id:"geography", title:"Geography", icon:"globe", blurb:"Continents and oceans, Japan's islands and mountains, plates and earthquakes, climate and maps.",
+   modules:function(){ return infoModules(GEOGRAPHY, "geo", "Geography"); }},
+  {id:"economics", title:"Economics", icon:"gauge", blurb:"Supply and demand, money and inflation, GDP and taxes, trade, the yen and the stock market.",
+   modules:function(){ return infoModules(ECONOMICS, "eco", "Economics"); }},
   {id:"claude", title:"Claude Code", icon:"code", blurb:"Using Claude Code from your phone, narrated in Aoi's own voice.",
    modules:function(){ return [{title:"Claude Code on Your Phone", icon:"phone", meta:CLAUDE_CODE_BEATS.length + " scenes \u00b7 voiced", start:startTeacherLesson}]; }},
   {id:"ppl", title:"PPL Checkride", icon:"plane", blurb:"All 12 FAA knowledge areas. Each lesson teaches five key points, narrated by Aoi. The questions are in the Quiz section.",
@@ -6836,6 +7249,7 @@ var SECTION_GROUPS = [
   ["Japanese", ["japan", "jpgrammar", "jpwords", "jpread", "jpsongs"], "jp", "torii"],
   ["Music", ["music", "piano", "guitar", "jpop", "drums", "bass", "production"], "mus", "note"],
   ["Science, Nature & Tech", ["science", "animals", "tech"], "sci", "globe"],
+  ["History, Strategy & World", ["history", "war", "geography", "economics"], "his", "layers"],
   ["Fantasy & Anime", ["fantasy"], "fan", "star"],
   ["Life, Home & Work", ["life", "kitchen", "sales", "claude"], "life", "heart"],
   ["Flying & Study", ["ppl", "gk"], "fly", "plane"]

@@ -858,6 +858,10 @@ h2,h3{ font-family:var(--font-mono); letter-spacing:.02em; }
 .tflat .trow{border-left:6px solid var(--gc);} .tflat .trow:first-child{border-top:none;}
 .libhead.seched{border-left:8px solid var(--gc); background:color-mix(in srgb, var(--gc) 9%, var(--surface)); padding:10px 12px; border-radius:12px!important;}
 .seched small{display:block; font-size:12px; font-weight:800; color:var(--gc); letter-spacing:.04em;} .seched p{margin:4px 0 0;}
+.contcard{display:flex; align-items:center; gap:10px; padding:10px 12px; border:2px solid var(--gc); border-left-width:8px; background:var(--surface); background:color-mix(in srgb, var(--gc) 10%, var(--surface)); border-radius:14px!important;}
+.contcard .ttxt{flex:1;} .contcard .ttxt small{font-weight:800; color:var(--gc); text-transform:uppercase; letter-spacing:.06em;} .contcard .ttxt b{font-size:15px;}
+.contcard .tgo{flex:0 0 auto; padding:8px 14px; width:auto;}
+.speedbtn{font-size:12px; font-weight:800; min-width:40px;}
 /* Home: grouped, colour-coded cards */
 .hubsec{margin:14px 2px 6px; font-size:13px; letter-spacing:.1em; text-transform:uppercase; font-weight:800; color:var(--gc);}
 .hubsec:first-child{margin-top:2px;}
@@ -865,6 +869,7 @@ h2,h3{ font-family:var(--font-mono); letter-spacing:.02em; }
 .hubcard.g-card .hic svg{width:28px; height:28px; color:var(--gc);}
 .hubcard.g-card .hbody{display:flex; flex-direction:column; gap:3px; min-width:0;}
 .hubcard.g-card .hbody small{font-size:11.5px; font-weight:800; letter-spacing:.06em; text-transform:uppercase; color:var(--gc);}
+.qbar{display:block; height:6px; margin-top:4px; background:var(--line); border-radius:3px!important; overflow:hidden;} .qbar i{display:block; height:100%; background:var(--gc);}
 .hubsync{margin:0 2px 4px; font-size:12px; font-weight:700; color:var(--good);}
 .hubsearch{display:flex; gap:8px; margin-bottom:4px;} .hubsearch .tsearch{flex:1;}
 .hubsearch button{font:inherit; font-weight:800; padding:0 14px; border:2px solid var(--fg); background:var(--fg); color:var(--bg); border-radius:14px!important; cursor:pointer;}
@@ -996,6 +1001,7 @@ svg .afade{animation:afade .5s ease-out both;}
       <button class="navbtn" id="lessonReportBtn" hidden type="button" aria-label="Report a problem with this line">&#9873;</button>
       <button class="navbtn" id="quizTranscriptBtn" hidden type="button" aria-label="Transcript">&#128220;</button>
       <button class="navbtn" id="lessonPlayBtn" hidden type="button" aria-label="Pause">&#10074;&#10074;</button>
+      <button class="navbtn speedbtn" id="lessonSpeedBtn" hidden type="button" aria-label="Aoi's speaking speed">1&times;</button>
       <button class="themebtn" id="themeToggle" type="button" aria-label="Toggle theme">&#9728;</button>
       <button class="themebtn" id="settingsBtn" type="button" aria-label="Chat settings">&#9881;</button>
     </div>
@@ -1200,12 +1206,12 @@ svg .afade{animation:afade .5s ease-out both;}
   <div id="view-quiz-select" hidden>
     <div class="hubgrid" id="quizMore"></div>
     <div class="hubgrid">
-      <button class="hubcard" id="hubCardPPL" type="button">
+      <button class="hubcard g-card g-fly" id="hubCardPPL" type="button">
         <span class="badge" style="align-self:flex-start;">PPL Checkride</span>
         <h3>Checkride Prep</h3>
         <p id="hubPPLSub">247 questions across all 12 FAA knowledge areas, plus a 60-question exam simulation.</p>
       </button>
-      <button class="hubcard" id="hubCardGK" type="button">
+      <button class="hubcard g-card g-fly" id="hubCardGK" type="button">
         <span class="badge" style="align-self:flex-start;">General Knowledge</span>
         <h3>105-Topic Study List</h3>
         <p id="hubGKSub">Working through your full topic list, one subject at a time, in your chosen order.</p>
@@ -2486,6 +2492,7 @@ function showView(name, opts){
   if (name !== "quiz" && name !== "teacherLesson"){ dots.hidden = true; dots.innerHTML = ""; }
   var playBtn = document.getElementById("lessonPlayBtn");
   playBtn.hidden = (name !== "teacherLesson");
+  document.getElementById("lessonSpeedBtn").hidden = (name !== "teacherLesson" && name !== "quiz");
   document.getElementById("teacherReplayBtn").hidden = (name !== "teacherLesson");
   document.getElementById("teacherTranscriptBtn").hidden = (name !== "teacherLesson");
   document.getElementById("lessonReportBtn").hidden = (name !== "teacherLesson");
@@ -2498,6 +2505,7 @@ function showView(name, opts){
      keeps that assignment from being immediately wiped out. */
   if (!TEACH_VIEWS[name]){ window.activeLessonAdvance = null; if (window.AoiHost) window.AoiHost.clearSubReserve(); }
   if (name !== "teacherLesson"){ clearLessonTimer(); $tutorAudio.pause(); }
+  if (name !== "quiz" && typeof quizHush === "function") quizHush();
   if (name !== "japanese"){ $jpAudio.pause(); }
   wrapEl.classList.toggle("teachMode", !!TEACH_VIEWS[name]);
   /* The Teacher Claude Code lesson gets its own, more robust fixed-viewport positioning for
@@ -2556,8 +2564,12 @@ function renderQuizSelect(){
   [["jp", "Japanese"], ["his", "History"], ["war", "War & Strategy"], ["geo", "Geography"], ["eco", "Economics"], ["fan", "Fantasy & Anime"], ["music", "Music"], ["prod", "Music Production"], ["sci", "Science & World"], ["ani", "Animals"], ["tech", "Chips & Code"], ["life", "Life & Skills"]].forEach(function(x){
     var sub = SUBJECTS[x[0]]; if (!sub) return;
     var ans = loadAnswers(sub), done = sub.questions.filter(function(q){ return Object.prototype.hasOwnProperty.call(ans, q.id); }).length;
-    var b = document.createElement("button"); b.type = "button"; b.className = "hubcard";
-    b.innerHTML = '<span class="badge" style="align-self:flex-start;">' + esc_(x[1]) + '</span><h3>' + esc_(sub.name) + ' quizzes</h3><p>' + sub.questions.length + ' questions in ' + sub.cats.length + ' topics \u2014 ' + done + ' answered.</p>';
+    /* coloured like its folder in Teacher, with how much is answered */
+    var QG = {jp:["jp","torii"], his:["his","book"], war:["his","layers"], geo:["his","globe"], eco:["his","gauge"], fan:["fan","star"], music:["mus","note"], prod:["mus","headset"], sci:["sci","globe"], ani:["sci","globe"], tech:["sci","code"], life:["life","heart"]}[x[0]] || ["all","book"];
+    var b = document.createElement("button"); b.type = "button"; b.className = "hubcard g-card g-" + QG[0];
+    var pc = sub.questions.length ? Math.round(done / sub.questions.length * 100) : 0;
+    b.innerHTML = '<span class="hic">' + ico(QG[1]) + '</span><span class="hbody"><small>' + esc_(x[1]) + '</small><h3>' + esc_(sub.name) + '</h3><p>' + sub.questions.length + ' questions in ' + sub.cats.length + ' topics \u00b7 ' + done + ' answered</p>' +
+      '<span class="qbar" aria-hidden="true"><i style="width:' + pc + '%"></i></span></span>';
     b.addEventListener("click", function(){ openSubject(x[0]); });
     more.appendChild(b);
   });
@@ -2870,8 +2882,28 @@ function renderQuestion(){
   document.getElementById("btnNext").textContent = (session.index + 1 < total) ? "Next" : "See Results";
   updateHintButton();
   if (window.AoiHost && window.AoiHost.relayout) window.AoiHost.relayout();
+  quizSay(q.q);
 }
 
+/* The quiz in Aoi's voice: she reads each question, and after you answer she gives her reaction
+   and then the explanation. Each waits for whatever she is saying to finish first. */
+var quizVoice = new Audio(), quizVoiceRun = 0;
+function quizSay(text){
+  var run = ++quizVoiceRun;
+  try{ quizVoice.pause(); }catch(e){}
+  if (!aoiVoiceOn() || !window.aoiNarrClip) return;
+  var clip = window.aoiNarrClip(text); if (!clip) return;
+  var waited = 0;
+  (function wait(){
+    if (run !== quizVoiceRun || views.quiz.hidden) return;
+    var sp = window.aoiSpeaking && window.aoiSpeaking();
+    if (sp && sp.el !== quizVoice && waited < 8000){ waited += 150; setTimeout(wait, 150); return; }
+    quizVoice.src = "audio/narr/" + clip;
+    quizVoice.onerror = function(){ if (window.aoiClipFallback) window.aoiClipFallback(quizVoice, function(){ return run === quizVoiceRun && !views.quiz.hidden; }); };
+    quizVoice.play().catch(function(){});
+  })();
+}
+function quizHush(){ quizVoiceRun++; try{ quizVoice.pause(); }catch(e){} }
 function selectChoice(chosenIdx, btnEl){
   if (session.answeredThis) return;
   session.answeredThis = true;
@@ -2905,6 +2937,7 @@ function selectChoice(chosenIdx, btnEl){
     if (window.AoiHost) window.AoiHost.say(full, {pose: correct ? "point_r" : null, eyes: correct ? "eyes_happy" : "eyes_think", voice: window.AoiHost.reactId(correct, !correct && priorMisses >= 1, session.streak)});
     quizTranscript.push(full);
     quizRenderTranscript();
+    quizSay(q.explain);
   } else {
     if (window.AoiHost) window.AoiHost.react(correct, q.explain, !correct && priorMisses >= 1, session.streak);
     explain.className = "explain show";
@@ -3162,7 +3195,7 @@ function jpRenderBeat(){
 
   jpTranscript.push(beat.text);
   jpRenderTranscript();
-  if (window.AoiHost) window.AoiHost.say(beat.text, {pose: beat.pose || null, eyes: beat.eyes || null});
+  if (window.AoiHost) window.AoiHost.say(beat.text, {pose: beat.pose || null, eyes: beat.eyes || null, voice: null});
 
   $jpAudio.pause();
   if (beat.audio && aoiVoiceOn()){
@@ -3452,6 +3485,44 @@ function setLessonPlaying(p){
   }
 }
 
+/* Aoi's speaking speed for lessons and the quiz: 0.8x, 1x or 1.25x, remembered on this device. */
+var SPEED_KEY = "aoi_speed_v1", SPEEDS = [1, 1.25, 0.8];
+var aoiSpeed = (function(){ try{ var v = +localStorage.getItem(SPEED_KEY); return SPEEDS.indexOf(v) >= 0 ? v : 1; }catch(e){ return 1; } })();
+function speedLabel(){ return (aoiSpeed === 1 ? "1" : String(aoiSpeed)) + "\u00d7"; }
+function applySpeed(el){ try{ el.playbackRate = aoiSpeed; el.defaultPlaybackRate = aoiSpeed; if ("preservesPitch" in el) el.preservesPitch = true; }catch(e){} }
+(function(){
+  var b = document.getElementById("lessonSpeedBtn");
+  b.textContent = speedLabel();
+  b.addEventListener("click", function(e){
+    e.stopPropagation();
+    aoiSpeed = SPEEDS[(SPEEDS.indexOf(aoiSpeed) + 1) % SPEEDS.length];
+    try{ localStorage.setItem(SPEED_KEY, String(aoiSpeed)); }catch(err){}
+    b.textContent = speedLabel(); applySpeed($tutorAudio); if (typeof quizVoice !== "undefined") applySpeed(quizVoice);
+  });
+  /* every clip she starts in a lesson or quiz plays at the chosen speed */
+  ["play"].forEach(function(ev){ document.addEventListener(ev, function(e){ var t = e.target; if (t === $tutorAudio || (typeof quizVoice !== "undefined" && t === quizVoice)) applySpeed(t); }, true); });
+})();
+/* Swipe left or right on a lesson to move between steps; on a keyboard, arrows move and Space plays or pauses. */
+(function(){
+  var sx = null, sy = null, area = document.getElementById("view-teacherLesson") || document.getElementById("teacherVisual");
+  area.addEventListener("touchstart", function(e){ if (e.touches.length !== 1){ sx = null; return; } sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, {passive: true});
+  area.addEventListener("touchend", function(e){
+    if (sx == null) return;
+    var t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy; sx = null;
+    if (Math.abs(dx) < 70 || Math.abs(dy) > Math.abs(dx) * 0.6) return;
+    if (e.target.closest && e.target.closest("input, textarea, select, .pkeys, .mkeys, .strumpad, .pedals, .chordrow")) return;
+    if (dx < 0){ if (!teacherEnded) document.getElementById("lessonNext").click(); }
+    else document.getElementById("lessonPrev").click();
+  }, {passive: true});
+  document.addEventListener("keydown", function(e){
+    if (views.teacherLesson.hidden || e.altKey || e.ctrlKey || e.metaKey) return;
+    var tag = (e.target && e.target.tagName || "").toLowerCase();
+    if (tag === "input" || tag === "textarea" || tag === "select") return;
+    if (e.key === "ArrowRight"){ e.preventDefault(); if (!teacherEnded) document.getElementById("lessonNext").click(); }
+    else if (e.key === "ArrowLeft"){ e.preventDefault(); document.getElementById("lessonPrev").click(); }
+    else if (e.key === " " && tag !== "button"){ e.preventDefault(); document.getElementById("lessonPlayBtn").click(); }
+  });
+})();
 /* One voice at a time, for taps too: tapping anything that makes a sound (a chord, a pedal, a riff,
    a word, a piano key, a drum pad) stops her talking and pauses the lesson, so only that sound plays.
    Press play to carry on. */
@@ -3487,6 +3558,9 @@ function narrKey(t){
   return ("0000000" + h.toString(16)).slice(-8);
 }
 function narrFor(text){ var N = window.AOI_NARR; return N ? N[narrKey(text)] || null : null; }
+/* For the other parts of the app (Aoi's on-screen lines, the quiz): her recording of a line, if any. */
+window.aoiNarrClip = function(text){ var n = narrFor(text); return n ? n[0] : null; };
+window.aoiClipFallback = function(audio, shouldPlay){ return jpFallback(audio, shouldPlay); };
 /* One beat's sound, in order: her narration, then the beat's own sound (a strum, notes, a drum
    beat), then its own clip (a Japanese example). Each waits for the one before, so she never
    talks over herself or the music; when the last one ends the lesson moves on. */
@@ -7264,6 +7338,20 @@ function openTeacherLib(secId){
    Subject folders > section folders > lessons; a lesson opens straight from the tree. What is
    typed, picked and opened is remembered for this visit, and which folders are open on this device. */
 var TREE = {q: "", f: "all", sort: "tree"};
+/* The last lesson opened from Teacher, so the home can offer to continue (or go on to the next). */
+var LAST_KEY = "aoi_last_lesson_v1";
+function lastLesson(){ try{ return JSON.parse(localStorage.getItem(LAST_KEY) || "null"); }catch(e){ return null; } }
+function rememberLesson(secId, title){ try{ localStorage.setItem(LAST_KEY, JSON.stringify({sec: secId, title: title, at: Date.now()})); }catch(e){} }
+function continueCard(){
+  var L = lastLesson(); if (!L) return "";
+  var all = treeIndex(), i = -1;
+  all.forEach(function(x, k){ if (x.sec.id === L.sec && x.m.title === L.title) i = k; });
+  if (i < 0) return "";
+  var cur = all[i], nxt = all[i + 1] && all[i + 1].sec === cur.sec ? all[i + 1] : null, done = treeDone(cur.m);
+  var go = done && nxt ? nxt : cur;
+  return '<div class="contcard g-' + go.g[2] + '"><span class="tico">' + ico(go.m.icon || go.sec.icon) + '</span><span class="ttxt"><small>' + (go === cur ? "Continue" : "Next up") + ' \u00b7 ' + esc_(go.sec.title) + '</small><b>' + esc_(go.m.title) + '</b></span>' +
+    '<button type="button" class="btn primary tgo" data-tsec="' + esc_(go.sec.id) + '" data-ti="' + go.i + '">' + (go === cur && !done ? "Continue" : "Start") + ' \u25B8</button></div>';
+}
 var TREE_OPEN_KEY = "aoi_tree_open_v1";
 function treeOpen(){ try{ return JSON.parse(localStorage.getItem(TREE_OPEN_KEY) || "{}") || {}; }catch(e){ return {}; } }
 function treeOpenSet(id, on){ var o = treeOpen(); if (on) o[id] = 1; else delete o[id]; try{ localStorage.setItem(TREE_OPEN_KEY, JSON.stringify(o)); }catch(e){} }
@@ -7303,11 +7391,13 @@ function renderTreeBody(){
       if (TREE.f !== "all" && TREE.f !== g[2]) return;
       var items = shown.filter(function(x){ return x.g === g; }); if (!items.length) return;
       var gOpen = TREE.f !== "all" || open["g:" + g[2]];
-      html += '<details class="tgroup g-' + g[2] + '" data-tid="g:' + g[2] + '"' + (gOpen ? ' open' : '') + '><summary><span class="tgico">' + ico(g[3]) + '</span><span class="tgname">' + esc_(g[0]) + '</span><span class="tgn">' + items.length + '</span></summary><div class="tgbody">';
+      var gDone = items.filter(function(x){ return treeDone(x.m); }).length;
+      html += '<details class="tgroup g-' + g[2] + '" data-tid="g:' + g[2] + '"' + (gOpen ? ' open' : '') + '><summary><span class="tgico">' + ico(g[3]) + '</span><span class="tgname">' + esc_(g[0]) + '</span><span class="tgn">' + (gDone ? gDone + '/' + items.length + ' \u2713' : items.length) + '</span></summary><div class="tgbody">';
       g[1].forEach(function(id){
         var rows = items.filter(function(x){ return x.sec.id === id; }); if (!rows.length) return;
         var sec = rows[0].sec, sid = "s:" + id;
-        html += '<details class="tsec" data-tid="' + sid + '"' + (open[sid] || g[1].length === 1 ? ' open' : '') + '><summary><span class="tsname">' + esc_(sec.title) + '</span><span class="tgn">' + rows.length + '</span></summary>' +
+        var sDone = rows.filter(function(x){ return treeDone(x.m); }).length;
+        html += '<details class="tsec" data-tid="' + sid + '"' + (open[sid] || g[1].length === 1 ? ' open' : '') + '><summary><span class="tsname">' + esc_(sec.title) + '</span><span class="tgn">' + (sDone ? sDone + '/' + rows.length + ' \u2713' : rows.length) + '</span></summary>' +
           '<p class="tsblurb">' + esc_(sec.blurb) + ' <button type="button" class="tsopen" data-topen="' + esc_(id) + '">Open as cards ›</button></p>' +
           rows.map(function(x){ return treeRow(x, false); }).join("") + '</details>';
       });
@@ -7333,7 +7423,7 @@ function renderTeacherLib(){
       '<div class="tbar"><label class="tsort">Sort <select id="tSort" aria-label="Sort lessons">' +
         [["tree", "By subject (folders)"], ["az", "A to Z"], ["loved", "Most loved"], ["todo", "Not done yet"]].map(function(o){ return '<option value="' + o[0] + '"' + (TREE.sort === o[0] ? ' selected' : '') + '>' + o[1] + '</option>'; }).join("") + '</select></label>' +
         '<button type="button" class="tvotes" id="tVotes">' + ico("heart") + ' Loves &amp; requests</button></div>' +
-      '<div id="tTree"></div></div>';
+      continueCard() + '<div id="tTree"></div></div>';
     renderTreeBody();
     var inp = document.getElementById("tSearch");
     inp.addEventListener("input", function(){ TREE.q = inp.value; renderTreeBody(); });
@@ -7352,7 +7442,7 @@ function renderTeacherLib(){
     b.innerHTML = '<div class="mtop">' + ico(m.icon) + '<h3>' + esc_(m.title) + '</h3></div>' +
       '<div class="meta"><span' + (pr && pr.done ? ' class="done"' : '') + '>' + esc_(pr ? pr.label : (m.meta || "")) + '</span></div>' +
       (pr ? '<div class="bar"><i style="width:' + pct(pr.pct) + '%"></i></div>' : '');
-    b.addEventListener("click", m.start);
+    b.addEventListener("click", function(){ rememberLesson(sec.id, m.title); m.start(); });
     wrap.appendChild(b);
     wrap.insertAdjacentHTML("beforeend", fbRow(fbKey(sec.id, m.title)));
     grid.appendChild(wrap);
@@ -7598,7 +7688,7 @@ document.getElementById("teacherLib").addEventListener("click", function(e){
   var t = e.target; if (!t.closest) return;
   var g = t.closest(".tgo");
   if (g){ var sec = TEACHER_SECTIONS.filter(function(x){ return x.id === g.getAttribute("data-tsec"); })[0];
-    var m = sec && sec.modules()[+g.getAttribute("data-ti")]; if (m) m.start(); return; }
+    var m = sec && sec.modules()[+g.getAttribute("data-ti")]; if (m){ rememberLesson(sec.id, m.title); m.start(); } return; }
   var o = t.closest("[data-topen]"); if (o){ openTeacherLib(o.getAttribute("data-topen")); return; }
   var f = t.closest("[data-tf]");
   if (f){ TREE.f = f.getAttribute("data-tf");
@@ -8350,7 +8440,16 @@ function playLineAudio(id){
 }
 function say(text, opts){
   opts = opts || {};
-  playLineAudio(opts.voice);
+  /* A line with no clip of its own plays her recording of it, if there is one. Callers that
+     handle the sound themselves (lessons, the quiz) pass voice explicitly. */
+  if (!("voice" in opts) && window.aoiNarrClip && aoiVoiceOn()){
+    var nc = window.aoiNarrClip(text);
+    if (nc){
+      try{ $lineAudio.pause(); $lineAudio.src = "audio/narr/" + nc;
+        $lineAudio.onerror = function(){ if (window.aoiClipFallback) window.aoiClipFallback($lineAudio, function(){ return true; }); };
+        $lineAudio.play().catch(function(){}); }catch(e){}
+    } else playLineAudio(null);
+  } else playLineAudio(opts.voice);
   curText = text; shownChars = 0; typing = true;
   if ('pose' in opts) curPose = opts.pose;
   if ('eyes' in opts) curEyes = opts.eyes;

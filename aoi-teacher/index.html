@@ -867,6 +867,12 @@ h2,h3{ font-family:var(--font-mono); letter-spacing:.02em; }
 .rhead{padding:8px 12px; font-size:12px; font-weight:800; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); background:var(--surface-2);}
 .rrow{display:flex; align-items:center; gap:10px; padding:8px 10px 8px 12px; border-top:1px solid var(--line); border-left:6px solid var(--gc);}
 .rrow .ttxt{flex:1; min-width:0;} .rrow .btn{flex:0 0 auto; width:auto; padding:7px 12px; font-size:13px;}
+.qtabs{display:flex; gap:6px; margin:0 0 12px; padding:4px; border-radius:14px!important; background:var(--surface-2); border:1px solid var(--line);}
+.qtab{flex:1; padding:10px 8px; font:inherit; font-weight:800; font-size:13.5px; color:var(--muted); background:transparent; border:0; border-radius:10px!important; cursor:pointer;}
+.qtab.on{background:var(--accent); color:var(--accent-fg);}
+.qempty{padding:12px 14px; color:var(--muted); margin:0;}
+.recs.review{border-color:#f6c453; display:block;} .recs.review .rhead{color:#f6c453; cursor:pointer; list-style:none;} .recs.review .rhead::-webkit-details-marker{display:none;} .recs.review .rhead::after{content:" \25BE";} .recs.review:not([open]) .rhead::after{content:" \25B8";}
+.rrow .btn.ghost{margin-right:6px;}
 .rrow .btn.tgo{flex:0 0 auto; justify-content:center; background:var(--accent); color:var(--accent-fg); font-weight:800; border-radius:10px!important;}
 /* Home: grouped, colour-coded cards */
 .hubsec{margin:14px 2px 6px; font-size:13px; letter-spacing:.1em; text-transform:uppercase; font-weight:800; color:var(--gc);}
@@ -945,6 +951,52 @@ svg .barrow{stroke-dasharray:1 1; animation:bdraw 6s ease-in-out 1.4s infinite;}
 .vstack > * + *{margin-top:10px;} .vstack > .mlegend{color:var(--fg); padding-left:2px;}
 @media (prefers-reduced-motion: reduce){ .pimg img, .fanspin, .gcell, .vram, .mrow, .mcol, .mout{animation:none!important;} .ptag, .il, .tl, .months span, .pstat{opacity:1!important; animation:none!important;} }
 .gpanel{background:#0b1220; color:#e5e7eb; padding:12px 10px;}
+/* ---- Round 8: tutorial boards ---- */
+.lcard.board{padding-bottom:12px;}
+.btitle{margin:4px 0 10px; font-size:19px; line-height:1.25; font-weight:800; color:var(--fg);}
+.bscene{border-radius:16px!important; overflow:hidden; background:#0b1220; box-shadow:0 8px 24px rgba(2,6,23,.28);}
+.bscene > .pcard{box-shadow:none; border-radius:0!important;}
+.r8svg{display:block; width:100%; height:auto;}
+.bkey{margin-top:12px; display:flex; flex-direction:column; gap:2px; padding:10px 14px; border-radius:14px!important; background:#fde68a; color:#3b2a00; opacity:0; animation:bkey .5s ease-out 1.9s forwards;}
+.bkey small{font-size:10.5px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; color:#7c5a00;}
+.bkey b{font-size:16.5px; line-height:1.3;}
+@keyframes bkey{from{opacity:0; transform:translateY(8px) scale(.97);} to{opacity:1; transform:none;}}
+.r8svg .late{opacity:0; animation:afade .6s ease-out 1.7s forwards;}
+.r8svg .pulse{animation:r8pulse 1.6s ease-in-out infinite; transform-box:fill-box; transform-origin:center;}
+@keyframes r8pulse{0%,100%{opacity:1;} 50%{opacity:.35;}}
+.r8svg .blink{animation:r8blink 1s steps(2) infinite;} @keyframes r8blink{50%{opacity:.15;}}
+.tafbar{transform-box:fill-box; transform-origin:left; animation:tafgrow 1.8s ease-out .8s both;} @keyframes tafgrow{from{transform:scaleX(0);} to{transform:scaleX(1);}}
+.metar{display:flex; flex-wrap:wrap; gap:5px; padding:12px 12px 6px; font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace; font-size:13px;}
+.metar span{padding:4px 7px; border-radius:6px!important; background:#1e293b; color:#cbd5e1; opacity:0; animation:ainUp .35s ease-out forwards;}
+.metar span.on{background:#fbbf24; color:#2b1d00; font-weight:800; box-shadow:0 0 0 2px rgba(251,191,36,.35);}
+.mdecode{display:flex; flex-direction:column; gap:4px; padding:4px 12px 10px;}
+.mdecode div{display:flex; gap:8px; align-items:baseline; font-size:12.5px; color:#e2e8f0; opacity:0; animation:ainUp .4s ease-out forwards;}
+.mdecode b{min-width:34px; font-family:ui-monospace,monospace; color:#fbbf24;}
+.wtable{padding:12px 10px 4px; font-family:ui-monospace,monospace; font-size:12px;}
+.wrow{display:grid; grid-template-columns:42px repeat(4,1fr); gap:4px; margin-bottom:4px;}
+.wrow span{padding:6px 4px; text-align:center; border-radius:6px!important; background:#1e293b; color:#cbd5e1; opacity:0; animation:ainUp .35s ease-out forwards;}
+.wrow.wh span{background:transparent; color:#7dd3fc; font-weight:800;}
+.wrow span.on{background:#7f1d1d; color:#fecaca; font-weight:800;} .wrow span.on.cold{background:#1e3a8a; color:#bfdbfe;}
+.wrow span:nth-child(2){animation-delay:.1s} .wrow span:nth-child(3){animation-delay:.2s} .wrow span:nth-child(4){animation-delay:.3s} .wrow span:nth-child(5){animation-delay:.4s}
+.advs{display:flex; flex-direction:column; gap:6px; padding:12px;}
+.adv{padding:8px 11px; border-radius:10px!important; border-left:4px solid var(--ac); background:#111c2e; color:#cbd5e1; opacity:0; animation:ainUp .4s ease-out forwards;}
+.adv b{display:block; font-size:13px; color:#fff;} .adv span{font-size:11.5px; color:#94a3b8;}
+.adv.on{background:color-mix(in srgb, var(--ac) 22%, #0b1220); box-shadow:0 0 0 2px var(--ac); transform:scale(1.02);} .adv.on span{color:#e2e8f0;}
+.brief{padding:12px 14px; color:#e2e8f0;} .bhead{display:flex; align-items:center; gap:8px; font-weight:800; margin-bottom:6px; color:#7dd3fc;} .bhead svg{width:18px; height:18px;}
+.brief > div:not(.bhead){display:flex; gap:8px; align-items:center; padding:6px 0; border-bottom:1px solid #1e293b; font-size:13px; opacity:0; animation:ainUp .35s ease-out forwards;}
+.brief i{font-style:normal; color:#4ade80; font-weight:800;}
+.dash{display:grid; grid-template-columns:1fr 1fr; gap:8px; padding:12px; background:#05070c;}
+.dl{display:flex; flex-direction:column; align-items:center; gap:3px; padding:10px 6px; border-radius:12px!important; background:#0e1320; text-align:center; opacity:0; animation:ainUp .4s ease-out forwards;}
+.dl svg{width:40px; height:40px; color:var(--lc); filter:drop-shadow(0 0 6px var(--lc)); animation:r8pulse 1.8s ease-in-out infinite;}
+.dl b{font-size:12.5px; color:#f1f5f9;} .dl small{font-size:11px; color:#94a3b8;}
+.calls{display:flex; flex-direction:column; gap:8px; padding:12px;}
+.calls > div{display:flex; flex-direction:column; gap:3px; padding:10px 12px; border-radius:12px!important; background:#111c2e; color:#cbd5e1; font-size:12.5px; opacity:0; animation:ainUp .4s ease-out forwards;}
+.calls > div + div{animation-delay:.35s;}
+.calls b{color:#fff; font-size:13.5px;} .calls i{font-style:normal; font-weight:800; color:#fde047; font-family:ui-monospace,monospace;}
+.bscene .vstack, .vstack .lcard.board{margin:0;}
+.vstack > .lcard.board{padding:0; background:none; border:0; box-shadow:none;}
+@media (prefers-reduced-motion: reduce){ .bkey, .metar span, .mdecode div, .wrow span, .adv, .brief > div, .dl, .calls > div, .r8svg .late{opacity:1!important; animation:none!important;} .r8svg .pulse, .r8svg .blink, .dl svg, .tafbar{animation:none!important;} }
+
 /* Lesson pictures build themselves in (animateVisual). */
 @keyframes ainUp{from{opacity:0; transform:translateY(12px) scale(.97);} to{opacity:1; transform:none;}}
 @keyframes apop{0%{opacity:0; transform:scale(.3);} 70%{opacity:1; transform:scale(1.08);} 100%{opacity:1; transform:scale(1);}}
@@ -1270,6 +1322,12 @@ svg .afade{animation:afade .5s ease-out both;}
 
   <!-- QUIZ SELECT -->
   <div id="view-quiz-select" hidden>
+    <div class="qtabs" role="tablist" aria-label="Quiz lists">
+      <button type="button" role="tab" class="qtab on" id="qtabAll" aria-selected="true">All subjects</button>
+      <button type="button" role="tab" class="qtab" id="qtabMine" aria-selected="false">From your lessons <span id="qtabMineN"></span></button>
+    </div>
+    <div id="quizMine" hidden></div>
+    <div id="quizAllWrap">
     <div class="hubgrid" id="quizMore"></div>
     <div class="hubgrid">
       <button class="hubcard g-card g-fly" id="hubCardPPL" type="button">
@@ -1282,6 +1340,7 @@ svg .afade{animation:afade .5s ease-out both;}
         <h3>105-Topic Study List</h3>
         <p id="hubGKSub">Working through your full topic list, one subject at a time, in your chosen order.</p>
       </button>
+    </div>
     </div>
   </div>
 
@@ -1358,6 +1417,7 @@ svg .afade{animation:afade .5s ease-out both;}
       <div class="breakdown" id="resultsBreakdown"></div>
       <div class="quizfoot">
         <button class="btn ghost" id="btnHome" type="button">Back to Home</button>
+        <button class="btn" id="btnBackLesson" type="button" hidden>Back to the lesson</button>
         <button class="btn primary" id="btnRetake" type="button">Retake</button>
       </div>
     </div>
@@ -2628,11 +2688,11 @@ function renderQuizSelect(){
   SUBJECTS.gk.questions.forEach(function(q){ if (Object.prototype.hasOwnProperty.call(gkAns, q.id)) gkAnswered++; });
   var more = document.getElementById("quizMore");
   more.innerHTML = "";
-  [["jp", "Japanese"], ["his", "History"], ["war", "War & Strategy"], ["geo", "Geography"], ["eco", "Economics"], ["fan", "Fantasy & Anime"], ["music", "Music"], ["prod", "Music Production"], ["sci", "Science & World"], ["ani", "Animals"], ["tech", "Chips & Code"], ["life", "Life & Skills"]].forEach(function(x){
+  [["jp", "Japanese"], ["his", "History"], ["war", "War & Strategy"], ["geo", "Geography"], ["eco", "Economics"], ["fan", "Fantasy & Anime"], ["music", "Music"], ["prod", "Music Production"], ["sci", "Science & World"], ["ani", "Animals"], ["tech", "Chips & Code"], ["life", "Life & Skills"], ["car", "Car care"]].forEach(function(x){
     var sub = SUBJECTS[x[0]]; if (!sub) return;
     var ans = loadAnswers(sub), done = sub.questions.filter(function(q){ return Object.prototype.hasOwnProperty.call(ans, q.id); }).length;
     /* coloured like its folder in Teacher, with how much is answered */
-    var QG = {jp:["jp","torii"], his:["his","book"], war:["his","layers"], geo:["his","globe"], eco:["his","gauge"], fan:["fan","star"], music:["mus","note"], prod:["mus","headset"], sci:["sci","globe"], ani:["sci","globe"], tech:["sci","code"], life:["life","heart"]}[x[0]] || ["all","book"];
+    var QG = {jp:["jp","torii"], his:["his","book"], war:["his","layers"], geo:["his","globe"], eco:["his","gauge"], fan:["fan","star"], music:["mus","note"], prod:["mus","headset"], sci:["sci","globe"], ani:["sci","globe"], tech:["sci","code"], life:["life","heart"], car:["life","car"]}[x[0]] || ["all","book"];
     var b = document.createElement("button"); b.type = "button"; b.className = "hubcard g-card g-" + QG[0];
     var pc = sub.questions.length ? Math.round(done / sub.questions.length * 100) : 0;
     b.innerHTML = '<span class="hic">' + ico(QG[1]) + '</span><span class="hbody"><small>' + esc_(x[1]) + '</small><h3>' + esc_(sub.name) + '</h3><p>' + sub.questions.length + ' questions in ' + sub.cats.length + ' topics \u00b7 ' + done + ' answered</p>' +
@@ -2640,6 +2700,9 @@ function renderQuizSelect(){
     b.addEventListener("click", function(){ openSubject(x[0]); });
     more.appendChild(b);
   });
+  renderQuizMine();
+  var tabMine = false; try{ tabMine = localStorage.getItem("aoi_quiztab_v1") === "mine"; }catch(e){}
+  quizTab(tabMine);
   document.getElementById("hubGKSub").textContent = gkBuiltCount + " of " + MASTER_TOPICS.length + " topics built so far (" + SUBJECTS.gk.questions.length + " questions) \u2014 " + gkAnswered + " answered.";
 }
 
@@ -2653,6 +2716,8 @@ document.getElementById("hubCardJapan").addEventListener("click", function(){ op
 document.getElementById("hubCardSales").addEventListener("click", function(){ renderSalesSelect(); showView("sales", {backTo:"hub"}); });
 
 document.getElementById("hubCardPPL").addEventListener("click", function(){ openSubject("ppl"); });
+document.getElementById("qtabAll").addEventListener("click", function(){ quizTab(false); });
+document.getElementById("qtabMine").addEventListener("click", function(){ quizTab(true); });
 document.getElementById("hubCardGK").addEventListener("click", function(){ openSubject("gk"); });
 
 /* ---------- subject home ---------- */
@@ -2881,8 +2946,10 @@ function buildQueue(type, catId){
   return shuffle(list);
 }
 
+var quizReturn = null, quizReturnNext = null;
 function startSession(type, catId, customQueue){
   var queue = customQueue || buildQueue(type, catId);
+  quizReturn = quizReturnNext; quizReturnNext = null;
   if (!queue.length){ return; }
   session = {type:type, catId:catId, queue:queue, index:0, correct:0, choiceOrder:null, answeredThis:false, hintStep:0};
   if (type === "learn") session.learnPart = learn.part;
@@ -3074,7 +3141,8 @@ function showResults(){
     rows.appendChild(row);
   });
 
-  showView("results", {backTo: session.type === "learn" ? learnBack() : "subjectHome"});
+  var bl = document.getElementById("btnBackLesson"); bl.hidden = !quizReturn;
+  showView("results", {backTo: quizReturn ? "teacher" : session.type === "learn" ? learnBack() : "subjectHome"});
 }
 
 /* ---------- reset with inline confirm ---------- */
@@ -3498,7 +3566,8 @@ function lessonEnd(vis, o){
   if (o.done){ try{ o.done(); }catch(e){} }
   /* "Quiz yourself": this lesson's own questions, straight away */
   var qz = o.quiz || (lastDoneIn && hasQuiz(lastDoneIn.key, lastDoneIn.id) ? {key: lastDoneIn.key, cat: lastDoneIn.id} : null);
-  var extra = (qz ? [{label: "Quiz yourself \u25B8", primary: true, fn: qz.fn || function(){ startModuleQuiz(qz.key, qz.cat); }}] : []).concat(o.extra || []);
+  var L0 = LESSON, sec0 = teacherSec, back = {sec: sec0, fn: o.again || function(){ playLesson(L0); }};
+  var extra = (qz ? [{label: "Quiz yourself \u25B8", primary: true, fn: function(){ quizReturnNext = back; if (qz.fn) qz.fn(); else startModuleQuiz(qz.key, qz.cat); }}] : []).concat(o.extra || []);
   vis.innerHTML = '<div class="lcard">' + lessonHero("check", o.title || "Lesson complete",
       o.sub || "Nice work! When you want to test yourself, this lesson's questions are waiting in the Quiz section.", []) +
     '<div class="lbtns">' + extra.map(function(x, i){ return '<button class="btn' + (x.primary ? ' quizbtn' : '') + '" type="button" data-lend="' + i + '">' + esc_(x.label) + '</button>'; }).join("") +
@@ -3795,6 +3864,7 @@ var ICON_PATHS = {
   note:'<path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/>',
   torii:'<path d="M2.5 5.5c3 .8 16 .8 19 0"/><path d="M4.5 9h15"/><path d="M7 6v15M17 6v15"/><path d="M12 6v3"/>',
   star:'<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>',
+  car:'<path d="M3 16v-3l2.2-5.2A2 2 0 0 1 7 6.5h10a2 2 0 0 1 1.8 1.3L21 13v3"/><path d="M3 13h18"/><rect x="3" y="13" width="18" height="4" rx="1"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/>',
   cell:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M6.5 8.5h.01M17 15.5h.01M8 16.5h.01"/>'
 };
 function ico(name){
@@ -3817,6 +3887,7 @@ function lessonHero(icon, title, sub, chips){
 /* A study point as an animated fact card: the topic's icon pops in, the fact is written large and
    highlighted, then what it's about and why. Not a quiz: the questions live in the Quiz section. */
 function pointVisual(q, i, n, name){
+  var bd = typeof boardPoint === "function" ? boardPoint(q, i, n, name) : null; if (bd) return bd;
   var about = String(q.q).replace(/[\s:…?.]+$/, "");
   var dots = ""; for (var k = 0; k < n; k++) dots += '<i class="' + (k < i ? "done" : k === i ? "now" : "") + '"></i>';
   return '<div class="lcard fact"><div class="ctag">' + esc_(name) + ' · Key point ' + (i + 1) + ' of ' + n + '</div>' +
@@ -7033,7 +7104,7 @@ function photoCard(key, tags){
   var p = PHOTO[key]; if (!p) return "";
   return '<figure class="pcard"><div class="pimg"><img src="images/photos/' + p[0] + '" alt="' + esc_(p[1]) + '">' +
     (tags || []).map(function(t, i){ return '<span class="ptag" style="left:' + t[0] + '%;top:' + t[1] + '%;animation-delay:' + (0.8 + i * 0.35) + 's">' + esc_(t[2]) + '</span>'; }).join("") +
-    '</div><figcaption><span>' + esc_(p[1]) + '</span><small>Photo: ' + esc_(p[2]) + ' · public domain</small></figcaption></figure>';
+    '</div><figcaption><span>' + esc_(p[1]) + '</span><small>Photo: ' + esc_(p[2]) + ' · ' + esc_(p[3] || "public domain") + '</small></figcaption></figure>';
 }
 function photoPair(a, b){ return '<div class="ppair">' + photoCard(a) + photoCard(b) + '</div>'; }
 function statRow(items){ return '<div class="pstats">' + items.map(function(x, i){ return '<div class="pstat" style="animation-delay:' + (0.3 + i * 0.15) + 's"><b>' + esc_(x[0]) + '</b><small>' + esc_(x[1]) + '</small></div>'; }).join("") + '</div>'; }
@@ -7251,6 +7322,318 @@ function apiStackSvg(){
 }
 
 function gpanel(svg){ return '<div class="mapwrap gpanel">' + svg + '</div>'; }
+/* ---------- Round 8: tutorial boards (PPL Weather) and the car-care pictures ----------
+   Each study point is a picture that builds itself while Aoi explains: a real photo or a drawn
+   scene with labels, then the one thing to remember. Her full explanation is in her bubble. */
+PHOTO.wx_cb = ["wx_cb.jpg", "Towering cumulonimbus clouds at dawn over the Atlantic, Cape Canaveral, August 2014.", "NASA"];
+PHOTO.wx_ice = ["wx_ice.jpg", "NASA's Twin Otter icing research plane after flying through supercooled large droplets, 1999.", "NASA Glenn"];
+PHOTO.wx_valleyfog = ["wx_valleyfog.jpg", "Early-morning radiation fog filling the river valleys of Ohio and West Virginia, from the Space Station, 2013.", "NASA"];
+PHOTO.wx_fogbank = ["wx_fogbank.jpg", "A coastal fog bank over the cold Atlantic beside the Namib Desert, from the Space Shuttle, 1991.", "NASA"];
+PHOTO.wx_cbspace = ["wx_cbspace.jpg", "Towering cumulonimbus seen from the Space Station, July 2016.", "NASA"];
+PHOTO.car_jump = ["car_jump.jpg", "Bonnet up and jump leads out, ready to jump-start a flat battery.", "Doug Waldron, Flickr", "CC BY-SA 2.0"];
+PHOTO.car_redclamp = ["car_redclamp.jpg", "The red clamp on the battery's positive (+) terminal.", "Charles Williams, Flickr", "CC BY 2.0"];
+PHOTO.car_battlight = ["car_battlight.jpg", "The red battery warning light on a dashboard: the car isn't charging its battery.", "Charles Williams, Flickr", "CC BY 2.0"];
+
+var R8_ID = 0;
+function r8svg(body, h, defs){
+  var id = "r8g" + (++R8_ID);
+  return '<svg class="r8svg" viewBox="0 0 340 ' + (h || 210) + '" role="img"><defs>' +
+    '<linearGradient id="' + id + 's" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1b30"/><stop offset="1" stop-color="#1d3b5e"/></linearGradient>' +
+    '<marker id="' + id + 'a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker>' +
+    (defs || "") + '</defs>' + body.replace(/URLS/g, 'url(#' + id + 's)').replace(/MARK/g, 'url(#' + id + 'a)') + '</svg>';
+}
+function r8t(x, y, s, o){ o = o || {}; return '<text x="' + x + '" y="' + y + '" font-size="' + (o.s || 11) + '" fill="' + (o.c || "#e5e7eb") + '" text-anchor="' + (o.a || "middle") + '" font-weight="' + (o.w || 700) + '">' + esc_(s) + '</text>'; }
+function r8pill(x, y, s, col, tc){ var w = s.length * 6.4 + 14; return '<rect x="' + (x - w / 2) + '" y="' + (y - 11) + '" width="' + w + '" height="18" rx="9" fill="' + (col || "#fff") + '"/>' + r8t(x, y + 2, s, {c: tc || "#0b1220", s: 10.5}); }
+function r8arrow(x1, y1, x2, y2, col, w, dash){ return '<line x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '" stroke="' + (col || "#fff") + '" stroke-width="' + (w || 2.5) + '" marker-end="MARK"' + (dash ? ' stroke-dasharray="' + dash + '"' : '') + ' stroke-linecap="round"/>'; }
+function r8curve(d, col, w){ return '<path d="' + d + '" fill="none" stroke="' + (col || "#fff") + '" stroke-width="' + (w || 2.5) + '" marker-end="MARK" stroke-linecap="round"/>'; }
+function r8cloud(x, y, s, col){ s = s || 1; col = col || "#e8eef6";
+  return '<ellipse cx="' + x + '" cy="' + (y + 6 * s) + '" rx="' + 30 * s + '" ry="' + 9 * s + '" fill="' + col + '"/>' +
+    '<circle cx="' + (x - 14 * s) + '" cy="' + y + '" r="' + 11 * s + '" fill="' + col + '"/><circle cx="' + (x + 2 * s) + '" cy="' + (y - 6 * s) + '" r="' + 14 * s + '" fill="' + col + '"/><circle cx="' + (x + 17 * s) + '" cy="' + (y + 1 * s) + '" r="' + 10 * s + '" fill="' + col + '"/>'; }
+function r8cb(x, base, s, col){ s = s || 1; col = col || "#dfe7f1";
+  return '<path d="M' + (x - 34 * s) + ' ' + base + 'C' + (x - 40 * s) + ' ' + (base - 40 * s) + ' ' + (x - 22 * s) + ' ' + (base - 70 * s) + ' ' + (x - 14 * s) + ' ' + (base - 96 * s) +
+    'L' + (x - 62 * s) + ' ' + (base - 104 * s) + 'Q' + x + ' ' + (base - 122 * s) + ' ' + (x + 66 * s) + ' ' + (base - 104 * s) + 'L' + (x + 16 * s) + ' ' + (base - 96 * s) +
+    'C' + (x + 24 * s) + ' ' + (base - 70 * s) + ' ' + (x + 42 * s) + ' ' + (base - 40 * s) + ' ' + (x + 36 * s) + ' ' + base + 'Z" fill="' + col + '"/>'; }
+function r8plane(x, y, s, flip, col){ s = s || 1;
+  return '<g transform="translate(' + x + ' ' + y + ') scale(' + (flip ? -s : s) + ' ' + s + ')"><path d="M-14 0L10 -1.5Q15 0 10 1.5L-14 1.5Z M-2 -1L-7 -9L-4 -9L4 -1Z M-2 1L-7 9L-4 9L4 1Z M-14 -0.5L-16 -5L-13 -5L-10 -0.5Z" fill="' + (col || "#ffd166") + '"/></g>'; }
+function r8ground(y, col){ return '<rect x="0" y="' + y + '" width="340" height="' + (220 - y) + '" fill="' + (col || "#1f3d2b") + '"/>'; }
+function r8sky(h){ return '<rect x="0" y="0" width="340" height="' + (h || 210) + '" fill="URLS"/>'; }
+function r8thermo(x, y, val, lbl, col){
+  return '<rect x="' + (x - 5) + '" y="' + y + '" width="10" height="56" rx="5" fill="#0b1220" stroke="#94a3b8"/><circle cx="' + x + '" cy="' + (y + 62) + '" r="9" fill="' + (col || "#ef4444") + '"/>' +
+    '<rect x="' + (x - 2.5) + '" y="' + (y + 56 - val) + '" width="5" height="' + (val + 4) + '" fill="' + (col || "#ef4444") + '"/>' + r8t(x, y + 86, lbl, {s: 10.5}); }
+
+/* the board: title, picture, and the one thing to remember */
+function r8b(title, scene, key){
+  return '<h4 class="btitle">' + esc_(title) + '</h4><div class="bscene">' + scene + '</div>' +
+    (key ? '<div class="bkey"><small>Remember</small><b>' + esc_(key) + '</b></div>' : '');
+}
+function r8board(tag, title, scene, key, dots){ return '<div class="lcard board"><div class="ctag">' + esc_(tag) + '</div>' + (dots || "") + r8b(title, scene, key) + '</div>'; }
+
+/* ---- weather scenes ---- */
+function wxSpread(){ return r8svg(r8sky() + r8ground(168) +
+  '<rect x="0" y="138" width="340" height="34" fill="#cfd8e3" opacity=".55"/><rect x="0" y="150" width="340" height="22" fill="#e8eef6" opacity=".6"/>' +
+  '<path d="M40 168L52 142L64 168Z" fill="#14532d"/><path d="M262 168L276 136L290 168Z" fill="#14532d"/><rect x="188" y="148" width="26" height="20" fill="#475569"/><path d="M185 150L201 138L217 150Z" fill="#334155"/>' +
+  r8thermo(70, 20, 40, "temp 12°C", "#ef4444") + r8thermo(160, 20, 37, "dewpoint 11°C", "#38bdf8") +
+  r8pill(262, 46, "spread: only 1°C", "#fbbf24") + r8t(262, 72, "air almost saturated", {s: 10, c: "#cbd5e1", w: 600}) + r8pill(300, 128, "fog", "#e8eef6")); }
+function wxStab(stable){
+  if (stable) return r8svg(r8sky() + r8ground(176) +
+    '<rect x="0" y="40" width="340" height="16" rx="8" fill="#9aa8ba"/><rect x="0" y="64" width="340" height="12" rx="6" fill="#b6c2d1"/>' +
+    '<rect x="0" y="120" width="340" height="56" fill="#b08d57" opacity=".35"/>' +
+    r8arrow(20, 98, 120, 98, "#7dd3fc") + r8arrow(140, 98, 240, 98, "#7dd3fc") + r8arrow(260, 98, 330, 98, "#7dd3fc") +
+    r8pill(70, 30, "flat, layered stratus", "#e2e8f0") + r8pill(250, 116, "smooth air", "#7dd3fc") + r8pill(90, 150, "haze and smoke", "#fcd34d") + r8plane(190, 108, 1.2));
+  return r8svg(r8sky() + r8ground(176) + r8cloud(70, 118, 1.3) + r8cb(178, 176, 0.9) + r8cloud(286, 110, 1.1) +
+    r8curve("M30 172Q40 140 34 112", "#fca5a5") + r8curve("M120 172Q132 136 124 100", "#fca5a5") + r8curve("M250 172Q262 140 256 112", "#fca5a5") +
+    r8pill(286, 70, "cumulus", "#e2e8f0") + r8pill(178, 30, "towering clouds", "#e2e8f0") + r8pill(76, 150, "bumpy updrafts", "#fca5a5") + r8pill(270, 160, "good visibility", "#86efac")); }
+function wxColdFront(){ return r8svg(r8sky() +
+  '<path d="M0 190L0 120Q90 112 150 190Z" fill="#2563eb" opacity=".75"/><path d="M150 190Q90 112 0 120L0 0L340 0L340 190Z" fill="#f59e0b" opacity=".18"/>' +
+  r8cb(170, 150, 0.95) + '<line x1="0" y1="190" x2="340" y2="190" stroke="#94a3b8" stroke-width="2"/>' +
+  '<path d="M150 190L160 178L170 190Z M178 190L188 178L198 190Z M206 190L216 178L226 190Z" fill="#3b82f6"/>' +
+  r8t(52, 160, "cold air", {c: "#dbeafe"}) + r8t(270, 160, "warm, moist air", {c: "#fde68a"}) + r8arrow(30, 140, 110, 140, "#93c5fd", 3) +
+  '<path d="M178 152l-4 12h6l-5 12" fill="none" stroke="#fde047" stroke-width="2.5"/>' +
+  r8pill(64, 24, "wind shifts sharply", "#93c5fd") + r8pill(276, 24, "storms possible", "#fde047") + r8pill(262, 96, "20°C → 12°C", "#fca5a5"), 200); }
+function wxDA(){ return r8svg(r8sky(226) + r8ground(150, "#334155") +
+  '<rect x="10" y="158" width="320" height="24" rx="4" fill="#1f2937"/><path d="M20 170h300" stroke="#e5e7eb" stroke-width="2" stroke-dasharray="12 10"/>' +
+  r8pill(60, 30, "HOT", "#f87171") + r8pill(150, 30, "HUMID", "#38bdf8") + r8pill(250, 30, "HIGH FIELD", "#a3e635") +
+  '<path d="M222 142L250 94L278 142Z" fill="#475569"/>' +
+  '<line x1="20" y1="192" x2="110" y2="192" stroke="#86efac" stroke-width="4"/>' + r8t(118, 196, "cool, sea level: short roll", {a: "start", s: 9.5, c: "#86efac"}) +
+  '<line x1="20" y1="216" x2="300" y2="216" stroke="#fca5a5" stroke-width="4"/>' + r8t(20, 209, "hot, humid, high: long roll", {a: "start", s: 9.5, c: "#fca5a5"}) +
+  r8t(170, 72, "thinner air = less lift, less power", {s: 11.5, c: "#fde68a"}) + r8plane(140, 164, 1.3), 226); }
+function r8code(groups, hi, decode){
+  return '<div class="metar">' + groups.map(function(g, i){ return '<span class="' + (i === hi ? "on" : "") + '" style="animation-delay:' + (0.2 + i * 0.12).toFixed(2) + 's">' + esc_(g) + '</span>'; }).join("") + '</div>' +
+    (decode ? '<div class="mdecode">' + decode.map(function(d, i){ return '<div style="animation-delay:' + (1.1 + i * 0.35).toFixed(2) + 's"><b>' + esc_(d[0]) + '</b><span>' + esc_(d[1]) + '</span></div>'; }).join("") + '</div>' : ''); }
+function wxMetarWind(){ return r8code(["METAR", "KSFO", "121656Z", "10008KT", "10SM", "FEW008", "18/12", "A3002"], 3, [["100", "direction the wind blows FROM, degrees TRUE"], ["08", "speed in knots"], ["KT", "knots"]]) +
+  r8svg('<circle cx="170" cy="70" r="52" fill="#0f2742" stroke="#3b6b9a"/>' + ["N", "E", "S", "W"].map(function(d, i){ var a = i * Math.PI / 2; return r8t(170 + Math.sin(a) * 40, 74 - Math.cos(a) * 40, d, {c: "#93c5fd"}); }).join("") +
+    r8arrow(170 + Math.sin(100 * Math.PI / 180) * 50, 70 - Math.cos(100 * Math.PI / 180) * 50, 170 - Math.sin(100 * Math.PI / 180) * 18, 70 + Math.cos(100 * Math.PI / 180) * 18, "#fbbf24", 4) +
+    r8pill(280, 60, "from 100°", "#fbbf24") + r8pill(280, 86, "8 knots", "#e2e8f0"), 130); }
+function wxLapse(){ var rows = [[0, 15], [1000, 13], [2000, 11], [3000, 9], [4000, 7]];
+  return r8svg(r8sky() + '<path d="M150 196L250 52L340 196Z" fill="#475569"/><path d="M228 84L250 52L272 84L258 78L250 86L242 78Z" fill="#f1f5f9"/>' +
+    rows.map(function(r, i){ var y = 190 - i * 36; return '<line x1="20" y1="' + y + '" x2="140" y2="' + y + '" stroke="#334e6e"/>' + r8t(46, y - 6, (r[0] ? r[0].toLocaleString() : "0") + " ft", {s: 10.5, c: "#cbd5e1", a: "middle"}) + r8pill(108, y - 9, r[1] + "°C", i ? "#93c5fd" : "#fca5a5"); }).join("") +
+    r8pill(260, 26, "−2°C every 1,000 ft", "#fde68a"), 200); }
+function wxTaf(){ return r8code(["TAF", "KJFK", "121130Z", "1212/1318", "18010KT", "P6SM", "SCT040"], 3, [["1212", "from the 12th at 12:00 UTC"], ["1318", "until the 13th at 18:00 UTC"]]) +
+  r8svg('<rect x="20" y="40" width="300" height="18" rx="9" fill="#1e293b"/><rect x="20" y="40" width="300" height="18" rx="9" fill="#4cc9f0" class="tafbar"/>' +
+    r8t(20, 30, "12th 12Z", {a: "start", s: 10}) + r8t(320, 30, "13th 18Z", {a: "end", s: 10}) + r8t(170, 98, "30 hours of forecast for one airport", {c: "#bae6fd", s: 11.5}) +
+    [0, 6, 12, 18, 24, 30].map(function(hh){ var x = 20 + hh * 10; return '<line x1="' + x + '" y1="60" x2="' + x + '" y2="66" stroke="#94a3b8"/>' + r8t(x, 76, hh + "h", {s: 8.5, c: "#94a3b8", w: 600}); }).join(""), 108); }
+function wxMicro(){ return r8svg(r8sky() + r8ground(182) + r8cb(170, 70, 0.62) +
+  '<rect x="140" y="70" width="60" height="100" fill="#64748b" opacity=".35"/>' + r8arrow(160, 76, 160, 160, "#f87171", 4) + r8arrow(180, 76, 180, 160, "#f87171", 4) +
+  r8curve("M165 172Q120 178 80 176", "#f87171", 3) + r8curve("M175 172Q220 178 260 176", "#f87171", 3) +
+  '<path d="M20 120Q90 104 128 108Q170 118 210 146Q250 170 300 178" fill="none" stroke="#fde68a" stroke-width="2" stroke-dasharray="5 5"/>' +
+  r8pill(62, 92, "1 headwind: climbs", "#86efac") + r8pill(214, 104, "2 downdraft", "#fca5a5") + r8pill(276, 156, "3 tailwind: sinks", "#fca5a5") + r8plane(52, 116, 1.1), 200); }
+function wxTsLife(){
+  var p = function(x, ttl, cloud, arrows, col){ return '<rect x="' + (x - 52) + '" y="8" width="104" height="186" rx="12" fill="#0f2742" stroke="#2c4f78"/>' + cloud + arrows + r8pill(x, 182, ttl, col); };
+  return r8svg(r8sky() +
+    p(58, "1 cumulus", r8cloud(58, 104, 1.1), r8arrow(46, 168, 46, 122, "#fca5a5", 3) + r8arrow(70, 168, 70, 122, "#fca5a5", 3), "#fca5a5") +
+    p(170, "2 mature", r8cb(170, 150, 0.62), r8arrow(156, 166, 156, 120, "#fca5a5", 3) + r8arrow(184, 112, 184, 160, "#93c5fd", 3) + '<path d="M160 152l2 12M168 152l2 12M176 152l2 12" stroke="#93c5fd" stroke-width="2"/>', "#fde047") +
+    p(282, "3 dissipating", r8cb(282, 132, 0.5, "#94a3b8"), r8arrow(268, 116, 268, 164, "#93c5fd", 3) + r8arrow(296, 116, 296, 164, "#93c5fd", 3), "#93c5fd"), 200); }
+function wxAdvect(){ return r8svg(r8sky() + '<rect x="0" y="150" width="190" height="60" fill="#0e4f7a"/><rect x="190" y="150" width="150" height="60" fill="#1f3d2b"/>' +
+  '<rect x="0" y="118" width="340" height="34" fill="#e8eef6" opacity=".65"/>' + r8arrow(20, 84, 150, 84, "#fdba74", 4) + r8arrow(170, 84, 300, 84, "#fdba74", 4) +
+  r8pill(100, 60, "warm, moist air moves in", "#fdba74") + r8pill(96, 186, "cold sea", "#7dd3fc") + r8pill(250, 132, "fog bank", "#f8fafc") + r8t(266, 186, "coast", {c: "#bbf7d0"}), 210); }
+function wxIce(){ var wing = function(x){ return '<path d="M' + x + ' 96Q' + (x + 6) + ' 70 ' + (x + 40) + ' 68L' + (x + 140) + ' 92Q' + (x + 40) + ' 116 ' + x + ' 96Z" fill="#94a3b8"/>'; };
+  return r8svg(r8sky() + wing(16) + '<path d="M16 96Q14 78 26 72Q20 86 22 96Q20 108 28 114Q14 110 16 96Z" fill="#f8fafc"/>' +
+    wing(184) + '<path d="M184 96Q170 70 192 58L198 70Q186 80 188 96Q186 110 198 122L190 132Q170 118 184 96Z" fill="#bfe9ff" opacity=".85"/>' +
+    r8pill(80, 32, "RIME: white, rough", "#f8fafc") + r8pill(250, 32, "CLEAR: glassy, heavy", "#7dd3fc") +
+    r8t(84, 150, "tiny drops freeze fast", {s: 10, c: "#cbd5e1", w: 600}) + r8t(256, 150, "big drops run back", {s: 10, c: "#cbd5e1", w: 600}) +
+    r8t(256, 168, "hard to see, reshapes wing", {s: 10, c: "#fca5a5"}), 180); }
+function wxAloft(){ return '<div class="wtable"><div class="wrow wh"><span>FT</span><span>3000</span><span>6000</span><span>9000</span><span>12000</span></div>' +
+  '<div class="wrow"><span>JFK</span><span>2714</span><span>2718+06</span><span class="on">2425+01</span><span class="on cold">2431-04</span></div></div>' +
+  r8svg('<line x1="40" y1="20" x2="300" y2="20" stroke="#334e6e"/>' + [["6,000 ft", "+6°C", 56], ["9,000 ft", "+1°C", 136], ["12,000 ft", "−4°C", 236]].map(function(r){ return r8t(r[2], 42, r[0], {s: 10, c: "#cbd5e1"}) + r8pill(r[2], 62, r[1], r[1][0] === "+" ? "#fca5a5" : "#93c5fd"); }).join("") +
+    '<line x1="166" y1="12" x2="166" y2="80" stroke="#fde047" stroke-width="2" stroke-dasharray="4 4"/>' + r8pill(166, 96, "0°C about 9,600 ft: the freezing level", "#fde047"), 110); }
+function wxAdv(hi){
+  var C = [["conv", "Convective SIGMET", "thunderstorms: severe, embedded, lines; tornadoes", "#f87171"], ["sigmet", "SIGMET", "severe icing or turbulence, dust, ash: all aircraft", "#fb923c"],
+    ["sierra", "AIRMET Sierra", "IFR and mountains hidden in cloud", "#a3e635"], ["tango", "AIRMET Tango", "moderate turbulence, surface winds 30 kt+", "#38bdf8"], ["zulu", "AIRMET Zulu", "moderate icing, freezing level", "#c4b5fd"]];
+  return '<div class="advs">' + C.map(function(c, i){ return '<div class="adv' + (c[0] === hi ? " on" : "") + '" style="--ac:' + c[3] + ';animation-delay:' + (0.15 + i * 0.15).toFixed(2) + 's"><b>' + c[1] + '</b><span>' + c[2] + '</span></div>'; }).join("") + '</div>'; }
+function wxPirep(){ return r8svg(r8sky() + r8plane(70, 60, 2) + '<path d="M104 50q12 10 0 20M114 42q20 18 0 36M124 34q28 26 0 52" fill="none" stroke="#7dd3fc" stroke-width="2.5"/>' +
+  '<rect x="160" y="22" width="160" height="86" rx="10" fill="#0b1220" stroke="#334155"/>' + r8t(172, 44, "PIREP", {a: "start", c: "#7dd3fc"}) +
+  r8t(172, 62, "TP C172 · FL085", {a: "start", s: 10.5, w: 600}) + r8t(172, 80, "TB MOD  ← turbulence", {a: "start", s: 10.5, c: "#fca5a5"}) + r8t(172, 98, "IC LGT RIME  ← icing", {a: "start", s: 10.5, c: "#bae6fd"}) +
+  r8pill(170, 138, "what a pilot really met, just now", "#fde68a"), 156); }
+function wxHL(){ var ring = function(cx, out, col){ var s = ""; for (var k = 0; k < 4; k++){ var a = k * Math.PI / 2, r1 = out ? 26 : 62, r2 = out ? 60 : 28, sp = out ? 0.5 : -0.5;
+    s += r8arrow(cx + Math.cos(a) * r1, 104 + Math.sin(a) * r1, cx + Math.cos(a + sp) * r2, 104 + Math.sin(a + sp) * r2, col, 3); } return s; };
+  return r8svg(r8sky() + '<circle cx="90" cy="104" r="70" fill="#1e3a8a" opacity=".5"/><circle cx="252" cy="104" r="70" fill="#7f1d1d" opacity=".45"/>' +
+    r8t(90, 114, "H", {s: 30, c: "#93c5fd"}) + r8t(252, 114, "L", {s: 30, c: "#fca5a5"}) + ring(90, true, "#bfdbfe") + ring(252, false, "#fecaca") +
+    r8pill(90, 194, "clockwise, outward", "#93c5fd") + r8pill(252, 194, "anticlockwise, inward", "#fca5a5") + r8t(170, 18, "Northern Hemisphere", {c: "#cbd5e1", s: 10.5}), 210); }
+function wxVirga(){ return r8svg(r8sky() + r8ground(186) + r8cloud(170, 56, 2.2, "#94a3b8") +
+  [110, 130, 150, 170, 190, 210, 230].map(function(x, i){ var e = 116 + (i % 3) * 10; return [0, 1, 2].map(function(k){ var y1 = 80 + k * (e - 80) / 3, y2 = 80 + (k + 1) * (e - 80) / 3;
+    return '<line x1="' + (x - k * 2) + '" y1="' + y1 + '" x2="' + (x - (k + 1) * 2) + '" y2="' + y2 + '" stroke="#93c5fd" stroke-width="2" stroke-opacity="' + (0.95 - k * 0.32).toFixed(2) + '"/>'; }).join(""); }).join("") +
+  r8arrow(150, 146, 150, 178, "#fca5a5", 2.5) + r8arrow(196, 146, 196, 178, "#fca5a5", 2.5) +
+  r8pill(282, 104, "rain dries up", "#93c5fd") + r8pill(270, 160, "gusty down below", "#fca5a5"), 200); }
+function wxInversion(haze){ return r8svg(r8sky() + r8ground(176) + (haze ? '<rect x="0" y="120" width="340" height="56" fill="#b08d57" opacity=".45"/>' : '') +
+  '<rect x="0" y="100" width="340" height="20" fill="#f59e0b" opacity=".22"/>' +
+  '<path d="M110 176L50 20" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="5 5"/><path d="M110 176L92 120L124 100L80 20" fill="none" stroke="#fde047" stroke-width="3"/>' +
+  r8t(28, 32, "colder", {a: "start", c: "#93c5fd", s: 10}) + r8pill(226, 110, "warmer layer on top", "#fbbf24") +
+  (haze ? r8pill(226, 150, "haze and smoke trapped", "#fcd34d") : r8pill(226, 150, "temperature rises with height", "#fde047")) + r8t(36, 196, "temp →", {s: 9.5, c: "#cbd5e1"}), 205); }
+function wxWave(){ return r8svg(r8sky() + '<path d="M0 196L60 196L120 100L180 196L340 196Z" fill="#475569"/>' + r8arrow(8, 80, 90, 80, "#e2e8f0", 3) +
+  '<path d="M90 80Q150 50 190 92T270 92T340 92" fill="none" stroke="#bae6fd" stroke-width="2.5"/><path d="M90 66Q150 36 190 78T270 78T340 78" fill="none" stroke="#bae6fd" stroke-width="1.5" opacity=".6"/>' +
+  '<ellipse cx="236" cy="56" rx="40" ry="9" fill="#f1f5f9"/><path d="M200 170a14 14 0 1 1 28 0a14 14 0 1 1-28 0" fill="none" stroke="#fca5a5" stroke-width="2.5"/>' +
+  r8pill(52, 60, "strong wind", "#e2e8f0") + r8pill(236, 30, "lenticular cloud", "#f1f5f9") + r8pill(290, 170, "rotor: severe", "#fca5a5") + r8t(150, 186, "lee side", {c: "#fde68a"}), 205); }
+function wxFrontMap(kind){
+  var seg = function(y, cls){ var s = '<path d="M20 ' + y + 'Q170 ' + (y - 30) + ' 320 ' + y + '" fill="none" stroke="' + (cls === "s" ? "#e2e8f0" : cls === "o" ? "#a855f7" : cls === "c" ? "#3b82f6" : "#ef4444") + '" stroke-width="3"/>';
+    for (var k = 0; k < 8; k++){ var t = (k + 0.5) / 8, x = 20 + 300 * t, yy = y - 60 * t * (1 - t) * 1; var blue = cls === "c" || (cls === "s" && k % 2 === 0) || (cls === "o" && k % 2 === 0);
+      s += blue ? '<path d="M' + (x - 7) + ' ' + yy + 'L' + x + ' ' + (yy - 12) + 'L' + (x + 7) + ' ' + yy + 'Z" fill="' + (cls === "o" ? "#a855f7" : "#3b82f6") + '"/>' :
+        '<path d="M' + (x - 7) + ' ' + yy + 'A7 7 0 0 1 ' + (x + 7) + ' ' + yy + 'Z" fill="' + (cls === "o" ? "#a855f7" : "#ef4444") + '"' + (cls === "s" ? ' transform="rotate(180 ' + x + ' ' + yy + ')"' : '') + '/>'; }
+    return s; };
+  if (kind === "s") return r8svg(r8sky() + seg(110, "s") + r8pill(170, 40, "stationary front", "#e2e8f0") + r8t(170, 160, "two air masses push, neither wins", {c: "#cbd5e1"}) + r8t(170, 178, "weather can sit there for days", {c: "#fde68a"}), 200);
+  return r8svg(r8sky() + seg(64, "c") + seg(110, "w") + r8arrow(170, 70, 170, 96, "#93c5fd", 2.5) + r8pill(60, 20, "cold front (fast)", "#93c5fd") + r8pill(280, 140, "warm front (slow)", "#fca5a5") +
+    '<g class="late">' + seg(170, "o") + '</g>' + r8pill(170, 198, "cold catches warm: occluded", "#d8b4fe"), 210); }
+function wxLI(){ var sc = [[6, "#22c55e"], [3, "#84cc16"], [0, "#eab308"], [-3, "#f97316"], [-6, "#ef4444"], [-9, "#b91c1c"]];
+  return r8svg(r8sky() + '<ellipse cx="60" cy="56" rx="22" ry="26" fill="#f1f5f9"/><line x1="60" y1="82" x2="60" y2="120" stroke="#cbd5e1"/><rect x="52" y="120" width="16" height="12" fill="#f97316"/>' +
+    r8t(60, 152, "weather balloon", {s: 10, c: "#cbd5e1"}) + r8t(60, 166, "measures the sky", {s: 10, c: "#cbd5e1"}) +
+    sc.map(function(s, i){ return '<rect x="' + (120 + i * 34) + '" y="70" width="34" height="26" fill="' + s[1] + '"/>' + r8t(137 + i * 34, 112, (s[0] > 0 ? "+" : "") + s[0], {s: 10.5}); }).join("") +
+    r8t(140, 60, "stable", {s: 10, c: "#86efac"}) + r8t(300, 60, "storms", {s: 10, c: "#fca5a5"}) + r8arrow(272, 140, 272, 100, "#fde047", 3) + r8pill(232, 156, "Lifted index −5: unstable", "#fde047"), 180); }
+function wxCeiling(){ var L = [["FEW008", 168, false], ["SCT012", 138, false], ["BKN025", 92, true], ["OVC040", 40, false]];
+  return r8svg(r8sky() + r8ground(190) + L.map(function(l){ var n = {FEW: 1, SCT: 2, BKN: 3, OVC: 4}[l[0].slice(0, 3)], s = "";
+      for (var k = 0; k < n * 2; k++) s += r8cloud(70 + k * (220 / (n * 2)) + (n === 4 ? 0 : 6), l[1], 0.45, l[2] ? "#fde68a" : "#cbd5e1");
+      return s + r8t(318, l[1] + 4, l[0], {a: "end", s: 10.5, c: l[2] ? "#fde047" : "#cbd5e1"}); }).join("") +
+    '<line x1="24" y1="190" x2="24" y2="92" stroke="#fde047" stroke-width="2" marker-end="MARK"/>' + r8pill(78, 74, "ceiling 2,500 ft", "#fde047") + r8t(110, 206, "lowest BROKEN or OVERCAST layer", {s: 10, c: "#fde68a"}), 212); }
+function wxBrief(){ var it = ["Adverse conditions", "Synopsis", "Current conditions", "En route forecast", "Destination forecast", "Winds and temps aloft", "NOTAMs", "ATC delays"];
+  return '<div class="brief"><div class="bhead">' + ico("doc") + ' Standard briefing</div>' + it.map(function(t, i){ return '<div style="animation-delay:' + (0.25 + i * 0.22).toFixed(2) + 's"><i>✓</i>' + esc_(t) + '</div>'; }).join("") + '</div>'; }
+
+var WX_PTS = {
+  wx1: ["When fog forms", wxSpread, "Temperature and dewpoint close together"],
+  wx2: ["Stable air", function(){ return wxStab(true); }, "Smooth air, layered clouds, haze"],
+  wx3: ["Unstable air", function(){ return wxStab(false); }, "Cumulus, good visibility, bumps"],
+  wx4: ["A cold front passes", wxColdFront, "Sharp wind shift, colder, maybe storms"],
+  wx5: ["Density altitude", wxDA, "Hot, humid, high = poor performance"],
+  wx6: ["Reading the wind in a METAR", wxMetarWind, "10008KT: from 100° true, 8 knots"],
+  wx7: ["The standard lapse rate", wxLapse, "About 2°C cooler per 1,000 ft"],
+  wx8: ["TAF: the airport forecast", wxTaf, "Covers about 24 to 30 hours"],
+  wx9: ["Microburst", wxMicro, "Headwind, downdraft, then tailwind"],
+  wx10: ["A thunderstorm's life", wxTsLife, "Cumulus → mature → dissipating"],
+  wx11: ["Radiation fog", function(){ return photoCard("wx_valleyfog", [[50, 70, "fog in the valleys at dawn"]]); }, "Clear, calm night; the ground cools"],
+  wx12: ["Advection fog", wxAdvect, "Warm moist air over a cold surface"],
+  wx13: ["What makes ice stick", function(){ return photoCard("wx_ice", [[46, 40, "ice on the nose"]]); }, "Visible moisture + 0°C or colder"],
+  wx14: ["Rime ice vs clear ice", wxIce, "Clear ice: hard to see, sticks, reshapes the wing"],
+  wx15: ["Finding the freezing level", wxAloft, "Winds and temperatures aloft forecast"],
+  wx16: ["Convective SIGMET", function(){ return wxAdv("conv"); }, "Severe or embedded storms, lines, tornadoes"],
+  wx17: ["AIRMET Sierra", function(){ return wxAdv("sierra"); }, "IFR and mountain obscuration"],
+  wx18: ["AIRMET Tango", function(){ return wxAdv("tango"); }, "Turbulence, surface winds 30 kt+"],
+  wx19: ["AIRMET Zulu", function(){ return wxAdv("zulu"); }, "Icing and the freezing level"],
+  wx20: ["PIREP: a pilot report", wxPirep, "Real conditions, met just now"],
+  wx21: ["Wind around a high", wxHL, "Clockwise and outward (north of the equator)"],
+  wx22: ["Virga", wxVirga, "Rain that dries before the ground: gusty below"],
+  wx23: ["Temperature inversion", function(){ return wxInversion(false); }, "Temperature goes UP with height"],
+  wx24: ["Mountain wave", wxWave, "Downwind (lee) side of the ridge"],
+  wx25: ["Stationary front", function(){ return wxFrontMap("s"); }, "Stopped: weather stays put"],
+  wx26: ["Occluded front", function(){ return wxFrontMap("o"); }, "A cold front overtakes a warm front"],
+  wx27: ["Lifted index", wxLI, "Measures thunderstorm potential"],
+  wx28: ["Microbursts come from…", function(){ return photoCard("wx_cb", [[62, 26, "cumulonimbus"]]); }, "Thunderstorm (cumulonimbus) clouds"],
+  wx29: ["What 'ceiling' means", wxCeiling, "Lowest broken or overcast layer"],
+  wx30: ["Where haze gets trapped", function(){ return wxInversion(true); }, "Stable air under an inversion"],
+  wx31: ["SIGMET vs AIRMET", function(){ return wxAdv("sigmet"); }, "SIGMET: severe, for ALL aircraft"],
+  wx32: ["A standard briefing", wxBrief, "Everything for your route and altitude"]
+};
+/* PPL points with a board use it; the rest keep the fact card for now. */
+var BOARD_PTS = WX_PTS;
+function boardPoint(q, i, n, name){
+  var b = BOARD_PTS[q.id]; if (!b) return null;
+  var dots = ""; for (var k = 0; k < n; k++) dots += '<i class="' + (k < i ? "done" : k === i ? "now" : "") + '"></i>';
+  return r8board(name + " · " + (i + 1) + " of " + n, b[0], b[1](), b[2], '<div class="fdots" aria-hidden="true">' + dots + '</div>');
+}
+
+/* ---- car care ---- */
+var CAR_PARTS = {
+  battery: [62, 64, "Battery", "#ef4444"], washer: [270, 46, "Washer fluid", "#38bdf8"], coolant: [276, 120, "Coolant tank", "#f472b6"],
+  oilcap: [168, 98, "Oil filler cap", "#fbbf24"], dipstick: [124, 132, "Dipstick", "#facc15"], brake: [84, 168, "Brake fluid", "#eab308"],
+  air: [70, 112, "Air filter", "#94a3b8"], fuse: [252, 172, "Fuse box", "#a3a3a3"]
+};
+function carBay(hl, all){
+  hl = hl || []; var on = function(k){ return hl.indexOf(k) >= 0; };
+  var body = '<rect x="0" y="0" width="340" height="210" fill="#0b1220"/>' +
+    '<path d="M28 18Q170 0 312 18L322 196L18 196Z" fill="#1f2937" stroke="#475569" stroke-width="2"/>' + r8t(170, 14, "FRONT OF THE CAR", {s: 8.5, c: "#64748b"}) +
+    '<rect x="40" y="22" width="260" height="14" rx="4" fill="#334155"/>' + r8t(170, 33, "radiator", {s: 8.5, c: "#94a3b8"}) +
+    /* engine */
+    '<rect x="118" y="62" width="104" height="98" rx="10" fill="#4b5563" stroke="#6b7280"/>' + [0, 1, 2, 3].map(function(k){ return '<rect x="' + (128 + k * 22) + '" y="72" width="16" height="34" rx="3" fill="#374151"/>'; }).join("") +
+    r8t(170, 150, "engine", {s: 9, c: "#9ca3af"}) +
+    /* battery */
+    '<rect x="36" y="44" width="52" height="38" rx="4" fill="#111827" stroke="' + (on("battery") ? "#ef4444" : "#374151") + '" stroke-width="2"/><rect x="42" y="38" width="10" height="7" fill="#dc2626"/><rect x="72" y="38" width="10" height="7" fill="#1f2937" stroke="#9ca3af"/>' +
+    r8t(47, 58, "+", {c: "#f87171", s: 12}) + r8t(77, 58, "−", {c: "#e5e7eb", s: 12}) +
+    /* air filter */
+    '<rect x="44" y="96" width="54" height="32" rx="8" fill="#374151"/><path d="M98 112H118" stroke="#4b5563" stroke-width="8"/>' +
+    /* washer */
+    '<rect x="254" y="38" width="34" height="26" rx="6" fill="#1e3a5f"/><circle cx="270" cy="40" r="7" fill="#38bdf8"/>' +
+    /* coolant */
+    '<rect x="256" y="96" width="42" height="46" rx="8" fill="#e2e8f0" opacity=".25" stroke="#f472b6"/><rect x="258" y="116" width="38" height="24" rx="6" fill="#f472b6" opacity=".75"/><line x1="300" y1="108" x2="306" y2="108" stroke="#fff"/><line x1="300" y1="132" x2="306" y2="132" stroke="#fff"/>' +
+    r8t(314, 111, "MAX", {s: 7, c: "#cbd5e1", a: "start"}) + r8t(314, 135, "MIN", {s: 7, c: "#cbd5e1", a: "start"}) + '<circle cx="277" cy="96" r="7" fill="#1f2937" stroke="#f472b6"/>' +
+    /* oil cap and dipstick */
+    '<circle cx="168" cy="118" r="9" fill="#fbbf24"/>' + '<path d="M124 132 v-20" stroke="#facc15" stroke-width="3"/><circle cx="124" cy="108" r="6" fill="none" stroke="#facc15" stroke-width="3"/>' +
+    /* brake fluid */
+    '<rect x="70" y="160" width="30" height="24" rx="5" fill="#e2e8f0" opacity=".3"/><circle cx="85" cy="160" r="7" fill="#eab308"/>' +
+    /* fuse box */
+    '<rect x="234" y="158" width="38" height="26" rx="4" fill="#262626" stroke="#525252"/>' + r8t(170, 206, "WINDSCREEN", {s: 8.5, c: "#64748b"});
+  var keys = all ? Object.keys(CAR_PARTS) : hl;
+  body += keys.map(function(k){ var p = CAR_PARTS[k], lx = p[0] < 170 ? p[0] : p[0], ly = p[1] - 18;
+    return '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="' + (on(k) ? 15 : 0) + '" fill="none" stroke="' + p[3] + '" stroke-width="2.5" class="pulse"/>' + r8pill(Math.max(48, Math.min(292, lx)), ly, p[2], on(k) ? p[3] : "#e2e8f0"); }).join("");
+  return r8svg(body, 210);
+}
+function carRelease(step){
+  var b = '<rect width="340" height="200" fill="#0b1220"/>';
+  if (step === 1){
+    b += '<path d="M0 0H340V70Q250 92 170 92Q90 92 0 70Z" fill="#1f2937"/><path d="M0 70Q90 92 170 92Q250 92 340 70" fill="none" stroke="#374151" stroke-width="3"/>' +
+      '<rect x="0" y="150" width="340" height="50" fill="#111827"/><rect x="186" y="128" width="30" height="40" rx="5" fill="#374151"/><rect x="236" y="120" width="36" height="48" rx="5" fill="#374151"/>' +
+      r8t(201, 184, "brake", {s: 8.5, c: "#64748b"}) + r8t(254, 184, "accelerator", {s: 8.5, c: "#64748b"}) +
+      '<rect x="44" y="96" width="62" height="24" rx="6" fill="#9ca3af"/><path d="M56 112h14l5-6h12l5 6h4" fill="none" stroke="#1f2937" stroke-width="2.4"/><path d="M60 104h26" stroke="#1f2937" stroke-width="2.4"/>' +
+      r8arrow(120, 108, 100, 108, "#fbbf24", 4) + r8pill(76, 140, "bonnet release", "#fbbf24") + r8pill(170, 22, "under the dashboard, driver's side", "#e2e8f0") +
+      r8t(170, 62, "dashboard", {s: 9, c: "#64748b"});
+  } else if (step === 2){
+    b += '<path d="M30 70Q170 52 310 70L322 150Q170 166 18 150Z" fill="#475569"/><path d="M34 60Q170 40 306 60L310 70Q170 52 30 70Z" fill="#64748b"/>' +
+      '<path d="M30 70Q170 52 310 70" stroke="#0b1220" stroke-width="4" fill="none"/>' + r8t(170, 36, "bonnet, popped up a little", {s: 9.5, c: "#cbd5e1"}) +
+      '<rect x="110" y="96" width="120" height="34" rx="8" fill="#1f2937"/><path d="M118 104h104M118 113h104M118 122h104" stroke="#334155" stroke-width="2"/>' +
+      '<ellipse cx="62" cy="104" rx="26" ry="13" fill="#e5e7eb"/><ellipse cx="278" cy="104" rx="26" ry="13" fill="#e5e7eb"/>' +
+      '<rect x="160" y="70" width="20" height="10" rx="3" fill="#fbbf24"/><circle cx="170" cy="75" r="16" fill="none" stroke="#fbbf24" stroke-width="2.5" class="pulse"/>' +
+      r8arrow(170, 186, 170, 100, "#fbbf24", 3) + r8pill(258, 186, "fingers in the gap, centre", "#fbbf24") + r8t(84, 190, "slide or lift the catch", {s: 10, c: "#fde68a"});
+  } else {
+    b += '<path d="M20 170L20 120Q24 104 60 100L220 96L300 118L320 140L320 170Z" fill="#475569"/><circle cx="80" cy="172" r="20" fill="#111827" stroke="#6b7280" stroke-width="4"/><circle cx="262" cy="172" r="20" fill="#111827" stroke="#6b7280" stroke-width="4"/>' +
+      '<path d="M226 96L318 120L318 112L240 22L226 28Z" fill="#64748b"/>' + r8t(300, 92, "bonnet", {s: 9.5, c: "#e2e8f0"}) +
+      '<line x1="262" y1="110" x2="270" y2="48" stroke="#fbbf24" stroke-width="4" stroke-linecap="round"/><circle cx="270" cy="48" r="5" fill="none" stroke="#fbbf24" stroke-width="2.5" class="pulse"/>' +
+      r8pill(150, 40, "prop rod into its marked slot", "#fbbf24") + r8arrow(196, 46, 262, 50, "#fbbf24", 2.5) + r8pill(130, 140, "or gas struts hold it", "#e2e8f0");
+  }
+  return r8svg(b, 200);
+}
+function carDipstick(){
+  return r8svg('<rect width="340" height="190" fill="#0b1220"/>' +
+    ["1 engine off, level, wait 5 min", "2 pull out, wipe clean", "3 push all the way in", "4 pull out and read"].map(function(s, i){ return r8t(16, 26 + i * 21, s, {a: "start", s: 10.5, c: i === 3 ? "#fde047" : "#e2e8f0"}); }).join("") +
+    '<rect x="40" y="112" width="290" height="9" rx="4.5" fill="#cbd5e1"/><circle cx="32" cy="116.5" r="11" fill="none" stroke="#facc15" stroke-width="4"/>' +
+    '<rect x="236" y="111" width="94" height="11" rx="5" fill="#a16207" opacity=".9"/>' +
+    '<line x1="214" y1="104" x2="214" y2="129" stroke="#86efac" stroke-width="2.5"/><line x1="276" y1="104" x2="276" y2="129" stroke="#fca5a5" stroke-width="2.5"/>' +
+    r8pill(214, 144, "MAX", "#86efac") + r8pill(276, 144, "MIN", "#fca5a5") + r8t(300, 102, "tip", {s: 9, c: "#94a3b8"}) +
+    r8pill(170, 176, "oil stops between the marks: OK", "#fde047"), 190); }
+function carFilter(){
+  return r8svg('<rect width="340" height="214" fill="#0b1220"/>' +
+    '<path d="M40 34h170l20 26v76H20V60Z" fill="#4b5563" stroke="#6b7280"/>' + r8t(120, 84, "engine block", {c: "#d1d5db", s: 10.5}) +
+    '<path d="M30 136h190v28q0 12-12 12H42q-12 0-12-12Z" fill="#374151" stroke="#6b7280"/>' + r8t(125, 160, "sump: the oil lives here", {c: "#9ca3af", s: 9.5}) +
+    '<rect x="118" y="176" width="14" height="9" rx="2" fill="#9ca3af"/>' +
+    '<rect x="230" y="84" width="42" height="58" rx="8" fill="#2563eb"/><rect x="230" y="84" width="42" height="10" rx="3" fill="#1e3a8a"/><path d="M234 104h34M234 114h34M234 124h34" stroke="#1d4ed8"/>' +
+    '<circle cx="251" cy="113" r="38" fill="none" stroke="#60a5fa" stroke-width="2.5" class="pulse"/>' +
+    r8pill(286, 40, "oil filter", "#60a5fa") + r8arrow(286, 50, 262, 78, "#60a5fa", 2.5) +
+    r8t(290, 168, "on the side of the", {s: 9.5, c: "#bfdbfe"}) + r8t(290, 181, "block, low down", {s: 9.5, c: "#bfdbfe"}) +
+    r8pill(125, 204, "drain plug underneath", "#e2e8f0"), 214); }
+function carJump(step){
+  step = step == null ? 4 : step;
+  var C = ["1 red → flat battery +", "2 red → good battery +", "3 black → good battery −", "4 black → bare metal"];
+  var bat = function(x, lbl, col){ return '<rect x="' + (x - 34) + '" y="62" width="68" height="44" rx="5" fill="#111827" stroke="' + col + '" stroke-width="2"/><rect x="' + (x - 26) + '" y="54" width="12" height="8" fill="#dc2626"/><rect x="' + (x + 14) + '" y="54" width="12" height="8" fill="#374151" stroke="#9ca3af"/>' +
+    r8t(x - 20, 82, "+", {c: "#f87171", s: 13}) + r8t(x + 20, 82, "−", {s: 13}) + r8t(x, 124, lbl, {s: 10, c: col}); };
+  var b = '<rect width="340" height="230" fill="#0b1220"/>' + bat(86, "FLAT car", "#fca5a5") + bat(256, "GOOD car", "#86efac") +
+    '<rect x="40" y="150" width="96" height="26" rx="6" fill="#4b5563"/>' + r8t(88, 167, "engine block", {s: 9, c: "#d1d5db"});
+  if (step >= 1) b += '<path d="M66 56Q150 6 236 56" fill="none" stroke="#ef4444" stroke-width="5" stroke-linecap="round"/>';
+  if (step >= 3) b += '<path d="M276 56Q300 150 120 156" fill="none" stroke="#64748b" stroke-width="5" stroke-linecap="round"/>';
+  b += '<g class="steps">' + C.map(function(c, i){ var x = i < 2 ? 6 : 172, y = 196 + (i % 2) * 18; return '<rect x="' + x + '" y="' + (y - 12) + '" width="162" height="16" rx="8" fill="' + (i < step ? (i < 2 ? "#7f1d1d" : "#334155") : "#111827") + '" stroke="' + (i + 1 === step ? "#fde047" : "#334155") + '"/>' + r8t(x + 8, y, c, {a: "start", s: 9, c: i < step ? "#f8fafc" : "#64748b"}); }).join("") + '</g>';
+  if (step >= 4) b += '<circle cx="120" cy="156" r="9" fill="none" stroke="#fde047" stroke-width="3" class="pulse"/>';
+  return r8svg(b, 230); }
+function carLights(){ var L = [["#ef4444", '<rect x="-12" y="-7" width="24" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M-7 -11v4M7 -11v4M-8 0h5M4 0h6M7 -3v6" stroke="currentColor" stroke-width="2"/>', "Battery / charging", "stop safely, get it checked"],
+  ["#ef4444", '<path d="M-14 4h18l8-6 4 2-6 8H-14Z M-10 4v-6h10v6" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M14 10q2 3 0 4" stroke="currentColor" stroke-width="2"/>', "Oil pressure", "stop the engine NOW"],
+  ["#ef4444", '<path d="M0 -12v14" stroke="currentColor" stroke-width="3"/><circle cx="0" cy="5" r="4" fill="currentColor"/><path d="M-12 10q4-3 8 0t8 0t8 0" fill="none" stroke="currentColor" stroke-width="2"/>', "Engine too hot", "stop, let it cool"],
+  ["#f59e0b", '<path d="M-12 -6h18l6 6v6H-12Z M-16 0h4M-4 -10h6" fill="none" stroke="currentColor" stroke-width="2.2"/>', "Engine check", "drive gently, book a check"]];
+  return '<div class="dash">' + L.map(function(l, i){ return '<div class="dl" style="--lc:' + l[0] + ';animation-delay:' + (0.2 + i * 0.25).toFixed(2) + 's"><svg viewBox="-20 -20 40 40" aria-hidden="true">' + l[1] + '</svg><b>' + l[2] + '</b><small>' + l[3] + '</small></div>'; }).join("") + '</div>'; }
+function carRoad(motorway){
+  if (motorway) return r8svg('<rect width="340" height="220" fill="#14532d"/><rect x="0" y="40" width="340" height="120" fill="#374151"/><rect x="0" y="130" width="340" height="30" fill="#4b5563"/>' +
+    '<path d="M0 80h340M0 105h340" stroke="#e5e7eb" stroke-width="2" stroke-dasharray="16 14"/><line x1="0" y1="130" x2="340" y2="130" stroke="#f8fafc" stroke-width="3"/><line x1="0" y1="162" x2="340" y2="162" stroke="#9ca3af" stroke-width="4"/>' +
+    '<rect x="150" y="136" width="44" height="20" rx="5" fill="#60a5fa"/><circle cx="150" cy="140" r="4" fill="#fbbf24" class="blink"/><circle cx="150" cy="152" r="4" fill="#fbbf24" class="blink"/><circle cx="194" cy="140" r="4" fill="#fbbf24" class="blink"/><circle cx="194" cy="152" r="4" fill="#fbbf24" class="blink"/>' +
+    '<circle cx="236" cy="186" r="6" fill="#fde68a"/><circle cx="252" cy="190" r="6" fill="#fde68a"/>' + r8arrow(200, 160, 230, 182, "#fde047", 2.5, "4 4") +
+    r8pill(84, 146, "hard shoulder", "#e5e7eb") + r8pill(172, 118, "hazard lights on", "#fbbf24") + r8pill(250, 210, "wait behind the barrier", "#fde047") + r8t(66, 30, "← traffic", {c: "#bbf7d0", s: 10}), 220);
+  return r8svg('<rect width="340" height="180" fill="#14532d"/><rect x="0" y="50" width="340" height="80" fill="#374151"/><path d="M0 90h340" stroke="#e5e7eb" stroke-width="2" stroke-dasharray="16 14"/>' +
+    '<rect x="50" y="102" width="44" height="20" rx="5" fill="#60a5fa"/><circle cx="50" cy="106" r="4" fill="#fbbf24" class="blink"/><circle cx="94" cy="106" r="4" fill="#fbbf24" class="blink"/>' +
+    '<path d="M262 122L272 104L282 122Z" fill="none" stroke="#ef4444" stroke-width="3"/>' + '<line x1="100" y1="140" x2="256" y2="140" stroke="#fde047" stroke-width="2" marker-end="MARK"/>' +
+    r8pill(178, 158, "triangle at least 45 m behind", "#fde047") + r8pill(72, 36, "hazards on", "#fbbf24") + r8t(280, 36, "← traffic", {c: "#bbf7d0", s: 10}), 180); }
+function carCalls(){ return '<div class="calls"><div><b>UK</b><span><i>999</i> if anyone is in danger</span><span>your breakdown service (AA, RAC, Green Flag…)</span></div>' +
+  '<div><b>Japan</b><span><i>110</i> police · <i>119</i> ambulance</span><span><i>#9910</i> road emergencies · <i>#8139</i> JAF</span></div></div>'; }
+
 /* ---------- Round 7: Economics, Geography, History, War & Strategy ---------- */
 /* ---------- Round 7 drawings: battle maps that move, timelines, charts ---------- */
 var SIDE = {a: "#3a86ff", b: "#e63946", c: "#2b8a3e", n: "#8d99ae"};
@@ -7580,6 +7963,69 @@ var WARFARE = [
 ];
 infoSubject("war", "War & Strategy", WARFARE);
 
+
+
+
+
+/* ---------- Round 8: Car care ---------- */
+var CAR = [
+ {id:"car_bonnet", title:"Open the bonnet: what's under there", icon:"car", blurb:"Pop the bonnet safely and find the battery, the oil cap, the dipstick, coolant, brake fluid and washer fluid.",
+  beats:[
+   {text:"First, the release lever. It's inside the car, usually low down by the driver's footwell, with a little picture of a car with its bonnet open. Pull it and the bonnet pops up a little.", visual:function(){ return r8b('1 · Pull the release lever', carRelease(1), "Lever by the driver's footwell"); }},
+   {text:"Then go to the front. Slide your fingers under the middle of the bonnet's edge, find the safety catch, push or lift it, and raise the bonnet.", visual:function(){ return r8b('2 · Find the safety catch', carRelease(2), 'Catch under the front edge, in the middle'); }},
+   {text:"Hold it up with the prop rod: clip the rod into the marked slot under the bonnet. Many newer cars have gas struts that hold it up for you.", visual:function(){ return r8b('3 · Prop it up', carRelease(3), 'Rod into its slot, or gas struts'); }},
+   {text:"Here's a typical engine bay from above. Every car is laid out a bit differently, so check your handbook, but the same parts are always there.", visual:function(){ return r8b('The engine bay from above', carBay([], true), null); }},
+   {text:"The battery: a black box with a red plus terminal and a black minus terminal. The yellow cap with an oil-can symbol is where oil goes in, and the yellow loop is the dipstick that measures it.", visual:function(){ return r8b('Battery, oil cap, dipstick', carBay(['battery','oilcap','dipstick']), 'Oil goes in the cap, not the dipstick'); }},
+   {text:"The coolant tank is see-through with MIN and MAX lines and usually pink, green or blue liquid. Never open it while the engine is hot: it's under pressure and can spray scalding liquid.", visual:function(){ return r8b('Coolant: check it cold', carBay(['coolant']), 'Never open it when the engine is hot'); }},
+   {text:"The brake fluid reservoir is small, near the windscreen, often with a yellow cap. The washer fluid has a blue cap with a windscreen symbol: that's the one you'll top up most.", visual:function(){ return r8b('Brake fluid and washer fluid', carBay(['brake','washer']), 'Low brake fluid? Get the brakes checked'); }}],
+  quiz:[["Where is the bonnet release lever usually found?", ["Inside the car, by the driver's footwell", "On the roof", "Under the boot carpet", "On the steering wheel"], 0, "Pull it, then find the safety catch at the front."],
+        ["When should you never open the coolant tank?", ["When the engine is hot", "When the car is parked", "In the daytime", "After washing the car"], 0, "Hot coolant is under pressure and can spray out."],
+        ["Which cap does engine oil go into?", ["The cap with the oil-can symbol", "The blue cap with a windscreen symbol", "The coolant tank", "The dipstick tube's handle"], 0, "The dipstick only measures the oil."],
+        ["The battery's red terminal is…", ["positive (+)", "negative (−)", "the earth", "the fuse"], 0, "Red is plus, black is minus."]]},
+ {id:"car_oil", title:"Check the oil and find the oil filter", icon:"car", blurb:"Read the dipstick properly, top up the right way, and see where the oil filter lives.",
+  beats:[
+   {text:"Oil is the engine's lifeblood: it stops the metal parts grinding together. Check it about once a month, and before a long drive.", visual:function(){ return r8b('Why oil matters', carBay(['oilcap','dipstick']), 'Check monthly and before long trips'); }},
+   {text:"Park on level ground, switch the engine off and wait about five minutes so the oil drains down. Pull out the dipstick and wipe it clean.", visual:function(){ return r8b('Read the dipstick', carDipstick(), 'Level ground, engine off, wait 5 minutes'); }},
+   {text:"Push it all the way back in, pull it out again, and look at the tip. The oil should sit between the MIN and MAX marks. If it's near MIN, top up.", visual:function(){ return r8b('Between MIN and MAX', carDipstick(), 'Near MIN? Top up'); }},
+   {text:"Top up through the oil filler cap, a little at a time, using the oil grade in your handbook. Wait a minute and check again. Too much oil is bad too.", visual:function(){ return r8b('Top up a little at a time', carBay(['oilcap']), 'The right grade, a little at a time'); }},
+   {text:"The oil filter catches dirt and bits of metal. It's usually a can about the size of a drinks tin, screwed onto the side of the engine block, low down. Some cars use a filter cartridge in a housing on top.", visual:function(){ return r8b('Where the oil filter is', carFilter(), 'A can on the side of the block, low down'); }},
+   {text:"Old oil drains out of a plug under the sump, and the filter is changed at the same time. Follow your handbook's service interval; for many cars it's every year.", visual:function(){ return r8b('An oil change', carFilter(), 'New oil + new filter, at every service'); }},
+   {text:"If the red oil-can light comes on while driving, the oil pressure is low. Stop somewhere safe and switch the engine off straight away: driving on can wreck the engine.", visual:function(){ return r8b('The oil warning light', carLights(), 'Red oil light: stop and switch off'); }}],
+  quiz:[["Before checking the oil you should…", ["park on level ground, engine off, wait a few minutes", "rev the engine hard", "check it while driving", "open the coolant tank"], 0, "Then the oil has drained back down."],
+        ["The oil level should be…", ["between the MIN and MAX marks", "above MAX", "below MIN", "exactly at the tip"], 0, "Near MIN means top up."],
+        ["Where is the oil filter usually?", ["Screwed onto the side of the engine block, low down", "Inside the fuel tank", "Behind the dashboard", "In the boot"], 0, "Some cars use a cartridge in a housing on top."],
+        ["The red oil-can warning light means…", ["low oil pressure: stop and switch off", "time to wash the car", "the windscreen washer is empty", "the doors are open"], 0, "Driving on can wreck the engine."]]},
+ {id:"car_jump", title:"Jump-start a car", icon:"car", blurb:"Flat battery? Connect the leads in the right order, start up, and take them off safely.",
+  beats:[
+   {text:"A flat battery is the most common breakdown. You'll need jump leads and a second car with a good battery. Check your handbook first: some cars, hybrids especially, have special jump points.", visual:function(){ return photoCard('car_jump', [[30, 30, 'bonnet up'], [70, 84, 'jump leads']]); }},
+   {text:"Park the cars close but not touching, with both engines off. Then connect the first red clamp to the plus terminal of the flat battery.", visual:function(){ return '<div class="vstack">' + r8b("Step 1 · red on the flat battery's +", carJump(1), null) + photoCard('car_redclamp') + '</div>'; }},
+   {text:"Connect the other red clamp to the plus terminal of the good battery.", visual:function(){ return r8b("Step 2 · red on the good battery's +", carJump(2), 'Red to red: plus to plus'); }},
+   {text:"Now one black clamp on the minus terminal of the good battery.", visual:function(){ return r8b("Step 3 · black on the good battery's −", carJump(3), null); }},
+   {text:"And the last black clamp on bare, unpainted metal on the flat car's engine, away from the battery. Not on the flat battery itself: a spark there could ignite battery gas.", visual:function(){ return r8b('Step 4 · black on bare metal', carJump(4), 'Last clamp: bare metal, away from the battery'); }},
+   {text:"Start the good car and let it run for a few minutes. Then try the flat car. If it starts, leave both running for a couple of minutes.", visual:function(){ return r8b('Start up', carJump(4), 'Good car first, then the flat one'); }},
+   {text:"Take the leads off in reverse order: black from the engine, black from the good car, red from the good car, red from the flat car. Don't let the clamps touch each other.", visual:function(){ return r8b('Leads off in reverse order', carJump(4), 'Black, black, red, red'); }},
+   {text:"Then drive for at least half an hour to recharge the battery. If it goes flat again, or the red battery light comes on, the battery or the charging system needs checking.", visual:function(){ return photoCard('car_battlight', [[56, 50, 'battery light']]); }}],
+  quiz:[["Which clamp goes on first?", ["Red, on the flat battery's plus terminal", "Black, on the flat battery", "Black, on the good battery", "Any order is fine"], 0, "Then red on the good battery's plus."],
+        ["Where does the last black clamp go?", ["Bare metal on the flat car's engine, away from the battery", "The flat battery's minus terminal", "The good battery's plus terminal", "The car's paintwork"], 0, "A spark near the battery could ignite its gas."],
+        ["Which car do you start first?", ["The car with the good battery", "The car with the flat battery", "Both at exactly the same time", "Neither: just wait"], 0, "Let it run a few minutes, then try the flat one."],
+        ["After a successful jump-start you should…", ["drive for at least half an hour", "switch off straight away", "leave the leads connected", "open the coolant tank"], 0, "That recharges the battery."]]},
+ {id:"car_breakdown", title:"If your car breaks down", icon:"car", blurb:"Warning lights, getting off the road safely, hazard lights, warning triangles, and who to call in the UK and Japan.",
+  beats:[
+   {text:"Warning lights tell you how urgent it is. Red means stop as soon as it's safe. Amber means get it checked soon.", visual:function(){ return r8b('Red: stop. Amber: check soon.', carLights(), null); }},
+   {text:"If something goes wrong, signal, slow down and get as far off the road as you can: a lay-by, a car park, or the verge. Switch on your hazard lights.", visual:function(){ return r8b('Get off the road, hazards on', carRoad(false), 'Hazard lights on'); }},
+   {text:"On an ordinary road, if it's safe, put a warning triangle at least 45 metres behind the car, on the same side of the road. Wear a bright jacket if you have one.", visual:function(){ return r8b('A warning triangle', carRoad(false), 'At least 45 m behind, same side'); }},
+   {text:"On a UK motorway, stop on the hard shoulder or in an emergency area, as far left as you can. Get out by the left-hand doors and wait behind the barrier, well away from the traffic. Don't use a warning triangle there.", visual:function(){ return r8b('Motorway: behind the barrier', carRoad(true), 'Out on the left, wait behind the barrier'); }},
+   {text:"If you can't get off the carriageway, or anyone is in danger, call 999 straight away. Otherwise, call your breakdown service and tell them exactly where you are.", visual:function(){ return r8b('Who to call', carCalls(), 'In danger? 999 first'); }},
+   {text:"In Japan it's a little different. On expressways you must put out a warning triangle behind the car, then get behind the barrier. Call 110 for the police, #9910 for road emergencies, or JAF on #8139.", visual:function(){ return '<div class="vstack">' + r8b('In Japan', carCalls(), null) + r5Words([['故障','こしょう','breakdown'],['三角表示板','さんかくひょうじばん','warning triangle'],['路肩','ろかた','hard shoulder'],['ハザード','はざーど','hazard lights']]) + '</div>'; }},
+   {text:"To know where you are, use motorway marker posts or road signs, or your phone's map. Steam from the bonnet means overheating: never open a hot coolant cap.", visual:function(){ return r8b('Overheating', carBay(['coolant']), 'Steam? Wait. Never open a hot coolant cap'); }},
+   {text:"Most of all: stay safe, stay visible, and let the professionals do the repair. A car can be fixed. You can't.", visual:function(){ return r8b('Stay safe', carRoad(true), 'Safe, visible, and let the pros fix it'); }}],
+  quiz:[["A red warning light on the dashboard means…", ["stop as soon as it's safe", "ignore it", "get it checked next year", "speed up"], 0, "Amber means get it checked soon."],
+        ["On an ordinary road, a warning triangle goes…", ["at least 45 metres behind the car", "right next to the car", "in front of the car", "on the roof"], 0, "On the same side of the road."],
+        ["On a UK motorway you should wait…", ["behind the barrier, away from the traffic", "in the car with the seatbelt on", "in front of the car", "on the motorway lane"], 0, "Get out by the left-hand doors."],
+        ["JAF's number in Japan is…", ["#8139", "#9910", "110", "119"], 0, "#9910 is for road emergencies, 110 is the police."]]}
+];
+infoSubject("car", "Car care", CAR);
+
 var TEACHER_SECTIONS = [
   {id:"japan", title:"Japan Travel", icon:"torii", blurb:"Phrases for your trip, polite or casual, in standard Japanese, Osaka-ben or Kyoto-ben. Aoi says every one.",
    modules:function(){ var d = JP_LEARN.dialect;
@@ -7634,6 +8080,8 @@ var TEACHER_SECTIONS = [
    modules:function(){ return infoModules(TECH, "tech", "Tech"); }},
   {id:"life", title:"Life & Skills", icon:"heart", blurb:"Dance a waltz, write a cheque, get moving with an exercise timer, and herbs and teas, safely.",
    modules:function(){ return infoModules(LIFE, "life", "Life"); }},
+  {id:"car", title:"Car care", icon:"car", blurb:"Open the bonnet, check the oil, find the oil filter, jump-start a flat battery, and what to do if you break down.",
+   modules:function(){ return infoModules(CAR, "car", "Car care"); }},
   {id:"history", title:"History", icon:"book", blurb:"Japan's eras, the Sengoku period, the Three Kingdoms and Kongming, and world history in big steps.",
    modules:function(){ return infoModules(HISTORY, "his", "History"); }},
   {id:"war", title:"War & Strategy", icon:"layers", blurb:"Formations, commanding armies, a knight's training, Sun Tzu, classic tactics, great victories and inspiring stories, on moving battle maps.",
@@ -7660,7 +8108,7 @@ var SECTION_GROUPS = [
   ["Science, Nature & Tech", ["science", "animals", "tech"], "sci", "globe"],
   ["History, Strategy & World", ["history", "war", "geography", "economics"], "his", "layers"],
   ["Fantasy & Anime", ["fantasy"], "fan", "star"],
-  ["Life, Home & Work", ["life", "kitchen", "sales", "claude"], "life", "heart"],
+  ["Life, Home & Work", ["life", "car", "kitchen", "sales", "claude"], "life", "heart"],
   ["Flying & Study", ["ppl", "gk"], "fly", "plane"]
 ];
 function secGroup(secId){ var g = null; SECTION_GROUPS.forEach(function(x){ if (x[1].indexOf(secId) >= 0) g = x; }); return g || ["More", [], "life", "book"]; }
@@ -7684,15 +8132,56 @@ function quizLeft(m){
   return S.questions.filter(function(q){ return q.cat === m.quiz.cat && !Object.prototype.hasOwnProperty.call(ans, q.id); }).length;
 }
 /* Suggestions on the Teacher home: quizzes for lessons you've finished, and short lessons to try. */
+/* Lessons rebuilt in the latest round, kept at the top of Teacher so they're easy to find and check. */
+var REVIEW_LESSONS = [["Car care", null], ["PPL Checkride", "Weather"], ["Geography", "Continents and oceans"], ["Geography", "Japan's geography"],
+  ["Geography", "Climate, seasons and maps"], ["Chips & Code", "How developers build software (and chips)"], ["Chips & Code", "How a GPU works"]];
+function reviewShelf(){
+  var all = treeIndex(), rows = [];
+  REVIEW_LESSONS.forEach(function(r){ all.forEach(function(x){
+    if (x.sec.title === r[0] && (r[1] === null || x.m.title === r[1])) rows.push(x); }); });
+  if (!rows.length) return "";
+  var shut = false; try{ shut = localStorage.getItem("aoi_review_shut_v1") === "1"; }catch(e){}
+  return '<details class="recs review"' + (shut ? '' : ' open') + ' ontoggle="try{localStorage.setItem(\'aoi_review_shut_v1\', this.open ? \'0\' : \'1\')}catch(e){}"><summary class="rhead">New &amp; changed \u00b7 for your review (' + rows.length + ')</summary>' + rows.map(function(x){
+    var st = treeState(x);
+    return '<div class="rrow g-' + x.g[2] + '"><span class="ttxt"><b>' + esc_(x.m.title) + '</b><small>' + esc_(x.sec.title) + (st === "done" ? ' \u00b7 done \u2713' : st === "progress" ? ' \u00b7 started' : ' \u00b7 new') + '</small></span><button type="button" class="btn tgo" data-tsec="' + esc_(x.sec.id) + '" data-ti="' + x.i + '">Open \u25B8</button></div>'; }).join("") + '</details>';
+}
+/* The Quiz section's "From your lessons" tab: every finished lesson that has questions. */
+function lessonQuizList(){
+  var out = [];
+  treeIndex().forEach(function(x){ if (x.m.quiz && hasQuiz(x.m.quiz.key, x.m.quiz.cat) && (treeDone(x.m) || treeState(x) !== "new")) out.push({x: x, n: quizLeft(x.m), done: treeDone(x.m)}); });
+  out.sort(function(a, b){ return (b.done - a.done) || (b.n - a.n); });
+  return out;
+}
+function renderQuizMine(){
+  var box = document.getElementById("quizMine"), list = lessonQuizList(), waiting = list.filter(function(q){ return q.done && q.n; }).length;
+  document.getElementById("qtabMineN").textContent = waiting ? "(" + waiting + ")" : "";
+  if (!list.length){ box.innerHTML = '<div class="recs"><div class="rhead">From your lessons</div><p class="qempty">Finish a lesson in Learn with Aoi and its quiz shows up here.</p></div>'; return; }
+  box.innerHTML = '<div class="recs"><div class="rhead">Quiz what you\u2019ve learned</div>' + list.map(function(q, k){
+    var S = SUBJECTS[q.x.m.quiz.key], tot = S.questions.filter(function(z){ return z.cat === q.x.m.quiz.cat; }).length;
+    return '<div class="rrow g-' + q.x.g[2] + '"><span class="ttxt"><b>' + esc_(q.x.m.title) + '</b><small>' + esc_(q.x.sec.title) + ' \u00b7 ' +
+      (q.n ? q.n + ' of ' + tot + ' waiting' : 'all ' + tot + ' answered') + (q.done ? '' : ' \u00b7 lesson started') + '</small></span>' +
+      '<button type="button" class="btn ghost" data-qmles="' + k + '">Lesson</button><button type="button" class="btn quizbtn" data-qmq="' + k + '">' + (q.n ? 'Quiz' : 'Retake') + ' \u25B8</button></div>'; }).join("") + '</div>';
+  Array.prototype.forEach.call(box.querySelectorAll("[data-qmq],[data-qmles]"), function(b){
+    b.addEventListener("click", function(){
+      var q = list[+(b.getAttribute("data-qmq") || b.getAttribute("data-qmles"))], x = q.x;
+      var open = function(){ teacherSec = x.sec.id; rememberLesson(x.sec.id, x.m.title); x.m.start(); };
+      if (b.hasAttribute("data-qmles")){ open(); return; }
+      quizReturnNext = {sec: x.sec.id, fn: open}; startModuleQuiz(x.m.quiz.key, x.m.quiz.cat);
+    });
+  });
+}
+function quizTab(mine){
+  try{ localStorage.setItem("aoi_quiztab_v1", mine ? "mine" : "all"); }catch(e){}
+  document.getElementById("quizMine").hidden = !mine; document.getElementById("quizAllWrap").hidden = mine;
+  [["qtabAll", !mine], ["qtabMine", mine]].forEach(function(t){ var el = document.getElementById(t[0]); el.classList.toggle("on", t[1]); el.setAttribute("aria-selected", t[1]); });
+  if (mine) renderQuizMine();
+}
 function recsBlock(){
-  var all = treeIndex(), quiz = [], quick = [], seenG = {};
-  all.forEach(function(x){ if (treeDone(x.m)){ var n = quizLeft(x.m); if (n) quiz.push({x: x, n: n}); } });
+  var all = treeIndex(), quick = [], seenG = {};
   all.filter(function(x){ return treeState(x) === "new" && stepCount(x.m) < 99; })
      .sort(function(a, b){ return stepCount(a.m) - stepCount(b.m); })
      .forEach(function(x){ if (quick.length < 3 && !seenG[x.g[2]]){ seenG[x.g[2]] = 1; quick.push(x); } });
-  var h = "";
-  if (quiz.length) h += '<div class="recs"><div class="rhead">Quiz what you\u2019ve learned</div>' + quiz.slice(0, 3).map(function(q){
-      return '<div class="rrow g-' + q.x.g[2] + '"><span class="ttxt"><b>' + esc_(q.x.m.title) + '</b><small>' + q.n + (q.n === 1 ? ' question' : ' questions') + ' waiting</small></span><button type="button" class="btn quizbtn" data-rq="' + esc_(q.x.m.quiz.key) + '|' + esc_(q.x.m.quiz.cat) + '">Quiz \u25B8</button></div>'; }).join("") + '</div>';
+  var h = reviewShelf();
   if (quick.length) h += '<div class="recs"><div class="rhead">Something quick</div>' + quick.map(function(x){
       return '<div class="rrow g-' + x.g[2] + '"><span class="ttxt"><b>' + esc_(x.m.title) + '</b><small>' + esc_(x.sec.title) + ' \u00b7 ' + stepCount(x.m) + ' steps</small></span><button type="button" class="btn tgo" data-tsec="' + esc_(x.sec.id) + '" data-ti="' + x.i + '">Start \u25B8</button></div>'; }).join("") + '</div>';
   return h;
@@ -8154,13 +8643,16 @@ document.getElementById("btnHint").addEventListener("click", requestHint);
 /* ---------- global wiring ---------- */
 document.getElementById("themeToggle").addEventListener("click", cycleTheme);
 function leaveQuiz(){
+  if (quizReturn){ openTeacherLib(quizReturn.sec || null); return; }
   if (session && session.type === "learn" && learnBack() === "teacher"){ openTeacherLib(teacherSec); return; }
   renderSubjectHome(); showView("subjectHome", {backTo:"quizSelect"});
 }
 document.getElementById("btnQuit").addEventListener("click", leaveQuiz);
 document.getElementById("btnNext").addEventListener("click", nextQuestion);
 document.getElementById("btnHome").addEventListener("click", leaveQuiz);
+document.getElementById("btnBackLesson").addEventListener("click", function(){ var r = quizReturn; if (r){ teacherSec = r.sec; r.fn(); } });
 document.getElementById("btnRetake").addEventListener("click", function(){
+  quizReturnNext = quizReturn;
   if (session.type === "learn" && activeSubject.key === "jp"){ jpStart(session.catId); return; }
   if (session.type === "learn"){
     var next = session.learnPart + 1 < learn.parts.length ? session.learnPart + 1 : 0;

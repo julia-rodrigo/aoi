@@ -862,6 +862,12 @@ h2,h3{ font-family:var(--font-mono); letter-spacing:.02em; }
 .contcard .ttxt{flex:1;} .contcard .ttxt small{font-weight:800; color:var(--gc); text-transform:uppercase; letter-spacing:.06em;} .contcard .ttxt b{font-size:15px;}
 .contcard .tgo{flex:0 0 auto; padding:8px 14px; width:auto;}
 .speedbtn{font-size:12px; font-weight:800; min-width:40px;}
+.quizbtn{background:#16a34a!important; color:#fff!important; border-color:#15803d!important;}
+.recs{border:2px solid var(--line); border-radius:14px!important; background:var(--surface); overflow:hidden;}
+.rhead{padding:8px 12px; font-size:12px; font-weight:800; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); background:var(--surface-2);}
+.rrow{display:flex; align-items:center; gap:10px; padding:8px 10px 8px 12px; border-top:1px solid var(--line); border-left:6px solid var(--gc);}
+.rrow .ttxt{flex:1; min-width:0;} .rrow .btn{flex:0 0 auto; width:auto; padding:7px 12px; font-size:13px;}
+.rrow .btn.tgo{flex:0 0 auto; justify-content:center; background:var(--accent); color:var(--accent-fg); font-weight:800; border-radius:10px!important;}
 /* Home: grouped, colour-coded cards */
 .hubsec{margin:14px 2px 6px; font-size:13px; letter-spacing:.1em; text-transform:uppercase; font-weight:800; color:var(--gc);}
 .hubsec:first-child{margin-top:2px;}
@@ -879,6 +885,66 @@ h2,h3{ font-family:var(--font-mono); letter-spacing:.02em; }
 svg .barrow{stroke-dasharray:1 1; animation:bdraw 6s ease-in-out 1.4s infinite;}
 @keyframes bdraw{0%,12%{stroke-dashoffset:1;} 58%,88%{stroke-dashoffset:0;} 100%{stroke-dashoffset:1;}}
 @media (prefers-reduced-motion: reduce){ .bu, svg .barrow{animation:none!important;} svg .barrow{stroke-dashoffset:0;} }
+/* ---- Professional lesson visuals: photos, maps, tool screens ---- */
+.pcard{margin:0; border-radius:16px!important; overflow:hidden; background:#0b1220; box-shadow:0 8px 24px rgba(2,6,23,.28);}
+.pimg{position:relative; aspect-ratio:3/2; overflow:hidden;}
+.pimg img{width:100%; height:100%; object-fit:cover; display:block; animation:kenburns 16s ease-in-out infinite alternate; transform-origin:55% 45%;}
+@keyframes kenburns{from{transform:scale(1);} to{transform:scale(1.12);}}
+.ptag{position:absolute; transform:translate(-50%,-50%); padding:4px 9px; font-size:12px; font-weight:800; color:#0b1220; background:#fff; border-radius:999px!important; box-shadow:0 2px 10px rgba(0,0,0,.35); white-space:nowrap; opacity:0; animation:ptag .5s ease-out forwards;}
+@keyframes ptag{from{opacity:0; transform:translate(-50%,-30%);} to{opacity:1; transform:translate(-50%,-50%);}}
+.pcard figcaption{padding:9px 12px 10px; color:#e5e7eb; font-size:12.5px; line-height:1.45; display:flex; flex-direction:column; gap:3px;}
+.pcard figcaption small{color:#94a3b8; font-size:10.5px;}
+.ppair{display:grid; grid-template-columns:1fr 1fr; gap:8px;} .ppair .pimg{aspect-ratio:1/1;}
+.pstats{display:flex; gap:8px; margin-top:10px;} .pstat{flex:1; padding:9px 10px; border-radius:12px!important; background:var(--surface-2); border:1px solid var(--line); opacity:0; animation:ainUp .5s ease-out forwards;}
+.pstat b{display:block; font-size:17px; font-weight:800;} .pstat small{font-size:11px; color:var(--muted);}
+.mapwrap{border-radius:16px!important; overflow:hidden; background:#0b2540; box-shadow:0 8px 24px rgba(2,6,23,.28);}
+.mapwrap.paper{background:#f6f1e2;}
+.pmap{display:block; width:100%; height:auto;}
+.mapwrap .mcont.mhl{filter:drop-shadow(0 0 6px rgba(255,255,255,.55));}
+.mapcap{margin:0; padding:8px 12px 0; color:#e5e7eb; font-size:12.5px;}
+.mapsrc{margin:0; padding:4px 12px 9px; color:#93a4bb; font-size:10px;}
+.paper .mapsrc{color:#7c6f55;}
+.mlegend{display:flex; flex-wrap:wrap; gap:6px 12px; padding:8px 12px 0; font-size:11.5px; color:#e5e7eb;} .mlegend i{display:inline-block; width:10px; height:10px; margin-right:5px; border-radius:3px!important; vertical-align:-1px;}
+.symlegend{display:grid; grid-template-columns:1fr 1fr; gap:6px; padding:8px 10px 0;} .symlegend span{display:flex; align-items:center; gap:6px; font-size:11.5px; color:#3b3222;} .symlegend svg{width:24px; height:24px; flex:none;}
+.pclocks{display:flex; gap:10px; margin-top:10px;} .pclock{flex:1; display:flex; flex-direction:column; align-items:center; padding:10px; border-radius:14px!important; background:#0f172a; color:#e5e7eb;} .pclock svg{width:70px; height:70px;} .pclock b{margin-top:4px; font-size:13px;} .pclock small{font-size:11px; color:#94a3b8;}
+.months{display:grid; grid-template-columns:repeat(12,1fr); gap:3px; margin-top:10px;} .months span{text-align:center; padding:8px 0; font-size:11px; font-weight:800; border-radius:6px!important; background:var(--surface-2); color:var(--muted); opacity:0; animation:ainUp .4s ease-out forwards;}
+.months span.ts{background:#4cc9f0; color:#05324a;} .months span.ty{background:#c084fc; color:#2e1065;}
+/* windows: editor, terminal, Claude Code, pull request */
+.ide, .term, .pr{border-radius:12px!important; overflow:hidden; background:#1e1e1e; color:#d4d4d4; font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace; box-shadow:0 10px 26px rgba(2,6,23,.35); text-align:left;}
+.term + .term, .ide + .term, .term + .pr, .ide + .pr{margin-top:10px;}
+.wbar{display:flex; align-items:center; gap:6px; padding:7px 10px; background:#2d2d2d; font-size:10.5px; color:#a3a3a3;} .wbar i{width:9px; height:9px; border-radius:50%!important; background:#ff5f57;} .wbar i:nth-child(2){background:#febc2e;} .wbar i:nth-child(3){background:#28c840;} .wbar span{margin-left:6px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;}
+.ide-body{display:flex; min-height:150px;}
+.ide-act{width:26px; background:#333333; display:flex; flex-direction:column; align-items:center; gap:10px; padding-top:10px;} .ide-act b{width:13px; height:13px; border:2px solid #858585; border-radius:3px!important;} .ide-act b:first-child{border-color:#fff;}
+.ide-side{width:74px; background:#252526; padding:6px 0; font-size:10px; color:#cccccc; flex:none;} .ide-side small{display:block; padding:0 8px 4px; font-size:8.5px; color:#8b8b8b; letter-spacing:.06em;} .ide-side div{padding:2px 8px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;} .ide-side div.on{background:#37373d; color:#fff;}
+.ide-main{flex:1; min-width:0; display:flex; flex-direction:column;}
+.ide-tabs{background:#252526; font-size:10px;} .ide-tabs span{display:inline-block; padding:5px 10px; background:#1e1e1e; color:#fff; border-top:2px solid #0078d4;}
+.ide-code{padding:6px 0; font-size:11px; line-height:1.55; overflow-x:auto;}
+.il{display:flex; white-space:pre; opacity:0; animation:afade .35s ease-out forwards;} .il i{width:22px; flex:none; text-align:right; padding-right:8px; color:#6e7681; font-style:normal;} .il.cur{background:#2a2d2e;} .il.err code{text-decoration:underline wavy #f14c4c; text-underline-offset:3px;}
+.il .bp{display:inline-block; width:8px; height:8px; border-radius:50%!important; background:#e51400;}
+.ierr{margin:2px 8px 4px 30px; padding:4px 7px; font-size:10px; background:#3a1d1d; color:#f48771; border-left:2px solid #f14c4c;}
+.ihint{margin:1px 0 4px 44px; display:inline-flex; flex-direction:column; font-size:10px; background:#252526; border:1px solid #454545;} .ihint span{padding:2px 10px;} .ihint span.on{background:#04395e; color:#fff;}
+.ide-vars{border-top:1px solid #333; padding:5px 8px; font-size:10px;} .ide-vars small{color:#8b8b8b; font-size:8.5px;} .ide-vars div{display:flex; gap:8px;} .ide-vars span{color:#9cdcfe;} .ide-vars b{color:#ce9178; font-weight:400;}
+.ide-status{display:flex; gap:12px; padding:3px 10px; background:#007acc; color:#fff; font-size:9.5px;}
+.tc{color:#6a9955;} .ts{color:#ce9178;} .tk{color:#569cd6;} .tn{color:#b5cea8;} .tf{color:#dcdcaa;}
+.term{background:#0d1117;} .tbody{padding:9px 11px; font-size:11px; line-height:1.6; min-height:60px;}
+.tl{white-space:pre-wrap; word-break:break-word; opacity:0; animation:afade .3s ease-out forwards;} .tl b{color:#7ee787;}
+.t-cmd{color:#e6edf3;} .t-o{color:#c9d1d9;} .t-ok{color:#7ee787;} .t-err{color:#ff7b72;} .t-dim{color:#8b949e;} .t-add{color:#7ee787; background:rgba(46,160,67,.15);} .t-del{color:#ff7b72; background:rgba(248,81,73,.15);}
+.term.cc{background:#141413;} .ccbox{border:1px solid #d97757; border-radius:8px!important; padding:7px 10px; margin-bottom:8px; color:#e8e6dc;} .ccbox small{color:#9a978f;} .ccstar{color:#d97757; font-weight:800;}
+.t-you{color:#e8e6dc;} .t-cc{color:#e8e6dc;} .t-tool{color:#d97757;}
+.pr{background:#0d1117; color:#e6edf3; font-family:-apple-system,"Segoe UI",system-ui,sans-serif; padding:12px;}
+.prhead{display:flex; align-items:center; gap:8px; flex-wrap:wrap;} .prhead b{font-size:15px;} .prnum{color:#8b949e;} .prstate{font-size:11px; font-weight:700; padding:3px 9px; border-radius:999px!important; background:#238636; color:#fff;}
+.prsub{margin:6px 0 10px; font-size:11.5px; color:#8b949e;} .prsub code{font-family:ui-monospace,monospace; background:#1f2937; color:#79c0ff; padding:1px 5px; border-radius:5px!important;} .prsub .add{color:#3fb950;} .prsub .del{color:#f85149;}
+.prchk{padding:8px 10px; border:1px solid #30363d; border-radius:8px!important; font-size:12px;} .prchk .ok{color:#3fb950; font-weight:800; margin-right:4px;} .prchk small{display:block; color:#8b949e; margin-top:2px;}
+.prbtn{margin-top:10px; text-align:center; padding:8px; border-radius:8px!important; background:#238636; color:#fff; font-weight:700; font-size:13px;}
+.wave{display:block; width:100%; height:auto; background:#0d1117;}
+.fanspin{animation:fanspin 1.6s linear infinite; transform-box:fill-box; transform-origin:center;} @keyframes fanspin{to{transform:rotate(360deg);}}
+.gcell{animation:gcell 2.4s ease-in-out infinite;} @keyframes gcell{0%,100%{opacity:.35;} 50%{opacity:1;}}
+.vram{animation:vram 2s ease-in-out infinite;} @keyframes vram{50%{stroke:#86efac; fill:#14532d;}}
+.mrow, .mcol{animation:mhi 2.4s ease-in-out 1s infinite;} .mout{animation:mout 2.4s ease-in-out 1s infinite;}
+@keyframes mhi{40%,70%{fill:#1d4ed8; stroke:#60a5fa;}} @keyframes mout{55%,85%{fill:#15803d; stroke:#4ade80;}}
+.vstack > * + *{margin-top:10px;} .vstack > .mlegend{color:var(--fg); padding-left:2px;}
+@media (prefers-reduced-motion: reduce){ .pimg img, .fanspin, .gcell, .vram, .mrow, .mcol, .mout{animation:none!important;} .ptag, .il, .tl, .months span, .pstat{opacity:1!important; animation:none!important;} }
+.gpanel{background:#0b1220; color:#e5e7eb; padding:12px 10px;}
 /* Lesson pictures build themselves in (animateVisual). */
 @keyframes ainUp{from{opacity:0; transform:translateY(12px) scale(.97);} to{opacity:1; transform:none;}}
 @keyframes apop{0%{opacity:0; transform:scale(.3);} 70%{opacity:1; transform:scale(1.08);} 100%{opacity:1; transform:scale(1);}}
@@ -1520,6 +1586,7 @@ svg .afade{animation:afade .5s ease-out both;}
 <script src="narration/narr.js"></script>
 <script src="feedback/votes.js"></script>
 <script src="mouth/mouth.js"></script>
+<script src="images/maps/maps.js"></script>
 <script>
 /* One voice at a time. Aoi's lines, lesson narration, phrase clips and her Japanese all use
    separate audio players; whenever one starts, every other one stops, so she never talks over
@@ -2784,7 +2851,7 @@ function startLearn(catId, partIndex, backTo){
     backTo: learn.backTo, nextLabel: "Finish lesson",
     finish: function(vis){
       var subjKey = activeSubject.key, more = partIndex + 1 < parts.length;
-      lessonEnd(vis, {title: "Lesson " + (partIndex + 1) + " of " + parts.length + " done",
+      lessonEnd(vis, {title: "Lesson " + (partIndex + 1) + " of " + parts.length + " done", quiz: {fn: startLearnQuiz},
         done: function(){ markLearnDone(catId, partIndex); },
         again: function(){ useSubject(subjKey); startLearn(catId, partIndex, learn.backTo); },
         next: more ? {label: "Next lesson", fn: function(){ useSubject(subjKey); startLearn(catId, partIndex + 1, learn.backTo); }} : null});
@@ -2898,7 +2965,7 @@ function quizSay(text){
     if (run !== quizVoiceRun || views.quiz.hidden) return;
     var sp = window.aoiSpeaking && window.aoiSpeaking();
     if (sp && sp.el !== quizVoice && waited < 8000){ waited += 150; setTimeout(wait, 150); return; }
-    quizVoice.src = "audio/narr/" + clip;
+    setClip(quizVoice, "audio/narr/" + clip);
     quizVoice.onerror = function(){ if (window.aoiClipFallback) window.aoiClipFallback(quizVoice, function(){ return run === quizVoiceRun && !views.quiz.hidden; }); };
     quizVoice.play().catch(function(){});
   })();
@@ -3427,11 +3494,14 @@ function teacherFinish(){
    next:{label, fn}}. done() records progress for the module list. */
 function lessonEnd(vis, o){
   o = o || {};
+  lastDoneIn = null;
   if (o.done){ try{ o.done(); }catch(e){} }
-  var extra = o.extra || [];
+  /* "Quiz yourself": this lesson's own questions, straight away */
+  var qz = o.quiz || (lastDoneIn && hasQuiz(lastDoneIn.key, lastDoneIn.id) ? {key: lastDoneIn.key, cat: lastDoneIn.id} : null);
+  var extra = (qz ? [{label: "Quiz yourself \u25B8", primary: true, fn: qz.fn || function(){ startModuleQuiz(qz.key, qz.cat); }}] : []).concat(o.extra || []);
   vis.innerHTML = '<div class="lcard">' + lessonHero("check", o.title || "Lesson complete",
       o.sub || "Nice work! When you want to test yourself, this lesson's questions are waiting in the Quiz section.", []) +
-    '<div class="lbtns">' + extra.map(function(x, i){ return '<button class="btn" type="button" data-lend="' + i + '">' + esc_(x.label) + '</button>'; }).join("") +
+    '<div class="lbtns">' + extra.map(function(x, i){ return '<button class="btn' + (x.primary ? ' quizbtn' : '') + '" type="button" data-lend="' + i + '">' + esc_(x.label) + '</button>'; }).join("") +
     '<button class="btn" type="button" data-lend="again">Again</button>' +
     '<button class="btn primary" type="button" data-lend="more">' + esc_(o.next ? o.next.label : "More lessons") + '</button></div></div>';
   Array.prototype.forEach.call(vis.querySelectorAll("[data-lend]"), function(b){
@@ -3444,7 +3514,10 @@ function lessonEnd(vis, o){
   });
   if (window.AoiHost) window.AoiHost.line("lesson_done", {pose:"present_r", eyes:"eyes_happy"});
 }
-function markDoneIn(key, id, part){ useSubject(key); markLearnDone(id, part || 0); }
+var lastDoneIn = null;
+function markDoneIn(key, id, part){ useSubject(key); markLearnDone(id, part || 0); lastDoneIn = {key: key, id: id}; }
+function hasQuiz(key, cat){ var S = SUBJECTS[key]; return !!(S && S.questions.some(function(q){ return q.cat === cat; })); }
+function startModuleQuiz(key, cat){ if (!hasQuiz(key, cat)) return; useSubject(key); startSession("category", cat); }
 
 function teacherTapAdvance(){
   if (teacherEnded){
@@ -3593,7 +3666,7 @@ function tutorPlayCurrent(){
       else setTimeout(function(){ step(i + 1); }, q.ms || 2600);
       return;
     }
-    $tutorAudio.src = q.src;
+    setClip($tutorAudio, q.src);
     $tutorAudio.onended = function(){ step(i + 1); };
     var next = function(){ $tutorAudio.onerror = null; step(i + 1); };
     /* a clip that can't load comes from the bundled copy where there is one, else stays silent */
@@ -3677,6 +3750,7 @@ document.getElementById("teacherReplayBtn").addEventListener("click", function(e
 
 function playLesson(lesson){
   LESSON = lesson; TUTOR_LESSON = lesson.beats;
+  preloadClips(lesson.beats.reduce(function(a, b){ var n = narrFor(b.text); if (n) a.push("audio/narr/" + n[0]); if (b.audio) a.push(b.audio); return a; }, []));
   tutorIdx = 0; tutorTranscript = []; teacherEnded = false;
   clearLessonTimer();
   showView("teacherLesson", {backTo: lesson.backTo || "teacher"});
@@ -3874,7 +3948,8 @@ function subjectModules(key){
         var parts = learnParts(catQuestions(subj, c.id)), done = Math.min(learnDone(c.id), parts.length);
         return {pct: parts.length ? done / parts.length * 100 : 0, label: done >= parts.length ? "done" : done + "/" + parts.length + " lessons", done: done >= parts.length};
       },
-      start: function(){ useSubject(key); startLearn(c.id, null, "teacher"); }
+      start: function(){ useSubject(key); startLearn(c.id, null, "teacher"); },
+      quiz: {key: key, cat: c.id}
     };
   });
 }
@@ -4102,6 +4177,28 @@ function clipBundle(url, cb){
   sc.onload = sc.onerror = function(){ var w = clipBundleWaiters[url]; clipBundleWaiters[url] = true; w.forEach(function(f){ f(); }); };
   document.head.appendChild(sc);
 }
+/* Loading her voice ahead. When a lesson starts, every clip it needs starts loading at once. Where
+   clip files can't be fetched (the shared web page), the bundled copies load instead, and from then on
+   clips play straight from them, so moving to the next step never waits on a failed request. */
+var clipMode = null, CLIP_PRE = [];
+function bundledData(path){
+  var m = /audio\/(jp|narr)\/([0-9a-f]{12}\.mp3)$/.exec(path || ""); if (!m) return null;
+  var d = (window.JP_AUDIO_DATA && window.JP_AUDIO_DATA[m[2]]) || (window.NARR_AUDIO_DATA && window.NARR_AUDIO_DATA[m[2]]);
+  return d ? "data:audio/mpeg;base64," + d : null;
+}
+function clipSrc(path){ return (clipMode === "bundle" && bundledData(path)) || path; }
+/* Points an audio element at a clip, remembering which clip it is (for her lip-sync). */
+function setClip(el, path){ el.__clip = String(path).replace(/^audio\//, ""); el.src = clipSrc(path); }
+function clipBundleUrl(path){ var m = /audio\/(jp|narr)\/([0-9a-f])[0-9a-f]{11}\.mp3$/.exec(path || ""); return m ? (m[1] === "jp" ? "grammar/jpaudio.js" : "narration/narraudio_" + (parseInt(m[2], 16) >> 1) + ".js") : null; }
+function preloadClips(paths){
+  paths = paths.filter(Boolean);
+  if (clipMode === "bundle"){ var seen = {}; paths.forEach(function(p){ var u = clipBundleUrl(p); if (u && !seen[u]){ seen[u] = 1; clipBundle(u, function(){}); } }); return; }
+  CLIP_PRE = paths.slice(0, 80).map(function(p){
+    var a = new Audio(); a.preload = "auto";
+    a.onerror = function(){ if (clipMode !== "bundle" && clipBundleUrl(p)){ clipMode = "bundle"; preloadClips(paths); } };
+    a.src = p; return a;
+  });
+}
 function jpFallback(audio, shouldPlay, onFail){
   var src = audio.getAttribute("src") || "", m = /audio\/(jp|narr)\/([0-9a-f]{12}\.mp3)$/.exec(src);
   if (!m) return false;
@@ -4110,6 +4207,7 @@ function jpFallback(audio, shouldPlay, onFail){
     var d = (window.JP_AUDIO_DATA && window.JP_AUDIO_DATA[m[2]]) || (window.NARR_AUDIO_DATA && window.NARR_AUDIO_DATA[m[2]]);
     if (audio.getAttribute("src") !== src) return;
     if (!d){ if (onFail) onFail(); return; }
+    clipMode = "bundle";
     audio.src = "data:audio/mpeg;base64," + d;
     if (shouldPlay()) audio.play().catch(function(){});
   });
@@ -4126,7 +4224,7 @@ function jpPlay(clip, el, dir){
   if (el){ el.classList.add("speaking"); jpSpeakingEl = el; }
   jpAudio.onended = function(){ if (jpSpeakingEl === el) jpStopAudio(); };
   jpAudio.onerror = function(){ if (!jpFallback(jpAudio, function(){ return jpSpeakingEl === el; }) && jpSpeakingEl === el) jpStopAudio(); };
-  jpAudio.src = (dir || "audio/jp/") + clip;
+  setClip(jpAudio, (dir || "audio/jp/") + clip);
   jpAudio.play().catch(function(e){ if (e && e.name === "NotAllowedError" && jpSpeakingEl === el) jpStopAudio(); });
 }
 document.addEventListener("click", function(e){
@@ -4230,7 +4328,7 @@ function jpStartQuiz(L){
 function jpModule(L, meta, start){
   return {title:L.title, icon:L.icon, meta:meta,
     progress:function(){ useSubject("jp"); var d = learnDone(L.id) >= 1; return {pct: d ? 100 : 0, label: d ? "done ✓" : meta, done: d}; },
-    start:start};
+    start:start, quiz:{key:"jp", cat:L.id}};
 }
 
 /* ---- narrated lessons ---- */
@@ -4766,7 +4864,7 @@ function musQuiz(L){
 function musModule(L, meta, start){
   return {title:L.title, icon:"note", meta:meta,
     progress:function(){ useSubject("music"); var d = learnDone(L.id) >= 1; return {pct: d ? 100 : 0, label: d ? "done ✓" : meta, done: d}; },
-    start:start};
+    start:start, quiz:{key:"music", cat:L.id}};
 }
 
 /* --- the music view: sheet player, piano and guitar by ear --- */
@@ -6495,7 +6593,7 @@ function infoStart(L, key, tag){
 function infoModules(list, key, tag){
   return list.map(function(L){ return {title:L.title, icon:L.icon, meta:L.beats.length + " steps · voiced",
     progress:function(){ useSubject(key); var d = learnDone(L.id) >= 1; return {pct: d ? 100 : 0, label: d ? "done ✓" : L.beats.length + " steps · voiced", done: d}; },
-    start:function(){ infoStart(L, key, tag); }}; });
+    start:function(){ infoStart(L, key, tag); }, quiz:{key:key, cat:L.id}}; });
 }
 
 /* ---------- Round 5: Fantasy, Yokai & Anime; Animals & Dinosaurs; Chips & Code; herbs ----------
@@ -6798,19 +6896,19 @@ var TECH = [
  {id:"tc_gpu", title:"How a GPU works", icon:"code", blurb:"Thousands of small cores working at once: graphics, shaders, VRAM, and why AI runs on GPUs.",
   beats:[
    {text:"A GPU, graphics processing unit, is a chip built to do thousands of small calculations at the same time.",
-    visual:function(){ return crRow([{svg:R5_SVG.chip, name:"GPU", jp:"グラフィックスプロセッサー", c:"#06d6a0", facts:["parallel", "graphics", "AI"]}]); }},
+    visual:function(){ return gpanel(gpuCardSvg()) + statRow([["thousands", "of small cores"], ["at once", "parallel work"]]); }},
    {text:"A CPU has a few powerful cores that are great at doing different jobs one after another. A GPU has thousands of simpler cores that all do the same kind of job at once. That's called parallel processing.",
-    visual:function(){ return coresSvg(); }},
+    visual:function(){ return gpanel(coresSvgPro()); }},
    {text:"A Full HD screen is 1920 by 1080 pixels: over 2 million. The GPU works out the colour of every one of them 60 or more times every second.",
-    visual:function(){ return crRow([{e:"🖥️", name:"1920 × 1080", jp:"画素", ro:"gaso, pixels", c:"#4cc9f0", facts:["2,073,600 pixels", "60+ times a second"]}]); }},
+    visual:function(){ return gpanel(pixelSvg()); }},
    {text:"The graphics pipeline: 3D models are made of triangles. A vertex shader moves and turns the triangles, rasterizing turns them into pixels, and a pixel shader colours each pixel with light and textures.",
-    visual:function(){ return pipelineSvg(); }},
+    visual:function(){ return gpanel(pipelineSvgPro()); }},
    {text:"GPUs have their own fast memory, VRAM, so textures and models sit right next to the cores that need them.",
-    visual:function(){ return crRow([{e:"💾⚡", name:"VRAM", jp:"ビデオメモリ", c:"#9b5de5", facts:["very fast", "next to the cores"]}]); }},
+    visual:function(){ return gpanel(boardSvg()); }},
    {text:"AI runs on GPUs because neural networks are mostly giant matrix multiplications: the same multiply and add, millions of times over. Modern GPUs even have special matrix units, like NVIDIA's Tensor Cores, just for this.",
-    visual:function(){ return crRow([{e:"🧠✖️", name:"Matrix maths", jp:"行列計算", ro:"gyōretsu keisan", c:"#ef476f", facts:["multiply and add", "millions at once"]}]); }},
+    visual:function(){ return gpanel(matrixSvg()) + statRow([["Tensor Cores", "matrix units in NVIDIA GPUs"], ["multiply + add", "over and over"]]); }},
    {text:"Programmers talk to GPUs through APIs: Vulkan, DirectX and Apple's Metal for graphics, and CUDA, NVIDIA's platform, for general computing. And the 3D planets and heart in this app are drawn by your phone's GPU, through WebGL!",
-    visual:function(){ return r5Words([["Vulkan", "cross-platform", "graphics"], ["DirectX", "Windows", "graphics"], ["Metal", "Apple", "graphics"], ["CUDA", "NVIDIA", "general computing"], ["WebGL", "browsers", "this app's 3D"]]); }}],
+    visual:function(){ return '<div class="vstack">' + gpanel(apiStackSvg()) + ideWin({title:"planet.js — Visual Studio Code", noSide:true, tab:"planet.js", lang:"js", code:['const gl = canvas.getContext("webgl");', "gl.clearColor(0, 0, 0.2, 1);", "gl.clear(gl.COLOR_BUFFER_BIT);", "// draw the planet's triangles", "gl.drawArrays(gl.TRIANGLES, 0, count);"], cur:5, status:["main", "JavaScript", "WebGL"]}) + '</div>'; }}],
   quiz:[["A GPU is built for…", ["many small calculations at once", "one big task at a time", "storing photos", "making phone calls"], 0, "Parallel processing."],
         ["A Full HD screen has about how many pixels?", ["2 million", "2 thousand", "200 million", "20"], 0, "1920 × 1080 = 2,073,600."],
         ["A pixel shader…", ["colours each pixel", "stores files", "charges the battery", "sends Wi-Fi"], 0, "With light and textures."],
@@ -6842,21 +6940,21 @@ var TECH = [
  {id:"tc_tools", title:"How developers build software (and chips)", icon:"code", blurb:"Code, editors, compilers, Git, debuggers, SDKs, AI helpers like Claude Code, and how chips are designed.",
   beats:[
    {text:"Software starts as source code: text written in a programming language like Python, JavaScript, Swift or C.",
-    visual:function(){ return devSvg(); }},
+    visual:function(){ return '<div class="vstack">' + ideWin({title:"greet.py — hello — Visual Studio Code", files:[["greet.py", 1], ["README.md"], ["tests"]], tab:"greet.py", lang:"py", code:["# say hello", "def greet(name):", '    return "Hello, " + name', "", 'print(greet("Aoi"))'], cur:3, status:["main", "Python 3.12", "Ln 3, Col 12"]}) + termWin("Terminal", [["$", "python3 greet.py"], ["o", "Hello, Aoi"]]) + '</div>'; }},
    {text:"Developers write code in an editor or an IDE, an integrated development environment, like VS Code, Android Studio or Xcode. It highlights mistakes and helps you type.",
-    visual:function(){ return r5Words([["VS Code", "editor", "everything"], ["Android Studio", "IDE", "Android apps"], ["Xcode", "IDE", "iPhone apps"]]); }},
+    visual:function(){ return ideWin({title:"greet.py — Visual Studio Code", files:[["greet.py", 1], ["app.py"]], tab:"greet.py", lang:"py", code:["def greet(name):", '    retrun "Hello, " + name', "", "greet(na"], err:{line:2, msg:"\"retrun\" is not defined. Did you mean \"return\"?"}, hint:{line:4, items:["name", "namespace", "NameError"]}, cur:4, status:["main", "Python 3.12", "1 problem"]}); }},
    {text:"A compiler translates code into the machine instructions a chip can run. Some languages, like Python, use an interpreter, which runs the code step by step instead.",
-    visual:function(){ return flowSvg(["Source code", "Compiler", "Machine code", "Chip runs it"], ["#ffd166", "#06d6a0", "#4cc9f0", "#9b5de5"]); }},
+    visual:function(){ return '<div class="vstack">' + termWin("C: compile first, then run", [["$", "gcc hello.c -o hello"], ["dim", "# hello.c is now machine code in ./hello"], ["$", "./hello"], ["o", "Hello, world!"]]) + termWin("Python: the interpreter runs it", [["$", "python3 hello.py"], ["o", "Hello, world!"]]) + '</div>'; }},
    {text:"Git keeps every version of your code, so you can undo mistakes and work with a team. GitHub hosts Git projects online. This app lives in one!",
-    visual:function(){ return crRow([{e:"🌳", name:"Git", jp:"バージョン管理", ro:"bājon kanri", c:"#f78c6b", facts:["every version saved", "teamwork"]}]); }},
+    visual:function(){ return '<div class="vstack">' + termWin("Terminal — git", [["$", "git add src/login.py"], ["$", 'git commit -m "Fix login check"'], ["o", "[fix-login 3f2a9c1] Fix login check"], ["o", " 1 file changed, 3 insertions(+), 1 deletion(-)"], ["$", "git push"], ["ok", "To github.com:you/aoi.git  fix-login -> fix-login"]]) + prCard() + '</div>'; }},
    {text:"A debugger lets you pause a program and look inside it, line by line. Tests are small programs that check your program still works after every change.",
-    visual:function(){ return crRow([{e:"🐞🔍", name:"Debugger", jp:"デバッガー", c:"#ef476f"}, {e:"✅", name:"Tests", jp:"テスト", c:"#06d6a0"}]); }},
+    visual:function(){ return '<div class="vstack">' + ideWin({title:"total.py — Visual Studio Code (debugging)", files:[["total.py", 1], ["test_total.py"]], tab:"total.py", lang:"py", code:["def total(prices):", "    s = 0", "    for p in prices:", "        s = s + p", "    return s"], bp:4, cur:4, vars:[["prices", "[120, 80, 300]"], ["p", "80"], ["s", "120"]], status:["main", "Paused on breakpoint", "Ln 4"]}) + termWin("Terminal — tests", [["$", "pytest"], ["o", "test_total.py ......"], ["ok", "6 passed in 0.12s"]]) + '</div>'; }},
    {text:"SDKs, software development kits, give you ready-made tools for a platform, like the Android SDK for Android apps. Package managers like npm and pip fetch libraries other people wrote.",
-    visual:function(){ return r5Words([["SDK", "kit", "tools for a platform"], ["npm", "JavaScript", "packages"], ["pip", "Python", "packages"]]); }},
+    visual:function(){ return termWin("Terminal", [["$", "npm install three"], ["o", "added 1 package in 2s"], ["$", "pip install requests"], ["ok", "Successfully installed requests"], ["$", 'sdkmanager "platforms;android-35"'], ["o", "Installing Android SDK Platform 35"], ["ok", "done"]]); }},
    {text:"AI coding assistants like Claude Code can read a whole project, write code, run the tests and explain errors. This app was built that way!",
-    visual:function(){ return crRow([{e:"🤖💻", name:"Claude Code", jp:"AIコーディング", c:"#4361ee", facts:["reads the project", "writes and tests code"]}]); }},
+    visual:function(){ return claudeCodeWin(); }},
    {text:"Chips are coded too! Engineers describe circuits in hardware description languages like Verilog or VHDL, test them in simulators, try them on FPGAs, which are chips you can rewire with code, then send the design to a factory, called a foundry.",
-    visual:function(){ return flowSvg(["Verilog", "Simulate", "FPGA", "Foundry"], ["#ffd166", "#06d6a0", "#4cc9f0", "#9b5de5"]); }}],
+    visual:function(){ return '<div class="vstack">' + ideWin({title:"half_adder.v — Visual Studio Code", files:[["half_adder.v", 1], ["tb.v"]], tab:"half_adder.v", lang:"v", code:["module half_adder(", "  input  a, b,", "  output sum, carry);", "  assign sum   = a ^ b;", "  assign carry = a & b;", "endmodule"], status:["main", "Verilog", "6 lines"]}) + waveWin() + statRow([["FPGA", "rewire it with code"], ["Foundry", "makes the real chip"]]) + '</div>'; }}],
   quiz:[["A compiler…", ["turns code into machine instructions", "draws pictures", "charges phones", "stores passwords"], 0, "Interpreters run code step by step instead."],
         ["Git is for…", ["keeping every version of your code", "making music", "sending email", "drawing chips"], 0, "GitHub hosts Git projects online."],
         ["An IDE is…", ["an integrated development environment", "an internet device", "a type of chip", "a game controller"], 0, "Like Android Studio or Xcode."],
@@ -6916,6 +7014,243 @@ infoSubject("tech", "Chips & Code", TECH);
 /* LIFE was already registered as a subject before the herbs lesson joined it. */
 infoSubject("life", "Life & Skills", LIFE);
 
+/* ---------- Professional lesson visuals: real photos, accurate maps, real-looking tool screens ----------
+   Photos: NASA (public domain), in images/photos. Maps: images/maps/maps.js (Natural Earth; GSI Global
+   Map Japan), drawn as SVG with labels on top. Tool screens are drawn to look like the real apps
+   (an editor, a terminal, Claude Code, a GitHub pull request), the way the Claude Code lesson does. */
+var PHOTO = {
+  earth_east: ["earth_east.jpg", "Earth's eastern side: Africa, Europe and Asia. NASA Blue Marble, 2014.", "NASA Goddard"],
+  earth_west: ["earth_west.jpg", "The Atlantic Ocean between the Americas, Europe and Africa. NASA Blue Marble, 2007.", "NASA Goddard / Reto Stöckli"],
+  everest: ["everest.jpg", "Mount Everest and the Himalayas from the International Space Station, April 2023.", "NASA"],
+  sahara: ["sahara.jpg", "Sand dunes and plateaus of the Sahara in Algeria, from the Space Station, 2022.", "NASA"],
+  antarctica: ["antarctica.jpg", "Mountain peaks poking through the ice on Thurston Island, Antarctica, 2014.", "NASA / Operation IceBridge"],
+  fuji: ["fuji.jpg", "Snow-capped Mount Fuji from the International Space Station, December 2023.", "NASA"],
+  japan_night: ["japan_night.jpg", "Greater Tokyo at night from the Space Station, October 2025: the lights fill the flat plain around Tokyo Bay.", "NASA"],
+  typhoon: ["typhoon.jpg", "Category 4 Typhoon Halong south of Japan, from the Space Station, October 2025.", "NASA"]
+};
+/* tags: [[left %, top %, text]] pinned on the photo */
+function photoCard(key, tags){
+  var p = PHOTO[key]; if (!p) return "";
+  return '<figure class="pcard"><div class="pimg"><img src="images/photos/' + p[0] + '" alt="' + esc_(p[1]) + '">' +
+    (tags || []).map(function(t, i){ return '<span class="ptag" style="left:' + t[0] + '%;top:' + t[1] + '%;animation-delay:' + (0.8 + i * 0.35) + 's">' + esc_(t[2]) + '</span>'; }).join("") +
+    '</div><figcaption><span>' + esc_(p[1]) + '</span><small>Photo: ' + esc_(p[2]) + ' · public domain</small></figcaption></figure>';
+}
+function photoPair(a, b){ return '<div class="ppair">' + photoCard(a) + photoCard(b) + '</div>'; }
+function statRow(items){ return '<div class="pstats">' + items.map(function(x, i){ return '<div class="pstat" style="animation-delay:' + (0.3 + i * 0.15) + 's"><b>' + esc_(x[0]) + '</b><small>' + esc_(x[1]) + '</small></div>'; }).join("") + '</div>'; }
+
+/* ---- maps ---- */
+var CONT_COL = {asia:"#f6c453", africa:"#f29e4c", namerica:"#5aa9e6", samerica:"#7bc96f", europe:"#b39ddb", oceania:"#4fc3b0", antarctica:"#e8eef4"};
+var CONT_NAME = {asia:"Asia", africa:"Africa", namerica:"North America", samerica:"South America", europe:"Europe", oceania:"Oceania", antarctica:"Antarctica"};
+function mapLabel(p, text, o){
+  o = o || {};
+  return '<text x="' + p[0] + '" y="' + (p[1] + (o.dy || 0)) + '" text-anchor="middle" font-size="' + (o.s || 20) + '" font-weight="' + (o.w || 800) + '"' + (o.it ? ' font-style="italic"' : '') +
+    ' fill="' + (o.c || "#fff") + '" stroke="' + (o.halo || "#0b2540") + '" stroke-width="' + (o.hw || 4) + '" paint-order="stroke" stroke-linejoin="round">' + esc_(text) + '</text>';
+}
+/* o: {hl:[continents], labels:"continents"|[[pt, text, opts]], oceans:true, lines:[[name, colour, dash]], pins:[[pt, text]], caption} */
+function worldMap(o){
+  o = o || {}; var W = window.AOI_MAPS && AOI_MAPS.world; if (!W) return "";
+  var b = '<svg class="pmap" viewBox="0 0 ' + W.w + ' ' + W.h + '" role="img" aria-label="' + esc_(o.caption || "World map") + '"><defs><radialGradient id="ocnw" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#1c4a78"/><stop offset="1" stop-color="#0b2540"/></radialGradient></defs>' +
+    '<path d="' + W.sphere + '" fill="url(#ocnw)"/><path d="' + W.grat + '" fill="none" stroke="#fff" stroke-opacity=".09" stroke-width=".8"/>';
+  ["antarctica", "oceania", "samerica", "africa", "europe", "namerica", "asia"].forEach(function(k){
+    var on = !o.hl || o.hl.indexOf(k) >= 0;
+    b += '<path class="mcont' + (o.hl && on ? ' mhl' : '') + '" d="' + W.cont[k] + '" fill="' + (on ? CONT_COL[k] : "#36597d") + '" stroke="#0b2540" stroke-width=".7"/>';
+  });
+  (o.lines || []).forEach(function(l){ b += '<path d="' + W.lines[l[0]] + '" fill="none" stroke="' + l[1] + '" stroke-width="2"' + (l[2] ? ' stroke-dasharray="' + l[2] + '"' : '') + '/>'; });
+  if (o.labels === "continents") Object.keys(CONT_NAME).forEach(function(k){ if (!o.hl || o.hl.indexOf(k) >= 0) b += mapLabel(W.pts[k], CONT_NAME[k], {s: k === "asia" && o.hl ? 28 : 20}); });
+  if (o.oceans) [["pacific", "Pacific"], ["atlantic", "Atlantic"], ["indian", "Indian"], ["southern", "Southern"], ["arctic", "Arctic"]].forEach(function(x){
+    b += mapLabel(W.pts[x[0]], x[1] + (x[0] === "pacific" ? " Ocean" : ""), {s: x[0] === "pacific" ? 26 : 18, it: true, c: "#bfe3ff", w: 700}); });
+  (Array.isArray(o.labels) ? o.labels : []).forEach(function(l){ b += mapLabel(Array.isArray(l[0]) ? l[0] : W.pts[l[0]], l[1], l[2]); });
+  (o.pins || []).forEach(function(p){ var q = W.pts[p[0]];
+    b += '<circle cx="' + q[0] + '" cy="' + q[1] + '" r="7" fill="#ff5a5f" stroke="#fff" stroke-width="2.5"/>' + mapLabel([q[0], q[1] - 14], p[1], {s: 18, dy: 0}); });
+  return '<div class="mapwrap">' + b + '</svg>' + (o.caption ? '<p class="mapcap">' + esc_(o.caption) + '</p>' : '') + '<p class="mapsrc">Map data: Natural Earth (public domain)</p></div>';
+}
+var REG_COL = {hokkaido:"#5aa9e6", tohoku:"#7bc96f", kanto:"#f6c453", chubu:"#f29e4c", kansai:"#ef8a80", chugoku:"#b39ddb", shikoku:"#4fc3b0", kyushu:"#9bd770", okinawa:"#7fd1e8"};
+/* o: {prefs:{code: colour} to colour some prefectures (others muted), islands:true, pins:[[pt, text, kind]], river:true, caption, legend:[[colour, text]]} */
+function japanMap(o){
+  o = o || {}; var J = window.AOI_MAPS && AOI_MAPS.japan; if (!J) return "";
+  var b = '<svg class="pmap" viewBox="0 0 ' + J.w + ' ' + J.h + '" role="img" aria-label="' + esc_(o.caption || "Map of Japan") + '"><defs><radialGradient id="ocnj" cx="60%" cy="40%" r="80%"><stop offset="0" stop-color="#1c4a78"/><stop offset="1" stop-color="#0b2540"/></radialGradient></defs>' +
+    '<rect width="' + J.w + '" height="' + J.h + '" rx="14" fill="url(#ocnj)"/>' +
+    '<rect x="' + J.inset.x + '" y="' + J.inset.y + '" width="' + J.inset.w + '" height="' + J.inset.h + '" rx="8" fill="#ffffff" fill-opacity=".05" stroke="#fff" stroke-opacity=".35" stroke-dasharray="4 3"/>' +
+    '<text x="' + (J.inset.x + 8) + '" y="' + (J.inset.y + 14) + '" font-size="10" font-weight="700" fill="#bfe3ff">Okinawa</text>';
+  J.prefs.forEach(function(p){
+    var col = o.prefs ? (o.prefs[p.c] || "#36597d") : REG_COL[p.r];
+    b += '<path d="' + p.d + '" fill="' + col + '" stroke="#0b2540" stroke-width=".5"/>';
+  });
+  if (o.river){ b += '<polyline points="' + (J.shinanoLine || J.pts.shinanoLine || []).map(function(q){ return q.join(","); }).join(" ") + '" fill="none" stroke="#4cc9f0" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>'; }
+  if (o.islands) [["hokkaido", "Hokkaido"], ["honshu", "Honshu"], ["shikoku", "Shikoku"], ["kyushu", "Kyushu"]].forEach(function(x){ b += mapLabel(J.pts[x[0]], x[1], {s: 15}); });
+  (o.pins || []).forEach(function(p){ var q = J.pts[p[0]];
+    if (p[2] === "fuji") b += '<path d="M' + (q[0] - 9) + ' ' + (q[1] + 6) + ' L' + q[0] + ' ' + (q[1] - 9) + ' L' + (q[0] + 9) + ' ' + (q[1] + 6) + ' Z" fill="#fff" stroke="#0b2540" stroke-width="1.5"/>';
+    else if (p[2] === "lake") b += '<ellipse cx="' + q[0] + '" cy="' + q[1] + '" rx="4" ry="8" transform="rotate(20 ' + q[0] + ' ' + q[1] + ')" fill="#4cc9f0" stroke="#fff" stroke-width="1.5"/>';
+    else b += '<circle cx="' + q[0] + '" cy="' + q[1] + '" r="4.5" fill="#ff5a5f" stroke="#fff" stroke-width="2"/>';
+    b += mapLabel([q[0] + (p[3] || 0), q[1] + (p[4] || -14)], p[1], {s: 13, w: 800});
+  });
+  b += '</svg>';
+  var lg = o.legend ? '<div class="mlegend">' + o.legend.map(function(x){ return '<span><i style="background:' + x[0] + '"></i>' + esc_(x[1]) + '</span>'; }).join("") + '</div>' : '';
+  return '<div class="mapwrap">' + b + lg + (o.caption ? '<p class="mapcap">' + esc_(o.caption) + '</p>' : '') + '<p class="mapsrc">Map data: Global Map Japan 2016, Geospatial Information Authority of Japan</p></div>';
+}
+/* A small Japanese topographic-map sheet with the real map symbols (地図記号). */
+function mapSymbolsSheet(){
+  var sym = {
+    post: '<circle r="9" fill="#fff" stroke="#c0392b" stroke-width="2"/><path d="M-5 -4 H5 M-5 -0.5 H5 M0 -0.5 V6" stroke="#c0392b" stroke-width="2"/>',
+    shrine: '<path d="M-8 -5 H8 M-6 -2 H6 M-4 -5 V7 M4 -5 V7" stroke="#2b2d42" stroke-width="2"/>',
+    temple: '<text y="5" text-anchor="middle" font-size="15" font-weight="800" fill="#2b2d42">卍</text>',
+    school: '<text y="5" text-anchor="middle" font-size="15" font-weight="800" fill="#2b2d42">文</text>'
+  };
+  var b = '<rect width="340" height="200" rx="12" fill="#f6f1e2"/>';
+  for (var i = 0; i < 6; i++) b += '<path d="M' + (-20 + i * 14) + ' 200 C ' + (60 + i * 10) + ' ' + (120 - i * 8) + ', ' + (140 + i * 6) + ' ' + (150 - i * 12) + ', 360 ' + (60 + i * 10) + '" fill="none" stroke="#c8a97e" stroke-width="1" opacity=".7"/>';
+  b += '<path d="M0 150 C 80 140, 120 170, 200 150 S 300 120, 340 130" fill="none" stroke="#4cc9f0" stroke-width="6"/>';
+  b += '<path d="M40 0 L 120 200 M0 70 H340" stroke="#ffffff" stroke-width="7"/><path d="M40 0 L 120 200 M0 70 H340" stroke="#e76f51" stroke-width="2.5"/>';
+  [["post", 90, 52, "郵便局"], ["shrine", 210, 40, "神社"], ["temple", 270, 100, "寺"], ["school", 160, 110, "学校"]].forEach(function(s){
+    b += '<g transform="translate(' + s[1] + ',' + s[2] + ')">' + sym[s[0]] + '</g>'; });
+  var legend = [["post", "〒 in a circle", "post office · 郵便局"], ["shrine", "torii gate", "shrine · 神社"], ["temple", "卍", "Buddhist temple · 寺"], ["school", "文", "school · 学校"]];
+  return '<div class="mapwrap paper"><svg class="pmap" viewBox="0 0 340 200" role="img" aria-label="A Japanese map with map symbols">' + b + '</svg><div class="symlegend">' +
+    legend.map(function(l){ return '<span><svg viewBox="-12 -12 24 24" aria-hidden="true">' + sym[l[0]] + '</svg><b>' + esc_(l[2]) + '</b></span>'; }).join("") + '</div><p class="mapsrc">Symbols as used on maps by the Geospatial Information Authority of Japan</p></div>';
+}
+/* Two clocks for time zones. */
+function clockFace(h, m, label, sub){
+  var a = (h % 12 + m / 60) * 30, b2 = m * 6, r = Math.PI / 180;
+  var hx = 30 + 14 * Math.sin(a * r), hy = 30 - 14 * Math.cos(a * r), mx = 30 + 21 * Math.sin(b2 * r), my = 30 - 21 * Math.cos(b2 * r), t = "";
+  for (var i = 0; i < 12; i++){ var q = i * 30 * r; t += '<line x1="' + (30 + 24 * Math.sin(q)) + '" y1="' + (30 - 24 * Math.cos(q)) + '" x2="' + (30 + 27 * Math.sin(q)) + '" y2="' + (30 - 27 * Math.cos(q)) + '" stroke="#94a3b8" stroke-width="1.5"/>'; }
+  return '<div class="pclock"><svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="28" fill="#0f172a" stroke="#475569" stroke-width="2"/>' + t +
+    '<line x1="30" y1="30" x2="' + hx + '" y2="' + hy + '" stroke="#fff" stroke-width="3" stroke-linecap="round"/><line x1="30" y1="30" x2="' + mx + '" y2="' + my + '" stroke="#4cc9f0" stroke-width="2" stroke-linecap="round"/><circle cx="30" cy="30" r="2.5" fill="#fff"/></svg>' +
+    '<b>' + esc_(label) + '</b><small>' + esc_(sub) + '</small></div>';
+}
+/* Months bar for the rainy season and typhoons. */
+function monthBar(){
+  var M = ["J", "F", "M", "A", "M", "J", "J", "A", "S", "O", "N", "D"], tsuyu = [5, 6], typh = [7, 8];
+  return '<div class="months">' + M.map(function(m, i){ var c = tsuyu.indexOf(i) >= 0 ? "ts" : typh.indexOf(i) >= 0 ? "ty" : "";
+    return '<span class="' + c + '" style="animation-delay:' + (0.2 + i * 0.05) + 's">' + m + '</span>'; }).join("") + '</div>' +
+    '<div class="mlegend"><span><i style="background:#4cc9f0"></i>梅雨 tsuyu, June–July</span><span><i style="background:#c084fc"></i>台風 typhoons peak, Aug–Sep</span></div>';
+}
+
+/* ---- tool screens ---- */
+var HL_KW = {py: "def|return|import|from|if|else|elif|for|in|while|class|print|True|False|None|assert|with|as",
+  js: "const|let|var|function|return|if|else|for|new|import|from|await|async",
+  c: "int|return|include|void|char|printf|main",
+  v: "module|endmodule|input|output|wire|assign|always|begin|end|reg"};
+function hlCode(line, lang){
+  var kw = new RegExp("^(" + (HL_KW[lang] || HL_KW.py) + ")\\b"), out = "", s = line, m;
+  while (s.length){
+    if ((m = /^(#|\/\/).*/.exec(s)) && (lang !== "c" || m[0].indexOf("#include") !== 0)){ out += '<span class="tc">' + esc_(m[0]) + '</span>'; s = s.slice(m[0].length); continue; }
+    if ((m = /^("[^"]*"|'[^']*')/.exec(s))){ out += '<span class="ts">' + esc_(m[0]) + '</span>'; s = s.slice(m[0].length); continue; }
+    if ((m = kw.exec(s))){ out += '<span class="tk">' + m[0] + '</span>'; s = s.slice(m[0].length); continue; }
+    if ((m = /^\d+(\.\d+)?/.exec(s))){ out += '<span class="tn">' + m[0] + '</span>'; s = s.slice(m[0].length); continue; }
+    if ((m = /^[A-Za-z_]\w*(?=\()/.exec(s))){ out += '<span class="tf">' + m[0] + '</span>'; s = s.slice(m[0].length); continue; }
+    if ((m = /^[A-Za-z_]\w*/.exec(s))){ out += esc_(m[0]); s = s.slice(m[0].length); continue; }
+    out += esc_(s[0]); s = s.slice(1);
+  }
+  return out;
+}
+/* An editor window. o: {title, files:[[name, on]], tab, lang, code:[lines], err:{line, msg}, bp:line, cur:line, hint:{line, items}, vars:[[name, value]], status} */
+function ideWin(o){
+  var lines = o.code.map(function(l, i){ var n = i + 1;
+    return '<div class="il' + (o.cur === n ? ' cur' : '') + (o.err && o.err.line === n ? ' err' : '') + '" style="animation-delay:' + (0.25 + i * 0.07) + 's"><i>' + (o.bp === n ? '<b class="bp"></b>' : n) + '</i><code>' + hlCode(l, o.lang) + '</code></div>' +
+      (o.err && o.err.line === n ? '<div class="ierr">' + esc_(o.err.msg) + '</div>' : '') +
+      (o.hint && o.hint.line === n ? '<div class="ihint">' + o.hint.items.map(function(x, k){ return '<span class="' + (k ? '' : 'on') + '">' + esc_(x) + '</span>'; }).join("") + '</div>' : ''); }).join("");
+  return '<div class="ide"><div class="wbar"><i></i><i></i><i></i><span>' + esc_(o.title) + '</span></div><div class="ide-body">' +
+    '<div class="ide-act"><b></b><b></b><b></b><b></b></div>' +
+    (o.noSide ? '' : '<div class="ide-side"><small>EXPLORER</small>' + (o.files || []).map(function(f){ return '<div class="' + (f[1] ? 'on' : '') + '">' + esc_(f[0]) + '</div>'; }).join("") + '</div>') +
+    '<div class="ide-main"><div class="ide-tabs"><span>' + esc_(o.tab) + '</span></div><div class="ide-code">' + lines + '</div>' +
+    (o.vars ? '<div class="ide-vars"><small>VARIABLES</small>' + o.vars.map(function(v){ return '<div><span>' + esc_(v[0]) + '</span><b>' + esc_(v[1]) + '</b></div>'; }).join("") + '</div>' : '') +
+    '</div></div><div class="ide-status"><span>' + esc_((o.status || ["main", "", ""])[0]) + '</span><span>' + esc_((o.status || [])[1] || "") + '</span><span>' + esc_((o.status || [])[2] || "") + '</span></div></div>';
+}
+/* A terminal. lines: [[kind, text]] with kind "$" (a command you type), "o" (output), "ok", "err", "dim", "add", "del", "cc" (Claude Code's own lines). */
+function termWin(title, lines, cls){
+  return '<div class="term ' + (cls || '') + '"><div class="wbar"><i></i><i></i><i></i><span>' + esc_(title) + '</span></div><div class="tbody">' +
+    lines.map(function(l, i){ return '<div class="tl t-' + (l[0] === "$" ? "cmd" : l[0]) + '" style="animation-delay:' + (0.3 + i * 0.22) + 's">' + (l[0] === "$" ? '<b>$</b> ' : '') + esc_(l[1]) + '</div>'; }).join("") + '</div></div>';
+}
+/* Claude Code in a terminal, as it looks: the welcome box, your request, then its tool calls. */
+function claudeCodeWin(){
+  return '<div class="term cc"><div class="wbar"><i></i><i></i><i></i><span>~/aoi — claude</span></div><div class="tbody">' +
+    '<div class="ccbox tl" style="animation-delay:.2s"><span class="ccstar">✻</span> Welcome to <b>Claude Code</b>!<br><small>/help for help, /status for your current setup</small><br><small>cwd: /home/you/aoi</small></div>' +
+    [["you", "> fix the failing login test", .7], ["cc", "● I'll read the test and the login code first.", 1.2], ["tool", "● Read(tests/test_login.py)", 1.6], ["dim", "  ⎿  Read 42 lines", 1.8],
+     ["tool", "● Update(src/login.py)", 2.2], ["del", "  12 -  if user.password == pw:", 2.4], ["add", "  12 +  if check_password(user, pw):", 2.6],
+     ["tool", "● Bash(pytest tests/test_login.py)", 3.0], ["ok", "  ⎿  6 passed in 0.41s", 3.3], ["cc", "● Fixed: passwords are now checked with the hash, and all 6 tests pass.", 3.7]]
+    .map(function(l){ return '<div class="tl t-' + l[0] + '" style="animation-delay:' + l[2] + 's">' + esc_(l[1]) + '</div>'; }).join("") + '</div></div>';
+}
+/* A pull request card, as it looks on GitHub. */
+function prCard(){
+  return '<div class="pr"><div class="prhead"><span class="prstate">● Open</span><b>Fix login check</b><span class="prnum">#42</span></div>' +
+    '<p class="prsub"><code>you:fix-login</code> → <code>main</code> · 2 commits · 1 file changed <span class="add">+3</span> <span class="del">−1</span></p>' +
+    '<div class="prchk"><span class="ok">✓</span> All checks have passed <small>tests (6/6) · build</small></div>' +
+    '<div class="prbtn">Merge pull request</div></div>';
+}
+/* A waveform viewer, as chip designers see simulations. */
+function waveWin(){
+  var sig = [["a", "0101"], ["b", "0011"], ["sum", "0110"], ["carry", "0001"]], w = 52, b = '';
+  sig.forEach(function(s, r){ var y = 14 + r * 30, d = "M70 " + (y + (s[1][0] === "1" ? 0 : 16));
+    for (var i = 0; i < 4; i++){ var v = s[1][i] === "1" ? 0 : 16, x = 70 + i * w; d += " L" + x + " " + (y + v) + " L" + (x + w) + " " + (y + v); }
+    b += '<text x="58" y="' + (y + 12) + '" text-anchor="end" font-size="11" fill="#cbd5e1" font-family="ui-monospace,monospace">' + s[0] + '</text><path d="' + d + '" fill="none" stroke="#34d399" stroke-width="2"/>'; });
+  for (var i = 0; i <= 4; i++) b += '<line x1="' + (70 + i * w) + '" y1="6" x2="' + (70 + i * w) + '" y2="128" stroke="#334155" stroke-dasharray="2 3"/>';
+  return '<div class="term"><div class="wbar"><i></i><i></i><i></i><span>Simulation — half_adder</span></div><svg class="wave" viewBox="0 0 290 134" role="img" aria-label="Waveforms for a half adder">' + b + '</svg></div>';
+}
+
+/* ---- GPU drawings ---- */
+function gpuCardSvg(){
+  var fan = function(cx){ var bl = ""; for (var i = 0; i < 9; i++) bl += '<path d="M0 0 C 6 -8, 16 -10, 22 -4 C 14 -4, 8 -2, 0 0Z" fill="#475569" transform="rotate(' + i * 40 + ')"/>';
+    return '<g transform="translate(' + cx + ',74)"><circle r="34" fill="#0b1220" stroke="#64748b" stroke-width="2"/><g class="fanspin">' + bl + '</g><circle r="8" fill="#1e293b" stroke="#64748b"/></g>'; };
+  return '<svg class="pmap" viewBox="0 0 340 170" role="img" aria-label="A graphics card"><defs><linearGradient id="shroud" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#334155"/><stop offset="1" stop-color="#1e293b"/></linearGradient></defs>' +
+    '<rect x="10" y="24" width="300" height="100" rx="12" fill="url(#shroud)" stroke="#94a3b8" stroke-width="1.5"/>' + fan(90) + fan(200) +
+    '<rect x="250" y="40" width="48" height="12" rx="3" fill="#22d3ee" opacity=".85"/><text x="274" y="70" text-anchor="middle" font-size="10" fill="#cbd5e1" font-weight="700">GPU</text>' +
+    '<rect x="40" y="124" width="200" height="12" fill="#0f172a"/>' + Array.apply(null, Array(24)).map(function(_, i){ return '<rect x="' + (44 + i * 8) + '" y="126" width="5" height="12" fill="#eab308"/>'; }).join("") +
+    '<rect x="310" y="20" width="12" height="110" rx="2" fill="#94a3b8"/><text x="125" y="160" text-anchor="middle" font-size="10" fill="#94a3b8">PCIe connector</text><text x="316" y="150" text-anchor="middle" font-size="10" fill="#94a3b8">ports</text></svg>';
+}
+function coresSvgPro(){
+  var b = '<svg class="pmap" viewBox="0 0 340 170" role="img" aria-label="A CPU with a few big cores beside a GPU with many small cores">';
+  b += '<rect x="6" y="20" width="130" height="130" rx="10" fill="#0f172a" stroke="#64748b"/><text x="71" y="14" text-anchor="middle" font-size="11" font-weight="800" fill="#cbd5e1">CPU</text>';
+  for (var i = 0; i < 8; i++){ var x = 16 + (i % 2) * 56, y = 30 + Math.floor(i / 2) * 29; b += '<rect x="' + x + '" y="' + y + '" width="50" height="24" rx="4" fill="#3b82f6"/><text x="' + (x + 25) + '" y="' + (y + 16) + '" text-anchor="middle" font-size="9" fill="#fff" font-weight="700">core</text>'; }
+  b += '<rect x="148" y="20" width="186" height="130" rx="10" fill="#0f172a" stroke="#64748b"/><text x="241" y="14" text-anchor="middle" font-size="11" font-weight="800" fill="#cbd5e1">GPU</text>';
+  for (var r = 0; r < 14; r++) for (var c = 0; c < 22; c++) b += '<rect class="gcell" style="animation-delay:' + ((r + c) * 0.04).toFixed(2) + 's" x="' + (156 + c * 7.9) + '" y="' + (28 + r * 8.6) + '" width="6.2" height="6.8" rx="1" fill="#22c55e"/>';
+  return b + '</svg>';
+}
+function pixelSvg(){
+  var b = '<svg class="pmap" viewBox="0 0 340 190" role="img" aria-label="A screen and a close-up of its pixels"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#60a5fa"/><stop offset="1" stop-color="#fde68a"/></linearGradient><clipPath id="mag"><circle cx="262" cy="70" r="52"/></clipPath></defs>';
+  b += '<rect x="8" y="10" width="200" height="120" rx="6" fill="#0f172a"/><rect x="14" y="16" width="188" height="104" fill="url(#sky)"/><path d="M14 120 L70 64 L104 96 L140 52 L202 120 Z" fill="#334155"/><circle cx="170" cy="40" r="10" fill="#fef3c7"/>';
+  b += '<rect x="92" y="130" width="32" height="14" fill="#1e293b"/><rect x="72" y="144" width="72" height="6" rx="3" fill="#1e293b"/>';
+  b += '<line x1="150" y1="56" x2="214" y2="44" stroke="#e2e8f0" stroke-width="1.5" stroke-dasharray="3 3"/><g clip-path="url(#mag)">';
+  var cols = ["#60a5fa", "#7cb3f7", "#9cc3f2", "#334155", "#475569", "#93c5fd", "#fde68a", "#cbd5e1"];
+  for (var r = 0; r < 9; r++) for (var c = 0; c < 9; c++) b += '<rect x="' + (210 + c * 12) + '" y="' + (18 + r * 12) + '" width="11" height="11" fill="' + cols[(r * 3 + c * 5) % cols.length] + '"/>';
+  b += '</g><circle cx="262" cy="70" r="52" fill="none" stroke="#e2e8f0" stroke-width="3"/>';
+  b += '<text x="262" y="142" text-anchor="middle" font-size="11" font-weight="800" fill="currentColor">each square = 1 pixel</text>';
+  return b + '<text x="108" y="172" text-anchor="middle" font-size="12" font-weight="800" fill="currentColor">1920 × 1080 = 2,073,600 pixels</text><text x="108" y="186" text-anchor="middle" font-size="10" fill="currentColor" opacity=".7">redrawn 60+ times a second</text></svg>';
+}
+function pipelineSvgPro(){
+  var P = [[38, 30], [70, 18], [96, 44], [60, 62], [28, 70], [84, 84]], T = [[0, 1, 3], [1, 2, 3], [0, 3, 4], [3, 2, 5], [4, 3, 5]];
+  var stage = function(x, title, body){ return '<g transform="translate(' + x + ',0)"><rect x="0" y="16" width="80" height="96" rx="8" fill="#0f172a" stroke="#475569"/><text x="40" y="10" text-anchor="middle" font-size="9.5" font-weight="800" fill="currentColor">' + title + '</text><g transform="translate(-14,22) scale(.85)">' + body + '</g></g>'; };
+  var pts = P.map(function(p){ return '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="3.2" fill="#fbbf24"/>'; }).join("");
+  var wire = T.map(function(t){ return '<polygon points="' + t.map(function(k){ return P[k].join(","); }).join(" ") + '" fill="none" stroke="#38bdf8" stroke-width="1.6"/>'; }).join("") + pts;
+  var px = ""; for (var r = 0; r < 10; r++) for (var c = 0; c < 10; c++){ var x = 22 + c * 8, y = 14 + r * 7.5; var inside = (x - 62) * (x - 62) / 1600 + (y - 50) * (y - 50) / 1225 < 1;
+    px += '<rect x="' + x + '" y="' + y + '" width="7" height="6.5" fill="' + (inside ? "#38bdf8" : "#1e293b") + '"/>'; }
+  var shade = '<defs><radialGradient id="shd" cx="38%" cy="34%" r="70%"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="#7dd3fc"/><stop offset="1" stop-color="#0c4a6e"/></radialGradient></defs><circle cx="62" cy="50" r="38" fill="url(#shd)"/>';
+  return '<svg class="pmap" viewBox="0 0 352 130" role="img" aria-label="The graphics pipeline: points, triangles, pixels, shaded image">' +
+    stage(2, "1 · points", pts) + stage(90, "2 · triangles", wire) + stage(178, "3 · pixels", px) + stage(266, "4 · shaded", shade) +
+    '<path d="M84 64 h4 M172 64 h4 M260 64 h4" stroke="currentColor" stroke-width="2"/></svg>';
+}
+function boardSvg(){
+  var b = '<svg class="pmap" viewBox="0 0 340 190" role="img" aria-label="A graphics board from above: the GPU chip with memory chips around it"><rect x="10" y="10" width="320" height="170" rx="10" fill="#14532d" stroke="#22c55e" stroke-opacity=".4"/>';
+  for (var i = 0; i < 40; i++) b += '<path d="M' + (20 + (i * 37) % 300) + ' 20 v' + (10 + (i * 13) % 40) + '" stroke="#86efac" stroke-opacity=".18"/>';
+  b += '<rect x="120" y="55" width="100" height="80" rx="6" fill="#111827" stroke="#9ca3af"/><rect x="138" y="70" width="64" height="50" rx="3" fill="#374151"/><text x="170" y="100" text-anchor="middle" font-size="12" font-weight="800" fill="#e5e7eb">GPU</text>';
+  [[70, 40], [70, 85], [70, 130], [250, 40], [250, 85], [250, 130], [140, 22], [180, 22]].forEach(function(m, k){
+    var w = k > 5 ? 28 : 36, h = k > 5 ? 22 : 28; b += '<rect class="vram" style="animation-delay:' + (1 + k * 0.12) + 's" x="' + m[0] + '" y="' + m[1] + '" width="' + w + '" height="' + h + '" rx="2" fill="#0b0f19" stroke="#64748b"/>'; });
+  return b + '<text x="88" y="178" text-anchor="middle" font-size="10" font-weight="800" fill="#bbf7d0">VRAM chips</text><text x="268" y="178" text-anchor="middle" font-size="10" font-weight="800" fill="#bbf7d0">VRAM chips</text></svg>';
+}
+function matrixSvg(){
+  var cell = function(x, y, v, cls){ return '<rect x="' + x + '" y="' + y + '" width="22" height="22" rx="3" class="' + (cls || '') + '" fill="#1e293b" stroke="#475569"/><text x="' + (x + 11) + '" y="' + (y + 15) + '" text-anchor="middle" font-size="10" fill="#e2e8f0">' + v + '</text>'; };
+  var A = [[1, 2, 0], [3, 1, 2], [0, 4, 1]], B = [[2, 1, 0], [1, 0, 3], [4, 2, 1]], b = '<svg class="pmap" viewBox="0 0 340 120" role="img" aria-label="Multiplying two grids of numbers">';
+  A.forEach(function(r, i){ r.forEach(function(v, j){ b += cell(10 + j * 25, 20 + i * 25, v, i === 0 ? "mrow" : ""); }); });
+  b += '<text x="98" y="62" font-size="18" fill="currentColor">×</text>';
+  B.forEach(function(r, i){ r.forEach(function(v, j){ b += cell(118 + j * 25, 20 + i * 25, v, j === 0 ? "mcol" : ""); }); });
+  b += '<text x="206" y="62" font-size="18" fill="currentColor">=</text>';
+  for (var i = 0; i < 3; i++) for (var j = 0; j < 3; j++){ var s = 0; for (var k = 0; k < 3; k++) s += A[i][k] * B[k][j]; b += cell(226 + j * 25, 20 + i * 25, s, i === 0 && j === 0 ? "mout" : ""); }
+  return b + '<text x="170" y="112" text-anchor="middle" font-size="10.5" font-weight="700" fill="currentColor">1×2 + 2×1 + 0×4 = 4: thousands of these at once</text></svg>';
+}
+function apiStackSvg(){
+  var rows = [["Your app or game", "#334155"], ["Vulkan · DirectX · Metal · WebGL  |  CUDA", "#2563eb"], ["GPU driver", "#475569"], ["GPU", "#16a34a"]], b = '<svg class="pmap" viewBox="0 0 340 150" role="img" aria-label="Layers from app to API to driver to GPU">';
+  rows.forEach(function(r, i){ b += '<rect x="' + (20 + i * 6) + '" y="' + (10 + i * 34) + '" width="' + (300 - i * 12) + '" height="28" rx="7" fill="' + r[1] + '"/><text x="170" y="' + (29 + i * 34) + '" text-anchor="middle" font-size="11" font-weight="800" fill="#fff">' + esc_(r[0]) + '</text>'; });
+  return b + '</svg>';
+}
+
+function gpanel(svg){ return '<div class="mapwrap gpanel">' + svg + '</div>'; }
 /* ---------- Round 7: Economics, Geography, History, War & Strategy ---------- */
 /* ---------- Round 7 drawings: battle maps that move, timelines, charts ---------- */
 var SIDE = {a: "#3a86ff", b: "#e63946", c: "#2b8a3e", n: "#8d99ae"};
@@ -7033,22 +7368,22 @@ infoSubject("eco", "Economics", ECONOMICS);
 var GEOGRAPHY = [
  {id:"ge_earth", title:"Continents and oceans", icon:"globe", blurb:"The seven continents, the five oceans, and the biggest, longest and highest places on Earth.",
   beats:[
-   {text:"Most people count seven continents: Asia, Africa, North America, South America, Antarctica, Europe and Oceania, with Australia.", visual:function(){ return spotMapSvg(224, "<ellipse cx=\"70\" cy=\"62\" rx=\"48\" ry=\"32\" fill=\"#a8e06c\" stroke=\"#2b2d42\" stroke-width=\"2\"/><ellipse cx=\"102\" cy=\"138\" rx=\"24\" ry=\"34\" fill=\"#a8e06c\" stroke=\"#2b2d42\" stroke-width=\"2\"/><ellipse cx=\"176\" cy=\"52\" rx=\"20\" ry=\"16\" fill=\"#a8e06c\" stroke=\"#2b2d42\" stroke-width=\"2\"/><ellipse cx=\"182\" cy=\"112\" rx=\"28\" ry=\"36\" fill=\"#a8e06c\" stroke=\"#2b2d42\" stroke-width=\"2\"/><ellipse cx=\"250\" cy=\"62\" rx=\"58\" ry=\"34\" fill=\"#a8e06c\" stroke=\"#2b2d42\" stroke-width=\"2\"/><ellipse cx=\"292\" cy=\"146\" rx=\"26\" ry=\"16\" fill=\"#a8e06c\" stroke=\"#2b2d42\" stroke-width=\"2\"/><rect x=\"40\" y=\"196\" width=\"260\" height=\"14\" rx=\"7\" fill=\"#fff\" stroke=\"#2b2d42\" stroke-width=\"2\"/>", [[70, 62, "N. America"], [102, 138, "S. America"], [176, 50, "Europe"], [182, 112, "Africa"], [250, 62, "Asia", "#ffd166", 9], [292, 146, "Oceania"], [170, 203, "Antarctica"]], "The seven continents") ; }},
-   {text:"Asia is the biggest continent, by area and by people: more than half the world's population lives there.", visual:function(){ return spotMapSvg(224, "<ellipse cx=\"70\" cy=\"62\" rx=\"48\" ry=\"32\" fill=\"#a8e06c\" stroke=\"#2b2d42\" stroke-width=\"2\"/><ellipse cx=\"102\" cy=\"138\" rx=\"24\" ry=\"34\" fill=\"#a8e06c\" stroke=\"#2b2d42\" stroke-width=\"2\"/><ellipse cx=\"176\" cy=\"52\" rx=\"20\" ry=\"16\" fill=\"#a8e06c\" stroke=\"#2b2d42\" stroke-width=\"2\"/><ellipse cx=\"182\" cy=\"112\" rx=\"28\" ry=\"36\" fill=\"#a8e06c\" stroke=\"#2b2d42\" stroke-width=\"2\"/><ellipse cx=\"250\" cy=\"62\" rx=\"58\" ry=\"34\" fill=\"#a8e06c\" stroke=\"#2b2d42\" stroke-width=\"2\"/><ellipse cx=\"292\" cy=\"146\" rx=\"26\" ry=\"16\" fill=\"#a8e06c\" stroke=\"#2b2d42\" stroke-width=\"2\"/><rect x=\"40\" y=\"196\" width=\"260\" height=\"14\" rx=\"7\" fill=\"#fff\" stroke=\"#2b2d42\" stroke-width=\"2\"/>", [[70, 62, "N. America"], [102, 138, "S. America"], [176, 50, "Europe"], [182, 112, "Africa"], [250, 62, "Asia", "#ffd166", 9], [292, 146, "Oceania"], [170, 203, "Antarctica"]], "The seven continents") ; }},
-   {text:"There are five oceans: the Pacific, the Atlantic, the Indian, the Southern and the Arctic. The Pacific is the biggest, bigger than all the land on Earth put together.", visual:function(){ return r5Words([["太平洋", "たいへいよう", "Pacific Ocean"], ["大西洋", "たいせいよう", "Atlantic Ocean"], ["インド洋", "インドよう", "Indian Ocean"], ["大陸", "たいりく", "continent"]]); }},
-   {text:"The highest mountain is Everest, 8,849 metres, on the border of Nepal and China. The longest rivers are the Nile and the Amazon; which one wins depends on how you measure.", visual:function(){ return crRow([{"e": "🏔️", "name": "Everest", "jp": "エベレスト", "ro": "eberesuto", "facts": ["8,849 m"], "c": "#8fd6ff"}, {"e": "🌊", "name": "Nile", "jp": "ナイル川", "ro": "nairu-gawa", "facts": ["Africa"], "c": "#a8e06c"}, {"e": "🌿", "name": "Amazon", "jp": "アマゾン川", "ro": "amazon-gawa", "facts": ["South America"], "c": "#ffd166"}]); }},
-   {text:"The biggest desert is Antarctica, because a desert means very little rain or snow. The biggest hot desert is the Sahara.", visual:function(){ return crRow([{"e": "🧊", "name": "Antarctica", "jp": "南極", "ro": "nankyoku", "facts": ["largest desert"], "c": "#cfe8ff"}, {"e": "🏜️", "name": "Sahara", "jp": "サハラ砂漠", "ro": "sahara sabaku", "facts": ["largest hot desert"], "c": "#ffd166"}]); }}],
+   {text:"Most people count seven continents: Asia, Africa, North America, South America, Antarctica, Europe and Oceania, with Australia.", visual:function(){ return worldMap({labels:"continents", caption:"The seven continents, on an accurate equal-area map."}); }},
+   {text:"Asia is the biggest continent, by area and by people: more than half the world's population lives there.", visual:function(){ return '<div class="vstack">' + worldMap({hl:["asia"], labels:"continents"}) + statRow([["4.8 billion", "people live in Asia"], ["about 6 in 10", "of everyone on Earth"]]) + '</div>'; }},
+   {text:"There are five oceans: the Pacific, the Atlantic, the Indian, the Southern and the Arctic. The Pacific is the biggest, bigger than all the land on Earth put together.", visual:function(){ return '<div class="vstack">' + worldMap({oceans:true}) + statRow([["165 million km²", "the Pacific Ocean"], ["149 million km²", "all the land on Earth"]]) + '</div>'; }},
+   {text:"The highest mountain is Everest, 8,849 metres, on the border of Nepal and China. The longest rivers are the Nile and the Amazon; which one wins depends on how you measure.", visual:function(){ return '<div class="vstack">' + photoCard("everest", [[50, 30, "Mount Everest · 8,849 m"]]) + worldMap({pins:[["everest", "Everest"], ["nile", "Nile"], ["amazon", "Amazon"]]}) + '</div>'; }},
+   {text:"The biggest desert is Antarctica, because a desert means very little rain or snow. The biggest hot desert is the Sahara.", visual:function(){ return photoPair("antarctica", "sahara"); }}],
   quiz:[["The biggest continent is…", ["Asia", "Africa", "Europe", "Antarctica"], 0, "By area and population."],
         ["The biggest ocean is the…", ["Pacific", "Atlantic", "Indian", "Arctic"], 0, "太平洋."],
         ["Everest is about…", ["8,849 m", "3,776 m", "12,000 m", "1,000 m"], 0, "3,776 m is Mt Fuji."],
         ["The largest desert of all is…", ["Antarctica", "the Sahara", "the Gobi", "Arabia"], 0, "A desert means little rain or snow."]]},
  {id:"ge_japan", title:"Japan's geography", icon:"globe", blurb:"Islands, mountains, Mt Fuji, Lake Biwa and Japan's 47 prefectures.",
   beats:[
-   {text:"Japan is a long chain of islands, over 14,000 of them. Four are the main islands: Hokkaido, Honshu, Shikoku and Kyushu.", visual:function(){ return spotMapSvg(232, "<ellipse cx=\"262\" cy=\"46\" rx=\"44\" ry=\"28\" fill=\"#a8e06c\" stroke=\"#2b2d42\" stroke-width=\"2\"/><path d=\"M236 84 C220 110 200 130 170 146 C140 160 112 166 92 172 L98 184 C130 178 170 168 200 150 C226 134 246 110 254 86 Z\" fill=\"#a8e06c\" stroke=\"#2b2d42\" stroke-width=\"2\"/><ellipse cx=\"132\" cy=\"190\" rx=\"22\" ry=\"9\" fill=\"#a8e06c\" stroke=\"#2b2d42\" stroke-width=\"2\"/><ellipse cx=\"70\" cy=\"196\" rx=\"20\" ry=\"22\" fill=\"#a8e06c\" stroke=\"#2b2d42\" stroke-width=\"2\"/><path d=\"M206 140 L214 124 L222 140 Z\" fill=\"#fff\" stroke=\"#2b2d42\" stroke-width=\"2\"/>", [[262, 46, "Hokkaido"], [214, 96, "Honshu", "#ffd166", 8], [132, 190, "Shikoku"], [70, 196, "Kyushu"], [214, 124, "Mt Fuji", "#fff", 4]], "Japan's four main islands (not to scale)") ; }},
-   {text:"About three quarters of Japan is mountains, so most people live on the plains and along the coast.", visual:function(){ return spotMapSvg(232, "<ellipse cx=\"262\" cy=\"46\" rx=\"44\" ry=\"28\" fill=\"#a8e06c\" stroke=\"#2b2d42\" stroke-width=\"2\"/><path d=\"M236 84 C220 110 200 130 170 146 C140 160 112 166 92 172 L98 184 C130 178 170 168 200 150 C226 134 246 110 254 86 Z\" fill=\"#a8e06c\" stroke=\"#2b2d42\" stroke-width=\"2\"/><ellipse cx=\"132\" cy=\"190\" rx=\"22\" ry=\"9\" fill=\"#a8e06c\" stroke=\"#2b2d42\" stroke-width=\"2\"/><ellipse cx=\"70\" cy=\"196\" rx=\"20\" ry=\"22\" fill=\"#a8e06c\" stroke=\"#2b2d42\" stroke-width=\"2\"/><path d=\"M206 140 L214 124 L222 140 Z\" fill=\"#fff\" stroke=\"#2b2d42\" stroke-width=\"2\"/>", [[262, 46, "Hokkaido"], [214, 96, "Honshu", "#ffd166", 8], [132, 190, "Shikoku"], [70, 196, "Kyushu"], [214, 124, "Mt Fuji", "#fff", 4]], "Japan's four main islands (not to scale)") ; }},
-   {text:"Mt Fuji is the highest mountain, 3,776 metres. It's a volcano that last erupted in 1707.", visual:function(){ return crRow([{"e": "🗻", "name": "Mt Fuji", "jp": "富士山", "ro": "fujisan", "facts": ["3,776 m", "last erupted 1707"], "c": "#8fd6ff"}]); }},
-   {text:"Lake Biwa in Shiga is the biggest lake, and the Shinano River is the longest river, 367 kilometres.", visual:function(){ return crRow([{"e": "💧", "name": "Lake Biwa", "jp": "琵琶湖", "ro": "biwako", "facts": ["largest lake", "Shiga"], "c": "#8fd6ff"}, {"e": "🏞️", "name": "Shinano River", "jp": "信濃川", "ro": "shinano-gawa", "facts": ["longest river", "367 km"], "c": "#a8e06c"}]); }},
-   {text:"Japan has 47 prefectures: one to, Tokyo; one dō, Hokkaido; two fu, Osaka and Kyoto; and 43 ken.", visual:function(){ return r5Words([["都", "と", "Tokyo-to"], ["道", "どう", "Hokkai-do"], ["府", "ふ", "Osaka-fu, Kyoto-fu"], ["県", "けん", "43 ken"]]); }}],
+   {text:"Japan is a long chain of islands, over 14,000 of them. Four are the main islands: Hokkaido, Honshu, Shikoku and Kyushu.", visual:function(){ return '<div class="vstack">' + japanMap({islands:true, caption:"Japan's 47 prefectures, coloured by region."}) + statRow([["14,000+", "islands"], ["4", "main islands"]]) + '</div>'; }},
+   {text:"About three quarters of Japan is mountains, so most people live on the plains and along the coast.", visual:function(){ return photoCard("japan_night"); }},
+   {text:"Mt Fuji is the highest mountain, 3,776 metres. It's a volcano that last erupted in 1707.", visual:function(){ return photoCard("fuji", [[50, 30, "Mt Fuji · 3,776 m"]]); }},
+   {text:"Lake Biwa in Shiga is the biggest lake, and the Shinano River is the longest river, 367 kilometres.", visual:function(){ return japanMap({river:true, pins:[["biwa", "Lake Biwa", "lake", -40, 6], ["niigata", "Shinano River · 367 km", "dot", -30, -12], ["fuji", "Mt Fuji", "fuji", 30, 18]], caption:"Lake Biwa, the Shinano River's course, and Mt Fuji."}); }},
+   {text:"Japan has 47 prefectures: one to, Tokyo; one dō, Hokkaido; two fu, Osaka and Kyoto; and 43 ken.", visual:function(){ return japanMap({prefs:{"13":"#ff5a5f", "01":"#5aa9e6", "27":"#f6c453", "26":"#f6c453"}, pins:[["tokyo", "Tokyo-to", "dot", 34, 4], ["osaka", "Osaka-fu", "dot", -24, 18], ["kyoto", "Kyoto-fu", "dot", 0, -12], ["sapporo", "Hokkai-dō", "dot", 0, -12]], legend:[["#ff5a5f", "都 to: Tokyo"], ["#5aa9e6", "道 dō: Hokkaido"], ["#f6c453", "府 fu: Osaka, Kyoto"], ["#36597d", "県 ken: the other 43"]]}); }}],
   quiz:[["Japan's four main islands are Hokkaido, Honshu, Shikoku and…", ["Kyushu", "Okinawa", "Sado", "Awaji"], 0, "九州."],
         ["Mt Fuji is…", ["3,776 m", "8,849 m", "1,707 m", "2,000 m"], 0, "A volcano, last erupted 1707."],
         ["Japan's biggest lake is…", ["Lake Biwa", "Lake Kawaguchi", "Lake Towada", "Lake Suwa"], 0, "In Shiga."],
@@ -7066,11 +7401,11 @@ var GEOGRAPHY = [
         ["If you feel a strong quake by the sea, you should…", ["go to high ground at once", "go and look at the waves", "wait for a warning first", "stay on the beach"], 0, "Don't wait."]]},
  {id:"ge_climate", title:"Climate, seasons and maps", icon:"globe", blurb:"Climate zones, Japan's rainy season and typhoons, time zones and map symbols.",
   beats:[
-   {text:"Climate is the usual weather of a place over many years. The main zones go from tropical near the equator to dry, temperate, cold and polar.", visual:function(){ return flowSvg(["Tropical", "Dry", "Temperate", "Cold", "Polar"], ZELDA); }},
-   {text:"Most of Japan is temperate with four seasons. The rainy season, tsuyu, comes in June and July, and typhoons come most often in August and September.", visual:function(){ return crRow([{"e": "☔", "name": "Rainy season", "jp": "梅雨", "ro": "tsuyu", "facts": ["June to July"], "c": "#8fd6ff"}, {"e": "🌀", "name": "Typhoons", "jp": "台風", "ro": "taifū", "facts": ["most in Aug and Sep"], "c": "#d6c1ff"}]); }},
-   {text:"Lines of latitude run east to west and measure north or south of the equator. Lines of longitude run pole to pole and measure east or west of Greenwich in London.", visual:function(){ return r5Words([["緯度", "いど", "latitude"], ["経度", "けいど", "longitude"], ["赤道", "せきどう", "equator"]]); }},
-   {text:"The world has time zones. All of Japan uses one, UTC plus 9, so Tokyo is 9 hours ahead of London in winter.", visual:function(){ return crRow([{"e": "🕘", "name": "Japan", "jp": "日本標準時", "ro": "nihon hyōjunji", "facts": ["UTC+9", "one time zone"], "c": "#ffd166"}, {"e": "🕛", "name": "London", "jp": "", "ro": "", "facts": ["UTC+0 in winter"], "c": "#8fd6ff"}]); }},
-   {text:"Japanese maps use symbols: 〒 for a post office, ⛩ for a shrine, 卍 for a Buddhist temple, and 文 for a school.", visual:function(){ return r5Words([["〒", "ゆうびんきょく", "post office"], ["⛩", "じんじゃ", "shrine"], ["卍", "てら", "Buddhist temple"], ["文", "がっこう", "school"]]); }}],
+   {text:"Climate is the usual weather of a place over many years. The main zones go from tropical near the equator to dry, temperate, cold and polar.", visual:function(){ return worldMap({lines:[["equator", "#ff6b6b"], ["cancer", "#fbbf24", "8 5"], ["capricorn", "#fbbf24", "8 5"], ["arctic", "#93c5fd", "8 5"], ["antarctic", "#93c5fd", "8 5"]], labels:[["z_trop", "Tropical", {s:20}], ["z_dry", "Dry", {s:20}], ["z_temp", "Temperate", {s:20}], ["z_cold", "Cold", {s:20}], ["z_polar", "Polar", {s:20}]], caption:"Red: the equator. Yellow: the tropics. Blue: the polar circles."}); }},
+   {text:"Most of Japan is temperate with four seasons. The rainy season, tsuyu, comes in June and July, and typhoons come most often in August and September.", visual:function(){ return '<div class="vstack">' + photoCard("typhoon") + monthBar() + '</div>'; }},
+   {text:"Lines of latitude run east to west and measure north or south of the equator. Lines of longitude run pole to pole and measure east or west of Greenwich in London.", visual:function(){ return worldMap({lines:[["equator", "#ff6b6b"], ["prime", "#60a5fa"]], pins:[["greenwich", "Greenwich 0°"], ["tokyo", "Tokyo"]], caption:"Red: the equator, latitude 0°. Blue: the prime meridian, longitude 0°. Tokyo is at about 35.7°N, 139.7°E."}); }},
+   {text:"The world has time zones. All of Japan uses one, UTC plus 9, so Tokyo is 9 hours ahead of London in winter.", visual:function(){ return '<div class="vstack">' + worldMap({pins:[["london", "London UTC+0"], ["tokyo", "Tokyo UTC+9"]]}) + '<div class="pclocks">' + clockFace(9, 0, "London", "9:00 in winter") + clockFace(18, 0, "Tokyo", "18:00, 9 hours ahead") + '</div>' + '</div>'; }},
+   {text:"Japanese maps use symbols: 〒 for a post office, ⛩ for a shrine, 卍 for a Buddhist temple, and 文 for a school.", visual:function(){ return mapSymbolsSheet(); }}],
   quiz:[["Japan's rainy season, tsuyu, is in…", ["June and July", "December", "April only", "October"], 0, "Typhoons peak in Aug and Sep."],
         ["Latitude measures…", ["north or south of the equator", "east or west of Greenwich", "height", "time"], 0, "Longitude is east-west."],
         ["Japan's time zone is…", ["UTC+9", "UTC+0", "UTC-5", "it has five zones"], 0, "One zone for the whole country."],
@@ -7288,7 +7623,7 @@ var TEACHER_SECTIONS = [
   {id:"science", title:"Science & World", icon:"globe", blurb:"Planets to scale, real star charts, Pythagoras, compound growth and the power of 15 minutes a day. Every picture is drawn from real data.",
    modules:function(){ return SCIENCE.map(function(L){ return {title:L.title, icon:L.icon, meta:L.beats.length + " steps \u00b7 voiced" + (L.jpTopic ? " \u00b7 Japanese" : ""),
      progress:function(){ useSubject("sci"); var d = learnDone(L.id) >= 1; return {pct: d ? 100 : 0, label: d ? "done \u2713" : L.beats.length + " steps \u00b7 voiced", done: d}; },
-     start:function(){ sciStart(L); }}; }); }},
+     start:function(){ sciStart(L); }, quiz:{key:"sci", cat:L.id}}; }); }},
   {id:"production", title:"Music Production", icon:"headset", blurb:"Record, mix and master in FL Studio, and hear what guitar pedals do.",
    modules:function(){ return infoModules(PRODUCTION, "prod", "Production"); }},
   {id:"fantasy", title:"Fantasy, Yokai & Anime", icon:"star", blurb:"Dragons, yokai, isekai creatures, witches, anime genres and creature festivals, with real old pictures.",
@@ -7337,11 +7672,35 @@ function openTeacherLib(secId){
 /* The Teacher home: search, subject filters and sorting over a folder tree of every lesson.
    Subject folders > section folders > lessons; a lesson opens straight from the tree. What is
    typed, picked and opened is remembered for this visit, and which folders are open on this device. */
-var TREE = {q: "", f: "all", sort: "tree"};
+var TREE = {q: "", f: "all", sort: "tree", show: "all"};
+/* Lessons opened at least once, so "Not started yet" can leave them out. */
+var OPENED_KEY = "aoi_opened_v1";
+function openedSet(){ try{ return JSON.parse(localStorage.getItem(OPENED_KEY) || "{}") || {}; }catch(e){ return {}; } }
+function treeState(x){ if (treeDone(x.m)) return "done"; return openedSet()[x.key] ? "progress" : "new"; }
+function stepCount(m){ var n = /(\d+)\s*(steps|scenes|examples|phrases|words|lines)/.exec(m.meta || ""); return n ? +n[1] : 99; }
+function quizLeft(m){
+  if (!m.quiz || !SUBJECTS[m.quiz.key]) return 0;
+  var S = SUBJECTS[m.quiz.key], ans = loadAnswers(S);
+  return S.questions.filter(function(q){ return q.cat === m.quiz.cat && !Object.prototype.hasOwnProperty.call(ans, q.id); }).length;
+}
+/* Suggestions on the Teacher home: quizzes for lessons you've finished, and short lessons to try. */
+function recsBlock(){
+  var all = treeIndex(), quiz = [], quick = [], seenG = {};
+  all.forEach(function(x){ if (treeDone(x.m)){ var n = quizLeft(x.m); if (n) quiz.push({x: x, n: n}); } });
+  all.filter(function(x){ return treeState(x) === "new" && stepCount(x.m) < 99; })
+     .sort(function(a, b){ return stepCount(a.m) - stepCount(b.m); })
+     .forEach(function(x){ if (quick.length < 3 && !seenG[x.g[2]]){ seenG[x.g[2]] = 1; quick.push(x); } });
+  var h = "";
+  if (quiz.length) h += '<div class="recs"><div class="rhead">Quiz what you\u2019ve learned</div>' + quiz.slice(0, 3).map(function(q){
+      return '<div class="rrow g-' + q.x.g[2] + '"><span class="ttxt"><b>' + esc_(q.x.m.title) + '</b><small>' + q.n + (q.n === 1 ? ' question' : ' questions') + ' waiting</small></span><button type="button" class="btn quizbtn" data-rq="' + esc_(q.x.m.quiz.key) + '|' + esc_(q.x.m.quiz.cat) + '">Quiz \u25B8</button></div>'; }).join("") + '</div>';
+  if (quick.length) h += '<div class="recs"><div class="rhead">Something quick</div>' + quick.map(function(x){
+      return '<div class="rrow g-' + x.g[2] + '"><span class="ttxt"><b>' + esc_(x.m.title) + '</b><small>' + esc_(x.sec.title) + ' \u00b7 ' + stepCount(x.m) + ' steps</small></span><button type="button" class="btn tgo" data-tsec="' + esc_(x.sec.id) + '" data-ti="' + x.i + '">Start \u25B8</button></div>'; }).join("") + '</div>';
+  return h;
+}
 /* The last lesson opened from Teacher, so the home can offer to continue (or go on to the next). */
 var LAST_KEY = "aoi_last_lesson_v1";
 function lastLesson(){ try{ return JSON.parse(localStorage.getItem(LAST_KEY) || "null"); }catch(e){ return null; } }
-function rememberLesson(secId, title){ try{ localStorage.setItem(LAST_KEY, JSON.stringify({sec: secId, title: title, at: Date.now()})); }catch(e){} }
+function rememberLesson(secId, title){ try{ localStorage.setItem(LAST_KEY, JSON.stringify({sec: secId, title: title, at: Date.now()})); var o = openedSet(); o[secId + "/" + title] = 1; localStorage.setItem(OPENED_KEY, JSON.stringify(o)); }catch(e){} }
 function continueCard(){
   var L = lastLesson(); if (!L) return "";
   var all = treeIndex(), i = -1;
@@ -7379,11 +7738,14 @@ function renderTreeBody(){
   var q = TREE.q.trim().toLowerCase(), all = treeIndex(), html = "";
   var shown = all.filter(function(x){ return TREE.f === "all" || x.g[2] === TREE.f; });
   if (q) shown = shown.filter(function(x){ return (x.m.title + " " + (x.m.meta || "") + " " + x.sec.title + " " + x.g[0] + " " + (x.sec.blurb || "")).toLowerCase().indexOf(q) >= 0; });
-  if (q || TREE.sort !== "tree"){
+  if (TREE.show !== "all") shown = shown.filter(function(x){ return treeState(x) === TREE.show; });
+  var recs = document.getElementById("tRecs"); if (recs) recs.innerHTML = (!q && TREE.show === "all" && TREE.sort === "tree") ? recsBlock() : "";
+  if (q || TREE.sort !== "tree" || TREE.show !== "all"){
     if (TREE.sort === "az") shown.sort(function(a, b){ return a.m.title.localeCompare(b.m.title); });
     else if (TREE.sort === "loved"){ var c = fbCounts().likes; shown.sort(function(a, b){ return (c[b.key] || 0) - (c[a.key] || 0) || (fbLevel(b.key) - fbLevel(a.key)); }); }
     else if (TREE.sort === "todo") shown = shown.filter(function(x){ return !treeDone(x.m); });
-    html = '<p class="tcount">' + shown.length + (shown.length === 1 ? " lesson" : " lessons") + (q ? ' for “' + esc_(TREE.q.trim()) + '”' : '') + '</p>' +
+    var SHOWN = {done: " completed", progress: " in progress", "new": " not started yet"};
+    html = '<p class="tcount">' + shown.length + (shown.length === 1 ? " lesson" : " lessons") + (SHOWN[TREE.show] || "") + (q ? ' for “' + esc_(TREE.q.trim()) + '”' : '') + '</p>' +
       (shown.length ? '<div class="tflat">' + shown.slice(0, 200).map(function(x){ return treeRow(x, true); }).join("") + '</div>' : '<p class="sci-note">Nothing found. Try another word, or pick All.</p>');
   } else {
     var open = treeOpen();
@@ -7422,12 +7784,14 @@ function renderTeacherLib(){
         return '<button type="button" class="tchip g-' + (f[0] === "all" ? "all" : f[0]) + (TREE.f === f[0] ? ' on' : '') + '" data-tf="' + f[0] + '" aria-pressed="' + (TREE.f === f[0]) + '">' + esc_(f[1]) + '</button>'; }).join("") + '</div>' +
       '<div class="tbar"><label class="tsort">Sort <select id="tSort" aria-label="Sort lessons">' +
         [["tree", "By subject (folders)"], ["az", "A to Z"], ["loved", "Most loved"], ["todo", "Not done yet"]].map(function(o){ return '<option value="' + o[0] + '"' + (TREE.sort === o[0] ? ' selected' : '') + '>' + o[1] + '</option>'; }).join("") + '</select></label>' +
+        '<label class="tsort">Show <select id="tShow" aria-label="Which lessons to show">' + [["all", "All lessons"], ["new", "Not started yet"], ["progress", "In progress"], ["done", "Completed \u2713"]].map(function(o){ return '<option value="' + o[0] + '"' + (TREE.show === o[0] ? ' selected' : '') + '>' + o[1] + '</option>'; }).join("") + '</select></label>' +
         '<button type="button" class="tvotes" id="tVotes">' + ico("heart") + ' Loves &amp; requests</button></div>' +
-      continueCard() + '<div id="tTree"></div></div>';
+      continueCard() + '<div id="tRecs"></div><div id="tTree"></div></div>';
     renderTreeBody();
     var inp = document.getElementById("tSearch");
     inp.addEventListener("input", function(){ TREE.q = inp.value; renderTreeBody(); });
     document.getElementById("tSort").addEventListener("change", function(e){ TREE.sort = e.target.value; renderTreeBody(); });
+    document.getElementById("tShow").addEventListener("change", function(e){ TREE.show = e.target.value; renderTreeBody(); });
     document.getElementById("tVotes").addEventListener("click", openVotes);
     return;
   }
@@ -7690,6 +8054,7 @@ document.getElementById("teacherLib").addEventListener("click", function(e){
   if (g){ var sec = TEACHER_SECTIONS.filter(function(x){ return x.id === g.getAttribute("data-tsec"); })[0];
     var m = sec && sec.modules()[+g.getAttribute("data-ti")]; if (m){ rememberLesson(sec.id, m.title); m.start(); } return; }
   var o = t.closest("[data-topen]"); if (o){ openTeacherLib(o.getAttribute("data-topen")); return; }
+  var rq = t.closest("[data-rq]"); if (rq){ var kc = rq.getAttribute("data-rq").split("|"); startModuleQuiz(kc[0], kc[1]); return; }
   var f = t.closest("[data-tf]");
   if (f){ TREE.f = f.getAttribute("data-tf");
     Array.prototype.forEach.call(document.querySelectorAll("[data-tf]"), function(c){ var on = c === f; c.classList.toggle("on", on); c.setAttribute("aria-pressed", on); });

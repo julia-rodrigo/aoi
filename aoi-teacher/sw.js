@@ -1,4 +1,4 @@
-const CACHE_NAME = 'aoi-teacher-v15';
+const CACHE_NAME = 'aoi-teacher-v16';
 const CORE_ASSETS = [
   './',
   './index.html',

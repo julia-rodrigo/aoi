@@ -1,4 +1,4 @@
-const CACHE_NAME = 'aoi-teacher-v13';
+const CACHE_NAME = 'aoi-teacher-v14';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -9,6 +9,7 @@ const CORE_ASSETS = [
   './feedback/votes.js',
   './mouth/mouth.js',
   './images/maps/maps.js',
+  './images/sky/sky.js',
   './sprites/base.png',
   './sprites/blink.png',
   './sprites/eyes_determined.png',

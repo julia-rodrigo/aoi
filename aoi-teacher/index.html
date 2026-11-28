@@ -997,6 +997,25 @@ svg .barrow{stroke-dasharray:1 1; animation:bdraw 6s ease-in-out 1.4s infinite;}
 .vstack > .lcard.board{padding:0; background:none; border:0; box-shadow:none;}
 @media (prefers-reduced-motion: reduce){ .bkey, .metar span, .mdecode div, .wrow span, .adv, .brief > div, .dl, .calls > div, .r8svg .late{opacity:1!important; animation:none!important;} .r8svg .pulse, .r8svg .blink, .dl svg, .tafbar{animation:none!important;} }
 
+/* ---- Round 9: word photos, picture quiz, Aoi's Day, the Marine lesson ---- */
+.wpic{margin:0 0 10px; border-radius:14px!important; overflow:hidden; background:#0b1220; box-shadow:0 6px 18px rgba(2,6,23,.25);}
+.wpic img{display:block; width:100%; aspect-ratio:4/3; object-fit:cover; animation:kenburns 14s ease-in-out infinite alternate;}
+.wpic figcaption{padding:5px 10px 6px; font-size:10px; color:#94a3b8;}
+.jgrid .jword .wpic{margin:0 0 4px; border-radius:8px!important; box-shadow:none;} .jgrid .jword .wpic img{aspect-ratio:1/1; animation:none;}
+.qpic{margin:0 0 12px;} .qpic .wpic img{aspect-ratio:16/10;}
+.tripcard .tripHead{display:flex; align-items:center; gap:10px; margin:6px 0 10px;} .tripHead .tic{width:38px; height:38px; display:grid; place-items:center; border-radius:12px!important; background:var(--accent); color:var(--accent-fg);} .tripHead .tic svg{width:22px; height:22px;}
+.tripHead small{display:block; font-size:10.5px; font-weight:800; letter-spacing:.08em; text-transform:uppercase; color:var(--muted);} .tripHead b{font-size:18px;}
+.tripStamp{display:flex; flex-direction:column; align-items:center; padding:10px; border:2px dashed #f6c453; border-radius:14px!important; color:#f6c453; transform:rotate(-2deg);} .tripStamp small{color:var(--muted);}
+.rpg{background:#0c1a2e; padding:10px;} .rpgchest{max-width:220px; margin:0 auto;}
+.rpgmsg{margin-top:8px; padding:12px 14px; border:3px solid #f8fafc; border-radius:6px!important; background:#111a3a; color:#fff; font-size:15px; line-height:1.6; box-shadow:inset 0 0 0 2px #1e3a8a;}
+.rpgmsg p{margin:0; overflow:hidden; white-space:normal; animation:rpgtype 2.6s steps(30) .4s both;} .rpgmsg small{display:block; margin-top:6px; color:#93c5fd; font-size:11.5px;}
+@keyframes rpgtype{from{clip-path:inset(0 100% 0 0);} to{clip-path:inset(0 0 0 0);}}
+.rpgcur{display:inline-block; margin-left:4px; animation:r8blink 1s steps(2) infinite;}
+.r8svg .twinkle{animation:r8pulse 1.2s ease-in-out infinite;} .r8svg .bob{animation:bob 2.4s ease-in-out infinite;} @keyframes bob{50%{transform:translateY(5px) rotate(-1deg);}}
+.r8svg .eqb{transform-box:fill-box; transform-origin:bottom; animation:eqb .9s ease-in-out infinite alternate;} @keyframes eqb{from{transform:scaleY(.25);} to{transform:scaleY(1);}}
+.r8svg .tilt{transform-box:view-box; transform-origin:170px 70px; animation:tilt 3s ease-in-out infinite;} @keyframes tilt{0%,100%{transform:rotate(-5deg);} 50%{transform:rotate(5deg);}}
+@media (prefers-reduced-motion: reduce){ .wpic img, .rpgmsg p, .r8svg .bob, .r8svg .eqb, .r8svg .tilt, .r8svg .twinkle{animation:none!important;} }
+/* ---- end round 9 css ---- */
 /* Lesson pictures build themselves in (animateVisual). */
 @keyframes ainUp{from{opacity:0; transform:translateY(12px) scale(.97);} to{opacity:1; transform:none;}}
 @keyframes apop{0%{opacity:0; transform:scale(.3);} 70%{opacity:1; transform:scale(1.08);} 100%{opacity:1; transform:scale(1);}}
@@ -2634,6 +2653,7 @@ function showView(name, opts){
   if (name !== "teacherLesson"){ clearLessonTimer(); $tutorAudio.pause(); }
   if (name !== "quiz" && typeof quizHush === "function") quizHush();
   if (name !== "japanese"){ $jpAudio.pause(); }
+  if (name !== "daytrip" && typeof tripVoice !== "undefined"){ try{ tripVoice.pause(); }catch(e){} }
   wrapEl.classList.toggle("teachMode", !!TEACH_VIEWS[name]);
   /* The Teacher Claude Code lesson gets its own, more robust fixed-viewport positioning for
      #aoiCorner (see "body.lessonLocked" in the CSS) -- scoped to just this view, not the other
@@ -2976,6 +2996,8 @@ function renderQuestion(){
   document.getElementById("quizScoreLive").textContent = session.correct + " correct";
   document.getElementById("quizCat").textContent = CATNAME[q.cat];
   document.getElementById("quizText").textContent = q.q;
+  var qp = document.getElementById("quizPic"); if (!qp){ qp = document.createElement("div"); qp.id = "quizPic"; qp.className = "qpic"; var qt = document.getElementById("quizText"); qt.parentNode.insertBefore(qp, qt); }
+  qp.innerHTML = q.pic && typeof wordPicHtml === "function" ? wordPicHtml(q.pic.topic, q.pic.w, true) : ""; qp.hidden = !q.pic;
 
   var dots = document.getElementById("dots");
   dots.hidden = false;
@@ -4372,8 +4394,8 @@ function jpChart(name, rows, cols){
       return '<tr><th scope="row">' + esc_(r.label) + '<small>' + esc_(r.gloss) + '</small></th>' + (showC ? jpCell(r.c) : '') + (showP ? jpCell(r.p) : '') + '</tr>';
     }).join("") + '</table>';
 }
-function jpWordCard(w, cls){
-  return '<button type="button" class="jword' + (cls ? ' ' + cls : '') + '" data-clip="' + w.a + '">' + jpWord(w.jp, w.kana, w.ro, "") +
+function jpWordCard(w, cls, topic){
+  return '<button type="button" class="jword' + (cls ? ' ' + cls : '') + '" data-clip="' + w.a + '">' + (topic ? wordPicHtml(topic, w, true) : '') + jpWord(w.jp, w.kana, w.ro, "") +
     '<span class="jwen">' + esc_(w.en) + '</span></button>';
 }
 function jpCard(tag, body){
@@ -4390,6 +4412,55 @@ jpAllLessons().forEach(function(L){
   L.quiz.forEach(function(q, i){ JP_QUESTIONS.push(Q(L.id + "_" + i, L.id, q.q, q.c, q.a, q.x)); });
 });
 SUBJECTS.jp = {key:"jp", name:"Japanese", cats:JP_CATS, questions:JP_QUESTIONS, storageKey:"jp_answers_v1"};
+/* ---------- Round 9: real pictures on the Japanese word cards ----------
+   Photos: Flickr (Creative Commons, credited on the card) and NASA (public domain). Star words
+   get a drawn sky chart instead, since a photo of Polaris alone is just a dot. */
+var WORD_PIC = {"jw_animals/犬": ["images/words/dog.jpg", "tim-johnson, Flickr · CC BY 2.0"], "jw_animals/猫": ["images/words/cat.jpg", "Tim Sheerman-Chase, Flickr · CC BY 2.0"], "jw_animals/牛": ["images/words/cow.jpg", "brian.gratwicke, Flickr · CC BY 2.0"], "jw_animals/馬": ["images/words/horse.jpg", "Peter O'Connor aka anemoneprojectors, Flickr · CC BY-SA 2.0"], "jw_animals/ウサギ": ["images/words/rabbit.jpg", "Robobobobo, Flickr · CC BY-SA 2.0"], "jw_animals/熊": ["images/words/bear.jpg", "magnus.johansson10, Flickr · CC BY-SA 2.0"], "jw_animals/猿": ["images/words/monkey.jpg", ".curt., Flickr · CC BY 2.0"], "jw_animals/象": ["images/words/elephant.jpg", "Noveltyy, Flickr · CC BY 2.0"], "jw_animals/狐": ["images/words/fox.jpg", "AcrylicArtist, Flickr · CC BY 2.0"], "jw_birds/鳥": ["images/words/bird.jpg", "Ray in Manila, Flickr · CC BY 2.0"], "jw_birds/カラス": ["images/words/crow.jpg", "Dakiny, Flickr · CC BY 2.0"], "jw_birds/スズメ": ["images/words/sparrow.jpg", "Lip Kee, Flickr · CC BY-SA 2.0"], "jw_birds/ハト": ["images/words/pigeon.jpg", "RG in TLV, Flickr · CC BY 2.0"], "jw_birds/フクロウ": ["images/words/owl.jpg", "DIVA007, Flickr · CC BY 2.0"], "jw_birds/ツル": ["images/words/crane.jpg", "poplinre, Flickr · CC BY-SA 2.0"], "jw_birds/ニワトリ": ["images/words/chicken.jpg", "LollyKnit, Flickr · CC BY 2.0"], "jw_birds/アヒル": ["images/words/duck.jpg", "Infomastern, Flickr · CC BY-SA 2.0"], "jw_insects/虫": ["images/words/insect.jpg", "norio_nomura, Flickr · CC BY-SA 2.0"], "jw_insects/チョウ": ["images/words/butterfly.jpg", "rkramer62, Flickr · CC BY 2.0"], "jw_insects/ハチ": ["images/words/bee.jpg", "eleZeta, Flickr · CC BY 2.0"], "jw_insects/アリ": ["images/words/ant.jpg", "spotter_nl, Flickr · CC BY 2.0"], "jw_insects/セミ": ["images/words/cicada.jpg", "LadyDragonflyCC - >;<, Flickr · CC BY 2.0"], "jw_insects/ホタル": ["images/words/firefly.jpg", "s58y, Flickr · CC BY 2.0"], "jw_insects/トンボ": ["images/words/dragonfly.jpg", "Charles Patrick Ewing, Flickr · CC BY 2.0"], "jw_insects/テントウムシ": ["images/words/ladybird.jpg", "The Pug Father, Flickr · CC BY 2.0"], "jw_insects/蚊": ["images/words/mosquito.jpg", "dr_relling, Flickr · CC BY 2.0"], "jw_plants/植物": ["images/words/plant.jpg", "Thomas Tolkien, Flickr · CC BY 2.0"], "jw_plants/花": ["images/words/flower.jpg", "A Guy Taking Pictures, Flickr · CC BY 2.0"], "jw_plants/木": ["images/words/tree.jpg", "Javmorcas, Flickr · CC BY 2.0"], "jw_plants/葉": ["images/words/leaf.jpg", "Patrick Hoesly, Flickr · CC BY 2.0"], "jw_plants/根": ["images/words/root.jpg", "Tim Green aka atoach, Flickr · CC BY 2.0"], "jw_plants/種": ["images/words/seed.jpg", "born1945, Flickr · CC BY 2.0"], "jw_plants/桜": ["images/words/sakura.jpg", "zaimoku_woodpile, Flickr · CC BY 2.0"], "jw_plants/竹": ["images/words/bamboo.jpg", "caseyyee, Flickr · CC BY-SA 2.0"], "jw_plants/草": ["images/words/grass.jpg", "robnguyen01, Flickr · CC BY-SA 2.0"], "jw_planets/太陽": ["images/words/sun.jpg", "NASA · public domain"], "jw_planets/惑星": ["images/words/planet.jpg", "NASA · public domain"], "jw_planets/水星": ["images/words/mercury.jpg", "NASA · public domain"], "jw_planets/金星": ["images/words/venus.jpg", "NASA · public domain"], "jw_planets/地球": ["images/words/earth.jpg", "NASA · public domain"], "jw_planets/火星": ["images/words/mars.jpg", "NASA · public domain"], "jw_planets/木星": ["images/words/jupiter.jpg", "NASA · public domain"], "jw_planets/土星": ["images/words/saturn.jpg", "NASA · public domain"], "jw_planets/天王星": ["images/words/uranus.jpg", "NASA · public domain"], "jw_planets/海王星": ["images/words/neptune.jpg", "NASA · public domain"], "jw_stars/星": ["images/words/star.jpg", "NASA · public domain"], "jw_stars/天の川": ["images/words/milkyway.jpg", "YellowstoneNPS, Flickr · public domain"], "jw_stars/流れ星": ["images/words/meteor.jpg", "NASA · public domain"], "jw_stars/すばる": ["images/words/pleiades.jpg", "NASA · public domain"], "jw_stars/星座": ["svg:orion"], "jw_stars/北極星": ["svg:polaris"], "jw_stars/北斗七星": ["svg:dipper"], "jw_stars/織姫": ["svg:vega"], "jw_stars/彦星": ["svg:altair"]};
+function wordSkyChart(which){
+  var st = function(x, y, r, c){ return '<circle cx="' + x + '" cy="' + y + '" r="' + (r || 3) + '" fill="' + (c || "#fff") + '"/>'; };
+  var ln = function(pts, c){ return '<polyline points="' + pts.map(function(p){ return p.join(","); }).join(" ") + '" fill="none" stroke="' + (c || "#7dd3fc") + '" stroke-width="1.6"/>'; };
+  var lb = function(x, y, t, c, a){ return '<text x="' + x + '" y="' + y + '" font-size="12" font-weight="800" fill="' + (c || "#e2e8f0") + '" text-anchor="' + (a || "middle") + '">' + t + '</text>'; };
+  var bg = '<rect width="340" height="220" fill="#060b1a"/>';
+  for (var i = 0; i < 46; i++){ var x = (i * 73) % 340, y = (i * 131) % 220; bg += '<circle cx="' + x + '" cy="' + y + '" r="' + (i % 5 ? 0.7 : 1.1) + '" fill="#cbd5e1" opacity=".5"/>'; }
+  var b = bg;
+  if (which === "polaris" || which === "dipper"){
+    var D = [[178,140],[180,162],[214,170],[218,148],[246,152],[270,158],[296,176]];
+    b += ln([D[0], D[3], D[4], D[5], D[6]]) + ln([D[0], D[1], D[2], D[3]]) + D.map(function(p){ return st(p[0], p[1], 3.2); }).join("") +
+      lb(236, 204, "北斗七星 · Big Dipper", which === "dipper" ? "#fde047" : "#94a3b8");
+    b += '<line x1="180" y1="162" x2="170" y2="66" stroke="#fde047" stroke-width="1.6" stroke-dasharray="5 5"/>' + st(168, 56, 5.5, "#fde68a") +
+      lb(168, 40, "北極星 · Polaris", which === "polaris" ? "#fde047" : "#e2e8f0") + lb(186, 106, "× 5", "#fde68a", "start");
+  } else if (which === "vega" || which === "altair"){
+    b += '<path d="M40 0Q150 110 250 220L320 220Q200 110 110 0Z" fill="#cbd5e1" opacity=".12"/>' + lb(244, 150, "天の川", "#94a3b8");
+    b += ln([[96,58],[236,46],[150,176],[96,58]], "#64748b") + st(96, 58, 6, "#bfe9ff") + st(150, 176, 5, "#fde68a") + st(236, 46, 4.5);
+    b += lb(96, 40, "織姫 · Vega", which === "vega" ? "#fde047" : "#e2e8f0") + lb(150, 204, "彦星 · Altair", which === "altair" ? "#fde047" : "#e2e8f0") + lb(270, 40, "Deneb", "#94a3b8");
+  } else {
+    var O = [[120,50],[200,58],[150,112],[165,117],[180,122],[205,180],[115,172]];
+    b += ln([O[0], O[2], O[6]]) + ln([O[1], O[4], O[5]]) + ln([O[2], O[3], O[4]]) + ln([O[0], O[1]]) +
+      O.map(function(p, k){ return st(p[0], p[1], k === 0 ? 5 : k === 6 ? 4.6 : 3.4, k === 0 ? "#fca5a5" : k === 6 ? "#bfdbfe" : "#fff"); }).join("") +
+      lb(170, 210, "オリオン座 · Orion", "#fde047") + lb(250, 112, "三つ星 · the belt", "#cbd5e1");
+  }
+  return '<svg class="r8svg" viewBox="0 0 340 220" role="img">' + b + '</svg>';
+}
+function wordPicHtml(topic, w, small){
+  var p = WORD_PIC[topic + "/" + w.jp]; if (!p) return "";
+  if (p[0].indexOf("svg:") === 0) return '<figure class="wpic sky">' + wordSkyChart(p[0].slice(4)) + (small ? '' : '<figcaption>Sky chart drawn for Aoi</figcaption>') + '</figure>';
+  return '<figure class="wpic"><img src="' + p[0] + '" alt="' + esc_(w.en) + '" loading="lazy">' + (small ? '' : '<figcaption>Photo: ' + esc_(p[1]) + '</figcaption>') + '</figure>';
+}
+/* picture questions: "What's this in Japanese?" for every word with a photo or chart */
+JP_LEARN.topics.forEach(function(L){
+  var withPic = L.words.filter(function(w){ return WORD_PIC[L.id + "/" + w.jp]; });
+  if (withPic.length < 4) return;
+  withPic.forEach(function(w, i){
+    var others = withPic.filter(function(o){ return o !== w; });
+    var pick = [0, 1, 2].map(function(k){ return others[(i * 3 + k * 2 + 1) % others.length]; });
+    var seen = {}; pick = pick.filter(function(o){ if (seen[o.jp]) return false; seen[o.jp] = 1; return true; });
+    for (var k = 0; pick.length < 3 && k < others.length; k++) if (!seen[others[k].jp]){ seen[others[k].jp] = 1; pick.push(others[k]); }
+    var q = Q(L.id + "_pic" + i, L.id, "What's this in Japanese?", [w.jp].concat(pick.map(function(o){ return o.jp; })), 0, w.jp + " (" + w.ro + ") = " + w.en + ".");
+    q.pic = {topic: L.id, w: w};
+    JP_QUESTIONS.push(q);
+  });
+});
+/* ---- end round 9 ---- */
 function jpFind(id){ var f = null; jpAllLessons().forEach(function(L){ if (L.id === id) f = L; }); return f; }
 function jpStartQuiz(L){
   useSubject("jp");
@@ -4435,7 +4506,7 @@ function jpTopicBeats(L){
   var beats = [jpIntro(L, L.words.slice(0, 5).map(function(w){ return w.jp; }).concat(["+ more"]))];
   L.words.forEach(function(w, i){
     beats.push({text: "“" + w.ro + "”: " + w.en + ".", pose: i % 2 ? "point_l" : "point_r", eyes: null, audio: "audio/jp/" + w.a,
-      visual: jpCard(L.title + " · word " + (i + 1) + " of " + L.words.length, jpWordCard(w, "big"))});
+      visual: jpCard(L.title + " · word " + (i + 1) + " of " + L.words.length, wordPicHtml(L.id, w) + jpWordCard(w, "big"))});
   });
   L.sents.forEach(function(s, i){
     beats.push({text: s.en + (s.note ? " " + s.note : ""), pose: i % 2 ? "present_l" : "present_r", eyes: null, audio: "audio/jp/" + s.a,
@@ -4446,7 +4517,7 @@ function jpTopicBeats(L){
   return beats;
 }
 function jpTopicReview(L){
-  return '<div class="ctag">Tap a word to hear it again</div><div class="jgrid">' + L.words.map(function(w){ return jpWordCard(w); }).join("") + '</div>';
+  return '<div class="ctag">Tap a word to hear it again</div><div class="jgrid">' + L.words.map(function(w){ return jpWordCard(w, "", L.id); }).join("") + '</div>';
 }
 /* Stories come in the phrasebook's six versions (polite/casual x standard/Osaka/Kyoto) and share
    its remembered choice; songs keep their words as written. */
@@ -7079,6 +7150,21 @@ var HERB_LESSON = {id:"lf_herbs", title:"Herbs & herbal teas, safely", icon:"pot
         ["St John's wort can…", ["stop some medicines working", "cure every cold", "replace vaccines", "nothing at all"], 0, "Always tell your pharmacist."],
         ["漢方 (Kampo) is…", ["Japan's traditional herbal medicine", "a sushi style", "a martial art", "a tea ceremony"], 0, "About 148 formulas are covered by insurance."]]};
 LIFE.push(HERB_LESSON);
+/* ---------- Round 9: Senchou's treasure box ---------- */
+FANTASY.push({id:"fa_marine", title:"Senchou's treasure box: why it slaps", icon:"star", blurb:"Ahoy! Aoi gushes about Houshou Marine's song I'm Your Treasure Box, and the pirate words you can steal from it.",
+  beats:[
+   {text:"Ahoy! Today I get to talk about one of my favourite songs ever: Houshou Marine's I'm Your Treasure Box. Yes, I've been waiting for this.", visual:function(){ return r9b('A treasure chest appears!', treasureChest(true), null); }},
+   {text:"Houshou Marine is a VTuber with hololive, one of its third generation, who debuted in 2019. Her character is a pirate captain, so everyone calls her Senchou: captain.", visual:function(){ return r9b('Who is Senchou?', pirateShip(), 'Senchou (船長) = captain'); }},
+   {text:"The full title ends with a line in hiragana that reads just like a message in an old video game: you found Captain Marine in the treasure box. You open the chest, and the treasure is her!", visual:function(){ return r9b('The title is a game message', rpgBox('あなたは マリンせんちょうを たからばこからみつけた。', 'You found Captain Marine in the treasure box!'), null); }},
+   {text:"Why does it slap? It's fast, bright idol pop with a chorus that gets stuck in your head for days, and it's built for a whole crowd to shout along at a live show.", visual:function(){ return r9b('Why it slaps', hypeMeter(), 'Fast, bright, and made to sing along'); }},
+   {text:"And it's so Marine: silly and over the top, but she sings it with real heart. Funny and sincere at the same time. That balance is exactly why her fans love her.", visual:function(){ return r9b('Funny and sincere', funnySincere(), null); }},
+   {text:"Words to steal from it: 宝箱, treasure chest. 船長, captain. 海賊, pirate. And 宝鐘, treasure bell, her family name.", visual:function(){ return r5Words([["宝箱", "たからばこ", "treasure chest"], ["船長", "せんちょう", "captain"], ["海賊", "かいぞく", "pirate"], ["宝鐘", "ほうしょう", "treasure bell"]]); }},
+   {text:"Her fans call themselves 宝鐘の一味, the Houshou pirate crew. Go and give the song a listen on her official channel. Ahoy!", visual:function(){ return r9b('Join the crew', treasureChest(false), 'Ahoy! (アホイ)'); }}],
+  quiz:[["What does Senchou (船長) mean?", ["captain", "pirate", "treasure", "singer"], 0, "Marine plays a pirate captain."],
+        ["宝箱 means…", ["treasure chest", "pirate ship", "gold coin", "sea"], 0, "宝 is treasure, 箱 is box."],
+        ["Which hololive generation is Houshou Marine in?", ["the third", "the first", "the fifth", "she isn't in hololive"], 0, "She debuted in 2019."],
+        ["What's Marine's pirate greeting?", ["Ahoy!", "Konpeko!", "Yo!", "Nyanpasu!"], 0, "アホイ！"]]});
+/* ---- end round 9 ---- */
 infoSubject("fan", "Fantasy, Yokai & Anime", FANTASY);
 infoSubject("ani", "Animals & Dinosaurs", ANIMALS);
 infoSubject("tech", "Chips & Code", TECH);
@@ -7634,6 +7720,45 @@ function carRoad(motorway){
 function carCalls(){ return '<div class="calls"><div><b>UK</b><span><i>999</i> if anyone is in danger</span><span>your breakdown service (AA, RAC, Green Flag…)</span></div>' +
   '<div><b>Japan</b><span><i>110</i> police · <i>119</i> ambulance</span><span><i>#9910</i> road emergencies · <i>#8139</i> JAF</span></div></div>'; }
 
+/* ---------- Round 9: pictures for the Marine lesson (drawn here, no character art) ---------- */
+function r9b(title, scene, key){ return r8b(title, scene, key); }
+function treasureChest(open){
+  var b = '<rect width="340" height="210" fill="#0c1a2e"/><circle cx="170" cy="96" r="' + (open ? 86 : 60) + '" fill="#fbbf24" opacity=".14"/>' +
+    '<rect x="104" y="112" width="132" height="72" rx="8" fill="#92400e" stroke="#451a03" stroke-width="3"/><rect x="104" y="140" width="132" height="10" fill="#fbbf24"/><rect x="160" y="132" width="20" height="26" rx="3" fill="#fde047" stroke="#a16207" stroke-width="2"/>';
+  if (open){
+    b += '<path d="M104 112L118 58L222 58L236 112Z" fill="#b45309" stroke="#451a03" stroke-width="3"/><path d="M108 112Q170 84 232 112" fill="#fde047"/>' +
+      [[132,96],[150,90],[170,86],[190,90],[208,96],[160,100],[182,100]].map(function(p, i){ return '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="7" fill="#facc15" stroke="#a16207" stroke-width="1.5"/>'; }).join("") +
+      [[90,60],[250,52],[70,120],[270,124],[170,26]].map(function(p){ return '<path d="M' + p[0] + ' ' + (p[1] - 9) + 'L' + (p[0] + 3) + ' ' + (p[1] - 2) + 'L' + (p[0] + 10) + ' ' + p[1] + 'L' + (p[0] + 3) + ' ' + (p[1] + 2) + 'L' + p[0] + ' ' + (p[1] + 9) + 'L' + (p[0] - 3) + ' ' + (p[1] + 2) + 'L' + (p[0] - 10) + ' ' + p[1] + 'L' + (p[0] - 3) + ' ' + (p[1] - 2) + 'Z" fill="#fef9c3" class="twinkle"/>'; }).join("");
+  } else b += '<path d="M104 112Q170 72 236 112Z" fill="#b45309" stroke="#451a03" stroke-width="3"/>';
+  b += '<text x="170" y="204" font-size="12" font-weight="800" fill="#fde68a" text-anchor="middle">宝箱 · たからばこ · treasure chest</text>';
+  return '<svg class="r8svg" viewBox="0 0 340 210" role="img">' + b + '</svg>';
+}
+function pirateShip(){
+  return '<svg class="r8svg" viewBox="0 0 340 210" role="img"><rect width="340" height="210" fill="#0c1a2e"/><rect y="150" width="340" height="60" fill="#0e4f7a"/>' +
+    '<path d="M0 156q20-8 40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0" fill="none" stroke="#7dd3fc" stroke-width="2" class="wave2"/>' +
+    '<g class="bob"><path d="M90 140L250 140L232 172L108 172Z" fill="#7c2d12" stroke="#451a03" stroke-width="3"/><line x1="170" y1="140" x2="170" y2="36" stroke="#451a03" stroke-width="5"/>' +
+    '<path d="M174 44Q230 70 174 108Z" fill="#f8fafc"/><path d="M166 50Q118 76 166 112Z" fill="#e2e8f0"/><path d="M170 36L206 26L170 18Z" fill="#dc2626"/>' +
+    '<circle cx="146" cy="82" r="9" fill="#111827"/><path d="M140 80l3 3M152 80l-3 3" stroke="#f8fafc" stroke-width="1.5"/></g>' +
+    '<text x="300" y="60" font-size="22" font-weight="900" fill="#fde047" text-anchor="middle">船長</text><text x="300" y="80" font-size="11" fill="#cbd5e1" text-anchor="middle">せんちょう</text>' +
+    '<text x="44" y="60" font-size="22" font-weight="900" fill="#fca5a5" text-anchor="middle">海賊</text><text x="44" y="80" font-size="11" fill="#cbd5e1" text-anchor="middle">かいぞく</text></svg>';
+}
+function rpgBox(jp, en){
+  return '<div class="rpg"><div class="rpgchest">' + treasureChest(true) + '</div><div class="rpgmsg"><p lang="ja">' + esc_(jp) + '<span class="rpgcur">▼</span></p><small>' + esc_(en) + '</small></div></div>';
+}
+function hypeMeter(){
+  var bars = ""; for (var i = 0; i < 18; i++) bars += '<rect x="' + (20 + i * 17) + '" y="40" width="11" height="110" rx="3" fill="url(#hyg)" class="eqb" style="animation-delay:' + ((i * 0.13) % 0.9).toFixed(2) + 's"/>';
+  return '<svg class="r8svg" viewBox="0 0 340 210" role="img"><defs><linearGradient id="hyg" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#f472b6"/><stop offset="1" stop-color="#fde047"/></linearGradient></defs><rect width="340" height="210" fill="#0c1a2e"/>' + bars +
+    '<text x="60" y="182" font-size="11.5" font-weight="800" fill="#f9a8d4" text-anchor="middle">fast tempo</text><text x="170" y="182" font-size="11.5" font-weight="800" fill="#fde047" text-anchor="middle">earworm chorus</text><text x="282" y="182" font-size="11.5" font-weight="800" fill="#7dd3fc" text-anchor="middle">sing-along</text>' +
+    '<text x="170" y="28" font-size="13" font-weight="900" fill="#fff" text-anchor="middle">HYPE LEVEL: MAXIMUM</text></svg>';
+}
+function funnySincere(){
+  return '<svg class="r8svg" viewBox="0 0 340 200" role="img"><rect width="340" height="200" fill="#0c1a2e"/><path d="M170 60L150 170h40Z" fill="#475569"/>' +
+    '<g class="tilt"><line x1="60" y1="70" x2="280" y2="70" stroke="#e2e8f0" stroke-width="5" stroke-linecap="round"/><path d="M60 70l-26 46h52Z" fill="none" stroke="#94a3b8" stroke-width="2"/><path d="M280 70l-26 46h52Z" fill="none" stroke="#94a3b8" stroke-width="2"/>' +
+    '<rect x="26" y="116" width="68" height="34" rx="10" fill="#f472b6"/><text x="60" y="138" font-size="13" font-weight="900" fill="#fff" text-anchor="middle">FUNNY</text>' +
+    '<rect x="246" y="116" width="68" height="34" rx="10" fill="#38bdf8"/><text x="280" y="138" font-size="13" font-weight="900" fill="#fff" text-anchor="middle">SINCERE</text></g>' +
+    '<text x="170" y="192" font-size="12" font-weight="800" fill="#fde68a" text-anchor="middle">perfectly balanced, as Senchou intended</text></svg>';
+}
+/* ---- end round 9 ---- */
 /* ---------- Round 7: Economics, Geography, History, War & Strategy ---------- */
 /* ---------- Round 7 drawings: battle maps that move, timelines, charts ---------- */
 var SIDE = {a: "#3a86ff", b: "#e63946", c: "#2b8a3e", n: "#8d99ae"};
@@ -8133,7 +8258,7 @@ function quizLeft(m){
 }
 /* Suggestions on the Teacher home: quizzes for lessons you've finished, and short lessons to try. */
 /* Lessons rebuilt in the latest round, kept at the top of Teacher so they're easy to find and check. */
-var REVIEW_LESSONS = [["Car care", null], ["PPL Checkride", "Weather"], ["Geography", "Continents and oceans"], ["Geography", "Japan's geography"],
+var REVIEW_LESSONS = [["Fantasy, Yokai & Anime", "Senchou's treasure box: why it slaps"], ["Japanese Words", "Animals"], ["Japanese Words", "Birds"], ["Japanese Words", "Insects"], ["Japanese Words", "Plants & flowers"], ["Japanese Words", "Planets & the Sun"], ["Japanese Words", "Stars & Tanabata"], ["Car care", null], ["PPL Checkride", "Weather"], ["Geography", "Continents and oceans"], ["Geography", "Japan's geography"],
   ["Geography", "Climate, seasons and maps"], ["Chips & Code", "How developers build software (and chips)"], ["Chips & Code", "How a GPU works"]];
 function reviewShelf(){
   var all = treeIndex(), rows = [];
@@ -9119,18 +9244,37 @@ function daytripRenderTranscript(){
     return "<p>" + t.replace(/&/g, "&amp;").replace(/</g, "&lt;") + "</p>";
   }).join("");
 }
-/* Small pixel-art "postcard" mock per beat -- same mockScene/MOCK_ICONS visual language as the
-   Teacher Claude Code lesson, so a trip beat reads as an illustrated scene instead of bare text. */
-function daytripVisual(dest){
-  return '<div class="mockScene"><div class="phone"><div class="notch"></div>' +
-    '<div class="gh" style="text-align:center;">' +
-      '<div style="display:flex; justify-content:center; margin-bottom:6px; color:var(--accent-2);">' + MOCK_ICON_SM('pin', 32) + '</div>' +
-      '<h3>' + dest.place + '</h3>' +
-      '<p class="s">' + dest.kind + '</p>' +
-    '</div>' +
-    '<div class="chips" style="justify-content:center;"><span class="chip cy">' + MOCK_ICON_SM('globe', 14) + ' Aoi\'s Day</span></div>' +
-  '</div></div>';
+/* ---------- Round 9: Aoi's Day with real photos, a map pin, and her voice ---------- */
+var TRIP_PIC = [{"k": "kyoto", "g": ["images/trips/kyoto.jpg", "Martinus111, Flickr · public domain"], "s": null}, {"k": "antarctica", "g": ["images/trips/antarctica.jpg", "Christopher.Michel, Flickr · CC BY 2.0"], "s": ["images/trips/antarctica_space.jpg", "NASA · public domain"]}, {"k": "serengeti", "g": ["images/trips/serengeti.jpg", "David Berkowitz, Flickr · CC BY 2.0"], "s": null}, {"k": "reef", "g": ["images/trips/reef.jpg", "diongillard, Flickr · CC BY 2.0"], "s": ["images/trips/reef_space.jpg", "NASA · public domain"]}, {"k": "amazon", "g": ["images/trips/amazon.jpg", "CIAT International Center for Tropical Agriculture, Flickr · CC BY-SA 2.0"], "s": ["images/trips/amazon_space.jpg", "NASA · public domain"]}, {"k": "sahara", "g": ["images/trips/sahara.jpg", "Dimitry B, Flickr · CC BY 2.0"], "s": ["images/trips/sahara_space.jpg", "NASA · public domain"]}, {"k": "canyon", "g": ["images/trips/canyon.jpg", "Paul Fundenburg, Flickr · CC BY 2.0"], "s": ["images/trips/canyon_space.jpg", "NASA · public domain"]}, {"k": "wall", "g": ["images/trips/wall.jpg", "exfordy, Flickr · CC BY 2.0"], "s": null}, {"k": "reykjavik", "g": ["images/trips/reykjavik.jpg", "D-Stanley, Flickr · CC BY 2.0"], "s": null}, {"k": "galapagos", "g": ["images/trips/galapagos.jpg", "jdnx, Flickr · CC BY 2.0"], "s": ["images/trips/galapagos_space.jpg", "NASA · public domain"]}, {"k": "venice", "g": ["images/trips/venice.jpg", "Maëlick, Flickr · CC BY-SA 2.0"], "s": ["images/trips/venice_space.jpg", "NASA · public domain"]}, {"k": "petra", "g": ["images/trips/petra.jpg", "tkksummers, Flickr · CC BY-SA 2.0"], "s": null}, {"k": "machu", "g": ["images/trips/machu.jpg", "Hernan Irastorza, Flickr · CC BY-SA 2.0"], "s": null}, {"k": "mara", "g": ["images/trips/mara.jpg", "T_P_Hickey, Flickr · CC BY 2.0"], "s": null}, {"k": "fjords", "g": ["images/trips/fjords.jpg", "TravelingOtter, Flickr · CC BY-SA 2.0"], "s": ["images/trips/fjords_space.jpg", "NASA · public domain"]}, {"k": "fiordland", "g": ["images/trips/fiordland.jpg", "paul bica, Flickr · CC BY 2.0"], "s": null}, {"k": "borneo", "g": ["images/trips/borneo.jpg", "Daniel Kleeman, Flickr · CC BY 2.0"], "s": null}, {"k": "madagascar", "g": ["images/trips/madagascar.jpg", "Rod Waddington, Flickr · CC BY-SA 2.0"], "s": ["images/trips/madagascar_space.jpg", "NASA · public domain"]}, {"k": "yellowstone", "g": ["images/trips/yellowstone.jpg", "James St. John, Flickr · CC BY 2.0"], "s": null}, {"k": "alps", "g": ["images/trips/alps.jpg", "archer10 (Dennis), Flickr · CC BY-SA 2.0"], "s": ["images/trips/alps_space.jpg", "NASA · public domain"]}, {"k": "iguazu", "g": ["images/trips/iguazu.jpg", "Rod Waddington, Flickr · CC BY-SA 2.0"], "s": null}, {"k": "fuji", "g": ["images/photos/fuji.jpg", "NASA · public domain"], "s": ["images/trips/fuji_space.jpg", "NASA · public domain"]}, {"k": "smoky", "g": ["images/trips/smoky.jpg", "jody.claborn, Flickr · public domain"], "s": null}, {"k": "table", "g": null, "s": ["images/trips/table_space.jpg", "NASA · public domain"]}, {"k": "lakes", "g": null, "s": ["images/trips/lakes_space.jpg", "NASA · public domain"]}, {"k": "pantanal", "g": ["images/trips/pantanal.jpg", "berniedup, Flickr · CC BY-SA 2.0"], "s": null}, {"k": "jeju", "g": ["images/trips/jeju.jpg", "mrmin123, Flickr · CC BY-SA 2.0"], "s": null}, {"k": "maldives", "g": ["images/trips/maldives.jpg", "tempoworld.net, Flickr · CC BY-SA 2.0"], "s": ["images/trips/maldives_space.jpg", "NASA · public domain"]}];
+var TRIP_PTS = {"t_kyoto": [569.9, 90.4], "t_antarctica": [257.2, 316.4], "t_serengeti": [404.5, 180.7], "t_reef": [605.1, 220.8], "t_amazon": [228.7, 182.7], "t_sahara": [344.5, 117.1], "t_canyon": [151.3, 88], "t_wall": [531.2, 78.5], "t_reykjavik": [310.7, 34.1], "t_galapagos": [172.1, 176.7], "t_venice": [359.6, 67.9], "t_petra": [401.4, 101.1], "t_machu": [207.1, 207.7], "t_mara": [405.2, 178.7], "t_fjords": [349.7, 37.3], "t_fiordland": [607.8, 280.3], "t_borneo": [552.4, 172.5], "t_madagascar": [424.4, 222], "t_yellowstone": [163.5, 69.9], "t_alps": [352.1, 66.8], "t_iguazu": [243.8, 238.1], "t_fuji": [574.4, 89.6], "t_smoky": [199.1, 89.1], "t_table": [371.3, 257.2], "t_lakes": [206.1, 67.8], "t_pantanal": [237.3, 218.4], "t_jeju": [556.1, 94], "t_maldives": [475.7, 167]};
+var tripVoice = new Audio(), tripVoiceRun = 0;
+function tripSay(text){
+  var run = ++tripVoiceRun;
+  try{ tripVoice.pause(); }catch(e){}
+  if (!aoiVoiceOn() || !window.aoiNarrClip) return;
+  var clip = window.aoiNarrClip(text); if (!clip) return;
+  setClip(tripVoice, "audio/narr/" + clip);
+  tripVoice.onerror = function(){ if (window.aoiClipFallback) window.aoiClipFallback(tripVoice, function(){ return run === tripVoiceRun && !views.daytrip.hidden; }); };
+  tripVoice.play().catch(function(){});
 }
+function tripPhoto(p, tags){
+  if (!p) return "";
+  return '<figure class="pcard"><div class="pimg"><img src="' + p[0] + '" alt="">' + (tags || []).map(function(t, i){ return '<span class="ptag" style="left:' + t[0] + '%;top:' + t[1] + '%;animation-delay:' + (0.6 + i * 0.3) + 's">' + esc_(t[2]) + '</span>'; }).join("") +
+    '</div><figcaption><small>Photo: ' + esc_(p[1]) + '</small></figcaption></figure>';
+}
+function daytripVisual(dest, idx){
+  var di = DESTINATIONS.indexOf(dest), T = TRIP_PIC[di] || {}, g = T.g || T.s, s = T.s && T.g ? T.s : null;
+  if (window.AOI_MAPS && AOI_MAPS.world && !AOI_MAPS.world.pts.t_kyoto) Object.assign(AOI_MAPS.world.pts, TRIP_PTS);
+  var head = '<div class="tripHead"><span class="tic">' + ico("globe") + '</span><span><small>Aoi’s Day · ' + esc_(dest.kind) + '</small><b>' + esc_(dest.place) + '</b></span></div>';
+  var steps = '<div class="fdots" aria-hidden="true">' + [0, 1, 2, 3].map(function(k){ return '<i class="' + (k < idx ? "done" : k === idx ? "now" : "") + '"></i>'; }).join("") + '</div>';
+  var body;
+  if (idx === 0) body = tripPhoto(g, [[50, 16, dest.place.split(",")[0]]]);
+  else if (idx === 1) body = '<div class="vstack">' + worldMap({pins: T.k ? [["t_" + T.k, dest.place.split(",")[0]]] : [], caption: "Where Aoi went today"}) + '</div>';
+  else if (idx === 2) body = s ? tripPhoto(s, [[50, 14, "from space"]]) : tripPhoto(g);
+  else body = '<div class="vstack">' + tripPhoto(g) + '<div class="tripStamp"><b>' + esc_(dest.place) + '</b><small>' + todayKey() + ' · visited</small></div></div>';
+  return '<div class="lcard tripcard">' + steps + head + body + '</div>';
+}
+/* ---- end round 9 ---- */
 function daytripTapAdvance(){
   var dest = todayDestination();
   if (daytripIdx < dest.facts.length){ daytripIdx++; daytripRenderBeat(); }
@@ -9139,7 +9283,7 @@ function daytripRenderBeat(){
   var dest = todayDestination();
   var checked = document.getElementById("daytripChecked");
   checked.className = "explain"; checked.innerHTML = "";
-  document.getElementById("daytripVisual").innerHTML = daytripVisual(dest);
+  document.getElementById("daytripVisual").innerHTML = daytripVisual(dest, daytripIdx); animateVisual(document.getElementById("daytripVisual"));
   var text;
   var atEnd = daytripIdx >= dest.facts.length;
   if (daytripIdx === 0){
@@ -9152,6 +9296,7 @@ function daytripRenderBeat(){
   daytripTranscript.push(text);
   daytripRenderTranscript();
   if (window.AoiHost) window.AoiHost.say(text, {pose: (daytripIdx % 2 === 0) ? "present_r" : "point_r", eyes: null});
+  tripSay(text);
   window.activeLessonAdvance = atEnd ? null : daytripTapAdvance;
 }
 function renderDaytrip(){

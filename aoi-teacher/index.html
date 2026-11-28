@@ -1026,6 +1026,14 @@ svg .barrow{stroke-dasharray:1 1; animation:bdraw 6s ease-in-out 1.4s infinite;}
 .skyfacts small{display:block; font-size:10px; font-weight:800; letter-spacing:.06em; text-transform:uppercase; color:var(--muted);} .skyfacts b{font-size:13.5px;} .skyfacts span{display:block; font-size:11px; color:var(--muted);}
 @media (prefers-reduced-motion: reduce){ .skyfacts > div{opacity:1!important; animation:none!important;} }
 /* ---- end round 10 css ---- */
+/* ---- Round 11: forecasting ---- */
+.fcflow{display:flex; flex-direction:column; align-items:stretch; gap:2px; padding:12px; background:#0b1220;}
+.fcflow > div{display:flex; align-items:center; gap:10px; padding:9px 12px; border-radius:12px!important; background:#111c2e; color:#e2e8f0; font-size:13.5px; opacity:0; animation:ainUp .4s ease-out forwards;}
+.fcflow > div b{width:24px; height:24px; display:grid; place-items:center; border-radius:50%!important; background:#1e3a5f; color:#7dd3fc; font-size:12px; flex:none;}
+.fcflow > div.on{background:#fde68a; color:#3b2a00;} .fcflow > div.on b{background:#3b2a00; color:#fde68a;}
+.fcflow i{font-style:normal; text-align:center; color:#475569; font-size:12px; line-height:1;}
+@media (prefers-reduced-motion: reduce){ .fcflow > div{opacity:1!important; animation:none!important;} }
+/* ---- end round 11 css ---- */
 /* Lesson pictures build themselves in (animateVisual). */
 @keyframes ainUp{from{opacity:0; transform:translateY(12px) scale(.97);} to{opacity:1; transform:none;}}
 @keyframes apop{0%{opacity:0; transform:scale(.3);} 70%{opacity:1; transform:scale(1.08);} 100%{opacity:1; transform:scale(1);}}
@@ -2719,11 +2727,11 @@ function renderQuizSelect(){
   SUBJECTS.gk.questions.forEach(function(q){ if (Object.prototype.hasOwnProperty.call(gkAns, q.id)) gkAnswered++; });
   var more = document.getElementById("quizMore");
   more.innerHTML = "";
-  [["jp", "Japanese"], ["his", "History"], ["war", "War & Strategy"], ["geo", "Geography"], ["eco", "Economics"], ["fan", "Fantasy & Anime"], ["music", "Music"], ["prod", "Music Production"], ["sci", "Science & World"], ["ani", "Animals"], ["tech", "Chips & Code"], ["life", "Life & Skills"], ["car", "Car care"], ["sky", "Constellations"]].forEach(function(x){
+  [["jp", "Japanese"], ["his", "History"], ["war", "War & Strategy"], ["geo", "Geography"], ["eco", "Economics"], ["fan", "Fantasy & Anime"], ["music", "Music"], ["prod", "Music Production"], ["sci", "Science & World"], ["ani", "Animals"], ["tech", "Chips & Code"], ["life", "Life & Skills"], ["car", "Car care"], ["sky", "Constellations"], ["fcst", "How Forecasts Work"]].forEach(function(x){
     var sub = SUBJECTS[x[0]]; if (!sub) return;
     var ans = loadAnswers(sub), done = sub.questions.filter(function(q){ return Object.prototype.hasOwnProperty.call(ans, q.id); }).length;
     /* coloured like its folder in Teacher, with how much is answered */
-    var QG = {jp:["jp","torii"], his:["his","book"], war:["his","layers"], geo:["his","globe"], eco:["his","gauge"], fan:["fan","star"], music:["mus","note"], prod:["mus","headset"], sci:["sci","globe"], ani:["sci","globe"], tech:["sci","code"], life:["life","heart"], car:["life","car"], sky:["sci","star"]}[x[0]] || ["all","book"];
+    var QG = {jp:["jp","torii"], his:["his","book"], war:["his","layers"], geo:["his","globe"], eco:["his","gauge"], fan:["fan","star"], music:["mus","note"], prod:["mus","headset"], sci:["sci","globe"], ani:["sci","globe"], tech:["sci","code"], life:["life","heart"], car:["life","car"], sky:["sci","star"], fcst:["sci","cloud"]}[x[0]] || ["all","book"];
     var b = document.createElement("button"); b.type = "button"; b.className = "hubcard g-card g-" + QG[0];
     var pc = sub.questions.length ? Math.round(done / sub.questions.length * 100) : 0;
     b.innerHTML = '<span class="hic">' + ico(QG[1]) + '</span><span class="hbody"><small>' + esc_(x[1]) + '</small><h3>' + esc_(sub.name) + '</h3><p>' + sub.questions.length + ' questions in ' + sub.cats.length + ' topics \u00b7 ' + done + ' answered</p>' +
@@ -7807,6 +7815,116 @@ function skyCard(id){
     '<div><small>Neighbours</small><b>' + c.nb.map(function(n){ return esc_(S2.cons[n] ? S2.cons[n].n : n); }).join(" · ") + '</b></div></div></div></div>';
 }
 /* ---- end round 10 ---- */
+/* ---------- Round 11: how forecasts work (diagrams; photos from NASA) ---------- */
+PHOTO.fc_balloon = ["fc_balloon.jpg", "Launching a weather balloon at Cape Canaveral, 2007. Its radiosonde radios back temperature, humidity, pressure and wind as it climbs.", "NASA"];
+PHOTO.fc_super = ["fc_super.jpg", "The Pleiades supercomputer at NASA Ames: rows of cabinets doing trillions of calculations a second.", "NASA"];
+PHOTO.fc_hurricane = ["fc_hurricane.jpg", "The eye of Hurricane Hector, seen from the Space Station, August 2018.", "NASA"];
+PHOTO.fc_radar = ["fc_radar.jpg", "A Doppler weather radar in its dome at Cape Canaveral. It sees rain inside clouds and how fast it's moving.", "NASA"];
+function fcSvg(body, h, defs){ return r8svg(body, h || 210, defs); }
+function fcIcon(x, y, kind, label, col){
+  var g = {
+    sat: '<rect x="-7" y="-6" width="14" height="12" rx="2" fill="#cbd5e1"/><rect x="-22" y="-4" width="13" height="8" fill="#3b82f6"/><rect x="9" y="-4" width="13" height="8" fill="#3b82f6"/>',
+    balloon: '<ellipse cx="0" cy="-6" rx="9" ry="11" fill="#f8fafc"/><line x1="0" y1="5" x2="0" y2="16" stroke="#cbd5e1"/><rect x="-3" y="16" width="6" height="5" fill="#f97316"/>',
+    station: '<rect x="-8" y="-4" width="16" height="12" fill="#f8fafc" stroke="#94a3b8"/><path d="M-10 -4h20" stroke="#94a3b8" stroke-width="2"/><line x1="12" y1="8" x2="12" y2="-16" stroke="#cbd5e1" stroke-width="2"/><path d="M12 -16l8 3-8 3" fill="#ef4444"/>',
+    radar: '<path d="M-6 14L0 2L6 14Z" fill="#94a3b8"/><circle cx="0" cy="-4" r="9" fill="#f8fafc"/>',
+    buoy: '<path d="M-10 6h20l-4 8h-12Z" fill="#f59e0b"/><line x1="0" y1="6" x2="0" y2="-10" stroke="#e2e8f0" stroke-width="2"/><circle cx="0" cy="-12" r="3" fill="#ef4444"/>',
+    plane: '<path d="M-14 0L10 -1.5Q15 0 10 1.5L-14 1.5Z M-2 -1L-7 -9L-4 -9L4 -1Z M-2 1L-7 9L-4 9L4 1Z" fill="#ffd166"/>'
+  }[kind];
+  return '<g transform="translate(' + x + ' ' + y + ')">' + g + '</g>' + r8pill(x, y + 30, label, col || "#e2e8f0");
+}
+function fcObs(){
+  return fcSvg(r8sky() + '<path d="M-20 230Q170 120 360 230Z" fill="#14532d"/><path d="M200 230Q290 150 360 190L360 230Z" fill="#0e4f7a"/>' +
+    '<path d="M20 60Q170 -10 320 60" fill="none" stroke="#475569" stroke-dasharray="4 5"/>' +
+    fcIcon(250, 34, "sat", "satellites", "#93c5fd") + fcIcon(84, 72, "balloon", "weather balloons", "#f8fafc") + fcIcon(176, 92, "plane", "aircraft", "#fde68a") +
+    fcIcon(68, 150, "station", "stations", "#86efac") + fcIcon(150, 148, "radar", "radar", "#e2e8f0") + fcIcon(288, 156, "buoy", "ships & buoys", "#fcd34d"));
+}
+function fcGrid(step){
+  var b = r8sky() + '<path d="M20 190L90 120L330 120L260 190Z" fill="#1f3d2b" opacity=".8"/>';
+  for (var lay = 0; lay < 3; lay++){
+    var dy = -lay * 26;
+    for (var i = 0; i <= 6; i++){ var t = i / 6; b += '<line x1="' + (20 + t * 240) + '" y1="' + (190 + dy) + '" x2="' + (90 + t * 240) + '" y2="' + (120 + dy) + '" stroke="#7dd3fc" stroke-opacity="' + (0.55 - lay * 0.15) + '"/>'; }
+    for (var j = 0; j <= 4; j++){ var u = j / 4; b += '<line x1="' + (20 + u * 70) + '" y1="' + (190 - u * 70 + dy) + '" x2="' + (260 + u * 70) + '" y2="' + (190 - u * 70 + dy) + '" stroke="#7dd3fc" stroke-opacity="' + (0.55 - lay * 0.15) + '"/>'; }
+  }
+  b += '<path d="M134 155l20-17h40l-20 17Z" fill="#fde047" opacity=".75"/>' + r8pill(170, 26, "each box: temp · wind · humidity · pressure", "#fde047");
+  if (step) b += r8arrow(170, 74, 290, 74, "#f472b6", 3) + r8pill(196, 54, "step forward minutes at a time", "#f9a8d4") + r8pill(230, 204, "physics in every box", "#86efac");
+  else b += r8pill(170, 204, "the whole atmosphere, sliced into boxes", "#e2e8f0");
+  return fcSvg(b, 214);
+}
+function fcFlow(items, on){
+  return '<div class="fcflow">' + items.map(function(t, i){ return '<div class="' + (i === on ? "on" : "") + '" style="animation-delay:' + (0.15 + i * 0.25).toFixed(2) + 's"><b>' + (i + 1) + '</b><span>' + esc_(t) + '</span></div>'; }).join('<i aria-hidden="true">↓</i>') + '</div>';
+}
+function fcChaos(){
+  return fcSvg(r8sky() + '<line x1="30" y1="180" x2="320" y2="180" stroke="#475569"/>' + r8t(176, 200, "days ahead →", {s: 10, c: "#94a3b8"}) +
+    '<path d="M30 110C90 108 130 104 170 96S250 50 320 40" fill="none" stroke="#38bdf8" stroke-width="3"/>' +
+    '<path d="M30 111C90 112 130 118 170 128S250 170 320 168" fill="none" stroke="#f472b6" stroke-width="3"/>' +
+    '<circle cx="30" cy="110.5" r="6" fill="#fde047"/>' + r8pill(96, 84, "almost the same start", "#fde047") + r8pill(270, 24, "sunny", "#7dd3fc") + r8pill(270, 150, "storm", "#f9a8d4") + r8t(176, 18, "the butterfly effect", {c: "#e2e8f0", s: 12}), 210);
+}
+function fcEnsemble(stage){
+  var b = r8sky() + '<rect x="30" y="75" width="290" height="105" fill="#1e3a8a" opacity=".35"/>' + r8t(300, 172, "rain", {s: 10, c: "#93c5fd", a: "end"}) + '<line x1="30" y1="190" x2="320" y2="190" stroke="#475569"/>';
+  var wet = 0;
+  for (var k = 0; k < 20; k++){
+    var spread = stage === 0 ? 0.25 : 1, end = 40 + ((k * 53) % 140) * spread + (stage === 0 ? 50 : 0), mid = 100 + (end - 100) * 0.35;
+    var rain = end > 75; if (rain) wet++;
+    b += '<path d="M30 100C110 100 170 ' + mid.toFixed(0) + ' 320 ' + end.toFixed(0) + '" fill="none" stroke="' + (stage === 2 ? (rain ? "#60a5fa" : "#fbbf24") : "#e2e8f0") + '" stroke-opacity=".75" stroke-width="1.6"/>';
+  }
+  b += '<circle cx="30" cy="100" r="5" fill="#fde047"/>' + r8t(176, 206, "20 runs, each from a slightly different start", {s: 9.5, c: "#94a3b8"});
+  if (stage === 0) b += r8pill(200, 30, "runs agree: confident", "#86efac");
+  if (stage === 1) b += r8pill(200, 30, "runs spread out: uncertain", "#fca5a5");
+  if (stage === 2) b += r8pill(200, 30, wet + " of 20 runs bring rain = " + (wet * 5) + "%", "#93c5fd");
+  return fcSvg(b, 214);
+}
+function fcPop(){
+  var u = ""; for (var i = 0; i < 10; i++){ var x = 30 + (i % 5) * 62, y = i < 5 ? 40 : 120, wet = i < 7;
+    u += '<g transform="translate(' + x + ' ' + y + ')"><path d="M0 22A24 22 0 0 1 48 22Z" fill="' + (wet ? "#3b82f6" : "#334155") + '"/><path d="M24 22v26q0 6 6 6" fill="none" stroke="' + (wet ? "#bfdbfe" : "#64748b") + '" stroke-width="3"/></g>'; }
+  return fcSvg(r8sky() + u + r8pill(170, 200, "70% = it rains on about 7 of 10 days like this", "#93c5fd"), 214);
+}
+function fcSkill(){
+  var rows = [["1980s", 3], ["2000s", 5], ["2020s", 7]];
+  return fcSvg(r8sky() + rows.map(function(r, i){ var y = 50 + i * 46;
+      return r8t(56, y + 6, r[0], {a: "end", s: 11, c: "#cbd5e1"}) + '<rect x="66" y="' + (y - 9) + '" width="' + (r[1] * 30) + '" height="20" rx="6" fill="url(#fcsk)"/>' + r8t(72 + r[1] * 30, y + 6, "≈" + r[1] + " days", {a: "start", s: 10.5, c: "#e2e8f0"}); }).join("") +
+    r8t(170, 196, "about one more good day each decade (illustrative)", {s: 9.5, c: "#94a3b8"}), 210,
+    '<linearGradient id="fcsk" x1="0" x2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>');
+}
+function fcAI(){
+  return fcSvg(r8sky() + '<rect x="24" y="40" width="120" height="110" rx="12" fill="#0f2742" stroke="#2c4f78"/><rect x="196" y="40" width="120" height="110" rx="12" fill="#2e1065" stroke="#7c3aed"/>' +
+    r8t(84, 66, "physics model", {c: "#93c5fd"}) + r8t(84, 92, "solves the equations", {s: 9.5, c: "#cbd5e1"}) + r8t(84, 110, "hours on a", {s: 9.5, c: "#cbd5e1"}) + r8t(84, 124, "supercomputer", {s: 9.5, c: "#cbd5e1"}) +
+    r8t(256, 66, "AI model", {c: "#d8b4fe"}) + r8t(256, 92, "learned from decades", {s: 9.5, c: "#e9d5ff"}) + r8t(256, 110, "of past weather;", {s: 9.5, c: "#e9d5ff"}) + r8t(256, 124, "runs in minutes", {s: 9.5, c: "#e9d5ff"}) +
+    r8arrow(150, 95, 190, 95, "#fde047", 3) + r8arrow(190, 105, 150, 105, "#fde047", 3) + r8pill(170, 182, "weather centres now use both, side by side", "#fde047"), 200);
+}
+function fcCone(){
+  var pts = [[60, 170], [120, 140], [175, 105], [225, 72], [270, 44]], b = r8sky() + '<path d="M210 210Q260 140 340 120L340 210Z" fill="#14532d"/>' + r8t(300, 196, "Japan", {c: "#bbf7d0", s: 10});
+  pts.forEach(function(p, i){ if (i) b += '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="' + (8 + i * 9) + '" fill="#fde047" fill-opacity=".08" stroke="#fde047" stroke-dasharray="4 4"/>'; });
+  b += '<path d="M' + pts.map(function(p){ return p.join(" "); }).join(" L") + '" fill="none" stroke="#f8fafc" stroke-width="2" stroke-dasharray="3 5"/>';
+  b += '<circle cx="60" cy="170" r="9" fill="#ef4444"/>' + r8t(60, 196, "now", {s: 10, c: "#fca5a5"}) + ["12h", "24h", "48h", "72h"].map(function(t, i){ return r8t(pts[i + 1][0] + 10 + i * 6, pts[i + 1][1] - 12 - i * 8, t, {s: 9.5, c: "#fde68a"}); }).join("") +
+    r8pill(110, 30, "forecast circles grow with time", "#fde047") + r8pill(110, 54, "70%: centre will be inside", "#e2e8f0");
+  return fcSvg(b, 210);
+}
+function fcEEW(){
+  return fcSvg('<rect width="340" height="210" fill="#0b1220"/><rect y="150" width="340" height="60" fill="#3f2d1d"/>' +
+    '<circle cx="60" cy="182" r="6" fill="#ef4444"/>' + r8t(60, 204, "quake starts", {s: 9.5, c: "#fca5a5"}) +
+    '<circle cx="60" cy="182" r="110" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-dasharray="6 4"/><circle cx="60" cy="182" r="60" fill="none" stroke="#f87171" stroke-width="4"/>' +
+    r8pill(150, 64, "P-wave: fast, gentle", "#93c5fd") + r8pill(92, 110, "S-wave: slow, strong", "#fca5a5") +
+    '<g transform="translate(150 152)"><rect x="-6" y="-14" width="12" height="14" fill="#94a3b8"/></g>' + r8t(150, 128, "sensor", {s: 9, c: "#cbd5e1"}) +
+    '<rect x="248" y="70" width="58" height="96" rx="9" fill="#111827" stroke="#e5e7eb" stroke-width="2"/><rect x="254" y="82" width="46" height="34" rx="4" fill="#dc2626" class="pulse"/>' +
+    r8t(277, 104, "緊急地震速報", {s: 7.5, c: "#fff"}) + r8t(277, 134, "seconds", {s: 9, c: "#fde68a"}) + r8t(277, 146, "of warning", {s: 9, c: "#fde68a"}) + r8arrow(170, 152, 244, 120, "#fde047", 2.5, "4 4"), 210);
+}
+function fcPoll(){
+  var bars = [["A", 46, "#60a5fa"], ["B", 41, "#f472b6"], ["C", 13, "#a3e635"]];
+  return fcSvg(r8sky() + bars.map(function(r, i){ var y = 50 + i * 48, w = r[1] * 4.6;
+      return r8t(30, y + 6, r[0], {s: 13, c: "#e2e8f0"}) + '<rect x="46" y="' + (y - 10) + '" width="' + w + '" height="22" rx="5" fill="' + r[2] + '"/>' +
+        '<rect x="' + (46 + w - 13.8) + '" y="' + (y - 14) + '" width="27.6" height="30" rx="4" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".6" stroke-dasharray="3 3"/>' + r8t(60 + w + 16, y + 6, r[1] + "%", {a: "start", s: 11, c: "#e2e8f0"}); }).join("") +
+    r8pill(170, 196, "dashed box: ±3 points margin of error", "#fde047"), 210);
+}
+function fcFan(){
+  return fcSvg(r8sky() + '<line x1="30" y1="170" x2="320" y2="170" stroke="#475569"/><line x1="150" y1="30" x2="150" y2="180" stroke="#94a3b8" stroke-dasharray="4 4"/>' + r8t(150, 196, "today", {s: 10, c: "#cbd5e1"}) +
+    '<path d="M30 120L60 110L90 118L120 100L150 104L320 40L320 168Z" fill="none"/>' +
+    '<path d="M150 104L320 34L320 174Z" fill="#a78bfa" opacity=".18"/><path d="M150 104L320 64L320 144Z" fill="#a78bfa" opacity=".3"/><path d="M150 104L320 88L320 120Z" fill="#a78bfa" opacity=".5"/>' +
+    '<path d="M30 120L60 110L90 118L120 100L150 104" fill="none" stroke="#f8fafc" stroke-width="3"/>' + r8pill(84, 60, "what happened", "#f8fafc") + r8pill(226, 24, "the further ahead, the wider", "#d8b4fe"), 210);
+}
+function fcRecipe(on){
+  return fcFlow(["Gather data", "Understand how it works", "Run a model", "Give a range, not one answer", "Check what happened, and improve"], on == null ? -1 : on);
+}
+/* ---- end round 11 ---- */
 /* ---------- Round 7: Economics, Geography, History, War & Strategy ---------- */
 /* ---------- Round 7 drawings: battle maps that move, timelines, charts ---------- */
 var SIDE = {a: "#3a86ff", b: "#e63946", c: "#2b8a3e", n: "#8d99ae"};
@@ -8319,6 +8437,41 @@ var SKY = [
 ];
 infoSubject("sky", "Constellations", SKY);
 /* ---- end round 10 ---- */
+/* ---------- Round 11: how forecasts work ---------- */
+var FORECAST = [
+ {id:"fc_make", title:"How a weather forecast is made", icon:"cloud", blurb:"No weather report here: how forecasters actually predict it, from balloons and satellites to supercomputers.",
+  beats:[
+   {text:"I won't tell you tomorrow's weather. I'll show you how anyone predicts it. Step one: measure the air everywhere, right now.", visual:function(){ return r9b("Step 1 \u00b7 Measure everything", fcObs(), "Stations, balloons, planes, radar, ships, satellites"); }},
+   {text:"Weather stations, ships, buoys and aircraft all report all the time. And twice a day, at the same moment worldwide, hundreds of stations launch weather balloons that radio back readings as they climb.", visual:function(){ return photoCard('fc_balloon', [[54, 18, 'radiosonde balloon']]); }},
+   {text:"Radar sees rain and snow inside clouds, and satellites watch clouds, temperature and wind over the whole planet, even the oceans where nobody lives.", visual:function(){ return photoCard('fc_radar', [[50, 22, 'weather radar dome']]); }},
+   {text:"Next, the computer slices the whole atmosphere into a 3D grid of boxes, a few kilometres to a few tens of kilometres wide, stacked in dozens of layers.", visual:function(){ return r9b("Step 2 \u00b7 Slice the sky into boxes", fcGrid(0), null); }},
+   {text:"In every box it solves the laws of physics: how air moves, warms and cools, and how water evaporates and condenses. It steps forward a few minutes at a time, out to ten days or more.", visual:function(){ return r9b("Step 3 \u00b7 Physics, box by box", fcGrid(1), "Equations, stepped forward in time"); }},
+   {text:"That takes some of the biggest supercomputers on Earth, like this one at NASA.", visual:function(){ return photoCard('fc_super'); }},
+   {text:"Finally, human forecasters compare the model runs with what they see, and turn them into the forecasts and warnings on your phone.", visual:function(){ return r9b("From air to app", fcFlow(['Observe the air', 'Combine the data', 'Run the physics model', 'Forecasters check it', 'Forecast and warnings'], 3), null); }}],
+  quiz:[["What's the first step in any weather forecast?", ["Measuring the air right now", "Guessing", "Looking at last year", "Asking a computer to dream"], 0, "Stations, balloons, radar and satellites."], ["How often are weather balloons launched worldwide?", ["Twice a day, at the same time", "Once a year", "Only in storms", "Every minute"], 0, "At the same moment everywhere."], ["What does the computer split the atmosphere into?", ["A 3D grid of boxes", "Countries", "Clouds only", "Seasons"], 0, "Then it solves physics in each box."], ["Who checks the models before you see the forecast?", ["Human forecasters", "Nobody", "Satellites", "Pilots"], 0, "They turn it into forecasts and warnings."]]},
+ {id:"fc_chance", title:"What \"70% chance of rain\" means", icon:"cloud", blurb:"Chaos, the butterfly effect, and why forecasts give you a chance instead of a promise.",
+  beats:[
+   {text:"The atmosphere is chaotic: a tiny difference today can grow into a big difference next week. That's the butterfly effect, discovered by the meteorologist Edward Lorenz in the 1960s.", visual:function(){ return r9b("The butterfly effect", fcChaos(), "Tiny differences grow"); }},
+   {text:"We can never measure every bit of air perfectly, so forecasters run the model many times, each from a slightly different start. That's called an ensemble.", visual:function(){ return r9b("An ensemble: many runs", fcEnsemble(0), null); }},
+   {text:"When the runs agree, forecasters are confident. When they spread apart, the future is uncertain.", visual:function(){ return r9b("Agree, or spread out?", fcEnsemble(1), "Spread = uncertainty"); }},
+   {text:"If 14 out of 20 runs bring rain to your town, that's a 70% chance of rain.", visual:function(){ return r9b("Counting the runs", fcEnsemble(2), "14 of 20 = 70%"); }},
+   {text:"So 70% means that on days like this, it rains about seven times in ten. In Japan, the Japan Meteorological Agency counts it as rain when at least 1 millimetre falls in that time.", visual:function(){ return r9b("What 70% really means", fcPop(), "7 days in 10 like this one"); }},
+   {text:"That's why forecasts are best for the next few days and fuzzier after a week or so. They've been getting better by roughly one day every decade.", visual:function(){ return r9b("Better every decade", fcSkill(), null); }},
+   {text:"Newer AI weather models learn from decades of past weather and can produce a forecast in minutes. Weather centres now run them alongside the physics models.", visual:function(){ return r9b("Physics and AI, side by side", fcAI(), null); }}],
+  quiz:[["What does a 70% chance of rain mean?", ["On days like this, it rains about 7 times in 10", "It will rain for 70% of the day", "70% of the town gets wet", "The forecaster is 70% tired"], 0, "It's a probability."], ["What is an ensemble forecast?", ["Running the model many times from slightly different starts", "One perfect forecast", "A forecast for music", "A satellite photo"], 0, "Their spread shows how sure we are."], ["Who discovered the butterfly effect?", ["Edward Lorenz", "Isaac Newton", "Charles Darwin", "Albert Einstein"], 0, "In the 1960s."], ["In Japan, how much must fall to count as rain in the chance of rain?", ["At least 1 millimetre", "Any single drop", "At least 1 centimetre", "A full bucket"], 0, "That's the Japan Meteorological Agency's rule."]]},
+ {id:"fc_recipe", title:"Forecasting anything: the same recipe", icon:"gauge", blurb:"Typhoon tracks, earthquake warnings, election polls and the economy all use the same forecasting recipe.",
+  beats:[
+   {text:"Every good forecast uses the same recipe: gather data, understand how things work, run a model, give a range instead of one answer, then check what happened and improve.", visual:function(){ return r9b("The forecasting recipe", fcRecipe(), null); }},
+   {text:"Typhoon tracks: the Japan Meteorological Agency draws forecast circles that get bigger with time. There's a 70% chance the storm's centre will be inside each circle.", visual:function(){ return r9b("Typhoon forecast circles", fcCone(), "Bigger circle = less certain"); }},
+   {text:"Some things can't be forecast at all. Nobody can predict the day an earthquake will strike.", visual:function(){ return photoCard('fc_hurricane', [[50, 18, 'storms: forecastable']]); }},
+   {text:"But Japan's Earthquake Early Warning spots the fast, gentle P-waves the moment a quake starts, and alerts phones before the slower, stronger S-waves arrive, sometimes giving a few seconds' warning.", visual:function(){ return r9b("Earthquake Early Warning", fcEEW(), "A warning, not a prediction"); }},
+   {text:"Elections use polls: ask a sample of people, then report the margin of error, like plus or minus three points.", visual:function(){ return r9b("Polls and margins of error", fcPoll(), null); }},
+   {text:"Central banks forecast the economy with fan charts: the band gets wider the further ahead they look, because the future is less certain.", visual:function(){ return r9b("Fan charts", fcFan(), "The future fans out"); }},
+   {text:"So when you hear any forecast, ask three things: what data is it based on, how sure are they, and how far ahead is it? That's thinking like a forecaster!", visual:function(){ return r9b("Think like a forecaster", fcRecipe(4), "Data? How sure? How far ahead?"); }}],
+  quiz:[["What does a typhoon forecast circle show?", ["Where the centre will be, with a 70% chance", "The storm's exact size", "Where it rains", "Nothing"], 0, "The circles grow with time."], ["Can scientists predict the day an earthquake will happen?", ["No", "Yes, a week ahead", "Yes, a year ahead", "Only on Mondays"], 0, "Early warning works after it starts."], ["Earthquake Early Warning detects which waves first?", ["The fast P-waves", "The slow S-waves", "Ocean waves", "Radio waves"], 0, "Then it warns before the S-waves arrive."], ["Why does a fan chart get wider?", ["The further ahead, the less certain", "It ran out of ink", "Prices always double", "To look pretty"], 0, "Good forecasts show a range."]]}
+];
+infoSubject("fcst", "How Forecasts Work", FORECAST);
+/* ---- end round 11 ---- */
 
 var TEACHER_SECTIONS = [
   {id:"japan", title:"Japan Travel", icon:"torii", blurb:"Phrases for your trip, polite or casual, in standard Japanese, Osaka-ben or Kyoto-ben. Aoi says every one.",
@@ -8360,6 +8513,8 @@ var TEACHER_SECTIONS = [
   {id:"bass", title:"Bass", icon:"note", blurb:"Root notes, octaves and fifths: hold down the groove with Aoi's band.",
    modules:function(){ return [musModule(BAND_LESSONS[1], BAND_LESSONS[1].beats.length + " steps \u00b7 voiced", function(){ bandLesson(BAND_LESSONS[1]); })]
      .concat(BASS_PATTERNS.map(function(d){ return {title:d.name, icon:"note", meta:"bass line \u00b7 play along", start:function(){ openGroove({prog: "komuro", you: "bass", bass: d.id, bpm: 84}); }}; })); }},
+  {id:"forecast", title:"How Forecasts Work", icon:"cloud", blurb:"Not the weather report: how forecasters predict it, what a chance of rain means, and the same recipe for typhoons, earthquakes, polls and the economy.",
+   modules:function(){ return infoModules(FORECAST, "fcst", "Forecasting"); }},
   {id:"sky", title:"Constellations", icon:"star", blurb:"All 88 constellations in seven groups: each one's shape, brightest star, story, neighbours and where it sits in the whole sky.",
    modules:function(){ return infoModules(SKY, "sky", "Stars"); }},
   {id:"science", title:"Science & World", icon:"globe", blurb:"Planets to scale, real star charts, Pythagoras, compound growth and the power of 15 minutes a day. Every picture is drawn from real data.",
@@ -8401,7 +8556,7 @@ var TEACHER_SECTIONS = [
 var SECTION_GROUPS = [
   ["Japanese", ["japan", "jpgrammar", "jpwords", "jpread", "jpsongs"], "jp", "torii"],
   ["Music", ["music", "piano", "guitar", "jpop", "drums", "bass", "production"], "mus", "note"],
-  ["Science, Nature & Tech", ["science", "sky", "animals", "tech"], "sci", "globe"],
+  ["Science, Nature & Tech", ["science", "sky", "forecast", "animals", "tech"], "sci", "globe"],
   ["History, Strategy & World", ["history", "war", "geography", "economics"], "his", "layers"],
   ["Fantasy & Anime", ["fantasy"], "fan", "star"],
   ["Life, Home & Work", ["life", "car", "kitchen", "sales", "claude"], "life", "heart"],
@@ -8429,7 +8584,7 @@ function quizLeft(m){
 }
 /* Suggestions on the Teacher home: quizzes for lessons you've finished, and short lessons to try. */
 /* Lessons rebuilt in the latest round, kept at the top of Teacher so they're easy to find and check. */
-var REVIEW_LESSONS = [["Constellations", null], ["Fantasy, Yokai & Anime", "Senchou's treasure box: why it slaps"], ["Japanese Words", "Animals"], ["Japanese Words", "Birds"], ["Japanese Words", "Insects"], ["Japanese Words", "Plants & flowers"], ["Japanese Words", "Planets & the Sun"], ["Japanese Words", "Stars & Tanabata"], ["Car care", null], ["PPL Checkride", "Weather"], ["Geography", "Continents and oceans"], ["Geography", "Japan's geography"],
+var REVIEW_LESSONS = [["How Forecasts Work", null], ["Constellations", null], ["Fantasy, Yokai & Anime", "Senchou's treasure box: why it slaps"], ["Japanese Words", "Animals"], ["Japanese Words", "Birds"], ["Japanese Words", "Insects"], ["Japanese Words", "Plants & flowers"], ["Japanese Words", "Planets & the Sun"], ["Japanese Words", "Stars & Tanabata"], ["Car care", null], ["PPL Checkride", "Weather"], ["Geography", "Continents and oceans"], ["Geography", "Japan's geography"],
   ["Geography", "Climate, seasons and maps"], ["Chips & Code", "How developers build software (and chips)"], ["Chips & Code", "How a GPU works"]];
 function reviewShelf(){
   var all = treeIndex(), rows = [];

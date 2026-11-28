@@ -1048,6 +1048,25 @@ svg .barrow{stroke-dasharray:1 1; animation:bdraw 6s ease-in-out 1.4s infinite;}
 .fcflow i{font-style:normal; text-align:center; color:#475569; font-size:12px; line-height:1;}
 @media (prefers-reduced-motion: reduce){ .fcflow > div{opacity:1!important; animation:none!important;} }
 /* ---- end round 11 css ---- */
+/* ---- Round 12: inventions ---- */
+.invtl{display:flex; flex-direction:column; gap:2px; padding:10px 12px; background:#0b1220;}
+.invtl > div{display:grid; grid-template-columns:44px 14px 1fr; align-items:center; gap:8px; padding:3px 0; color:#64748b; font-size:12.5px; opacity:0; animation:ainUp .35s ease-out forwards;}
+.invtl b{font-family:ui-monospace,monospace; font-size:12px; text-align:right;} .invtl i{width:10px; height:10px; border-radius:50%!important; background:#334155; justify-self:center;}
+.invtl > div.on{color:#fef3c7; font-weight:800; font-size:14px;} .invtl > div.on i{background:#fbbf24; box-shadow:0 0 0 4px rgba(251,191,36,.25);} .invtl > div.on b{color:#fbbf24;}
+.pdoc{background:#f8f6f0; color:#1f2937; padding:12px 14px; font-family:Georgia,serif; font-size:12.5px; line-height:1.5;}
+.pdtop{display:flex; justify-content:space-between; gap:8px; font-size:10.5px; border-bottom:2px solid #1f2937; padding-bottom:6px; margin-bottom:6px;}
+.pd{padding:3px 6px; border-radius:6px!important; opacity:0; animation:afade .4s ease-out forwards;} .pd em{font-style:normal; color:#6b7280; margin-right:8px;}
+.pd:nth-child(3){animation-delay:.15s} .pd:nth-child(4){animation-delay:.3s} .pd:nth-child(5){animation-delay:.45s} .pd:nth-child(6){animation-delay:.6s}
+.pd.on, .pdfig.on{background:#fde68a; box-shadow:0 0 0 2px #f59e0b;}
+.pdfig{margin-top:6px; padding:6px; color:#374151; border:1px dashed #9ca3af; border-radius:6px!important;} .pdfig svg{display:block; width:100%; max-width:200px; margin:0 auto;}
+.pdnote{display:block; margin-top:6px; color:#9ca3af; font-size:10px; font-family:inherit;}
+.ptests, .ipc{display:grid; gap:8px; padding:12px; background:#0b1220;} .ipc{grid-template-columns:1fr 1fr;}
+.ptests > div, .ipc > div{padding:10px 12px; border-radius:12px!important; background:#111c2e; border-left:4px solid var(--pc); color:#cbd5e1; opacity:0; animation:ainUp .4s ease-out forwards;}
+.ptests b, .ipc b{display:block; color:#fff; font-size:14.5px;} .ptests span, .ipc span{font-size:12px;} .ipc small{display:block; margin-top:3px; color:#94a3b8; font-size:10.5px;}
+.pasearch{padding:8px 10px; border-radius:8px!important; background:#1f2937; color:#e5e7eb; font-family:ui-monospace,monospace; font-size:12px; margin-bottom:8px;}
+.pares{padding:7px 4px; border-bottom:1px solid #30363d; color:#79c0ff; font-size:12.5px; opacity:0; animation:ainUp .35s ease-out forwards;} .pares small{display:block; color:#8b949e; font-size:10.5px;}
+@media (prefers-reduced-motion: reduce){ .invtl > div, .pd, .ptests > div, .ipc > div, .pares{opacity:1!important; animation:none!important;} }
+/* ---- end round 12 css ---- */
 /* Lesson pictures build themselves in (animateVisual). */
 @keyframes ainUp{from{opacity:0; transform:translateY(12px) scale(.97);} to{opacity:1; transform:none;}}
 @keyframes apop{0%{opacity:0; transform:scale(.3);} 70%{opacity:1; transform:scale(1.08);} 100%{opacity:1; transform:scale(1);}}
@@ -2744,11 +2763,11 @@ function renderQuizSelect(){
   SUBJECTS.gk.questions.forEach(function(q){ if (Object.prototype.hasOwnProperty.call(gkAns, q.id)) gkAnswered++; });
   var more = document.getElementById("quizMore");
   more.innerHTML = "";
-  [["jp", "Japanese"], ["his", "History"], ["war", "War & Strategy"], ["geo", "Geography"], ["eco", "Economics"], ["fan", "Fantasy & Anime"], ["music", "Music"], ["prod", "Music Production"], ["sci", "Science & World"], ["ani", "Animals"], ["tech", "Chips & Code"], ["life", "Life & Skills"], ["car", "Car care"], ["sky", "Constellations"], ["fcst", "How Forecasts Work"]].forEach(function(x){
+  [["jp", "Japanese"], ["his", "History"], ["war", "War & Strategy"], ["geo", "Geography"], ["eco", "Economics"], ["fan", "Fantasy & Anime"], ["music", "Music"], ["prod", "Music Production"], ["sci", "Science & World"], ["ani", "Animals"], ["tech", "Chips & Code"], ["life", "Life & Skills"], ["car", "Car care"], ["sky", "Constellations"], ["fcst", "How Forecasts Work"], ["inv", "Inventions & New Tech"]].forEach(function(x){
     var sub = SUBJECTS[x[0]]; if (!sub) return;
     var ans = loadAnswers(sub), done = sub.questions.filter(function(q){ return Object.prototype.hasOwnProperty.call(ans, q.id); }).length;
     /* coloured like its folder in Teacher, with how much is answered */
-    var QG = {jp:["jp","torii"], his:["his","book"], war:["his","layers"], geo:["his","globe"], eco:["his","gauge"], fan:["fan","star"], music:["mus","note"], prod:["mus","headset"], sci:["sci","globe"], ani:["sci","globe"], tech:["sci","code"], life:["life","heart"], car:["life","car"], sky:["sci","star"], fcst:["sci","cloud"]}[x[0]] || ["all","book"];
+    var QG = {jp:["jp","torii"], his:["his","book"], war:["his","layers"], geo:["his","globe"], eco:["his","gauge"], fan:["fan","star"], music:["mus","note"], prod:["mus","headset"], sci:["sci","globe"], ani:["sci","globe"], tech:["sci","code"], life:["life","heart"], car:["life","car"], sky:["sci","star"], fcst:["sci","cloud"], inv:["sci","bulb"]}[x[0]] || ["all","book"];
     var b = document.createElement("button"); b.type = "button"; b.className = "hubcard g-card g-" + QG[0];
     var pc = sub.questions.length ? Math.round(done / sub.questions.length * 100) : 0;
     b.innerHTML = '<span class="hic">' + ico(QG[1]) + '</span><span class="hbody"><small>' + esc_(x[1]) + '</small><h3>' + esc_(sub.name) + '</h3><p>' + sub.questions.length + ' questions in ' + sub.cats.length + ' topics \u00b7 ' + done + ' answered</p>' +
@@ -7987,6 +8006,79 @@ function carCalls(){ return '<div class="calls"><div><b>UK</b><span><i>999</i> i
   '<div><b>Japan</b><span><i>110</i> police · <i>119</i> ambulance</span><span><i>#9910</i> road emergencies · <i>#8139</i> JAF</span></div></div>'; }
 
 /* ---- end round 8 ---- */
+/* ---------- Round 12: inventions, patents and new technology ---------- */
+PHOTO.inv_wright = ["inv_wright.jpg", "The real 1903 Wright Flyer, hanging in the Smithsonian's National Air and Space Museum.", "roger4336, Flickr", "CC BY-SA 2.0"];
+PHOTO.inv_press = ["inv_press.jpg", "A Gutenberg Bible, printed with movable metal type in the 1450s.", "NYC Wanderer, Flickr", "CC BY-SA 2.0"];
+PHOTO.inv_transistor = ["inv_transistor.jpg", "A replica of the first transistor, built at Bell Labs in 1947.", "mr.paille, Flickr", "CC BY-SA 2.0"];
+PHOTO.inv_ramen = ["inv_ramen.jpg", "A wall of instant noodle packs at the Cup Noodles Museum in Yokohama.", "*_*, Flickr", "CC BY 2.0"];
+PHOTO.inv_falcon = ["inv_falcon.jpg", "A Falcon 9 first stage landing back at Cape Canaveral after a launch, January 2024.", "NASA"];
+var INV_TL = [[1440, "Printing press"], [1769, "Watt's steam engine"], [1876, "Telephone"], [1879, "Electric light"], [1903, "First powered flight"], [1928, "Penicillin"], [1947, "Transistor"], [1958, "Instant noodles"], [1989, "World Wide Web"], [1994, "QR code"], [2014, "Blue LED Nobel"]];
+function invTimeline(hl){
+  return '<div class="invtl">' + INV_TL.map(function(t, i){ var on = hl.indexOf(t[0]) >= 0;
+    return '<div class="' + (on ? "on" : "") + '" style="animation-delay:' + (0.08 + i * 0.09).toFixed(2) + 's"><b>' + t[0] + '</b><i></i><span>' + esc_(t[1]) + '</span></div>'; }).join("") + '</div>';
+}
+function patentDoc(hl){
+  var row = function(k, t, on){ return '<div class="pd' + (on ? " on" : "") + '"><em>' + k + '</em>' + t + '</div>'; };
+  return '<div class="pdoc"><div class="pdtop"><span>(19) Japan Patent Office (JP)</span><span>(12) Patent Gazette (B2)</span></div>' +
+    row("(11)", "Patent No. 7 000 000", false) + row("(22)", "Filed: 1 April 2026", hl === "date") +
+    row("(54)", "Title: Umbrella that folds itself dry", false) + row("(72)", "Inventor: you!", false) +
+    row("(57)", "Claims<br>1. An umbrella comprising a canopy, a frame and a spring that&hellip;", hl === "claims") +
+    '<div class="pdfig' + (hl === "draw" ? " on" : "") + '"><svg viewBox="0 0 120 70" aria-hidden="true"><path d="M10 40Q60 0 110 40Z" fill="none" stroke="currentColor" stroke-width="2"/><line x1="60" y1="20" x2="60" y2="66" stroke="currentColor" stroke-width="2"/><path d="M60 66q0 4 4 4" fill="none" stroke="currentColor" stroke-width="2"/><text x="96" y="20" font-size="8" fill="currentColor">FIG. 1</text></svg></div>' +
+    '<small class="pdnote">example only, not a real patent</small></div>';
+}
+function patentTests(){
+  return '<div class="ptests">' + [["New", "nobody has published it before", "#38bdf8"], ["Inventive", "not obvious to an expert", "#a78bfa"], ["Useful", "it can be made or used in industry", "#4ade80"]].map(function(t, i){
+    return '<div style="--pc:' + t[2] + ';animation-delay:' + (0.2 + i * 0.3).toFixed(1) + 's"><b>✓ ' + t[0] + '</b><span>' + t[1] + '</span></div>'; }).join("") + '</div>';
+}
+function patentSecret(){
+  return fcSvg('<rect width="340" height="200" fill="#0b1220"/><rect x="120" y="74" width="100" height="80" rx="12" fill="#fbbf24"/><path d="M140 74v-20a30 30 0 0 1 60 0v20" fill="none" stroke="#fbbf24" stroke-width="12"/><circle cx="170" cy="110" r="10" fill="#0b1220"/><rect x="166" y="112" width="8" height="22" fill="#0b1220"/>' +
+    r8pill(170, 26, "keep it secret until you file", "#fde047") + r8pill(76, 180, "no posts or talks yet", "#fca5a5") + r8pill(262, 180, "use an NDA if you must share", "#93c5fd"), 200);
+}
+function priorArt(){
+  return '<div class="ide pr" style="padding:0"><div class="wbar"><i></i><i></i><i></i><span>J-PlatPat · Google Patents · Espacenet</span></div><div style="padding:10px 12px">' +
+    '<div class="pasearch">self-folding umbrella spring</div>' + ["JP 2019-XXXXXX · Automatic folding umbrella", "US 10,XXX,XXX · Umbrella with drying mechanism", "EP 3 XXX XXX · Collapsible canopy frame"].map(function(r, i){
+      return '<div class="pares" style="animation-delay:' + (0.4 + i * 0.3).toFixed(1) + 's">' + esc_(r) + '<small>similar? then your idea must be different</small></div>'; }).join("") + '</div></div>';
+}
+function ipCards(){
+  return '<div class="ipc">' + [["Patent", "how an invention works", "about 20 years, apply and pay", "#38bdf8"], ["Copyright", "creative works: songs, art, code", "automatic, no form needed", "#f472b6"], ["Trademark", "names and logos", "register; renew forever", "#fbbf24"], ["Design right", "how a product looks", "register the shape", "#4ade80"]].map(function(c, i){
+    return '<div style="--pc:' + c[3] + ';animation-delay:' + (0.15 + i * 0.2).toFixed(2) + 's"><b>' + c[0] + '</b><span>' + c[1] + '</span><small>' + c[2] + '</small></div>'; }).join("") + '</div>';
+}
+function qubitArt(){
+  return fcSvg('<rect width="340" height="210" fill="#0b1220"/>' +
+    '<rect x="30" y="60" width="44" height="44" rx="8" fill="#1e293b"/>' + r8t(52, 90, "0", {s: 22, c: "#93c5fd"}) + '<rect x="84" y="60" width="44" height="44" rx="8" fill="#1e293b"/>' + r8t(106, 90, "1", {s: 22, c: "#fca5a5"}) + r8t(79, 130, "a bit: 0 OR 1", {s: 11, c: "#cbd5e1"}) +
+    '<circle cx="250" cy="96" r="56" fill="none" stroke="#a78bfa" stroke-width="2"/><ellipse cx="250" cy="96" rx="56" ry="16" fill="none" stroke="#a78bfa" stroke-opacity=".5"/>' +
+    '<line x1="250" y1="96" x2="286" y2="58" stroke="#fde047" stroke-width="3"/><circle cx="286" cy="58" r="5" fill="#fde047"/>' + r8t(250, 32, "0", {s: 13, c: "#93c5fd"}) + r8t(250, 168, "1", {s: 13, c: "#fca5a5"}) +
+    r8t(250, 188, "a qubit: a blend of 0 and 1", {s: 11, c: "#d8b4fe"}) + r8pill(170, 202, "2024: Willow chip fixes errors better as it grows", "#d8b4fe"), 214);
+}
+function fusionArt(){
+  var b = '<rect width="340" height="210" fill="#0b1220"/><circle cx="170" cy="100" r="12" fill="#fde047"/><circle cx="170" cy="100" r="26" fill="#fde047" opacity=".25" class="pulse"/>';
+  for (var k = 0; k < 12; k++){ var a = k * Math.PI / 6; b += '<line x1="' + (170 + Math.cos(a) * 110).toFixed(0) + '" y1="' + (100 + Math.sin(a) * 80).toFixed(0) + '" x2="' + (170 + Math.cos(a) * 30).toFixed(0) + '" y2="' + (100 + Math.sin(a) * 22).toFixed(0) + '" stroke="#f472b6" stroke-width="2"/>'; }
+  return fcSvg(b + r8pill(170, 20, "lasers squeeze a tiny fuel capsule", "#f9a8d4") + r8pill(170, 196, "Dec 2022: more energy out than the lasers put in", "#fde047"), 210);
+}
+function perovArt(){
+  return fcSvg('<rect width="340" height="210" fill="#0b1220"/><rect x="40" y="40" width="130" height="150" fill="#1e293b"/>' + [0, 1, 2, 3].map(function(i){ return '<rect x="' + (52 + (i % 2) * 58) + '" y="' + (54 + Math.floor(i / 2) * 64) + '" width="48" height="52" fill="#312e81" stroke="#6366f1"/>'; }).join("") +
+    '<path d="M200 150Q240 90 300 120" fill="none" stroke="#a78bfa" stroke-width="14" stroke-linecap="round" opacity=".85"/>' + '<circle cx="300" cy="40" r="16" fill="#fde047"/>' +
+    r8pill(105, 26, "on windows and walls", "#c7d2fe") + r8pill(250, 176, "thin and bendy", "#d8b4fe") + r8pill(170, 204, "invented in Japan, 2009 (Miyasaka's team)", "#fde047"), 214);
+}
+function batteryArt(){
+  var cell = function(x, ttl, solid){ return '<rect x="' + x + '" y="50" width="120" height="96" rx="10" fill="#1e293b" stroke="#475569"/><rect x="' + (x + 8) + '" y="58" width="18" height="80" fill="#94a3b8"/><rect x="' + (x + 94) + '" y="58" width="18" height="80" fill="#f59e0b"/>' +
+    '<rect x="' + (x + 30) + '" y="58" width="60" height="80" fill="' + (solid ? "#a78bfa" : "#38bdf8") + '" opacity="' + (solid ? .9 : .5) + '"/>' + r8t(x + 60, 166, ttl, {s: 11, c: "#e2e8f0"}); };
+  return fcSvg('<rect width="340" height="210" fill="#0b1220"/>' + cell(30, "liquid inside (today)", false) + cell(190, "solid inside (next)", true) + r8pill(170, 26, "safer, charges faster, holds more", "#d8b4fe") + r8pill(170, 196, "aimed at cars by the late 2020s", "#fde047"), 210);
+}
+function crisprArt(){
+  var b = '<rect width="340" height="210" fill="#0b1220"/>';
+  for (var i = 0; i < 14; i++){ var x = 20 + i * 22, y1 = 100 + Math.sin(i * 0.9) * 26, y2 = 100 - Math.sin(i * 0.9) * 26;
+    b += '<circle cx="' + x + '" cy="' + y1.toFixed(0) + '" r="5" fill="#38bdf8"/><circle cx="' + x + '" cy="' + y2.toFixed(0) + '" r="5" fill="#f472b6"/><line x1="' + x + '" y1="' + y1.toFixed(0) + '" x2="' + x + '" y2="' + y2.toFixed(0) + '" stroke="#475569"/>'; }
+  b += '<g transform="translate(170 100) rotate(-20)"><circle cx="-10" cy="22" r="9" fill="none" stroke="#fde047" stroke-width="3"/><circle cx="10" cy="22" r="9" fill="none" stroke="#fde047" stroke-width="3"/><path d="M-6 14L8 -26M6 14L-8 -26" stroke="#fde047" stroke-width="4"/></g>';
+  return fcSvg(b + r8pill(170, 22, "CRISPR: molecular scissors for DNA", "#fde047") + r8pill(170, 196, "Nobel 2020 · first approved treatment 2023", "#93c5fd"), 210);
+}
+function mrnaArt(){
+  return fcSvg('<rect width="340" height="210" fill="#0b1220"/><circle cx="170" cy="104" r="62" fill="#1e3a5f" stroke="#38bdf8"/><circle cx="170" cy="104" r="20" fill="#1e293b"/>' +
+    '<path d="M40 60q14-10 28 0t28 0" fill="none" stroke="#f472b6" stroke-width="4"/>' + r8arrow(100, 66, 130, 84, "#f472b6", 2.5) + r8t(70, 46, "mRNA recipe", {s: 10.5, c: "#f9a8d4"}) +
+    '<g>' + [0, 1, 2, 3, 4].map(function(k){ var a = -0.6 + k * 0.3; return '<path d="M' + (170 + Math.cos(a) * 62).toFixed(0) + ' ' + (104 + Math.sin(a) * 62).toFixed(0) + 'l' + (Math.cos(a) * 14).toFixed(0) + ' ' + (Math.sin(a) * 14).toFixed(0) + '" stroke="#fde047" stroke-width="4"/>'; }).join("") + '</g>' +
+    r8t(262, 54, "harmless protein", {s: 10.5, c: "#fde68a"}) + r8pill(170, 196, "the body learns to recognise it · Nobel 2023", "#93c5fd"), 210);
+}
+/* ---- end round 12 ---- */
 /* ---------- Round 7: Economics, Geography, History, War & Strategy ---------- */
 /* ---------- Round 7 drawings: battle maps that move, timelines, charts ---------- */
 var SIDE = {a: "#3a86ff", b: "#e63946", c: "#2b8a3e", n: "#8d99ae"};
@@ -8537,6 +8629,44 @@ var CAR = [
 ];
 infoSubject("car", "Car care", CAR);
 /* ---- end round 8 ---- */
+/* ---------- Round 12: inventions and new tech ---------- */
+var INVENT = [
+ {id:"iv_great", title:"Inventions that changed the world", icon:"bulb", blurb:"From the printing press to the World Wide Web, plus three brilliant Japanese inventions.",
+  beats:[
+   {text:"Around 1440, Johannes Gutenberg built a printing press with movable metal type. Books became cheap, and ideas could spread faster than ever.", visual:function(){ return '<div class="vstack">' + r9b("1440 \u00b7 The printing press", invTimeline([1440]), null) + photoCard('inv_press') + '</div>'; }},
+   {text:"In 1769 James Watt patented his improved steam engine. It powered factories, trains and ships, and kicked off the Industrial Revolution.", visual:function(){ return r9b("1769 \u00b7 Steam power", invTimeline([1769]), "Watt's engine powered the Industrial Revolution"); }},
+   {text:"Then came the telephone, patented by Alexander Graham Bell in 1876, and the electric light bulb, made practical by Thomas Edison in 1879, with Joseph Swan working on one in Britain too.", visual:function(){ return r9b("1876 and 1879 \u00b7 Talk and light", invTimeline([1876, 1879]), null); }},
+   {text:"On 17 December 1903 the Wright brothers made the first powered aeroplane flight. It lasted just 12 seconds and covered 37 metres.", visual:function(){ return photoCard('inv_wright', [[50, 18, '1903 Wright Flyer']]); }},
+   {text:"In 1928 Alexander Fleming noticed mould killing bacteria in a dish. That was penicillin, the first antibiotic, and it has saved millions of lives.", visual:function(){ return r9b("1928 \u00b7 Penicillin", invTimeline([1928]), "The first antibiotic"); }},
+   {text:"In 1947 Bell Labs built the first transistor, a tiny electronic switch. Every chip is made of them: your phone has billions.", visual:function(){ return photoCard('inv_transistor'); }},
+   {text:"In 1989 Tim Berners-Lee invented the World Wide Web at CERN, and it was later released free for everyone to use.", visual:function(){ return r9b("1989 \u00b7 The Web", invTimeline([1989]), "Given to the world for free"); }},
+   {text:"And from Japan: Momofuku Ando's instant noodles in 1958, the QR code from Denso Wave in 1994, and the blue LED, which won Akasaki, Amano and Nakamura the 2014 Nobel Prize.", visual:function(){ return '<div class="vstack">' + photoCard('inv_ramen', [[50, 16, 'Cup Noodles Museum, Yokohama']]) + r9b("Made in Japan", invTimeline([1958, 1994, 2014]), null) + '</div>'; }}],
+  quiz:[["Who built the printing press with movable metal type around 1440?", ["Johannes Gutenberg", "Thomas Edison", "James Watt", "Tim Berners-Lee"], 0, "Books became cheap."], ["How long was the Wright brothers' first powered flight?", ["About 12 seconds", "About 12 minutes", "About 2 hours", "A whole day"], 0, "37 metres, in 1903."], ["What was penicillin?", ["The first antibiotic", "A kind of engine", "A printing method", "A light bulb"], 0, "Fleming noticed it in 1928."], ["Which of these was invented in Japan?", ["The QR code", "The telephone", "The steam engine", "The World Wide Web"], 0, "Denso Wave, 1994."]]},
+ {id:"iv_patent", title:"How to get a patent", icon:"doc", blurb:"What a patent is, the three tests your idea must pass, and the steps to file one in Japan and abroad.",
+  beats:[
+   {text:"A patent is a deal. You explain exactly how your invention works, in public. In return, for about 20 years from filing, nobody else can make, use or sell it without your permission.", visual:function(){ return r9b("A patent is a deal", patentDoc('date'), "Publish how it works \u00b7 about 20 years of protection"); }},
+   {text:"Your idea must pass three tests: it must be new, nobody has published it before; inventive, not obvious to an expert; and useful, something that can be made or used in industry.", visual:function(){ return r9b("Three tests", patentTests(), null); }},
+   {text:"Step one: keep it secret until you file. In many countries, showing it to the public first can stop you getting a patent at all.", visual:function(){ return r9b("Step 1 \u00b7 Keep it secret", patentSecret(), "File first, then show it off"); }},
+   {text:"Step two: search for prior art, anything similar that already exists. Japan's J-PlatPat, Google Patents and Espacenet are all free to search.", visual:function(){ return r9b("Step 2 \u00b7 Search first", priorArt(), null); }},
+   {text:"Step three: write the application. It has a description, drawings, and the claims. The claims are the legal fence around exactly what's yours.", visual:function(){ return r9b("Step 3 \u00b7 Write it up", patentDoc('claims'), "Claims = your legal fence"); }},
+   {text:"Step four: file it at the patent office, the JPO in Japan, the UKIPO or the USPTO. In Japan you must request examination within three years, and a patent attorney, a benrishi, can help.", visual:function(){ return r9b("Step 4 \u00b7 File and examine", fcFlow(['Keep it secret', 'Search prior art', 'Write the application', 'File at the patent office', 'Request examination (Japan: within 3 years)', 'Granted! Pay yearly fees'], 3), null); }},
+   {text:"A patent only protects you in the countries where it's granted. A PCT international application lets you file once, then choose your countries about two and a half years later.", visual:function(){ return r9b("One country at a time", worldMap({pins:[['tokyo', 'JPO'], ['london', 'UKIPO']], caption: 'Patents are national: file in each country you need, or use one PCT application first.'}), null); }},
+   {text:"Patents aren't the only protection: copyright covers creative works automatically, trademarks protect names and logos, and design rights protect how a product looks.", visual:function(){ return r9b("The four kinds of protection", ipCards(), null); }}],
+  quiz:[["Roughly how long does a patent last from filing?", ["About 20 years", "Forever", "1 year", "100 years"], 0, "In return, you publish how it works."], ["Which is NOT one of the three tests for a patent?", ["It must be popular", "It must be new", "It must be inventive", "It must be useful"], 0, "New, inventive, useful."], ["What should you do before filing?", ["Keep the invention secret", "Post it online", "Sell it at a market", "Give talks about it"], 0, "Showing it first can stop you getting a patent."], ["What protects a brand name or logo?", ["A trademark", "A patent", "Copyright", "A design right"], 0, "Trademarks can be renewed again and again."]]},
+ {id:"iv_new", title:"New technologies to watch", icon:"code", blurb:"AI agents, quantum computers, reusable rockets, fusion, new solar cells and batteries, CRISPR and mRNA.",
+  beats:[
+   {text:"AI that writes, explains and codes. Large language models like Claude can now act as agents and do multi-step jobs, like Claude Code building and testing the app you're using right now.", visual:function(){ return claudeCodeWin(); }},
+   {text:"Quantum computers use qubits, which can be a blend of 0 and 1 at once. In 2024 Google's Willow chip showed its errors shrinking as it grew, a big step towards useful machines.", visual:function(){ return r9b("Quantum computers", qubitArt(), null); }},
+   {text:"Reusable rockets: since SpaceX first landed a Falcon 9 booster in 2015, rockets regularly fly back and land, so they can fly again and make space cheaper.", visual:function(){ return photoCard('inv_falcon', [[50, 14, 'booster landing']]); }},
+   {text:"Fusion, the power of the Sun: in December 2022, the US National Ignition Facility got more energy out of a fusion reaction than its lasers put in, for the first time ever.", visual:function(){ return r9b("Fusion ignition", fusionArt(), null); }},
+   {text:"Perovskite solar cells are thin and flexible, so they could go on walls and windows. They were invented in Japan in 2009 by Tsutomu Miyasaka's team.", visual:function(){ return r9b("Perovskite solar cells", perovArt(), "A Japanese invention"); }},
+   {text:"Solid-state batteries swap the liquid inside for a solid. They should be safer, charge faster and hold more, and car makers like Toyota are aiming to use them by the late 2020s.", visual:function(){ return r9b("Solid-state batteries", batteryArt(), null); }},
+   {text:"CRISPR is like molecular scissors that can edit DNA. It won the 2020 Nobel Prize, and in 2023 the first CRISPR treatment, for sickle cell disease, was approved.", visual:function(){ return r9b("CRISPR gene editing", crisprArt(), null); }},
+   {text:"mRNA vaccines give your cells a recipe to make a harmless protein, so the body learns to recognise a virus. They helped make COVID vaccines in under a year and won the 2023 Nobel Prize.", visual:function(){ return r9b("mRNA vaccines", mrnaArt(), null); }}],
+  quiz:[["What can a qubit be that an ordinary bit can't?", ["A blend of 0 and 1", "Only 0", "Only 1", "A colour"], 0, "That's quantum."], ["In which year did a Falcon 9 booster first land?", ["2015", "1969", "2001", "2030"], 0, "Now they land all the time."], ["Where were perovskite solar cells invented?", ["Japan", "Brazil", "Egypt", "Canada"], 0, "By Tsutomu Miyasaka's team, 2009."], ["What is CRISPR?", ["A way to edit DNA", "A rocket", "A battery", "A kind of solar cell"], 0, "Molecular scissors."]]}
+];
+infoSubject("inv", "Inventions & New Tech", INVENT);
+/* ---- end round 12 ---- */
 
 var TEACHER_SECTIONS = [
   {id:"japan", title:"Japan Travel", icon:"torii", blurb:"Phrases for your trip, polite or casual, in standard Japanese, Osaka-ben or Kyoto-ben. Aoi says every one.",
@@ -8578,6 +8708,8 @@ var TEACHER_SECTIONS = [
   {id:"bass", title:"Bass", icon:"note", blurb:"Root notes, octaves and fifths: hold down the groove with Aoi's band.",
    modules:function(){ return [musModule(BAND_LESSONS[1], BAND_LESSONS[1].beats.length + " steps \u00b7 voiced", function(){ bandLesson(BAND_LESSONS[1]); })]
      .concat(BASS_PATTERNS.map(function(d){ return {title:d.name, icon:"note", meta:"bass line \u00b7 play along", start:function(){ openGroove({prog: "komuro", you: "bass", bass: d.id, bpm: 84}); }}; })); }},
+  {id:"inventions", title:"Inventions & New Tech", icon:"bulb", blurb:"The inventions that changed the world, how to get a patent, and the new technologies to watch.",
+   modules:function(){ return infoModules(INVENT, "inv", "Inventions"); }},
   {id:"forecast", title:"How Forecasts Work", icon:"cloud", blurb:"Not the weather report: how forecasters predict it, what a chance of rain means, and the same recipe for typhoons, earthquakes, polls and the economy.",
    modules:function(){ return infoModules(FORECAST, "fcst", "Forecasting"); }},
   {id:"sky", title:"Constellations", icon:"star", blurb:"All 88 constellations in seven groups: each one's shape, brightest star, story, neighbours and where it sits in the whole sky.",
@@ -8621,7 +8753,7 @@ var TEACHER_SECTIONS = [
 var SECTION_GROUPS = [
   ["Japanese", ["japan", "jpgrammar", "jpwords", "jpread", "jpsongs"], "jp", "torii"],
   ["Music", ["music", "piano", "guitar", "jpop", "drums", "bass", "production"], "mus", "note"],
-  ["Science, Nature & Tech", ["science", "sky", "forecast", "animals", "tech"], "sci", "globe"],
+  ["Science, Nature & Tech", ["science", "sky", "forecast", "inventions", "animals", "tech"], "sci", "globe"],
   ["History, Strategy & World", ["history", "war", "geography", "economics"], "his", "layers"],
   ["Fantasy & Anime", ["fantasy"], "fan", "star"],
   ["Life, Home & Work", ["life", "car", "kitchen", "sales", "claude"], "life", "heart"],
@@ -8649,7 +8781,7 @@ function quizLeft(m){
 }
 /* Suggestions on the Teacher home: quizzes for lessons you've finished, and short lessons to try. */
 /* Lessons rebuilt in the latest round, kept at the top of Teacher so they're easy to find and check. */
-var REVIEW_LESSONS = [["How Forecasts Work", null], ["Constellations", null], ["Fantasy, Yokai & Anime", "Senchou's treasure box: why it slaps"], ["Japanese Words", "Animals"], ["Japanese Words", "Birds"], ["Japanese Words", "Insects"], ["Japanese Words", "Plants & flowers"], ["Japanese Words", "Planets & the Sun"], ["Japanese Words", "Stars & Tanabata"], ["Car care", null], ["PPL Checkride", "Weather"], ["Geography", "Continents and oceans"], ["Geography", "Japan's geography"],
+var REVIEW_LESSONS = [["Inventions & New Tech", null], ["How Forecasts Work", null], ["Constellations", null], ["Fantasy, Yokai & Anime", "Senchou's treasure box: why it slaps"], ["Japanese Words", "Animals"], ["Japanese Words", "Birds"], ["Japanese Words", "Insects"], ["Japanese Words", "Plants & flowers"], ["Japanese Words", "Planets & the Sun"], ["Japanese Words", "Stars & Tanabata"], ["Car care", null], ["PPL Checkride", "Weather"], ["Geography", "Continents and oceans"], ["Geography", "Japan's geography"],
   ["Geography", "Climate, seasons and maps"], ["Chips & Code", "How developers build software (and chips)"], ["Chips & Code", "How a GPU works"]];
 function reviewShelf(){
   var all = treeIndex(), rows = [];

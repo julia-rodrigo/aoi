@@ -12,11 +12,19 @@
             android:exported="true"
             android:label="@string/launcher_name"
             android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|uiMode"
+            android:launchMode="singleTask"
             android:windowSoftInputMode="adjustResize">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <!-- Home-screen widget: today's Read First line, refreshed every hour -->
+        <receiver android:name=".ReadWidget" android:exported="false" android:label="Aoi · Read First">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/read_widget_info" />
+        </receiver>
     </application>
 </manifest>

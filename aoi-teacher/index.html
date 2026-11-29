@@ -1108,6 +1108,28 @@ svg .barrow{stroke-dasharray:1 1; animation:bdraw 6s ease-in-out 1.4s infinite;}
 .r8svg .chatpop{opacity:0; animation:afade .4s ease-out forwards;}
 @media (prefers-reduced-motion: reduce){ .r8svg .needle{animation:none!important;} .r8svg .chatpop{opacity:1!important; animation:none!important;} }
 /* ---- end round 9 css ---- */
+/* ---- Round 14: read first ---- */
+#readBody{display:flex; flex-direction:column; gap:12px;}
+.rdtop{display:flex; justify-content:space-between; align-items:flex-start; gap:10px;}
+.rdtop small{display:block; font-size:10.5px; font-weight:800; letter-spacing:.08em; text-transform:uppercase; color:var(--muted);} .rdtop b{display:block; font-size:20px;} .rdtop span{color:var(--muted); font-size:13px;}
+.rdhint{margin:0; color:var(--muted); font-size:12.5px;}
+.rdlist{display:flex; flex-direction:column; gap:10px;}
+.rdsent{position:relative; padding:14px 14px 10px; border:1.5px solid var(--line); border-radius:16px!important; background:var(--surface); cursor:pointer; transition:border-color .2s;}
+.rdsent.new{border-color:var(--accent); box-shadow:0 0 0 3px color-mix(in srgb, var(--accent) 22%, transparent); animation:ainUp .5s ease-out both;}
+.rdsent.speaking{border-color:#f472b6;}
+.rdnew{position:absolute; top:-9px; right:12px; padding:2px 8px; border-radius:999px!important; background:var(--accent); color:var(--accent-fg); font-size:10px; font-weight:900; letter-spacing:.08em;}
+.rdsent .jline{font-size:20px;}
+.rdtap{margin-top:6px; font-size:11px; color:var(--muted);} .rdsent.open .rdtap{display:none;}
+.rdexplain{margin-top:10px; display:flex; flex-direction:column; gap:6px; cursor:default;}
+.rdhead{font-size:11px; font-weight:800; letter-spacing:.08em; text-transform:uppercase; color:var(--accent);}
+.rdstep{display:flex; flex-direction:column; gap:1px; padding:8px 12px; border-radius:10px!important; background:var(--surface-2); border-left:4px solid #64748b; opacity:0; animation:ainUp .4s ease-out forwards;}
+.rdstep b{font-size:19px;} .rdstep small{font-size:11px; color:var(--muted);} .rdstep span{font-size:14px; font-weight:700;} .rdstep i{font-style:normal; font-size:11px; color:var(--muted);}
+.rdstep.r-topic{border-left-color:#38bdf8;} .rdstep.r-subject{border-left-color:#f472b6;} .rdstep.r-object{border-left-color:#fbbf24;} .rdstep.r-place, .rdstep.r-time{border-left-color:#4ade80;} .rdstep.r-verb{border-left-color:#a78bfa;}
+.rdbuilt{padding:10px 12px; border-radius:12px!important; background:#fde68a; color:#3b2a00; opacity:0; animation:ainUp .45s ease-out forwards;}
+.rdbuilt small{display:block; font-size:10.5px; font-weight:800; letter-spacing:.1em; text-transform:uppercase; color:#7c5a00;} .rdbuilt b{display:block; font-size:14px; margin:2px 0 4px;} .rdbuilt span{display:block; font-size:14px;} .rdbuilt em{display:block; margin-top:4px; font-size:12px; font-style:normal; color:#5b4300;}
+.rdnext{margin:0; text-align:center; color:var(--muted); font-size:12px;}
+@media (prefers-reduced-motion: reduce){ .rdstep, .rdbuilt, .rdsent.new{opacity:1!important; animation:none!important;} }
+/* ---- end round 14 css ---- */
 /* Lesson pictures build themselves in (animateVisual). */
 @keyframes ainUp{from{opacity:0; transform:translateY(12px) scale(.97);} to{opacity:1; transform:none;}}
 @keyframes apop{0%{opacity:0; transform:scale(.3);} 70%{opacity:1; transform:scale(1.08);} 100%{opacity:1; transform:scale(1);}}
@@ -1258,7 +1280,10 @@ svg .afade{animation:afade .5s ease-out both;}
       <button class="hubcard g-card g-jp" id="hubCardJapan" type="button">
         <span class="hic" data-ico="torii"></span><span class="hbody"><small>Japan Travel</small><h3>Speak Japanese on Your Trip</h3><p>Phrases for shops, trains and restaurants, voiced.</p></span>
       </button>
-      <button class="hubcard g-card g-jp" id="hubCardSinging" type="button">
+      <button class="hubcard g-card g-jp" id="hubCardRead" type="button">
+<span class="hic" data-ico="book"></span><span class="hbody"><small>Read First</small><h3>A Line Every Hour</h3><p>Read today’s story line yourself, then tap to hear Aoi.</p></span>
+</button>
+<button class="hubcard g-card g-jp" id="hubCardSinging" type="button">
         <span class="hic" data-ico="note"></span><span class="hbody"><small>Singing</small><h3>Japanese Pronunciation</h3><p>Sing the vowels and sounds with Aoi.</p></span>
       </button>
       <button class="hubcard g-card g-life" id="hubCardCooking" type="button">
@@ -1365,6 +1390,9 @@ svg .afade{animation:afade .5s ease-out both;}
   <!-- AOI'S DAY: a different real place or activity each day, narrated in small beats like the
        Japanese lesson, plus a log of past days. Deterministic by date -- same "today" for anyone
        who opens the app on a given date, no server or account needed. -->
+  <!-- READ FIRST: one line an hour from today's story; Aoi reads it only when you tap -->
+  <div id="view-read" hidden><div id="readBody"></div></div>
+
   <div id="view-daytrip" hidden>
     <div class="jpTopline">
       <span></span>
@@ -2701,6 +2729,7 @@ var views = {
   quiz: document.getElementById("view-quiz"),
   results: document.getElementById("view-results"),
   japanese: document.getElementById("view-japanese"),
+  read: document.getElementById("view-read"),
   cooking: document.getElementById("view-cooking"),
   recipe: document.getElementById("view-recipe"),
   daily: document.getElementById("view-daily"),
@@ -2714,7 +2743,7 @@ var backTarget = null;
 /* Views that are paced narrated lessons get the landscape corner-host "teaching mode" layout
    (see .wrap.teachMode CSS) instead of the portrait scene-player stack. Today: Japanese
    Pronunciation and Aoi's Day. Add future narrated-lesson views here too. */
-var TEACH_VIEWS = {japanese:1, daytrip:1, teacherLesson:1};
+var TEACH_VIEWS = {japanese:1, daytrip:1, teacherLesson:1, read:1};
 var wrapEl = document.querySelector(".wrap");
 /* Single header line: title, with an optional small highlighted category tag right after it on
    the same line, instead of a separate kicker line sitting above the title (ate an extra row of
@@ -2825,6 +2854,7 @@ function renderQuizSelect(){
 document.getElementById("hubCardTeacher").addEventListener("click", function(){ openTeacherLib(null); });
 document.getElementById("hubCardQuiz").addEventListener("click", function(){ renderQuizSelect(); showView("quizSelect", {backTo:"hub"}); });
 document.getElementById("hubCardSinging").addEventListener("click", function(){ renderJapanese(); showView("japanese", {backTo:"hub"}); });
+document.getElementById("hubCardRead").addEventListener("click", function(){ openRead(false); });
 document.getElementById("hubCardCooking").addEventListener("click", function(){ renderCookingSelect(); showView("cooking", {backTo:"hub"}); });
 document.getElementById("hubCardDaily").addEventListener("click", function(){ renderDaily(); showView("daily", {backTo:"hub"}); });
 document.getElementById("hubCardDaytrip").addEventListener("click", function(){ renderDaytrip(); showView("daytrip", {backTo:"hub"}); });
@@ -4690,6 +4720,7 @@ function jpSetMode(attr, v){
   jpRebuildCurrent();
 }
 function jpRebuildCurrent(){
+  if (views.read && !views.read.hidden && typeof renderRead === "function"){ renderRead(false); return; }
   if (!jpRebuild || views.teacherLesson.hidden) return;
   var beats = jpRebuild();
   LESSON.beats = beats; TUTOR_LESSON = beats;
@@ -8986,6 +9017,67 @@ var SECTION_GROUPS = [
   ["Flying & Study", ["ppl", "gk"], "fly", "plane"]
 ];
 function secGroup(secId){ var g = null; SECTION_GROUPS.forEach(function(x){ if (x[1].indexOf(secId) >= 0) g = x; }); return g || ["More", [], "life", "book"]; }
+/* ---------- Round 14: Read First, a sentence an hour ---------- */
+/* One story a day (Little Red Riding Hood, Kaguya-hime, Momotarō, round and round); from 8:00 a
+   new line of it every hour, the earlier ones kept for review. Aoi stays quiet until you tap a
+   line: then she says it in your chosen form and dialect and takes it apart step by step. The
+   Android widget (ReadWidget.java) uses reading/daily.json and the same clock. */
+var READ_ORDER = ["js_akazukin", "js_kaguya", "js_momotaro"], READ_GLOSS = {"赤い": "red", "ずきんを": "a hood", "かぶった": "who wore (describes the girl)", "女の子が": "a girl", "いました。": "there was (people and animals)", "みんなは": "everyone", "その子を": "that child", "赤ずきんと": "“Little Red Riding Hood” (と quotes a name)", "呼びました。": "called", "ある日、": "one day", "赤ずきんは": "Little Red Riding Hood", "森の": "of the woods", "おばあさんの": "grandmother's", "家へ": "to the house", "行きました。": "went", "森で、": "in the woods", "オオカミに": "the wolf (会う takes に)", "会いました。": "met", "オオカミは": "the wolf", "先に": "ahead, first", "「おばあさん、": "“Grandma,", "どうして": "why", "そんなに": "so (much)", "耳が": "ears", "大きいんですか？」": "are big? (〜んですか asks for a reason)", "あなたの": "your", "声が": "voice", "よく": "well, clearly", "聞こえるようにですよ。」": "so that I can hear (〜ように: so that)", "口が": "mouth", "あなたを": "you", "食べるためですよ！」": "in order to eat (〜ため: for the purpose of)", "でも、": "but", "猟師が": "a hunter", "来て、": "came, and… (て joins actions)", "二人を": "the two of them", "助けました。": "saved", "昔々、": "long, long ago", "竹を": "bamboo", "切る": "who cuts (describes the old man)", "おじいさんが": "an old man", "光る": "shining (describes the bamboo)", "竹の": "of the bamboo", "中に、": "inside", "小さな": "little", "おじいさんと": "the old man and", "おばあさんは、": "the old woman", "かぐや姫と": "“Kaguya-hime” (と quotes a name)", "名付けました。": "named", "かぐや姫は": "Kaguya-hime", "とても": "very", "美しく": "beautiful (〜く before なる)", "なりました。": "became", "たくさんの": "many", "人が": "people", "結婚したいと": "“want to marry” (〜たい: want to; と quotes)", "言いました。": "said", "難しい": "difficult", "宝物を": "treasure", "頼んで、": "asked for, and…", "断りました。": "turned down", "月を": "the Moon", "見て、": "looked at, and…", "泣いていました。": "was crying (〜ていました: was doing)", "「私は": "“I", "月の": "of the Moon", "都の": "of the capital", "者です。」": "am a person (です: am, is)", "満月の": "of the full moon", "夜、": "night", "月から": "from the Moon", "迎えが": "people to fetch her", "来ました。": "came", "月へ": "to the Moon", "帰っていきました。": "went back home (〜ていく: going away)", "おばあさんが": "an old woman", "川で": "at the river", "洗濯を": "laundry", "していました。": "was doing", "大きな": "big", "桃が": "a peach", "どんぶらこと": "“donburako”, bobbing along", "流れてきました。": "came floating down (〜てくる: coming this way)", "桃から": "from the peach", "元気な": "lively", "男の子が": "a boy", "生まれました。": "was born", "名前は": "his name", "桃太郎です。": "is Momotarō", "桃太郎は": "Momotarō", "鬼ヶ島へ": "to Ogre Island", "鬼退治に": "to defeat the ogres (に: purpose)", "きびだんごを": "millet dumplings", "あげて、": "gave, and…", "犬と": "a dog and", "猿と": "a monkey and", "キジが": "a pheasant", "仲間に": "companions (に + なる: become)", "みんなで": "all together", "力を": "strength", "合わせて、": "joined, and…", "鬼に": "the ogres (勝つ takes に)", "勝ちました。": "won, beat", "「あなたの": "“your", "「どうして": "“why", "「あなたを": "“you", "持って、": "holding, and…", "家に": "home", "帰りました。": "went back"}, READ_START_HOUR = 8;
+var readVoice = jpAudio;
+function readToday(d){
+  d = d || new Date();
+  var day = Math.floor((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - Date.UTC(2026, 0, 1)) / 86400000);
+  var L = jpFind(READ_ORDER[((day % READ_ORDER.length) + READ_ORDER.length) % READ_ORDER.length]);
+  var shown = Math.min(L.lines.length, 1 + Math.max(0, d.getHours() - READ_START_HOUR));
+  return {L: L, shown: shown, next: shown < L.lines.length ? new Date(d.getFullYear(), d.getMonth(), d.getDate(), READ_START_HOUR + shown, 0) : null};
+}
+var READ_ROLE = {topic: "the topic, marked by は: what the sentence is about", subject: "who or what does it, marked by が", object: "the thing acted on, marked by を",
+  place: "where, when or to whom: に, へ, で, から", time: "when", verb: "the verb: in Japanese it always comes last", "": "a describing or linking word"};
+function readStepCard(v, std){
+  var steps = v.s.map(function(c, i){ var g = READ_GLOSS[c[0]] || (std && std.s[i] && READ_GLOSS[std.s[i][0]]) || "";
+    return '<div class="rdstep r-' + (c[2] || "none") + '" style="animation-delay:' + (0.25 + i * 0.45).toFixed(2) + 's"><b lang="ja">' + esc_(c[0]) + '</b><small>' + esc_(c[3]) + '</small>' +
+      '<span>' + esc_(g) + '</span><i>' + esc_(READ_ROLE[c[2] || ""] || "") + '</i></div>'; }).join("");
+  var order = v.s.map(function(c){ return c[2]; }).filter(function(r, i, a){ return r && a.indexOf(r) === i; });
+  var NAME = {topic: "topic は", subject: "subject が", object: "object を", place: "place に・へ・で", verb: "verb (last)"};
+  return '<div class="rdexplain"><div class="rdhead">Step by step</div>' + steps +
+    '<div class="rdbuilt" style="animation-delay:' + (0.4 + v.s.length * 0.45).toFixed(2) + 's"><small>How it’s built</small><b>' + order.map(function(r){ return esc_(NAME[r] || r); }).join(" → ") + '</b>' +
+    '<span>' + esc_(v.en) + '</span>' + (v.note ? '<em>' + esc_(v.note) + '</em>' : '') + '</div></div>';
+}
+function renderRead(autoplay){
+  var t = readToday(), L = t.L;
+  setHeader("Read First", "Japanese");
+  var head = '<div class="rdtop"><div><small>Today’s story</small><b>' + esc_(L.title) + '</b><span lang="ja">' + esc_(L.jp || "") + '</span></div>' + jpTogBtn() + '</div>' +
+    jpModes() + '<p class="rdhint">Read it yourself first. Tap a line when you want Aoi to say it, then she’ll take it apart.</p>';
+  var list = L.lines.slice(0, t.shown).map(function(line, i){
+    var v = jpVer(line), newest = i === t.shown - 1;
+    return '<div class="rdsent' + (newest ? " new" : "") + '" data-rdi="' + i + '" role="button" tabindex="0">' + (newest ? '<span class="rdnew">NEW</span>' : '') +
+      '<div class="jline">' + v.s.map(function(w){ return jpWord(w[0], w[1] !== jpBare(w[0]) ? w[1] : "", w[3], w[2], w[4]); }).join("") + '</div>' +
+      '<div class="rdtap">tap to hear Aoi read it</div><div class="rdslot"></div></div>'; }).join("");
+  var foot = t.next ? '<p class="rdnext">Next line at ' + String(t.next.getHours()).padStart(2, "0") + ':00 · ' + (L.lines.length - t.shown) + ' more today</p>'
+    : '<p class="rdnext">That’s the whole story for today. Tomorrow: a new one.</p>';
+  document.getElementById("readBody").innerHTML = head + '<div class="rdlist">' + list + '</div>' + foot;
+  jpApplyRomaji();
+  if (window.AoiHost) window.AoiHost.say("Today's story is " + L.title + ". Read the new line yourself first, then tap it and I'll read it for you.", {pose: "present_r", eyes: "eyes_happy"});
+  var nw = document.querySelector('.rdsent.new');
+  if (nw && t.shown > 2) setTimeout(function(){ try{ nw.scrollIntoView({block: "center", behavior: "smooth"}); }catch(e){} }, 350);
+  if (autoplay && nw) setTimeout(function(){ readTap(nw); }, 800);
+}
+function readTap(el){
+  var t = readToday(), i = +el.getAttribute("data-rdi"), line = t.L.lines[i], v = jpVer(line);
+  Array.prototype.forEach.call(document.querySelectorAll(".rdsent.open"), function(x){ if (x !== el){ x.classList.remove("open"); x.querySelector(".rdslot").innerHTML = ""; } });
+  el.classList.add("open");
+  el.querySelector(".rdslot").innerHTML = readStepCard(v, line.v.sp);
+  if (v.a) jpPlay(v.a, el);
+  setTimeout(function(){ try{ el.scrollIntoView({block: "start", behavior: "smooth"}); }catch(e){} }, 150);
+  if (window.AoiHost) window.AoiHost.say(v.en + " Look how it's built: the little particles come after each word, and the verb waits until the very end.", {pose: "point_r", eyes: null});
+}
+document.getElementById("view-read").addEventListener("click", function(e){
+  var t = e.target; if (!t.closest || t.closest("[data-jptog], [data-jmode], .rdexplain")) return;
+  var s = t.closest(".rdsent"); if (s) readTap(s);
+});
+document.getElementById("view-read").addEventListener("keydown", function(e){ if ((e.key === "Enter" || e.key === " ") && e.target.classList && e.target.classList.contains("rdsent")){ e.preventDefault(); readTap(e.target); } });
+function openRead(autoplay){ renderRead(autoplay); showView("read", {backTo: "hub"}); }
+/* ---- end round 14 ---- */
 function openTeacherLib(secId){
   teacherSec = secId;
   renderTeacherLib();
@@ -10081,6 +10173,7 @@ window.AoiNav = {
   hub: function(){ renderHub(); showView("hub"); },
   subject: function(key){ if (SUBJECTS[key]) openSubject(key); },
   japanese: function(){ renderJapanese(); showView("japanese", {backTo:"hub"}); },
+  read: function(autoplay){ openRead(!!autoplay); },
   category: function(subjectKey, catId){
     var subj = SUBJECTS[subjectKey];
     if (!subj) return false;

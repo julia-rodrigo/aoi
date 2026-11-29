@@ -30,6 +30,9 @@ public class MainActivity extends Activity {
 
     private WebView web;
     private ValueCallback<Uri[]> fileCallback;
+    /** Set when the Read First widget opened the app: once the page is ready, go there and read. */
+    private boolean openRead;
+    private boolean pageReady;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -47,7 +50,14 @@ public class MainActivity extends Activity {
         s.setAllowFileAccess(false);
         s.setAllowContentAccess(false);
 
+        openRead = "read".equals(getIntent().getStringExtra("aoi_open"));
         web.setWebViewClient(new WebViewClient() {
+            @Override
+            public void onPageFinished(WebView view, String url) {
+                pageReady = true;
+                if (openRead) goRead();
+            }
+
             @Override
             public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest req) {
                 Uri u = req.getUrl();
@@ -94,6 +104,22 @@ public class MainActivity extends Activity {
 
         if (savedInstanceState != null) web.restoreState(savedInstanceState);
         else web.loadUrl("https://" + HOST + "/index.html");
+    }
+
+    @Override
+    protected void onNewIntent(Intent intent) {
+        super.onNewIntent(intent);
+        setIntent(intent);
+        if ("read".equals(intent.getStringExtra("aoi_open"))) {
+            openRead = true;
+            if (pageReady) goRead();
+        }
+    }
+
+    /** Opens Read First and has Aoi read the newest line (the widget's tap). */
+    private void goRead() {
+        openRead = false;
+        web.postDelayed(() -> web.evaluateJavascript("window.AoiNav && window.AoiNav.read && window.AoiNav.read(true)", null), 400);
     }
 
     @Override

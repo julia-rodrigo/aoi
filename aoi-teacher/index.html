@@ -1005,31 +1005,6 @@ svg .barrow{stroke-dasharray:1 1; animation:bdraw 6s ease-in-out 1.4s infinite;}
 .ledge:hover span, .ledge:focus-visible span{opacity:.55;} .ledge:active span{opacity:.8; transform:scale(1.15);}
 .ledge[hidden]{display:none;}
 @media (min-width:700px){ .ledge{width:64px;} }
-/* ---- Round 9: word photos, picture quiz, Aoi's Day, the Marine lesson ---- */
-.wpic{margin:0 0 10px; border-radius:14px!important; overflow:hidden; background:#0b1220; box-shadow:0 6px 18px rgba(2,6,23,.25);}
-.wpic img{display:block; width:100%; aspect-ratio:4/3; object-fit:cover; animation:kenburns 14s ease-in-out infinite alternate;}
-.wpic figcaption{padding:5px 10px 6px; font-size:10px; color:#94a3b8;}
-.jgrid .jword .wpic{margin:0 0 4px; border-radius:8px!important; box-shadow:none;} .jgrid .jword .wpic img{aspect-ratio:1/1; animation:none;}
-.qpic{margin:0 0 12px;} .qpic .wpic img{aspect-ratio:16/10;}
-.tripcard .tripHead{display:flex; align-items:center; gap:10px; margin:6px 0 10px;} .tripHead .tic{width:38px; height:38px; display:grid; place-items:center; border-radius:12px!important; background:var(--accent); color:var(--accent-fg);} .tripHead .tic svg{width:22px; height:22px;}
-.tripHead small{display:block; font-size:10.5px; font-weight:800; letter-spacing:.08em; text-transform:uppercase; color:var(--muted);} .tripHead b{font-size:18px;}
-.tripStamp{display:flex; flex-direction:column; align-items:center; padding:10px; border:2px dashed #f6c453; border-radius:14px!important; color:#f6c453; transform:rotate(-2deg);} .tripStamp small{color:var(--muted);}
-.rpg{background:#0c1a2e; padding:10px;} .rpgchest{max-width:220px; margin:0 auto;}
-.rpgmsg{margin-top:8px; padding:12px 14px; border:3px solid #f8fafc; border-radius:6px!important; background:#111a3a; color:#fff; font-size:15px; line-height:1.6; box-shadow:inset 0 0 0 2px #1e3a8a;}
-.rpgmsg p{margin:0; overflow:hidden; white-space:normal; animation:rpgtype 2.6s steps(30) .4s both;} .rpgmsg small{display:block; margin-top:6px; color:#93c5fd; font-size:11.5px;}
-@keyframes rpgtype{from{clip-path:inset(0 100% 0 0);} to{clip-path:inset(0 0 0 0);}}
-.rpgcur{display:inline-block; margin-left:4px; animation:r8blink 1s steps(2) infinite;}
-.r8svg .twinkle{animation:r8pulse 1.2s ease-in-out infinite;} .r8svg .bob{animation:bob 2.4s ease-in-out infinite;} @keyframes bob{50%{transform:translateY(5px) rotate(-1deg);}}
-.r8svg .eqb{transform-box:fill-box; transform-origin:bottom; animation:eqb .9s ease-in-out infinite alternate;} @keyframes eqb{from{transform:scaleY(.25);} to{transform:scaleY(1);}}
-.r8svg .tilt{transform-box:view-box; transform-origin:170px 70px; animation:tilt 3s ease-in-out infinite;} @keyframes tilt{0%,100%{transform:rotate(-5deg);} 50%{transform:rotate(5deg);}}
-@media (prefers-reduced-motion: reduce){ .wpic img, .rpgmsg p, .r8svg .bob, .r8svg .eqb, .r8svg .tilt, .r8svg .twinkle{animation:none!important;} }
-.wantedwrap{background:#1a1a1a; padding:10px;} .wanted{filter:grayscale(1) contrast(1.05); max-width:320px; margin:0 auto; border-radius:4px!important;}
-.wfacts{display:flex; flex-wrap:wrap; justify-content:center; gap:6px; margin-top:8px;} .wfacts span{padding:4px 9px; border:1px solid #777; color:#ddd; font-size:11px; border-radius:999px!important;}
-.mlinks{display:flex; flex-direction:column; gap:6px; background:#1a1a1a; padding-bottom:10px;} .mlinks .wantedwrap{padding-bottom:4px;}
-.mlink{display:flex; justify-content:space-between; align-items:center; margin:0 10px; padding:11px 14px; border-radius:12px!important; background:#2a2a2a; color:#f5f5f5; text-decoration:none; font-weight:700; font-size:13.5px; opacity:0; animation:ainUp .4s ease-out forwards;}
-.mlink b{color:#bbb;} .mlink:active{background:#3a3a3a;}
-@media (prefers-reduced-motion: reduce){ .mlink{opacity:1!important; animation:none!important;} }
-/* ---- end round 9 css ---- */
 /* ---- Round 10: constellation charts ---- */
 .skyhemi{max-width:360px; margin:0 auto; background:#060b1a;}
 .skyrow{display:grid; grid-template-columns:42% 1fr; gap:10px; margin-top:10px; align-items:start;}
@@ -1067,6 +1042,72 @@ svg .barrow{stroke-dasharray:1 1; animation:bdraw 6s ease-in-out 1.4s infinite;}
 .pares{padding:7px 4px; border-bottom:1px solid #30363d; color:#79c0ff; font-size:12.5px; opacity:0; animation:ainUp .35s ease-out forwards;} .pares small{display:block; color:#8b949e; font-size:10.5px;}
 @media (prefers-reduced-motion: reduce){ .invtl > div, .pd, .ptests > div, .ipc > div, .pares{opacity:1!important; animation:none!important;} }
 /* ---- end round 12 css ---- */
+/* ---- Round 13: mahjong ---- */
+.mjboard{background:#0f3d2e; padding:12px; display:flex; flex-direction:column; gap:10px; background-image:radial-gradient(circle at 30% 20%, rgba(255,255,255,.06), transparent 60%);}
+.mjbt{color:#fef3c7; font-weight:800; font-size:13.5px; text-align:center;}
+.mjrow small{display:block; color:#a7f3d0; font-size:10.5px; margin-bottom:4px; font-weight:700;}
+.mjfoot{color:#d1fae5; font-size:11px; text-align:center;}
+.mjhand{display:flex; flex-wrap:wrap; gap:7px; align-items:flex-end; justify-content:center;}
+.mjg{display:inline-flex; flex-wrap:wrap; justify-content:center; gap:2px; max-width:100%;} .mjg.win{margin-left:6px;}
+.mjtw{display:inline-block; opacity:0; animation:mjin .35s ease-out forwards;} @keyframes mjin{from{opacity:0; transform:translateY(-10px) rotate(-4deg);} to{opacity:1; transform:none;}}
+.mjt{position:relative; display:inline-flex; flex-direction:column; align-items:center; justify-content:center; width:30px; height:41px; border-radius:5px!important; background:linear-gradient(#fffef7, #f1ead8); box-shadow:0 3px 0 #c9b98f, 0 4px 6px rgba(0,0,0,.35); font-family:"Hiragino Mincho ProN","Yu Mincho",serif; line-height:1;}
+.mjhand.sm .mjt{width:24px; height:33px;}
+.mjt svg{width:84%; height:84%;}
+.mjm{font-size:14px; font-weight:900; color:#111;} .mjman{font-size:14px; font-weight:900; color:#b91c1c;} .mjman.r{color:#dc2626; text-shadow:0 0 1px #dc2626;}
+.mjhand.sm .mjm, .mjhand.sm .mjman{font-size:11px;}
+.mjh{font-size:22px; font-weight:900;} .mjhand.sm .mjh{font-size:17px;}
+.mjhaku{width:62%; height:62%; border:2px solid #60a5fa; border-radius:3px!important;}
+.mjt.hl{box-shadow:0 3px 0 #c9b98f, 0 0 0 3px #fbbf24;} .mjt.win{box-shadow:0 3px 0 #c9b98f, 0 0 0 3px #f472b6, 0 0 16px #f472b6;}
+.mjlabels{display:flex; flex-wrap:wrap; justify-content:center; gap:4px 10px; margin-top:6px;} .mjlabels span{font-size:10.5px; color:#a7f3d0;}
+.bscene > .mjhand{background:#0f3d2e; padding:14px 8px 6px;} .bscene > .mjlabels{background:#0f3d2e; margin:0; padding:0 8px 12px;}
+.mjyaku{background:rgba(0,0,0,.18); border-radius:12px!important; padding:9px 10px;}
+.mjyh{display:flex; align-items:baseline; gap:8px; margin-bottom:8px;} .mjyh b{color:#fff; font-size:14.5px;} .mjyh span{color:#a7f3d0; font-size:12px;} .mjyh i{margin-left:auto; font-style:normal; font-weight:800; color:#3b2a00; background:#fde68a; padding:2px 8px; border-radius:999px!important; font-size:11px;}
+.mjyaku p{margin:6px 0 0; color:#d1fae5; font-size:11.5px; text-align:center;}
+.mjstick{display:flex; flex-direction:column; align-items:center; gap:6px; padding:22px 12px; background:#0f3d2e;}
+.mjstick span{display:block; width:220px; height:14px; border-radius:7px!important; background:#f8fafc; position:relative; box-shadow:0 2px 6px rgba(0,0,0,.4); animation:mjin .5s ease-out both;} .mjstick span::after{content:""; position:absolute; left:50%; top:50%; width:8px; height:8px; margin:-4px; border-radius:50%; background:#dc2626;}
+.mjstick b{color:#fef3c7; font-size:20px;} .mjstick small{color:#a7f3d0; font-size:11px;}
+.mjtr{display:grid; grid-template-columns:1fr 1fr; gap:8px; padding:12px; background:#0f3d2e;} .mjtr div{padding:12px; border-radius:12px!important; background:rgba(0,0,0,.2); color:#d1fae5; text-align:center; opacity:0; animation:ainUp .4s ease-out forwards;} .mjtr div + div{animation-delay:.3s;}
+.mjtr b{display:block; font-size:16px; color:#fff; margin-bottom:4px;} .mjtr span{display:block; font-size:12px;} .mjtr small{display:block; margin-top:6px; color:#fde68a; font-size:11px;}
+.mjrule{display:flex; flex-direction:column; gap:6px; padding:20px 16px; background:#0f3d2e; text-align:center;} .mjrule b{color:#fef3c7; font-size:18px;} .mjrule span{color:#d1fae5; font-size:12.5px;}
+.mjflower{background:#0f3d2e; padding:14px 10px; text-align:center;} .mjflower p{margin:4px 0 0; color:#a7f3d0; font-size:11.5px;}
+.mjflower .bloom{width:90px; height:90px; margin:2px auto -6px; background:transparent;} .bloomg{transform-origin:center; transform-box:fill-box; animation:bloom 1.4s cubic-bezier(.2,1.4,.4,1) 1s both;} @keyframes bloom{from{transform:scale(0) rotate(-90deg);} to{transform:scale(1) rotate(0);}}
+.mjladder{background:#0f3d2e; padding:10px 12px; display:flex; flex-direction:column; gap:4px;} .mjladder > div{display:grid; grid-template-columns:1.4fr 1fr 1fr; gap:6px; align-items:center; padding:7px 10px; border-radius:10px!important; background:rgba(0,0,0,.2); color:#d1fae5; font-size:13px; opacity:0; animation:ainUp .35s ease-out forwards;}
+.mjladder > div.lh{background:none; opacity:1; animation:none; color:#a7f3d0; font-size:10.5px; font-weight:700; padding:0 10px;}
+.mjladder b{display:block; color:#fff;} .mjladder small{color:#a7f3d0; font-size:10.5px;} .mjladder > div.on{background:#fde68a; color:#3b2a00;} .mjladder > div.on b, .mjladder > div.on small{color:#3b2a00;}
+.mjnote{margin:4px 0 0; color:#a7f3d0; font-size:10.5px;}
+.mjscore{display:grid; grid-template-columns:1fr 1fr; gap:8px; padding:12px; background:#0f3d2e;} .mjscore div{padding:10px; border-radius:10px!important; background:rgba(0,0,0,.2); text-align:center; color:#d1fae5;} .mjscore div.on{background:#fde68a; color:#3b2a00;}
+.mjscore small{display:block; font-size:10.5px;} .mjscore b{font-size:18px;} .mjscore p{grid-column:1/-1; margin:0; text-align:center; color:#fef3c7; font-size:12px;}
+.r8svg .eqgrow{transform-box:fill-box; transform-origin:bottom; animation:eqgrow .6s ease-out both;} @keyframes eqgrow{from{transform:scaleY(0);} to{transform:scaleY(1);}}
+@media (prefers-reduced-motion: reduce){ .mjtw, .mjtr div, .mjladder > div{opacity:1!important; animation:none!important;} .bloomg, .r8svg .eqgrow, .mjstick span{animation:none!important;} }
+/* ---- end round 13 css ---- */
+/* ---- Round 9: word photos, picture quiz, Aoi's Day, the Marine lesson ---- */
+.wpic{margin:0 0 10px; border-radius:14px!important; overflow:hidden; background:#0b1220; box-shadow:0 6px 18px rgba(2,6,23,.25);}
+.wpic img{display:block; width:100%; aspect-ratio:4/3; object-fit:cover; animation:kenburns 14s ease-in-out infinite alternate;}
+.wpic figcaption{padding:5px 10px 6px; font-size:10px; color:#94a3b8;}
+.jgrid .jword .wpic{margin:0 0 4px; border-radius:8px!important; box-shadow:none;} .jgrid .jword .wpic img{aspect-ratio:1/1; animation:none;}
+.qpic{margin:0 0 12px;} .qpic .wpic img{aspect-ratio:16/10;}
+.tripcard .tripHead{display:flex; align-items:center; gap:10px; margin:6px 0 10px;} .tripHead .tic{width:38px; height:38px; display:grid; place-items:center; border-radius:12px!important; background:var(--accent); color:var(--accent-fg);} .tripHead .tic svg{width:22px; height:22px;}
+.tripHead small{display:block; font-size:10.5px; font-weight:800; letter-spacing:.08em; text-transform:uppercase; color:var(--muted);} .tripHead b{font-size:18px;}
+.tripStamp{display:flex; flex-direction:column; align-items:center; padding:10px; border:2px dashed #f6c453; border-radius:14px!important; color:#f6c453; transform:rotate(-2deg);} .tripStamp small{color:var(--muted);}
+.rpg{background:#0c1a2e; padding:10px;} .rpgchest{max-width:220px; margin:0 auto;}
+.rpgmsg{margin-top:8px; padding:12px 14px; border:3px solid #f8fafc; border-radius:6px!important; background:#111a3a; color:#fff; font-size:15px; line-height:1.6; box-shadow:inset 0 0 0 2px #1e3a8a;}
+.rpgmsg p{margin:0; overflow:hidden; white-space:normal; animation:rpgtype 2.6s steps(30) .4s both;} .rpgmsg small{display:block; margin-top:6px; color:#93c5fd; font-size:11.5px;}
+@keyframes rpgtype{from{clip-path:inset(0 100% 0 0);} to{clip-path:inset(0 0 0 0);}}
+.rpgcur{display:inline-block; margin-left:4px; animation:r8blink 1s steps(2) infinite;}
+.r8svg .twinkle{animation:r8pulse 1.2s ease-in-out infinite;} .r8svg .bob{animation:bob 2.4s ease-in-out infinite;} @keyframes bob{50%{transform:translateY(5px) rotate(-1deg);}}
+.r8svg .eqb{transform-box:fill-box; transform-origin:bottom; animation:eqb .9s ease-in-out infinite alternate;} @keyframes eqb{from{transform:scaleY(.25);} to{transform:scaleY(1);}}
+.r8svg .tilt{transform-box:view-box; transform-origin:170px 70px; animation:tilt 3s ease-in-out infinite;} @keyframes tilt{0%,100%{transform:rotate(-5deg);} 50%{transform:rotate(5deg);}}
+@media (prefers-reduced-motion: reduce){ .wpic img, .rpgmsg p, .r8svg .bob, .r8svg .eqb, .r8svg .tilt, .r8svg .twinkle{animation:none!important;} }
+.wantedwrap{background:#1a1a1a; padding:10px;} .wanted{filter:grayscale(1) contrast(1.05); max-width:320px; margin:0 auto; border-radius:4px!important;}
+.wfacts{display:flex; flex-wrap:wrap; justify-content:center; gap:6px; margin-top:8px;} .wfacts span{padding:4px 9px; border:1px solid #777; color:#ddd; font-size:11px; border-radius:999px!important;}
+.mlinks{display:flex; flex-direction:column; gap:6px; background:#1a1a1a; padding-bottom:10px;} .mlinks .wantedwrap{padding-bottom:4px;}
+.mlink{display:flex; justify-content:space-between; align-items:center; margin:0 10px; padding:11px 14px; border-radius:12px!important; background:#2a2a2a; color:#f5f5f5; text-decoration:none; font-weight:700; font-size:13.5px; opacity:0; animation:ainUp .4s ease-out forwards;}
+.mlink b{color:#bbb;} .mlink:active{background:#3a3a3a;}
+@media (prefers-reduced-motion: reduce){ .mlink{opacity:1!important; animation:none!important;} }
+.r8svg .needle{transform-box:view-box; transform-origin:170px 170px; animation:needle 1.6s ease-out .3s both;} @keyframes needle{from{transform:rotate(-110deg);} 70%{transform:rotate(8deg);} to{transform:rotate(0);}}
+.r8svg .chatpop{opacity:0; animation:afade .4s ease-out forwards;}
+@media (prefers-reduced-motion: reduce){ .r8svg .needle{animation:none!important;} .r8svg .chatpop{opacity:1!important; animation:none!important;} }
+/* ---- end round 9 css ---- */
 /* Lesson pictures build themselves in (animateVisual). */
 @keyframes ainUp{from{opacity:0; transform:translateY(12px) scale(.97);} to{opacity:1; transform:none;}}
 @keyframes apop{0%{opacity:0; transform:scale(.3);} 70%{opacity:1; transform:scale(1.08);} 100%{opacity:1; transform:scale(1);}}
@@ -2763,11 +2804,11 @@ function renderQuizSelect(){
   SUBJECTS.gk.questions.forEach(function(q){ if (Object.prototype.hasOwnProperty.call(gkAns, q.id)) gkAnswered++; });
   var more = document.getElementById("quizMore");
   more.innerHTML = "";
-  [["jp", "Japanese"], ["his", "History"], ["war", "War & Strategy"], ["geo", "Geography"], ["eco", "Economics"], ["fan", "Fantasy & Anime"], ["music", "Music"], ["prod", "Music Production"], ["sci", "Science & World"], ["ani", "Animals"], ["tech", "Chips & Code"], ["life", "Life & Skills"], ["car", "Car care"], ["sky", "Constellations"], ["fcst", "How Forecasts Work"], ["inv", "Inventions & New Tech"]].forEach(function(x){
+  [["jp", "Japanese"], ["his", "History"], ["war", "War & Strategy"], ["geo", "Geography"], ["eco", "Economics"], ["fan", "Fantasy & Anime"], ["music", "Music"], ["prod", "Music Production"], ["sci", "Science & World"], ["ani", "Animals"], ["tech", "Chips & Code"], ["life", "Life & Skills"], ["car", "Car care"], ["sky", "Constellations"], ["fcst", "How Forecasts Work"], ["inv", "Inventions & New Tech"], ["mj", "Riichi Mahjong"]].forEach(function(x){
     var sub = SUBJECTS[x[0]]; if (!sub) return;
     var ans = loadAnswers(sub), done = sub.questions.filter(function(q){ return Object.prototype.hasOwnProperty.call(ans, q.id); }).length;
     /* coloured like its folder in Teacher, with how much is answered */
-    var QG = {jp:["jp","torii"], his:["his","book"], war:["his","layers"], geo:["his","globe"], eco:["his","gauge"], fan:["fan","star"], music:["mus","note"], prod:["mus","headset"], sci:["sci","globe"], ani:["sci","globe"], tech:["sci","code"], life:["life","heart"], car:["life","car"], sky:["sci","star"], fcst:["sci","cloud"], inv:["sci","bulb"]}[x[0]] || ["all","book"];
+    var QG = {jp:["jp","torii"], his:["his","book"], war:["his","layers"], geo:["his","globe"], eco:["his","gauge"], fan:["fan","star"], music:["mus","note"], prod:["mus","headset"], sci:["sci","globe"], ani:["sci","globe"], tech:["sci","code"], life:["life","heart"], car:["life","car"], sky:["sci","star"], fcst:["sci","cloud"], inv:["sci","bulb"], mj:["fan","star"]}[x[0]] || ["all","book"];
     var b = document.createElement("button"); b.type = "button"; b.className = "hubcard g-card g-" + QG[0];
     var pc = sub.questions.length ? Math.round(done / sub.questions.length * 100) : 0;
     b.innerHTML = '<span class="hic">' + ico(QG[1]) + '</span><span class="hbody"><small>' + esc_(x[1]) + '</small><h3>' + esc_(sub.name) + '</h3><p>' + sub.questions.length + ' questions in ' + sub.cats.length + ' topics \u00b7 ' + done + ' answered</p>' +
@@ -7221,6 +7262,9 @@ FANTASY.push({id:"fa_marine", title:"Senchou's treasure box: why it slaps", icon
   beats:[
    {text:"Ahoy! Today I get to talk about one of my favourite songs ever: Houshou Marine's I'm Your Treasure Box. Yes, I've been waiting for this.", visual:function(){ return r9b('Wanted: Senchou', marinePoster(), null); }},
    {text:"Houshou Marine is a VTuber with hololive, one of its third generation, who debuted in 2019. Her character is a pirate captain, so everyone calls her Senchou: captain.", visual:function(){ return r9b('Who is Senchou?', pirateShip(), 'Senchou (船長) = captain'); }},
+   {text:"Running joke number one: Senchou says she's seventeen. Every year. Forever. And the crew smiles and agrees, with a lot of laughing in chat.", visual:function(){ return r9b('Forever seventeen', forever17(), 'Senchou is 17. Always. (Sure, sure.)'); }},
+   {text:"She's also a seriously good artist who draws on stream and loves designing things, so this captain carries a pencil as well as a sword.", visual:function(){ return r9b('The captain draws', captainArt(), null); }},
+   {text:"And she's famously cheeky. Her jokes sail right up to the edge, so chat is always yelling Senchou at her, and that's half the fun.", visual:function(){ return r9b('Cheeky captain', cheekyMeter(), 'Chat: SENCHOU!!'); }},
    {text:"The full title ends with a line in hiragana that reads just like a message in an old video game: you found Captain Marine in the treasure box. You open the chest, and the treasure is her!", visual:function(){ return r9b('The title is a game message', rpgBox('あなたは マリンせんちょうを たからばこからみつけた。', 'You found Captain Marine in the treasure box!'), null); }},
    {text:"Why does it slap? It's fast, bright idol pop with a chorus that gets stuck in your head for days, and it's built for a whole crowd to shout along at a live show.", visual:function(){ return r9b('Why it slaps', hypeMeter(), 'Fast, bright, and made to sing along'); }},
    {text:"And it's so Marine: silly and over the top, but she sings it with real heart. Funny and sincere at the same time. That balance is exactly why her fans love her.", visual:function(){ return r9b('Funny and sincere', funnySincere(), null); }},
@@ -7474,73 +7518,6 @@ function apiStackSvg(){
 }
 
 function gpanel(svg){ return '<div class="mapwrap gpanel">' + svg + '</div>'; }
-/* ---------- Round 9: pictures for the Marine lesson (drawn here, no character art) ---------- */
-function r9b(title, scene, key){ return r8b(title, scene, key); }
-function treasureChest(open){
-  var b = '<rect width="340" height="210" fill="#0c1a2e"/><circle cx="170" cy="96" r="' + (open ? 86 : 60) + '" fill="#fbbf24" opacity=".14"/>' +
-    '<rect x="104" y="112" width="132" height="72" rx="8" fill="#92400e" stroke="#451a03" stroke-width="3"/><rect x="104" y="140" width="132" height="10" fill="#fbbf24"/><rect x="160" y="132" width="20" height="26" rx="3" fill="#fde047" stroke="#a16207" stroke-width="2"/>';
-  if (open){
-    b += '<path d="M104 112L118 58L222 58L236 112Z" fill="#b45309" stroke="#451a03" stroke-width="3"/><path d="M108 112Q170 84 232 112" fill="#fde047"/>' +
-      [[132,96],[150,90],[170,86],[190,90],[208,96],[160,100],[182,100]].map(function(p, i){ return '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="7" fill="#facc15" stroke="#a16207" stroke-width="1.5"/>'; }).join("") +
-      [[90,60],[250,52],[70,120],[270,124],[170,26]].map(function(p){ return '<path d="M' + p[0] + ' ' + (p[1] - 9) + 'L' + (p[0] + 3) + ' ' + (p[1] - 2) + 'L' + (p[0] + 10) + ' ' + p[1] + 'L' + (p[0] + 3) + ' ' + (p[1] + 2) + 'L' + p[0] + ' ' + (p[1] + 9) + 'L' + (p[0] - 3) + ' ' + (p[1] + 2) + 'L' + (p[0] - 10) + ' ' + p[1] + 'L' + (p[0] - 3) + ' ' + (p[1] - 2) + 'Z" fill="#fef9c3" class="twinkle"/>'; }).join("");
-  } else b += '<path d="M104 112Q170 72 236 112Z" fill="#b45309" stroke="#451a03" stroke-width="3"/>';
-  b += '<text x="170" y="204" font-size="12" font-weight="800" fill="#fde68a" text-anchor="middle">宝箱 · たからばこ · treasure chest</text>';
-  return '<svg class="r8svg" viewBox="0 0 340 210" role="img">' + b + '</svg>';
-}
-function pirateShip(){
-  return '<svg class="r8svg" viewBox="0 0 340 210" role="img"><rect width="340" height="210" fill="#0c1a2e"/><rect y="150" width="340" height="60" fill="#0e4f7a"/>' +
-    '<path d="M0 156q20-8 40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0" fill="none" stroke="#7dd3fc" stroke-width="2" class="wave2"/>' +
-    '<g class="bob"><path d="M90 140L250 140L232 172L108 172Z" fill="#7c2d12" stroke="#451a03" stroke-width="3"/><line x1="170" y1="140" x2="170" y2="36" stroke="#451a03" stroke-width="5"/>' +
-    '<path d="M174 44Q230 70 174 108Z" fill="#f8fafc"/><path d="M166 50Q118 76 166 112Z" fill="#e2e8f0"/><path d="M170 36L206 26L170 18Z" fill="#dc2626"/>' +
-    '<circle cx="146" cy="82" r="9" fill="#111827"/><path d="M140 80l3 3M152 80l-3 3" stroke="#f8fafc" stroke-width="1.5"/></g>' +
-    '<text x="300" y="60" font-size="22" font-weight="900" fill="#fde047" text-anchor="middle">船長</text><text x="300" y="80" font-size="11" fill="#cbd5e1" text-anchor="middle">せんちょう</text>' +
-    '<text x="44" y="60" font-size="22" font-weight="900" fill="#fca5a5" text-anchor="middle">海賊</text><text x="44" y="80" font-size="11" fill="#cbd5e1" text-anchor="middle">かいぞく</text></svg>';
-}
-function rpgBox(jp, en){
-  return '<div class="rpg"><div class="rpgchest">' + treasureChest(true) + '</div><div class="rpgmsg"><p lang="ja">' + esc_(jp) + '<span class="rpgcur">▼</span></p><small>' + esc_(en) + '</small></div></div>';
-}
-function hypeMeter(){
-  var bars = ""; for (var i = 0; i < 18; i++) bars += '<rect x="' + (20 + i * 17) + '" y="40" width="11" height="110" rx="3" fill="url(#hyg)" class="eqb" style="animation-delay:' + ((i * 0.13) % 0.9).toFixed(2) + 's"/>';
-  return '<svg class="r8svg" viewBox="0 0 340 210" role="img"><defs><linearGradient id="hyg" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#f472b6"/><stop offset="1" stop-color="#fde047"/></linearGradient></defs><rect width="340" height="210" fill="#0c1a2e"/>' + bars +
-    '<text x="60" y="182" font-size="11.5" font-weight="800" fill="#f9a8d4" text-anchor="middle">fast tempo</text><text x="170" y="182" font-size="11.5" font-weight="800" fill="#fde047" text-anchor="middle">earworm chorus</text><text x="282" y="182" font-size="11.5" font-weight="800" fill="#7dd3fc" text-anchor="middle">sing-along</text>' +
-    '<text x="170" y="28" font-size="13" font-weight="900" fill="#fff" text-anchor="middle">HYPE LEVEL: MAXIMUM</text></svg>';
-}
-function funnySincere(){
-  return '<svg class="r8svg" viewBox="0 0 340 200" role="img"><rect width="340" height="200" fill="#0c1a2e"/><path d="M170 60L150 170h40Z" fill="#475569"/>' +
-    '<g class="tilt"><line x1="60" y1="70" x2="280" y2="70" stroke="#e2e8f0" stroke-width="5" stroke-linecap="round"/><path d="M60 70l-26 46h52Z" fill="none" stroke="#94a3b8" stroke-width="2"/><path d="M280 70l-26 46h52Z" fill="none" stroke="#94a3b8" stroke-width="2"/>' +
-    '<rect x="26" y="116" width="68" height="34" rx="10" fill="#f472b6"/><text x="60" y="138" font-size="13" font-weight="900" fill="#fff" text-anchor="middle">FUNNY</text>' +
-    '<rect x="246" y="116" width="68" height="34" rx="10" fill="#38bdf8"/><text x="280" y="138" font-size="13" font-weight="900" fill="#fff" text-anchor="middle">SINCERE</text></g>' +
-    '<text x="170" y="192" font-size="12" font-weight="800" fill="#fde68a" text-anchor="middle">perfectly balanced, as Senchou intended</text></svg>';
-}
-/* Senchou's "wanted poster": a drawn silhouette (not her official art), black and white, eyes
-   censored for the joke, with links to the real thing. */
-function marinePoster(){
-  var s = '<svg class="r8svg wanted" viewBox="0 0 340 300" role="img" aria-label="A black-and-white wanted poster with a pirate captain silhouette">' +
-    '<defs><filter id="paperg"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 .1  0 0 0 0 .1  0 0 0 0 .1  0 0 0 .18 0"/><feComposite in2="SourceGraphic" operator="in"/></filter></defs>' +
-    '<rect width="340" height="300" fill="#e9e5dc"/><rect width="340" height="300" fill="#000" filter="url(#paperg)"/>' +
-    '<rect x="10" y="10" width="320" height="280" fill="none" stroke="#1a1a1a" stroke-width="3"/><rect x="16" y="16" width="308" height="268" fill="none" stroke="#1a1a1a" stroke-width="1"/>' +
-    '<text x="170" y="52" font-size="34" font-weight="900" fill="#111" text-anchor="middle" letter-spacing="6" font-family="Georgia,serif">WANTED</text>' +
-    '<text x="170" y="70" font-size="10" fill="#333" text-anchor="middle" letter-spacing="3">FOR STEALING EVERYONE’S HEART</text>' +
-    '<rect x="100" y="80" width="140" height="150" fill="#d6d1c6" stroke="#111" stroke-width="2"/>' +
-    /* silhouette: long hair, captain's hat */
-    '<path d="M126 230Q120 170 140 150Q170 132 200 150Q220 170 214 230Z" fill="#2a2a2a"/>' +
-    '<ellipse cx="170" cy="150" rx="27" ry="31" fill="#bdb6a8"/>' +
-    '<path d="M132 128Q170 96 208 128L214 136Q170 120 126 136Z" fill="#111"/><path d="M118 132Q170 112 222 132L216 142Q170 128 124 142Z" fill="#1a1a1a"/>' +
-    '<circle cx="170" cy="118" r="7" fill="#e9e5dc"/><path d="M166 116h2M172 116h2M167 121h6" stroke="#111" stroke-width="1.4"/>' +
-    '<path d="M144 175Q170 190 196 175L200 200Q170 214 140 200Z" fill="#2a2a2a"/>' +
-    /* the censor bar */
-    '<rect x="132" y="141" width="76" height="16" fill="#000" transform="rotate(-3 170 149)"/>' +
-    '<text x="170" y="252" font-size="18" font-weight="900" fill="#111" text-anchor="middle" font-family="Georgia,serif">宝鐘マリン</text>' +
-    '<text x="170" y="270" font-size="11" fill="#222" text-anchor="middle" letter-spacing="2">HOUSHOU MARINE · CAPTAIN · 船長</text>' +
-    '<text x="306" y="282" font-size="7.5" fill="#555" text-anchor="end">drawn silhouette, not official art</text></svg>';
-  return '<div class="wantedwrap">' + s + '<div class="wfacts"><span>hololive · 3rd gen</span><span>debut 2019</span><span>greeting: Ahoy!</span></div></div>';
-}
-function marineLinks(){
-  var L = [["Official YouTube channel", "https://www.youtube.com/@HoushouMarine"], ["Wikipedia: Houshou Marine", "https://en.wikipedia.org/wiki/Houshou_Marine"],
-    ["Find the song: I’m Your Treasure Box", "https://www.youtube.com/results?search_query=" + encodeURIComponent("宝鐘マリン I'm Your Treasure Box")]];
-  return '<div class="mlinks">' + marinePoster() + L.map(function(l, i){ return '<a class="mlink" href="' + l[1] + '" target="_blank" rel="noopener" style="animation-delay:' + (0.3 + i * 0.2).toFixed(1) + 's"><span>' + esc_(l[0]) + '</span><b aria-hidden="true">↗</b></a>'; }).join("") + '</div>';
-}
-/* ---- end round 9 ---- */
 /* ---------- Round 10: star charts (AOI_SKY, images/sky/sky.js) ---------- */
 var SKY_MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 /* A whole-hemisphere map, as if lying on your back: the pole in the middle, the equator ring, every
@@ -8079,6 +8056,186 @@ function mrnaArt(){
     r8t(262, 54, "harmless protein", {s: 10.5, c: "#fde68a"}) + r8pill(170, 196, "the body learns to recognise it · Nobel 2023", "#93c5fd"), 210);
 }
 /* ---- end round 12 ---- */
+/* ---------- Round 13: Riichi mahjong (tiles drawn here) ---------- */
+var MJ_NUM = ["", "一", "二", "三", "四", "五", "六", "七", "八", "九"];
+var MJ_PIN = {1: [[15, 20, 10]], 2: [[15, 10, 6], [15, 30, 6]], 3: [[7, 8, 5], [15, 20, 5], [23, 32, 5]], 4: [[9, 11, 5.5], [21, 11, 5.5], [9, 29, 5.5], [21, 29, 5.5]],
+  5: [[8, 9, 5], [22, 9, 5], [15, 20, 5], [8, 31, 5], [22, 31, 5]], 6: [[9, 8, 4.5], [21, 8, 4.5], [9, 20, 4.5], [21, 20, 4.5], [9, 32, 4.5], [21, 32, 4.5]],
+  7: [[6, 6, 3.6], [15, 10, 3.6], [24, 14, 3.6], [9, 24, 4], [21, 24, 4], [9, 34, 4], [21, 34, 4]], 8: [[9, 6, 4], [21, 6, 4], [9, 15, 4], [21, 15, 4], [9, 25, 4], [21, 25, 4], [9, 34, 4], [21, 34, 4]],
+  9: [[6, 8, 4], [15, 8, 4], [24, 8, 4], [6, 20, 4], [15, 20, 4], [24, 20, 4], [6, 32, 4], [15, 32, 4], [24, 32, 4]]};
+var MJ_SOU = {2: [[15, 4], [15, 22]], 3: [[15, 4], [9, 22], [21, 22]], 4: [[9, 4], [21, 4], [9, 22], [21, 22]], 5: [[8, 4], [22, 4], [15, 13, 1], [8, 22], [22, 22]],
+  6: [[6, 4], [15, 4], [24, 4], [6, 22], [15, 22], [24, 22]], 7: [[15, 1, 1], [6, 14], [15, 14], [24, 14], [6, 26], [15, 26], [24, 26]],
+  8: [[5, 4], [12, 4], [18, 4], [25, 4], [5, 22], [12, 22], [18, 22], [25, 22]], 9: [[6, 4], [15, 4, 1], [24, 4], [6, 14], [15, 14, 1], [24, 14], [6, 26], [15, 26, 1], [24, 26]]};
+function mjFace(t){
+  var n = +t[0], s = t[1], red = t[0] === "0"; if (red) n = 5;
+  if (s === "m") return '<span class="mjm">' + MJ_NUM[n] + '</span><span class="mjman' + (red ? " r" : "") + '">萬</span>';
+  if (s === "p") return '<svg viewBox="0 0 30 40">' + MJ_PIN[n].map(function(c, i){ var col = red ? "#dc2626" : (n === 1 ? "#dc2626" : (n === 5 && i === 2) || (n === 7 && i < 3) || (n === 9 && i > 2 && i < 6) ? "#dc2626" : i % 2 ? "#1d4ed8" : "#15803d");
+      return '<circle cx="' + c[0] + '" cy="' + c[1] + '" r="' + c[2] + '" fill="none" stroke="' + col + '" stroke-width="1.6"/><circle cx="' + c[0] + '" cy="' + c[1] + '" r="' + (c[2] * 0.4).toFixed(1) + '" fill="' + col + '"/>'; }).join("") + '</svg>';
+  if (s === "s"){
+    if (n === 1) return '<svg viewBox="0 0 30 40"><ellipse cx="15" cy="24" rx="8" ry="10" fill="#15803d"/><circle cx="15" cy="11" r="5" fill="#dc2626"/><path d="M19 11l5 1-5 2" fill="#f59e0b"/><path d="M9 30l-4 8M21 30l4 8M15 32v7" stroke="#1d4ed8" stroke-width="2"/></svg>';
+    return '<svg viewBox="0 0 30 40">' + MJ_SOU[n].map(function(c){ var col = red || c[2] ? "#dc2626" : "#15803d"; return '<rect x="' + (c[0] - 2.2) + '" y="' + c[1] + '" width="4.4" height="13" rx="2" fill="' + col + '"/><line x1="' + (c[0] - 2.2) + '" y1="' + (c[1] + 6.5) + '" x2="' + (c[0] + 2.2) + '" y2="' + (c[1] + 6.5) + '" stroke="#fff" stroke-width=".8"/>'; }).join("") + '</svg>';
+  }
+  var H = {E: ["東", "#111"], S: ["南", "#111"], W: ["西", "#111"], N: ["北", "#111"], P: ["", ""], F: ["發", "#15803d"], C: ["中", "#dc2626"]}[t];
+  if (t === "P") return '<span class="mjhaku"></span>';
+  return '<span class="mjh" style="color:' + H[1] + '">' + H[0] + '</span>';
+}
+function mjTile(t, cls){ return '<span class="mjt' + (cls ? " " + cls : "") + '">' + mjFace(t) + '</span>'; }
+/* "123m 456p EEE" -> tiles; spaces make gaps; a trailing "+X" is the winning tile, set apart and glowing */
+function mjParse(group){
+  var out = [], buf = [];
+  for (var i = 0; i < group.length; i++){ var c = group[i];
+    if (/[0-9]/.test(c)) buf.push(c);
+    else if (/[mps]/.test(c)){ buf.forEach(function(d){ out.push(d + c); }); buf = []; }
+    else if (/[ESWNPFC]/.test(c)) out.push(c);
+  }
+  return out;
+}
+function mjHand(str, opts){
+  opts = opts || {}; var win = null;
+  if (str.indexOf("+") >= 0){ win = str.split("+")[1].trim(); str = str.split("+")[0]; }
+  var k = 0, hl = opts.hl || [];
+  var groups = str.trim().split(/\s+/).map(function(g){ return '<span class="mjg">' + mjParse(g).map(function(t){ var cls = hl.indexOf(k) >= 0 ? "hl" : ""; k++; return '<span class="mjtw" style="animation-delay:' + (0.05 + k * 0.05).toFixed(2) + 's">' + mjTile(t, cls) + '</span>'; }).join("") + '</span>'; }).join("");
+  return '<div class="mjhand' + (opts.small ? " sm" : "") + '">' + groups + (win ? '<span class="mjg win"><span class="mjtw" style="animation-delay:' + (0.2 + k * 0.05).toFixed(2) + 's">' + mjTile(mjParse(win)[0], "win") + '</span></span>' : '') + '</div>' +
+    (opts.labels ? '<div class="mjlabels">' + opts.labels.map(function(l){ return '<span>' + esc_(l) + '</span>'; }).join("") + '</div>' : '');
+}
+function mjBoard(title, rows, foot){
+  return '<div class="mjboard">' + (title ? '<div class="mjbt">' + esc_(title) + '</div>' : '') + rows.map(function(r){ return '<div class="mjrow">' + (r[0] ? '<small>' + esc_(r[0]) + '</small>' : '') + mjHand(r[1], r[2]) + '</div>'; }).join("") + (foot ? '<div class="mjfoot">' + foot + '</div>' : '') + '</div>';
+}
+function mjAllTiles(){ return mjBoard("136 tiles: 34 kinds, four of each", [["Manzu · characters", "123456789m", {small: true}], ["Pinzu · circles", "123456789p", {small: true}], ["Souzu · bamboo", "123456789s", {small: true}], ["Honours · winds and dragons", "ESWN PFC", {small: true}]]); }
+function mjYaku(name, ja, han, hand, note){
+  return '<div class="mjyaku"><div class="mjyh"><b>' + esc_(name) + '</b><span lang="ja">' + esc_(ja) + '</span><i>' + esc_(han) + '</i></div>' + mjHand(hand) + (note ? '<p>' + esc_(note) + '</p>' : '') + '</div>';
+}
+function mjYakuList(list){ return '<div class="mjboard">' + list.map(function(y){ return mjYaku.apply(null, y); }).join("") + '</div>'; }
+function mjTable(){
+  var seat = function(x, y, w, ja, pts, dealer){ return '<g><rect x="' + (x - 34) + '" y="' + (y - 18) + '" width="68" height="36" rx="8" fill="' + (dealer ? "#fbbf24" : "#1e293b") + '"/><text x="' + x + '" y="' + (y - 1) + '" font-size="14" font-weight="900" fill="' + (dealer ? "#3b2a00" : "#fff") + '" text-anchor="middle">' + ja + '</text><text x="' + x + '" y="' + (y + 13) + '" font-size="8.5" fill="' + (dealer ? "#3b2a00" : "#94a3b8") + '" text-anchor="middle">' + w + ' · ' + pts + '</text></g>'; };
+  return '<svg class="r8svg" viewBox="0 0 340 230" role="img"><rect width="340" height="230" fill="#0b1220"/><rect x="90" y="40" width="160" height="150" rx="10" fill="#14532d" stroke="#166534" stroke-width="3"/>' +
+    seat(170, 206, "East", "東", "25,000", true) + seat(282, 115, "South", "南", "25,000") + seat(170, 22, "West", "西", "25,000") + seat(58, 115, "North", "北", "25,000") +
+    '<text x="170" y="112" font-size="11" fill="#bbf7d0" text-anchor="middle">dealer = East</text><text x="170" y="128" font-size="9.5" fill="#86efac" text-anchor="middle">turns go anticlockwise</text></svg>';
+}
+function mjRiichiStick(){ return '<div class="mjstick"><span></span><b>1000</b><small>riichi stick: put on the table when you declare</small></div>'; }
+function mjDora(){ return mjBoard("Dora: the tile after the indicator", [["indicator on the dead wall", "4p", {}], ["dora (each one held = +1 han)", "5p", {hl: [0]}], ["red fives: dora too in most games", "0m0p0s", {}]], "after 9 comes 1 · winds go 東→南→西→北→東 · dragons 白→發→中→白"); }
+function mjFlower(){
+  var petals = ""; for (var i = 0; i < 6; i++){ var a = i * 60; petals += '<ellipse cx="0" cy="-16" rx="8" ry="15" fill="#f9a8d4" transform="rotate(' + a + ')"/>'; }
+  return '<div class="mjflower">' + mjHand("5555s +6s", {}) + '<svg class="r8svg bloom" viewBox="-40 -40 80 80" aria-hidden="true"><g class="bloomg">' + petals + '<circle r="7" fill="#fde047"/></g></svg>' +
+    '<div class="mjbt">嶺上開花 · rinshan kaihou · "a flower blooming on the mountain top"</div><p>call kan → draw the replacement tile from the dead wall → it completes your hand</p></div>';
+}
+function mjTeru(){
+  var w = [1000, 2000, 3900, 8000, 12000, 18000], mx = 18000;
+  return '<svg class="r8svg" viewBox="0 0 340 210" role="img"><rect width="340" height="210" fill="#0b1220"/>' + w.map(function(v, i){ var h = 20 + v / mx * 112, x = 30 + i * 50;
+      return '<rect x="' + x + '" y="' + (170 - h) + '" width="34" height="' + h + '" rx="4" fill="url(#terug)" class="eqgrow" style="animation-delay:' + (0.2 + i * 0.25).toFixed(2) + 's"/><text x="' + (x + 17) + '" y="' + (164 - h) + '" font-size="9" fill="#fde68a" text-anchor="middle">' + v.toLocaleString() + '</text><text x="' + (x + 17) + '" y="186" font-size="9" fill="#94a3b8" text-anchor="middle">win ' + (i + 1) + '</text>'; }).join("") +
+    '<defs><linearGradient id="terug" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#f472b6"/></linearGradient></defs>' +
+    '<text x="170" y="22" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">each win must be worth more than the last</text><text x="170" y="204" font-size="9" fill="#64748b" text-anchor="middle">illustration of the style, not real game data</text></svg>';
+}
+function mjLadder(on){
+  var L = [["Mangan", "5 han", "8,000", "12,000"], ["Haneman", "6–7 han", "12,000", "18,000"], ["Baiman", "8–10 han", "16,000", "24,000"], ["Sanbaiman", "11–12 han", "24,000", "36,000"], ["Yakuman", "13+ han or a yakuman hand", "32,000", "48,000"]];
+  return '<div class="mjladder"><div class="lh"><span></span><span>non-dealer</span><span>dealer</span></div>' + L.map(function(r, i){ return '<div class="' + (on.indexOf(i) >= 0 ? "on" : "") + '" style="animation-delay:' + (0.1 + i * 0.15).toFixed(2) + 's"><span><b>' + r[0] + '</b><small>' + r[1] + '</small></span><span>' + r[2] + '</span><span>' + r[3] + '</span></div>'; }).join("") + '</div>';
+}
+function mjHanTable(){
+  var R = [["1 han", "1,000"], ["2 han", "2,000"], ["3 han", "3,900"], ["4 han", "7,700*"]];
+  return '<div class="mjladder"><div class="lh"><span>30 fu, win by ron</span><span>non-dealer</span><span></span></div>' + R.map(function(r, i){ return '<div style="animation-delay:' + (0.1 + i * 0.15).toFixed(2) + 's"><span><b>' + r[0] + '</b></span><span>' + r[1] + '</span><span></span></div>'; }).join("") + '<p class="mjnote">* many rule sets round 4 han 30 fu up to mangan, 8,000</p></div>';
+}
+function mjPlusMinus(){ return '<div class="mjscore">' + [["East", "+0"], ["South", "+0"], ["West", "±0", true], ["North", "+0"]].map(function(r, i){ return '<div class="' + (r[2] ? "on" : "") + '"><small>' + r[0] + (r[2] ? " · Saki" : "") + '</small><b>' + (r[2] ? "±0" : ["+18,300", "−9,100", "", "−9,200"][i]) + '</b></div>'; }).join("") + '<p>she finishes at exactly ±0, on purpose</p></div>'; }
+function mjDigital(){
+  return fcSvg('<rect width="340" height="210" fill="#0b1220"/>' + mjEff() + r8pill(170, 22, "digital: keep the most winning tiles", "#93c5fd") + r8pill(170, 196, "probability, not flow", "#e2e8f0"), 210);
+}
+function mjEff(){ var b = [["discard 1m", 12], ["discard 9p", 16], ["discard E", 20], ["discard 5s", 8]];
+  return b.map(function(r, i){ var y = 52 + i * 34; return r8t(80, y + 6, r[0], {a: "end", s: 11, c: "#cbd5e1"}) + '<rect x="90" y="' + (y - 9) + '" width="' + (r[1] * 8) + '" height="20" rx="5" fill="' + (r[1] === 20 ? "#38bdf8" : "#334155") + '"/>' + r8t(96 + r[1] * 8, y + 6, r[1] + " tiles help", {a: "start", s: 10, c: r[1] === 20 ? "#bae6fd" : "#94a3b8"}); }).join(""); }
+function mjRule(t, sub){ return '<div class="mjrule"><b>' + t + '</b><span>' + sub + '</span></div>'; }
+function mjFuriten(){ return mjBoard("Furiten", [["your hand: waiting on 3m or 6m", "45m 678p 234s 999s 77p", {}], ["your own discards", "1p 3m 8s", {hl: [1]}]], "3m is already in your discards → no ron on 3m or 6m. You can still win by tsumo."); }
+function mjTsumoRon(){ return '<div class="mjtr"><div><b>ツモ · Tsumo</b><span>you draw your winning tile yourself</span><small>all three others pay</small></div><div><b>ロン · Ron</b><span>you claim someone else’s discard</span><small>only the discarder pays</small></div></div>'; }
+/* ---- end round 13 ---- */
+/* ---------- Round 9: pictures for the Marine lesson (drawn here, no character art) ---------- */
+function r9b(title, scene, key){ return r8b(title, scene, key); }
+function treasureChest(open){
+  var b = '<rect width="340" height="210" fill="#0c1a2e"/><circle cx="170" cy="96" r="' + (open ? 86 : 60) + '" fill="#fbbf24" opacity=".14"/>' +
+    '<rect x="104" y="112" width="132" height="72" rx="8" fill="#92400e" stroke="#451a03" stroke-width="3"/><rect x="104" y="140" width="132" height="10" fill="#fbbf24"/><rect x="160" y="132" width="20" height="26" rx="3" fill="#fde047" stroke="#a16207" stroke-width="2"/>';
+  if (open){
+    b += '<path d="M104 112L118 58L222 58L236 112Z" fill="#b45309" stroke="#451a03" stroke-width="3"/><path d="M108 112Q170 84 232 112" fill="#fde047"/>' +
+      [[132,96],[150,90],[170,86],[190,90],[208,96],[160,100],[182,100]].map(function(p, i){ return '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="7" fill="#facc15" stroke="#a16207" stroke-width="1.5"/>'; }).join("") +
+      [[90,60],[250,52],[70,120],[270,124],[170,26]].map(function(p){ return '<path d="M' + p[0] + ' ' + (p[1] - 9) + 'L' + (p[0] + 3) + ' ' + (p[1] - 2) + 'L' + (p[0] + 10) + ' ' + p[1] + 'L' + (p[0] + 3) + ' ' + (p[1] + 2) + 'L' + p[0] + ' ' + (p[1] + 9) + 'L' + (p[0] - 3) + ' ' + (p[1] + 2) + 'L' + (p[0] - 10) + ' ' + p[1] + 'L' + (p[0] - 3) + ' ' + (p[1] - 2) + 'Z" fill="#fef9c3" class="twinkle"/>'; }).join("");
+  } else b += '<path d="M104 112Q170 72 236 112Z" fill="#b45309" stroke="#451a03" stroke-width="3"/>';
+  b += '<text x="170" y="204" font-size="12" font-weight="800" fill="#fde68a" text-anchor="middle">宝箱 · たからばこ · treasure chest</text>';
+  return '<svg class="r8svg" viewBox="0 0 340 210" role="img">' + b + '</svg>';
+}
+function pirateShip(){
+  return '<svg class="r8svg" viewBox="0 0 340 210" role="img"><rect width="340" height="210" fill="#0c1a2e"/><rect y="150" width="340" height="60" fill="#0e4f7a"/>' +
+    '<path d="M0 156q20-8 40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0" fill="none" stroke="#7dd3fc" stroke-width="2" class="wave2"/>' +
+    '<g class="bob"><path d="M90 140L250 140L232 172L108 172Z" fill="#7c2d12" stroke="#451a03" stroke-width="3"/><line x1="170" y1="140" x2="170" y2="36" stroke="#451a03" stroke-width="5"/>' +
+    '<path d="M174 44Q230 70 174 108Z" fill="#f8fafc"/><path d="M166 50Q118 76 166 112Z" fill="#e2e8f0"/><path d="M170 36L206 26L170 18Z" fill="#dc2626"/>' +
+    '<circle cx="146" cy="82" r="9" fill="#111827"/><path d="M140 80l3 3M152 80l-3 3" stroke="#f8fafc" stroke-width="1.5"/></g>' +
+    '<text x="300" y="60" font-size="22" font-weight="900" fill="#fde047" text-anchor="middle">船長</text><text x="300" y="80" font-size="11" fill="#cbd5e1" text-anchor="middle">せんちょう</text>' +
+    '<text x="44" y="60" font-size="22" font-weight="900" fill="#fca5a5" text-anchor="middle">海賊</text><text x="44" y="80" font-size="11" fill="#cbd5e1" text-anchor="middle">かいぞく</text></svg>';
+}
+function rpgBox(jp, en){
+  return '<div class="rpg"><div class="rpgchest">' + treasureChest(true) + '</div><div class="rpgmsg"><p lang="ja">' + esc_(jp) + '<span class="rpgcur">▼</span></p><small>' + esc_(en) + '</small></div></div>';
+}
+function hypeMeter(){
+  var bars = ""; for (var i = 0; i < 18; i++) bars += '<rect x="' + (20 + i * 17) + '" y="40" width="11" height="110" rx="3" fill="url(#hyg)" class="eqb" style="animation-delay:' + ((i * 0.13) % 0.9).toFixed(2) + 's"/>';
+  return '<svg class="r8svg" viewBox="0 0 340 210" role="img"><defs><linearGradient id="hyg" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#f472b6"/><stop offset="1" stop-color="#fde047"/></linearGradient></defs><rect width="340" height="210" fill="#0c1a2e"/>' + bars +
+    '<text x="60" y="182" font-size="11.5" font-weight="800" fill="#f9a8d4" text-anchor="middle">fast tempo</text><text x="170" y="182" font-size="11.5" font-weight="800" fill="#fde047" text-anchor="middle">earworm chorus</text><text x="282" y="182" font-size="11.5" font-weight="800" fill="#7dd3fc" text-anchor="middle">sing-along</text>' +
+    '<text x="170" y="28" font-size="13" font-weight="900" fill="#fff" text-anchor="middle">HYPE LEVEL: MAXIMUM</text></svg>';
+}
+function funnySincere(){
+  return '<svg class="r8svg" viewBox="0 0 340 200" role="img"><rect width="340" height="200" fill="#0c1a2e"/><path d="M170 60L150 170h40Z" fill="#475569"/>' +
+    '<g class="tilt"><line x1="60" y1="70" x2="280" y2="70" stroke="#e2e8f0" stroke-width="5" stroke-linecap="round"/><path d="M60 70l-26 46h52Z" fill="none" stroke="#94a3b8" stroke-width="2"/><path d="M280 70l-26 46h52Z" fill="none" stroke="#94a3b8" stroke-width="2"/>' +
+    '<rect x="26" y="116" width="68" height="34" rx="10" fill="#f472b6"/><text x="60" y="138" font-size="13" font-weight="900" fill="#fff" text-anchor="middle">FUNNY</text>' +
+    '<rect x="246" y="116" width="68" height="34" rx="10" fill="#38bdf8"/><text x="280" y="138" font-size="13" font-weight="900" fill="#fff" text-anchor="middle">SINCERE</text></g>' +
+    '<text x="170" y="192" font-size="12" font-weight="800" fill="#fde68a" text-anchor="middle">perfectly balanced, as Senchou intended</text></svg>';
+}
+/* Senchou's "wanted poster": a drawn silhouette (not her official art), black and white, eyes
+   censored for the joke, with links to the real thing. */
+function marinePoster(){
+  var s = '<svg class="r8svg wanted" viewBox="0 0 340 300" role="img" aria-label="A black-and-white wanted poster with a pirate captain silhouette">' +
+    '<defs><filter id="paperg"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 .1  0 0 0 0 .1  0 0 0 0 .1  0 0 0 .18 0"/><feComposite in2="SourceGraphic" operator="in"/></filter></defs>' +
+    '<rect width="340" height="300" fill="#e9e5dc"/><rect width="340" height="300" fill="#000" filter="url(#paperg)"/>' +
+    '<rect x="10" y="10" width="320" height="280" fill="none" stroke="#1a1a1a" stroke-width="3"/><rect x="16" y="16" width="308" height="268" fill="none" stroke="#1a1a1a" stroke-width="1"/>' +
+    '<text x="170" y="52" font-size="34" font-weight="900" fill="#111" text-anchor="middle" letter-spacing="6" font-family="Georgia,serif">WANTED</text>' +
+    '<text x="170" y="70" font-size="10" fill="#333" text-anchor="middle" letter-spacing="3">FOR STEALING EVERYONE’S HEART</text>' +
+    '<rect x="100" y="80" width="140" height="150" fill="#d6d1c6" stroke="#111" stroke-width="2"/>' +
+    /* silhouette: long hair, captain's hat */
+    '<path d="M126 230Q120 170 140 150Q170 132 200 150Q220 170 214 230Z" fill="#2a2a2a"/>' +
+    '<ellipse cx="170" cy="150" rx="27" ry="31" fill="#bdb6a8"/>' +
+    '<path d="M132 128Q170 96 208 128L214 136Q170 120 126 136Z" fill="#111"/><path d="M118 132Q170 112 222 132L216 142Q170 128 124 142Z" fill="#1a1a1a"/>' +
+    '<circle cx="170" cy="118" r="7" fill="#e9e5dc"/><path d="M166 116h2M172 116h2M167 121h6" stroke="#111" stroke-width="1.4"/>' +
+    '<path d="M144 175Q170 190 196 175L200 200Q170 214 140 200Z" fill="#2a2a2a"/>' +
+    /* the censor bar */
+    '<rect x="132" y="141" width="76" height="16" fill="#000" transform="rotate(-3 170 149)"/>' +
+    '<text x="170" y="252" font-size="18" font-weight="900" fill="#111" text-anchor="middle" font-family="Georgia,serif">宝鐘マリン</text>' +
+    '<text x="170" y="270" font-size="11" fill="#222" text-anchor="middle" letter-spacing="2">HOUSHOU MARINE · CAPTAIN · 船長</text>' +
+    '<text x="306" y="282" font-size="7.5" fill="#555" text-anchor="end">drawn silhouette, not official art</text></svg>';
+  return '<div class="wantedwrap">' + s + '<div class="wfacts"><span>hololive · 3rd gen</span><span>debut 2019</span><span>greeting: Ahoy!</span></div></div>';
+}
+function marineLinks(){
+  var L = [["Official YouTube channel", "https://www.youtube.com/@HoushouMarine"], ["Wikipedia: Houshou Marine", "https://en.wikipedia.org/wiki/Houshou_Marine"],
+    ["Find the song: I’m Your Treasure Box", "https://www.youtube.com/results?search_query=" + encodeURIComponent("宝鐘マリン I'm Your Treasure Box")]];
+  return '<div class="mlinks">' + marinePoster() + L.map(function(l, i){ return '<a class="mlink" href="' + l[1] + '" target="_blank" rel="noopener" style="animation-delay:' + (0.3 + i * 0.2).toFixed(1) + 's"><span>' + esc_(l[0]) + '</span><b aria-hidden="true">↗</b></a>'; }).join("") + '</div>';
+}
+function forever17(){
+  var yrs = [2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026];
+  return '<svg class="r8svg" viewBox="0 0 340 220" role="img"><rect width="340" height="220" fill="#1a1a1a"/>' +
+    yrs.map(function(y, i){ var x = 22 + (i % 4) * 78, yy = 22 + Math.floor(i / 4) * 64;
+      return '<rect x="' + x + '" y="' + yy + '" width="66" height="54" rx="6" fill="#f5f5f5"/><rect x="' + x + '" y="' + yy + '" width="66" height="14" rx="4" fill="#dc2626"/>' +
+        '<text x="' + (x + 33) + '" y="' + (yy + 11) + '" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">' + y + '</text><text x="' + (x + 33) + '" y="' + (yy + 46) + '" font-size="22" font-weight="900" fill="#111" text-anchor="middle">17歳</text>'; }).join("") +
+    '<text x="170" y="174" font-size="14" font-weight="900" fill="#fde047" text-anchor="middle">Senchou\u2019s age: 17. Every year.</text>' +
+    '<text x="170" y="198" font-size="11" fill="#bbb" text-anchor="middle">the crew: 「はいはい」 (sure, sure)</text></svg>';
+}
+function captainArt(){
+  return '<svg class="r8svg" viewBox="0 0 340 220" role="img"><rect width="340" height="220" fill="#1a1a1a"/>' +
+    '<path d="M110 200L150 40M230 200L190 40M120 160h100" stroke="#a16207" stroke-width="6" stroke-linecap="round"/>' +
+    '<rect x="112" y="40" width="116" height="96" fill="#f5f5f5" stroke="#555"/>' +
+    '<path d="M130 112h80l-10 14h-60Z" fill="none" stroke="#111" stroke-width="2"/><path d="M170 112V60M170 64q24 16 0 40M168 66q-20 16 0 36" fill="none" stroke="#111" stroke-width="2"/>' +
+    '<g transform="translate(250 120) rotate(30)"><rect x="-4" y="-50" width="8" height="70" fill="#fbbf24"/><path d="M-4 20L0 32L4 20Z" fill="#111"/></g>' +
+    '<g transform="translate(70 120) rotate(-30)"><rect x="-3" y="-60" width="6" height="74" fill="#cbd5e1"/><rect x="-12" y="12" width="24" height="5" fill="#a16207"/></g>' +
+    '<text x="170" y="214" font-size="12" font-weight="800" fill="#fde047" text-anchor="middle">a captain with a pencil as well as a sword</text></svg>';
+}
+function cheekyMeter(){
+  var bub = [["SENCHOU!!", 40, 46], ["草", 268, 40], ["Senchou pls", 62, 92], ["www", 286, 96], ["BONK", 250, 152]];
+  return '<svg class="r8svg" viewBox="0 0 340 220" role="img"><rect width="340" height="220" fill="#1a1a1a"/>' +
+    '<path d="M90 170A80 80 0 0 1 250 170" fill="none" stroke="#333" stroke-width="18"/><path d="M90 170A80 80 0 0 1 130 101" fill="none" stroke="#4ade80" stroke-width="18"/><path d="M130 101A80 80 0 0 1 210 101" fill="none" stroke="#fbbf24" stroke-width="18"/><path d="M210 101A80 80 0 0 1 250 170" fill="none" stroke="#ef4444" stroke-width="18"/>' +
+    '<g class="needle"><line x1="170" y1="170" x2="236" y2="128" stroke="#fff" stroke-width="4" stroke-linecap="round"/></g><circle cx="170" cy="170" r="8" fill="#fff"/>' +
+    '<text x="170" y="200" font-size="13" font-weight="900" fill="#fca5a5" text-anchor="middle">CHEEKINESS: OFF THE CHART</text>' +
+    bub.map(function(b, i){ var w = b[0].length * 8 + 16; return '<g class="chatpop" style="animation-delay:' + (0.4 + i * 0.3).toFixed(1) + 's"><rect x="' + (b[1] - w / 2) + '" y="' + (b[2] - 14) + '" width="' + w + '" height="22" rx="11" fill="#f5f5f5"/><text x="' + b[1] + '" y="' + (b[2] + 2) + '" font-size="12" font-weight="800" fill="#111" text-anchor="middle">' + b[0] + '</text></g>'; }).join("") + '</svg>';
+}
+/* ---- end round 9 ---- */
 /* ---------- Round 7: Economics, Geography, History, War & Strategy ---------- */
 /* ---------- Round 7 drawings: battle maps that move, timelines, charts ---------- */
 var SIDE = {a: "#3a86ff", b: "#e63946", c: "#2b8a3e", n: "#8d99ae"};
@@ -8667,6 +8824,73 @@ var INVENT = [
 ];
 infoSubject("inv", "Inventions & New Tech", INVENT);
 /* ---- end round 12 ---- */
+/* ---------- Round 13: riichi mahjong lessons ---------- */
+var MAHJONG = [
+ {id:"mj_tiles", title:"Mahjong: the tiles and the goal", icon:"star", blurb:"Riichi mahjong from zero: the 136 tiles, what a winning hand looks like, and the words you'll hear.",
+  beats:[
+   {text:"Riichi mahjong is played by four players with 136 tiles: 34 different kinds, four of each. Let's meet them.", visual:function(){ return r9b("136 tiles", mjAllTiles(), null); }},
+   {text:"Three suits run from 1 to 9: manzu, the characters; pinzu, the circles; and souzu, the bamboo. The 1 of bamboo is drawn as a bird.", visual:function(){ return r9b("The three suits", mjBoard('', [['萬子 manzu', '123456789m', {}], ['筒子 pinzu', '123456789p', {}], ['索子 souzu', '123456789s', {}]]), null); }},
+   {text:"Then the honour tiles: four winds, east, south, west and north, and three dragons, white, green and red.", visual:function(){ return r9b("Honour tiles", mjBoard('', [['風牌 winds', 'ESWN', {}], ['三元牌 dragons: haku, hatsu, chun', 'PFC', {}]]), null); }},
+   {text:"You hold 13 tiles. On each turn you draw one and discard one, trying to build a winning hand of 14.", visual:function(){ return r9b("Draw one, discard one", mjHand("123m 456p 789s 55s 67s +8s", {}), "13 in hand + 1 drawn = 14"); }},
+   {text:"A winning hand is usually four sets and a pair. A set is three in a row in one suit, called a chii, or three the same, called a pon.", visual:function(){ return r9b("Four sets + a pair", mjHand("123m 456p 789s EEE 5s +5s", {"labels": ["run (chii)", "run", "run", "triplet (pon)", "pair"]}), null); }},
+   {text:"Four of the same tile is a kan. You set it aside and draw a replacement tile from the dead wall at the end of the wall.", visual:function(){ return r9b("Kan: four of a kind", mjHand("5555s", {"labels": ["kan → draw a replacement tile"]}), null); }},
+   {text:"There are two special winning shapes too: seven pairs, called chiitoitsu, and thirteen orphans. We'll meet them in the hand lessons.", visual:function(){ return r9b("Seven pairs", mjHand("11m 44m 77p 99p 22s 66s E +E", {}), null); }}],
+  quiz:[["How many tiles are in a riichi mahjong set?", ["136", "52", "100", "144"], 0, "34 kinds, four of each."], ["What does a winning hand usually look like?", ["Four sets and a pair", "Seven runs", "Thirteen pairs", "Any 14 tiles"], 0, "Sets are runs or triplets."], ["What is a pon?", ["Three of the same tile", "Three in a row", "Four of the same", "A pair"], 0, "A run is a chii."], ["After a kan, you draw a replacement tile from…", ["The dead wall", "Another player", "Your discards", "The dora"], 0, "The tile is called rinshanpai."]]},
+ {id:"mj_round", title:"Mahjong: riichi, tsumo and ron", icon:"star", blurb:"How a round works: the dealer, declaring riichi, winning by tsumo or ron, dora, furiten and the one golden rule.",
+  beats:[
+   {text:"Everyone starts with 25,000 points. The dealer sits in the east seat, and the deal moves round the table.", visual:function(){ return r9b("The table", mjTable(), null); }},
+   {text:"When you're one tile from winning, you're tenpai, ready. If your hand is still closed, with nothing called from others, you can declare riichi.", visual:function(){ return r9b("Tenpai: one tile away", mjHand("123m 456p 789s 55s 67s", {"labels": ["", "", "", "pair", "waits on 5s or 8s"]}), null); }},
+   {text:"Riichi costs a 1,000-point stick, and after that you can't change your hand. But it's worth a han, and winning within one go-round adds ippatsu, another han.", visual:function(){ return r9b("Riichi!", mjRiichiStick(), "1,000 points down, +1 han"); }},
+   {text:"You can win by drawing the tile yourself, tsumo, and the other three pay; or by claiming someone's discard, ron, and only they pay.", visual:function(){ return r9b("Tsumo or ron", mjTsumoRon(), null); }},
+   {text:"Watch out for furiten: if one of your winning tiles is already in your own discards, you can't win by ron at all. You can still win by tsumo.", visual:function(){ return r9b("Furiten", mjFuriten(), null); }},
+   {text:"Dora are bonus tiles. The tile after the indicator on the dead wall is dora, and each one you hold adds a han. Most games also count red fives as dora.", visual:function(){ return r9b("Dora", mjDora(), null); }},
+   {text:"The golden rule: your hand needs at least one yaku, a scoring pattern, to win. Riichi is a yaku, which is why everyone loves it.", visual:function(){ return r9b("At least one yaku", mjRule('No yaku, no win', 'Dora alone isn\u2019t a yaku. Riichi, tanyao or a dragon triplet are the easiest.'), null); }},
+   {text:"Calling chii, pon or kan opens your hand. It's faster, but you can't riichi, and some yaku need a closed hand.", visual:function(){ return r9b("Open or closed?", mjHand("CCC 234m 567p 1p", {"labels": ["pon (open)", "", "", ""]}), "Calling is faster, closed scores more"); }}],
+  quiz:[["What do you need to declare riichi?", ["A closed hand in tenpai", "Any hand", "Three dora", "Four kans"], 0, "And a 1,000-point stick."], ["Who pays when you win by ron?", ["Only the player who discarded", "Everyone", "Nobody", "The dealer"], 0, "With tsumo, all three pay."], ["What is furiten?", ["Your winning tile is in your own discards, so no ron", "A type of dora", "A dealer bonus", "A rare yakuman"], 0, "Tsumo still works."], ["Can you win with dora but no yaku?", ["No", "Yes", "Only the dealer", "Only on Sundays"], 0, "You always need one yaku."]]},
+ {id:"mj_yaku", title:"Mahjong: the common hands (yaku)", icon:"star", blurb:"The yaku you'll make most often, from tanyao and pinfu to the flushes, with how many han each is worth.",
+  beats:[
+   {text:"Riichi is one han, and menzen tsumo, winning by self-draw with a closed hand, is another one.", visual:function(){ return r9b("Riichi and tsumo", mjYakuList([["Riichi", "立直", "1 han", "123m 456p 789s 55s 67s +8s", "closed, declared"], ["Menzen tsumo", "門前清自摸和", "1 han", "123m 456p 789s 55s 67s +8s", "closed, self-drawn"]]), null); }},
+   {text:"Tanyao, all simples: only tiles 2 to 8, no ones, nines or honours. One han, and the quickest yaku to make.", visual:function(){ return r9b("Tanyao", mjYakuList([["Tanyao", "断么九", "1 han", "234m 567p 345s 678s 2p +2p", "only 2 to 8"]]), null); }},
+   {text:"Pinfu: all runs, a pair that isn't worth points, and a two-sided wait. One han, closed hands only.", visual:function(){ return r9b("Pinfu", mjYakuList([["Pinfu", "平和", "1 han", "123m 456m 789p 55s 23s +4s", "all runs, two-sided wait"]]), null); }},
+   {text:"Yakuhai: a triplet of any dragon, or of your seat or round wind. One han each, and you can call it open.", visual:function(){ return r9b("Yakuhai", mjYakuList([["Yakuhai: chun", "役牌 中", "1 han", "CCC 234m 567p 789s 1p +1p", "any dragon triplet"]]), null); }},
+   {text:"Iipeikou is two identical runs in one suit, one han, closed only. Chiitoitsu, seven pairs, is worth two.", visual:function(){ return r9b("Twins and pairs", mjYakuList([["Iipeikou", "一盃口", "1 han", "223344m 678p 999s 5s +5s", null], ["Chiitoitsu", "七対子", "2 han", "11m 44m 77p 99p 22s 66s E +E", "seven pairs"]]), null); }},
+   {text:"Sanshoku: the same run in all three suits, two han. Ittsu: 1 to 9 straight in one suit, two han. Each drops to one if you've called tiles.", visual:function(){ return r9b("Sanshoku and ittsu", mjYakuList([["Sanshoku", "三色同順", "2 han", "345m 345p 345s 789m 2p +2p", null], ["Ittsu", "一気通貫", "2 han", "123p 456p 789p 234m 8s +8s", null]]), null); }},
+   {text:"Toitoi, all triplets, is two han. Honitsu, one suit plus honours, is three. And chinitsu, a single suit only, is a big six!", visual:function(){ return r9b("Triplets and flushes", mjYakuList([["Toitoi", "対々和", "2 han", "222m 777p 999s NNN 4p +4p", null], ["Honitsu", "混一色", "3 han", "123s 456s 789s FFF E +E", null], ["Chinitsu", "清一色", "6 han", "111p 234p 567p 789p 9p +9p", null]]), null); }},
+   {text:"Lucky last-tile yaku: haitei, winning on the very last tile; rinshan kaihou, winning on the replacement tile after a kan; and chankan, robbing someone's kan. One han each.", visual:function(){ return r9b("Lucky timing", mjFlower(), "Haitei · Rinshan kaihou · Chankan"); }}],
+  quiz:[["Which tiles can a tanyao hand use?", ["Only 2 to 8", "Only honours", "Only 1s and 9s", "Anything"], 0, "No terminals or honours."], ["Which yaku is 'seven pairs'?", ["Chiitoitsu", "Pinfu", "Toitoi", "Ittsu"], 0, "Two han."], ["How much is chinitsu, a one-suit hand, worth closed?", ["6 han", "1 han", "2 han", "13 han"], 0, "Five if you've called tiles."], ["What is rinshan kaihou?", ["Winning on the replacement tile after a kan", "Winning on the last tile", "A dragon triplet", "Seven pairs"], 0, "A flower blooming on the mountain."]]},
+ {id:"mj_yakuman", title:"Mahjong: the rare hands (yakuman)", icon:"star", blurb:"The jackpot hands: thirteen orphans, four concealed triplets, big three dragons, all green, nine gates and more.",
+  beats:[
+   {text:"Yakuman are the jackpot hands. Each one is worth 32,000 points, or 48,000 for the dealer, no matter what else is in the hand.", visual:function(){ return r9b("Yakuman", mjLadder([4]), "32,000 · dealer 48,000"); }},
+   {text:"Kokushi musou, thirteen orphans: one of every terminal and honour, plus a second copy of any one of them.", visual:function(){ return r9b("Kokushi musou", mjYakuList([["Kokushi musou", "国士無双", "yakuman", "1m9m1p9p1s9s ESWNPFC +1m", "13 different terminals and honours + 1"]]), null); }},
+   {text:"Suuankou: four concealed triplets, every one of them made from your own draws.", visual:function(){ return r9b("Suuankou", mjYakuList([["Suuankou", "四暗刻", "yakuman", "222m 555p 888s EEE 9p +9p", "four concealed triplets"]]), null); }},
+   {text:"Daisangen, big three dragons: a triplet of white, green and red dragons together.", visual:function(){ return r9b("Daisangen", mjYakuList([["Daisangen", "大三元", "yakuman", "PPP FFF CCC 234m 5p +5p", null]]), null); }},
+   {text:"The wind yakuman: shousuushii, three wind triplets and a wind pair; and daisuushii, all four winds as triplets, often a double yakuman.", visual:function(){ return r9b("Four winds", mjYakuList([["Shousuushii", "小四喜", "yakuman", "EEE SSS WWW NN 34p +5p", null], ["Daisuushii", "大四喜", "yakuman (often double)", "EEE SSS WWW NNN 5m +5m", null]]), null); }},
+   {text:"Tsuuiisou is all honour tiles. Ryuuiisou, all green, uses only the 2, 3, 4, 6 and 8 of bamboo and the green dragon.", visual:function(){ return r9b("All honours, all green", mjYakuList([["Tsuuiisou", "字一色", "yakuman", "EEE SSS PPP CCC F +F", null], ["Ryuuiisou", "緑一色", "yakuman", "234s 234s 666s FFF 8s +8s", "only green tiles"]]), null); }},
+   {text:"Chuuren poutou, nine gates: one-one-one, two through eight, nine-nine-nine in one suit, plus any one more of that suit. It's so rare that old players joke it uses up all your luck.", visual:function(){ return r9b("Nine gates", mjYakuList([["Chuuren poutou", "九蓮宝燈", "yakuman", "1112345678999m +5m", "any one more of the suit completes it"]]), null); }},
+   {text:"And the luckiest of all: tenhou, the dealer winning on their very first fourteen tiles, and chiihou, a non-dealer winning on their first draw.", visual:function(){ return r9b("Heaven and earth", mjRule('天和 Tenhou · 地和 Chiihou', 'Won before anyone has even discarded. Pure luck.'), null); }}],
+  quiz:[["How much is a yakuman worth for a non-dealer?", ["32,000", "8,000", "1,000", "100,000"], 0, "48,000 for the dealer."], ["Which hand needs one of every terminal and honour?", ["Kokushi musou", "Daisangen", "Ryuuiisou", "Toitoi"], 0, "Thirteen orphans."], ["Which tiles make ryuuiisou, all green?", ["2, 3, 4, 6, 8 of bamboo and the green dragon", "Any bamboo", "All honours", "Only 1s and 9s"], 0, "No red on any of them."], ["What is tenhou?", ["The dealer winning on their first 14 tiles", "Winning on the last tile", "Four kans", "Seven pairs"], 0, "Pure luck."]]},
+ {id:"mj_score", title:"Mahjong: scoring with han and fu", icon:"star", blurb:"How a hand turns into points: han, fu, and the limit hands from mangan to counted yakuman.",
+  beats:[
+   {text:"Your score comes from han and fu. Han come from yaku and dora. Fu are smaller points for how the hand is built and how you won.", visual:function(){ return r9b("Han and fu", mjRule('Han × Fu \u2192 points', 'Han: yaku + dora. Fu: triplets, waits, tsumo or a closed ron.'), null); }},
+   {text:"Most hands are 30 or 40 fu. A one-han, 30-fu win by ron pays 1,000 points, and each extra han roughly doubles it.", visual:function(){ return r9b("Each han doubles", mjHanTable(), null); }},
+   {text:"At five han you reach mangan: 8,000 points, or 12,000 for the dealer. From here on, the fu no longer matter.", visual:function(){ return r9b("Mangan", mjLadder([0]), null); }},
+   {text:"Six or seven han is haneman, 12,000. Eight to ten is baiman, 16,000. Eleven or twelve is sanbaiman, 24,000.", visual:function(){ return r9b("Bigger and bigger", mjLadder([1, 2, 3]), null); }},
+   {text:"Pile up thirteen han or more and it's a counted yakuman, worth as much as the real rare hands.", visual:function(){ return r9b("Counted yakuman", mjLadder([4]), null); }},
+   {text:"The dealer scores half as much again, and keeps the deal after winning, so a dealer on a roll can be scary.", visual:function(){ return r9b("Why dealers push", mjTable(), "Dealer: ×1.5 and keeps the deal"); }}],
+  quiz:[["Where do han come from?", ["Yaku and dora", "Only fu", "The dealer", "The dice"], 0, "Fu are the smaller points."], ["How many han is mangan?", ["5", "1", "13", "3"], 0, "8,000 for a non-dealer."], ["What is baiman worth for a non-dealer?", ["16,000", "8,000", "32,000", "1,000"], 0, "8 to 10 han."], ["What happens at 13 han or more?", ["It's a counted yakuman", "You lose", "It's a draw", "It's furiten"], 0, "32,000 for a non-dealer."]]},
+ {id:"mj_saki", title:"Mahjong like Saki", icon:"star", blurb:"The anime Saki's famous styles, made real: plus-minus zero, rinshan kaihou, Teru's winning streaks and Nodoka's digital play.",
+  beats:[
+   {text:"Saki is a mahjong manga by Ritz Kobayashi, turned into an anime in 2009. High-schooler Saki Miyanaga joins her school's mahjong club.", visual:function(){ return r9b("Saki", mjHand("123m 456p 789s EEE 5s +5s", {}), "A mahjong anime, 2009"); }},
+   {text:"At first Saki finishes every game at exactly plus-minus zero, on purpose: a habit from playing at home, where winning or losing caused trouble.", visual:function(){ return r9b("Plus-minus zero", mjPlusMinus(), null); }},
+   {text:"Her signature is rinshan kaihou: she calls kan, draws the replacement tile from the dead wall, and wins on it. The name means a flower blooming on top of the mountain.", visual:function(){ return r9b("Rinshan kaihou", mjFlower(), null); }},
+   {text:"In real games it's rare: you need a kan, and that single replacement tile has to be exactly your winning tile.", visual:function(){ return r9b("Why it's rare", mjRule('1 kan \u2192 1 replacement tile', 'It has to be the exact tile you\u2019re waiting on. In real play that\u2019s a tiny share of all wins.'), null); }},
+   {text:"Her older sister, Teru Miyanaga, is the national high-school champion. Her style: win after win in a row, and each win has to be worth more than the last.", visual:function(){ return r9b("Teru's streak", mjTeru(), null); }},
+   {text:"Saki's teammate Nodoka Haramura plays the opposite way, called digital: pure probability and efficiency, with no belief in luck or flow.", visual:function(){ return r9b("Nodoka's digital play", mjDigital(), null); }},
+   {text:"So in your own games, watch for a kan. You never know when the flower will bloom. Gambatte!", visual:function(){ return r9b("Your turn", mjFlower(), "Gambatte!"); }}],
+  quiz:[["What is Saki Miyanaga's signature win?", ["Rinshan kaihou", "Kokushi musou", "Tenhou", "Chiitoitsu"], 0, "Winning on the replacement tile after a kan."], ["What does rinshan kaihou mean?", ["A flower blooming on the mountain top", "Thirteen orphans", "The last tile", "Red dragon"], 0, "嶺上開花."], ["What is Teru Miyanaga's style?", ["Winning streaks, each worth more than the last", "Always finishing at zero", "Only seven pairs", "Never calling"], 0, "She's Saki's older sister."], ["How does Nodoka play?", ["Digital: pure probability", "By luck and flow", "Only yakuman", "Only riichi"], 0, "Efficiency first."]]}
+];
+infoSubject("mj", "Riichi Mahjong", MAHJONG);
+/* ---- end round 13 ---- */
 
 var TEACHER_SECTIONS = [
   {id:"japan", title:"Japan Travel", icon:"torii", blurb:"Phrases for your trip, polite or casual, in standard Japanese, Osaka-ben or Kyoto-ben. Aoi says every one.",
@@ -8720,6 +8944,8 @@ var TEACHER_SECTIONS = [
      start:function(){ sciStart(L); }, quiz:{key:"sci", cat:L.id}}; }); }},
   {id:"production", title:"Music Production", icon:"headset", blurb:"Record, mix and master in FL Studio, and hear what guitar pedals do.",
    modules:function(){ return infoModules(PRODUCTION, "prod", "Production"); }},
+  {id:"mahjong", title:"Riichi Mahjong", icon:"star", blurb:"Riichi mahjong from the tiles up: every common yaku, the rare yakuman, scoring, and how Saki plays.",
+   modules:function(){ return infoModules(MAHJONG, "mj", "Mahjong"); }},
   {id:"fantasy", title:"Fantasy, Yokai & Anime", icon:"star", blurb:"Dragons, yokai, isekai creatures, witches, anime genres and creature festivals, with real old pictures.",
    modules:function(){ return infoModules(FANTASY, "fan", "Fantasy"); }},
   {id:"animals", title:"Animals & Dinosaurs", icon:"globe", blurb:"Dinosaurs, Japan's dog breeds and Japanese cat culture, with real photos.",
@@ -8755,7 +8981,7 @@ var SECTION_GROUPS = [
   ["Music", ["music", "piano", "guitar", "jpop", "drums", "bass", "production"], "mus", "note"],
   ["Science, Nature & Tech", ["science", "sky", "forecast", "inventions", "animals", "tech"], "sci", "globe"],
   ["History, Strategy & World", ["history", "war", "geography", "economics"], "his", "layers"],
-  ["Fantasy & Anime", ["fantasy"], "fan", "star"],
+  ["Fantasy & Anime", ["fantasy", "mahjong"], "fan", "star"],
   ["Life, Home & Work", ["life", "car", "kitchen", "sales", "claude"], "life", "heart"],
   ["Flying & Study", ["ppl", "gk"], "fly", "plane"]
 ];
@@ -8781,7 +9007,7 @@ function quizLeft(m){
 }
 /* Suggestions on the Teacher home: quizzes for lessons you've finished, and short lessons to try. */
 /* Lessons rebuilt in the latest round, kept at the top of Teacher so they're easy to find and check. */
-var REVIEW_LESSONS = [["Inventions & New Tech", null], ["How Forecasts Work", null], ["Constellations", null], ["Fantasy, Yokai & Anime", "Senchou's treasure box: why it slaps"], ["Japanese Words", "Animals"], ["Japanese Words", "Birds"], ["Japanese Words", "Insects"], ["Japanese Words", "Plants & flowers"], ["Japanese Words", "Planets & the Sun"], ["Japanese Words", "Stars & Tanabata"], ["Car care", null], ["PPL Checkride", "Weather"], ["Geography", "Continents and oceans"], ["Geography", "Japan's geography"],
+var REVIEW_LESSONS = [["Riichi Mahjong", null], ["Inventions & New Tech", null], ["How Forecasts Work", null], ["Constellations", null], ["Fantasy, Yokai & Anime", "Senchou's treasure box: why it slaps"], ["Japanese Words", "Animals"], ["Japanese Words", "Birds"], ["Japanese Words", "Insects"], ["Japanese Words", "Plants & flowers"], ["Japanese Words", "Planets & the Sun"], ["Japanese Words", "Stars & Tanabata"], ["Car care", null], ["PPL Checkride", "Weather"], ["Geography", "Continents and oceans"], ["Geography", "Japan's geography"],
   ["Geography", "Climate, seasons and maps"], ["Chips & Code", "How developers build software (and chips)"], ["Chips & Code", "How a GPU works"]];
 function reviewShelf(){
   var all = treeIndex(), rows = [];

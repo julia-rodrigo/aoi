@@ -1135,6 +1135,8 @@ svg .barrow{stroke-dasharray:1 1; animation:bdraw 6s ease-in-out 1.4s infinite;}
 
 
 
+
+
 /* Round 15 history css */
 .hisfig{margin:0;} .hisfig figcaption{font-size:12px; color:var(--muted); padding:6px 2px 0; line-height:1.45;}
 .hispoem{padding:14px 14px 12px; border-radius:16px!important; background:linear-gradient(160deg,#1f2a44,#0f172a); color:#f8fafc; box-shadow:0 8px 24px rgba(2,6,23,.28);}
@@ -8710,6 +8712,8 @@ HISTORY.forEach(function(L){ var V = HIS_VIS[L.id]; if (!V) return;
 
 
 
+
+
 var WARFARE = [
  {id:"wa_form", title:"Battle formations through history", icon:"layers", blurb:"Phalanx, legion, tortoise, shield wall, pike and shot, and line infantry, with moving maps.",
   beats:[
@@ -8822,6 +8826,87 @@ var WARFARE = [
         ["D-Day was the landing in…", ["Normandy, 6 June 1944", "Okinawa", "Midway", "Tsushima"], 0, "The largest seaborne invasion."]]}
 ];
 infoSubject("war", "War & Strategy", WARFARE);
+/* ---------- Round 15b: real pictures for the War & Strategy lessons ----------
+   Photos from Flickr (Creative Commons or public domain), credited on each card. */
+PHOTO.war_testudo = ["war_testudo.jpg", "The testudo as carved on the Column of Marcus Aurelius in Rome, in an old engraving: shields locked over the soldiers' heads.", "Biblioteca Rector Machado y Nuñez, Flickr", "public domain"];
+PHOTO.war_pike = ["war_pike.jpg", "Pike and shot re-enacted: a block of pikemen behind their colours, with musketeers alongside.", "Lee J Haywood, Flickr", "CC BY-SA 2.0"];
+PHOTO.war_matchlock = ["war_matchlock.jpg", "Japanese matchlock guns (火縄銃) in a rack. Ashigaru foot soldiers carried them from the 1550s.", "laszlo-photo, Flickr", "CC BY 2.0"];
+PHOTO.war_horagai = ["war_horagai.jpg", "A horagai, the conch-shell trumpet blown to signal across a Sengoku battlefield.", "Ministerio de Cultura de la Nación, Flickr", "CC BY-SA 2.0"];
+PHOTO.war_mail = ["war_mail.jpg", "Helmets and mail at a medieval festival: mail came first, plate later covered the whole body.", "vic_burton, Flickr", "CC BY-SA 2.0"];
+PHOTO.war_joust = ["war_joust.jpg", "Squires and knights in harness at a modern joust: armour, weapons and horses all needed daily care.", "jeffdjevdet, Flickr", "CC BY 2.0"];
+PHOTO.war_yabusame = ["war_yabusame.jpg", "Yabusame in Asakusa, Tokyo: shooting at targets from a galloping horse, the samurai's way of bow and horse.", "Takashi(aes256), Flickr", "CC BY-SA 2.0"];
+PHOTO.war_furin = ["war_furin.jpg", "A Fūrinkazan banner: 疾如風 徐如林 侵掠如火 不動如山, lines from Sun Tzu that Takeda Shingen flew.", "Kaeru, Flickr", "CC BY 2.0"];
+PHOTO.war_longbow = ["war_longbow.jpg", "Longbow archers at a re-enactment. English longbows were about as tall as the archer.", "crudmucosa, Flickr", "CC BY 2.0"];
+PHOTO.war_victory = ["war_victory.jpg", "HMS Victory, Nelson's flagship at Trafalgar, preserved at Portsmouth.", "hugh llewelyn, Flickr", "CC BY-SA 2.0"];
+PHOTO.war_hannibal = ["war_hannibal2.jpg", "A copy of the marble bust traditionally said to show Hannibal.", "Ziad FMA, Flickr", "CC BY 2.0"];
+PHOTO.war_joan = ["war_joan.jpg", "A gilded statue of Joan of Arc by Emmanuel Frémiet (casts stand in Paris and Philadelphia).", "chrisinphilly5448, Flickr", "CC BY-SA 2.0"];
+PHOTO.war_kusunoki = ["war_kusunoki.jpg", "Kusunoki Masashige's statue outside the Imperial Palace, Tokyo.", "Nelo Hotsuma, Flickr", "CC BY 2.0"];
+PHOTO.war_sanada = ["war_sanada.jpg", "A statue of Sanada Yukimura in his antlered helmet.", "nyaa_birdies_perch, Flickr", "CC BY 2.0"];
+PHOTO.war_tank = ["war_tank.jpg", "A British Mark IV tank of 1917 at Ashford, Kent: a later model of the 1916 design.", "Peter G Trimming, Flickr", "CC BY 2.0"];
+PHOTO.war_carrier = ["war_carrier.jpg", "USS Hornet, a Second World War aircraft carrier, now a museum in Alameda, California.", "donjd2, Flickr", "CC BY 2.0"];
+PHOTO.war_dday = ["war_dday.jpg", "Longues-sur-Mer, Normandy: a German gun of the Atlantic Wall that duelled with the D-Day fleet.", "archer10 (Dennis), Flickr", "CC BY-SA 2.0"];
+PHOTO.war_peace = ["war_peace.jpg", "The Atomic Bomb Dome in Hiroshima, kept as it was after 6 August 1945 as a memorial for peace.", "steven-reynolds, Flickr", "CC BY 2.0"];
+PHOTO.his_shingen = ["his_shingen.jpg", "Takeda Shingen's statue at Kōfu among the cherry blossom.", "chacrebleu, Flickr", "CC BY-SA 2.0"];
+PHOTO.his_ieyasu = ["his_ieyasu.jpg", "Tokugawa Ieyasu in a Meiji-era woodblock print of famous generals.", "LACMA, via Fæ on Flickr", "public domain"];
+
+/* Spear lengths to scale: a person, a hoplite's spear and the Macedonian sarissa. */
+function sarissaSvg(){
+  var px = 50, x0 = 22, base = 118, b = '<rect x="2" y="2" width="336" height="146" rx="12" fill="#f6efe0"/>';
+  for (var m = 0; m <= 6; m++) b += '<line x1="' + (x0 + m * px) + '" y1="130" x2="' + (x0 + m * px) + '" y2="136" stroke="#2b2d42" stroke-width="1.2"/><text x="' + (x0 + m * px) + '" y="146" text-anchor="middle" font-size="9" font-weight="700" fill="#2b2d42">' + m + ' m</text>';
+  b += '<line x1="' + x0 + '" y1="130" x2="' + (x0 + 6 * px) + '" y2="130" stroke="#2b2d42" stroke-width="1.2"/>';
+  b += '<g transform="translate(' + (x0 + 4) + ',' + (base - 85) + ')"><circle cx="8" cy="7" r="7" fill="#e9c46a" stroke="#2b2d42" stroke-width="1.2"/><rect x="2" y="15" width="12" height="34" rx="4" fill="#3a86ff" stroke="#2b2d42" stroke-width="1.2"/><rect x="3" y="49" width="4" height="36" fill="#2b2d42"/><rect x="9" y="49" width="4" height="36" fill="#2b2d42"/></g>';
+  b += '<text x="' + (x0 + 12) + '" y="' + (base - 90) + '" text-anchor="middle" font-size="9.5" font-weight="800" fill="#2b2d42">1.7 m</text>';
+  function spear(y, len, col, label){ var x1 = x0, x2 = x0 + len * px;
+    return '<line class="barrow" pathLength="1" x1="' + x1 + '" y1="' + y + '" x2="' + x2 + '" y2="' + y + '" stroke="#8d6e63" stroke-width="3.5" stroke-linecap="round"/><path d="M' + x2 + ' ' + (y - 4) + ' l10 4 l-10 4 z" fill="#adb5bd" stroke="#2b2d42" stroke-width="1"/>' +
+      '<text x="' + (len < 4 ? x2 + 14 : x2 - 4) + '" y="' + (len < 4 ? y + 4 : y - 7) + '" text-anchor="' + (len < 4 ? "start" : "end") + '" font-size="10.5" font-weight="800" fill="' + col + '">' + label + '</text>'; }
+  b += spear(70, 2.5, "#1d5fd1", "hoplite spear (doru) ≈ 2.5 m") + spear(104, 5.8, "#c0392b", "sarissa ≈ 5–6 m");
+  return svgWrap(150, "Spear lengths to scale: a person, a hoplite spear and a sarissa", b);
+}
+var WAR_VIS = {
+  wa_form: [null,
+    function(){ return hisVS(sarissaSvg(), statRow([["5–6 m", "the sarissa pike"], ["5 rows", "of points out in front"]])); },
+    null,
+    function(){ return photoCard("war_testudo", [[50, 10, "testudo: the tortoise"]]); },
+    function(){ return photoCard("war_pike", [[56, 18, "pikes"], [24, 64, "muskets"]]); },
+    null],
+  wa_jpform: [null, null, null,
+    function(){ return hisVS(photoPair("his_shingen", "his_ieyasu"), statRow([["魚鱗 fish scales", "Takeda: won"], ["鶴翼 crane's wings", "Tokugawa: fled"]])); },
+    null,
+    function(o){ return hisVS(photoCard("war_horagai", [[50, 14, "法螺貝 horagai"]]), o()); }],
+  wa_command: [null, null, null,
+    function(o){ return hisVS(photoCard("war_matchlock", [[50, 10, "ashigaru matchlocks"]]), o()); },
+    null, null, null],
+  wa_knight: [null,
+    function(){ return hisVS(photoCard("war_joust", [[50, 12, "a squire's world"]]), statRow([["~7", "page"], ["~14", "squire"], ["~21", "knight"]])); },
+    function(){ return photoCard("his_knights", [[50, 10, "a knight, horse and all"]]); },
+    function(){ return hisVS(photoCard("war_mail", [[50, 12, "mail and plate"]]), statRow([["mail first", "linked iron rings"], ["1400s", "full plate, 15–25 kg"]])); },
+    null,
+    function(o){ return hisVS(photoCard("war_yabusame", [[50, 12, "流鏑馬 yabusame"]]), o()); }],
+  wa_strategy: [null, null,
+    function(o){ return hisVS(photoCard("war_furin", [[30, 50, "風林火山"]]), o()); },
+    null, null, null],
+  wa_victories: [null,
+    function(o){ return hisVS(photoCard("war_longbow", [[50, 12, "the longbow"]]), o()); },
+    null,
+    function(o){ return hisVS(photoCard("war_victory", [[50, 12, "HMS Victory"]]), o()); },
+    null, null],
+  wa_inspire: [null,
+    function(){ return hisVS(photoCard("war_hannibal", [[50, 10, "Hannibal"]]), statRow([["218 BCE", "over the Alps"], ["37", "war elephants set out"]])); },
+    function(){ return photoCard("war_joan", [[50, 10, "Jeanne d’Arc"]]); },
+    function(){ return photoCard("war_kusunoki", [[50, 10, "楠木正成"]]); },
+    function(){ return photoCard("war_sanada", [[50, 10, "真田幸村"]]); },
+    null],
+  wa_modern: [null,
+    function(){ return photoCard("war_tank", [[50, 12, "tank: built to cross trenches"]]); },
+    null,
+    function(o){ return hisVS(photoCard("war_carrier", [[50, 12, "aircraft carrier"]]), o()); },
+    function(){ return photoCard("war_dday", [[50, 12, "Normandy, 1944"]]); },
+    function(o){ return hisVS(photoCard("war_peace", [[50, 10, "原爆ドーム"]]), o()); }]
+};
+WARFARE.forEach(function(L){ var V = WAR_VIS[L.id]; if (!V) return;
+  L.beats.forEach(function(b, i){ var f = V[i], orig = b.visual; if (!f) return; b.visual = function(){ return f(orig || function(){ return ""; }); }; }); });
+/* ---- end round 15b ---- */
+
 
 
 

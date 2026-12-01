@@ -8247,9 +8247,21 @@ function skyHemi(hemi, hl, small){
   b += skyMilky(bg.mw);
   bg.stars.forEach(function(s){ b += '<circle cx="' + s[0] + '" cy="' + s[1] + '" r="' + Math.max(.5, s[2] * .5).toFixed(1) + '" fill="#e2e8f0" opacity=".75"/>'; });
   Object.keys(S.cons).forEach(function(k){ var c = S.cons[k][key]; if (c && !on[k]) b += '<path d="' + c.d + '" fill="none" stroke="#5b7aa6" stroke-opacity=".55" stroke-width=".8"/>'; });
+  var labs = [];
   Object.keys(on).forEach(function(k){ var c = S.cons[k] && S.cons[k][key]; if (!c) return;
     b += '<path d="' + c.d + '" fill="none" stroke="#fde047" stroke-width="' + (small ? 2.4 : 1.8) + '" stroke-linecap="round"/>';
-    if (!small || hl.length === 1) b += '<text x="' + c.l[0] + '" y="' + (c.l[1] - 6) + '" font-size="' + (small ? 15 : 9.5) + '" font-weight="800" fill="#fef9c3" text-anchor="middle" stroke="#060b1a" stroke-width="3" paint-order="stroke">' + esc_(small ? S.cons[k].n : S.cons[k].n) + '</text>'; });
+    if (!small || hl.length === 1) labs.push({x: c.l[0], y: c.l[1] - 6, ax: c.l[0], ay: c.l[1], t: S.cons[k].n}); });
+  /* push crowded labels apart so every name stays readable (a short line points back if one moves far) */
+  var fs = small ? 15 : 9.5, lh = fs + 2;
+  labs.forEach(function(l){ l.w = l.t.length * fs * .58 + 4; });
+  for (var it = 0; it < 80; it++){ var moved = false;
+    for (var i = 0; i < labs.length; i++) for (var j = i + 1; j < labs.length; j++){ var A = labs[i], B = labs[j];
+      var ox = (A.w + B.w) / 2 - Math.abs(A.x - B.x), oy = lh - Math.abs(A.y - B.y);
+      if (ox > 0 && oy > 0){ moved = true; var d = (oy / 2 + .5) * (A.y <= B.y ? 1 : -1); A.y -= d; B.y += d; } }
+    labs.forEach(function(l){ l.x = Math.min(316 - l.w / 2, Math.max(4 + l.w / 2, l.x)); l.y = Math.min(306, Math.max(12, l.y)); });
+    if (!moved) break; }
+  labs.forEach(function(l){ if (Math.abs(l.y - (l.ay - 6)) > 9) b += '<line x1="' + l.ax + '" y1="' + l.ay + '" x2="' + l.x.toFixed(1) + '" y2="' + (l.y + (l.y < l.ay ? 2 : -fs + 2)).toFixed(1) + '" stroke="#fef9c3" stroke-opacity=".45" stroke-width=".7"/>';
+    b += '<text x="' + l.x.toFixed(1) + '" y="' + l.y.toFixed(1) + '" font-size="' + fs + '" font-weight="800" fill="#fef9c3" text-anchor="middle" stroke="#060b1a" stroke-width="3" paint-order="stroke">' + esc_(l.t) + '</text>'; });
   b += '<text x="160" y="' + (hemi === "s" ? 152 : 152) + '" font-size="8.5" fill="#93c5fd" text-anchor="middle">' + (hemi === "s" ? "south pole" : "Polaris") + '</text><circle cx="160" cy="160" r="2.2" fill="#93c5fd"/>';
   if (!small) b += '<text x="160" y="316" font-size="9" fill="#64748b" text-anchor="middle">dashed ring: the celestial equator</text>';
   return b + '</svg>';

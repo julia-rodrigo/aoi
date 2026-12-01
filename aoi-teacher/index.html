@@ -1132,6 +1132,23 @@ svg .barrow{stroke-dasharray:1 1; animation:bdraw 6s ease-in-out 1.4s infinite;}
 .skyfacts small{display:block; font-size:10px; font-weight:800; letter-spacing:.06em; text-transform:uppercase; color:var(--muted);} .skyfacts b{font-size:13.5px;} .skyfacts span{display:block; font-size:11px; color:var(--muted);}
 @media (prefers-reduced-motion: reduce){ .skyfacts > div{opacity:1!important; animation:none!important;} }
 /* ---- end round 10 css ---- */
+
+
+
+/* Round 15 history css */
+.hisfig{margin:0;} .hisfig figcaption{font-size:12px; color:var(--muted); padding:6px 2px 0; line-height:1.45;}
+.hispoem{padding:14px 14px 12px; border-radius:16px!important; background:linear-gradient(160deg,#1f2a44,#0f172a); color:#f8fafc; box-shadow:0 8px 24px rgba(2,6,23,.28);}
+.hispoem .hpj{display:flex; flex-wrap:wrap; gap:6px 4px; justify-content:center; font-size:21px; font-weight:800; line-height:1.3;}
+.hispoem .hpj span{padding:2px 8px; border-radius:10px!important; background:color-mix(in srgb, var(--hc) 22%, transparent); border-bottom:3px solid var(--hc); opacity:0; animation:ainUp .5s ease-out forwards;}
+.hispoem .hpj span:nth-child(2){animation-delay:.5s} .hispoem .hpj span:nth-child(3){animation-delay:1s} .hispoem .hpj span:nth-child(4){animation-delay:1.5s} .hispoem .hpj span:nth-child(5){animation-delay:2s}
+.hispoem .hpe{margin-top:10px; text-align:center; font-size:13px; line-height:1.6;} .hispoem .hpe span{color:var(--hc); font-weight:700;}
+.hispoem .hpn{margin-top:8px; text-align:center; font-size:11px; color:#94a3b8;}
+.hissay{display:grid; grid-template-columns:auto 1fr; gap:2px 12px; align-items:center; padding:12px 14px; border-radius:16px!important; background:linear-gradient(135deg,#fff7e0,#ffe9c2); border:1px solid #f2d39a; color:#3b2a12;}
+.hissay b{grid-row:1/3; font-size:24px; font-weight:800; cursor:pointer;} .hissay small{font-size:11px; color:#7a5a2a;} .hissay span{font-size:13px; font-weight:700;}
+@keyframes efnote{0%{opacity:0; transform:translateY(4px);} 30%{opacity:1;} 100%{opacity:0; transform:translateY(-14px);}}
+.efnote{animation:efnote 2.7s ease-out infinite; opacity:0;}
+@media (prefers-reduced-motion: reduce){ .hispoem .hpj span{opacity:1!important; animation:none!important;} .efnote{animation:none; opacity:1;} }
+/* end round 15 css */
 /* Lesson pictures build themselves in (animateVisual). */
 @keyframes ainUp{from{opacity:0; transform:translateY(12px) scale(.97);} to{opacity:1; transform:none;}}
 @keyframes apop{0%{opacity:0; transform:scale(.3);} 70%{opacity:1; transform:scale(1.08);} 100%{opacity:1; transform:scale(1);}}
@@ -8311,26 +8328,56 @@ var SIDE = {a: "#3a86ff", b: "#e63946", c: "#2b8a3e", n: "#8d99ae"};
 /* An animated battle map. o = {h, ground, units:[[x, y, w, h, side, label, dx, dy]], arrows:[[pathD, side]],
    notes:[[x, y, text]], key:[[side, name]]}. Units with dx/dy march there and back on a loop; arrows draw. */
 function battleSvg(o){
-  var h = o.h || 220, b = '<defs>' + ["a", "b", "c", "n"].map(function(k){ return '<marker id="bah' + k + '" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7z" fill="' + SIDE[k] + '"/></marker>'; }).join("") + '</defs>';
-  b += '<rect x="2" y="2" width="336" height="' + (h - 4) + '" rx="12" fill="' + (o.ground || "#e9f5db") + '" stroke="#2b2d42" stroke-width="2"/>';
-  (o.terrain || []).forEach(function(t){ b += t; });
-  (o.arrows || []).forEach(function(a){ b += '<path class="barrow" pathLength="1" d="' + a[0] + '" fill="none" stroke="' + SIDE[a[1]] + '" stroke-width="3.5" stroke-linecap="round" marker-end="url(#bah' + a[1] + ')"/>'; });
+  /* A painted battle map: textured ground, woods drawn as tree canopies, hills with contours, water with
+     waves, and each army as a block of ranks with a banner, so the picture reads like a real campaign map. */
+  var h = o.h || 220, sea = o.ground === "#cfe8ff", sh = function(c, f){ var n = parseInt(c.slice(1), 16), r = Math.min(255, Math.round((n >> 16) * f)), g = Math.min(255, Math.round((n >> 8 & 255) * f)), bl = Math.min(255, Math.round((n & 255) * f)); return "#" + ((1 << 24) + (r << 16) + (g << 8) + bl).toString(16).slice(1); };
+  var b = '<defs>' + ["a", "b", "c", "n"].map(function(k){ return '<marker id="bah' + k + '" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7z" fill="' + SIDE[k] + '"/></marker>' +
+      '<linearGradient id="bug' + k + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="' + sh(SIDE[k], 1.25) + '"/><stop offset="1" stop-color="' + sh(SIDE[k], .78) + '"/></linearGradient>'; }).join("") +
+    '<linearGradient id="bgnd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="' + (sea ? "#bfe0fb" : "#eef6df") + '"/><stop offset="1" stop-color="' + (sea ? "#8fc3ee" : "#cfe5b0") + '"/></linearGradient>' +
+    '<pattern id="bgrass" width="22" height="18" patternUnits="userSpaceOnUse"><path d="M4 12 l2 -5 l2 5 M14 6 l1.5 -4 l1.5 4" stroke="#7aa35a" stroke-width="1" fill="none" opacity=".35"/></pattern>' +
+    '<pattern id="bwaves" width="28" height="14" patternUnits="userSpaceOnUse"><path d="M0 8 q7 -6 14 0 t14 0" stroke="#ffffff" stroke-width="1.2" fill="none" opacity=".45"/></pattern>' +
+    '<pattern id="btree" width="14" height="13" patternUnits="userSpaceOnUse"><rect width="14" height="13" fill="#2d6a4f"/><circle cx="4" cy="4" r="4" fill="#52b788"/><circle cx="11" cy="10" r="4.2" fill="#40916c"/><circle cx="4" cy="4" r="1.6" fill="#95d5b2" opacity=".7"/></pattern>' +
+    '<radialGradient id="bhill" cx="45%" cy="40%" r="60%"><stop offset="0" stop-color="#e9d8a6"/><stop offset=".55" stop-color="#c8d89a"/><stop offset="1" stop-color="#94b26e"/></radialGradient>' +
+    '<filter id="bshad" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="1.5" dy="2" stdDeviation="1.4" flood-color="#1b1f3a" flood-opacity=".35"/></filter></defs>';
+  b += '<rect x="2" y="2" width="336" height="' + (h - 4) + '" rx="12" fill="' + (o.ground && !sea ? o.ground : "url(#bgnd)") + '"/>';
+  b += '<rect x="2" y="2" width="336" height="' + (h - 4) + '" rx="12" fill="url(#' + (sea ? "bwaves" : "bgrass") + ')"/>';
+  (o.terrain || []).forEach(function(t){
+    t = t.replace(/fill="#52b788"/g, 'fill="url(#btree)"').replace(/fill="#8ecae6"/g, 'fill="#7cc0e8"');
+    var hill = /<ellipse cx="([\d.]+)" cy="([\d.]+)" rx="([\d.]+)" ry="([\d.]+)" fill="#b5d99c"[^>]*\/>/.exec(t);
+    if (hill){ var x = +hill[1], y = +hill[2], rx = +hill[3], ry = +hill[4];
+      t = '<ellipse cx="' + x + '" cy="' + y + '" rx="' + rx + '" ry="' + ry + '" fill="url(#bhill)" stroke="#6b8f47" stroke-width="1.2"/>' +
+        [.72, .46, .22].map(function(f){ return '<ellipse cx="' + (x - rx * .06) + '" cy="' + (y - ry * .08) + '" rx="' + rx * f + '" ry="' + ry * f + '" fill="none" stroke="#8a6d3b" stroke-opacity=".35" stroke-width="1"/>'; }).join("") + t.replace(hill[0], ""); }
+    if (/fill="#7cc0e8"/.test(t)) t += t.replace(/fill="#7cc0e8"/, 'fill="url(#bwaves)"');
+    b += t; });
+  (o.arrows || []).forEach(function(a){ b += '<path d="' + a[0] + '" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="7" stroke-linecap="round"/><path class="barrow" pathLength="1" d="' + a[0] + '" fill="none" stroke="' + SIDE[a[1]] + '" stroke-width="3.5" stroke-linecap="round" marker-end="url(#bah' + a[1] + ')"/>'; });
   (o.units || []).forEach(function(u){
-    var mv = u[6] || u[7];
-    b += '<g' + (mv ? ' class="bu" style="--dx:' + (u[6] || 0) + 'px;--dy:' + (u[7] || 0) + 'px"' : '') + '><rect x="' + u[0] + '" y="' + u[1] + '" width="' + u[2] + '" height="' + u[3] + '" rx="3" fill="' + SIDE[u[4]] + '" stroke="#2b2d42" stroke-width="1.5"/>' +
-      (u[5] ? '<text x="' + (u[0] + u[2] / 2) + '" y="' + (u[1] + u[3] / 2 + 3.5) + '" text-anchor="middle" font-size="9.5" font-weight="800" fill="#fff">' + esc_(u[5]) + '</text>' : '') + '</g>';
+    var mv = u[6] || u[7], x = u[0], y = u[1], w = u[2], hh = u[3], ranks = "";
+    for (var ry = y + 5; ry < y + hh - 2; ry += 5) ranks += '<line x1="' + (x + 2) + '" y1="' + ry + '" x2="' + (x + w - 2) + '" y2="' + ry + '" stroke="#fff" stroke-opacity=".22" stroke-width="1"/>';
+    var flag = w >= 18 && hh >= 10 ? '<line x1="' + (x + 4) + '" y1="' + y + '" x2="' + (x + 4) + '" y2="' + (y - 11) + '" stroke="#2b2d42" stroke-width="1.3"/><path d="M' + (x + 4.6) + ' ' + (y - 11) + ' h9 l-2.5 3 l2.5 3 h-9 z" fill="' + SIDE[u[4]] + '" stroke="#2b2d42" stroke-width=".8"/>' : '';
+    b += '<g filter="url(#bshad)"' + (mv ? ' class="bu" style="--dx:' + (u[6] || 0) + 'px;--dy:' + (u[7] || 0) + 'px"' : '') + '>' + flag + '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + hh + '" rx="3" fill="url(#bug' + u[4] + ')" stroke="#2b2d42" stroke-width="1.5"/>' + ranks +
+      (u[5] ? '<text x="' + (x + w / 2) + '" y="' + (y + hh / 2 + 3.5) + '" text-anchor="middle" font-size="9.5" font-weight="800" fill="#fff" stroke="' + sh(SIDE[u[4]], .6) + '" stroke-width="2.5" paint-order="stroke">' + esc_(u[5]) + '</text>' : '') + '</g>';
   });
-  (o.notes || []).forEach(function(n){ b += svgT(n[0], n[1], n[2], {s: n[3] || 10.5}); });
+  (o.notes || []).forEach(function(n){ b += '<text x="' + n[0] + '" y="' + n[1] + '" text-anchor="middle" font-size="' + (n[3] || 10.5) + '" font-weight="800" fill="' + INK + '" stroke="#fff" stroke-opacity=".85" stroke-width="3" paint-order="stroke">' + esc_(n[2]) + '</text>'; });
   var k = o.key || [];
-  k.forEach(function(x, i){ b += '<rect x="' + (12 + i * 160) + '" y="' + (h - 22) + '" width="12" height="12" rx="2" fill="' + SIDE[x[0]] + '"/>' + svgT(30 + i * 160, h - 12, x[1], {a: "start", s: 10.5}); });
-  return svgWrap(h, o.label || "Battle map", b);
+  if (k.length) b += '<rect x="6" y="' + (h - 28) + '" width="' + (k.length * 160 + 4) + '" height="22" rx="11" fill="#fff" fill-opacity=".82"/>';
+  k.forEach(function(x, i){ b += '<rect x="' + (14 + i * 160) + '" y="' + (h - 23) + '" width="12" height="12" rx="2" fill="url(#bug' + x[0] + ')" stroke="#2b2d42" stroke-width="1"/>' + svgT(32 + i * 160, h - 13, x[1], {a: "start", s: 10.5}); });
+  b += '<g transform="translate(318,24)" opacity=".75"><circle r="11" fill="#fff" fill-opacity=".8" stroke="#2b2d42" stroke-width="1"/><path d="M0 -8 L3 2 L0 0 L-3 2 Z" fill="#e63946"/><text y="8" text-anchor="middle" font-size="6.5" font-weight="800" fill="#2b2d42">N</text></g>';
+  return svgWrap(h, o.label || "Battle map", '<rect x="2" y="2" width="336" height="' + (h - 4) + '" rx="12" fill="none"/>' + b + '<rect x="2" y="2" width="336" height="' + (h - 4) + '" rx="12" fill="none" stroke="#2b2d42" stroke-width="2"/>');
 }
 /* A timeline that draws left to right, top to bottom: items [[year label, name, colour?]]. */
 function timelineSvg(items, label){
-  var per = 34, h = 20 + items.length * per, b = '<line x1="70" y1="14" x2="70" y2="' + (h - 10) + '" stroke="#2b2d42" stroke-width="3"/>';
-  items.forEach(function(it, i){ var y = 24 + i * per, c = it[2] || ZELDA[i % ZELDA.length];
-    b += svgT(62, y + 4, it[0], {a: "end", s: 10.5}) + '<circle cx="70" cy="' + y + '" r="7" fill="' + c + '" stroke="#2b2d42" stroke-width="2"/>' +
-      svgBox(86, y - 13, 246, 26, c, 8) + svgT(96, y + 4, it[1], {a: "start", s: 11}); });
+  var per = 36, h = 22 + items.length * per;
+  var b = '<defs><linearGradient id="tlsp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fd6ff"/><stop offset=".5" stop-color="#ffd166"/><stop offset="1" stop-color="#ffb3a7"/></linearGradient>' +
+    '<filter id="tlsh" x="-10%" y="-30%" width="120%" height="160%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.5" flood-color="#1b1f3a" flood-opacity=".22"/></filter></defs>' +
+    '<rect x="66" y="12" width="8" height="' + (h - 22) + '" rx="4" fill="url(#tlsp)" stroke="#2b2d42" stroke-width="1.5"/>';
+  items.forEach(function(it, i){ var y = 26 + i * per, c = it[2] || ZELDA[i % ZELDA.length];
+    b += '<text x="58" y="' + (y + 4) + '" text-anchor="end" font-size="10.5" font-weight="800" fill="' + INK + '">' + esc_(it[0]) + '</text>' +
+      '<circle cx="70" cy="' + y + '" r="8.5" fill="#fff" stroke="#2b2d42" stroke-width="2"/><circle cx="70" cy="' + y + '" r="4.5" fill="' + c + '"/>' +
+      '<g filter="url(#tlsh)"><rect x="88" y="' + (y - 14) + '" width="244" height="28" rx="14" fill="#fff" stroke="#2b2d42" stroke-width="1.6"/>' +
+      '<rect x="88" y="' + (y - 14) + '" width="30" height="28" rx="14" fill="' + c + '"/><rect x="104" y="' + (y - 14) + '" width="14" height="28" fill="' + c + '"/>' +
+      '<line x1="118" y1="' + (y - 14) + '" x2="118" y2="' + (y + 14) + '" stroke="#2b2d42" stroke-width="1"/></g>' +
+      '<text x="103" y="' + (y + 4) + '" text-anchor="middle" font-size="10" font-weight="800" fill="' + INK + '">' + (i + 1) + '</text>' +
+      '<text x="126" y="' + (y + 4) + '" font-size="11" font-weight="800" fill="' + INK + '">' + esc_(it[1]) + '</text>'; });
   return svgWrap(h, label || "Timeline", b);
 }
 /* Supply and demand, with an optional shift of supply (dx) to show a shortage. */
@@ -8520,6 +8567,148 @@ var HISTORY = [
         ["The Industrial Revolution began in…", ["Britain, around 1760", "Japan, around 1600", "Egypt", "Greece"], 0, "Steam and factories."]]}
 ];
 infoSubject("his", "History", HISTORY);
+/* ---------- Round 15: real pictures for the History lessons ----------
+   Photos from Flickr (Creative Commons or public domain, credited on each card); the Three Kingdoms map is
+   drawn on Natural Earth coastlines (public domain) with borders as usually shown for about 230 CE. */
+PHOTO.his_jomon = ["his_jomon.jpg", "A Jōmon flame-style pot, about 2500 BCE, Tokyo National Museum. Jōmon means 'cord-marked'.", "schizoform, Flickr", "CC BY 2.0"];
+PHOTO.his_haniwa = ["his_haniwa.jpg", "Haniwa: clay figures set out on kofun tombs. These two 'dancers' are at the Tokyo National Museum.", "dalbera, Flickr", "CC BY 2.0"];
+PHOTO.his_todaiji = ["his_todaiji.jpg", "Nara: Tōdai-ji's Great Buddha Hall in the snow. The bronze Buddha inside was finished in 752.", "lensonjapan, Flickr", "CC BY 2.0"];
+PHOTO.his_byodoin = ["his_byodoin.jpg", "Heian elegance: the Phoenix Hall of Byōdō-in, Uji, built in 1053 (it's on the ¥10 coin).", "jimg944, Flickr", "CC BY 2.0"];
+PHOTO.his_kamakura = ["his_kamakura.jpg", "Kamakura, the first shogun's city: its bronze Great Buddha was cast in the 1250s.", "Ray in Manila, Flickr", "CC BY 2.0"];
+PHOTO.his_armor = ["his_armor.jpg", "Samurai armour of the Sengoku and early Edo years: helmet, face mask and plated breastplate.", "mharrsch, Flickr", "CC BY 2.0"];
+PHOTO.his_sekigahara = ["his_sekigahara.jpg", "Sekigahara today: banners mark where the armies met in 1600.", "yasu21net, Flickr", "CC BY 2.0"];
+PHOTO.his_osaka = ["his_osaka.jpg", "Osaka Castle. Hideyoshi began it in 1583; today's main tower is a 1931 rebuild.", "D-Stanley, Flickr", "CC BY 2.0"];
+PHOTO.his_kawanaka = ["his_kawanaka.jpg", "The Great Battle of Kawanakajima, a woodblock triptych: Kenshin (centre, in white) rides into the river at Shingen (left), as Shingen's retainer Hara thrusts a spear (right).", "LACMA, via Fæ on Flickr", "public domain"];
+PHOTO.his_tomioka = ["his_tomioka.jpg", "Tomioka Silk Mill, opened in 1872: Meiji Japan's model modern factory, now a World Heritage site.", "TANAKA Juuyoh, Flickr", "CC BY 2.0"];
+PHOTO.his_nagashino = ["his_nagashino.jpg", "The Battle of Nagashino on a painted screen: gunners behind wooden fences, the river, and the Takeda horsemen charging.", "dalbera, Flickr (Musée Guimet)", "CC BY 2.0"];
+PHOTO.his_wuhou = ["his_wuhou.jpg", "The red-walled path of the Wuhou Shrine in Chengdu, Shu's old capital, which honours Zhuge Liang.", "Prince Roy, Flickr", "CC BY 2.0"];
+PHOTO.his_kongming = ["his_kongming.jpg", "Zhuge Liang in a Three Kingdoms story, painted on the Long Corridor of Beijing's Summer Palace.", "shizhao, Flickr", "CC BY-SA 2.0"];
+PHOTO.his_mochi = ["his_mochi.jpg", "Mochi-making: steamed rice pounded with wooden mallets in a mortar, then kneaded into rice cakes.", "ivva, Flickr", "CC BY-SA 2.0"];
+PHOTO.his_cunei = ["his_cunei.jpg", "A cuneiform clay tablet from Nippur, Sumer, about 2300–2100 BCE.", "mharrsch, Flickr", "CC BY 2.0"];
+PHOTO.his_pyramid = ["his_pyramid.jpg", "The pyramids of Giza. The Great Pyramid was the tallest building on Earth for about 3,800 years.", "mcgrayjr, Flickr", "CC BY-SA 2.0"];
+PHOTO.his_parthenon = ["his_parthenon.jpg", "The Parthenon, Athens, built 447–432 BCE.", "microbe, Flickr", "CC BY 2.0"];
+PHOTO.his_colosseum = ["his_colosseum.jpg", "The Colosseum, Rome, opened in 80 CE.", "kBandara, Flickr", "CC BY 2.0"];
+PHOTO.his_bodiam = ["his_bodiam.jpg", "Bodiam Castle, England, built in 1385 with a water-filled moat.", "laszlo-photo, Flickr", "CC BY 2.0"];
+PHOTO.his_knights = ["his_knights.jpg", "Knights in full plate armour, horses armoured too: the Met's arms and armor hall.", "mharrsch, Flickr", "CC BY 2.0"];
+PHOTO.his_press = ["his_press.jpg", "A wooden press like Gutenberg's, around 1450: ink the type, lay the paper, pull the bar.", "aplumb, Flickr", "CC BY-SA 2.0"];
+PHOTO.his_steam = ["his_steam.jpg", "Mill steam engines at the Museum of Science and Industry, Manchester, where the factory age began.", "Gidzy, Flickr", "CC BY 2.0"];
+
+var TKMAP = {"w":340,"h":270,"land":"M-4.7,206.8L-5.1,212.3L-0.1,222.5L0.2,219.7L1.3,221.5L0.4,223.5L1.2,224.3L3.1,221.9L2.6,224.1L3.3,224.3L2.2,225.3L3.1,227.7L3.9,227.4L3.7,225.9L4.7,225.7L8.9,228.0L7.7,229.3L11.0,233.4L9.0,235.3L6.8,233.2L5.9,233.4L7.5,237.3L9.5,239.0L11.2,235.1L10.8,239.2L12.4,241.1L11.6,241.1L13.3,247.0L14.0,253.9L9.1,264.6L7.8,269.8L10.2,269.3L12.8,267.1L13.5,265.3L12.2,270.6L13.9,270.9L14.9,269.0L14.6,271.0L18.9,271.6L19.4,270.6L19.4,271.7L22.8,272.1L23.8,270.4L29.9,268.3L28.9,264.6L31.1,267.8L34.7,266.0L36.6,262.8L36.5,258.8L39.6,262.5L40.7,268.8L44.3,268.7L43.3,269.8L42.3,274.6L152.3,281.9L149.7,278.3L147.7,278.4L141.2,272.1L140.6,270.3L133.0,262.5L134.3,263.1L134.6,260.7L128.6,254.5L126.2,249.5L130.1,239.4L132.0,238.9L136.2,234.8L136.0,233.4L138.0,231.2L137.4,228.4L142.1,229.1L144.0,228.0L144.6,225.7L148.6,223.5L152.9,222.9L153.7,221.5L155.4,222.2L155.2,219.3L156.3,219.4L158.0,222.2L161.2,222.7L161.0,224.3L165.5,223.3L165.3,221.6L166.9,223.4L169.3,223.9L166.9,227.6L166.7,229.8L169.7,234.7L168.9,235.1L169.4,236.4L173.4,236.4L175.1,234.0L173.1,232.4L173.6,230.6L171.8,230.4L171.5,229.5L174.0,225.4L175.5,226.7L179.9,223.5L185.7,223.0L188.9,219.8L192.5,220.9L193.3,220.3L192.9,218.4L195.2,220.5L197.3,218.7L198.7,219.0L200.0,215.8L200.6,217.2L204.4,215.5L204.3,211.6L202.1,208.4L203.8,206.4L204.8,206.1L204.9,208.8L208.8,212.4L207.8,213.6L211.3,214.5L212.0,213.4L211.2,212.0L214.0,212.0L214.9,209.6L216.9,210.9L220.1,208.7L223.0,209.5L224.3,208.1L226.4,208.5L230.1,206.4L232.3,206.7L232.8,204.2L234.3,203.1L233.5,202.3L235.7,201.1L236.0,199.1L237.7,199.7L239.6,198.1L240.4,199.4L241.2,196.7L242.7,196.6L246.5,192.1L246.1,190.7L244.3,189.9L245.8,189.7L246.4,188.1L251.8,187.7L252.3,186.4L251.5,185.5L253.9,184.3L254.3,181.4L257.2,180.9L256.0,178.7L260.2,179.0L259.3,177.0L259.6,172.6L257.0,173.4L255.0,171.8L258.1,172.2L261.7,169.0L258.6,164.6L259.8,165.1L260.7,163.8L261.5,166.2L263.3,165.3L264.6,160.8L267.3,157.2L267.0,155.5L268.9,152.1L268.0,151.0L269.9,150.5L271.3,147.3L272.5,148.3L275.5,147.2L273.9,143.8L275.3,141.4L274.1,140.7L275.4,140.4L273.1,138.8L273.8,137.6L275.4,137.2L277.3,138.3L277.3,134.6L276.5,133.2L273.2,135.1L277.9,130.6L274.2,129.8L270.1,126.9L264.7,129.2L263.4,127.6L260.8,128.5L262.9,126.8L266.2,126.8L271.0,121.8L274.9,120.0L274.4,118.6L272.5,116.1L264.4,111.8L263.6,110.2L257.7,111.2L261.7,109.1L265.9,111.1L269.2,110.9L273.0,112.1L273.9,112.0L273.4,110.0L269.8,107.8L268.5,105.1L264.1,103.1L263.8,99.4L257.4,87.0L249.2,82.9L247.9,83.0L247.5,82.0L249.3,77.1L255.8,69.5L254.1,68.2L254.8,67.3L256.0,66.9L256.7,68.7L258.6,67.7L258.9,64.7L260.4,64.2L259.5,62.4L261.5,62.4L268.4,58.0L270.3,57.8L271.9,58.9L273.2,57.6L272.5,56.4L273.9,52.8L271.2,53.1L268.8,52.0L268.1,53.0L265.4,53.1L257.8,50.0L253.9,52.0L254.4,52.6L251.2,55.7L250.4,57.8L246.5,58.3L243.6,56.6L244.4,52.7L242.8,49.3L241.6,48.5L235.2,48.4L232.1,46.1L231.1,43.4L232.6,38.7L234.6,37.6L236.8,39.1L242.1,37.5L244.9,31.3L253.1,25.5L257.9,18.0L262.3,18.1L263.0,16.7L263.3,18.0L266.9,20.8L263.9,27.3L261.8,28.6L262.0,30.8L260.1,32.0L260.3,33.6L264.7,33.1L263.4,35.0L263.9,36.1L259.5,38.5L260.2,40.5L263.9,38.7L264.0,37.2L266.4,36.4L268.8,32.9L272.5,30.0L278.2,27.3L278.6,26.3L282.3,26.2L284.0,24.2L286.8,28.0L287.7,26.3L292.7,28.1L293.4,30.4L292.2,35.7L295.5,36.5L291.8,38.3L290.7,41.9L289.4,43.2L293.6,43.1L292.0,44.9L294.8,45.4L295.3,46.6L298.3,43.4L300.7,44.2L301.5,45.4L303.3,43.7L305.5,44.3L307.4,50.3L309.7,52.6L309.1,53.9L308.1,52.7L305.6,52.5L303.3,55.3L303.6,56.1L306.1,55.7L307.4,61.0L309.6,63.8L307.8,66.4L309.0,67.0L306.9,71.7L308.6,74.9L310.0,74.6L309.1,75.5L309.6,76.0L307.5,76.6L310.3,79.9L311.9,77.6L313.2,78.2L315.6,74.5L315.3,76.7L316.7,77.3L317.7,75.5L316.8,73.6L317.7,73.2L318.9,74.6L319.7,73.5L318.7,72.2L321.4,70.7L314.7,31.3L312.6,29.6L309.3,28.8L309.1,27.9L310.0,26.9L309.7,22.7L312.7,19.8L303.9,-31.7L36.1,-31.7L-4.7,206.8ZM7.6,232.3L9.0,234.6L10.2,234.1L8.4,231.7L7.6,232.3ZM156.3,251.4L156.9,254.9L165.1,258.3L166.8,258.0L174.5,252.7L176.4,247.0L178.2,244.1L180.1,243.1L179.6,240.7L176.5,238.0L175.8,239.7L172.1,238.9L162.7,240.7L161.8,241.9L162.8,242.0L156.7,246.8L156.3,251.4ZM270.5,276.8L290.2,275.4L294.7,272.9L297.5,262.5L296.3,262.1L293.1,257.2L292.9,253.0L293.9,250.1L293.3,248.7L292.0,248.5L290.3,250.9L281.4,248.3L276.5,250.0L275.0,259.4L276.2,265.2L275.6,271.3L276.8,275.1L276.4,276.2L274.6,276.5L271.0,273.9L270.5,276.8ZM266.6,201.8L269.6,207.9L272.3,209.6L273.7,212.9L275.3,213.9L275.7,207.7L279.3,200.3L281.8,185.8L281.4,182.8L282.2,181.1L281.4,179.8L278.0,178.4L273.9,181.4L266.7,196.5L266.6,201.8ZM268.1,111.5L271.1,113.9L274.1,114.1L270.3,111.8L268.1,111.5ZM308.8,90.6L309.9,91.6L312.4,90.8L315.1,88.3L312.9,87.5L310.0,88.9L308.8,90.6ZM333.6,161.5L333.7,162.1L335.0,161.3L335.1,158.2L336.2,157.4L335.9,155.6L335.1,155.6L335.5,157.0L333.9,158.5L333.6,161.5Z","k":{"wei":"M39.9,43.0L70.5,62.7L114.2,96.5L161.3,106.4L183.1,113.6L205.0,115.1L226.9,115.0L248.3,107.3L264.6,103.5L263.8,99.4L257.4,87.0L249.2,82.9L247.9,83.0L247.8,80.3L251.5,74.0L255.8,69.5L254.1,68.2L254.8,67.3L256.0,66.9L256.7,68.7L258.6,67.7L258.9,64.7L260.4,64.2L259.5,62.4L261.5,62.4L268.4,58.0L270.3,57.8L271.9,58.9L273.2,57.6L272.5,56.4L273.9,52.8L271.2,53.1L268.8,52.0L268.1,53.0L265.4,53.1L257.8,50.0L253.9,52.0L254.4,52.6L251.2,55.7L250.4,57.8L246.5,58.3L243.6,56.6L244.4,52.7L242.8,49.3L241.6,48.5L235.2,48.4L232.1,46.1L231.1,43.4L233.2,38.1L234.6,37.6L236.8,39.1L242.6,37.0L244.9,31.3L253.1,25.5L257.9,18.0L262.3,18.1L263.0,16.7L263.3,18.0L266.9,20.8L263.9,27.3L261.8,28.6L262.0,30.8L260.1,32.0L260.3,33.6L264.7,33.1L263.4,35.0L263.9,36.1L259.5,38.5L260.2,40.5L263.9,38.7L264.0,37.2L266.4,36.4L268.8,32.9L272.5,30.0L278.2,27.3L278.6,26.3L282.3,26.2L284.0,24.2L286.8,28.0L287.7,26.3L292.7,28.1L293.4,30.4L292.2,35.7L295.5,36.5L291.8,38.3L290.7,41.9L289.4,43.2L293.6,43.1L292.0,44.9L294.8,45.4L295.3,46.6L298.3,43.4L300.7,44.2L301.5,45.4L303.3,43.7L305.5,44.3L305.3,45.8L308.0,51.2L309.3,48.8L301.7,27.0L283.8,13.8L255.0,3.6L224.7,14.6L185.6,16.2L146.4,21.3L121.8,37.9L74.6,26.6L43.8,17.3L39.9,43.0ZM303.3,55.3L305.1,56.2L307.2,52.7L304.6,53.2L303.3,55.3Z","shu":"M60.7,191.6L72.9,213.9L102.3,211.0L136.2,211.6L157.0,174.6L175.3,127.1L183.1,113.6L161.3,106.4L114.2,96.5L94.0,80.6L100.1,112.1L84.3,141.8L68.1,166.3L60.7,191.6Z","wu":"M116.7,232.9L123.7,253.3L126.9,251.0L126.3,248.6L130.1,239.4L135.6,235.9L136.0,233.4L138.0,231.2L137.4,228.4L142.1,229.1L144.0,228.0L144.6,225.7L148.6,223.5L152.9,222.9L153.7,221.5L155.4,222.2L155.2,219.3L156.3,219.4L158.0,222.2L161.2,222.7L161.0,224.3L165.5,223.3L165.3,221.6L166.9,223.4L169.3,223.9L166.9,227.6L166.7,229.8L173.2,232.5L173.6,230.6L171.8,230.4L171.5,229.5L174.0,225.4L175.5,226.7L179.9,223.5L185.7,223.0L188.9,219.8L192.5,220.9L193.3,220.3L192.9,218.4L195.2,220.5L199.1,218.1L200.0,215.8L200.6,217.2L204.4,215.5L204.3,211.6L202.1,208.4L203.8,206.4L204.8,206.1L204.9,208.8L208.8,212.4L207.8,213.6L211.3,214.5L212.0,213.4L211.2,212.0L214.0,212.0L214.9,209.6L216.9,210.9L220.1,208.7L223.0,209.5L224.3,208.1L226.4,208.5L230.1,206.4L232.3,206.7L232.8,204.2L234.3,203.1L233.5,202.3L235.7,201.1L236.0,199.1L237.7,199.7L239.6,198.1L240.4,199.4L241.2,196.7L242.7,196.6L246.5,192.1L246.1,190.7L244.3,189.9L245.8,189.7L246.4,188.1L251.8,187.7L252.3,186.4L251.5,185.5L253.9,184.3L254.3,181.4L257.2,180.9L256.0,178.7L260.2,179.0L259.3,177.0L259.6,172.6L257.0,173.4L255.0,171.8L258.1,172.2L261.7,169.0L258.6,164.6L259.8,165.1L260.7,163.8L261.5,166.2L263.3,165.3L264.6,160.8L267.3,157.2L267.0,155.5L268.9,152.1L268.0,151.0L269.9,150.5L271.3,147.3L272.5,148.3L275.5,147.2L273.9,143.8L275.3,141.4L274.1,140.7L275.4,140.4L273.1,138.8L273.8,137.6L275.4,137.2L277.3,138.3L277.3,134.6L276.5,133.2L273.2,135.1L277.9,130.6L274.2,129.8L270.1,126.9L264.7,129.2L263.4,127.6L260.8,128.5L262.9,126.8L266.2,126.8L271.0,121.8L274.9,120.0L274.4,118.6L272.5,116.1L264.4,111.8L263.6,110.2L257.7,111.2L261.7,109.1L265.9,111.1L269.2,110.9L273.0,112.1L273.9,112.0L273.4,110.0L269.8,107.8L268.5,105.1L264.6,103.5L248.3,107.3L226.9,115.0L205.0,115.1L183.1,113.6L175.3,127.1L157.0,174.6L136.2,211.6L116.7,232.9ZM268.1,111.5L271.1,113.9L274.1,114.1L270.3,111.8L268.1,111.5Z"},"yangtze":"M11.1,88.4L45.1,94.8L60.7,102.0L70.5,142.5L79.5,163.2L93.9,168.6L109.9,151.0L121.1,146.5L138.5,138.9L155.8,126.9L172.6,126.0L181.5,128.0L190.5,133.0L197.8,140.1L204.8,135.7L208.1,128.3L218.3,135.1L223.7,136.9L233.0,128.0L243.8,117.9L246.7,110.5L259.9,110.3L273.6,115.1","yellow":"M51.9,75.9L90.7,69.9L118.2,70.9L130.5,57.0L139.9,47.0L146.1,31.6L168.4,25.7L179.5,28.8L179.6,38.1L174.9,57.9L172.5,87.9L182.7,85.7L191.1,85.5L200.4,84.2L206.4,85.1L220.2,74.0L227.9,64.3L242.7,51.7","pts":{"luoyang":[190.8,87.5],"chengdu":[117.4,127],"jianye":[246.6,110.9],"chibi":[204.9,136.3],"wei":[214.9,37.1],"shu":[101.2,158.8],"wu":[223.8,170.1],"yz":[237.8,131.9],"yr":[102.7,56.4],"wuzhang":[149.5,91.8]}};
+function hisVS(){ return '<div class="vstack">' + Array.prototype.slice.call(arguments).join("") + '</div>'; }
+/* The Three Kingdoms on a real map of China. o: {chibi, march} */
+function tkMap(o){
+  o = o || {}; var M = TKMAP, P = M.pts, col = {wei: "#5aa9e6", shu: "#ef8a80", wu: "#7bc96f"};
+  var b = '<svg class="pmap" viewBox="0 0 ' + M.w + ' ' + M.h + '" role="img" aria-label="Map of the Three Kingdoms: Wei, Shu and Wu"><defs><clipPath id="tkclip"><rect width="' + M.w + '" height="' + M.h + '" rx="14"/></clipPath>' +
+    '<radialGradient id="tkocn" cx="75%" cy="60%" r="80%"><stop offset="0" stop-color="#1c4a78"/><stop offset="1" stop-color="#0b2540"/></radialGradient>' +
+    '<pattern id="tkhatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#fff" stroke-opacity=".18" stroke-width="2"/></pattern></defs><g clip-path="url(#tkclip)">' +
+    '<rect width="' + M.w + '" height="' + M.h + '" fill="url(#tkocn)"/><path d="' + M.land + '" fill="#d9cba3" stroke="#0b2540" stroke-width=".6"/>';
+  ["wei", "shu", "wu"].forEach(function(k){ b += '<path class="mcont" d="' + M.k[k] + '" fill="' + col[k] + '" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/><path d="' + M.k[k] + '" fill="url(#tkhatch)"/>'; });
+  b += '<path d="' + M.yellow + '" fill="none" stroke="#f4d35e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>';
+  b += '<path d="' + M.yangtze + '" fill="none" stroke="#1d70b8" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="' + M.yangtze + '" fill="none" stroke="#8fd6ff" stroke-width="1.4" stroke-linecap="round"/>';
+  b += mapLabel([P.yz[0], P.yz[1] + 12], "Yangtze 長江", {s: 10, it: true, c: "#e0f2ff", w: 700, hw: 3});
+  b += mapLabel([P.yr[0], P.yr[1]], "Yellow River 黄河", {s: 10, it: true, c: "#fff3c4", w: 700, hw: 3});
+  [["wei", "魏 Wei", "Cao Cao's heirs", "#0b3a66"], ["shu", "蜀 Shu", "Liu Bei", "#7a1f1a"], ["wu", "呉 Wu", "Sun Quan", "#1f5a1a"]].forEach(function(k){
+    var p = P[k[0]]; b += mapLabel(p, k[1], {s: 21, c: "#fff", halo: k[3], hw: 4.5}) + mapLabel([p[0], p[1] + 15], k[2], {s: 10.5, c: "#fff", halo: k[3], hw: 3.5, w: 700}); });
+  [["luoyang", "Luoyang", 0, -9], ["chengdu", "Chengdu", 0, 15], ["jianye", "Jianye", 22, -8]].forEach(function(c){ var p = P[c[0]];
+    b += '<path d="M' + p[0] + ' ' + (p[1] - 5.5) + ' L' + (p[0] + 1.6) + ' ' + (p[1] - 1.7) + ' L' + (p[0] + 5.5) + ' ' + (p[1] - 1.7) + ' L' + (p[0] + 2.4) + ' ' + (p[1] + 1) + ' L' + (p[0] + 3.4) + ' ' + (p[1] + 5) + ' L' + p[0] + ' ' + (p[1] + 2.6) + ' L' + (p[0] - 3.4) + ' ' + (p[1] + 5) + ' L' + (p[0] - 2.4) + ' ' + (p[1] + 1) + ' L' + (p[0] - 5.5) + ' ' + (p[1] - 1.7) + ' L' + (p[0] - 1.6) + ' ' + (p[1] - 1.7) + ' Z" fill="#ffd166" stroke="#2b2d42" stroke-width="1"/>' +
+      mapLabel([p[0] + c[2], p[1] + c[3]], c[1], {s: 9.5, c: "#fff", w: 700, hw: 3}); });
+  if (o.chibi){ var q = P.chibi; b += '<circle cx="' + q[0] + '" cy="' + q[1] + '" r="9" fill="#ff5a5f" fill-opacity=".35" class="pulse"/><text x="' + q[0] + '" y="' + (q[1] + 5) + '" text-anchor="middle" font-size="13">🔥</text>' + mapLabel([q[0] - 40, q[1] - 12], "Red Cliffs, 208", {s: 11, c: "#fff", halo: "#7a1f1a", hw: 3.5}); }
+  if (o.march){ var a = P.chengdu, z = P.wuzhang;
+    b += '<path class="barrow" pathLength="1" d="M' + a[0] + ' ' + a[1] + ' C ' + (a[0] + 4) + ' ' + (a[1] - 40) + ', ' + (z[0] - 30) + ' ' + (z[1] + 10) + ', ' + (z[0] - 3) + ' ' + (z[1] + 3) + '" fill="none" stroke="#7a1f1a" stroke-width="2.6" stroke-dasharray="5 4"/>' +
+      '<circle cx="' + z[0] + '" cy="' + z[1] + '" r="4.5" fill="#fff" stroke="#7a1f1a" stroke-width="2"/>' + mapLabel([z[0] + 2, z[1] - 9], "Wuzhang Plains, 234", {s: 10, c: "#fff", halo: "#7a1f1a", hw: 3}); }
+  b += '</g><rect width="' + M.w + '" height="' + M.h + '" rx="14" fill="none" stroke="#0b2540" stroke-width="1.5"/></svg>';
+  return '<div class="mapwrap">' + b + '<p class="mapcap">' + (o.chibi ? "Red Cliffs lies on the Yangtze, the river border between north and south." : o.march ? "Kongming's northern campaigns struck from Shu across the Qinling mountains towards Wei." : "China around 230 CE: three states, three rulers. Stars mark the capitals.") + '</p><p class="mapsrc">Coastlines: Natural Earth (public domain). Borders approximate.</p></div>';
+}
+/* A keyhole tomb (前方後円墳) from the air, after Daisen Kofun in Sakai. */
+function kofunSvg(){
+  /* Daisen Kofun to scale: round mound about 249 m across, front about 307 m wide, 486 m long (1 px = 3.1 m). */
+  var cx = 170, cy = 64, r = 40;
+  function kh(s, fill, stroke, sw){ var g = (s - 1) * r, R = r + g, n = 22 + g, f = 49 + g, y1 = cy + r * .3, y2 = cy + 116 + g;
+    var poly = '<path d="M' + (cx - n) + ' ' + y1 + ' L' + (cx - f) + ' ' + y2 + ' L' + (cx + f) + ' ' + y2 + ' L' + (cx + n) + ' ' + y1 + ' Z"';
+    var circ = '<circle cx="' + cx + '" cy="' + cy + '" r="' + R + '"';
+    return (stroke ? poly + ' fill="' + stroke + '" stroke="' + stroke + '" stroke-width="' + sw * 2 + '" stroke-linejoin="round"/>' + circ + ' fill="' + stroke + '" stroke="' + stroke + '" stroke-width="' + sw * 2 + '"/>' : '') +
+      poly + ' fill="' + fill + '"/>' + circ + ' fill="' + fill + '"/>'; }
+  var b = '<defs><linearGradient id="kfg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cfe3a1"/><stop offset="1" stop-color="#9cc47a"/></linearGradient>' +
+    '<pattern id="kft" width="12" height="11" patternUnits="userSpaceOnUse"><rect width="12" height="11" fill="#2d6a4f"/><circle cx="3.5" cy="3.5" r="3.6" fill="#52b788"/><circle cx="9.5" cy="8.5" r="3.8" fill="#40916c"/><circle cx="3.5" cy="3.5" r="1.3" fill="#b7e4c7" opacity=".7"/></pattern>' +
+    '<pattern id="kfw" width="20" height="10" patternUnits="userSpaceOnUse"><rect width="20" height="10" fill="#4b9bd1"/><path d="M0 6 q5 -4 10 0 t10 0" stroke="#bfe3ff" stroke-width="1" fill="none" opacity=".7"/></pattern></defs>';
+  b += '<rect x="2" y="2" width="336" height="226" rx="12" fill="url(#kfg)"/>';
+  for (var i = 0; i < 7; i++) b += '<line x1="2" y1="' + (20 + i * 32) + '" x2="338" y2="' + (14 + i * 32) + '" stroke="#7aa35a" stroke-opacity=".35"/>';
+  b += kh(1.5, "url(#kfw)", "#3d7a2f", 1.5) + kh(1.36, "#a7cf86", null) + kh(1.2, "url(#kfw)", null) + kh(1, "url(#kft)", "#1b4332", 1.2);
+  [.78, .56].forEach(function(s){ b += '<circle cx="' + cx + '" cy="' + cy + '" r="' + r * s + '" fill="none" stroke="#d8f3dc" stroke-opacity=".5" stroke-dasharray="3 3"/>'; });
+  b += '<path d="M' + (cx - 40) + ' ' + (cy + 100) + ' L' + (cx + 40) + ' ' + (cy + 100) + ' M' + (cx - 30) + ' ' + (cy + 80) + ' L' + (cx + 30) + ' ' + (cy + 80) + '" stroke="#d8f3dc" stroke-opacity=".5" stroke-dasharray="3 3"/>';
+  var lab = function(x, y, t, ax, ay, anc){ return '<line x1="' + x + '" y1="' + y + '" x2="' + ax + '" y2="' + ay + '" stroke="#2b2d42" stroke-width="1.2"/><circle cx="' + ax + '" cy="' + ay + '" r="2.5" fill="#2b2d42"/>' +
+    '<text x="' + x + '" y="' + (y - 4) + '" text-anchor="' + anc + '" font-size="10.5" font-weight="800" fill="#2b2d42" stroke="#fff" stroke-width="3" paint-order="stroke">' + t + '</text>'; };
+  b += lab(330, 30, "round mound: the burial", 192, 52, "end") + lab(10, 112, "three moats", 104, 128, "start") + lab(330, 200, "square front", 200, 168, "end");
+  b += '<g transform="translate(14,206)"><rect width="32" height="6" fill="#2b2d42"/><rect x="16" width="16" height="6" fill="#fff" stroke="#2b2d42"/><text y="-4" font-size="9" font-weight="800" fill="#2b2d42">100 m</text></g>';
+  return '<figure class="hisfig">' + svgWrap(230, "A keyhole-shaped kofun tomb seen from above, with its moats", b) + '<figcaption>A keyhole tomb (前方後円墳) from above, drawn to scale after Daisen Kofun in Sakai: 486 m long, wrapped in three moats.</figcaption></figure>';
+}
+/* The Empty Fort: gates open, Kongming playing the zither on the wall, Sima Yi's army hesitating. */
+function emptyFortSvg(){
+  var b = '<defs><linearGradient id="efsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbc78d"/><stop offset=".6" stop-color="#f6e7c1"/><stop offset="1" stop-color="#e9d9b0"/></linearGradient>' +
+    '<pattern id="efbrick" width="16" height="8" patternUnits="userSpaceOnUse"><rect width="16" height="8" fill="#9c6b4a"/><path d="M0 0 H16 M0 4 H16 M8 0 V4 M0 4 V8 M16 4 V8" stroke="#7a4f35" stroke-width=".8"/></pattern></defs>';
+  b += '<rect x="2" y="2" width="336" height="216" rx="12" fill="url(#efsky)"/><circle cx="292" cy="44" r="18" fill="#fff4d6" opacity=".9"/>';
+  b += '<path d="M2 120 Q60 96 120 112 T240 100 T338 108 V218 H2 Z" fill="#c9b98f" opacity=".6"/>';
+  b += '<rect x="150" y="98" width="188" height="120" fill="url(#efbrick)" stroke="#5a3a26" stroke-width="1.5"/>';
+  for (var i = 0; i < 12; i++) b += '<rect x="' + (150 + i * 16) + '" y="90" width="9" height="9" fill="url(#efbrick)" stroke="#5a3a26" stroke-width="1"/>';
+  b += '<path d="M222 218 V168 Q244 146 266 168 V218 Z" fill="#2b1d14"/><path d="M222 218 V168 L208 172 V218 Z M266 218 V168 L280 172 V218 Z" fill="#7a4f35" stroke="#5a3a26"/>';
+  b += '<rect x="196" y="56" width="96" height="36" fill="#b3412c" stroke="#5a3a26" stroke-width="1.5"/><path d="M184 58 L244 30 L304 58 Z" fill="#3d2b1f"/><rect x="204" y="62" width="80" height="30" fill="#f3e2c0"/>';
+  b += '<g transform="translate(244 84) scale(1.45) translate(-244 -84)"><rect x="228" y="80" width="34" height="5" rx="2" fill="#6b3e26"/><path d="M238 80 l0 -13 a6 6 0 0 1 12 0 l0 13 z" fill="#3a5a8c"/><circle cx="244" cy="62" r="5.5" fill="#f1c9a5"/><path d="M238 58 h12 l-2 -5 h-8 z" fill="#2b2d42"/><path d="M252 70 l10 -8 l3 6 z" fill="#fff" stroke="#999" stroke-width=".6"/></g>';
+  ["♪", "♫", "♪"].forEach(function(n, i){ b += '<text class="efnote" style="animation-delay:' + (i * .9) + 's" x="' + (262 + i * 12) + '" y="' + (54 - i * 6) + '" font-size="12" fill="#5a3a26">' + n + '</text>'; });
+  b += '<g><rect x="232" y="200" width="3" height="16" fill="#6b3e26" transform="rotate(25 233 208)"/><circle cx="228" cy="196" r="3.5" fill="#f1c9a5"/><rect x="225" y="199" width="7" height="11" rx="2" fill="#8d99ae"/></g>';
+  for (var r = 0; r < 3; r++) for (var c = 0; c < 6; c++){ var x = 18 + c * 19 + r * 6, y = 120 + r * 24;
+    b += '<line x1="' + x + '" y1="' + (y - 22) + '" x2="' + x + '" y2="' + (y + 8) + '" stroke="#3d3d3d" stroke-width="1.2"/><circle cx="' + x + '" cy="' + (y - 2) + '" r="4" fill="#2b2d42"/><rect x="' + (x - 4.5) + '" y="' + (y + 2) + '" width="9" height="13" rx="2" fill="#3a5a8c"/>'; }
+  b += '<g><line x1="66" y1="62" x2="66" y2="112" stroke="#3d3d3d" stroke-width="1.6"/><rect x="67" y="62" width="24" height="30" fill="#3a5a8c" stroke="#2b2d42"/><text x="79" y="82" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">司馬</text></g>';
+  b += '<g><rect x="8" y="18" width="156" height="28" rx="12" fill="#fff" stroke="#2b2d42" stroke-width="1.4"/><text x="86" y="36" text-anchor="middle" font-size="10.5" font-weight="800" fill="#2b2d42">Sima Yi: “A trap!”</text></g>';
+  b += '<text x="244" y="24" text-anchor="middle" font-size="10.5" font-weight="800" fill="#2b2d42" stroke="#fff4d6" stroke-width="3" paint-order="stroke">Kongming plays the zither</text>';
+  b += '<text x="244" y="196" text-anchor="middle" font-size="9.5" font-weight="800" fill="#fff" stroke="#2b1d14" stroke-width="3" paint-order="stroke">gates wide open</text>';
+  return svgWrap(220, "The Empty Fort: open gates and Kongming playing the zither while Sima Yi's army hesitates", b);
+}
+/* The rice-cake verse about the three unifiers, with each name picked out. */
+function riceCakePoem(){
+  var parts = [["織田がつき", "Oda pounded", "#ff8a7a"], ["羽柴がこねし", "Hashiba kneaded", "#ffd166"], ["天下餅", "the rice cake of Japan", "#e5e7eb"], ["座りしままに", "and sitting still,", "#e5e7eb"], ["食うは徳川", "Tokugawa ate it", "#8fe388"]];
+  return '<div class="hispoem"><div class="hpj" lang="ja">' + parts.map(function(p){ return '<span style="--hc:' + p[2] + '">' + p[0] + '</span>'; }).join("") + '</div>' +
+    '<div class="hpe">' + parts.map(function(p){ return '<span style="--hc:' + p[2] + '">' + esc_(p[1]) + '</span>'; }).join(" ") + '</div>' +
+    '<div class="hpn"><b>Hashiba</b> was Hideyoshi’s name before he became Toyotomi.</div></div>';
+}
+function hisSaying(jp, kana, en){
+  return '<div class="hissay"><b lang="ja"' + wsay(jp) + '>' + esc_(jp) + '</b><small>' + esc_(kana) + '</small><span>' + esc_(en) + '</span></div>';
+}
+var HIS_VIS = {
+  hi_japan: [null,
+    function(o){ return hisVS(photoCard("his_jomon", [[50, 14, "flame-shaped rim"], [72, 80, "about 4,500 years old"]]), o()); },
+    function(){ return hisVS(kofunSvg(), photoCard("his_haniwa", [[50, 12, "haniwa clay figures"]]), statRow([["500s", "Buddhism arrives from Korea"], ["聖徳太子", "Prince Shōtoku spreads it"]])); },
+    function(){ return hisVS(photoPair("his_todaiji", "his_byodoin"), statRow([["710", "Nara becomes the capital"], ["794", "Heian-kyō, today’s Kyoto"]])); },
+    function(o){ return hisVS(photoCard("his_kamakura", [[50, 12, "鎌倉 Kamakura"]]), o()); },
+    function(o){ return hisVS(photoCard("his_sekigahara", [[50, 12, "関ヶ原 1600"]]), o()); },
+    function(o){ return hisVS(photoCard("his_tomioka", [[50, 14, "明治 modern Japan"]]), o()); }],
+  hi_sengoku: [
+    function(o){ return hisVS(photoCard("his_armor", [[70, 18, "kabuto helmet"], [72, 72, "breastplate"]]), o()); },
+    null,
+    function(){ return photoCard("his_nagashino", [[20, 70, "guns behind fences"], [52, 24, "the river"], [82, 58, "Takeda cavalry"]]); },
+    function(o){ return hisVS(photoCard("his_osaka", [[50, 12, "Hideyoshi’s castle"]]), o()); },
+    function(){ return hisVS(photoCard("his_mochi", [[28, 22, "pound"], [72, 72, "knead"]]), riceCakePoem()); },
+    function(){ return hisVS(photoCard("his_kawanaka", [[22, 86, "Shingen 信玄"], [52, 12, "Kenshin 謙信"]]), hisSaying("敵に塩を送る", "てきにしおをおくる · teki ni shio o okuru", "“Send salt to your enemy”: help a rival in trouble")); }],
+  hi_three: [
+    function(){ return tkMap(); },
+    function(o){ return hisVS(photoCard("his_wuhou", [[50, 12, "武侯祠 Wuhou Shrine"]]), o()); },
+    function(o){ return hisVS(tkMap({chibi: true}), o()); },
+    function(){ return hisVS(photoCard("his_kongming", [[50, 86, "the novel’s Kongming"]]), statRow([["正史", "the history: Records of the Three Kingdoms"], ["演義", "the novel: about 1,100 years later"]])); },
+    function(){ return emptyFortSvg(); },
+    function(o){ return hisVS(tkMap({march: true}), o()); },
+    null],
+  hi_world: [null,
+    function(){ return photoPair("his_cunei", "his_pyramid"); },
+    function(){ return photoPair("his_parthenon", "his_colosseum"); },
+    function(){ return hisVS(photoPair("his_bodiam", "his_knights"), statRow([["476", "Western Rome falls"], ["~1,000 years", "the Middle Ages"]])); },
+    function(){ return hisVS(photoCard("his_press", [[50, 12, "printing press"]]), statRow([["about 1450", "books for everyone"], ["1490s", "ships cross the oceans"]])); },
+    function(o){ return hisVS(photoCard("his_steam", [[50, 12, "steam power"]]), o()); }]
+};
+HISTORY.forEach(function(L){ var V = HIS_VIS[L.id]; if (!V) return;
+  L.beats.forEach(function(b, i){ var f = V[i], orig = b.visual; if (!f) return; b.visual = function(){ return f(orig || function(){ return ""; }); }; }); });
+/* ---- end round 15 ---- */
+
+
+
 
 var WARFARE = [
  {id:"wa_form", title:"Battle formations through history", icon:"layers", blurb:"Phalanx, legion, tortoise, shield wall, pike and shot, and line infantry, with moving maps.",

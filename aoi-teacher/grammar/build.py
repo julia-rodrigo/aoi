@@ -46,6 +46,17 @@ def clip(tts):
 
 ROLE_BY_PARTICLE = {'は': 'topic', 'が': 'subject', 'を': 'object', 'に': 'place', 'で': 'place', 'へ': 'place'}
 
+# words that end in に or で without being "where / when / how" particles:
+# verb te-forms (注いで, 読んで, 泳いで), "without doing" (〜ないで), "because" (ので),
+# and adverbs made with に (本当に, きれいに, すぐに)
+ADVERB_NI = ('ほんまに', 'ほんとうに', 'ほんとに', 'きれいに', 'しずかに', 'すぐに', 'いっしょに', 'たいせつに', 'じょうずに',
+             'げんきに', 'とくに', 'きゅうに', 'ぜったいに', 'かんたんに', 'ていねいに', 'じゆうに', 'ように', 'ために',
+             'しあわせに', 'おおきく', 'まっすぐに', 'たしかに', 'べつに', 'さきに', 'つぎに', 'さいごに', 'さいしょに', 'ほかに')
+def not_place(jp, kana):
+    j = re.sub(r'[、。！？」』）\s]', '', jp); k = re.sub(r'[、。！？\s]', '', kana)
+    if k.endswith('で') and (j.endswith(('いで', 'んで', 'ので')) and not KANJI.search(j[-2:])): return True
+    return k.endswith(ADVERB_NI)
+
 def make_sentence(segs, ro, en, where, note=""):
     """segs: [[jp, kana, role|None]]. Returns {s: [[jp, kana, role, ro]], ro, en, a, note}."""
     # fold punctuation-only segments into the one before
@@ -74,6 +85,7 @@ def make_sentence(segs, ro, en, where, note=""):
         if role is None:
             last = n == len(merged) - 1
             role = 'verb' if last else ROLE_BY_PARTICLE.get(kana[-1:], '') if len(kana) > 1 else ''
+            if role == 'place' and not_place(jp, kana): role = ''
         out.append([jp, kana, role, ' '.join(acc)])
     if wi != len(words):
         errors.append(f"{where}: romaji left over: {' '.join(words[wi:])}")

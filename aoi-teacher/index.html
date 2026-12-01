@@ -7340,9 +7340,20 @@ var PHOTO = {
   typhoon: ["typhoon.jpg", "Category 4 Typhoon Halong south of Japan, from the Space Station, October 2025.", "NASA"]
 };
 /* tags: [[left %, top %, text]] pinned on the photo */
+/* Hosts that cap how many files a page may carry get the newer photos as one bundle
+   (images/photos/bundle.js, PHOTO_DATA = {file: data URL}); the app itself ships the real files. */
+window.photoFallback = function(img){
+  var f = (img.getAttribute("src") || "").split("/").pop(), use = function(){ var d = window.PHOTO_DATA && PHOTO_DATA[f]; if (d && img.src !== d) img.src = d; };
+  img.onerror = null; if (window.PHOTO_DATA) return use();
+  (window.__photoBundleWait = window.__photoBundleWait || []).push(use);
+  if (window.__photoBundleLoading) return; window.__photoBundleLoading = true;
+  var sc = document.createElement("script"); sc.src = "images/photos/bundle.js";
+  sc.onload = function(){ (window.__photoBundleWait || []).forEach(function(fn){ fn(); }); window.__photoBundleWait = []; };
+  document.head.appendChild(sc);
+};
 function photoCard(key, tags){
   var p = PHOTO[key]; if (!p) return "";
-  return '<figure class="pcard"><div class="pimg"><img src="images/photos/' + p[0] + '" alt="' + esc_(p[1]) + '">' +
+  return '<figure class="pcard"><div class="pimg"><img src="images/photos/' + p[0] + '" alt="' + esc_(p[1]) + '" onerror="photoFallback(this)">' +
     (tags || []).map(function(t, i){ return '<span class="ptag" style="left:' + t[0] + '%;top:' + t[1] + '%;animation-delay:' + (0.8 + i * 0.35) + 's">' + esc_(t[2]) + '</span>'; }).join("") +
     '</div><figcaption><span>' + esc_(p[1]) + '</span><small>Photo: ' + esc_(p[2]) + ' · ' + esc_(p[3] || "public domain") + '</small></figcaption></figure>';
 }

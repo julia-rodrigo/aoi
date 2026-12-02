@@ -1152,6 +1152,7 @@ svg .barrow{stroke-dasharray:1 1; animation:bdraw 6s ease-in-out 1.4s infinite;}
 /* ---- end round 16 css ---- */
 
 
+
 /* ---- Round 9: word photos, picture quiz, Aoi's Day, the Marine lesson ---- */
 .wpic{margin:0 0 10px; border-radius:14px!important; overflow:hidden; background:#0b1220; box-shadow:0 6px 18px rgba(2,6,23,.25);}
 .wpic img{display:block; width:100%; aspect-ratio:4/3; object-fit:cover; animation:kenburns 14s ease-in-out infinite alternate;}
@@ -1211,6 +1212,16 @@ svg .barrow{stroke-dasharray:1 1; animation:bdraw 6s ease-in-out 1.4s infinite;}
 .skyfacts small{display:block; font-size:10px; font-weight:800; letter-spacing:.06em; text-transform:uppercase; color:var(--muted);} .skyfacts b{font-size:13.5px;} .skyfacts span{display:block; font-size:11px; color:var(--muted);}
 @media (prefers-reduced-motion: reduce){ .skyfacts > div{opacity:1!important; animation:none!important;} }
 /* ---- end round 10 css ---- */
+
+/* ---- Round 17 survival css ---- */
+.svsvg{--svbg:#f6f1e7; --svfg:#2b2d42; --svmuted:#6b7280; --svrow:#ebe4d6;}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .svsvg{--svbg:#1c2433; --svfg:#e5e7eb; --svmuted:#9ca3af; --svrow:#253047;} }
+:root[data-theme="dark"] .svsvg{--svbg:#1c2433; --svfg:#e5e7eb; --svmuted:#9ca3af; --svrow:#253047;}
+.svsvg .svpop{opacity:0; animation:ainUp .45s ease-out forwards;}
+.svsvg .svpress{animation:svpress .55s ease-in-out infinite;} @keyframes svpress{50%{transform:translateY(8px);}}
+.svsvg .svwave{animation:svwave 3s ease-in-out infinite alternate;} @keyframes svwave{to{transform:translateX(-30px);}}
+@media (prefers-reduced-motion: reduce){ .svsvg .svpop{opacity:1; animation:none;} .svsvg .svpress, .svsvg .svwave{animation:none;} }
+/* ---- end round 17 css ---- */
 /* Lesson pictures build themselves in (animateVisual). */
 @keyframes ainUp{from{opacity:0; transform:translateY(12px) scale(.97);} to{opacity:1; transform:none;}}
 @keyframes apop{0%{opacity:0; transform:scale(.3);} 70%{opacity:1; transform:scale(1.08);} 100%{opacity:1; transform:scale(1);}}
@@ -9360,6 +9371,238 @@ var SKY = [
 infoSubject("sky", "Constellations", SKY);
 /* ---- end round 10 ---- */
 
+
+/* ---------- Round 17: Survival Skills ---------- */
+/* Drawings for the Survival lessons: clear, labelled diagrams in a warm outdoor palette. */
+function svBox(h, body, label){ return '<svg class="r8svg svsvg" viewBox="0 0 340 ' + h + '" role="img" aria-label="' + esc_(label) + '"><rect width="340" height="' + h + '" rx="14" fill="var(--svbg)"/>' + body + '</svg>'; }
+function svT(x, y, t, o){ o = o || {}; return '<text x="' + x + '" y="' + y + '" text-anchor="' + (o.a || "middle") + '" font-size="' + (o.s || 12) + '" font-weight="' + (o.w || 800) + '" fill="' + (o.c || "var(--svfg)") + '">' + esc_(t) + '</text>'; }
+function svCalm(){
+  var b = '<circle cx="170" cy="92" r="58" fill="#bde0fe" opacity=".5"/><circle cx="170" cy="92" r="40" fill="#8ecae6"/>';
+  b += '<path d="M150 86 q6 -6 12 0 M178 86 q6 -6 12 0" stroke="#023047" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M155 104 q15 10 30 0" stroke="#023047" stroke-width="3" fill="none" stroke-linecap="round"/>';
+  b += svT(170, 172, "Breathe slowly · stay put · think", {s: 13}) + svT(170, 192, "落ち着いて", {s: 13, c: "#219ebc"});
+  return svBox(206, b, "Stay calm");
+}
+function svStop(){
+  var L = [["S", "Stop", "止まる", "#e63946"], ["T", "Think", "考える", "#f4a261"], ["O", "Observe", "よく見る", "#2a9d8f"], ["P", "Plan", "計画する", "#457b9d"]], b = '';
+  L.forEach(function(l, i){ var x = 14 + i * 80;
+    b += '<g class="svpop" style="animation-delay:' + (0.2 + i * 0.3) + 's"><rect x="' + x + '" y="20" width="72" height="128" rx="12" fill="' + l[3] + '"/>' + svT(x + 36, 78, l[0], {s: 44, c: "#fff"}) +
+      svT(x + 36, 112, l[1], {s: 13, c: "#fff"}) + svT(x + 36, 132, l[2], {s: 11, c: "#fff", w: 600}) + '</g>'; });
+  return svBox(166, b, "STOP: Stop, Think, Observe, Plan");
+}
+function svThrees(){
+  var L = [["3 minutes", "air", "空気", "#a8dadc", "M0 0"], ["3 hours", "shelter, in harsh weather", "シェルター", "#f4a261"], ["3 days", "water", "水", "#8ecae6"], ["3 weeks", "food", "食べ物", "#b5e48c"]], b = '';
+  L.forEach(function(l, i){ var y = 14 + i * 46;
+    b += '<g class="svpop" style="animation-delay:' + (0.2 + i * 0.3) + 's"><rect x="14" y="' + y + '" width="312" height="38" rx="10" fill="' + l[3] + '"/><circle cx="36" cy="' + (y + 19) + '" r="13" fill="#fff"/>' + svT(36, y + 24, String(i + 1), {s: 13}) +
+      svT(60, y + 24, l[0], {a: "start", s: 14}) + svT(318, y + 24, l[1] + " · " + l[2], {a: "end", s: 11, w: 600}) + '</g>'; });
+  b += svT(170, 204, "a rough guide, not an exact rule", {s: 10, w: 600, c: "var(--svmuted)"});
+  return svBox(214, b, "The rule of threes");
+}
+function svWaterTable(){
+  var rows = [["", "bacteria", "parasites", "viruses"], ["Boil", "✓", "✓", "✓"], ["Tablets", "✓", "mostly", "✓"], ["Filter", "✓", "✓", "most ✗"]], b = '';
+  rows.forEach(function(r, i){ var y = 26 + i * 36;
+    if (i) b += '<rect x="10" y="' + (y - 22) + '" width="320" height="32" rx="8" fill="' + (i % 2 ? "var(--svrow)" : "transparent") + '"/>';
+    r.forEach(function(c, j){ var x = j ? 120 + (j - 1) * 76 : 20; b += svT(x, y, c, {a: j ? "middle" : "start", s: i ? 13 : 11, c: c.indexOf("✗") >= 0 ? "#e63946" : c === "✓" ? "#2a9d8f" : i ? "var(--svfg)" : "var(--svmuted)"}); }); });
+  b += svT(170, 168, "in doubt: filter, then boil", {s: 12, c: "#219ebc"});
+  return svBox(180, b, "Which water treatment stops which germs");
+}
+function svSodis(){
+  var b = '<circle cx="64" cy="48" r="26" fill="#ffd166"/>';
+  for (var i = 0; i < 8; i++){ var a = i * Math.PI / 4; b += '<line x1="' + (64 + Math.cos(a) * 32) + '" y1="' + (48 + Math.sin(a) * 32) + '" x2="' + (64 + Math.cos(a) * 42) + '" y2="' + (48 + Math.sin(a) * 42) + '" stroke="#ffd166" stroke-width="4" stroke-linecap="round"/>'; }
+  b += '<rect x="20" y="132" width="300" height="12" rx="4" fill="#adb5bd"/>';
+  [130, 196, 262].forEach(function(x){ b += '<rect x="' + (x - 30) + '" y="104" width="62" height="26" rx="10" fill="#caf0f8" stroke="#219ebc" stroke-width="2"/><rect x="' + (x + 30) + '" y="110" width="10" height="14" rx="2" fill="#219ebc"/>'; });
+  b += svT(230, 54, "6 hours of full sun", {s: 14}) + svT(230, 74, "2 days if cloudy", {s: 12, w: 600}) + svT(170, 166, "clear plastic bottles, lying down · WHO SODIS", {s: 11, w: 600, c: "var(--svmuted)"});
+  return svBox(178, b, "SODIS: clear bottles in the sun");
+}
+function svHeatLoss(){
+  var b = '<rect x="0" y="130" width="340" height="56" fill="#8d6e63"/>' + svT(170, 170, "cold ground: biggest heat loss", {s: 12, c: "#fff"});
+  b += '<circle cx="120" cy="66" r="14" fill="#f1c9a5"/><path d="M106 82 h28 l8 44 h-44 z" fill="#457b9d"/><rect x="94" y="122" width="54" height="8" rx="3" fill="#e63946"/>' + svT(212, 128, "← sit on your pack", {s: 12, a: "start"});
+  for (var i = 0; i < 4; i++) b += '<path d="M' + (230 + i * 22) + ' 40 q8 8 0 16 t0 16" stroke="#8ecae6" stroke-width="3" fill="none"/>';
+  b += svT(262, 30, "wind", {s: 12, c: "#219ebc"});
+  return svBox(186, b, "Where your body loses heat");
+}
+function svLayers(){
+  var L = [["Shell", "wind and rain", "#457b9d"], ["Middle", "fleece, down, wool", "#f4a261"], ["Base", "wicks sweat away", "#a8dadc"]], b = '';
+  L.forEach(function(l, i){ var y = 20 + i * 50; b += '<g class="svpop" style="animation-delay:' + (0.2 + i * 0.3) + 's"><rect x="' + (30 + i * 16) + '" y="' + y + '" width="' + (280 - i * 32) + '" height="42" rx="12" fill="' + l[2] + '"/>' + svT(56 + i * 16, y + 26, l[0], {a: "start", s: 14, c: "#fff"}) + svT(296 - i * 16, y + 26, l[1], {a: "end", s: 11.5, w: 600, c: "#fff"}) + '</g>'; });
+  b += svT(170, 186, "wet cotton loses almost all its warmth", {s: 11, c: "#e63946"});
+  return svBox(198, b, "Three layers");
+}
+function svHeat(){
+  var b = '<circle cx="90" cy="60" r="18" fill="#f1c9a5"/><path d="M70 82 h40 l10 70 h-60 z" fill="#ffb3a7"/>';
+  [[90, 82, "neck"], [72, 100, "armpits"], [92, 146, "groin"]].forEach(function(p, i){ b += '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="8" fill="#8ecae6" stroke="#219ebc" stroke-width="2" class="pulse"/>'; });
+  b += svT(150, 54, "Cool these:", {a: "start", s: 13}) + svT(150, 76, "neck, armpits, groin", {a: "start", s: 12, w: 600}) + svT(150, 104, "shade, sip salty water", {a: "start", s: 12, w: 600}) + svT(150, 130, "Confused? Call 119", {a: "start", s: 13, c: "#e63946"});
+  return svBox(170, b, "Cooling someone with heatstroke");
+}
+function svTriangle(){
+  var b = '<path class="adraw" d="M170 24 L292 176 L48 176 Z" fill="#fff3e0" stroke="#f4a261" stroke-width="6" stroke-linejoin="round"/>';
+  b += '<path d="M170 92 c-14 18 -22 30 -6 52 c-14 -4 -20 -22 -12 -34 c2 10 8 14 12 12 c-6 -12 0 -22 6 -30z" fill="#e63946"/>';
+  b += svT(170, 18, "Heat · 熱", {s: 13}) + svT(312, 196, "Fuel · 燃料", {a: "end", s: 13}) + svT(28, 196, "Oxygen · 酸素", {a: "start", s: 13});
+  return svBox(206, b, "The fire triangle");
+}
+function svFuel(){
+  var L = [["Tinder", "火口", "dry grass, birch bark, cotton wool", 2, "#e9c46a"], ["Kindling", "焚きつけ", "pencil-thin sticks", 6, "#bc6c25"], ["Fuel", "薪", "wrist-thick wood", 16, "#6f4518"]], b = '';
+  L.forEach(function(l, i){ var y = 26 + i * 54;
+    for (var k = 0; k < 4; k++) b += '<rect x="' + (20 + k * 18) + '" y="' + (y + 18 - l[3] / 2) + '" width="' + (i ? 14 + l[3] / 2 : 12) + '" height="' + l[3] + '" rx="' + (l[3] / 2) + '" fill="' + l[4] + '"' + (i ? '' : ' transform="rotate(' + (k * 25 - 30) + ' ' + (26 + k * 18) + ' ' + (y + 18) + ')"') + '/>';
+    b += svT(110, y + 14, l[0] + " · " + l[1], {a: "start", s: 13}) + svT(110, y + 32, l[2], {a: "start", s: 11, w: 600, c: "var(--svmuted)"}); });
+  return svBox(186, b, "Tinder, kindling and fuel");
+}
+function svLays(){
+  var b = '<path d="M90 40 L50 140 M90 40 L70 140 M90 40 L110 140 M90 40 L130 140" stroke="#6f4518" stroke-width="7" stroke-linecap="round"/><path d="M78 140 q12 -24 24 0z" fill="#e63946"/>' + svT(90, 162, "Teepee: fast", {s: 12});
+  for (var i = 0; i < 4; i++){ var y = 132 - i * 16; b += (i % 2 ? '<rect x="206" y="' + (y - 4) + '' + '" width="100" height="9" rx="4" fill="#6f4518"/>' : '<rect x="214" y="' + (y - 10) + '" width="9" height="16" rx="4" fill="#8d5524"/><rect x="290" y="' + (y - 10) + '" width="9" height="16" rx="4" fill="#8d5524"/>'); }
+  b += '<path d="M244 140 q12 -24 24 0z" fill="#e63946"/>' + svT(256, 162, "Log cabin: steady", {s: 12});
+  return svBox(176, b, "Two fire lays");
+}
+function svSunArc(){
+  var b = '<path class="adraw" d="M30 150 Q170 -10 310 150" fill="none" stroke="#ffd166" stroke-width="4" stroke-dasharray="6 6"/><rect x="0" y="150" width="340" height="36" fill="#b5e48c"/>';
+  b += '<circle cx="170" cy="70" r="18" fill="#ffd166" class="pulse"/>' + svT(30, 176, "East · 東", {a: "start", s: 12}) + svT(310, 176, "West · 西", {a: "end", s: 12}) + svT(170, 40, "midday: south · 南", {s: 12});
+  return svBox(186, b, "The sun's path");
+}
+function svShadowStick(){
+  var b = '<rect x="0" y="0" width="340" height="190" rx="14" fill="#e9edc9"/><line x1="170" y1="96" x2="170" y2="60" stroke="#6f4518" stroke-width="6" stroke-linecap="round"/>';
+  b += '<line x1="170" y1="96" x2="96" y2="130" stroke="#6c757d" stroke-width="5" opacity=".5"/><line x1="170" y1="96" x2="150" y2="150" stroke="#6c757d" stroke-width="5" opacity=".5"/>';
+  b += '<circle cx="96" cy="130" r="7" fill="#e63946"/><circle cx="150" cy="150" r="7" fill="#457b9d"/><path class="adraw" d="M96 130 L150 150 L230 180" stroke="#2b2d42" stroke-width="2.5" fill="none" stroke-dasharray="5 4"/>';
+  b += svT(86, 112, "1st mark: West", {s: 12, c: "#e63946"}) + svT(166, 150, "2nd, 15 min later: East", {a: "start", s: 12, c: "#457b9d"}) + svT(170, 30, "Shadow-stick method", {s: 14});
+  return svBox(190, b, "The shadow-stick method");
+}
+function svSignals(){
+  var b = '';
+  [70, 170, 270].forEach(function(x, i){ b += '<g class="svpop" style="animation-delay:' + (0.2 + i * 0.3) + 's"><path d="M' + (x - 18) + ' 96 q18 -60 36 0z" fill="#e63946"/><path d="M' + (x - 9) + ' 96 q9 -30 18 0z" fill="#ffd166"/><rect x="' + (x - 22) + '" y="96" width="44" height="8" rx="3" fill="#6f4518"/></g>'; });
+  b += svT(170, 128, "three fires · three flashes", {s: 12}) + svT(170, 144, "three whistle blasts", {s: 12}) + svT(170, 166, "SOS  · · ·  — — —  · · ·", {s: 15, c: "#e63946"}) + svT(170, 184, "Alps: six blasts a minute", {s: 11, w: 600, c: "var(--svmuted)"});
+  return svBox(196, b, "Distress signals");
+}
+function svGroundSignals(){
+  var b = '<rect width="340" height="170" rx="14" fill="#e9edc9"/>';
+  b += '<path d="M60 40 L95 120 L130 40" stroke="#e63946" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round"/>' + svT(95, 150, "V: need help", {s: 13});
+  b += '<path d="M210 40 L280 120 M280 40 L210 120" stroke="#e63946" stroke-width="14" stroke-linecap="round"/>' + svT(245, 150, "X: need medical help", {s: 13});
+  b += svT(170, 22, "at least 2.5 m long, in a clearing", {s: 11, w: 600, c: "var(--svmuted)"});
+  return svBox(170, b, "Ground-to-air signals");
+}
+function svNumbers(){
+  var L = [["Japan", "119", "ambulance, fire", "#e63946"], ["Japan", "110", "police", "#457b9d"], ["UK", "999", "all services", "#2a9d8f"], ["Europe", "112", "all services", "#f4a261"], ["USA", "911", "all services", "#6d597a"]], b = '';
+  L.forEach(function(l, i){ var y = 12 + i * 36; b += '<g class="svpop" style="animation-delay:' + (0.15 + i * 0.2) + 's"><rect x="14" y="' + y + '" width="312" height="30" rx="10" fill="' + l[3] + '"/>' + svT(30, y + 21, l[0], {a: "start", s: 12, c: "#fff", w: 600}) + svT(150, y + 22, l[1], {s: 18, c: "#fff"}) + svT(200, y + 21, l[2], {a: "start", s: 12, c: "#fff", w: 600}) + '</g>'; });
+  return svBox(196, b, "Emergency numbers");
+}
+function svCpr(){
+  var b = '<rect x="40" y="96" width="260" height="30" rx="14" fill="#f1c9a5"/><circle cx="60" cy="100" r="18" fill="#f1c9a5"/>';
+  b += '<g class="svpress"><rect x="150" y="40" width="40" height="50" rx="10" fill="#457b9d"/><rect x="156" y="82" width="28" height="14" rx="5" fill="#f1c9a5"/></g>';
+  b += svT(170, 152, "centre of the chest · 100–120 a minute · 5–6 cm", {s: 11.5}) + svT(170, 24, "push hard and fast", {s: 13, c: "#e63946"});
+  return svBox(166, b, "CPR hand position and rate");
+}
+function svRecovery(){
+  var b = '<rect x="0" y="130" width="340" height="40" fill="var(--svrow)"/><circle cx="74" cy="104" r="16" fill="#f1c9a5"/>';
+  b += '<path d="M90 96 h120 a14 14 0 0 1 0 28 h-120 z" fill="#457b9d"/><path d="M210 110 l40 -12 l18 30" stroke="#264653" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>';
+  b += '<path d="M120 100 l-30 -26" stroke="#457b9d" stroke-width="10" stroke-linecap="round"/><path d="M60 108 l-14 8" stroke="#219ebc" stroke-width="3" stroke-dasharray="3 3"/>';
+  b += svT(170, 34, "on their side, head tilted back", {s: 13}) + svT(170, 54, "top knee bent so they don't roll", {s: 11, w: 600, c: "var(--svmuted)"});
+  return svBox(170, b, "The recovery position");
+}
+function svDuck(){
+  var L = [["Drop", "低く", "M0 0"], ["Cover", "頭を守る", ""], ["Hold on", "じっとする", ""]], b = '';
+  L.forEach(function(l, i){ var x = 60 + i * 110;
+    b += '<g class="svpop" style="animation-delay:' + (0.2 + i * 0.3) + 's"><circle cx="' + x + '" cy="70" r="44" fill="' + ["#e63946", "#f4a261", "#2a9d8f"][i] + '"/>';
+    if (i === 0) b += '<circle cx="' + x + '" cy="62" r="9" fill="#fff"/><path d="M' + (x - 16) + ' 92 q16 -26 32 0z" fill="#fff"/>';
+    if (i === 1) b += '<rect x="' + (x - 26) + '" y="50" width="52" height="8" fill="#fff"/><path d="M' + (x - 20) + ' 58 v30 M' + (x + 20) + ' 58 v30" stroke="#fff" stroke-width="5"/><circle cx="' + x + '" cy="78" r="8" fill="#fff"/>';
+    if (i === 2) b += '<path d="M' + (x - 18) + ' 60 h36 M' + (x - 14) + ' 60 v28 M' + (x + 14) + ' 60 v28" stroke="#fff" stroke-width="6" stroke-linecap="round"/><circle cx="' + x + '" cy="76" r="7" fill="#fff"/>';
+    b += svT(x, 138, l[0], {s: 14}) + svT(x, 156, l[1], {s: 11, w: 600}) + '</g>'; });
+  return svBox(170, b, "Drop, cover, hold on");
+}
+function svHighGround(){
+  var b = '<path d="M0 150 Q80 140 120 110 T220 50 T340 30 V180 H0Z" fill="#b5e48c"/><path class="svwave" d="M0 150 q20 -10 40 0 t40 0 t40 0 t40 0 V180 H0Z" fill="#48cae4"/>';
+  b += '<path class="adraw" d="M60 138 C120 120 170 90 250 50" stroke="#e63946" stroke-width="4" fill="none" stroke-dasharray="8 6"/><path d="M250 50 l-14 2 l6 12z" fill="#e63946"/>';
+  b += svT(250, 30, "high ground · 高台", {s: 13}) + svT(60, 120, "go now!", {s: 12, c: "#e63946"});
+  return svBox(180, b, "Go to high ground");
+}
+function svBag(){
+  var L = ["💧 water", "🍙 food", "🔦 torch", "📻 radio", "🔋 phone battery", "💊 medicine", "💴 cash", "🪪 ID copies", "📯 whistle", "🧻 toilet bags"], b = '';
+  L.forEach(function(t, i){ var x = 14 + (i % 2) * 160, y = 14 + Math.floor(i / 2) * 32; b += '<g class="svpop" style="animation-delay:' + (0.1 + i * 0.12) + 's"><rect x="' + x + '" y="' + y + '" width="152" height="26" rx="8" fill="var(--svrow)"/>' + svT(x + 10, y + 18, t, {a: "start", s: 12, w: 700}) + '</g>'; });
+  return svBox(180, b, "What goes in an emergency bag");
+}
+function svHinan(){
+  var b = '<rect x="20" y="20" width="140" height="120" rx="10" fill="#2a9d8f"/>' + svT(90, 56, "避難場所", {s: 18, c: "#fff"}) + svT(90, 80, "evacuation area", {s: 11, c: "#fff", w: 600}) + svT(90, 100, "open ground to", {s: 11, c: "#fff", w: 600}) + svT(90, 120, "gather first", {s: 11, c: "#fff", w: 600});
+  b += '<rect x="180" y="20" width="140" height="120" rx="10" fill="#2a6f97"/>' + svT(250, 56, "避難所", {s: 18, c: "#fff"}) + svT(250, 80, "evacuation shelter", {s: 11, c: "#fff", w: 600}) + svT(250, 100, "a school or hall", {s: 11, c: "#fff", w: 600}) + svT(250, 120, "to stay in", {s: 11, c: "#fff", w: 600});
+  b += svT(170, 162, "check the ones near your home and work", {s: 11, w: 600, c: "var(--svmuted)"});
+  return svBox(174, b, "Evacuation area and shelter signs");
+}
+function svBear(){
+  var L = [["✗", "Run", "#e63946"], ["✗", "Turn your back", "#e63946"], ["✓", "Face it, stay calm", "#2a9d8f"], ["✓", "Back away slowly", "#2a9d8f"]], b = '';
+  L.forEach(function(l, i){ var y = 14 + i * 38; b += '<g class="svpop" style="animation-delay:' + (0.2 + i * 0.25) + 's"><circle cx="34" cy="' + (y + 16) + '" r="14" fill="' + l[2] + '"/>' + svT(34, y + 21, l[0], {s: 15, c: "#fff"}) + svT(58, y + 21, l[1], {a: "start", s: 14}) + '</g>'; });
+  return svBox(170, b, "Meeting a bear: do and don't");
+}
+
+var SURVIVAL = [
+ {id:"sv_basics", title:"Survival basics: STOP and the rule of threes", icon:"bulb", blurb:"What to do first when things go wrong outdoors: stop and think, then sort out what matters most.",
+  beats:[
+   {text:"The most important survival tool is a calm head. Panic makes people run, get more lost and make bad choices.", visual:function(){ return svCalm(); }},
+   {text:"Remember STOP: Stop where you are. Think about what happened. Observe what you have and what's around you. Then Plan.", visual:function(){ return svStop(); }},
+   {text:"The rule of threes is a rough guide to what matters first: about 3 minutes without air, 3 hours without shelter in harsh weather, 3 days without water, and 3 weeks without food.", visual:function(){ return svThrees(); }},
+   {text:"So food is usually the last worry. First keep safe and warm, then find water, then make yourself easy to find.", visual:function(){ return fcFlow(['Safety', 'Shelter and warmth', 'Water', 'Signal for help', 'Food'], 0); }},
+   {text:"Before any trip, tell someone where you're going and when you'll be back. Then if you don't return, people know where to look.", visual:function(){ return statRow([["Where", "your route"], ["When", "time you'll be back"], ["Who", "who's with you"]]); }}],
+  quiz:[["What does the S in STOP stand for?", ["Stop", "Search", "Shout", "Sleep"], 0, "Stop, Think, Observe, Plan."], ["Roughly how long can a person go without water?", ["About 3 days", "About 3 hours", "About 3 weeks", "About 3 months"], 0, "The rule of threes is a rough guide."], ["Before a hike, you should…", ["Tell someone your route and return time", "Keep your plans secret", "Leave your phone at home", "Skip breakfast"], 0, "Then people know where to look."]]},
+ {id:"sv_water", title:"Water: find it and make it safe", icon:"cloud", blurb:"Where to find water, why clear water can still make you ill, and four ways to make it safe to drink.",
+  beats:[
+   {text:"Clear water can still carry germs that cause diarrhoea, which dries you out even faster. So treat any water from rivers, lakes or streams.", visual:function(){ return photoCard("sv_filter", [[50, 12, "streams look clean, but…"]]); }},
+   {text:"Boiling is the surest way. Bring the water to a rolling boil for one minute, or three minutes above about 2,000 metres, where water boils at a lower temperature.", visual:function(){ return hisVS(photoCard("sv_boil", [[50, 12, "a rolling boil"]]), statRow([["1 min", "rolling boil"], ["3 min", "above about 2,000 m"]])); }},
+   {text:"Purification tablets work too. Follow the packet, and wait the full time, often 30 minutes or longer in cold water.", visual:function(){ return photoCard("sv_tablets"); }},
+   {text:"A hiking filter removes bacteria and parasites. Most don't stop viruses, so in doubt, filter and then boil or add a tablet.", visual:function(){ return svWaterTable(); }},
+   {text:"In bright sun, the WHO's SODIS method works: fill a clear plastic bottle, lay it in full sun for six hours, or two days if it's cloudy.", visual:function(){ return svSodis(); }},
+   {text:"Never drink seawater: the salt makes your body lose even more water. In Japan, plan on three litres per person per day for emergencies.", visual:function(){ return statRow([["3 L", "per person per day"], ["3 days+", "at home, ideally a week"]]); }}],
+  quiz:[["How long should you boil water to make it safe at low altitude?", ["A rolling boil for 1 minute", "Until it's warm", "10 seconds", "An hour"], 0, "Three minutes above about 2,000 m."], ["Why not drink seawater?", ["The salt makes you lose more water", "It's too cold", "It has no oxygen", "It's always dirty"], 0, "Your kidneys need extra water to clear the salt."], ["The SODIS method uses…", ["Sunlight on a clear bottle", "Salt and sugar", "A campfire", "Ice"], 0, "Six hours of full sun, two days if cloudy."]]},
+ {id:"sv_warm", title:"Staying warm, staying cool", icon:"gauge", blurb:"Hypothermia and heatstroke: the signs, a quick shelter, and how layers keep you comfortable.",
+  beats:[
+   {text:"Hypothermia is when your core temperature drops below 35 degrees. Watch for the umbles: someone who stumbles, mumbles, fumbles and grumbles.", visual:function(){ return statRow([["below 35 °C", "core temperature"], ["umbles", "stumbles, mumbles, fumbles"]]); }},
+   {text:"The cold ground steals heat fastest. Sit on your pack, branches or leaves, and get out of the wind.", visual:function(){ return svHeatLoss(); }},
+   {text:"A tarp, or a debris hut of sticks piled thick with leaves, keeps off rain and wind. Make it small: your body has to heat the space.", visual:function(){ return hisVS(photoCard("sv_tarp", [[50, 12, "a tarp shelter"]]), photoCard("sv_debris", [[50, 12, "a debris hut"]])); }},
+   {text:"Dress in layers: a base layer that wicks sweat, a warm middle layer, and a wind and waterproof shell. Wet cotton loses almost all its warmth.", visual:function(){ return svLayers(); }},
+   {text:"Heat is just as dangerous. Heatstroke, 熱中症, brings dizziness, a headache and confusion. Get into shade, cool the neck, armpits and groin, and sip water with a little salt.", visual:function(){ return svHeat(); }},
+   {text:"If someone is confused or stops sweating in the heat, call an ambulance straight away: 119 in Japan.", visual:function(){ return statRow([["119", "ambulance in Japan"], ["shade + cool", "while you wait"]]); }}],
+  quiz:[["Hypothermia means core body temperature below…", ["35 °C", "30 °C", "37 °C", "40 °C"], 0, "Watch for the umbles."], ["Why is wet cotton a problem in the cold?", ["It loses almost all its warmth", "It's too heavy to wear", "It tears easily", "It attracts bears"], 0, "Wool and synthetics stay warmer when damp."], ["To cool someone with heatstroke, cool their…", ["Neck, armpits and groin", "Feet only", "Hair", "Back of the hands"], 0, "Big blood vessels run close to the skin there."]]},
+ {id:"sv_fire", title:"Fire, safely", icon:"star", blurb:"The fire triangle, tinder to fuel, two ways to build a fire, and how to put it out properly.",
+  beats:[
+   {text:"Fire needs three things, the fire triangle: heat, fuel and oxygen. Take away any one and it goes out.", visual:function(){ return svTriangle(); }},
+   {text:"Gather three sizes before you strike anything: tinder that catches a spark, kindling as thin as a pencil, and fuel as thick as your wrist.", visual:function(){ return svFuel(); }},
+   {text:"A teepee lights fast; a log cabin burns long and steady. Light the tinder at the bottom, on the side the wind comes from.", visual:function(){ return hisVS(photoCard("sv_fire", [[50, 12, "a teepee fire"]]), svLays()); }},
+   {text:"A ferro rod throws sparks even when wet. Scrape it hard and slowly, right into the tinder.", visual:function(){ return photoCard("sv_ferro", [[50, 12, "ferro rod sparks"]]); }},
+   {text:"Never burn anything inside a tent or a closed room: it makes carbon monoxide, which you can't see or smell.", visual:function(){ return statRow([["CO", "carbon monoxide: no colour, no smell"], ["outside", "always"]]); }},
+   {text:"To put it out: drown it with water, stir the ashes, and drown it again until everything is cold to the touch.", visual:function(){ return fcFlow(['Drown it', 'Stir the ashes', 'Drown it again', 'Cold to the touch'], 3); }}],
+  quiz:[["The fire triangle is heat, fuel and…", ["Oxygen", "Water", "Salt", "Wind"], 0, "Remove one and the fire goes out."], ["Kindling should be about as thick as…", ["A pencil", "Your leg", "A hair", "A tree trunk"], 0, "Tinder, then kindling, then fuel."], ["Why never light a fire in a tent?", ["Carbon monoxide", "It's too bright", "It scares birds", "It's against the rules only"], 0, "You can't see or smell it."]]},
+ {id:"sv_nav", title:"Finding your way and getting found", icon:"globe", blurb:"The sun and the shadow-stick trick, what to do if you're lost, and signals rescuers recognise.",
+  beats:[
+   {text:"The sun rises roughly in the east and sets roughly in the west. At midday in Japan it's in the south.", visual:function(){ return svSunArc(); }},
+   {text:"The shadow-stick trick: push a stick into the ground and mark the tip of its shadow. Wait 15 minutes and mark it again. The first mark is west, the second is east.", visual:function(){ return svShadowStick(); }},
+   {text:"If you're lost, stay where you are. Searchers look along your planned route, and a person who keeps moving is much harder to find.", visual:function(){ return hisVS(photoCard("sv_compass", [[50, 12, "map and compass"]]), statRow([["stay put", "be found sooner"], ["be seen", "bright colours, open ground"]])); }},
+   {text:"Three of anything means help: three fires, three whistle blasts, three flashes. In the Alps, the signal is six blasts a minute.", visual:function(){ return svSignals(); }},
+   {text:"Mark the ground for aircraft with big shapes at least 2.5 metres long: V means we need help, X means we need medical help.", visual:function(){ return svGroundSignals(); }},
+   {text:"A signal mirror flashes sunlight that can be seen many kilometres away. Aim it through the V of your fingers at the aircraft or ship.", visual:function(){ return photoCard("sv_mirror", [[50, 12, "signal mirror"]]); }}],
+  quiz:[["In the shadow-stick method, the first mark is…", ["West", "East", "North", "South"], 0, "The second mark is east."], ["If you're lost, you should usually…", ["Stay where you are", "Keep walking fast", "Hide in a cave", "Split up"], 0, "Searchers follow your planned route."], ["A big X on the ground for aircraft means…", ["We need medical help", "All is well", "Go north", "Drop food here"], 0, "V means we need help."]]},
+ {id:"sv_aid", title:"First aid that saves lives", icon:"heart", blurb:"Calling for help, stopping bleeding, CPR, the recovery position, burns and sprains.",
+  beats:[
+   {text:"First, make sure you're safe, then call for help: 119 for an ambulance in Japan, 110 for police. It's 999 in the UK, 112 across Europe and 911 in the US.", visual:function(){ return svNumbers(); }},
+   {text:"For heavy bleeding, press hard on the wound with a cloth and don't let go. If blood soaks through, add more cloth on top.", visual:function(){ return photoCard("sv_firstaid", [[50, 12, "a first aid kit"]]); }},
+   {text:"If someone isn't breathing normally, start CPR: push hard and fast in the centre of the chest, 100 to 120 times a minute, about 5 to 6 centimetres deep.", visual:function(){ return hisVS(photoCard("sv_cpr", [[50, 12, "practise CPR on a manikin"]]), svCpr()); }},
+   {text:"Send someone for an AED. Japan has them in stations, schools and many convenience stores. Switch it on and it talks you through every step.", visual:function(){ return statRow([["AED", "it tells you what to do"], ["stations, konbini", "look for the heart sign"]]); }},
+   {text:"If they're breathing but unresponsive, roll them onto their side in the recovery position, so their airway stays open.", visual:function(){ return svRecovery(); }},
+   {text:"Cool a burn under cool running water for 20 minutes. For a sprain, remember RICE: rest, ice, compression, elevation.", visual:function(){ return statRow([["20 min", "cool running water for burns"], ["RICE", "rest, ice, compress, raise"]]); }}],
+  quiz:[["Which number calls an ambulance in Japan?", ["119", "110", "999", "911"], 0, "110 is the police."], ["CPR chest compressions should be about…", ["100 to 120 a minute", "10 a minute", "300 a minute", "Once every few seconds"], 0, "Hard and fast, 5 to 6 cm deep."], ["How long should you cool a burn under running water?", ["20 minutes", "5 seconds", "1 hour with ice", "Not at all"], 0, "Cool, not icy, running water."]]},
+ {id:"sv_quake", title:"Earthquakes, tsunami and typhoons in Japan", icon:"torii", blurb:"Drop, cover, hold on; running to high ground; your emergency bag; and where to go.",
+  beats:[
+   {text:"When the shaking starts: drop, cover, hold on. Get down, take cover under a sturdy table, and hold on until it stops. Don't run outside while things are falling.", visual:function(){ return hisVS(svDuck(), photoCard("sv_drill", [[50, 12, "an earthquake drill"]])); }},
+   {text:"When it stops, open a door so you can get out, put on shoes against broken glass, and check for fire.", visual:function(){ return fcFlow(['Open a door', 'Shoes on', 'Check for fire', 'Listen for news'], 0); }},
+   {text:"Near the coast, if the shaking is strong or long, go to high ground at once. Don't wait for a warning. 津波てんでんこ: everyone runs for their own life.", visual:function(){ return hisVS(photoCard("sv_tsunami", [[50, 12, "tsunami evacuation sign"]]), svHighGround()); }},
+   {text:"Tsunami come in several waves, and a later one can be the biggest. Stay up high until the warning is lifted.", visual:function(){ return statRow([["several waves", "the later ones can be bigger"], ["stay high", "until the warning is lifted"]]); }},
+   {text:"Keep an emergency bag, 非常持ち出し袋, by the door: water, food, a torch, a radio, a phone battery, medicine, cash, copies of ID and a whistle.", visual:function(){ return hisVS(photoCard("sv_bousai"), svBag()); }},
+   {text:"Learn your local signs: 避難場所 is an open evacuation area, and 避難所 is a shelter where people can stay. For typhoons, stay indoors away from windows.", visual:function(){ return svHinan(); }}],
+  quiz:[["When an earthquake starts, you should…", ["Drop, cover and hold on", "Run outside at once", "Stand by a window", "Use the lift"], 0, "Stay under cover until it stops."], ["Near the coast after strong shaking, you should…", ["Go to high ground at once", "Wait for a warning", "Go to the beach to look", "Stay in the basement"], 0, "津波てんでんこ."], ["What is a 避難所?", ["A shelter where people can stay", "A fire station", "A shrine", "A train station"], 0, "避難場所 is an open evacuation area."]]},
+ {id:"sv_wild", title:"Bears, hornets and wild food in Japan", icon:"person", blurb:"Brown and black bears, giant hornets, ticks, and why you never eat a mushroom you can't name for certain.",
+  beats:[
+   {text:"Japan has two bears: the brown bear, ヒグマ, in Hokkaido, and the Asian black bear, ツキノワグマ, on Honshu and Shikoku. Sightings have been rising in recent years.", visual:function(){ return hisVS(photoCard("sv_bear", [[50, 12, "ヒグマ brown bear"]]), photoCard("sv_blackbear", [[50, 12, "ツキノワグマ black bear"]])); }},
+   {text:"Most bears avoid people, so make noise: a bear bell, talking, or a radio. Never leave food or rubbish out.", visual:function(){ return photoCard("sv_bearbell", [[50, 12, "クマよけ鈴 bear bell"]]); }},
+   {text:"If you meet a bear, don't run and don't turn your back. Stay calm, face it, and back away slowly. Bear spray is the best defence if it comes closer.", visual:function(){ return svBear(); }},
+   {text:"Giant hornets, オオスズメバチ, are most aggressive from late summer into autumn. Wear light colours, and if they buzz around you, move away slowly and calmly.", visual:function(){ return photoCard("sv_hornet", [[50, 12, "オオスズメバチ"]]); }},
+   {text:"Check for ticks after walking in long grass. In Japan, some ticks carry SFTS, a serious illness, so see a doctor if you get a fever after a bite.", visual:function(){ return statRow([["check", "skin, hair, behind the knees"], ["fever?", "see a doctor"]]); }},
+   {text:"Never eat a wild mushroom or plant unless an expert has named it for certain. Deadly ones look just like tasty ones.", visual:function(){ return photoCard("sv_mushroom", [[50, 12, "beautiful, and poisonous"]]); }}],
+  quiz:[["If you meet a bear, you should…", ["Back away slowly, facing it", "Run as fast as you can", "Turn your back and walk", "Climb the nearest tree"], 0, "Bear spray is the best defence."], ["Giant hornets are most aggressive…", ["From late summer into autumn", "In midwinter", "Only at night", "Only in spring"], 0, "Wear light colours."], ["When can you eat a wild mushroom?", ["Only when an expert has named it for certain", "When it smells nice", "When animals eat it", "When it's brightly coloured"], 0, "Deadly ones look like tasty ones."]]}
+];
+infoSubject("surv", "Survival Skills", SURVIVAL);
+/* ---- end round 17 ---- */
+
 var TEACHER_SECTIONS = [
   {id:"japan", title:"Japan Travel", icon:"torii", blurb:"Phrases for your trip, polite or casual, in standard Japanese, Osaka-ben or Kyoto-ben. Aoi says every one.",
    modules:function(){ var d = JP_LEARN.dialect;
@@ -9400,6 +9643,8 @@ var TEACHER_SECTIONS = [
   {id:"bass", title:"Bass", icon:"note", blurb:"Root notes, octaves and fifths: hold down the groove with Aoi's band.",
    modules:function(){ return [musModule(BAND_LESSONS[1], BAND_LESSONS[1].beats.length + " steps \u00b7 voiced", function(){ bandLesson(BAND_LESSONS[1]); })]
      .concat(BASS_PATTERNS.map(function(d){ return {title:d.name, icon:"note", meta:"bass line \u00b7 play along", start:function(){ openGroove({prog: "komuro", you: "bass", bass: d.id, bpm: 84}); }}; })); }},
+  {id:"survival", title:"Survival Skills", icon:"star", blurb:"Calm first, then water, warmth, fire, finding your way, first aid, earthquakes and tsunami, and Japan's bears and hornets.",
+   modules:function(){ return infoModules(SURVIVAL, "surv", "Survival"); }},
   {id:"inventions", title:"Inventions & New Tech", icon:"bulb", blurb:"The inventions that changed the world, how to get a patent, and the new technologies to watch.",
    modules:function(){ return infoModules(INVENT, "inv", "Inventions"); }},
   {id:"forecast", title:"How Forecasts Work", icon:"cloud", blurb:"Not the weather report: how forecasters predict it, what a chance of rain means, and the same recipe for typhoons, earthquakes, polls and the economy.",
@@ -9450,7 +9695,7 @@ var SECTION_GROUPS = [
   ["Science, Nature & Tech", ["science", "sky", "forecast", "inventions", "animals", "tech"], "sci", "globe"],
   ["History, Strategy & World", ["history", "war", "geography", "economics"], "his", "layers"],
   ["Fantasy & Anime", ["fantasy", "mahjong"], "fan", "star"],
-  ["Life, Home & Work", ["life", "car", "kitchen", "sales", "claude"], "life", "heart"],
+  ["Life, Home & Work", ["life", "car", "survival", "kitchen", "sales", "claude"], "life", "heart"],
   ["Flying & Study", ["ppl", "gk"], "fly", "plane"]
 ];
 function secGroup(secId){ var g = null; SECTION_GROUPS.forEach(function(x){ if (x[1].indexOf(secId) >= 0) g = x; }); return g || ["More", [], "life", "book"]; }
@@ -9576,7 +9821,7 @@ var vsLoop = null;
 function vsStopLoop(){ if (vsLoop) cancelAnimationFrame(vsLoop); vsLoop = null; }
 function vsStopAll(){ vsStopLoop(); vsMicStop(); if (vsTimer) clearTimeout(vsTimer); vsTimer = null; }
 var vsTimer = null;
-function vsSay(t, eyes){ if (window.AoiHost) window.AoiHost.say(t, {pose: "present_r", eyes: eyes || "eyes_happy", voice: null}); }
+function vsSay(t, eyes){ if (window.AoiHost) window.AoiHost.say(t, {pose: "present_r", eyes: eyes || "eyes_happy"}); } /* her recorded line plays when there is one */
 function vsHead(kicker, title, sub){ return '<div class="vshead"><small>' + esc_(kicker) + '</small><h2>' + esc_(title) + '</h2>' + (sub ? '<p>' + esc_(sub) + '</p>' : '') + '</div>'; }
 function vsBtn(id, label, cls){ return '<button type="button" class="btn ' + (cls || "") + '" data-vs="' + id + '">' + label + '</button>'; }
 function vsKeys(lo, hi, mark){ /* a two-octave-plus keyboard strip from C2 to C6 with the range shaded */
@@ -9626,7 +9871,7 @@ function vsOnboard(i){
     VS.voice = v[0]; VS.onboarded = true; vsSave();
     h += vsHead("Your voice · あなたの声", v[0] + " · " + v[1], "Range " + vsNoteName(lo) + " to " + vsNoteName(hi) + " (" + (hi - lo) + " semitones). This is a starting guess: ranges grow with practice.") +
       vsKeys(lo, hi) + '<div class="vsplan"><h3>Your daily plan · ' + (VS.minutes || 10) + ' min</h3>' + vsPlan().map(function(p){ return '<div><b>' + p[0] + '</b><span>' + esc_(p[1]) + '</span></div>'; }).join("") + '</div>' + vsBtn("home", "Open my studio", "primary big");
-    vsSay("You sound like a " + v[0].toLowerCase() + "! Your plan is ready.", "eyes_happy"); }
+    vsSay("You sound like " + (v[0] === "Alto" ? "an " : "a ") + v[0].toLowerCase() + "! Your plan is ready.", "eyes_happy"); }
   vsBody.innerHTML = '<div class="vscard">' + h + '</div>';
 }
 function vsVoiceType(lo, hi){ var best = VS_VOICES[2], bs = -99;
@@ -9852,6 +10097,7 @@ var _vsShowView = showView;
 showView = function(name, opts){ if (name !== "vocal") vsStopAll(); return _vsShowView(name, opts); };
 document.getElementById("hubCardVocal").addEventListener("click", openVocal);
 /* ---- end round 16 ---- */
+
 
 
 function openTeacherLib(secId){

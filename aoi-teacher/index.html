@@ -1104,6 +1104,54 @@ svg .barrow{stroke-dasharray:1 1; animation:bdraw 6s ease-in-out 1.4s infinite;}
 .rdnext{margin:0; text-align:center; color:var(--muted); font-size:12px;}
 @media (prefers-reduced-motion: reduce){ .rdstep, .rdbuilt, .rdsent.new{opacity:1!important; animation:none!important;} }
 /* ---- end round 14 css ---- */
+/* ---- Round 16: Vocal Studio ---- */
+#view-vocal .vscard{display:flex; flex-direction:column; gap:12px;}
+.vshead small{font-family:var(--font-mono); font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--accent-2);}
+.vshead h2{font-size:20px; margin:2px 0 4px;} .vshead p{margin:0; color:var(--muted); font-size:13.5px; line-height:1.5;}
+.vsdots{display:flex; gap:5px;} .vsdots i{flex:1; height:5px; background:var(--line);} .vsdots i.on{background:var(--accent);}
+.vshero{display:flex; justify-content:center; gap:18px; font-size:46px; padding:14px 0; animation:vsbob 2.4s ease-in-out infinite;}
+@keyframes vsbob{50%{transform:translateY(-6px);}}
+.vsopts{display:grid; gap:8px;} .vsopts.three{grid-template-columns:repeat(3,1fr);}
+.vsopt{display:flex; align-items:center; gap:12px; padding:12px 14px; border:2px solid var(--line); background:var(--surface); color:var(--fg); font:inherit; text-align:left; cursor:pointer;}
+.vsopts.three .vsopt{flex-direction:column; text-align:center; gap:2px;}
+.vsopt b{font-size:24px;} .vsopt span{display:flex; flex-direction:column; font-weight:700;} .vsopt small{font-weight:400; color:var(--muted); font-size:12px;}
+.vsopt.on, .vsopt:hover{border-color:var(--accent); background:color-mix(in srgb, var(--accent) 10%, var(--surface));}
+.vsmeter{display:flex; align-items:center; gap:12px;} .vslevel{flex:1; height:14px; background:var(--line); overflow:hidden;} .vslevel i{display:block; height:100%; width:0; background:linear-gradient(90deg,#7bc96f,#ffd166,#ff8a7a); transition:width .08s;}
+.vsnow{min-width:96px; text-align:right; font-weight:800;}
+.vsbig{font-size:34px; font-weight:800; text-align:center; padding:6px 0; font-family:var(--font-mono);}
+.vskeys{width:100%; height:auto; color:var(--muted);}
+.vsmuted{color:var(--muted); font-size:12.5px; margin:0;}
+.vsplan{border:2px solid var(--line); padding:10px 12px;} .vsplan h3{font-size:14px; margin:0 0 6px;}
+.vsplan div{display:flex; gap:10px; padding:4px 0; font-size:13.5px;} .vsplan div b{display:grid; place-items:center; width:22px; height:22px; background:var(--accent); color:var(--accent-fg); font-size:12px; flex:none;}
+.vsstats{display:grid; grid-template-columns:repeat(3,1fr); gap:8px;} .vsstats div{padding:8px; border:2px solid var(--line); text-align:center;} .vsstats b{display:block; font-size:20px;} .vsstats small{color:var(--muted); font-size:11px;}
+.vsbar{height:8px; background:var(--line);} .vsbar i{display:block; height:100%; background:var(--accent-2);}
+.vstools{display:grid; grid-template-columns:1fr 1fr; gap:8px;}
+.vstool{display:flex; gap:10px; align-items:flex-start; padding:12px; border:2px solid var(--line); background:var(--surface); color:var(--fg); font:inherit; text-align:left; cursor:pointer; min-height:92px;}
+.vstool b{font-size:26px; line-height:1;} .vstool span{display:flex; flex-direction:column; gap:2px; font-weight:800; font-size:14px;} .vstool small{font-weight:400; color:var(--muted); font-size:11px;} .vstool em{font-style:normal; font-weight:400; color:var(--muted); font-size:11.5px; line-height:1.35;}
+.vstool:hover{border-color:var(--accent);}
+.vswarm{display:flex; flex-direction:column; align-items:center; gap:8px; padding:10px 0;}
+.vsorb{width:120px; height:120px; border-radius:50%!important; display:grid; place-items:center; background:radial-gradient(circle at 35% 30%, #e0f2ff, #8fd6ff 60%, #3a86ff); transition:transform 1s ease; box-shadow:0 8px 24px rgba(58,134,255,.3);}
+.vsorb span{font-size:34px; font-weight:800; color:#0b2540;}
+.vswarm.siren .vsorb, .vswarm.hum .vsorb{animation:vspulse 1.2s ease-in-out infinite;} @keyframes vspulse{50%{transform:scale(1.12);}}
+.vswarm p{margin:0; font-weight:800; min-height:20px;}
+.vstuner{display:flex; flex-direction:column; align-items:center; gap:6px;} .vstuner svg{width:100%; max-width:320px; color:var(--muted);}
+#vsNeedle{transition:transform .08s linear;}
+.vstarget{text-align:center;} .vstarget small{display:block; color:var(--muted); font-size:11px;} .vstarget b{font-size:28px; font-family:var(--font-mono);} .vstarget span{display:block; font-size:13px; color:var(--muted);}
+.vsring{width:100%; max-width:320px; height:10px; background:var(--line);} .vsring i{display:block; height:100%; width:0; background:#7bc96f;}
+.vsstars{display:flex; justify-content:center; gap:8px; font-size:38px;} .vsstars i{font-style:normal; color:var(--line);} .vsstars i.on{color:#fbbf24;}
+.vsscore{font-size:56px; font-weight:800; text-align:center; font-family:var(--font-mono);} .vsscore small{font-size:22px;}
+.vslane{width:100%; height:240px; border:2px solid var(--line); display:block;}
+.vslanebar{display:flex; justify-content:space-between; align-items:center; font-size:13px; font-weight:800;} .vslanebar label{font-weight:400; color:var(--muted);}
+.vssongs{display:grid; grid-template-columns:1fr 1fr; gap:8px;}
+.vssong{display:flex; flex-direction:column; gap:2px; padding:10px 12px; border:2px solid var(--line); background:var(--surface); color:var(--fg); font:inherit; text-align:left; cursor:pointer;}
+.vssong b{font-size:13.5px;} .vssong small{color:var(--muted);} .vssong em{font-style:normal; font-size:11px; color:var(--accent-2); font-weight:800;}
+.vstips{display:flex; flex-direction:column; gap:8px;} .vstips div{display:flex; gap:10px; padding:8px 10px; border-left:4px solid var(--accent); background:var(--surface-2);}
+.vstips b{font-size:16px; min-width:58px;} .vstips span{font-size:13px; line-height:1.5;}
+.btn.big{padding:13px 18px; font-size:15px; width:100%;}
+@media (prefers-reduced-motion: reduce){ .vshero, .vswarm .vsorb{animation:none!important;} }
+/* ---- end round 16 css ---- */
+
+
 /* ---- Round 9: word photos, picture quiz, Aoi's Day, the Marine lesson ---- */
 .wpic{margin:0 0 10px; border-radius:14px!important; overflow:hidden; background:#0b1220; box-shadow:0 6px 18px rgba(2,6,23,.25);}
 .wpic img{display:block; width:100%; aspect-ratio:4/3; object-fit:cover; animation:kenburns 14s ease-in-out infinite alternate;}
@@ -1316,6 +1364,9 @@ svg .afade{animation:afade .5s ease-out both;}
       <button class="hubcard g-card g-jp" id="hubCardRead" type="button">
 <span class="hic" data-ico="book"></span><span class="hbody"><small>Read First</small><h3>A Line Every Hour</h3><p>Read today’s story line yourself, then tap to hear Aoi.</p></span>
 </button>
+<button class="hubcard g-card g-jp" id="hubCardVocal" type="button">
+<span class="hic" data-ico="note"></span><span class="hbody"><small>Vocal Studio</small><h3>Train Your Voice</h3><p>Find your range, warm up, match pitch and sing Japanese songs on a live pitch line.</p></span>
+</button>
 <button class="hubcard g-card g-jp" id="hubCardSinging" type="button">
         <span class="hic" data-ico="note"></span><span class="hbody"><small>Singing</small><h3>Japanese Pronunciation</h3><p>Sing the vowels and sounds with Aoi.</p></span>
       </button>
@@ -1425,6 +1476,7 @@ svg .afade{animation:afade .5s ease-out both;}
        who opens the app on a given date, no server or account needed. -->
   <!-- READ FIRST: one line an hour from today's story; Aoi reads it only when you tap -->
   <div id="view-read" hidden><div id="readBody"></div></div>
+  <div id="view-vocal" hidden><div id="vocalBody"></div></div>
 
   <div id="view-daytrip" hidden>
     <div class="jpTopline">
@@ -2763,6 +2815,7 @@ var views = {
   results: document.getElementById("view-results"),
   japanese: document.getElementById("view-japanese"),
   read: document.getElementById("view-read"),
+  vocal: document.getElementById("view-vocal"),
   cooking: document.getElementById("view-cooking"),
   recipe: document.getElementById("view-recipe"),
   daily: document.getElementById("view-daily"),
@@ -9464,6 +9517,343 @@ document.getElementById("view-read").addEventListener("click", function(e){
 document.getElementById("view-read").addEventListener("keydown", function(e){ if ((e.key === "Enter" || e.key === " ") && e.target.classList && e.target.classList.contains("rdsent")){ e.preventDefault(); readTap(e.target); } });
 function openRead(autoplay){ renderRead(autoplay); showView("read", {backTo: "hub"}); }
 /* ---- end round 14 ---- */
+/* ---------- Round 16: Vocal Studio, a singing trainer ----------
+   Onboarding (goal, experience, daily time), a microphone range test that estimates the voice
+   type, guided warm-ups, pitch matching with a live tuner, a do-re-mi scale and song practice on a
+   scrolling pitch lane, all in the singer's own range. Pitch comes from the microphone through
+   autocorrelation on the device; no audio leaves the phone. Progress stays in localStorage. */
+var VS_KEY = "aoi_vocal_v1";
+var VS = (function(){ try{ return JSON.parse(localStorage.getItem(VS_KEY) || "{}"); }catch(e){ return {}; } })();
+function vsSave(){ try{ localStorage.setItem(VS_KEY, JSON.stringify(VS)); }catch(e){} }
+var vsBody = document.getElementById("vocalBody");
+var VS_VOICES = [ /* [name, Japanese, typical low, typical high] as MIDI notes */
+  ["Bass", "バス", 40, 64], ["Baritone", "バリトン", 45, 69], ["Tenor", "テノール", 48, 72],
+  ["Alto", "アルト", 53, 77], ["Mezzo-soprano", "メゾソプラノ", 57, 81], ["Soprano", "ソプラノ", 60, 84]];
+function vsNoteName(m){ m = Math.round(m); var n = midiName(m), l = n.replace(/\d+$/, "").replace("#", ""); return n + " · " + (DOREMI[l] || "") + (n.indexOf("#") > 0 ? "♯" : ""); }
+function vsToday(){ var d = new Date(); return d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate(); }
+function vsRange(){ return [VS.low || 48, VS.high || 67]; }
+
+/* ---- microphone and pitch ---- */
+var VMIC = {on: false, an: null, buf: null, stream: null, hist: [], denied: false};
+function vsMicStart(done){
+  if (VMIC.on){ done(true); return; }
+  var md = navigator.mediaDevices;
+  if (!md || !md.getUserMedia){ VMIC.denied = true; done(false); return; }
+  md.getUserMedia({audio: {echoCancellation: false, noiseSuppression: false, autoGainControl: false}}).then(function(stream){
+    var ctx = musCtx(); if (ctx.state === "suspended") ctx.resume();
+    var src = ctx.createMediaStreamSource(stream), an = ctx.createAnalyser(); an.fftSize = 2048;
+    src.connect(an); VMIC.an = an; VMIC.buf = new Float32Array(an.fftSize); VMIC.stream = stream; VMIC.on = true; VMIC.src = src; done(true);
+  }).catch(function(){ VMIC.denied = true; done(false); });
+}
+function vsMicStop(){ if (VMIC.stream) VMIC.stream.getTracks().forEach(function(t){ t.stop(); }); if (VMIC.src) try{ VMIC.src.disconnect(); }catch(e){}
+  VMIC.on = false; VMIC.stream = null; VMIC.an = null; VMIC.hist = []; }
+/* Autocorrelation pitch detection (after Chris Wilson's PitchDetect, MIT), 70-1100 Hz, with
+   parabolic interpolation; returns a fractional MIDI note or null when it's quiet or unclear. */
+function vsPitch(){
+  if (!VMIC.on) return null;
+  var b = VMIC.buf, n = b.length; VMIC.an.getFloatTimeDomainData(b);
+  var rms = 0; for (var i = 0; i < n; i++) rms += b[i] * b[i]; rms = Math.sqrt(rms / n); VMIC.level = rms;
+  if (rms < 0.012) { VMIC.hist = []; return null; }
+  var r1 = 0, r2 = n - 1, th = 0.2;
+  for (i = 0; i < n / 2; i++) if (Math.abs(b[i]) < th){ r1 = i; break; }
+  for (i = 1; i < n / 2; i++) if (Math.abs(b[n - i]) < th){ r2 = n - i; break; }
+  var x = b.subarray(r1, r2), m = x.length, sr = VMIC.an.context.sampleRate;
+  var minLag = Math.floor(sr / 1100), maxLag = Math.min(m - 1, Math.ceil(sr / 70)), c = new Float32Array(maxLag + 2);
+  for (var lag = 0; lag <= maxLag + 1 && lag < m; lag++){ var s = 0; for (i = 0; i < m - lag; i++) s += x[i] * x[i + lag]; c[lag] = s; }
+  var d = 0; while (d < maxLag && c[d] > c[d + 1]) d++;
+  var best = -1, bv = -1; for (i = Math.max(d, minLag); i <= maxLag; i++) if (c[i] > bv){ bv = c[i]; best = i; }
+  if (best < 1 || bv < c[0] * 0.5) return null;
+  var a1 = c[best - 1], a2 = c[best], a3 = c[best + 1] || a2, aa = (a1 + a3 - 2 * a2) / 2, bb = (a3 - a1) / 2, T = best - (aa ? bb / (2 * aa) : 0);
+  var midi = 69 + 12 * Math.log2(sr / T / 440);
+  VMIC.hist.push(midi); if (VMIC.hist.length > 5) VMIC.hist.shift();
+  var srt = VMIC.hist.slice().sort(function(p, q){ return p - q; }); return srt[srt.length >> 1];
+}
+/* distance in semitones, forgiving octaves (a man singing a soprano line an octave down is right) */
+function vsOff(sung, target){ var d = sung - target; d = ((d % 12) + 18) % 12 - 6; return d; }
+
+/* ---- shared bits ---- */
+var vsLoop = null;
+function vsStopLoop(){ if (vsLoop) cancelAnimationFrame(vsLoop); vsLoop = null; }
+function vsStopAll(){ vsStopLoop(); vsMicStop(); if (vsTimer) clearTimeout(vsTimer); vsTimer = null; }
+var vsTimer = null;
+function vsSay(t, eyes){ if (window.AoiHost) window.AoiHost.say(t, {pose: "present_r", eyes: eyes || "eyes_happy", voice: null}); }
+function vsHead(kicker, title, sub){ return '<div class="vshead"><small>' + esc_(kicker) + '</small><h2>' + esc_(title) + '</h2>' + (sub ? '<p>' + esc_(sub) + '</p>' : '') + '</div>'; }
+function vsBtn(id, label, cls){ return '<button type="button" class="btn ' + (cls || "") + '" data-vs="' + id + '">' + label + '</button>'; }
+function vsKeys(lo, hi, mark){ /* a two-octave-plus keyboard strip from C2 to C6 with the range shaded */
+  var b = '', x = 0, W = 336 / 29, whites = [];
+  for (var m = 36; m <= 84; m++){ if ([1, 3, 6, 8, 10].indexOf(m % 12) < 0){ whites.push(m); } }
+  whites.forEach(function(m, i){ var on = m >= lo && m <= hi; b += '<rect x="' + (2 + i * W) + '" y="4" width="' + (W - 1) + '" height="44" rx="2" fill="' + (on ? "#8fd6ff" : "#fff") + '" stroke="#2b2d42" stroke-width="1"/>' + (m % 12 === 0 ? '<text x="' + (2 + i * W + W / 2) + '" y="60" text-anchor="middle" font-size="8" fill="currentColor">C' + (m / 12 - 1) + '</text>' : ''); });
+  for (m = 36; m <= 84; m++) if ([1, 3, 6, 8, 10].indexOf(m % 12) >= 0){ var wi = whites.filter(function(w){ return w < m; }).length; var on = m >= lo && m <= hi;
+    b += '<rect x="' + (2 + wi * W - W * 0.3) + '" y="4" width="' + (W * 0.6) + '" height="27" rx="1.5" fill="' + (on ? "#1d70b8" : "#2b2d42") + '"/>'; }
+  if (mark != null){ var mw = whites.filter(function(w){ return w <= Math.round(mark); }).length - 1; b += '<circle cx="' + (2 + mw * W + W / 2) + '" cy="40" r="4" fill="#ff5a5f" stroke="#fff" stroke-width="1.5"/>'; }
+  return '<svg class="vskeys" viewBox="0 0 340 64" role="img" aria-label="Keyboard showing the vocal range">' + b + '</svg>';
+}
+function vsLogMinutes(min){ var t = vsToday(); VS.days = VS.days || {}; VS.days[t] = (VS.days[t] || 0) + min;
+  if (VS.last !== t){ var y = new Date(); y.setDate(y.getDate() - 1); var ys = y.getFullYear() + "-" + (y.getMonth() + 1) + "-" + y.getDate(); VS.streak = VS.last === ys ? (VS.streak || 0) + 1 : 1; VS.last = t; }
+  vsSave(); }
+
+/* ---- onboarding ---- */
+var VS_STEPS = ["welcome", "goal", "exp", "time", "mic", "low", "high", "result"];
+var vsOb = {i: 0};
+function vsOnboard(i){
+  vsStopLoop(); vsOb.i = i; var st = VS_STEPS[i], dots = '<div class="vsdots">' + VS_STEPS.map(function(s, k){ return '<i class="' + (k <= i ? "on" : "") + '"></i>'; }).join("") + '</div>';
+  var h = dots;
+  if (st === "welcome"){ h += vsHead("ボーカルスタジオ · Vocal Studio", "Let's find your voice", "A few questions, a quick range test with your microphone, then a daily plan: warm-ups, pitch, scales and Japanese songs.") +
+    '<div class="vshero"><span>🎤</span><span>🎶</span><span>🌸</span></div>' + vsBtn("next", "Start", "primary big");
+    vsSay("Welcome to the Vocal Studio! I'll find your range first, then we'll train a little every day."); }
+  else if (st === "goal"){ h += vsHead("1 of 3 · 目標", "What do you want from singing?") + '<div class="vsopts">' +
+    [["anime", "🎤", "Sing anime and J-pop", "アニソン・J-POP"], ["karaoke", "🎶", "Karaoke confidence", "カラオケ"], ["range", "📈", "A wider, stronger range", "音域を広げる"], ["jp", "🗾", "Japanese that sounds natural in songs", "発音"]]
+      .map(function(o){ return '<button type="button" class="vsopt' + (VS.goal === o[0] ? " on" : "") + '" data-vs="goal" data-v="' + o[0] + '"><b>' + o[1] + '</b><span>' + esc_(o[2]) + '<small lang="ja">' + o[3] + '</small></span></button>'; }).join("") + '</div>'; }
+  else if (st === "exp"){ h += vsHead("2 of 3 · 経験", "How much have you sung?") + '<div class="vsopts">' +
+    [["new", "🌱", "Never trained", "初めて"], ["fun", "🎧", "I sing for fun", "趣味で"], ["choir", "👥", "Choir or band", "合唱・バンド"], ["lessons", "🎓", "I've had lessons", "レッスン経験あり"]]
+      .map(function(o){ return '<button type="button" class="vsopt' + (VS.exp === o[0] ? " on" : "") + '" data-vs="exp" data-v="' + o[0] + '"><b>' + o[1] + '</b><span>' + esc_(o[2]) + '<small lang="ja">' + o[3] + '</small></span></button>'; }).join("") + '</div>'; }
+  else if (st === "time"){ h += vsHead("3 of 3 · 毎日", "How long each day?", "Little and often beats long and rare.") + '<div class="vsopts three">' +
+    [5, 10, 15].map(function(n){ return '<button type="button" class="vsopt' + (VS.minutes === n ? " on" : "") + '" data-vs="time" data-v="' + n + '"><b>' + n + '</b><span>minutes<small lang="ja">' + n + '分</small></span></button>'; }).join("") + '</div>'; }
+  else if (st === "mic"){ h += vsHead("Microphone · マイク", "Let me hear you", "Allow the microphone, then say “ahh”. Your voice is analysed on this phone only and never recorded or sent.") +
+    '<div class="vsmeter"><div class="vslevel"><i id="vsLevel"></i></div><div class="vsnow" id="vsNow">—</div></div>' +
+    vsBtn("mic", "Allow microphone", "primary") + ' ' + vsBtn("skipmic", "Continue without it");
+    vsSay("Tap allow, then sing a long ahh so I can hear you."); }
+  else if (st === "low" || st === "high"){ var low = st === "low";
+    h += vsHead("Range test · 音域", low ? "Your lowest comfortable note" : "Your highest comfortable note",
+      low ? "Sing “ahh” and slide down slowly. Stop where it gets croaky; hold your lowest clear note for a second." : "Slide up on “ahh”. Light and easy is fine; don't shout. Hold your highest clear note for a second.") +
+      '<div class="vsbig" id="vsBig">—</div><div id="vsKeysWrap">' + vsKeys(VS.low || 48, VS.high || 67) + '</div>' +
+      '<p class="vsmuted" id="vsGot">' + (low ? (VS.low ? "Last time: " + vsNoteName(VS.low) : "Listening…") : (VS.high ? "Last time: " + vsNoteName(VS.high) : "Listening…")) + '</p>' +
+      vsBtn("keep", "That's my note", "primary") + ' ' + vsBtn("play" + (low ? "lo" : "hi"), "Hear an example");
+    if (!VMIC.on && !VMIC.denied) vsMicStart(function(){});
+    vsSay(low ? "Slide down on ahh, nice and relaxed. I'll catch your lowest clear note." : "Now slide up, light and easy. No shouting!");
+    vsBody.innerHTML = '<div class="vscard">' + h + '</div>'; vsRangeLoop(low); return; }
+  else if (st === "result"){ var lo = VS.low || 48, hi = VS.high || 67, v = vsVoiceType(lo, hi);
+    VS.voice = v[0]; VS.onboarded = true; vsSave();
+    h += vsHead("Your voice · あなたの声", v[0] + " · " + v[1], "Range " + vsNoteName(lo) + " to " + vsNoteName(hi) + " (" + (hi - lo) + " semitones). This is a starting guess: ranges grow with practice.") +
+      vsKeys(lo, hi) + '<div class="vsplan"><h3>Your daily plan · ' + (VS.minutes || 10) + ' min</h3>' + vsPlan().map(function(p){ return '<div><b>' + p[0] + '</b><span>' + esc_(p[1]) + '</span></div>'; }).join("") + '</div>' + vsBtn("home", "Open my studio", "primary big");
+    vsSay("You sound like a " + v[0].toLowerCase() + "! Your plan is ready.", "eyes_happy"); }
+  vsBody.innerHTML = '<div class="vscard">' + h + '</div>';
+}
+function vsVoiceType(lo, hi){ var best = VS_VOICES[2], bs = -99;
+  VS_VOICES.forEach(function(v){ var ov = Math.min(hi, v[3]) - Math.max(lo, v[2]), s = ov - Math.abs((lo + hi) / 2 - (v[2] + v[3]) / 2) * 0.5; if (s > bs){ bs = s; best = v; } }); return best; }
+function vsPlan(){ var m = VS.minutes || 10;
+  return m <= 5 ? [["1", "Breath and lip trills · 2 min"], ["2", "Pitch match · 2 min"], ["3", "One song phrase · 1 min"]]
+    : m <= 10 ? [["1", "Warm-up: breath, trills, hums · 3 min"], ["2", "Pitch match · 3 min"], ["3", "Do-re-mi scale · 2 min"], ["4", "Song practice · 2 min"]]
+    : [["1", "Warm-up · 4 min"], ["2", "Pitch match · 4 min"], ["3", "Scales · 3 min"], ["4", "Song practice · 4 min"]]; }
+function vsRangeLoop(low){
+  var held = null, since = 0, best = low ? 999 : -999;
+  vsStopLoop();
+  (function tick(t){
+    var p = vsPitch(), big = document.getElementById("vsBig"); if (!big){ return; }
+    if (p != null && p > 30 && p < 96){
+      var r = Math.round(p); big.textContent = vsNoteName(r);
+      if (held === r){ if (t - since > 700 && (low ? r < best : r > best)){ best = r; VS[low ? "tmpLow" : "tmpHigh"] = r;
+          document.getElementById("vsGot").textContent = (low ? "Lowest so far: " : "Highest so far: ") + vsNoteName(r);
+          document.getElementById("vsKeysWrap").innerHTML = vsKeys(low ? r : (VS.low || 48), low ? (VS.high || 67) : r, r); } }
+      else { held = r; since = t; }
+    } else if (!VMIC.on && VMIC.denied){ big.textContent = "No mic"; document.getElementById("vsGot").textContent = "Without a microphone, tap a key: we'll use a typical range for now."; }
+    vsLoop = requestAnimationFrame(tick);
+  })(performance.now());
+}
+
+/* ---- studio home ---- */
+function vsHome(){
+  vsStopAll(); var r = vsRange(), today = (VS.days || {})[vsToday()] || 0, goal = VS.minutes || 10;
+  var pct = Math.min(100, Math.round(today / goal * 100));
+  vsBody.innerHTML = '<div class="vscard">' + vsHead("ボーカルスタジオ · Vocal Studio", (VS.voice || "Your") + " studio", "Range " + vsNoteName(r[0]) + " – " + vsNoteName(r[1])) +
+    '<div class="vsstats"><div><b>' + (VS.streak || 0) + '</b><small>day streak 🔥</small></div><div><b>' + today + '/' + goal + '</b><small>minutes today</small></div><div><b>' + Object.keys(VS.best || {}).length + '</b><small>songs scored</small></div></div>' +
+    '<div class="vsbar"><i style="width:' + pct + '%"></i></div>' +
+    '<div class="vstools">' +
+    [["warm", "🌬️", "Warm-up", "ウォームアップ", "Breath, lip trills, sirens, hums"], ["match", "🎯", "Pitch match", "音程", "Hear a note, sing it, watch the tuner"],
+     ["scale", "🎼", "Do-re-mi scale", "ドレミ", "Up and down in your own key"], ["songs", "🌸", "Song practice", "歌の練習", "Japanese songs on a live pitch lane"],
+     ["range", "📏", "Range test", "音域チェック", "Measure your range again"], ["about", "💡", "How to sing well", "コツ", "Posture, breath, vowels"]]
+      .map(function(t){ return '<button type="button" class="vstool" data-vs="' + t[0] + '"><b>' + t[1] + '</b><span>' + esc_(t[2]) + ' <small lang="ja">' + t[3] + '</small><em>' + esc_(t[4]) + '</em></span></button>'; }).join("") +
+    '</div>' + '<p class="vsmuted">' + vsBtn("redo", "Redo setup", "ghost") + '</p></div>';
+  vsSay(today >= goal ? "You've done today's practice. Anything extra is a bonus!" : "Ready? Start with a warm-up, then pick anything.");
+}
+
+/* ---- warm-up ---- */
+var VS_WARM = [
+  {t: "Posture", j: "姿勢", d: "Stand tall, feet under your shoulders, knees soft, shoulders down. Chin level, not lifted.", s: 15, a: "stand"},
+  {t: "Belly breathing", j: "腹式呼吸", d: "Breathe in through your nose for 4 so your belly (not your shoulders) moves out, hold for 4, then hiss “sss” out for 8. Three rounds.", s: 48, a: "breath"},
+  {t: "Lip trills", j: "リップロール", d: "Relax your lips and blow so they flutter “brrr”, then slide the sound up and down with me. It warms your voice gently.", s: 30, a: "siren"},
+  {t: "Humming scale", j: "ハミング", d: "Hum “mmm” on the five notes I play. Feel the buzz in your lips and nose.", s: 30, a: "hum"},
+  {t: "Vowels", j: "母音", d: "Sing あ・い・う・え・お on one comfortable note: mouth tall for あ and お, smiling for い and え, lips round for う.", s: 25, a: "vowel"}];
+function vsWarm(i){
+  vsStopAll(); var w = VS_WARM[i], r = vsRange();
+  vsBody.innerHTML = '<div class="vscard">' + vsHead("Warm-up · " + (i + 1) + " of " + VS_WARM.length, w.t + " · " + w.j, w.d) +
+    '<div class="vswarm ' + w.a + '"><div class="vsorb"><span id="vsCount">' + w.s + '</span></div><p id="vsCue"></p></div>' +
+    vsBtn("wplay", "Play with Aoi", "primary") + ' ' + vsBtn(i + 1 < VS_WARM.length ? "wnext" : "wdone", i + 1 < VS_WARM.length ? "Next" : "Done") + '</div>';
+  vsBody.setAttribute("data-wi", i); vsSay(w.d);
+}
+function vsWarmPlay(i){
+  var w = VS_WARM[i], r = vsRange(), mid = Math.round((r[0] + r[1]) / 2), base = Math.max(r[0] + 2, mid - 5), left = w.s, cue = document.getElementById("vsCue"), el = document.getElementById("vsCount");
+  if (w.a === "siren"){ for (var k = 0; k < 3; k++){ [0, 2, 4, 5, 7, 5, 4, 2, 0].forEach(function(s, j){ musNote("hum", base + s, k * 4 + j * 0.42, 0.45, 0.7); }); } }
+  if (w.a === "hum"){ for (k = 0; k < 4; k++){ [0, 2, 4, 5, 7, 5, 4, 2, 0].forEach(function(s, j){ musNote("hum", base + k + s, k * 4.2 + j * 0.45, 0.48, 0.7); }); } }
+  if (w.a === "vowel"){ ["あ", "い", "う", "え", "お"].forEach(function(v, j){ musNote("hum", mid - 2, j * 2.2, 1.9, 0.6); }); }
+  if (vsTimer) clearTimeout(vsTimer);
+  (function tick(){ if (!el.isConnected) return; el.textContent = left;
+    if (w.a === "breath"){ var c = (w.s - left) % 16; cue.textContent = c < 4 ? "Breathe in…" : c < 8 ? "Hold…" : "Hiss out… sss"; document.querySelector(".vsorb").style.transform = "scale(" + (c < 4 ? 1 + c * 0.1 : c < 8 ? 1.4 : 1.4 - (c - 8) * 0.05) + ")"; }
+    if (w.a === "vowel") cue.textContent = ["あ a", "い i", "う u", "え e", "お o"][Math.min(4, Math.floor((w.s - left) / 5))];
+    if (w.a === "siren" || w.a === "hum") cue.textContent = w.a === "siren" ? "brrr… up and down" : "mmm… follow the notes";
+    if (left-- <= 0){ cue.textContent = "Nice!"; vsLogMinutes(Math.max(1, Math.round(w.s / 60))); return; }
+    vsTimer = setTimeout(tick, 1000); })();
+}
+
+/* ---- pitch match ---- */
+var vsPM = null;
+function vsMatch(){
+  vsStopAll(); var r = vsRange();
+  vsPM = {round: 0, hits: 0, rounds: 8, target: null, good: 0, start: 0};
+  vsBody.innerHTML = '<div class="vscard">' + vsHead("Pitch match · 音程", "Hear it, sing it", "I play a note; sing it back on “ahh” until the ring turns green. Any octave counts.") +
+    '<div class="vstuner"><svg viewBox="0 0 300 150" id="vsDial"><path d="M30 140 A120 120 0 0 1 270 140" fill="none" stroke="#e5e7eb" stroke-width="16" stroke-linecap="round"/>' +
+    '<path d="M131 22 A120 120 0 0 1 169 22" fill="none" stroke="#7bc96f" stroke-width="16"/><line id="vsNeedle" x1="150" y1="140" x2="150" y2="34" stroke="#2b2d42" stroke-width="4" stroke-linecap="round" style="transform-origin:150px 140px"/>' +
+    '<circle cx="150" cy="140" r="8" fill="#2b2d42"/><text x="40" y="132" font-size="11" fill="currentColor">flat ♭</text><text x="232" y="132" font-size="11" fill="currentColor">sharp ♯</text></svg>' +
+    '<div class="vstarget"><small>Sing</small><b id="vsTarget">—</b><span id="vsYou">you: —</span></div><div class="vsring"><i id="vsHold"></i></div></div>' +
+    '<p class="vsmuted" id="vsRound"></p>' + vsBtn("again", "Play it again") + ' ' + vsBtn("skip", "Skip") + ' ' + vsBtn("home", "Back to studio", "ghost") + '</div>';
+  vsSay("Listen to my note, then sing it back on ahh. Any octave is fine!");
+  vsMicStart(function(ok){ if (!ok) document.getElementById("vsYou").textContent = "No microphone: listen and sing along, then tap Skip."; vsNextTarget(); vsMatchLoop(); });
+}
+function vsNextTarget(){
+  var r = vsRange(), lo = r[0] + 2, hi = Math.max(lo + 3, r[1] - 3), scale = [0, 2, 4, 5, 7, 9, 11];
+  var t; do { t = lo + Math.floor(Math.random() * (hi - lo + 1)); } while (scale.indexOf(t % 12) < 0);
+  vsPM.target = t; vsPM.good = 0; vsPM.round++;
+  if (vsPM.round > vsPM.rounds) return vsMatchDone();
+  document.getElementById("vsTarget").textContent = vsNoteName(t); document.getElementById("vsRound").textContent = "Note " + vsPM.round + " of " + vsPM.rounds + " · " + vsPM.hits + " hit";
+  musNote("hum", t, 0.05, 1.3, 0.9);
+}
+function vsMatchLoop(){
+  var last = performance.now();
+  vsStopLoop();
+  (function tick(t){ var dt = t - last; last = t; var nd = document.getElementById("vsNeedle"); if (!nd) return;
+    var p = vsPitch(), you = document.getElementById("vsYou"), hold = document.getElementById("vsHold");
+    if (p != null && vsPM.target != null){ var off = vsOff(p, vsPM.target), cents = Math.max(-100, Math.min(100, off * 100));
+      nd.style.transform = "rotate(" + (cents * 0.8) + "deg)"; you.textContent = "you: " + vsNoteName(p) + (Math.abs(off) < 0.35 ? " ✓" : off < 0 ? " · a bit low" : " · a bit high");
+      if (Math.abs(off) < 0.35){ vsPM.good += dt; } else vsPM.good = Math.max(0, vsPM.good - dt * 0.5);
+      hold.style.width = Math.min(100, vsPM.good / 900 * 100) + "%";
+      if (vsPM.good > 900){ vsPM.hits++; vsPM.good = 0; hold.style.width = "0%"; musNote("piano", vsPM.target + 12, 0.02, 0.25, 0.5); vsNextTarget(); }
+    }
+    vsLoop = requestAnimationFrame(tick); })(last);
+}
+function vsMatchDone(){ vsStopAll(); var s = Math.round(vsPM.hits / vsPM.rounds * 100); VS.match = Math.max(VS.match || 0, s); vsLogMinutes(2);
+  vsBody.innerHTML = '<div class="vscard">' + vsHead("Pitch match · result", vsPM.hits + " of " + vsPM.rounds + " notes", s >= 75 ? "Great ears! Try a song next." : "Pitch gets better fast with a few minutes a day.") +
+    '<div class="vsstars">' + "★★★".split("").map(function(c, k){ return '<i class="' + (s >= [30, 60, 85][k] ? "on" : "") + '">★</i>'; }).join("") + '</div>' + vsBtn("match", "Again", "primary") + ' ' + vsBtn("home", "Studio") + '</div>';
+  vsSay(s >= 75 ? "Wow, right on pitch!" : "Good work. Your ears and voice are learning to agree.", "eyes_happy"); }
+
+/* ---- pitch lane: scale and songs ---- */
+function vsFit(notes){ /* transpose a melody so it sits in the singer's range */
+  var ps = notes.filter(function(n){ return n.p; }).map(function(n){ return noteMidi(n.p); }), lo = Math.min.apply(null, ps), hi = Math.max.apply(null, ps), r = vsRange();
+  var shift = Math.round((r[0] + r[1]) / 2 - (lo + hi) / 2); if (hi + shift > r[1]) shift -= hi + shift - r[1]; if (lo + shift < r[0]) shift += r[0] - (lo + shift);
+  return shift; }
+function vsLane(title, sub, notes, bpm, id){
+  vsStopAll(); var shift = vsFit(notes), spb = 60 / (bpm || 90), lead = 2.5, t = 0, ev = [];
+  notes.forEach(function(n){ if (n.p) ev.push({m: noteMidi(n.p) + shift, t0: lead + n.beat * spb, t1: lead + (n.beat + n.len) * spb, ly: n.lyric || n.syl || "", hit: 0, frames: 0}); });
+  var end = ev.length ? ev[ev.length - 1].t1 + 1 : 4, ms = ev.map(function(e){ return e.m; }), lo = Math.min.apply(null, ms) - 3, hi = Math.max.apply(null, ms) + 3;
+  vsBody.innerHTML = '<div class="vscard">' + vsHead(sub, title, "Sing the bars as they reach the line. Your voice draws the pink line.") +
+    '<canvas id="vsLane" class="vslane" height="240"></canvas><div class="vslanebar"><span id="vsLaneScore">—</span><label><input type="checkbox" id="vsGuide" checked> guide melody</label></div>' +
+    vsBtn("lanego", "Start", "primary") + ' ' + vsBtn(id === "scale" ? "home" : "songs", "Back", "ghost") + '</div>';
+  var cv = document.getElementById("vsLane"), dpr = window.devicePixelRatio || 1, W = cv.clientWidth || 320, H = 240; cv.width = W * dpr; cv.height = H * dpr; var g = cv.getContext("2d"); g.scale(dpr, dpr);
+  var trail = [], dark = document.documentElement.getAttribute("data-theme") === "dark" || matchMedia("(prefers-color-scheme: dark)").matches;
+  var y = function(m){ return 16 + (hi - m) / (hi - lo) * (H - 46); }, px = 70, pps = 70;
+  function draw(now){
+    g.clearRect(0, 0, W, H); g.fillStyle = dark ? "#0f172a" : "#f8fafc"; g.fillRect(0, 0, W, H);
+    for (var m = Math.ceil(lo); m <= hi; m++){ if ([1, 3, 6, 8, 10].indexOf(m % 12) >= 0) continue; g.strokeStyle = m % 12 === 0 ? (dark ? "#334155" : "#cbd5e1") : (dark ? "#1e293b" : "#e2e8f0"); g.beginPath(); g.moveTo(0, y(m)); g.lineTo(W, y(m)); g.stroke();
+      if (m % 12 === 0 || m % 12 === 7){ g.fillStyle = dark ? "#64748b" : "#94a3b8"; g.font = "9px sans-serif"; g.fillText(midiName(m), 3, y(m) - 2); } }
+    ev.forEach(function(e){ var x0 = px + (e.t0 - now) * pps, x1 = px + (e.t1 - now) * pps; if (x1 < 0 || x0 > W) return;
+      var sc = e.frames ? e.hit / e.frames : -1; g.fillStyle = now > e.t1 ? (sc > 0.6 ? "#7bc96f" : sc > 0.3 ? "#ffd166" : "#ff8a7a") : (now >= e.t0 ? "#3a86ff" : "#8fd6ff");
+      g.fillRect(x0, y(e.m) - 6, Math.max(4, x1 - x0 - 2), 12); if (e.ly){ g.fillStyle = dark ? "#e2e8f0" : "#1e293b"; g.font = "bold 13px sans-serif"; g.fillText(e.ly, x0, H - 10); } });
+    g.strokeStyle = "#ff5a8a"; g.lineWidth = 3; g.beginPath(); var pen = false;
+    trail.forEach(function(p){ var x = px + (p[0] - now) * pps; if (x < 0){ return; } if (p[1] == null){ pen = false; return; } var yy = y(p[1]); if (!pen){ g.moveTo(x, yy); pen = true; } else g.lineTo(x, yy); }); g.stroke();
+    g.strokeStyle = dark ? "#fde047" : "#2b2d42"; g.lineWidth = 2; g.beginPath(); g.moveTo(px, 6); g.lineTo(px, H - 28); g.stroke();
+  }
+  draw(0);
+  vsSay(id === "scale" ? "Do, re, mi! Sing each bar as it reaches the line." : "I've moved this song into your range. Press start and sing when the bars reach the line.");
+  vsLaneState = {ev: ev, end: end, draw: draw, trail: trail, lo: lo, hi: hi, id: id, title: title, bpm: bpm};
+}
+var vsLaneState = null;
+function vsLaneGo(){
+  var S = vsLaneState; if (!S) return;
+  vsMicStart(function(ok){
+    var ctx = musCtx(); if (ctx.state === "suspended") ctx.resume();
+    var t0 = ctx.currentTime + 0.1, guide = document.getElementById("vsGuide").checked;
+    if (guide) S.ev.forEach(function(e){ musNote("piano", e.m, 0.1 + e.t0, Math.max(0.15, e.t1 - e.t0 - 0.05), 0.55); });
+    [0, 1, 2].forEach(function(k){ musNote("piano", 84, 0.1 + k * 0.6, 0.08, 0.35); });
+    S.trail.length = 0; S.ev.forEach(function(e){ e.hit = 0; e.frames = 0; });
+    if (!ok) document.getElementById("vsLaneScore").textContent = "No microphone: sing along with the guide (no score).";
+    vsStopLoop();
+    (function tick(){ var now = ctx.currentTime - t0, p = vsPitch(); if (!document.getElementById("vsLane")) return;
+      if (ok){ var adj = p; var cur = S.ev.filter(function(e){ return now >= e.t0 && now <= e.t1; })[0];
+        if (p != null && cur){ var off = vsOff(p, cur.m); adj = cur.m + off; cur.frames++; if (Math.abs(off) < 0.5) cur.hit++; }
+        else if (p != null){ var near = S.ev.reduce(function(a, e){ return Math.abs(e.t0 - now) < Math.abs(a.t0 - now) ? e : a; }, S.ev[0]); adj = near.m + vsOff(p, near.m); }
+        S.trail.push([now, adj]); if (S.trail.length > 600) S.trail.shift(); }
+      S.draw(now);
+      var done = S.ev.filter(function(e){ return e.frames; }), sc = done.length ? Math.round(done.reduce(function(a, e){ return a + Math.min(1, e.hit / e.frames / 0.8); }, 0) / done.length * 100) : 0;
+      if (ok) document.getElementById("vsLaneScore").textContent = "On pitch: " + sc + "%";
+      if (now > S.end){ vsLaneDone(ok ? sc : null); return; }
+      vsLoop = requestAnimationFrame(tick); })();
+  });
+}
+function vsLaneDone(sc){ vsStopAll(); var S = vsLaneState; vsLogMinutes(Math.max(1, Math.round(S.end / 60)));
+  if (sc != null && S.id !== "scale"){ VS.best = VS.best || {}; VS.best[S.id] = Math.max(VS.best[S.id] || 0, sc); vsSave(); }
+  var low = S.ev.filter(function(e){ return e.frames && e.hit / e.frames < 0.4; }), hiMiss = low.filter(function(e){ return e.m > (S.lo + S.hi) / 2; }).length;
+  var tip = sc == null ? "Sing along a few times, then try with the microphone for a score." : sc >= 80 ? "Beautiful! Try it without the guide melody." : hiMiss > low.length / 2 ? "The high notes slipped: breathe before them and keep the vowel tall." : low.length ? "A few notes wandered: hum the tricky phrase slowly first." : "Good! Do it once more and it'll stick.";
+  vsBody.innerHTML = '<div class="vscard">' + vsHead("Result · 結果", S.title, tip) + (sc != null ? '<div class="vsscore">' + sc + '<small>%</small></div><div class="vsstars">' + [50, 70, 85].map(function(th){ return '<i class="' + (sc >= th ? "on" : "") + '">★</i>'; }).join("") + '</div>' : '') +
+    vsBtn("laneagain", "Sing again", "primary") + ' ' + vsBtn(S.id === "scale" ? "home" : "songs", S.id === "scale" ? "Studio" : "More songs") + '</div>';
+  vsSay(tip, sc != null && sc >= 70 ? "eyes_happy" : "eyes_think"); }
+function vsScale(){ var notes = musParse("C4q D4q E4q F4q G4q A4q B4q C5h B4q A4q G4q F4q E4q D4q C4h"), names = ["ド", "レ", "ミ", "ファ", "ソ", "ラ", "シ", "ド", "シ", "ラ", "ソ", "ファ", "ミ", "レ", "ド"];
+  notes.filter(function(n){ return n.p; }).forEach(function(n, i){ n.lyric = names[i]; }); vsLane("Do-re-mi scale", "Scale · 音階", notes, 76, "scale"); }
+function vsSongs(){
+  vsStopAll(); vsSay("Pick a song. Sakura Sakura is a lovely one to start with.");
+  vsBody.innerHTML = '<div class="vscard">' + vsHead("Song practice · 歌の練習", "Pick a song", "Each song is moved into your range automatically. Lyrics show in hiragana where the song has them.") +
+    '<div class="vssongs">' + MUSIC_SONGS.map(function(s){ var b = (VS.best || {})[s.id]; return '<button type="button" class="vssong" data-vs="song" data-v="' + s.id + '"><b>' + esc_(s.title) + '</b><small lang="ja">' + esc_(s.jp) + '</small>' + (b != null ? '<em>best ' + b + '%</em>' : '') + '</button>'; }).join("") + '</div>' + vsBtn("home", "Studio", "ghost") + '</div>';
+}
+function vsSong(id){ var s = musSong(id); if (!s) return; var notes = musSongNotes(s);
+  if (!s.lyrics) notes.forEach(function(n){ if (n.p) n.lyric = DOREMI[n.p.charAt(0)] || ""; });
+  vsLane(s.title + (s.jp ? " · " + s.jp : ""), "Song practice · 歌", notes, s.bpm, s.id); }
+function vsAbout(){ vsStopAll();
+  vsBody.innerHTML = '<div class="vscard">' + vsHead("How to sing well · 上手に歌うコツ", "Five habits", "") + '<div class="vstips">' +
+    [["姿勢", "Posture", "Tall spine, loose shoulders, chin level. A slumped chest squeezes the breath."], ["腹式呼吸", "Breath from the belly", "Let the belly move out as you breathe in; your shoulders shouldn't rise."],
+     ["母音", "Clean vowels", "Japanese has five pure vowels. Hold the vowel, not the consonant: さ-く-ら is sa-ku-ra, each mora the same length."],
+     ["共鳴", "Resonance", "Hum first and feel the buzz in your lips and nose, then open into the vowel keeping that buzz."], ["休む", "Rest", "Stop if it hurts or you go hoarse. Water, sleep and short daily practice beat long sessions."]]
+      .map(function(t){ return '<div><b lang="ja">' + t[0] + '</b><span><strong>' + esc_(t[1]) + '</strong> ' + esc_(t[2]) + '</span></div>'; }).join("") + '</div>' + vsBtn("home", "Studio", "primary") + '</div>'; }
+
+/* ---- events ---- */
+vsBody.addEventListener("click", function(e){
+  var b = e.target.closest("[data-vs]"); if (!b) return; var a = b.getAttribute("data-vs"), v = b.getAttribute("data-v");
+  var ctx = musCtx(); if (ctx && ctx.state === "suspended") ctx.resume();
+  if (a === "next") vsOnboard(vsOb.i + 1);
+  else if (a === "goal" || a === "exp"){ VS[a] = v; vsSave(); vsOnboard(vsOb.i + 1); }
+  else if (a === "time"){ VS.minutes = +v; vsSave(); vsOnboard(vsOb.i + 1); }
+  else if (a === "mic"){ vsMicStart(function(ok){ if (!ok){ document.getElementById("vsNow").textContent = "Microphone blocked. You can still practise; scores need the mic."; return; }
+      b.textContent = "Listening ✓"; vsStopLoop();
+      (function tick(){ var lv = document.getElementById("vsLevel"); if (!lv) return; var p = vsPitch(); lv.style.width = Math.min(100, (VMIC.level || 0) * 600) + "%";
+        document.getElementById("vsNow").textContent = p != null ? vsNoteName(p) : "…"; if (p != null && !document.querySelector('[data-vs="micok"]')){ b.insertAdjacentHTML("afterend", ' ' + vsBtn("micok", "I hear you! Next", "primary")); }
+        vsLoop = requestAnimationFrame(tick); })(); }); }
+  else if (a === "micok" || a === "skipmic") vsOnboard(VS_STEPS.indexOf("low"));
+  else if (a === "keep"){ var st = VS_STEPS[vsOb.i];
+    if (st === "low"){ VS.low = VS.tmpLow || VS.low || 48; } else { VS.high = VS.tmpHigh || VS.high || Math.max((VS.low || 48) + 12, 67); }
+    if (VS.high && VS.low && VS.high - VS.low < 7) VS.high = VS.low + 12; vsSave(); vsOnboard(vsOb.i + 1); }
+  else if (a === "playlo"){ var r = vsRange(); [7, 5, 4, 2, 0].forEach(function(s, k){ musNote("hum", r[0] + s, k * 0.5, 0.5, 0.8); }); }
+  else if (a === "playhi"){ r = vsRange(); [-7, -5, -4, -2, 0].forEach(function(s, k){ musNote("hum", r[1] + s, k * 0.5, 0.5, 0.8); }); }
+  else if (a === "home") vsHome();
+  else if (a === "redo"){ VS.onboarded = false; vsSave(); vsOnboard(0); }
+  else if (a === "warm") vsWarm(0);
+  else if (a === "wplay") vsWarmPlay(+vsBody.getAttribute("data-wi"));
+  else if (a === "wnext") vsWarm(+vsBody.getAttribute("data-wi") + 1);
+  else if (a === "wdone"){ vsSay("Warmed up! Now your voice is ready."); vsHome(); }
+  else if (a === "match") vsMatch();
+  else if (a === "again"){ if (vsPM && vsPM.target != null) musNote("hum", vsPM.target, 0.05, 1.3, 0.9); }
+  else if (a === "skip") vsNextTarget();
+  else if (a === "scale") vsScale();
+  else if (a === "songs") vsSongs();
+  else if (a === "song") vsSong(v);
+  else if (a === "lanego"){ b.disabled = true; b.textContent = "Singing…"; vsLaneGo(); }
+  else if (a === "laneagain"){ var S = vsLaneState; if (S.id === "scale") vsScale(); else vsSong(S.id); }
+  else if (a === "range"){ vsOnboard(VS_STEPS.indexOf("low")); }
+  else if (a === "about") vsAbout();
+});
+function openVocal(){ setHeader("Vocal Studio", "Singing"); showView("vocal", {backTo: "hub"}); if (VS.onboarded) vsHome(); else vsOnboard(0); }
+var _vsShowView = showView;
+showView = function(name, opts){ if (name !== "vocal") vsStopAll(); return _vsShowView(name, opts); };
+document.getElementById("hubCardVocal").addEventListener("click", openVocal);
+/* ---- end round 16 ---- */
+
+
 function openTeacherLib(secId){
   teacherSec = secId;
   renderTeacherLib();

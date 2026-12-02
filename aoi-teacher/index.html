@@ -911,6 +911,7 @@ svg .barrow{stroke-dasharray:1 1; animation:bdraw 6s ease-in-out 1.4s infinite;}
 @keyframes ptag{from{opacity:0; transform:translate(-50%,-30%);} to{opacity:1; transform:translate(-50%,-50%);}}
 .pcard figcaption{padding:9px 12px 10px; color:#e5e7eb; font-size:12.5px; line-height:1.45; display:flex; flex-direction:column; gap:3px;}
 .pcard figcaption small{color:#94a3b8; font-size:10.5px;}
+.dishph{margin-bottom:10px;} .dishph .pimg{aspect-ratio:16/9;}
 .ppair{display:grid; grid-template-columns:1fr 1fr; gap:8px;} .ppair .pimg{aspect-ratio:1/1;}
 .pstats{display:flex; gap:8px; margin-top:10px;} .pstat{flex:1; padding:9px 10px; border-radius:12px!important; background:var(--surface-2); border:1px solid var(--line); opacity:0; animation:ainUp .5s ease-out forwards;}
 .pstat b{display:block; font-size:17px; font-weight:800;} .pstat small{font-size:11px; color:var(--muted);}
@@ -4134,11 +4135,17 @@ function startCookAlong(r, backTo){
     finish: function(vis){ cookFinish(r, vis); }});
   jpApplyRomaji();
 }
+/* A photo of the finished dish for each recipe (Flickr, Creative Commons; credited on the card). */
+var DISH_PHOTO = {"garlic-butter-pasta": ["food_garlic_butter_pasta.jpg", "What you're making. (This one adds broccoli.)", "MattCC716, Flickr", "CC BY-SA 2.0"], "veggie-stir-fry": ["food_veggie_stir_fry.jpg", "What you're making. (This photo's stir-fry has chicken too; ours is all vegetables.)", "flippinyank, Flickr", "CC BY 2.0"], "basic-pancakes": ["food_basic_pancakes.jpg", "What you're making.", "goldentruffleblog, Flickr", "CC BY 2.0"], "simple-fried-rice": ["food_simple_fried_rice.jpg", "What you're making.", "fakelvis, Flickr", "CC BY-SA 2.0"], "roasted-sheet-pan-veg": ["food_roasted_sheet_pan_veg.jpg", "What you're making.", "pdstahl, Flickr", "CC BY-SA 2.0"], "miso-soup": ["food_miso_soup.jpg", "What you're making.", "stu_spivack, Flickr", "CC BY-SA 2.0"], "veg-chicken-soup": ["food_veg_chicken_soup.jpg", "What you're making.", "cajsa.lilliehook, Flickr", "CC BY-SA 2.0"], "dorayaki": ["food_dorayaki.jpg", "What you're making.", "yoshing_BT, Flickr", "CC BY 2.0"], "shiratama": ["food_shiratama.jpg", "What you're making.", "Andrea_Nguyen, Flickr", "CC BY 2.0"], "strawberry-parfait": ["food_strawberry_parfait.jpg", "What you're making.", "City Foodsters, Flickr", "CC BY 2.0"], "meatballs": ["food_meatballs.jpg", "What you're making.", "jeffreyw, Flickr", "CC BY 2.0"]};
+function dishPhoto(r){
+  var p = DISH_PHOTO[r.id]; if (!p) return "";
+  return '<figure class="pcard dishph"><div class="pimg"><img src="images/photos/' + p[0] + '" alt="' + esc_(r.title) + '" onerror="photoFallback(this)"></div><figcaption><span>' + esc_(p[1]) + '</span><small>Photo: ' + esc_(p[2]) + ' \u00b7 ' + esc_(p[3]) + '</small></figcaption></figure>';
+}
 function cookBeats(r, J){
   var beats = [{
     text: "Let's make " + r.title + "! First gather everything \u2014 tick each one off as you get it out.",
     voice: "cook_start", pose: "present_l", eyes: "eyes_happy",
-    visual: '<div class="lcard"><div class="ctag">' + esc_(r.title) + (J ? ' \u00b7 <span lang="ja">' + esc_(J.title) + '</span>' : '') + ' \u00b7 Ingredients</div><div class="ingr">' +
+    visual: dishPhoto(r) + '<div class="lcard"><div class="ctag">' + esc_(r.title) + (J ? ' \u00b7 <span lang="ja">' + esc_(J.title) + '</span>' : '') + ' \u00b7 Ingredients</div><div class="ingr">' +
       r.ingredients.map(function(x){ return '<label><input type="checkbox"><span>' + esc_(x) + '</span></label>'; }).join("") + '</div></div>'
   }];
   r.steps.forEach(function(st, i){
@@ -4150,7 +4157,7 @@ function cookBeats(r, J){
   return beats;
 }
 function cookFinish(r, vis){
-      vis.innerHTML = '<div class="lcard">' + lessonHero("pot", "Enjoy your " + r.title + "!", "That's every step. Tap her to cook it again.", []) +
+      vis.innerHTML = dishPhoto(r) + '<div class="lcard">' + lessonHero("pot", "Enjoy your " + r.title + "!", "That's every step. Tap her to cook it again.", []) +
         '<div class="lbtns">' + (chatAvailable() ? '<button class="btn" id="cookAskBtn" type="button">Ask Aoi about it</button>' : '') +
         '<button class="btn primary" id="cookMoreBtn" type="button">More recipes</button></div></div>';
       var ask = document.getElementById("cookAskBtn");

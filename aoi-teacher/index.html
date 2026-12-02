@@ -6421,13 +6421,31 @@ function realPlate(n, alt, cap){
 
 /* --- Life & Skills and Music Production: narrated lessons with quizzes --- */
 function flowSvg(nodes, colors){
-  var w = 340, n = nodes.length, bw = Math.min(96, (w - 10) / n - 10), out = '<svg class="sci cute" viewBox="0 0 ' + w + ' 90" role="img" aria-label="' + esc_(nodes.join(" to ")) + '">' +
-    '<defs><marker id="fa" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#2b2d42"/></marker></defs>';
+  /* Side by side when every label fits its box; otherwise a vertical list of numbered steps, so no
+     label is ever cut off. Character width is estimated for the 11px bold UI font. */
+  var w = 340, n = nodes.length, bw = Math.min(96, (w - 10) / n - 10), cw = 6.6;
+  var fits = nodes.every(function(t){ return t.length * (t.length > 11 ? cw * 0.86 : cw) <= bw - 6; });
+  var defs = '<defs><marker id="fa" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#2b2d42"/></marker>' +
+    '<filter id="fsh" x="-10%" y="-20%" width="120%" height="150%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.4" flood-color="#1b1f3a" flood-opacity=".22"/></filter></defs>';
+  var out;
+  if (fits){
+    out = '<svg class="sci cute" viewBox="0 0 ' + w + ' 90" role="img" aria-label="' + esc_(nodes.join(" to ")) + '">' + defs;
+    nodes.forEach(function(t, i){
+      var x = 5 + i * (w - 10) / n, c = colors[i % colors.length];
+      out += '<rect filter="url(#fsh)" x="' + x + '" y="22" width="' + bw + '" height="46" rx="12" fill="' + c + '" stroke="#2b2d42" stroke-width="2"/>' +
+        '<text x="' + (x + bw / 2) + '" y="49" text-anchor="middle" font-size="' + (t.length > 11 ? 9.5 : 11) + '" font-weight="800" fill="#2b2d42">' + esc_(t) + '</text>';
+      if (i < n - 1) out += '<line x1="' + (x + bw + 1) + '" y1="45" x2="' + (5 + (i + 1) * (w - 10) / n - 3) + '" y2="45" stroke="#2b2d42" stroke-width="2" marker-end="url(#fa)"/>';
+    });
+    return out + '</svg>';
+  }
+  var row = 40, h = 12 + n * row;
+  out = '<svg class="sci cute" viewBox="0 0 ' + w + ' ' + h + '" role="img" aria-label="' + esc_(nodes.join(" to ")) + '">' + defs;
   nodes.forEach(function(t, i){
-    var x = 5 + i * (w - 10) / n, c = colors[i % colors.length];
-    out += '<rect x="' + x + '" y="22" width="' + bw + '" height="46" rx="12" fill="' + c + '" stroke="#2b2d42" stroke-width="2"/>' +
-      '<text x="' + (x + bw / 2) + '" y="49" text-anchor="middle" font-size="' + (t.length > 11 ? 9.5 : 11) + '" font-weight="800" fill="#2b2d42">' + esc_(t) + '</text>';
-    if (i < n - 1) out += '<line x1="' + (x + bw + 1) + '" y1="45" x2="' + (5 + (i + 1) * (w - 10) / n - 3) + '" y2="45" stroke="#2b2d42" stroke-width="2" marker-end="url(#fa)"/>';
+    var y = 8 + i * row, c = colors[i % colors.length];
+    out += '<g filter="url(#fsh)"><rect x="40" y="' + y + '" width="292" height="30" rx="15" fill="#fff" stroke="#2b2d42" stroke-width="1.8"/><rect x="40" y="' + y + '" width="292" height="30" rx="15" fill="' + c + '" fill-opacity=".55"/></g>' +
+      '<circle cx="22" cy="' + (y + 15) + '" r="13" fill="' + c + '" stroke="#2b2d42" stroke-width="2"/><text x="22" y="' + (y + 19.5) + '" text-anchor="middle" font-size="12" font-weight="800" fill="#2b2d42">' + (i + 1) + '</text>' +
+      '<text x="54" y="' + (y + 19.5) + '" font-size="' + (t.length > 40 ? 10 : 11.5) + '" font-weight="800" fill="#2b2d42">' + esc_(t) + '</text>';
+    if (i < n - 1) out += '<line x1="22" y1="' + (y + 29) + '" x2="22" y2="' + (y + row - 2) + '" stroke="#2b2d42" stroke-width="2" marker-end="url(#fa)"/>';
   });
   return out + '</svg>';
 }
@@ -8490,6 +8508,24 @@ var ECONOMICS = [
         ["Profit equals…", ["revenue minus costs", "costs minus revenue", "revenue plus costs", "tax"], 0, "Money in minus money out."]]}
 ];
 infoSubject("eco", "Economics", ECONOMICS);
+/* ---------- Round 15c: real photos for the Economics lessons ---------- */
+PHOTO.eco_tuna = ["eco_tuna.jpg", "A tuna auction in Tokyo: buyers check each fish, then bid, and the price lands where demand meets supply. (The market moved from Tsukiji to Toyosu in 2018.)", "Mustang Joe, Flickr", "CC0"];
+PHOTO.eco_yen = ["eco_yen.jpg", "Japanese yen notes (older designs) beside a British £20 note: two currencies, two values. New yen notes came out in July 2024.", "Mr Wabu, Flickr", "CC BY-SA 2.0"];
+PHOTO.eco_yen2 = ["eco_yen2.jpg", "¥1,000, ¥5,000 and ¥10,000 notes (older designs). How many dollars or euros they buy changes every day.", "cogdogblog, Flickr", "CC0"];
+PHOTO.eco_boj = ["eco_boj.jpg", "The Bank of Japan's head office in Nihonbashi, Tokyo, which sets Japan's interest rates.", "Guwashi999, Flickr", "CC BY 2.0"];
+PHOTO.eco_port = ["eco_port.jpg", "Yokohama's container terminal: ships, cranes and stacks of containers carry Japan's trade.", "yuukin, Flickr", "CC BY 2.0"];
+PHOTO.eco_tse = ["eco_tse.jpg", "The Tokyo Stock Exchange, where the shares behind the Nikkei 225 are traded.", "Dick Thomas Johnson, Flickr", "CC BY 2.0"];
+var ECO_VIS = {
+  ec_supply: [function(o){ return hisVS(photoCard("eco_tuna", [[50, 12, "市場 a market"]]), o()); }],
+  ec_money: [function(o){ return hisVS(photoCard("eco_yen", [[50, 12, "お金 money"]]), o()); },
+    function(o){ return hisVS(photoCard("eco_boj", [[50, 12, "日本銀行 Bank of Japan"]]), o()); }],
+  ec_trade: [function(o){ return hisVS(photoCard("eco_port", [[50, 12, "Port of Yokohama"]]), o()); },
+    function(o){ return hisVS(photoCard("eco_yen2", [[50, 12, "円 yen"]]), o()); }, null,
+    function(o){ return hisVS(photoCard("eco_tse", [[50, 12, "東証 Tokyo Stock Exchange"]]), o()); }]
+};
+ECONOMICS.forEach(function(L){ var V = ECO_VIS[L.id]; if (!V) return;
+  L.beats.forEach(function(b, i){ var f = V[i], orig = b.visual; if (!f) return; b.visual = function(){ return f(orig || function(){ return ""; }); }; }); });
+/* ---- end round 15c ---- */
 
 var GEOGRAPHY = [
  {id:"ge_earth", title:"Continents and oceans", icon:"globe", blurb:"The seven continents, the five oceans, and the biggest, longest and highest places on Earth.",

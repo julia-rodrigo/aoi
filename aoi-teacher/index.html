@@ -9610,6 +9610,32 @@ var SURVIVAL = [
   quiz:[["If you meet a bear, you should…", ["Back away slowly, facing it", "Run as fast as you can", "Turn your back and walk", "Climb the nearest tree"], 0, "Bear spray is the best defence."], ["Giant hornets are most aggressive…", ["From late summer into autumn", "In midwinter", "Only at night", "Only in spring"], 0, "Wear light colours."], ["When can you eat a wild mushroom?", ["Only when an expert has named it for certain", "When it smells nice", "When animals eat it", "When it's brightly coloured"], 0, "Deadly ones look like tasty ones."]]}
 ];
 infoSubject("surv", "Survival Skills", SURVIVAL);
+/* ---------- Round 17b: Survival photos ---------- */
+/* Photos for the Survival lessons (Flickr, Creative Commons or public domain, credited on each card). */
+PHOTO.sv_boil = ["sv_boil.jpg", "Boiling water on a little camp stove: a rolling boil for one minute makes it safe.", "eggrole, Flickr", "CC BY 2.0"];
+PHOTO.sv_tablets = ["sv_tablets.jpg", "Water purification tablets, here a box sent by an aid agency. Follow the packet and wait the full time.", "PWRDF, Flickr", "CC BY 2.0"];
+PHOTO.sv_filter = ["sv_filter.jpg", "A clear mountain stream. It looks clean, but it can still carry germs.", "arunpnair, Flickr", "CC BY-SA 2.0"];
+PHOTO.sv_tarp = ["sv_tarp.jpg", "A tarp pitched low against the weather on the Chilkoot Trail.", "Umnak, Flickr", "CC BY-SA 2.0"];
+PHOTO.sv_debris = ["sv_debris.jpg", "A debris hut: a frame of sticks piled thick with leaves keeps body heat in.", "JustTooLazy, Flickr", "CC BY 2.0"];
+PHOTO.sv_fire = ["sv_fire.jpg", "A teepee fire: thin sticks lean together over the tinder and catch fast.", "mikemol, Flickr", "CC BY 2.0"];
+PHOTO.sv_ferro = ["sv_ferro.jpg", "A ferro rod throws hot sparks, even when wet.", "particlem, Flickr", "CC BY 2.0"];
+PHOTO.sv_compass = ["sv_compass.jpg", "Map and compass: know where you are before you're lost.", "kevingessner, Flickr", "CC BY 2.0"];
+PHOTO.sv_mirror = ["sv_mirror.jpg", "A signal mirror: aim the flash through the sighting hole at an aircraft or ship.", "signal mirror, Flickr", "CC0"];
+PHOTO.sv_cpr = ["sv_cpr.jpg", "Practising CPR on training manikins at a Red Cross class.", "peretzp, Flickr", "CC BY-SA 2.0"];
+PHOTO.sv_tsunami = ["sv_tsunami.jpg", "A tsunami evacuation route sign: follow the arrows uphill.", "epugachev, Flickr", "CC BY 2.0"];
+PHOTO.sv_bear = ["sv_bear.jpg", "A Hokkaido brown bear, ヒグマ, at Noboribetsu.", "bryan..., Flickr", "CC BY-SA 2.0"];
+PHOTO.sv_blackbear = ["sv_blackbear.jpg", "An Asian black bear, ツキノワグマ: look for the pale crescent on its chest.", "cattan2011, Flickr", "CC BY 2.0"];
+PHOTO.sv_hornet = ["sv_hornet.jpg", "オオスズメバチ, the Japanese giant hornet, up to about 4 cm long.", "urasimaru, Flickr", "CC BY-SA 2.0"];
+PHOTO.sv_mushroom = ["sv_mushroom.jpg", "Fly agaric, Amanita muscaria: beautiful, and poisonous.", "Bernard Spragg, Flickr", "CC0"];
+PHOTO.sv_aed = ["sv_aed.jpg", "An AED sign in a Japanese station. Open the box and the machine talks you through it.", "halfrain, Flickr", "CC BY-SA 2.0"];
+PHOTO.sv_tick = ["sv_tick.jpg", "A tick, enlarged: they're only a few millimetres long before feeding.", "loarie, Flickr", "CC BY 2.0"];
+PHOTO.sv_trail = ["sv_trail.jpg", "Daisetsuzan National Park, Hokkaido: beautiful, remote, and worth telling someone your plan.", "Dimitry B, Flickr", "CC BY 2.0"];
+PHOTO.sv_firstaid = ["sv_firstaid.jpg", "A small first-aid kit: dressings, gloves and tape for pressing on a wound.", "karen.tkr, Flickr", "CC BY 2.0"];
+PHOTO.sv_bearbell = ["sv_bearbell.jpg", "A bear bell, クマよけ鈴: its jingle tells bears you're coming.", "GR167, Flickr", "public domain"];
+var SV_EXTRA = {sv_basics: {4: "sv_trail"}, sv_aid: {3: "sv_aed"}, sv_wild: {4: "sv_tick"}};
+SURVIVAL.forEach(function(L){ var X = SV_EXTRA[L.id]; if (!X) return;
+  L.beats.forEach(function(b, i){ if (!X[i]) return; var orig = b.visual; b.visual = function(){ return hisVS(photoCard(X[i]), orig ? orig() : ""); }; }); });
+/* ---- end round 17b ---- */
 /* ---- end round 17 ---- */
 
 var TEACHER_SECTIONS = [

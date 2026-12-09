@@ -1150,9 +1150,94 @@ svg .barrow{stroke-dasharray:1 1; animation:bdraw 6s ease-in-out 1.4s infinite;}
 .btn.big{padding:13px 18px; font-size:15px; width:100%;}
 @media (prefers-reduced-motion: reduce){ .vshero, .vswarm .vsorb{animation:none!important;} }
 /* ---- end round 16 css ---- */
-
-
-
+/* ---- Round 18: My Plan ---- */
+#view-plan{--pl-body:#23712a;--pl-bodyb:#e2f3df;--pl-music:#5a45b8;--pl-musicb:#ebe7fb;--pl-home:#8a5600;--pl-homeb:#fbeed6;--pl-work:#1f5bb0;--pl-workb:#e1ebf9;--pl-art:#a1296b;--pl-artb:#fbe6f0;--pl-rest:#1d6f69;--pl-restb:#dff2f0;--pl-ok:#23712a;--pl-warn:#a33a14;}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) #view-plan{--pl-body:#73d16c;--pl-bodyb:#1b2b1d;--pl-music:#ab9df2;--pl-musicb:#24213a;--pl-home:#eaa53c;--pl-homeb:#2c2418;--pl-work:#78aef2;--pl-workb:#1a2433;--pl-art:#f39ac4;--pl-artb:#33202a;--pl-rest:#6fd0c8;--pl-restb:#182c2a;--pl-ok:#73d16c;--pl-warn:#f2936b;} }
+:root[data-theme="dark"] #view-plan{--pl-body:#73d16c;--pl-bodyb:#1b2b1d;--pl-music:#ab9df2;--pl-musicb:#24213a;--pl-home:#eaa53c;--pl-homeb:#2c2418;--pl-work:#78aef2;--pl-workb:#1a2433;--pl-art:#f39ac4;--pl-artb:#33202a;--pl-rest:#6fd0c8;--pl-restb:#182c2a;--pl-ok:#73d16c;--pl-warn:#f2936b;}
+#planBody{display:flex; flex-direction:column; gap:10px;}
+#planBody .pl-body{background:var(--pl-bodyb); color:var(--pl-body);} #planBody .pl-music{background:var(--pl-musicb); color:var(--pl-music);}
+#planBody .pl-home{background:var(--pl-homeb); color:var(--pl-home);} #planBody .pl-work{background:var(--pl-workb); color:var(--pl-work);}
+#planBody .pl-art{background:var(--pl-artb); color:var(--pl-art);} #planBody .pl-rest{background:var(--pl-restb); color:var(--pl-rest);}
+.pltabs{display:flex; gap:6px; overflow-x:auto; scrollbar-width:none; padding-bottom:2px;}
+.pltabs button{flex:none; font:inherit; font-weight:800; font-size:13.5px; min-height:40px; padding:0 14px; border:2px solid var(--line); background:var(--surface); color:var(--fg); cursor:pointer;}
+.pltabs button[aria-selected="true"]{background:var(--fg); color:var(--bg); border-color:var(--fg);}
+.plhead{display:flex; align-items:center; gap:8px; justify-content:space-between; flex-wrap:wrap;}
+.plsub{margin:0; color:var(--muted); font-size:12.5px; line-height:1.45; flex:1 1 180px;}
+.plhb{display:flex; gap:6px;}
+.btn.plsm{padding:6px 12px; font-size:12.5px;}
+.plprog{display:flex; align-items:center; gap:10px; font-size:13px; padding:8px 12px; border:2px solid var(--line); background:var(--surface);}
+.plbar{flex:1; height:8px; background:var(--line);} .plbar i{display:block; height:100%; background:var(--pl-ok); transition:width .25s;}
+.plchips{display:flex; flex-wrap:wrap; gap:6px;}
+.plchip{border:0; padding:0 10px; min-height:32px; font:inherit; font-size:12.5px; font-weight:700; cursor:pointer;}
+.plchips.f .plchip:not([aria-pressed="true"]){opacity:.4;}
+.plcard{background:var(--surface); border:2px solid var(--line); padding:12px 14px; display:flex; flex-direction:column; gap:8px;}
+.plcard h2{font-size:13px; font-weight:800; color:var(--muted); margin:0; font-family:var(--font-mono); letter-spacing:.02em;}
+.plcard p{margin:0; font-size:13.5px; line-height:1.5;}
+.plsec{display:flex; align-items:center; justify-content:space-between; gap:8px; margin-top:6px;}
+.plsec h3{margin:0; font-size:13px; font-weight:800; color:var(--muted); flex:1;}
+.plplus{width:34px; height:34px; border:2px dashed var(--muted); background:none; color:var(--muted); font-size:18px; line-height:1; cursor:pointer; flex:none;}
+.plitems{display:flex; flex-direction:column; gap:6px;}
+.plrow{display:block;}
+.plit{display:flex; align-items:center; gap:10px; width:100%; border:0; padding:10px 12px; min-height:50px; text-align:left; font:inherit; font-size:15px; font-weight:700; cursor:pointer; touch-action:pan-y;}
+.plem{font-size:18px; flex:none;}
+.pltx{flex:1; overflow-wrap:anywhere;} .pltx small{display:block; font-size:12px; font-weight:400; opacity:.85; margin-top:2px;}
+.plloc{font-size:11px; font-weight:800; letter-spacing:.04em; opacity:.75; margin-right:5px;}
+.plbox{flex:none; width:22px; height:22px; border:2px solid currentColor; opacity:.8; display:grid; place-items:center;}
+.plit.done .plbox{background:currentColor; opacity:1;}
+.plit.done .plbox::after{content:""; width:6px; height:11px; border:solid var(--surface); border-width:0 2.5px 2.5px 0; transform:rotate(45deg) translate(-1px,-1px);}
+.plit.done .pltx, .plit.done .plem{opacity:.5;} .plit.done .pltx{text-decoration:line-through;}
+.plx{flex:none; width:28px; height:28px; display:grid; place-items:center; background:color-mix(in srgb, currentColor 18%, transparent);}
+.plstc{flex:none; font-size:12px; font-weight:800; padding:5px 9px; background:color-mix(in srgb, currentColor 16%, transparent);}
+.plsteps{display:grid; gap:2px; padding:4px 12px; border:2px solid var(--line); border-top:0; background:var(--surface);}
+.plst, .plhab{display:flex; align-items:center; gap:10px; min-height:40px; border:0; background:none; padding:0; text-align:left; font:inherit; font-size:14px; width:100%; color:var(--fg); cursor:pointer; touch-action:pan-y;}
+.plck{width:20px; height:20px; border:2px solid var(--muted); flex:none; display:grid; place-items:center;}
+.plst.on .plck, .plhab.on .plck{background:var(--pl-ok); border-color:var(--pl-ok);}
+.plst.on .plck::after, .plhab.on .plck::after{content:""; width:8px; height:5px; border:2px solid var(--surface); border-top:0; border-right:0; transform:rotate(-45deg) translate(1px,-1px);}
+.plst.on span:last-child, .plhab.on .plht{color:var(--muted); text-decoration:line-through;}
+.plrm{margin-left:auto; color:var(--muted);}
+.plhabits{display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap:0 14px;}
+.plslot{display:grid; grid-template-columns:58px minmax(0,1fr); gap:8px; align-items:start;}
+.pltm{font-size:12.5px; color:var(--muted); text-align:right; padding-top:15px; white-space:nowrap; font-variant-numeric:tabular-nums;}
+.plslot.now .pltm{color:var(--pl-ok); font-weight:800;} .plslot.now .plit{box-shadow:0 0 0 3px var(--pl-ok);}
+.plclash{font-size:12px; color:var(--pl-warn); margin:3px 0 0 4px;}
+.plday{display:grid; grid-template-columns:58px minmax(0,1fr); gap:8px; padding:10px 0; border-bottom:2px solid var(--line);}
+.plday.now{background:var(--surface-2);}
+.pldn{font-weight:800; padding-top:6px; display:flex; flex-direction:column; align-items:flex-start; gap:5px; font-size:15px;}
+.pldn small{font-size:12px; color:var(--muted);} .pltoday{font-size:11px; font-weight:800; color:var(--pl-ok);}
+.plempty{color:var(--muted); font-size:13px; margin:0; padding:6px 0;}
+.plph{display:flex; gap:6px;}
+.plph button{flex:1; min-height:44px; border:2px solid var(--line); background:var(--surface); color:var(--fg); font:inherit; font-size:13px; font-weight:700; cursor:pointer;}
+.plph button[aria-pressed="true"]{border-color:var(--pl-ok); box-shadow:inset 0 0 0 1px var(--pl-ok);} .plph small{display:block; font-size:11px; color:var(--muted); font-weight:400;}
+.pladd{display:grid; gap:8px; padding:12px; border:2px solid var(--accent); background:var(--surface);}
+.pladd input, .pladd select, .pladd textarea, .plmini input, .plmini select, .plimp textarea{width:100%; min-height:42px; border:2px solid var(--line); background:var(--bg); color:var(--fg); padding:0 10px; font:inherit; font-size:15px;}
+.pladd textarea, .plimp textarea{min-height:90px; padding:8px 10px; resize:vertical;}
+.plfr{display:flex; gap:8px;} .plfr > *{flex:1;}
+.plpick{display:flex; flex-wrap:wrap; gap:6px;} .plpick .plchip{opacity:.45;} .plpick .plchip[aria-pressed="true"]{opacity:1; box-shadow:inset 0 0 0 2px currentColor;}
+.plbtns{display:flex; gap:8px; justify-content:flex-end; flex-wrap:wrap;} .plbtns.left{justify-content:flex-start;}
+.btn.pldel{color:var(--pl-warn); margin-right:auto;}
+.plmini{display:flex; gap:8px; flex-wrap:wrap;} .plmini input, .plmini select{flex:1 1 140px;} .plmini .plts{flex:0 1 80px;}
+.plclock{font-size:clamp(40px, 12vw, 52px); font-weight:800; font-variant-numeric:tabular-nums; font-family:var(--font-mono); line-height:1.05;}
+.plmsg{font-size:14px;}
+.plpresets{display:flex; gap:6px; flex-wrap:wrap;}
+.plpresets button{min-height:38px; padding:0 12px; border:2px solid var(--line); background:none; color:var(--fg); font:inherit; font-size:13px; cursor:pointer;}
+.plpresets button[aria-pressed="true"]{background:var(--pl-artb); color:var(--pl-art); border-color:var(--pl-art); font-weight:800;}
+.pltips{margin:0; padding-left:18px; font-size:13.5px; line-height:1.5;} .pltips li{margin:3px 0;}
+.plchk{border:2px solid var(--line); background:var(--surface); padding:10px 12px; display:grid; gap:8px;}
+.plchh{display:flex; flex-wrap:wrap; gap:2px 8px; align-items:baseline;} .plchh span{color:var(--muted); font-size:13px;} .plchh .plok{color:var(--pl-ok); font-weight:800;}
+.plchc{display:flex; flex-wrap:wrap; gap:8px; align-items:center;}
+.pldots{display:flex; gap:5px; margin-right:auto; align-items:center;} .pldots i{width:15px; height:15px; border:2px solid var(--pl-music);} .pldots i.on{background:var(--pl-music);} .pldots span{font-size:12px; color:var(--muted); margin-left:4px;}
+.plspd{display:flex; gap:6px;} .plspd button{flex:1; min-height:38px; border:2px solid var(--line); background:none; color:var(--fg); font:inherit; font-size:13px; cursor:pointer;}
+.plspd button[aria-pressed="true"]{background:var(--pl-musicb); color:var(--pl-music); border-color:var(--pl-music); font-weight:800;}
+.plsg{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.1fr); gap:4px 10px; align-items:center; padding:8px 0; border-top:2px solid var(--line);} .plsg small{grid-column:1/-1; color:var(--muted); font-size:12px;}
+.plguide{border-color:var(--accent); background:color-mix(in srgb, var(--accent) 8%, var(--surface));}
+.plgnow{font-size:17px!important; font-weight:800;}
+.plimp summary{cursor:pointer; font-weight:800; font-size:13px;}
+.plfoot{margin-top:6px;}
+#plToast{position:fixed; left:50%; bottom:max(20px, env(safe-area-inset-bottom,0px)); transform:translate(-50%,160%); visibility:hidden; background:var(--fg); color:var(--bg); padding:6px 6px 6px 14px; display:flex; gap:10px; align-items:center; z-index:60; max-width:calc(100% - 32px); transition:transform .25s, visibility .25s; font-size:14px;}
+#plToast.show{transform:translate(-50%,0); visibility:visible;}
+#plToast button{background:none; border:0; color:inherit; font:inherit; font-weight:800; min-height:38px; padding:0 10px; text-decoration:underline; cursor:pointer;}
+@media (prefers-reduced-motion: reduce){ #plToast, .plbar i{transition:none;} }
+/* ---- end round 18 css ---- */
 /* ---- Round 9: word photos, picture quiz, Aoi's Day, the Marine lesson ---- */
 .wpic{margin:0 0 10px; border-radius:14px!important; overflow:hidden; background:#0b1220; box-shadow:0 6px 18px rgba(2,6,23,.25);}
 .wpic img{display:block; width:100%; aspect-ratio:4/3; object-fit:cover; animation:kenburns 14s ease-in-out infinite alternate;}
@@ -1375,6 +1460,9 @@ svg .afade{animation:afade .5s ease-out both;}
       <button class="hubcard g-card g-jp" id="hubCardRead" type="button">
 <span class="hic" data-ico="book"></span><span class="hbody"><small>Read First</small><h3>A Line Every Hour</h3><p>Read today’s story line yourself, then tap to hear Aoi.</p></span>
 </button>
+<button class="hubcard g-card g-life" id="hubCardPlan" type="button">
+<span class="hic" data-ico="check"></span><span class="hbody"><small>My Plan</small><h3>Plan My Day with Aoi</h3><p>Routine, habits, waltz and back care, piano blocks, read-aloud and speaking, with Aoi guiding.</p></span>
+</button>
 <button class="hubcard g-card g-jp" id="hubCardVocal" type="button">
 <span class="hic" data-ico="note"></span><span class="hbody"><small>Vocal Studio</small><h3>Train Your Voice</h3><p>Find your range, warm up, match pitch and sing Japanese songs on a live pitch line.</p></span>
 </button>
@@ -1488,6 +1576,7 @@ svg .afade{animation:afade .5s ease-out both;}
   <!-- READ FIRST: one line an hour from today's story; Aoi reads it only when you tap -->
   <div id="view-read" hidden><div id="readBody"></div></div>
   <div id="view-vocal" hidden><div id="vocalBody"></div></div>
+  <div id="view-plan" hidden><div id="planBody"></div></div>
 
   <div id="view-daytrip" hidden>
     <div class="jpTopline">
@@ -2827,6 +2916,7 @@ var views = {
   japanese: document.getElementById("view-japanese"),
   read: document.getElementById("view-read"),
   vocal: document.getElementById("view-vocal"),
+  plan: document.getElementById("view-plan"),
   cooking: document.getElementById("view-cooking"),
   recipe: document.getElementById("view-recipe"),
   daily: document.getElementById("view-daily"),
@@ -10132,9 +10222,439 @@ var _vsShowView = showView;
 showView = function(name, opts){ if (name !== "vocal") vsStopAll(); return _vsShowView(name, opts); };
 document.getElementById("hubCardVocal").addEventListener("click", openVocal);
 /* ---- end round 16 ---- */
+/* ---------- Round 18: My Plan, Aoi's planner ----------
+   Julia's "My Week Plan" built into Aoi: today's routine and habits, the week, a waltz plan with
+   back-care moves, a goals list, a 4-day piano plan with a block timer, and speaking practice with a
+   read-aloud timer. Aoi talks her through it: "Guide me" walks a dance or speaking session step by
+   step with a countdown, she announces piano blocks and breaks, coaches the read-aloud and one-minute
+   talk timers, and the whole plan goes into her chat context. Saved on this device (localStorage). */
+(function(){
+var CATS = {body:{n:"Body", e:"🏃"}, music:{n:"Music", e:"🎵"}, home:{n:"Home and food", e:"🍲"}, work:{n:"Work and travel", e:"💼"}, art:{n:"Creative", e:"✨"}, rest:{n:"Rest", e:"🌙"}};
+var TABS = [["today", "Today"], ["ideal", "Ideal"], ["week", "Week"], ["dance", "Dance"], ["list", "List"], ["piano", "Piano"], ["speak", "Speak"]];
+var DAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"], DAYN = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
+var LOCS = ["HME", "CAR", "TRN", "OFF", "BDT"];
+var D_TODAY = [["03:00","HME","Prep up!","30 min","home"],["03:30","HME","Piano","1 hr 30 min, drive","music"],["05:30","CAR","Sing","1 hr 50 min","music"],["07:20","TRN","Guitar","30 min","music"],["08:00","OFF","Guitar","1 hr 30 min","music"],["09:30","OFF","Song, Claude lyrics","","art"],["16:10","TRN","Guitar lyrics","30 min","music"],["17:30","HME","Dance, workout, dinner, shower","dance session from the Dance tab","body"],["18:40","BDT","Waltz, dream","","rest"]];
+var D_IDEAL = [["03:00","","Pushups, draw, breakfast","45 min","body"],["03:45","","Piano","1 hr","music"],["04:45","","Sing","1 hr 30 min","music"],["06:15","","Guitar","1 hr 30 min","music"],["07:45","","DAW or Aoi Act Agent","45 min","art"],["08:00","","Dance, waltz","30 min","body"],["08:30","","Back-care moves","20 min, from the Dance tab","body"],["08:50","","Shower","30 min","home"]];
+var D_WEEK = [[["body","Brisk walk, 30 min"],["home","Batch-cook lentil soup"]],[["body","Home strength, 20 min"]],[["body","Walk, 30 min"],["rest","Stretch and pelvic floor, 10 min"]],[["body","Home strength, 20 min"],["home","Eggs and veg dinner"]],[["body","Walk, cycle or dance, 30-45 min"]],[["body","Long outdoor walk, 45-60 min"],["home","Batch-cook a stew"]],[["rest","Rest day, early night"],["home","Plan next week's meals"]]];
+var D_LIST = [["Music","music",["Guitar improvise","Christmas songs","Zelda songs","Butterfly dream","Daw + song making Roselia","Sing practise","Piano","Guitar"]],["Home","home",["Room tidy","Bedsheet changes","Tidy kitchen","Tidy living room","Clean cupboard","Tidy fridge","Clean living room","Christmas decoration done"]],["Body","body",["Dance","Shower","Pushups"]],["Projects and people","art",["Epidemic Sounds, YT connector studio + Subscript app: find gap, test play, automation","Reply to Feet, Neko, Shuunpeisan","Japanese","Diary","Draw"]],["Big goals","work",["Find a way to get to Antarctica","Pilot lessons"]]];
+var D_HABITS = ["Protein at each meal", "Veg or fruit twice", "7-9 hours sleep", "Water with meals"];
+var SONGS = [["My Dearest","5:50",["0:00-1:57","1:57-3:53","3:53-5:50"]],["Hokori to Ogori","5:47",["0:00-1:56","1:56-3:51","3:51-5:47"]],["Dark Beast Ganon Battle","3:29",["0:00-1:10","1:10-2:19","2:19-3:29"]],["Sayonara Memories","6:14",["0:00-2:05","2:05-4:09","4:09-6:14"]],["Departures","4:21",["0:00-1:27","1:27-2:54","2:54-4:21"]]];
+var SPEEDS = ["Slow", "0.5x", "0.75x"];
+function pianoBlocks(){ var out = [];
+  for (var d = 1; d <= 4; d++) for (var b = 1; b <= 6; b++){ var text, note, si = b <= 5 ? b - 1 : -1;
+    if (b <= 5){ var S = SONGS[si], P = S[2];
+      if (d === 1){ text = S[0] + ": learn " + P[0]; note = si < 3 ? "50 min new material, nothing to review yet" + (si === 2 ? ". Extra slow" : "") : si === 3 ? "10 min replay the opening you know, 35 min learn on to 2:05, 5 min join" : "10 min replay the half you know and note where it stops, 35 min learn on to 1:27, 5 min join"; }
+      else if (d < 4){ text = S[0] + ": learn " + P[d - 1]; note = "10 min replay " + P[d - 2] + ", 35 min new, 5 min join"; }
+      else { text = S[0] + ": slow full run, drill stumbles"; note = "No new material. Extra care on the joins between parts"; } }
+    else if (d < 3){ text = "Extra: 25 min My Dearest + 25 min Hokori to Ogori"; note = d === 1 ? "Second pass on today's parts, 3 clean repeats each, then left hand only without looking" : "Second pass on part 2, parts 1 and 2 end to end, then left hand only"; }
+    else if (d === 3){ text = "Extra: slow full run of every song"; note = "About 10 min each. Log every stumble and fix the worst one"; }
+    else { text = "Extra: final clean run at 0.5x"; note = "About 10 min each, left hand only on the hardest section. If a song is clean, one pass at 0.75x"; }
+    out.push({id: "p" + d + "-" + b, v: {k: "p", day: d, block: b, song: si, loc: "B" + b, text: text, note: note, cat: "music", on: "", t: d * 10 + b}}); }
+  return out; }
+var DPH = [{n: "Foundations", w: "About 2 weeks"}, {n: "Flow", w: "About 3 weeks"}, {n: "Glide", w: "Ongoing"}];
+var COOL = ["Cool-down", "2 min", "rest", ["Child's pose, 30 seconds", "Knee hugs on your back, 30 seconds", "3 slow breaths, out longer than in"]];
+var D_DANCE = [
+ [["Warm-up","5 min","body",["March in place to slow waltz music, counting 1-2-3","Cat-cow on hands and knees, 8 slow rounds","Shoulder rolls and gentle side bends, 30 seconds"]],
+  ["Posture and frame","5 min","body",["Wall angels, 2 x 8, lower back staying on the wall","Stand tall: ribs down, shoulders relaxed, chin level","Hold your dance frame 3 x 30 seconds, elbows soft"]],
+  ["Waltz box step","10 min","music",["Forward half: left forward, right to the side, left closes","Back half: right back, left to the side, right closes","Full box slowly, 8 times, counting 1-2-3","Box step through one whole song"]],
+  ["Back strength between songs","5 min","body",["Bird-dog, 2 x 6 each side","Glute bridge, 2 x 10","Dead bug, 2 x 6 each side"]], COOL],
+ [["Warm-up","5 min","body",["Sway side to side in 3/4 time for one song","Cat-cow, 8 slow rounds","Hip hinges with a broom along your spine, 10"]],
+  ["Rise and fall","8 min","music",["Heel rises in 3/4: down on 1, rise on 2 and 3, 2 x 8","Box step with rise and fall, 8 times","Keep your head level as you rise"]],
+  ["Turns and balance","10 min","music",["Quarter-turn box step to the left, 4 boxes for a full circle","Balance steps forward and back, 8 each","Two songs linking box, balance and turning box"]],
+  ["Back strength","6 min","body",["Side plank on knees, 3 x 15 seconds each side","Bird-dog with a 5-second hold, 2 x 6 each side","Glute bridge with a 3-second hold, 2 x 10"]], COOL],
+ [["Warm-up","5 min","body",["Waltz box through one slow song","Cat-cow, 8 slow rounds","Hip hinges, 10"]],
+  ["New figures","10 min","music",["Natural (right) turn, slowly, 6 times","Reverse (left) turn, slowly, 6 times","Hesitation step: step on 1, hold on 2 and 3"]],
+  ["Full dance","10 min","music",["Link box, turns, balance and hesitation through 2 songs","Keep your frame and a long spine the whole song","Dance one song with your eyes up, not on your feet"]],
+  ["Back strength","8 min","body",["Side plank, 3 x 20 seconds each side, knees or full","Single-leg glute bridge, 2 x 8 each side","Dead bug with slow arms and legs, 2 x 8 each side"]], COOL]];
+var D_SPEAK = [["Warm up your voice","3 min","art",["5 slow belly breaths, out through the mouth","Hum, then lip trills sliding up and down","\"Red leather, yellow leather\" 5 times, slowly then faster"]],
+ ["Read aloud","10 min, with the timer","art",["Read one page aloud, slower than feels natural","Pause at every full stop and comma","Stress one key word in each sentence","Record 1 minute and listen back once"]],
+ ["Confident presence","2 min","art",["Stand tall, feet hip-width, shoulders relaxed","Say your intro to the mirror: name, what you do, one thing you love","Hold eye contact with yourself to the end of each sentence"]],
+ ["One-minute talk","3 min","art",["Pick a topic with the New topic button","Talk for 60 seconds; pause instead of saying um","Note one thing that went well and one to change"]],
+ ["Use it today","through the day","work",["Start one conversation","Ask one follow-up question","Say one sentence slowly and end it on a low, sure note"]]];
+var D_BOOKS = [["Talk Like TED","Carmine Gallo. Public speaking lessons from the best talks"],["The Charisma Myth","Olivia Fox Cabane. Presence and confidence you can practise"],["Quiet","Susan Cain. The strengths of shy and quiet people"],["How to Win Friends and Influence People","Dale Carnegie. The classic on talking with people"],["The Art of Public Speaking","Dale Carnegie and J. Berg Esenwein. Free online, good to read aloud"],["The Little Prince","Antoine de Saint-Exupéry. Short chapters, lovely to read aloud"],["Aesop's Fables","Tiny stories, right for a 5-minute read-aloud"]];
+var TOPICS = ["Your favourite song and why","A place you want to visit","Something you learned this week","The best meal you have had","Why Antarctica?","A skill you want to master","Your ideal morning","A book or show you recommend","What makes a good friend","Your dream day","Learning piano in 4 days","Why you would like to fly a plane"];
+var TIPS = ["Slow down. Aim to feel a little too slow; it sounds calm to others.", "Pause instead of saying um. A pause sounds sure of itself.", "End statements on a lower note, not a rising one.", "Breathe low into your belly before you start.", "Stand or sit tall, shoulders relaxed, feet planted.", "Hold eye contact to the end of a sentence.", "Know your first sentence by heart; the rest follows.", "Record yourself once a week: keep one thing, change one thing."];
 
+/* ---- what Aoi says (every fixed line has a recording in her voice) ---- */
+var SAY = {
+  open: "Here's your plan. Tap anything to tick it, or ask me to guide you.",
+  readStart: "Start reading aloud. I'll tell you gently when it's done.",
+  readHalf: "Pretty good so far. I'll tell you when it's done.",
+  readPause: "Paused. Pick it up when you're ready.",
+  readDone: function(m){ return m + " minutes of reading. Lovely work. Want 5 more minutes?"; },
+  readStop: "Well done. I've logged your reading.",
+  topic: function(t){ return "Your topic: " + t + (/[?!.]$/.test(t) ? " " : ". ") + "Talk for 60 seconds. Go!"; },
+  topicHalf: "30 seconds left. Keep going!",
+  topicDone: "Time! Well done. What went well, and what would you change?",
+  blockStart: function(b){ return "Block " + b.block + ": " + b.text + ". 50 minutes. Let's play!"; },
+  breakStart: "50 minutes done. Take a 10-minute break: stretch and shake out your hands.",
+  breakEnd: "Break over. Ready for the next block?",
+  clean3: "3 clean in a row! Try the next speed.",
+  clean3top: "3 clean in a row at 0.75x. That part is ready!",
+  mistake: "That's okay. Start the streak again, nice and slow.",
+  stepsDone: "All steps done. Ticked!",
+  sessionDone: "Session done! Your back says thank you.",
+  speakDone: "Practice done! You sound more confident every day.",
+  guideDance: function(p){ return "Let's dance! The " + p + " session. I'll guide you step by step."; },
+  guideSpeak: "Let's practise speaking. I'll guide you step by step.",
+  section: function(s){ return s[0] + ", " + s[1] + "."; },
+  allTicked: "Everything for today is ticked. Amazing!",
+  imported: "Got your plan! I've put it into today."
+};
+function say(t, eyes){ if (window.AoiHost) window.AoiHost.say(t, {pose: "present_r", eyes: eyes || "eyes_happy"}); }
 
+/* ---- storage ---- */
+var pad = function(n){ return String(n).padStart(2, "0"); };
+var ymd = function(x){ return x.getFullYear() + "-" + pad(x.getMonth() + 1) + "-" + pad(x.getDate()); };
+var now, TI, TODAY, MON, PER;
+function clock(){ now = new Date(); TI = (now.getDay() + 6) % 7; TODAY = ymd(now); var m = new Date(now); m.setDate(now.getDate() - TI); MON = ymd(m);
+  PER = {r: TODAY, i: TODAY, h: TODAY, w: MON, l: "keep", p: "keep", z: "keep", d: TODAY, sp: TODAY, bk: "keep", rl: "keep"}; }
+clock();
+var isDone = function(it){ return !!it && it.on === PER[it.k]; };
+var uid = function(){ return Date.now().toString(36) + Math.random().toString(36).slice(2, 6); };
+var lsGet = function(k, d){ try{ var v = JSON.parse(localStorage.getItem(k) || "null"); return v == null ? d : v; }catch(e){ return d; } };
+var lsSet = function(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} };
+var mins = function(s){ var p = String(s || "0:0").split(":"); return (+p[0] || 0) * 60 + (+p[1] || 0); };
+var fmt = function(s){ var p = String(s).split(":"), h = +p[0], ap = h >= 12 ? "pm" : "am"; h = h % 12 || 12; return h + ":" + (p[1] || "00") + ap; };
+var dur = function(s){ s = String(s || ""); var h = s.match(/(\d+)\s*hr/), m = s.match(/(\d+)\s*min/); return (h ? +h[1] * 60 : 0) + (m ? +m[1] : 0); };
+var mmss = function(ms){ var t = Math.max(0, Math.ceil(ms / 1000)); return Math.floor(t / 60) + ":" + pad(t % 60); };
+var LK = "aoi_plan_v1";
+function defaults(){ var m = {}, t = 0;
+  D_TODAY.forEach(function(s, i){ m["r" + i] = {k: "r", time: s[0], loc: s[1], text: s[2], note: s[3], cat: s[4], on: "", t: t++}; });
+  D_IDEAL.forEach(function(s, i){ m["i" + i] = {k: "i", time: s[0], loc: s[1], text: s[2], note: s[3], cat: s[4], on: "", t: t++}; });
+  D_WEEK.forEach(function(d, di){ d.forEach(function(s, ti){ m["w" + di + "-" + ti] = {k: "w", day: di, text: s[1], cat: s[0], on: "", t: t++}; }); });
+  D_LIST.forEach(function(g, gi){ g[2].forEach(function(s, ti){ m["l" + gi + "-" + ti] = {k: "l", group: g[0], text: s, cat: g[1], on: "", t: t++}; }); });
+  D_HABITS.forEach(function(s, i){ m["h" + i] = {k: "h", text: s, on: "", t: t++}; });
+  D_DANCE.forEach(function(ph, pi){ ph.forEach(function(s){ m["d" + pi + "-" + (t)] = {k: "d", phase: pi, text: s[0], note: s[1], cat: s[2], steps: s[3], on: "", t: t++}; }); });
+  D_SPEAK.forEach(function(s){ m["sp" + t] = {k: "sp", text: s[0], note: s[1], cat: s[2], steps: s[3], on: "", t: t++}; });
+  D_BOOKS.forEach(function(b){ m["bk" + t] = {k: "bk", text: b[0], note: b[1], cat: "art", on: "", t: t++}; });
+  m._s = {k: "s", dphase: 0}; return m; }
+var items = lsGet(LK, null); if (!items || !items._s) items = defaults();
+function save(){ lsSet(LK, items); }
+function put(id, obj){ if (obj) items[id] = obj; else delete items[id]; save(); }
+var list = function(k){ return Object.keys(items).filter(function(id){ return items[id] && items[id].k === k; }).map(function(id){ return Object.assign({id: id}, items[id]); }); };
+var byT = function(a, b){ return (a.t || 0) - (b.t || 0); };
+var byTime = function(a, b){ return mins(a.time) - mins(b.time) || byT(a, b); };
 
+/* ---- view state ---- */
+var body = document.getElementById("planBody");
+var tab = lsGet("aoi_plan_tab_v1", "today"); if (!TABS.some(function(t){ return t[0] === tab; })) tab = "today";
+var edit = false, filter = null, form = null, newCat = "body", open = {}, counted = [], pday = null, topic = "", undo = null, toastT = null;
+var pass = function(x){ return !filter || x.cat === filter; };
+var sDone = function(x){ return x.sd && x.sd.on === PER[x.k] ? x.sd.ix : []; };
+function stepsHTML(x){ if (!open[x.id] || !x.steps || !x.steps.length) return ""; var dn = sDone(x);
+  return '<div class="plsteps">' + x.steps.map(function(s, i){ return '<button type="button" class="plst' + (dn.indexOf(i) >= 0 ? " on" : "") + '" data-pst="' + esc_(x.id) + '" data-i="' + i + '"><span class="plck"></span><span>' + esc_(s) + '</span></button>'; }).join("") + '</div>'; }
+function itemBtn(x){ counted.push(x); var c = CATS[x.cat] ? x.cat : "rest", d = isDone(x), ns = x.steps ? x.steps.length : 0;
+  return '<div class="plrow"><button type="button" class="plit pl-' + c + (d ? " done" : "") + '" data-pid="' + esc_(x.id) + '" aria-pressed="' + d + '"><span class="plem" aria-hidden="true">' + CATS[c].e + '</span><span class="pltx">' + (x.loc ? '<span class="plloc">' + esc_(x.loc) + '</span>' : '') + esc_(x.text) + (x.note ? '<small>' + esc_(x.note) + '</small>' : '') + '</span>' +
+    (ns && !edit ? '<span class="plstc" data-pexp="' + esc_(x.id) + '">☰ ' + sDone(x).length + '/' + ns + '</span>' : '') + (edit ? '<span class="plx">✎</span>' : '<span class="plbox" aria-hidden="true"></span>') + '</button></div>' + stepsHTML(x); }
+function addBtn(ctx, label){ return '<button type="button" class="plplus" data-padd=\'' + esc_(JSON.stringify(ctx)) + '\' aria-label="' + esc_(label) + '">+</button>'; }
+function formHTML(){ var f = form, it = f.id ? items[f.id] : null, timed = f.k === "r" || f.k === "i";
+  return '<form class="pladd" id="plForm"><input id="plText" maxlength="140" placeholder="What\'s the plan?" value="' + esc_(it ? it.text : "") + '" autocomplete="off">' +
+    (timed ? '<div class="plfr"><input type="time" id="plTime" value="' + esc_(it ? it.time : "") + '" aria-label="Start time"><select id="plLoc" aria-label="Where"><option value="">Where?</option>' + LOCS.map(function(l){ return '<option' + (it && it.loc === l ? " selected" : "") + '>' + l + '</option>'; }).join("") + '</select></div>' : '') +
+    (f.k !== "w" && f.k !== "h" ? '<input id="plNote" maxlength="80" placeholder="Note, like 30 min (optional)" value="' + esc_(it ? it.note || "" : "") + '" autocomplete="off">' : '') +
+    '<textarea id="plSteps" placeholder="Checklist steps, one per line (optional)">' + esc_(it && it.steps ? it.steps.join("\n") : "") + '</textarea>' +
+    '<div class="plpick">' + Object.keys(CATS).map(function(k){ return '<button type="button" class="plchip pl-' + k + '" data-pcat="' + k + '" aria-pressed="' + (k === newCat) + '">' + CATS[k].n + '</button>'; }).join("") + '</div>' +
+    '<div class="plbtns">' + (it ? '<button type="button" class="btn pldel" data-pact="remove">Delete</button>' : '') + '<button type="button" class="btn" data-pact="cancel">Cancel</button><button class="btn primary">' + (it ? "Save" : "Add") + '</button></div></form>'; }
+var formHere = function(ctx){ return form && !form.id && Object.keys(ctx).every(function(k){ return form[k] === ctx[k]; }) ? formHTML() : ""; };
+var slotOrForm = function(x){ return form && form.id === x.id ? formHTML() : itemBtn(x); };
+function sec(title, ctx, label, extra){ return '<div class="plsec"><h3>' + esc_(title) + '</h3>' + (extra || "") + (ctx ? addBtn(ctx, label) : "") + '</div>'; }
+function slots(k, hl){ var xs = list(k).sort(byTime), nm = now.getHours() * 60 + now.getMinutes();
+  var h = xs.map(function(x, i){ var st = mins(x.time), nx = xs[i + 1], en = nx ? mins(nx.time) : 1440, d = dur(x.note), over = nx && d ? st + d - en : 0; if (!pass(x)) return "";
+    return '<div class="plslot' + (hl && nm >= st && nm < en ? " now" : "") + '"><div class="pltm">' + (x.time ? fmt(x.time) : "") + '</div><div>' + slotOrForm(x) + (over > 0 ? '<p class="plclash">Runs ' + over + ' min into ' + esc_(nx.text) + ' at ' + fmt(nx.time) + '</p>' : '') + '</div></div>'; }).join("");
+  if (!xs.length) h = '<p class="plempty">No time slots yet. Tap + to add one.</p>';
+  return sec(k === "r" ? "Routine" : "Ideal morning", {k: k}, "Add a time slot") + '<div class="plitems">' + h + formHere({k: k}) + '</div>'; }
+function habitsCard(){ var hs = list("h").sort(byT);
+  return '<section class="plcard"><h2>Every day</h2><div class="plhabits">' + hs.map(function(h){ var d = isDone(h); counted.push(h);
+    return '<button type="button" class="plhab' + (d ? " on" : "") + '" data-phab="' + esc_(h.id) + '"><span class="plck"></span><span class="plht">' + esc_(h.text) + '</span>' + (edit ? '<span class="plrm">✕</span>' : '') + '</button>'; }).join("") + '</div>' +
+    (edit || !hs.length ? '<form class="plmini" id="plHabForm"><input id="plHabText" maxlength="60" placeholder="New daily habit" autocomplete="off"><button class="btn primary">Add</button></form>' : '') + '</section>'; }
+function weekDay(i, big){ var all = list("w").filter(function(x){ return x.day === i; }).sort(byT), xs = all.filter(pass), dn = all.filter(isDone).length;
+  var b = xs.map(slotOrForm).join("") + formHere({k: "w", day: i});
+  if (!xs.length && !formHere({k: "w", day: i})) b = '<p class="plempty">' + (filter ? "Nothing in this colour" : "Free day") + '</p>';
+  if (big) return sec("Also on " + DAYN[i], {k: "w", day: i}, "Add to " + DAYN[i]) + '<div class="plitems">' + b + '</div>';
+  return '<section class="plday' + (i === TI ? " now" : "") + '"><div class="pldn">' + DAYS[i] + (i === TI ? '<span class="pltoday">Today</span>' : '') + (all.length ? '<small>' + dn + '/' + all.length + '</small>' : '') + addBtn({k: "w", day: i}, "Add to " + DAYN[i]) + '</div><div class="plitems">' + b + '</div></section>'; }
+
+/* ---- guide: Aoi walks a session step by step ---- */
+var G = null; /* {title, steps:[{say, secs, label}], i, left, run, done} */
+function guideSecs(sectionDur, n){ var m = dur(sectionDur); return m ? Math.max(20, Math.round(m * 60 / n)) : 45; }
+function startGuide(kind){
+  var steps = [], title;
+  if (kind === "dance"){ var p = items._s.dphase || 0; title = DPH[p].n + " session";
+    steps.push({say: SAY.guideDance(DPH[p].n), secs: 4, label: title});
+    list("d").filter(function(x){ return x.phase === p; }).sort(byT).forEach(function(x){
+      steps.push({say: SAY.section([x.text, x.note || ""]), secs: 4, label: x.text, sec: x.id});
+      (x.steps || []).forEach(function(s, i){ steps.push({say: s, secs: guideSecs(x.note, x.steps.length), label: s, sec: x.id, si: i}); }); });
+    steps.push({say: SAY.sessionDone, secs: 0, label: "Done!"}); }
+  else { title = "Speaking practice";
+    steps.push({say: SAY.guideSpeak, secs: 4, label: title});
+    list("sp").sort(byT).forEach(function(x){ if (/through the day/.test(x.note || "")) return;
+      steps.push({say: SAY.section([x.text, x.note || ""]), secs: 4, label: x.text, sec: x.id});
+      (x.steps || []).forEach(function(s, i){ steps.push({say: s, secs: /Read one page/.test(s) ? 120 : guideSecs(x.note, x.steps.length), label: s, sec: x.id, si: i}); }); });
+    steps.push({say: SAY.speakDone, secs: 0, label: "Done!"}); }
+  G = {kind: kind, title: title, steps: steps, i: -1, left: 0, run: true}; guideNext(); }
+function guideNext(){ if (!G) return; var prev = G.steps[G.i];
+  if (prev && prev.sec && prev.si != null) tickStep(prev.sec, prev.si, true);
+  G.i++; if (G.i >= G.steps.length){ G = null; render(); return; }
+  var s = G.steps[G.i]; G.left = s.secs * 1000; G.end = Date.now() + G.left; G.run = true; say(s.say);
+  if (!s.secs){ var fin = G; setTimeout(function(){ if (G === fin){ G = null; render(); } }, 4000); }
+  render(); }
+function guideCard(){ if (!G) return "";
+  var s = G.steps[G.i], n = G.steps.filter(function(x){ return x.si != null; }).length, k = G.steps.slice(0, G.i + 1).filter(function(x){ return x.si != null; }).length;
+  return '<section class="plcard plguide"><h2>Aoi is guiding · ' + esc_(G.title) + (n ? ' · step ' + k + ' of ' + n : '') + '</h2><p class="plgnow">' + esc_(s.label) + '</p>' +
+    (s.secs ? '<div class="plclock" id="plGClock">' + mmss(G.run ? G.end - Date.now() : G.left) + '</div>' : '') +
+    '<div class="plbtns left"><button type="button" class="btn primary" data-pg="next">Next ▶</button>' + (s.secs ? '<button type="button" class="btn" data-pg="' + (G.run ? "pause" : "resume") + '">' + (G.run ? "Pause" : "Resume") + '</button>' : '') + '<button type="button" class="btn" data-pg="again">Say it again</button><button type="button" class="btn" data-pg="stop">Stop</button></div></section>'; }
+function tickStep(id, i, on){ var x = items[id]; if (!x || !x.steps) return; var ix = sDone(Object.assign({id: id}, x)).slice();
+  if (on && ix.indexOf(i) < 0) ix.push(i); else if (!on) ix = ix.filter(function(n){ return n !== i; });
+  var all = ix.length >= x.steps.length; put(id, Object.assign({}, x, {sd: {on: PER[x.k], ix: ix}, on: all ? PER[x.k] : (isDone(x) && !all ? "" : x.on)})); return all; }
+
+/* ---- piano ---- */
+var planDay = function(){ var p = items._p; if (!p || !p.start) return 0; return Math.round((new Date(TODAY + "T00:00") - new Date(p.start + "T00:00")) / 864e5) + 1; };
+var curDay = function(){ return pday || Math.min(4, Math.max(1, planDay())); };
+var dayBlocks = function(d){ return list("p").filter(function(x){ return x.day === d; }).sort(function(a, b){ return (a.block || 9) - (b.block || 9) || byT(a, b); }); };
+var tm = lsGet("aoi_plan_piano_v1", {bid: null, ph: "idle", end: 0, left: 0, run: false});
+var saveTm = function(){ lsSet("aoi_plan_piano_v1", tm); };
+var tLeft = function(){ return tm.run ? tm.end - Date.now() : (tm.left || (tm.ph === "break" ? 6e5 : 3e6)); };
+function timerCard(){ var b = (tm.bid && items[tm.bid]) ? Object.assign({id: tm.bid}, items[tm.bid]) : dayBlocks(curDay()).filter(function(x){ return !isDone(x); })[0];
+  var lab = tm.ph === "play" ? "Playing" : tm.ph === "break" ? "Break" : "Ready";
+  return '<section class="plcard"><h2>' + lab + (b ? ': ' + esc_(b.loc ? b.loc.replace("B", "Block ") + ", " : "") + esc_(b.text) : "") + '</h2><div class="plclock" id="plPClock">' + mmss(tLeft()) + '</div><p>' + (tm.ph === "break" ? "Step away, stretch, shake out your hands." : "50 minutes of playing, then a 10-minute break. I'll tell you when.") + '</p><div class="plbtns left">' +
+    (b || tm.ph !== "idle" ? '<button type="button" class="btn primary" data-ptm="' + (tm.run ? "pause" : "start") + '">' + (tm.run ? "Pause" : tm.ph === "idle" ? "Start block" : "Resume") + '</button>' : '<p class="plempty">All blocks for this day are ticked.</p>') +
+    (tm.ph !== "idle" ? '<button type="button" class="btn" data-ptm="skip">' + (tm.ph === "play" ? "Go to break" : "End break") + '</button><button type="button" class="btn" data-ptm="reset">Reset</button>' : '') +
+    (tm.ph === "break" && b && !isDone(b) ? '<button type="button" class="btn" data-ptm="tick">Tick ' + esc_(b.loc ? b.loc.replace("B", "block ") : "block") + '</button>' : '') + '</div></section>'; }
+function chunkRow(c){ var S = SONGS[c.song] || SONGS[0];
+  return '<div class="plchk"><div class="plchh"><b>' + esc_(S[0]) + '</b><span>Part ' + c.part + ', ' + S[2][c.part - 1] + '</span>' + (c.clean >= 0 ? '<span class="plok">Clean at ' + SPEEDS[c.clean] + '</span>' : '') + '</div>' +
+    '<div class="plchc"><span class="pldots">' + [0, 1, 2].map(function(i){ return '<i class="' + (i < c.streak ? "on" : "") + '"></i>'; }).join("") + '<span>' + c.streak + ' in a row</span></span><button type="button" class="btn primary" data-pcl="' + esc_(c.id) + '">Clean +1</button><button type="button" class="btn" data-pmi="' + esc_(c.id) + '">Mistake</button></div>' +
+    '<div class="plspd">' + SPEEDS.map(function(s, i){ return '<button type="button" data-pc="' + esc_(c.id) + '" data-psp="' + i + '" aria-pressed="' + ((c.speed || 0) === i) + '">' + s + '</button>'; }).join("") + '</div></div>'; }
+function pianoView(){
+  if (!items._p) return '<section class="plcard"><h2>4-day piano plan</h2><p>5 songs in 4 days, 6 hours a day: six 50-minute blocks with 10-minute breaks. Days 1-3 each learn one part of every song; Day 4 is review only. I announce each block and every break.</p><form class="plmini" id="plPForm"><input type="date" id="plPStart" value="' + TODAY + '" aria-label="Day 1 date"><button class="btn primary">Start plan</button></form></section>';
+  var d = curDay(), pd = planDay(), bl = dayBlocks(d);
+  var h = '<div class="plph">' + [1, 2, 3, 4].map(function(i){ var x = dayBlocks(i); return '<button type="button" data-ppd="' + i + '" aria-pressed="' + (i === d) + '">Day ' + i + '<small>' + (i === pd ? "Today, " : "") + x.filter(isDone).length + '/' + x.length + '</small></button>'; }).join("") + '</div>';
+  h += timerCard();
+  h += sec("Day " + d + " blocks", {k: "p", day: d}, "Add a block") + '<div class="plitems">' + (bl.filter(pass).map(slotOrForm).join("") || (formHere({k: "p", day: d}) ? "" : '<p class="plempty">No blocks for this day.</p>')) + formHere({k: "p", day: d}) + '</div>';
+  var parts = d < 4 ? [d] : [1, 2, 3];
+  h += sec((d < 4 ? "Part " + d + " chunks" : "All parts") + ": 3 clean in a row") + '<div class="plitems">' + list("c").filter(function(c){ return parts.indexOf(c.part) >= 0; }).sort(function(a, b){ return a.part - b.part || a.song - b.song; }).map(chunkRow).join("") + '</div>';
+  var zs = list("z").sort(function(a, b){ return (isDone(a) - isDone(b)) || (b.t || 0) - (a.t || 0); });
+  h += sec("Stumble log") + '<form class="plmini" id="plZForm"><select id="plZSong" aria-label="Song">' + SONGS.map(function(S, i){ return '<option value="' + i + '">' + esc_(S[0]) + '</option>'; }).join("") + '</select><input class="plts" id="plZAt" inputmode="numeric" maxlength="5" placeholder="1:23" aria-label="Timestamp"><input id="plZNote" maxlength="80" placeholder="What went wrong" autocomplete="off"><button class="btn primary">Log</button></form><div class="plitems">' + (zs.map(slotOrForm).join("") || '<p class="plempty">No stumbles logged. Tap one to mark it fixed.</p>') + '</div>';
+  h += '<section class="plcard"><h2>Progress by song</h2>' + SONGS.map(function(S, i){ var b = list("p").filter(function(x){ return x.song === i; }), bd = b.filter(isDone).length, cl = list("c").filter(function(c){ return c.song === i && c.clean >= 0; }).length;
+    return '<div class="plsg"><b>' + esc_(S[0]) + '</b><div class="plbar"><i style="width:' + (b.length ? Math.round(bd / b.length * 100) : 0) + '%"></i></div><small>' + bd + ' of ' + b.length + ' blocks done, ' + cl + ' of 3 parts clean</small></div>'; }).join("") + '</section>';
+  counted = bl.slice(); return h; }
+function startPlan(start){ if (items._p) return; items._p = {k: "ps", start: start};
+  pianoBlocks().forEach(function(x){ items[x.id] = x.v; });
+  SONGS.forEach(function(S, si){ [1, 2, 3].forEach(function(p){ items["c" + si + "-" + p] = {k: "c", song: si, part: p, streak: 0, speed: 0, clean: -1}; }); });
+  save(); pday = null; }
+
+/* ---- dance ---- */
+function danceView(){ var p = items._s.dphase || 0, P = DPH[p] || DPH[0], xs = list("d").filter(function(x){ return x.phase === p; }).sort(byT);
+  return '<div class="plph">' + DPH.map(function(q, i){ return '<button type="button" data-pdph="' + i + '" aria-pressed="' + (i === p) + '">' + q.n + '</button>'; }).join("") + '</div>' +
+    '<section class="plcard"><h2>' + P.n + ', ' + P.w.toLowerCase() + '</h2><p>3-4 sessions a week, about 25-30 minutes. Tap ☰ to tick steps, or let me guide you through the whole session.</p><div class="plbtns left"><button type="button" class="btn primary" data-pact="guide-dance">🎧 Guide me through it</button></div></section>' +
+    sec("Today's session", {k: "d", phase: p}, "Add a section") + '<div class="plitems">' + (xs.filter(pass).map(slotOrForm).join("") || (formHere({k: "d", phase: p}) ? "" : '<p class="plempty">No sections yet.</p>')) + formHere({k: "d", phase: p}) + '</div>' +
+    '<section class="plcard"><h2>Keep your back safe</h2><p>Keep a long spine and bend from your hips, not your lower back. Move slowly and breathe out on the effort.</p><p>Move to the next stage when every step feels easy for a week. Stop if a move causes back pain, numbness or tingling, and check with your GP or a physio if back pain lasts.</p></section>'; }
+
+/* ---- speak ---- */
+var rt = lsGet("aoi_plan_read_v1", {min: 5, ph: "idle", end: 0, left: 0, run: false, book: "", half: false});
+var saveRt = function(){ lsSet("aoi_plan_read_v1", rt); };
+var rLeft = function(){ return rt.run ? rt.end - Date.now() : (rt.left || rt.min * 6e4); };
+var TT = null; /* one-minute talk timer {end, half} */
+function chime(){ try{ var ctx = musCtx(); if (!ctx) return; if (ctx.state === "suspended") ctx.resume(); var n = ctx.currentTime;
+  [660, 880].forEach(function(f, i){ var o = ctx.createOscillator(), g = ctx.createGain(); o.type = "sine"; o.frequency.value = f; g.gain.setValueAtTime(0, n + i * .35); g.gain.linearRampToValueAtTime(.15, n + i * .35 + .04); g.gain.exponentialRampToValueAtTime(.001, n + i * .35 + .9); o.connect(g); g.connect(ctx.destination); o.start(n + i * .35); o.stop(n + i * .35 + 1); }); }catch(e){} }
+function readCard(){ var readMin = list("rl").filter(function(x){ return x.day === TODAY; }).reduce(function(a, x){ return a + (x.min || 0); }, 0);
+  var msg = rt.ph === "run" ? (rt.run ? (rt.half ? SAY.readHalf : SAY.readStart) : SAY.readPause) : rt.ph === "done" ? SAY.readDone(rt.min) : "Set a time, start reading aloud, and I'll tell you gently when it's done.";
+  return '<section class="plcard"><h2>Read-aloud timer' + (readMin ? ', ' + readMin + ' min today' : '') + '</h2><div class="plclock" id="plRClock">' + mmss(rt.ph === "done" ? 0 : rLeft()) + '</div><p class="plmsg">' + esc_(msg) + '</p>' +
+    (rt.ph === "idle" ? '<div class="plpresets">' + [5, 10, 15, 20].map(function(m){ return '<button type="button" data-prmin="' + m + '" aria-pressed="' + (rt.min === m) + '">' + m + ' min</button>'; }).join("") + '</div><form class="plmini" id="plRForm"><input id="plRBook" list="plRBooks" maxlength="80" placeholder="What are you reading? (optional)" value="' + esc_(rt.book) + '" autocomplete="off"><datalist id="plRBooks">' + list("bk").map(function(b){ return '<option value="' + esc_(b.text) + '">'; }).join("") + '</datalist><button class="btn primary">Start reading</button></form>' : '') +
+    (rt.ph === "run" ? '<div class="plbtns left"><button type="button" class="btn primary" data-prt="' + (rt.run ? "pause" : "resume") + '">' + (rt.run ? "Pause" : "Resume") + '</button><button type="button" class="btn" data-prt="stop">Finish and log</button></div>' : '') +
+    (rt.ph === "done" ? '<div class="plbtns left"><button type="button" class="btn primary" data-prt="more">5 more minutes</button><button type="button" class="btn" data-prt="close">I\'m done</button></div>' : '') + '</section>'; }
+function logRead(m){ if (m < 1) return; var d = new Date(); put("rl" + uid(), {k: "rl", day: TODAY, min: m, text: m + " min reading aloud", note: (rt.book ? rt.book + ", " : "") + d.getHours() + ":" + pad(d.getMinutes()), cat: "art", on: "keep", t: Date.now()}); }
+function speakView(){ var h = readCard();
+  var sp = list("sp").sort(byT), bk = list("bk").sort(byT), rl = list("rl").sort(function(a, b){ return (b.t || 0) - (a.t || 0); }).slice(0, 7);
+  h += sec("Daily practice", {k: "sp"}, "Add a practice", '<button type="button" class="btn primary plsm" data-pact="guide-speak">🎧 Guide me</button>') + '<div class="plitems">' + sp.filter(pass).map(slotOrForm).join("") + formHere({k: "sp"}) + '</div>';
+  h += '<section class="plcard"><h2>One-minute talk</h2><p class="plmsg">' + esc_(topic || "Tap New topic. I'll give you a topic and time 60 seconds.") + '</p>' + (TT ? '<div class="plclock" id="plTClock">' + mmss(TT.end - Date.now()) + '</div>' : '') + '<div class="plbtns left"><button type="button" class="btn primary" data-pact="topic">New topic</button>' + (TT ? '<button type="button" class="btn" data-pact="topicstop">Stop</button>' : '') + '</div></section>';
+  h += '<section class="plcard"><h2>Speaking tips</h2><ul class="pltips">' + TIPS.map(function(t){ return '<li>' + esc_(t) + '</li>'; }).join("") + '</ul></section>';
+  var prog = counted.slice();
+  h += sec("Books that help", {k: "bk"}, "Add a book") + '<div class="plitems">' + bk.filter(pass).map(slotOrForm).join("") + formHere({k: "bk"}) + '</div>';
+  h += sec("Reading log") + '<div class="plitems">' + (rl.map(slotOrForm).join("") || '<p class="plempty">Finished reading sessions show here.</p>') + '</div>';
+  counted = prog; return h; }
+
+/* ---- plan as text: for Aoi's chat, and the same format the planner's "Send to Aoi" copies ---- */
+function planText(){ var ck = function(x){ return isDone(x) ? "[x] " : "[ ] "; }, L = ["[My Week Plan] " + DAYN[TI] + " " + TODAY, ""];
+  var secT = function(name, xs, f){ if (!xs.length) return; L.push(name + ":"); xs.forEach(function(x){ L.push("- " + ck(x) + f(x)); }); L.push(""); };
+  var st = function(x){ return x.steps && x.steps.length ? " (steps " + sDone(x).length + "/" + x.steps.length + ": " + x.steps.join("; ") + ")" : ""; };
+  secT("Every day", list("h").sort(byT), function(x){ return x.text; });
+  secT("Routine", list("r").sort(byTime), function(x){ return (x.time ? fmt(x.time) + " " : "") + (x.loc ? x.loc + " " : "") + x.text + (x.note ? ", " + x.note : "") + st(x); });
+  secT("Also on " + DAYN[TI], list("w").filter(function(x){ return x.day === TI; }).sort(byT), function(x){ return x.text + st(x); });
+  var pd = planDay(); if (items._p && pd >= 1 && pd <= 4) secT("Piano, day " + pd + " of 4", dayBlocks(pd), function(x){ return (x.loc || "") + " " + x.text + (x.note ? ", " + x.note : ""); });
+  var dp = items._s.dphase || 0; secT("Dance, " + DPH[dp].n + " stage", list("d").filter(function(x){ return x.phase === dp; }).sort(byT), function(x){ return x.text + (x.note ? ", " + x.note : "") + st(x); });
+  secT("Speaking practice", list("sp").sort(byT), function(x){ return x.text + (x.note ? ", " + x.note : "") + st(x); });
+  var rm = list("rl").filter(function(x){ return x.day === TODAY; }).reduce(function(a, x){ return a + (x.min || 0); }, 0); L.push("Read aloud today: " + rm + " min");
+  var goals = list("l").filter(function(x){ return !isDone(x); }).map(function(x){ return x.text; }); if (goals.length) L.push("", "Open goals: " + goals.join("; "));
+  return L.join("\n"); }
+/* Import text from the planner's "Send to Aoi": today's routine, habits and the day's tasks, with ticks. */
+function importText(txt){
+  var lines = String(txt || "").split(/\r?\n/), m = /^\[My Week Plan\]\s+(\w+)\s+(\d{4}-\d{2}-\d{2})/.exec(lines[0] || ""); if (!m) return false;
+  lsSet("aoi_plan_import_v1", {date: m[2], text: txt});
+  if (m[2] !== TODAY) return true;
+  var secName = "", got = {h: [], r: [], w: []};
+  lines.slice(1).forEach(function(l){ var s = /^(.+):\s*$/.exec(l); if (s && !/^- /.test(l)){ secName = s[1]; return; }
+    var it = /^- \[( |x)\] (.+)$/.exec(l); if (!it) return; var on = it[1] === "x", t = it[2].replace(/\s*\(steps \d+\/\d+: .*\)\s*$/, "");
+    if (secName === "Every day") got.h.push({text: t, on: on});
+    else if (secName === "Routine"){ var r = /^(\d{1,2}):(\d{2})(am|pm)\s+(?:(HME|CAR|TRN|OFF|BDT)\s+)?(.*)$/.exec(t); if (!r) return; var hh = (+r[1]) % 12 + (r[3] === "pm" ? 12 : 0), rest = r[5], c = rest.indexOf(", ");
+      got.r.push({time: pad(hh) + ":" + r[2], loc: r[4] || "", text: c > 0 ? rest.slice(0, c) : rest, note: c > 0 ? rest.slice(c + 2) : "", on: on}); }
+    else if (/^Also on /.test(secName)) got.w.push({text: t, on: on}); });
+  var tt = Date.now();
+  if (got.r.length){ list("r").forEach(function(x){ delete items[x.id]; }); got.r.forEach(function(x, i){ var old = D_TODAY.filter(function(d){ return d[2] === x.text; })[0]; items["r" + uid() + i] = {k: "r", time: x.time, loc: x.loc, text: x.text, note: x.note, cat: old ? old[4] : "work", on: x.on ? TODAY : "", t: tt++}; }); }
+  if (got.h.length){ list("h").forEach(function(x){ delete items[x.id]; }); got.h.forEach(function(x, i){ items["h" + uid() + i] = {k: "h", text: x.text, on: x.on ? TODAY : "", t: tt++}; }); }
+  if (got.w.length){ list("w").filter(function(x){ return x.day === TI; }).forEach(function(x){ delete items[x.id]; }); got.w.forEach(function(x, i){ items["w" + uid() + i] = {k: "w", day: TI, text: x.text, cat: "body", on: x.on ? MON : "", t: tt++}; }); }
+  save(); return true; }
+function importCard(){ var im = lsGet("aoi_plan_import_v1", null);
+  return '<details class="plcard plimp"><summary>Paste from My Week Plan</summary><p>In the planner, tap <b>Send to Aoi</b>, then paste here. Today\'s routine, habits and tasks come in with their ticks.' + (im ? ' Last pasted: ' + esc_(im.date) + '.' : '') + '</p><textarea id="plImpText" placeholder="[My Week Plan] ..."></textarea><div class="plbtns left"><button type="button" class="btn primary" data-pact="import">Bring it in</button></div></details>'; }
+
+/* ---- render ---- */
+function render(){ clock(); counted = [];
+  var h = '<div class="pltabs" role="tablist">' + TABS.map(function(t){ return '<button type="button" role="tab" data-ptab="' + t[0] + '" aria-selected="' + (t[0] === tab) + '">' + t[1] + '</button>'; }).join("") + '</div>';
+  var v = "", sub = "";
+  if (tab === "today"){ sub = DAYN[TI] + ". The slot you're in now is outlined. Ticks clear each day."; v = habitsCard() + slots("r", true) + weekDay(TI, true);
+    var pd = planDay(); if (items._p && pd >= 1 && pd <= 4) v += sec("Piano, day " + pd, null, null, '<button type="button" class="btn plsm" data-ptab="piano">Open timer</button>') + '<div class="plitems">' + dayBlocks(pd).filter(pass).map(slotOrForm).join("") + '</div>';
+    v += importCard(); }
+  else if (tab === "ideal"){ sub = "Your ideal morning. Overlaps are flagged. Ticks clear each day."; v = slots("i", false); }
+  else if (tab === "week"){ sub = "Tap a task to tick it off. Ticks clear each Monday."; v = DAYS.map(function(d, i){ return weekDay(i, false); }).join(""); }
+  else if (tab === "dance"){ sub = "Waltz with back-strengthening moves built in. Ticks clear each day."; v = danceView(); }
+  else if (tab === "speak"){ sub = "Speak more clearly and confidently. Practice ticks clear each day."; v = speakView(); }
+  else if (tab === "piano"){ sub = "4 days, 5 songs, six 50-minute blocks a day."; v = pianoView(); }
+  else { sub = "Everything you want to get done. Ticks stay until you clear them.";
+    var xs = list("l").sort(byT), groups = []; xs.forEach(function(x){ var g = x.group || "Other"; if (groups.indexOf(g) < 0) groups.push(g); });
+    if (form && form.k === "l" && !form.id && groups.indexOf(form.group) < 0) groups.push(form.group);
+    v = groups.map(function(g){ var gx = xs.filter(function(x){ return (x.group || "Other") === g && pass(x); }); return sec(g, {k: "l", group: g}, "Add to " + g) + '<div class="plitems">' + gx.map(slotOrForm).join("") + formHere({k: "l", group: g}) + '</div>'; }).join("") || '<p class="plempty">Your list is empty.</p>';
+    if (edit) v += '<form class="plmini" id="plGrpForm"><input id="plGrpText" maxlength="40" placeholder="New group, like Travel" autocomplete="off"><button class="btn primary">Add group</button></form>'; }
+  var tot = counted.length, dn = counted.filter(isDone).length;
+  h += '<div class="plhead"><p class="plsub">' + esc_(sub) + '</p><div class="plhb"><button type="button" class="btn plsm" data-pact="edit" aria-pressed="' + edit + '">' + (edit ? "Done" : "Edit") + '</button><button type="button" class="btn plsm" data-pact="clear">Clear ticks</button></div></div>' +
+    '<div class="plprog"><span><b>' + dn + '</b> of <b>' + tot + '</b> done</span><div class="plbar"><i style="width:' + (tot ? Math.round(dn / tot * 100) : 0) + '%"></i></div></div>' +
+    '<div class="plchips' + (filter ? " f" : "") + '">' + Object.keys(CATS).map(function(k){ return '<button type="button" class="plchip pl-' + k + '" data-pf="' + k + '" aria-pressed="' + (filter === k) + '">' + CATS[k].e + ' ' + CATS[k].n + '</button>'; }).join("") + '</div>';
+  body.innerHTML = h + guideCard() + v + '<p class="plsub plfoot">HME home, CAR car, TRN train, OFF office, BDT bed. Saved on this device.</p>';
+  var f = document.getElementById("plText"); if (f && document.activeElement !== f) f.focus(); }
+function toast(msg, fn){ undo = fn || null; var t = document.getElementById("plToast"); if (!t){ t = document.createElement("div"); t.id = "plToast"; t.setAttribute("role", "status"); document.body.appendChild(t); }
+  t.innerHTML = '<span>' + esc_(msg) + '</span>' + (fn ? '<button type="button" id="plUndo">Undo</button>' : ''); t.className = "show";
+  var u = document.getElementById("plUndo"); if (u) u.onclick = function(){ if (undo){ undo(); undo = null; render(); } t.className = ""; };
+  clearTimeout(toastT); toastT = setTimeout(function(){ t.className = ""; }, 5000); }
+function setTab(t){ tab = t; form = null; lsSet("aoi_plan_tab_v1", tab); render(); }
+
+body.addEventListener("click", function(e){
+  var ex = e.target.closest("[data-pexp]"); if (ex){ var eid = ex.getAttribute("data-pexp"); open[eid] = !open[eid]; render(); return; }
+  var t = e.target.closest("button"); if (!t) return; var ds = t.dataset, a = ds.pact;
+  var ctx = musCtx && musCtx(); if (ctx && ctx.state === "suspended") ctx.resume();
+  if (ds.ptab){ setTab(ds.ptab); return; }
+  if (ds.pst){ var all = tickStep(ds.pst, +ds.i, sDone(Object.assign({id: ds.pst}, items[ds.pst])).indexOf(+ds.i) < 0); if (all){ toast("All steps done. " + items[ds.pst].text + " ticked."); say(SAY.stepsDone); } render(); return; }
+  if (ds.pdph){ items._s.dphase = +ds.pdph; save(); form = null; render(); return; }
+  if (ds.pg){ if (!G) return;
+    if (ds.pg === "next") guideNext();
+    else if (ds.pg === "pause"){ G.left = G.end - Date.now(); G.run = false; render(); }
+    else if (ds.pg === "resume"){ G.end = Date.now() + G.left; G.run = true; render(); }
+    else if (ds.pg === "again") say(G.steps[G.i].say);
+    else { G = null; render(); } return; }
+  if (a === "guide-dance"){ startGuide("dance"); return; }
+  if (a === "guide-speak"){ startGuide("speak"); return; }
+  if (a === "edit"){ edit = !edit; form = null; render(); return; }
+  if (a === "clear"){ var kk = {today: ["r", "h"], ideal: ["i"], week: ["w"], dance: ["d"], list: ["l"], piano: ["p"], speak: ["sp", "bk"]}[tab] || [];
+    var ids = Object.keys(items).filter(function(id){ return items[id] && kk.indexOf(items[id].k) >= 0 && isDone(items[id]) && (tab !== "piano" || items[id].day === curDay()); });
+    if (tab === "today") list("w").filter(function(x){ return x.day === TI && isDone(x); }).forEach(function(x){ ids.push(x.id); });
+    if (!ids.length){ toast("Nothing ticked on this tab"); return; }
+    var old = ids.map(function(id){ return [id, items[id].on]; }); ids.forEach(function(id){ items[id] = Object.assign({}, items[id], {on: "", sd: null}); }); save(); render();
+    toast("Cleared " + ids.length + (ids.length > 1 ? " ticks" : " tick"), function(){ old.forEach(function(o){ if (items[o[0]]) items[o[0]].on = o[1]; }); save(); }); return; }
+  if (a === "import"){ var txt = (document.getElementById("plImpText") || {}).value || ""; if (importText(txt)){ say(SAY.imported); toast("Plan brought in."); render(); } else toast("That doesn't start with [My Week Plan]."); return; }
+  if (a === "topic"){ var n; do { n = TOPICS[Math.floor(Math.random() * TOPICS.length)]; } while (n === topic && TOPICS.length > 1); topic = n; TT = {end: Date.now() + 63000, half: false}; say(SAY.topic(topic)); render(); return; }
+  if (a === "topicstop"){ TT = null; render(); return; }
+  if (ds.prmin){ rt.min = +ds.prmin; rt.left = 0; saveRt(); render(); return; }
+  if (ds.prt){ var N = Date.now(), pa = ds.prt;
+    if (pa === "pause"){ rt.left = rt.end - N; rt.run = false; say(SAY.readPause); }
+    else if (pa === "resume"){ rt.end = N + rt.left; rt.run = true; }
+    else if (pa === "stop"){ var used = Math.round((rt.min * 6e4 - rLeft()) / 6e4); logRead(used); rt.ph = "idle"; rt.run = false; rt.left = 0; if (used >= 1) say(SAY.readStop); toast(used >= 1 ? "Logged " + used + " min. Well done." : "Stopped. Less than a minute, so nothing logged."); }
+    else if (pa === "more"){ rt.min = 5; rt.ph = "run"; rt.left = 3e5; rt.end = N + 3e5; rt.run = true; rt.half = false; say(SAY.readStart); }
+    else if (pa === "close"){ rt.ph = "idle"; rt.left = 0; }
+    saveRt(); render(); return; }
+  if (ds.ppd){ pday = +ds.ppd; form = null; if (tm.ph === "idle") tm.bid = null; render(); return; }
+  if (ds.ptm){ var M = Date.now(), ta = ds.ptm;
+    if (ta === "start"){ if (tm.ph === "idle"){ var b = dayBlocks(curDay()).filter(function(x){ return !isDone(x); })[0]; if (!b) return; tm = {bid: b.id, ph: "play", left: 3e6, end: 0, run: false}; say(SAY.blockStart(b)); } tm.end = M + tLeft(); tm.run = true; }
+    else if (ta === "pause"){ tm.left = tm.end - M; tm.run = false; }
+    else if (ta === "skip"){ if (tm.ph === "play"){ tm.ph = "break"; tm.end = M + 6e5; tm.left = 6e5; tm.run = true; say(SAY.breakStart); } else { tm = {bid: null, ph: "idle", end: 0, left: 0, run: false}; say(SAY.breakEnd); } }
+    else if (ta === "reset") tm = {bid: null, ph: "idle", end: 0, left: 0, run: false};
+    else if (ta === "tick" && items[tm.bid]){ items[tm.bid].on = PER.p; save(); }
+    saveTm(); render(); return; }
+  if (ds.pcl || ds.pmi || ds.psp){ var cid = ds.pcl || ds.pmi || ds.pc, c = items[cid]; if (!c) return;
+    if (ds.pcl){ c.streak = (c.streak || 0) + 1; if (c.streak >= 3 && (c.clean == null ? -1 : c.clean) < (c.speed || 0)){ c.clean = c.speed || 0; say(c.clean < 2 ? SAY.clean3 : SAY.clean3top); toast("3 clean in a row at " + SPEEDS[c.clean] + (c.clean < 2 ? ". Try the next speed." : ".")); } }
+    else if (ds.pmi){ c.streak = 0; say(SAY.mistake, "eyes_think"); }
+    else { c.speed = +ds.psp; c.streak = 0; }
+    save(); render(); return; }
+  if (ds.pf){ filter = filter === ds.pf ? null : ds.pf; render(); return; }
+  if (ds.pcat){ newCat = ds.pcat; Array.prototype.forEach.call(t.parentNode.querySelectorAll(".plchip"), function(x){ x.setAttribute("aria-pressed", x === t); }); return; }
+  if (ds.padd){ form = JSON.parse(ds.padd); newCat = filter || (form.k === "l" ? ((list("l").filter(function(x){ return x.group === form.group; })[0] || {}).cat || "art") : ({sp: "art", bk: "art", p: "music"}[form.k] || "body")); render(); return; }
+  if (a === "cancel"){ form = null; render(); return; }
+  if (a === "remove"){ var rid = form.id, ro = Object.assign({}, items[rid]); put(rid, null); form = null; render(); toast("Removed", function(){ put(rid, ro); }); return; }
+  if (ds.phab){ var hid = ds.phab, hb = items[hid]; if (!hb) return;
+    if (edit){ var ho = Object.assign({}, hb); put(hid, null); render(); toast("Habit removed", function(){ put(hid, ho); }); }
+    else { put(hid, Object.assign({}, hb, {on: isDone(hb) ? "" : PER.h})); render(); allTickedCheck(); } return; }
+  if (ds.pid){ var id = ds.pid, it = items[id]; if (!it) return;
+    if (edit){ form = {id: id, k: it.k}; newCat = it.cat; render(); return; }
+    put(id, Object.assign({}, it, {on: isDone(it) ? "" : PER[it.k]})); render(); allTickedCheck(); }
+});
+function allTickedCheck(){ if (tab !== "today") return; var tot = counted.length; if (tot && counted.every(isDone)) say(SAY.allTicked); }
+body.addEventListener("submit", function(e){ e.preventDefault(); var f = e.target, T = Date.now(), g = function(id){ return document.getElementById(id); };
+  if (f.id === "plHabForm"){ var hv = g("plHabText").value.trim(); if (!hv) return; put("h" + uid(), {k: "h", text: hv, on: "", t: T}); render(); return; }
+  if (f.id === "plRForm"){ rt.book = g("plRBook").value.trim(); rt.ph = "run"; rt.left = rt.min * 6e4; rt.end = Date.now() + rt.left; rt.run = true; rt.half = false; saveRt(); say(SAY.readStart); render(); return; }
+  if (f.id === "plPForm"){ startPlan(g("plPStart").value || TODAY); render(); return; }
+  if (f.id === "plZForm"){ var at = g("plZAt").value.trim(), note = g("plZNote").value.trim(), si = +g("plZSong").value; if (!at && !note) return; var d = new Date();
+    put("z" + uid(), {k: "z", song: si, loc: at, text: note || "Stumble", note: SONGS[si][0] + ", logged " + DAYS[(d.getDay() + 6) % 7] + " " + d.getHours() + ":" + pad(d.getMinutes()), cat: "music", on: "", t: T}); render(); return; }
+  if (f.id === "plGrpForm"){ var gv = g("plGrpText").value.trim(); if (!gv) return; form = {k: "l", group: gv}; newCat = "art"; render(); return; }
+  var v = g("plText").value.trim(); if (!v) return;
+  var extra = {}; if (g("plTime")) extra.time = g("plTime").value; if (g("plLoc")) extra.loc = g("plLoc").value; if (g("plNote")) extra.note = g("plNote").value.trim(); if (g("plSteps")) extra.steps = g("plSteps").value.split("\n").map(function(x){ return x.trim(); }).filter(Boolean);
+  if (form.id && items[form.id]){ put(form.id, Object.assign({}, items[form.id], extra, {text: v, cat: newCat})); form = null; render(); return; }
+  var o = Object.assign({k: form.k, text: v, cat: newCat, on: "", t: T}, extra); if (form.day != null) o.day = form.day; if (form.phase != null) o.phase = form.phase; if (form.group) o.group = form.group;
+  put(form.k + uid(), o); render(); var inp = g("plText"); if (inp){ inp.value = ""; inp.focus(); } });
+/* swipe an entry sideways to delete it, with undo */
+var sw = null, swiped = false;
+body.addEventListener("pointerdown", function(e){ var el = e.target.closest(".plit[data-pid],.plhab[data-phab]"); if (!el || (e.pointerType === "mouse" && e.button !== 0)) return; sw = {el: el, x: e.clientX, y: e.clientY, dx: 0, on: false, pid: e.pointerId}; });
+body.addEventListener("pointermove", function(e){ if (!sw || e.pointerId !== sw.pid) return; var dx = e.clientX - sw.x, dy = e.clientY - sw.y;
+  if (!sw.on){ if (Math.abs(dx) > 12 && Math.abs(dx) > Math.abs(dy) * 1.5){ sw.on = true; try{ sw.el.setPointerCapture(e.pointerId); }catch(_){} } else if (Math.abs(dy) > 12){ sw = null; return; } }
+  if (sw.on){ sw.dx = dx; sw.el.style.transition = "none"; sw.el.style.transform = "translateX(" + dx + "px)"; sw.el.style.opacity = 1 - Math.min(.7, Math.abs(dx) / sw.el.offsetWidth); } });
+function swEnd(e){ if (!sw || e.pointerId !== sw.pid) return; var s = sw; sw = null; if (!s.on) return; swiped = true; setTimeout(function(){ swiped = false; }, 60);
+  var el = s.el, W = el.offsetWidth; el.style.transition = "transform .18s, opacity .18s";
+  if (Math.abs(s.dx) > Math.min(140, W * .35)){ el.style.transform = "translateX(" + (s.dx > 0 ? W : -W) + "px)"; el.style.opacity = "0";
+    var id = el.getAttribute("data-pid") || el.getAttribute("data-phab"); setTimeout(function(){ if (!items[id]) return; var old = Object.assign({}, items[id]); put(id, null); render(); toast("Deleted", function(){ put(id, old); }); }, 180); }
+  else { el.style.transform = ""; el.style.opacity = ""; } }
+body.addEventListener("pointerup", swEnd); body.addEventListener("pointercancel", swEnd);
+body.addEventListener("click", function(e){ if (swiped){ e.stopPropagation(); e.preventDefault(); swiped = false; } }, true);
+
+/* one clock for every timer; they keep running when you leave the page */
+setInterval(function(){ var vis = !views.plan.hidden, $c = function(id){ return document.getElementById(id); };
+  if (tm.run){ if (tm.end - Date.now() > 0){ if (vis && $c("plPClock")) $c("plPClock").textContent = mmss(tm.end - Date.now()); }
+    else { if (tm.ph === "play"){ tm.ph = "break"; tm.end += 6e5; tm.left = 6e5; chime(); say(SAY.breakStart); }
+      else { tm = {bid: null, ph: "idle", end: 0, left: 0, run: false}; chime(); say(SAY.breakEnd); }
+      saveTm(); if (vis && tab === "piano") render(); } }
+  if (rt.ph === "run" && rt.run){ var left = rt.end - Date.now();
+    if (left > 0){ if (vis && $c("plRClock")) $c("plRClock").textContent = mmss(left); if (!rt.half && left < rt.min * 3e4){ rt.half = true; saveRt(); say(SAY.readHalf); } }
+    else { logRead(rt.min); rt.ph = "done"; rt.run = false; rt.left = 0; saveRt(); chime(); say(SAY.readDone(rt.min)); if (vis && tab === "speak") render(); } }
+  if (TT){ var tl = TT.end - Date.now(); if (vis && $c("plTClock")) $c("plTClock").textContent = mmss(Math.min(60000, tl));
+    if (!TT.half && tl < 33000){ TT.half = true; say(SAY.topicHalf); }
+    if (tl <= 0){ TT = null; chime(); say(SAY.topicDone); if (vis && tab === "speak") render(); } }
+  if (G && G.run && G.steps[G.i] && G.steps[G.i].secs){ var gl = G.end - Date.now(); if (vis && $c("plGClock")) $c("plGClock").textContent = mmss(gl); if (gl <= 0){ chime(); guideNext(); } }
+}, 1000);
+
+/* every line Aoi can say here, for recording her voice */
+function allLines(){ var L = [];
+  Object.keys(SAY).forEach(function(k){ if (typeof SAY[k] === "string") L.push(SAY[k]); });
+  [5, 10, 15, 20].forEach(function(m){ L.push(SAY.readDone(m)); });
+  TOPICS.forEach(function(t){ L.push(SAY.topic(t)); });
+  pianoBlocks().forEach(function(x){ L.push(SAY.blockStart(x.v)); });
+  DPH.forEach(function(p){ L.push(SAY.guideDance(p.n)); });
+  D_DANCE.forEach(function(ph){ ph.forEach(function(s){ L.push(SAY.section(s)); s[3].forEach(function(x){ L.push(x); }); }); });
+  D_SPEAK.forEach(function(s){ L.push(SAY.section(s)); s[3].forEach(function(x){ L.push(x); }); });
+  return L.filter(function(x, i){ return L.indexOf(x) === i; }); }
+
+window.AoiPlan = {
+  open: function(){ setHeader("My Plan", "Planner"); showView("plan", {backTo: "hub"}); render(); say(SAY.open); },
+  text: planText, importText: importText, allLines: allLines,
+  promptText: function(){ var im = lsGet("aoi_plan_import_v1", null), t = planText();
+    return "Their plan for today, from the My Plan section of this app ([x] = done):\n" + t + (im && im.date !== TODAY ? "\n(The last plan they pasted from the My Week Plan planner was from " + im.date + "; if it comes up, gently ask for today's.)" : "") +
+      "\nHelp them understand today's activities (the waltz steps and back-care moves, the read-aloud and speaking practice, the piano blocks), suggest what to do next and cheer them on. In the app, My Plan has Guide me buttons where you talk them through the Dance and Speak steps, and timers for reading and piano."; }
+};
+document.getElementById("hubCardPlan").addEventListener("click", window.AoiPlan.open);
+})();
+/* ---- end round 18 ---- */
 function openTeacherLib(secId){
   teacherSec = secId;
   renderTeacherLib();
@@ -11910,7 +12430,8 @@ function cookingSystemPrompt(){
   }
   return lines.join('\n');
 }
-function goalsPromptText(){
+function goalsPromptText(){ return goalsPromptTextBase() + (window.AoiPlan ? '\n\n' + window.AoiPlan.promptText() : ''); }
+function goalsPromptTextBase(){
   var goals = (window.AoiGoals ? window.AoiGoals.list() : []).filter(function(g){ return !g.done; });
   if (!goals.length) return 'They have not told you any goals yet, so at a natural moment ask what goals they would like to achieve (one friendly question, not an interview) and suggest they add them to the Goals list on the Daily Chat screen.';
   return 'Their current goals, which they saved in the app, are: ' + goals.map(function(g){ return '"' + g.text + '"'; }).join('; ') + '. Keep these in mind and check in on them naturally.';
@@ -12250,6 +12771,8 @@ $form.addEventListener('submit', function(e){
   if (sending) return;
   var text = $input.value.trim();
   if (!text) return;
+  /* A plan pasted from the My Week Plan planner goes into My Plan too. */
+  if (/^\[My Week Plan\]/.test(text) && window.AoiPlan) window.AoiPlan.importText(text);
   if (!hasKey()){ openSettings(); return; }
   $input.value = '';
   var h = loadHistory();

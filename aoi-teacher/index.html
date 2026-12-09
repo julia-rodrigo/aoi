@@ -3926,9 +3926,18 @@ function applySpeed(el){ try{ el.playbackRate = aoiSpeed; el.defaultPlaybackRate
    Press play to carry on. */
 var AOI_SOUND_TAPS = "[data-chord],[data-pstrum],.pedal[data-pedal],[data-wclip],[data-clip],[data-say],[data-strum],[data-key],[data-sf]," +
   "[data-mplay],[data-splay],[data-gplay],[data-gstrum],[data-lhit],[data-waltz],[data-tstart],.chordbtn,.pkey";
+/* Tapping the Japanese sentence she is already saying lets her finish instead of cutting her off and
+   starting again; tapping a word only to see its meaning (romaji off) leaves her voice alone too. */
+window.aoiTapKeepsVoice = function(t){
+  var c = t.closest("[data-clip]");
+  if (t.closest(".jw") && document.body.classList.contains("jp-noro") && !(c && c.matches(".jcell, .jword"))) return true;
+  if (c && !$tutorAudio.paused && !$tutorAudio.ended && ($tutorAudio.src || "").split("/").pop() === c.getAttribute("data-clip")) return true;
+  return false;
+};
 document.addEventListener("pointerdown", function(e){
   var t = e.target;
   if (!t || !t.closest || !t.closest(AOI_SOUND_TAPS)) return;
+  if (window.aoiTapKeepsVoice(t)) return;
   if (!views.teacherLesson.hidden && lessonPlaying && !teacherEnded) setLessonPlaying(false);
   if (window.aoiQuiet) window.aoiQuiet();
 }, true);
@@ -4177,12 +4186,12 @@ function chatAvailable(){ return !!(window.AoiChat && window.AoiChat.hasKey && w
 /* Each recipe step also comes as a Japanese line (grammar/recipes_jp.py), polite or casual,
    voiced by Aoi; it can be hidden for cooks who only want English. */
 function cookJpOn(){ try{ return localStorage.getItem("aoi_cook_jp_v1") !== "off"; }catch(e){ return true; } }
-function cookJpCard(J, i){
+function cookJpCard(J, i, en){
   if (!J || !J.steps[i]) return "";
   if (!cookJpOn()) return '<div class="lbtns"><button type="button" class="pbtog" data-cookjp>Show the Japanese</button></div>';
   var st = J.steps[i], v = pbMode.f === "c" ? st.c : st.p;
   return '<div class="lcard jcard jcook"><div class="jtop"><div class="ctag" lang="ja">\u65e5\u672c\u8a9e \u00b7 ' + esc_(J.title) + '</div>' + jpTogBtn() + '</div>' +
-    jpModes(true) + jpSentence(Object.assign({}, v, {vk: "s" + pbMode.f}), "now") +
+    jpModes(true) + jpSentence(Object.assign({}, v, {vk: "s" + pbMode.f}, en ? {en: en} : {}), "now") +
     '<div class="lbtns"><button type="button" class="pbtog" data-cookjp>Hide the Japanese</button></div></div>';
 }
 /* Puts the Japanese card right under the step being cooked, not below the whole list. */
@@ -4216,7 +4225,7 @@ function cookBeats(r, J){
     /* Aoi says every step out loud, even with the Japanese card hidden. */
     var jv = J && J.steps[i] ? (pbMode.f === "c" ? J.steps[i].c : J.steps[i].p) : null;
     beats.push({ text: st, pose: i % 2 ? "point_l" : "point_r", eyes: null, audio: jv ? "audio/jp/" + jv.a : null,
-      visual: cookWithJp(trackVisual(r.title + " \u00b7 Step " + (i + 1) + " of " + r.steps.length, r.steps, i), cookJpCard(J, i)) });
+      visual: cookWithJp(trackVisual(r.title + " \u00b7 Step " + (i + 1) + " of " + r.steps.length, r.steps, i), cookJpCard(J, i, st)) });
   });
   return beats;
 }
@@ -4577,7 +4586,7 @@ document.addEventListener("click", function(e){
     if (window.AoiHost && window.AoiHost.relayout) window.AoiHost.relayout();
     if (!c || !c.matches(".jcell, .jword")) return; /* in a sentence, a tap on a word only peeks */
   }
-  if (c){ jpPlay(c.getAttribute("data-clip"), c); return; }
+  if (c){ if (!window.aoiTapKeepsVoice || !window.aoiTapKeepsVoice(t)) jpPlay(c.getAttribute("data-clip"), c); return; }
   var wc = t.closest("[data-wclip]");
   if (wc){ jpPlay(wc.getAttribute("data-wclip"), wc, "audio/narr/"); return; }
   var sy = t.closest("[data-say]");

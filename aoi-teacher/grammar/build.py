@@ -62,7 +62,7 @@ def make_sentence(segs, ro, en, where, note=""):
     # fold punctuation-only segments into the one before
     merged = []
     for jp, kana, role in segs:
-        if merged and not NONKANA.sub('', jp) and not KANJI.search(jp):
+        if merged and not kana and not NONKANA.sub('', jp) and not KANJI.search(jp):
             merged[-1][0] += jp
         else:
             merged.append([jp, kana_of(jp, kana, where), role])

@@ -1623,6 +1623,35 @@ svg .afade{animation:afade .5s ease-out both;}
 .pbseg.pb4{grid-template-columns:repeat(4,1fr);} .pbseg.pb4 button{justify-content:center; align-items:center;}
 #cardZone, .chatMsgs, .settingsBody{zoom:var(--tz, 1);}
 #line{font-size:calc(13px * var(--tz, 1));}
+/* ---- Round 22: a simpler home screen, the same in both looks ----
+   One spacing rhythm (8 / 12 / 24px), titles in the app's mono font, the small print in a plain
+   sans so it reads at a glance (and on a phone video), two lines of description at most, and no
+   repeated label above each title. */
+/* each screen glides in when you open it */
+#card > .viewin{animation:viewin .34s cubic-bezier(.2,.8,.2,1);}
+@keyframes viewin{from{opacity:0; transform:translateY(14px);}}
+@media (prefers-reduced-motion: reduce){ #card > .viewin{animation:none;} }
+#view-hub .hubcard.g-card .hbody small{display:none;}
+#view-hub .hubcard h3{font-size:15.5px; letter-spacing:0; line-height:1.25;}
+#view-hub .hubcard p{font-family:var(--font-body); -webkit-font-smoothing:auto; font-size:13px; line-height:1.4; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;}
+#view-hub .hubsec{margin:24px 2px 8px; font-size:12.5px;}
+#view-hub .hubgrid{gap:8px;}
+#view-hub .hubsearch{margin:4px 0 0;}
+#hubWidgets{gap:12px; margin-bottom:8px;}
+#card .hubcard, #card .grid > .card{transition:margin .28s cubic-bezier(.2,.8,.2,1), transform .18s cubic-bezier(.3,1.4,.5,1), border-color .15s;}
+body.hubplan #view-hub .hubcard.g-card p{white-space:normal; -webkit-line-clamp:1;}
+body.hubplan #view-hub .hubsec{margin:24px 0 8px;}
+/* a card that has slid out of Aoi's way drops its icon and arrow, so its words keep their room */
+#view-hub .hubcard.asq .hic, body.hubplan #view-hub .hubcard.g-card.asq::after{display:none;}
+#view-hub .hubcard.asq h3{font-size:14.5px;}
+body.hubplan #view-hub .hubcard.g-card.asq p{-webkit-line-clamp:2;}
+.ywmonths.one{grid-template-columns:1fr;}
+.ywmonths.one .ywm{padding:8px 10px;}
+.ywmonths.one .ywm h4{font-size:14px; margin-bottom:6px;}
+.ywmonths.one .ywg{gap:4px 2px;}
+.ywmonths.one .ywg i{font-size:13px; line-height:30px;}
+.ywmonths.one .ywg i.x::before, .ywmonths.one .ywg i.x::after{width:20px; height:2.5px; margin:-1.25px 0 0 -10px;}
+.ywmore{align-self:center; font:inherit; font-weight:800; font-size:12.5px; min-height:36px; padding:0 16px; border:2px solid var(--yw); background:var(--surface); color:var(--yw); cursor:pointer;}
 </style>
 </head><body data-view="hub">
 
@@ -1654,13 +1683,28 @@ svg .afade{animation:afade .5s ease-out both;}
     <div id="hubWidgets"></div>
     <form class="hubsearch" id="hubSearch" role="search"><div class="tsearch"><span class="tsico" data-ico="search" aria-hidden="true"></span><input type="search" id="hubSearchIn" placeholder="Find a lesson: dragons, chords, 柴犬…" aria-label="Find a lesson" autocomplete="off"></div><button type="submit">Find</button></form>
     <p class="hubsync" id="hubSync" hidden>&#9729; Your progress is saved to your account</p>
+    <h2 class="hubsec g-life">My day</h2>
+    <div class="hubgrid">
+      <button class="hubcard g-card g-life" id="hubCardPlan" type="button">
+<span class="hic" data-ico="check"></span><span class="hbody"><small>My Plan</small><h3>Plan My Day with Aoi</h3><p>Today, habits, dance, piano, speaking and hair care.</p></span>
+</button>
+      <button class="hubcard g-card g-jp" id="hubCardRead" type="button">
+<span class="hic" data-ico="book"></span><span class="hbody"><small>Read First</small><h3>A Line Every Hour</h3><p>Read today’s story line yourself, then tap to hear Aoi.</p></span>
+</button>
+      <button class="hubcard g-card g-sci" id="hubCardDaily" type="button">
+        <span class="hic" data-ico="chat"></span><span class="hbody"><small>Daily Chat</small><h3>How's Your Day?</h3><p>Tell Aoi about your day.</p></span>
+      </button>
+      <button class="hubcard g-card g-sci" id="hubCardDaytrip" type="button">
+        <span class="hic" data-ico="globe"></span><span class="hbody"><small>Aoi's Day</small><h3 id="daytripHubTitle">Where Aoi Went Today</h3><p>A new place every day.</p></span>
+      </button>
+    </div>
     <h2 class="hubsec g-fly">Learn</h2>
     <div class="hubgrid">
       <button class="hubcard g-card g-fly" id="hubCardTeacher" type="button">
-        <span class="hic" data-ico="book"></span><span class="hbody"><small>Teacher</small><h3>Learn with Aoi</h3><p>Every lesson, in folders: Japanese, music, science, fantasy, life skills, flying.</p></span>
+        <span class="hic" data-ico="book"></span><span class="hbody"><small>Teacher</small><h3>Learn with Aoi</h3><p>Every lesson, in folders.</p></span>
       </button>
       <button class="hubcard g-card g-mus" id="hubCardQuiz" type="button">
-        <span class="hic" data-ico="check"></span><span class="hbody"><small>Quiz</small><h3>Test Yourself</h3><p>All the questions, by topic. Practise or take a timed test.</p></span>
+        <span class="hic" data-ico="check"></span><span class="hbody"><small>Quiz</small><h3>Test Yourself</h3><p>Practise by topic or take a timed test.</p></span>
       </button>
     </div>
     <h2 class="hubsec g-jp">Practise with Aoi</h2>
@@ -1668,16 +1712,10 @@ svg .afade{animation:afade .5s ease-out both;}
       <button class="hubcard g-card g-jp" id="hubCardJapan" type="button">
         <span class="hic" data-ico="torii"></span><span class="hbody"><small>Japan Travel</small><h3>Speak Japanese on Your Trip</h3><p>Phrases for shops, trains and restaurants, voiced.</p></span>
       </button>
-      <button class="hubcard g-card g-jp" id="hubCardRead" type="button">
-<span class="hic" data-ico="book"></span><span class="hbody"><small>Read First</small><h3>A Line Every Hour</h3><p>Read today’s story line yourself, then tap to hear Aoi.</p></span>
+      <button class="hubcard g-card g-jp" id="hubCardVocal" type="button">
+<span class="hic" data-ico="note"></span><span class="hbody"><small>Vocal Studio</small><h3>Train Your Voice</h3><p>Warm up, match pitch and sing.</p></span>
 </button>
-<button class="hubcard g-card g-life" id="hubCardPlan" type="button">
-<span class="hic" data-ico="check"></span><span class="hbody"><small>My Plan</small><h3>Plan My Day with Aoi</h3><p>Routine, habits, waltz and back care, piano blocks, read-aloud and speaking, with Aoi guiding.</p></span>
-</button>
-<button class="hubcard g-card g-jp" id="hubCardVocal" type="button">
-<span class="hic" data-ico="note"></span><span class="hbody"><small>Vocal Studio</small><h3>Train Your Voice</h3><p>Find your range, warm up, match pitch and sing Japanese songs on a live pitch line.</p></span>
-</button>
-<button class="hubcard g-card g-jp" id="hubCardSinging" type="button">
+      <button class="hubcard g-card g-jp" id="hubCardSinging" type="button">
         <span class="hic" data-ico="note"></span><span class="hbody"><small>Singing</small><h3>Japanese Pronunciation</h3><p>Sing the vowels and sounds with Aoi.</p></span>
       </button>
       <button class="hubcard g-card g-life" id="hubCardCooking" type="button">
@@ -1685,15 +1723,6 @@ svg .afade{animation:afade .5s ease-out both;}
       </button>
       <button class="hubcard g-card g-life" id="hubCardSales" type="button">
         <span class="hic" data-ico="chat"></span><span class="hbody"><small>Sales Practice</small><h3>Pitch It to Me</h3><p>Answer a real customer's objection.</p></span>
-      </button>
-    </div>
-    <h2 class="hubsec g-sci">Chat with Aoi</h2>
-    <div class="hubgrid">
-      <button class="hubcard g-card g-sci" id="hubCardDaily" type="button">
-        <span class="hic" data-ico="chat"></span><span class="hbody"><small>Daily Chat</small><h3>How's Your Day?</h3><p>Tell Aoi about your day.</p></span>
-      </button>
-      <button class="hubcard g-card g-sci" id="hubCardDaytrip" type="button">
-        <span class="hic" data-ico="globe"></span><span class="hbody"><small>Aoi's Day</small><h3 id="daytripHubTitle">Where Aoi Went Today</h3><p>A new place every day.</p></span>
       </button>
     </div>
   </div>
@@ -3185,6 +3214,7 @@ function setHeader(title, tag){
 }
 function showView(name, opts){
   Object.keys(views).forEach(function(k){ views[k].hidden = (k !== name); });
+  var vin = views[name]; if (vin && document.body.getAttribute("data-view") !== name){ vin.classList.remove("viewin"); void vin.offsetWidth; vin.classList.add("viewin"); }
   document.body.setAttribute("data-view", name);
   var backBtn = document.getElementById("btnBack");
   if (name === "hub"){ backBtn.hidden = true; }
@@ -10477,14 +10507,14 @@ document.getElementById("hubCardVocal").addEventListener("click", openVocal);
    talk timers, and the whole plan goes into her chat context. Saved on this device (localStorage). */
 (function(){
 var CATS = {body:{n:"Body", e:"🏃"}, music:{n:"Music", e:"🎵"}, home:{n:"Home and food", e:"🍲"}, work:{n:"Work and travel", e:"💼"}, art:{n:"Creative", e:"✨"}, rest:{n:"Rest", e:"🌙"}};
-var TABS = [["today", "Today"], ["ideal", "Ideal"], ["week", "Week"], ["dance", "Dance"], ["list", "List"], ["piano", "Piano"], ["speak", "Speak"]];
+var TABS = [["today", "Today"], ["ideal", "Ideal"], ["week", "Week"], ["dance", "Dance"], ["list", "List"], ["piano", "Piano"], ["speak", "Speak"], ["hair", "Hair"]];
 var DAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"], DAYN = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
 var LOCS = ["HME", "CAR", "TRN", "OFF", "BDT"];
 var D_TODAY = [["03:00","HME","Prep up!","30 min","home"],["03:30","HME","Piano","1 hr 30 min, drive","music"],["05:30","CAR","Sing","1 hr 50 min","music"],["07:20","TRN","Guitar","30 min","music"],["08:00","OFF","Guitar","1 hr 30 min","music"],["09:30","OFF","Song, Claude lyrics","","art"],["16:10","TRN","Guitar lyrics","30 min","music"],["17:30","HME","Dance, workout, dinner, shower","dance session from the Dance tab","body"],["18:40","BDT","Waltz, dream","","rest"]];
 var D_IDEAL = [["03:00","","Pushups, draw, breakfast","45 min","body"],["03:45","","Piano","1 hr","music"],["04:45","","Sing","1 hr 30 min","music"],["06:15","","Guitar","1 hr 30 min","music"],["07:45","","DAW or Aoi Act Agent","45 min","art"],["08:00","","Dance, waltz","30 min","body"],["08:30","","Back-care moves","20 min, from the Dance tab","body"],["08:50","","Shower","30 min","home"]];
 var D_WEEK = [[["body","Brisk walk, 30 min"],["home","Batch-cook lentil soup"]],[["body","Home strength, 20 min"]],[["body","Walk, 30 min"],["rest","Stretch and pelvic floor, 10 min"]],[["body","Home strength, 20 min"],["home","Eggs and veg dinner"]],[["body","Walk, cycle or dance, 30-45 min"]],[["body","Long outdoor walk, 45-60 min"],["home","Batch-cook a stew"]],[["rest","Rest day, early night"],["home","Plan next week's meals"]]];
 var D_LIST = [["Music","music",["Guitar improvise","Christmas songs","Zelda songs","Butterfly dream","Daw + song making Roselia","Sing practise","Piano","Guitar"]],["Home","home",["Room tidy","Bedsheet changes","Tidy kitchen","Tidy living room","Clean cupboard","Tidy fridge","Clean living room","Christmas decoration done"]],["Body","body",["Dance","Shower","Pushups"]],["Projects and people","art",["Epidemic Sounds, YT connector studio + Subscript app: find gap, test play, automation","Reply to Feet, Neko, Shuunpeisan","Japanese","Diary","Draw"]],["Big goals","work",["Find a way to get to Antarctica","Pilot lessons"]]];
-/* Wavy hair care guide. Wash day and detangling are guided steps; the rest are reminders (see hairRemCard). */
+/* Wavy hair care guide. Wash day and detangling are guided steps; the rest are reminders (see hairView, the Hair tab). */
 var HAIR_G = "Hair care";
 var D_HAIR = [["Wash day", "2-3 times a week at most", ["Wash gently. Shampooing too often dries wavy hair out", "Finish with a cool rinse to smooth your hair", "Pat dry with a soft T-shirt or microfiber towel. Never rub", "Let it air-dry if you can", "Optional: pure aloe vera gel or a cooled rice-water rinse for softness and slip"]],
  ["Detangle the gentle way", "on damp hair", ["Make sure your hair is damp: not soaking, not bone dry", "Loosen the knots with your fingers first", "Start at the ends and work up to the roots, in small sections", "Hold the hair above the knot while you work on it", "Wide-tooth comb first. Once the big knots are out, a finer comb can smooth", "Never force a fine comb through a tangle. That's what snaps hair"]],
@@ -10495,16 +10525,16 @@ var D_HAIR = [["Wash day", "2-3 times a week at most", ["Wash gently. Shampooing
  ["Scalp massage", "a few minutes", null],
  ["Hair food", "eggs, beans, nuts, fish, leafy greens", ["Protein, iron, zinc and healthy fats today", "Drink water", "Get good sleep"]],
  ["Trim the split ends", "about 1/4 inch, every 2-3 months", null]];
-/* Reminders: when each one shows. "any" all day, "daily" once a day, "bed"/"out" from a set time, "wash" on wash days, "trim" every 10 weeks. */
-var D_HREM = [["out", "Going out? Braid, bun or clip", "Use a soft scrunchie, not a tight elastic"],
- ["wash", "Wash day", "Gentle wash, cool rinse, pat dry. Never rub"],
+/* Reminders: a plain list with no times. Ticks clear each day. */
+var D_HREM = [["wash", "Wash day", "2-3 times a week. Gentle wash, cool rinse, pat dry"],
  ["detangle", "Detangle on damp hair", "Fingers first, then ends to roots"],
  ["mist", "Feels dry? Mist with water", "Plain water in a spray bottle"],
  ["brush", "Brush less", "Each extra brush adds frizz"],
+ ["out", "Going out? Braid, bun or clip", "Soft scrunchie, not a tight elastic"],
+ ["bed", "Bedtime hair", "Loose braid or bun, satin pillowcase"],
  ["scalp", "Scalp massage", "A few minutes"],
  ["food", "Hair food", "Protein, iron, zinc and good fats"],
- ["bed", "Bedtime hair", "Loose braid or bun, satin pillowcase"],
- ["trim", "Trim split ends", "About 1/4 inch"]];
+ ["trim", "Trim split ends", "About 1/4 inch, every 2-3 months"]];
 function hairItems(m, t){ D_HAIR.forEach(function(h, i){ m["lh" + i] = {k: "l", group: HAIR_G, text: h[0], note: h[1], steps: h[2] || undefined, cat: "body", on: "", t: t + i}; }); }
 var D_HABITS = ["Protein at each meal", "Veg or fruit twice", "7-9 hours sleep", "Water with meals"];
 var SONGS = [["My Dearest","5:50",["0:00-1:57","1:57-3:53","3:53-5:50"]],["Hokori to Ogori","5:47",["0:00-1:56","1:56-3:51","3:51-5:47"]],["Dark Beast Ganon Battle","3:29",["0:00-1:10","1:10-2:19","2:19-3:29"]],["Sayonara Memories","6:14",["0:00-2:05","2:05-4:09","4:09-6:14"]],["Departures","4:21",["0:00-1:27","1:27-2:54","2:54-4:21"]]];
@@ -10583,7 +10613,7 @@ var pad = function(n){ return String(n).padStart(2, "0"); };
 var ymd = function(x){ return x.getFullYear() + "-" + pad(x.getMonth() + 1) + "-" + pad(x.getDate()); };
 var now, TI, TODAY, MON, PER;
 function clock(){ now = new Date(); TI = (now.getDay() + 6) % 7; TODAY = ymd(now); var m = new Date(now); m.setDate(now.getDate() - TI); MON = ymd(m);
-  PER = {r: TODAY, i: TODAY, h: TODAY, w: MON, l: "keep", p: "keep", z: "keep", d: TODAY, sp: TODAY, bk: "keep", rl: "keep"}; }
+  PER = {r: TODAY, i: TODAY, h: TODAY, hr: TODAY, w: MON, l: "keep", p: "keep", z: "keep", d: TODAY, sp: TODAY, bk: "keep", rl: "keep"}; }
 clock();
 var isDone = function(it){ return !!it && it.on === PER[it.k]; };
 var uid = function(){ return Date.now().toString(36) + Math.random().toString(36).slice(2, 6); };
@@ -10730,37 +10760,15 @@ function danceView(){ var p = items._s.dphase || 0, P = DPH[p] || DPH[0], xs = l
     sec("Today's session", {k: "d", phase: p}, "Add a section") + '<div class="plitems">' + (xs.filter(pass).map(slotOrForm).join("") || (formHere({k: "d", phase: p}) ? "" : '<p class="plempty">No sections yet.</p>')) + formHere({k: "d", phase: p}) + '</div>' +
     '<section class="plcard"><h2>Keep your back safe</h2><p>Keep a long spine and bend from your hips, not your lower back. Move slowly and breathe out on the effort.</p><p>Move to the next stage when every step feels easy for a week. Stop if a move causes back pain, numbness or tingling, and check with your GP or a physio if back pain lasts.</p></section>'; }
 
-/* ---- hair care reminders ---- */
+/* ---- hair care: a simple reminder list, no times ---- */
 var HR = function(){ return items._hr; };
-function trimDue(){ var t = HR().trim; if (!t) return true; var d = new Date(t + "T00:00:00"); d.setDate(d.getDate() + 70); return ymd(d) <= TODAY; }
-function nextTrim(){ var t = HR().trim; if (!t) return "now"; var d = new Date(t + "T00:00:00"); d.setDate(d.getDate() + 70); return d.toLocaleDateString(undefined, {day: "numeric", month: "short"}); }
-/* which reminders are due today, and which are "now" (time-based ones once their time has come) */
-function hairDue(){ var h = HR(), nm = now.getHours() * 60 + now.getMinutes(), wash = h.days.indexOf(TI) >= 0, out = [];
-  D_HREM.forEach(function(r){ var id = r[0], when = "", show = true, hot = false;
-    if (id === "wash" || id === "detangle"){ show = wash; when = "today"; hot = wash && id === "wash"; }
-    else if (id === "bed"){ when = fmt(h.bed); hot = nm >= mins(h.bed); }
-    else if (id === "out"){ when = fmt(h.out); hot = nm >= mins(h.out) && nm < mins(h.out) + 240; }
-    else if (id === "trim"){ show = trimDue(); when = "due"; hot = show; }
-    else if (id === "mist" || id === "brush") when = "anytime";
-    else when = "daily";
-    if (show) out.push({id: id, text: r[1], note: r[2], when: when, hot: hot, done: (h.ack[id] || "") === TODAY}); });
-  return out; }
-function hairRemCard(){ var h = HR(), rs = hairDue();
-  var big = rs.filter(function(r){ return r.hot && !r.done; }), small = rs.filter(function(r){ return !(r.hot && !r.done); });
-  return '<section class="plcard plrem"><h2>💇 Hair care reminders</h2>' + (big.length ? '<div class="plrems">' + big.map(function(r){
-      return '<button type="button" class="plremi hot" data-prem="' + r.id + '"><span class="plck"></span><span class="plrt"><b>' + esc_(r.text) + '</b><small>' + esc_(r.note) + '</small></span><span class="plwhen">' + esc_(r.when === "today" || r.when === "due" ? "now" : r.when) + '</span></button>'; }).join("") + '</div>' : '<p class="plsub">Nothing due right now.</p>') +
-    '<div class="plremc">' + small.map(function(r){ return '<button type="button" class="plremchip' + (r.done ? " on" : "") + '" data-prem="' + r.id + '" title="' + esc_(r.note) + '"><span class="plck"></span>' + esc_(r.text) + (r.when !== "anytime" && r.when !== "daily" ? ' <i>' + esc_(r.when) + '</i>' : '') + '</button>'; }).join("") + '</div>' +
-    '<div class="plbtns left"><button type="button" class="btn primary plsm" data-pact="guide-hair">🎧 Wash day guide</button>' + (trimDue() ? '<button type="button" class="btn plsm" data-pact="trimmed">Trimmed today</button>' : '<span class="plsub">Next trim: ' + esc_(nextTrim()) + '</span>') + '</div>' +
-    '<details class="plremset"><summary>Reminder times</summary><div class="plremf"><span>Wash days</span><div class="pldays">' + DAYS.map(function(d, i){ return '<button type="button" data-pwd="' + i + '" aria-pressed="' + (h.days.indexOf(i) >= 0) + '">' + d.charAt(0) + d.charAt(1) + '</button>'; }).join("") + '</div></div>' +
-    '<label class="plremf"><span>Going out</span><input type="time" id="plRemOut" value="' + esc_(h.out) + '"></label><label class="plremf"><span>Bedtime</span><input type="time" id="plRemBed" value="' + esc_(h.bed) + '"></label></details>' +
-    hairCard() + '</section>'; }
-/* Aoi says a reminder out loud once, when its time comes, while the app is open */
-function hairNudge(){ var h = HR(), said = h.said || (h.said = {}), wash = h.days.indexOf(TI) >= 0, nm = now.getHours() * 60 + now.getMinutes(), line = null, key = null;
-  if (nm >= mins(h.bed) && said.bed !== TODAY && (h.ack.bed || "") !== TODAY){ line = SAY.remBed; key = "bed"; }
-  else if (nm >= mins(h.out) && nm < mins(h.out) + 240 && said.out !== TODAY && (h.ack.out || "") !== TODAY){ line = SAY.remOut; key = "out"; }
-  else if (wash && said.wash !== TODAY && (h.ack.wash || "") !== TODAY && nm >= 6 * 60){ line = SAY.remWash; key = "wash"; }
-  else if (trimDue() && said.trim !== TODAY && nm >= 9 * 60){ line = SAY.remTrim; key = "trim"; }
-  if (!line) return false; said[key] = TODAY; save(); say(line); return true; }
+function hairDue(){ var h = HR(); return D_HREM.map(function(r){ return {id: r[0], text: r[1], note: r[2], done: (h.ack[r[0]] || "") === TODAY}; }); }
+function hairView(){ var rs = hairDue();
+  rs.forEach(function(r){ counted.push({k: "hr", on: r.done ? TODAY : ""}); });
+  return '<section class="plcard plrem"><h2>💇 Hair care reminders</h2><div class="plrems">' + rs.map(function(r){
+      return '<button type="button" class="plremi' + (r.done ? " on" : "") + '" data-prem="' + r.id + '" aria-pressed="' + r.done + '"><span class="plck"></span><span class="plrt"><b>' + esc_(r.text) + '</b><small>' + esc_(r.note) + '</small></span></button>'; }).join("") + '</div>' +
+    '<div class="plbtns left"><button type="button" class="btn primary plsm" data-pact="guide-hair">🎧 Wash day guide</button></div></section>' +
+    '<section class="plcard">' + hairCard() + '</section>'; }
 
 /* ---- hair: the rest of the wavy hair guide ---- */
 function hairCard(){ return '<details class="plhair"><summary>Wavy hair care guide</summary><p class="plsub">Healthy, long, low-tangle hair. No oils, no chemicals.</p>' +
@@ -10802,7 +10810,7 @@ function planText(){ var ck = function(x){ return isDone(x) ? "[x] " : "[ ] "; }
   var pd = planDay(); if (items._p && pd >= 1 && pd <= 4) secT("Piano, day " + pd + " of 4", dayBlocks(pd), function(x){ return (x.loc || "") + " " + x.text + (x.note ? ", " + x.note : ""); });
   var dp = items._s.dphase || 0; secT("Dance, " + DPH[dp].n + " stage", list("d").filter(function(x){ return x.phase === dp; }).sort(byT), function(x){ return x.text + (x.note ? ", " + x.note : "") + st(x); });
   secT("Speaking practice", list("sp").sort(byT), function(x){ return x.text + (x.note ? ", " + x.note : "") + st(x); });
-  var hd = hairDue(); if (hd.length){ L.push("Hair care reminders today (from their wavy hair guide):"); hd.forEach(function(r){ L.push("- " + (r.done ? "[x] " : "[ ] ") + r.text + ", " + r.note + " (" + r.when + ")"); }); L.push(""); }
+  var hd = hairDue(); L.push("Hair care reminders (from their wavy hair guide; no set times):"); hd.forEach(function(r){ L.push("- " + (r.done ? "[x] " : "[ ] ") + r.text + ", " + r.note); }); L.push("");
   var rm = list("rl").filter(function(x){ return x.day === TODAY; }).reduce(function(a, x){ return a + (x.min || 0); }, 0); L.push("Read aloud today: " + rm + " min");
   var goals = list("l").filter(function(x){ return !isDone(x) && x.group !== HAIR_G; }).map(function(x){ return x.text; }); if (goals.length) L.push("", "Open goals: " + goals.join("; "));
   return L.join("\n"); }
@@ -10830,7 +10838,7 @@ function importCard(){ var im = lsGet("aoi_plan_import_v1", null);
 function render(){ clock(); counted = [];
   var h = '<div class="pltabs" role="tablist">' + TABS.map(function(t){ return '<button type="button" role="tab" data-ptab="' + t[0] + '" aria-selected="' + (t[0] === tab) + '">' + t[1] + '</button>'; }).join("") + '</div>';
   var v = "", sub = "";
-  if (tab === "today"){ sub = DAYN[TI] + ". The slot you're in now is outlined. Ticks clear each day."; v = habitsCard() + hairRemCard() + slots("r", true) + weekDay(TI, true);
+  if (tab === "today"){ sub = DAYN[TI] + ". The slot you're in now is outlined. Ticks clear each day."; v = habitsCard() + slots("r", true) + weekDay(TI, true);
     var pd = planDay(); if (items._p && pd >= 1 && pd <= 4) v += sec("Piano, day " + pd, null, null, '<button type="button" class="btn plsm" data-ptab="piano">Open timer</button>') + '<div class="plitems">' + dayBlocks(pd).filter(pass).map(slotOrForm).join("") + '</div>';
     v += importCard(); }
   else if (tab === "ideal"){ sub = "Your ideal morning. Overlaps are flagged. Ticks clear each day."; v = slots("i", false); }
@@ -10838,6 +10846,7 @@ function render(){ clock(); counted = [];
   else if (tab === "dance"){ sub = "Waltz with back-strengthening moves built in. Ticks clear each day."; v = danceView(); }
   else if (tab === "speak"){ sub = "Speak more clearly and confidently. Practice ticks clear each day."; v = speakView(); }
   else if (tab === "piano"){ sub = "4 days, 5 songs, six 50-minute blocks a day."; v = pianoView(); }
+  else if (tab === "hair"){ sub = "Just reminders. Tick what you did; ticks clear each day."; v = hairView(); }
   else { sub = "Everything you want to get done. Ticks stay until you clear them.";
     var xs = list("l").sort(byT), groups = []; xs.forEach(function(x){ var g = x.group || "Other"; if (groups.indexOf(g) < 0) groups.push(g); });
     if (form && form.k === "l" && !form.id && groups.indexOf(form.group) < 0) groups.push(form.group);
@@ -10845,10 +10854,11 @@ function render(){ clock(); counted = [];
       return sec(g, {k: "l", group: g}, "Add to " + g, hr ? '<button type="button" class="btn primary plsm" data-pact="guide-hair">🎧 Guide me</button>' : '') + '<div class="plitems">' + gx.map(slotOrForm).join("") + formHere({k: "l", group: g}) + '</div>' + (hr ? hairCard() : ''); }).join("") || '<p class="plempty">Your list is empty.</p>';
     if (edit) v += '<form class="plmini" id="plGrpForm"><input id="plGrpText" maxlength="40" placeholder="New group, like Travel" autocomplete="off"><button class="btn primary">Add group</button></form>'; }
   var tot = counted.length, dn = counted.filter(isDone).length;
-  h += '<div class="plhead"><p class="plsub">' + esc_(sub) + '</p><div class="plhb"><button type="button" class="btn plsm" data-pact="edit" aria-pressed="' + edit + '">' + (edit ? "Done" : "Edit") + '</button><button type="button" class="btn plsm" data-pact="clear">Clear ticks</button></div></div>' +
+  h += '<div class="plhead"><p class="plsub">' + esc_(sub) + '</p><div class="plhb">' + (tab === "hair" ? '' : '<button type="button" class="btn plsm" data-pact="edit" aria-pressed="' + edit + '">' + (edit ? "Done" : "Edit") + '</button>') + '<button type="button" class="btn plsm" data-pact="clear">Clear ticks</button></div></div>' +
     '<div class="plprog"><span><b>' + dn + '</b> of <b>' + tot + '</b> done</span><div class="plbar"><i style="width:' + (tot ? Math.round(dn / tot * 100) : 0) + '%"></i></div></div>' +
-    '<div class="plchips' + (filter ? " f" : "") + '">' + Object.keys(CATS).map(function(k){ return '<button type="button" class="plchip pl-' + k + '" data-pf="' + k + '" aria-pressed="' + (filter === k) + '">' + CATS[k].e + ' ' + CATS[k].n + '</button>'; }).join("") + '</div>';
+    (tab === "hair" ? '' : '<div class="plchips' + (filter ? " f" : "") + '">' + Object.keys(CATS).map(function(k){ return '<button type="button" class="plchip pl-' + k + '" data-pf="' + k + '" aria-pressed="' + (filter === k) + '">' + CATS[k].e + ' ' + CATS[k].n + '</button>'; }).join("") + '</div>');
   body.innerHTML = h + guideCard() + v + '<p class="plsub plfoot">HME home, CAR car, TRN train, OFF office, BDT bed. Saved on this device.</p>';
+  var st = body.querySelector('.pltabs [aria-selected="true"]'); if (st) st.parentNode.scrollLeft = Math.max(0, st.offsetLeft - st.parentNode.offsetLeft - 12);
   var f = document.getElementById("plText"); if (f && document.activeElement !== f) f.focus(); }
 function toast(msg, fn){ undo = fn || null; var t = document.getElementById("plToast"); if (!t){ t = document.createElement("div"); t.id = "plToast"; t.setAttribute("role", "status"); document.body.appendChild(t); }
   t.innerHTML = '<span>' + esc_(msg) + '</span>' + (fn ? '<button type="button" id="plUndo">Undo</button>' : ''); t.className = "show";
@@ -10873,9 +10883,10 @@ body.addEventListener("click", function(e){
   if (a === "guide-speak"){ startGuide("speak"); return; }
   if (a === "guide-hair"){ startGuide("hair"); return; }
   if (ds.prem){ var hk = HR().ack, was = hk[ds.prem] === TODAY; hk[ds.prem] = was ? "" : TODAY; save(); render(); return; }
-  if (ds.pwd){ var dd = HR().days, di = +ds.pwd, at = dd.indexOf(di); if (at >= 0) dd.splice(at, 1); else dd.push(di); save(); render(); return; }
-  if (a === "trimmed"){ HR().trim = TODAY; save(); toast("Trim logged. Next one in 10 weeks."); render(); return; }
   if (a === "edit"){ edit = !edit; form = null; render(); return; }
+  if (a === "clear" && tab === "hair"){ var ack = HR().ack, was = Object.keys(ack).filter(function(k){ return ack[k] === TODAY; });
+    if (!was.length){ toast("Nothing ticked on this tab"); return; } was.forEach(function(k){ ack[k] = ""; }); save(); render();
+    toast("Cleared " + was.length + (was.length > 1 ? " ticks" : " tick"), function(){ was.forEach(function(k){ ack[k] = TODAY; }); save(); }); return; }
   if (a === "clear"){ var kk = {today: ["r", "h"], ideal: ["i"], week: ["w"], dance: ["d"], list: ["l"], piano: ["p"], speak: ["sp", "bk"]}[tab] || [];
     var ids = Object.keys(items).filter(function(id){ return items[id] && kk.indexOf(items[id].k) >= 0 && isDone(items[id]) && (tab !== "piano" || items[id].day === curDay()); });
     if (tab === "today") list("w").filter(function(x){ return x.day === TI && isDone(x); }).forEach(function(x){ ids.push(x.id); });
@@ -10960,10 +10971,6 @@ setInterval(function(){ var vis = !views.plan.hidden, $c = function(id){ return 
   if (G && G.run && G.steps[G.i] && G.steps[G.i].secs){ var gl = G.end - Date.now(); if (vis && $c("plGClock")) $c("plGClock").textContent = mmss(gl); if (gl <= 0){ chime(); guideNext(); } }
 }, 1000);
 
-body.addEventListener("change", function(e){ var t = e.target;
-  if (t.id === "plRemOut" || t.id === "plRemBed"){ if (t.value){ HR()[t.id === "plRemOut" ? "out" : "bed"] = t.value; save(); } } });
-var hrT = 0;
-setInterval(function(){ if (++hrT % 30) return; clock(); hairNudge(); }, 1000);
 
 /* every line Aoi can say here, for recording her voice */
 function allLines(){ var L = [];
@@ -10978,7 +10985,7 @@ function allLines(){ var L = [];
   return L.filter(function(x, i){ return L.indexOf(x) === i; }); }
 
 window.AoiPlan = {
-  open: function(){ setHeader("My Plan", "Planner"); showView("plan", {backTo: "hub"}); render(); clock(); if (!hairNudge()) say(SAY.open); },
+  open: function(){ setHeader("My Plan", "Planner"); showView("plan", {backTo: "hub"}); render(); clock(); say(SAY.open); },
   text: planText, importText: importText, allLines: allLines,
   promptText: function(){ var im = lsGet("aoi_plan_import_v1", null), t = planText();
     return "Their plan for today, from the My Plan section of this app ([x] = done):\n" + t + (im && im.date !== TODAY ? "\n(The last plan they pasted from the My Week Plan planner was from " + im.date + "; if it comes up, gently ask for today's.)" : "") +
@@ -11112,13 +11119,15 @@ function aoiWidget(){ var d = new Date(), t = jpTime(d), tp = aw.topic, st = tp 
 function yearWidget(){ var d = new Date(), y = d.getFullYear(), start = new Date(y, 0, 1), next = new Date(y + 1, 0, 1), total = Math.round((next - start) / 864e5),
     doy = Math.floor((new Date(y, d.getMonth(), d.getDate()) - start) / 864e5), pct = ((doy + (d.getHours() * 60 + d.getMinutes()) / 1440) / total * 100), left = total - doy - 1;
   var MN = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"], JM = ["1月", "2月", "3月", "4月", "5月", "6月", "7月", "8月", "9月", "10月", "11月", "12月"];
-  var months = MN.map(function(n, m){ var first = (new Date(y, m, 1).getDay() + 6) % 7, days = new Date(y, m + 1, 0).getDate(), cells = "";
+  var all = !!aw.yall;
+  var months = MN.map(function(n, m){ if (!all && m !== d.getMonth()) return ""; var first = (new Date(y, m, 1).getDay() + 6) % 7, days = new Date(y, m + 1, 0).getDate(), cells = "";
     for (var i = 0; i < first; i++) cells += '<i></i>';
     for (var dd = 1; dd <= days; dd++){ var past = m < d.getMonth() || (m === d.getMonth() && dd < d.getDate()), today = m === d.getMonth() && dd === d.getDate();
       cells += '<i class="' + (today ? "t" : past ? "x" : "f") + '">' + dd + '</i>'; }
     return '<div class="ywm' + (m === d.getMonth() ? " now" : m < d.getMonth() ? " done" : "") + '"><h4>' + n.slice(0, 3) + ' <span lang="ja">' + JM[m] + '</span></h4><div class="ywg">' + cells + '</div></div>'; }).join("");
   return '<section class="yw" id="awYear"><div class="ywhead"><div><h3>' + y + '</h3><p><b>' + pct.toFixed(1) + '%</b> of the year done</p></div><div class="ywleft"><b>' + (left + 1) + '</b><span>days to ' + (y + 1) + '</span></div></div>' +
-    '<div class="ywbar"><i style="width:' + pct.toFixed(2) + '%"></i></div><div class="ywmonths">' + months + '</div></section>'; }
+    '<div class="ywbar"><i style="width:' + pct.toFixed(2) + '%"></i></div><div class="ywmonths' + (all ? '' : ' one') + '">' + months + '</div>' +
+    '<button type="button" class="ywmore" data-awyear="1" aria-expanded="' + all + '">' + (all ? 'Just this month ▴' : 'See the whole year ▾') + '</button></section>'; }
 
 /* ---- mount on the home screen, keep it ticking ---- */
 var host = document.getElementById("hubWidgets");
@@ -11134,7 +11143,8 @@ setInterval(function(){ if (!host) return; if (views.hub.hidden){ if (aw.full) r
     if (hm) hm.textContent = pad2(d.getHours()) + ":" + pad2(d.getMinutes());
     if (jp) jp.innerHTML = '<ruby lang="ja">' + esc(t.jp) + '<rt>' + esc(t.kana) + '</rt></ruby><small>' + esc(t.ro) + ' · ' + esc(t.en) + '</small>';
     var sun = document.querySelector(".awsun"); if (sun && d.getMinutes() % 10 === 0) render(); } }, 1000);
-function onClick(e){ var b = e.target.closest("[data-awtopic],[data-awtalk],[data-awfull],[data-awnext],[data-awc],[data-awstar]"); if (!b) return; var ds = b.dataset;
+function onClick(e){ var b = e.target.closest("[data-awtopic],[data-awtalk],[data-awfull],[data-awnext],[data-awc],[data-awstar],[data-awyear]"); if (!b) return; var ds = b.dataset;
+  if (ds.awyear){ aw.yall = !aw.yall; awSave(); render(); return; }
   if (ds.awtopic){ aw.topic = ds.awtopic; aw.star = null; awSave(); render(); talkAll(); return; }
   if (ds.awtalk){ talkAll(); return; }
   if (ds.awfull){ aw.full = !aw.full; awSave(); render(); return; }
@@ -12628,7 +12638,7 @@ function avoidOptions(r){
     var left = b.left - ml, right = b.right + mr, w = right - left;
     var nml = 0, nmr = 0;
     if (b.bottom > top + 6 && b.top < hb - 6 && right > hl && left < hr){
-      var minW = Math.max(120, w * 0.42);
+      var minW = Math.max(150, w * 0.45);
       var cutR = right - hl + 6, cutL = hr - left + 6;
       var herRight = (hl + hr) / 2 >= (left + right) / 2;
       if (herRight && w - cutR >= minW) nmr = cutR;
@@ -12642,6 +12652,7 @@ function avoidOptions(r){
     x[0].style.marginLeft = x[1] ? x[1] + 'px' : '';
     x[0].style.marginRight = x[2] ? x[2] + 'px' : '';
     x[0].dataset.aml = x[1]; x[0].dataset.amr = x[2];
+    x[0].classList.toggle('asq', !!(x[1] || x[2]));
   });
 }
 var aoiScrollTimer = null;

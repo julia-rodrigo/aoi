@@ -5240,7 +5240,9 @@ function bundledData(path){
 function clipSrc(path){ return (clipMode === "bundle" && bundledData(path)) || path; }
 /* Points an audio element at a clip, remembering which clip it is (for her lip-sync). */
 function setClip(el, path){ el.__clip = String(path).replace(/^audio\//, ""); el.src = clipSrc(path); }
-function clipBundleUrl(path){ var m = /audio\/(jp|narr)\/([0-9a-f])[0-9a-f]{11}\.mp3$/.exec(path || ""); return m ? (m[1] === "jp" ? "grammar/jpaudio.js" : "narration/narraudio_" + (parseInt(m[2], 16) >> 1) + ".js") : null; }
+/* Which narration bundle holds a clip: by its first two hex digits, so the eight files stay about the same size. */
+function narrBundleNo(name){ var n = parseInt(String(name).slice(0, 2), 16); return n < 192 ? (n >> 5) : (n < 220 ? 6 : 7); }
+function clipBundleUrl(path){ var m = /audio\/(jp|narr)\/([0-9a-f]{2})[0-9a-f]{10}\.mp3$/.exec(path || ""); return m ? (m[1] === "jp" ? "grammar/jpaudio.js" : "narration/narraudio_" + narrBundleNo(m[2]) + ".js") : null; }
 function preloadClips(paths){
   paths = paths.filter(Boolean);
   if (clipMode === "bundle"){ var seen = {}; paths.forEach(function(p){ var u = clipBundleUrl(p); if (u && !seen[u]){ seen[u] = 1; clipBundle(u, function(){}); } }); return; }
@@ -5253,7 +5255,7 @@ function preloadClips(paths){
 function jpFallback(audio, shouldPlay, onFail){
   var src = audio.getAttribute("src") || "", m = /audio\/(jp|narr)\/([0-9a-f]{12}\.mp3)$/.exec(src);
   if (!m) return false;
-  var url = m[1] === "jp" ? "grammar/jpaudio.js" : "narration/narraudio_" + (parseInt(m[2].charAt(0), 16) >> 1) + ".js";
+  var url = m[1] === "jp" ? "grammar/jpaudio.js" : "narration/narraudio_" + narrBundleNo(m[2]) + ".js";
   clipBundle(url, function(){
     var d = (window.JP_AUDIO_DATA && window.JP_AUDIO_DATA[m[2]]) || (window.NARR_AUDIO_DATA && window.NARR_AUDIO_DATA[m[2]]);
     if (audio.getAttribute("src") !== src) return;

@@ -6,9 +6,7 @@
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icons/favicon.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon-180.png">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800&display=swap">
-<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/jakarta.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800&family=Sora:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;700&family=Press+Start+2P&display=swap">
 <style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
 <style>
 /* Aoi Teacher: the real Aoi scene-player chrome (header + progress dots + card + dialogue bubble + portrait),
@@ -426,7 +424,15 @@ body{ -webkit-tap-highlight-color:transparent; padding-block:0; }
    The pixel display font (Press Start 2P) is inherently wide/chunky, so h1 runs at a small
    size here (see .brand h1 above) rather than a normal heading size, or "PPL Checkride Prep"
    wraps across multiple lines and eats the compact header's space. */
-/* (retired in round 19: the pixel treatment gave way to the premium look at the end of this sheet) */
+*{ border-radius:0!important; }
+body{ font-family:var(--font-mono); -webkit-font-smoothing:none; }
+h1{ font-family:var(--font-pixel); }
+h2,h3{ font-family:var(--font-mono); letter-spacing:.02em; }
+#card, .navbtn, .themebtn, .btn, .choice, .hubcard, .quizcard, .card, .stat,
+#host .frame, #chatPanel, #chatFab, #settingsPanel, #aoiChoices button{
+  border-width:2px; box-shadow:none;
+  clip-path:polygon(0 4px,4px 4px,4px 0,calc(100% - 4px) 0,calc(100% - 4px) 4px,100% 4px,100% calc(100% - 4px),calc(100% - 4px) calc(100% - 4px),calc(100% - 4px) 100%,4px 100%,4px calc(100% - 4px),0 calc(100% - 4px));
+}
 .drill{ border-top-width:2px; }
 .chatmsg{border:1px solid var(--line);}
 .chatForm input,.settingsField input,.settingsField select{border-radius:0!important;}
@@ -1233,6 +1239,24 @@ svg .barrow{stroke-dasharray:1 1; animation:bdraw 6s ease-in-out 1.4s infinite;}
 #plToast.show{transform:translate(-50%,0); visibility:visible;}
 #plToast button{background:none; border:0; color:inherit; font:inherit; font-weight:800; min-height:38px; padding:0 10px; text-decoration:underline; cursor:pointer;}
 @media (prefers-reduced-motion: reduce){ #plToast, .plbar i{transition:none;} }
+.plrems{display:flex; flex-direction:column; gap:6px;}
+.plremi{display:flex; align-items:center; gap:10px; width:100%; min-height:42px; border:0; padding:6px 10px; text-align:left; font:inherit; color:var(--pl-art); background:var(--pl-artb); cursor:pointer; touch-action:pan-y;}
+.plremi .plrt{flex:1; min-width:0; display:flex; flex-direction:column;} .plremi .plrt b{font-size:14.5px;} .plremi .plrt small{font-size:12px; color:var(--fg); opacity:.75;}
+.plremi .plwhen{flex:none; font-size:11.5px; font-weight:800; padding:2px 7px; background:var(--surface); color:var(--pl-art);}
+.plremi.hot{box-shadow:0 0 0 3px var(--pl-art); animation:plremhot 1.6s ease-in-out 2;}
+@keyframes plremhot{50%{transform:scale(1.015);}}
+.plremi.on{opacity:.55;} .plremi.on .plrt b{text-decoration:line-through;} .plremi.on .plck{background:var(--pl-ok); border-color:var(--pl-ok);}
+.plremi.on .plck::after{content:""; width:8px; height:5px; border:2px solid var(--surface); border-top:0; border-right:0; transform:rotate(-45deg) translate(1px,-1px);}
+.plremc{display:flex; flex-wrap:wrap; gap:6px;}
+.plremchip{display:inline-flex; align-items:center; gap:6px; min-height:32px; padding:3px 10px 3px 6px; border:2px solid var(--pl-artb); background:var(--surface); color:var(--fg); font:inherit; font-size:12.5px; font-weight:700; cursor:pointer;}
+.plremchip .plck{width:15px; height:15px;} .plremchip i{font-style:normal; color:var(--pl-art); font-size:11px;}
+.plremchip.on{color:var(--muted); text-decoration:line-through;} .plremchip.on .plck{background:var(--pl-ok); border-color:var(--pl-ok);}
+.plremset summary, .plhair summary{cursor:pointer; font-weight:800; font-size:13.5px; color:var(--muted); padding:4px 0;}
+.plremf{display:flex; align-items:center; justify-content:space-between; gap:10px; padding:6px 0; font-size:13.5px; font-weight:700;}
+.plremf input{min-height:38px; border:2px solid var(--line); background:var(--bg); color:var(--fg); font:inherit; padding:0 8px;}
+.pldays{display:flex; gap:4px;} .pldays button{width:34px; height:34px; border:2px solid var(--line); background:var(--surface); color:var(--fg); font:inherit; font-size:12px; font-weight:800; cursor:pointer;}
+.pldays button[aria-pressed="true"]{background:var(--pl-art); border-color:var(--pl-art); color:var(--surface);}
+@media (prefers-reduced-motion: reduce){ .plremi.hot{animation:none;} }
 /* ---- end round 18 css ---- */
 /* ---- Round 9: word photos, picture quiz, Aoi's Day, the Marine lesson ---- */
 .wpic{margin:0 0 10px; border-radius:14px!important; overflow:hidden; background:#0b1220; box-shadow:0 6px 18px rgba(2,6,23,.25);}
@@ -1409,266 +1433,10 @@ svg .afade{animation:afade .5s ease-out both;}
 /* The chat button rides on her top-left corner (placed by layoutAoi()), so it reads as "talk to
    her" and never sits over the text box or a right-aligned button like Next. */
 #chatFab{ width:36px; height:36px; font-size:15px; left:var(--fab-x, 8px); top:var(--fab-y, 60vh); right:auto; bottom:auto; z-index:51; }
-/* ---- Round 19: premium UI ----
-   The user asked for the whole app to feel premium and full of motion, "like watching a YouTube
-   video": simpler type, quiet chip tabs, edge-to-edge content that wastes less space, and motion
-   everywhere. Lesson content and the Japanese cards keep their own look (only the type around
-   them changes). This layer replaces the earlier pixel treatment. Fonts ship with the app
-   (fonts/, SIL Open Font License) so they work offline in the APK. */
-@font-face{font-family:'Inter'; font-style:normal; font-weight:400 800; font-display:swap; src:url(fonts/inter.woff2) format('woff2');
-  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
-@font-face{font-family:'Plus Jakarta Sans'; font-style:normal; font-weight:400 800; font-display:swap; src:url(fonts/jakarta.woff2) format('woff2');
-  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
-:root{
-  --font-display:'Plus Jakarta Sans','Inter',"M PLUS Rounded 1c","Noto Sans JP",system-ui,sans-serif;
-  --font-body:'Inter',"M PLUS Rounded 1c","Noto Sans JP",system-ui,-apple-system,Roboto,sans-serif;
-  --font-mono:'Inter',"Noto Sans JP",system-ui,sans-serif;
-  --font-pixel:var(--font-display);
-  --bg:#ffffff; --surface:#ffffff; --surface-2:#f2f3f5; --surface-3:#e7e9ee; --fg:#0f0f12; --muted:#5f6472; --line:#e6e8ee; --row:#f2f3f5;
-  --accent:#2557e8; --accent-fg:#ffffff; --accent-2:#1593d6;
-  --grad:linear-gradient(135deg,#2557e8 0%,#16a5e6 100%);
-  --r-lg:22px; --r-md:16px; --r-sm:12px;
-  --shadow-1:0 1px 2px rgba(15,18,30,.06), 0 4px 14px rgba(15,18,30,.06);
-  --shadow-2:0 2px 6px rgba(15,18,30,.08), 0 14px 34px rgba(15,18,30,.12);
-  --ease:cubic-bezier(.2,.8,.2,1); --spring:cubic-bezier(.34,1.56,.64,1);
-  --card-radius:0px; --chrome-shadow:var(--shadow-2);
-  --bubble-bg:rgba(255,255,255,.72); --bubble-line:rgba(255,255,255,.6);
-}
-:root[data-theme="dark"]{
-  --bg:#0f0f10; --surface:#18181b; --surface-2:#222226; --surface-3:#2c2c31; --fg:#f2f2f3; --muted:#a2a4ad; --line:#2c2c31; --row:#222226;
-  --accent:#6ea2ff; --accent-fg:#06101f; --accent-2:#5cc6f5;
-  --grad:linear-gradient(135deg,#4f7dff 0%,#25b4ef 100%);
-  --shadow-1:0 1px 2px rgba(0,0,0,.4); --shadow-2:0 10px 34px rgba(0,0,0,.55);
-  --card-radius:0px; --chrome-shadow:var(--shadow-2);
-  --bubble-bg:rgba(24,24,27,.72); --bubble-line:rgba(255,255,255,.08);
-}
-html{-webkit-text-size-adjust:100%;}
-body{font-family:var(--font-body); -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale; font-feature-settings:"cv11","ss01"; letter-spacing:-.006em;
-  padding-left:max(12px, env(safe-area-inset-left,0px)); padding-right:max(12px, env(safe-area-inset-right,0px));}
-h1,h2,h3{font-family:var(--font-display); letter-spacing:-.018em;}
-h1{font-family:var(--font-display);}
-::selection{background:color-mix(in srgb, var(--accent) 28%, transparent);}
-
-/* ---------- top bar: slim, glassy, hides while you scroll down a list ---------- */
-#top{position:sticky; top:0; z-index:30; margin:0 -12px; padding:8px 12px; min-height:56px; align-items:center; column-gap:4px;
-  background:color-mix(in srgb, var(--bg) 82%, transparent); -webkit-backdrop-filter:saturate(1.6) blur(16px); backdrop-filter:saturate(1.6) blur(16px);
-  transition:transform .32s var(--ease), box-shadow .25s ease, background .25s ease;}
-#top.r19shadow{box-shadow:0 1px 0 var(--line);}
-#top.r19hide{transform:translateY(-110%);}
-.wrap{padding-top:max(0px, env(safe-area-inset-top,0px));}
-#top .topbtns{display:contents;}
-#top .brand{order:1; flex:1 1 120px; min-width:0;}
-#btnBack{order:0;}
-#themeToggle,#settingsBtn{order:2;}
-#top::after{content:""; order:3; flex-basis:100%; height:0;}
-#lessonPlayBtn{order:4;} #lessonSpeedBtn{order:5;} #teacherReplayBtn{order:6;} #teacherTranscriptBtn,#quizTranscriptBtn{order:7;} #lessonReportBtn{order:8;}
-.brand h1, #brandTitle{font-family:var(--font-display); font-size:20px; font-weight:800; line-height:1.2; letter-spacing:-.025em; display:flex; align-items:center; gap:8px; min-width:0;
-  white-space:nowrap; overflow:hidden; text-overflow:ellipsis; display:block;}
-body[data-view="hub"] #brandTitle{padding-left:38px; position:relative;}
-body[data-view="hub"] #brandTitle::before{content:""; position:absolute; left:0; top:50%; width:30px; height:30px; margin-top:-15px; border-radius:50%;
-  background:url(icons/icon-192.png) center/cover, var(--grad); box-shadow:0 0 0 2px var(--bg), 0 0 0 3.5px var(--accent-2);}
-.tag{font-family:var(--font-body); font-size:10.5px; font-weight:700; letter-spacing:.02em; text-transform:none; color:var(--muted); background:var(--surface-2);
-  padding:3px 8px; border-radius:999px; margin-left:6px; vertical-align:2px;}
-.navbtn,.themebtn{width:40px; height:40px; border-radius:999px; border:0; background:transparent; color:var(--fg); font-size:17px;
-  transition:background .2s ease, transform .18s var(--ease);}
-.navbtn:hover,.themebtn:hover{background:var(--surface-2);}
-.navbtn:active,.themebtn:active{transform:scale(.9); background:var(--surface-3);}
-/* lesson controls sit in a second row of pills, like the action row under a video */
-#teacherReplayBtn,#teacherTranscriptBtn,#lessonReportBtn,#quizTranscriptBtn,#lessonPlayBtn,#lessonSpeedBtn{
-  width:auto; height:34px; padding:0 12px; gap:6px; display:inline-flex; align-items:center; background:var(--surface-2); font-size:14px; margin:2px 6px 0 0;}
-#teacherTranscriptBtn::after,#quizTranscriptBtn::after{content:"Transcript";} 
-#lessonPlayBtn::after{content:attr(aria-label);}
-#teacherTranscriptBtn::after,#quizTranscriptBtn::after,#lessonPlayBtn::after{font:600 13px/1 var(--font-body); letter-spacing:0;}
-#lessonPlayBtn{background:var(--fg); color:var(--bg);}
-#lessonSpeedBtn{font:700 13px/1 var(--font-body); min-width:0;} #lessonReportBtn,#teacherReplayBtn{width:34px; padding:0; justify-content:center;}
-
-/* ---------- progress: a chaptered bar like a video's ---------- */
-#dots{gap:3px; padding:6px 0 4px; margin:0;}
-#dots span{height:4px; padding:6px 0; border-radius:999px; background:var(--surface-3); background-clip:content-box; transition:height .2s ease;}
-#dots span i{background:var(--grad); border-radius:999px; transition:width .45s var(--ease);}
-#dots:hover span{height:6px;}
-
-/* ---------- canvas: no frame, edge to edge ---------- */
-#card{background:transparent; border:0; border-radius:0; box-shadow:none; padding:8px 0 var(--aoi-pad-b, 190px);}
-#cardZone{padding-top:0;}
-
-/* ---------- buttons, chips, inputs ---------- */
-.btn{font-family:var(--font-body); font-weight:650; font-size:14px; letter-spacing:-.005em; border-radius:999px; padding:10px 18px; border:0; background:var(--surface-2); color:var(--fg);
-  transition:transform .18s var(--ease), background .2s ease, box-shadow .2s ease, filter .2s ease;}
-.btn:hover{background:var(--surface-3);}
-.btn:active{transform:scale(.96);}
-.btn.primary{background:var(--accent); color:var(--accent-fg); box-shadow:0 6px 18px color-mix(in srgb, var(--accent) 30%, transparent);}
-.btn.primary:hover{filter:brightness(1.08); background:var(--accent);}
-.btn.ghost{background:transparent;}
-.btn.ghost:hover{background:var(--surface-2);}
-.btn.tiny{padding:6px 12px; font-size:12.5px;}
-.choice{border-radius:var(--r-sm); border:1.5px solid transparent; background:var(--surface-2); transition:transform .18s var(--ease), border-color .2s, background .2s;}
-.choice:hover{border-color:var(--surface-3);}
-.choice:active{transform:scale(.985);}
-.choice .k{border-radius:8px; border:0; background:var(--surface);}
-.hintbtn{border-radius:999px;}
-.modeSeg{border:0; background:var(--surface-2); border-radius:999px; padding:4px; gap:4px;}
-.modeSeg button{border-radius:999px; color:var(--muted); transition:background .25s var(--ease), color .2s;}
-.modeSeg button.on{background:var(--fg); color:var(--bg);}
-.linkbtn,.card .meta,.card .badge,.pill,.qcat,.progressline,.pager,.subjProgress .pline{font-family:var(--font-body);}
-.card .badge{border-radius:999px;}
-.stat{border:0; border-radius:var(--r-sm); background:var(--surface-2);}
-.explain.show,.learnAsk{border-left:0; border-radius:var(--r-sm);}
-input,select,textarea{border-radius:var(--r-sm);}
-.tsearch{border:0; background:var(--surface-2); border-radius:999px!important; padding:0 16px; transition:box-shadow .2s, background .2s;}
-.tsearch:focus-within{background:var(--surface); box-shadow:0 0 0 2px var(--accent), var(--shadow-1);}
-.tsearch input{padding:11px 0; font-size:15.5px;}
-.hubsearch button{border:0; border-radius:999px!important; background:var(--fg); color:var(--bg); padding:0 18px; font-weight:700; transition:transform .18s var(--ease);}
-.hubsearch button:active{transform:scale(.95);}
-.tfilters{gap:8px; padding:4px 0 6px; margin:0 -12px; padding-left:12px; padding-right:12px; scroll-padding:12px;}
-.tchip, .pltabs button{border:0!important; background:var(--surface-2)!important; color:var(--fg)!important; font-family:var(--font-body); font-weight:650; font-size:13.5px;
-  border-radius:10px!important; padding:7px 13px; min-height:34px; transition:background .22s var(--ease), color .22s, transform .18s var(--ease);}
-.tchip:hover, .pltabs button:hover{background:var(--surface-3)!important;}
-.tchip.on, .pltabs button[aria-selected="true"]{background:var(--fg)!important; color:var(--bg)!important;}
-.tchip:active, .pltabs button:active{transform:scale(.95);}
-.tsort select{border:0; background:var(--surface-2); border-radius:10px!important; padding:7px 10px;}
-.tvotes{border:0; background:color-mix(in srgb, #ef476f 12%, transparent); border-radius:999px!important;}
-.qtabs{border:0; background:var(--surface-2); border-radius:999px!important; padding:4px;}
-.qtab{border-radius:999px!important; transition:background .25s var(--ease), color .2s;}
-.qtab.on{background:var(--fg); color:var(--bg);}
-
-/* ---------- home: video-style cards ---------- */
-.hubsec{font-family:var(--font-display); font-size:19px; font-weight:800; letter-spacing:-.02em; text-transform:none; color:var(--fg); margin:22px 2px 10px; display:flex; align-items:center; gap:8px;}
-.hubsec::before{content:""; width:8px; height:8px; border-radius:50%; background:var(--gc, var(--accent));}
-.hubsec:first-child{margin-top:6px;}
-.hubsearch{margin:2px 0 6px;}
-#view-hub .hubgrid{grid-template-columns:repeat(2, minmax(0,1fr)); gap:16px 10px;}
-@media (min-width:700px){ #view-hub .hubgrid{grid-template-columns:repeat(3, minmax(0,1fr));} }
-#view-hub .hubcard.g-card{position:relative; display:flex; flex-direction:column; align-items:stretch; gap:0; padding:0; border:0; background:transparent; border-radius:0; overflow:visible; container-type:inline-size;}
-#view-hub .hubcard .hic{position:relative; color:#fff; display:grid; place-items:center; width:auto; height:auto; aspect-ratio:16/10; border-radius:var(--r-md); overflow:hidden; isolation:isolate;
-  background:radial-gradient(120% 90% at 85% 10%, rgba(255,255,255,.34), transparent 55%), radial-gradient(90% 80% at 0% 100%, rgba(0,0,0,.28), transparent 60%),
-    linear-gradient(145deg, var(--gc), color-mix(in srgb, var(--gc) 55%, #0b1030));
-  box-shadow:var(--shadow-1); transition:transform .35s var(--ease), box-shadow .35s var(--ease);}
-:root[data-theme="dark"] #view-hub .hubcard .hic{background:radial-gradient(120% 90% at 85% 10%, rgba(255,255,255,.16), transparent 55%), linear-gradient(145deg, color-mix(in srgb, var(--gc) 62%, #000), color-mix(in srgb, var(--gc) 26%, #000));}
-:root[data-theme="dark"] .hubcard.g-card .hic, :root[data-theme="dark"] .tgico, :root[data-theme="dark"] .tico{background:linear-gradient(145deg, color-mix(in srgb, var(--gc) 70%, #000), color-mix(in srgb, var(--gc) 35%, #000));}
-#view-hub .hubcard .hic::before{content:""; position:absolute; inset:-40%; z-index:-1; opacity:.5;
-  background:conic-gradient(from 0deg, transparent 0 20%, rgba(255,255,255,.22) 30%, transparent 42% 70%, rgba(255,255,255,.14) 80%, transparent 90%);
-  animation:r19spin 14s linear infinite;}
-#view-hub .hubcard .hic::after{content:""; position:absolute; inset:0; background:linear-gradient(105deg, transparent 35%, rgba(255,255,255,.28) 50%, transparent 65%);
-  transform:translateX(-120%); transition:transform .9s var(--ease);}
-#view-hub .hubcard .hic svg{width:44px; height:44px; color:#fff; filter:drop-shadow(0 6px 14px rgba(0,0,0,.25)); transition:transform .45s var(--spring); animation:r19float 5s ease-in-out infinite;}
-#view-hub .hubgrid > :nth-child(2n) .hic svg{animation-delay:-2.5s;}
-#view-hub .hubgrid > :nth-child(3n) .hic svg{animation-delay:-1.2s;}
-#view-hub .hubcard:hover .hic{transform:translateY(-3px); box-shadow:var(--shadow-2);}
-#view-hub .hubcard:hover .hic::after{transform:translateX(120%);}
-#view-hub .hubcard:hover .hic svg{transform:scale(1.12) rotate(-4deg);}
-#view-hub .hubcard:active .hic{transform:scale(.97);}
-#view-hub .hubcard .hbody{padding:9px 2px 0; gap:3px;}
-#view-hub .hubcard .hbody small{position:absolute; left:8px; top:8px; top:calc(62.5cqw - 30px); left:auto; right:8px; z-index:2; font:700 10.5px/1 var(--font-body); letter-spacing:.01em; text-transform:none;
-  color:#fff; background:rgba(8,10,20,.62); -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px); padding:5px 7px; border-radius:7px;}
-#view-hub .hubcard h3{font-family:var(--font-display); font-size:15px; font-weight:750; line-height:1.28; letter-spacing:-.015em; color:var(--fg);
-  display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;}
-#view-hub .hubcard p{font-size:12.5px; line-height:1.4; color:var(--muted); display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;}
-.hubsync{font-family:var(--font-body);}
-
-/* ---------- other card lists: soft surfaces, colour lives in an icon tile ---------- */
-.hubcard{border-radius:var(--r-md); transition:transform .2s var(--ease), background .2s, box-shadow .2s;}
-.hubcard.g-card{border:0; background:var(--surface-2); padding:12px;}
-.hubcard.g-card:hover{background:var(--surface-3);}
-.hubcard.g-card:active{transform:scale(.985);}
-.hubcard.g-card .hic{flex:none; width:46px; height:46px; border-radius:14px; display:grid; place-items:center;
-  background:linear-gradient(145deg, var(--gc), color-mix(in srgb, var(--gc) 60%, #0b1030)); box-shadow:0 6px 14px color-mix(in srgb, var(--gc) 30%, transparent);}
-.hubcard.g-card .hic svg{width:24px; height:24px; color:#fff;}
-.hubcard.g-card .hbody small{font-family:var(--font-body); font-size:11px; letter-spacing:.02em; text-transform:none;}
-.hubcard.g-card h3{font-size:15.5px; font-weight:750;}
-.qbar{height:4px; border-radius:999px!important; background:var(--surface-3);} .qbar i{border-radius:999px;}
-.card{border:0; border-radius:var(--r-md); background:var(--surface-2); transition:transform .2s var(--ease), background .2s, box-shadow .2s;}
-.card:hover{background:var(--surface-3); border-color:transparent;}
-.card:active{transform:scale(.985);}
-.quizcard{border:0; border-radius:var(--r-lg);}
-.lic{border:0; border-radius:14px;}
-.tgroup{border:0!important; border-radius:var(--r-lg)!important; background:var(--surface-2)!important; transition:background .25s;}
-.tgroup > summary{padding:12px 14px; font-family:var(--font-display); font-size:17px; letter-spacing:-.015em;}
-.tgico{display:grid; place-items:center; width:38px; height:38px; border-radius:12px; flex:none; color:#fff;
-  background:linear-gradient(145deg, var(--gc), color-mix(in srgb, var(--gc) 60%, #0b1030));}
-.tgico svg{width:21px; height:21px; color:#fff;}
-.tgn{border-radius:999px!important; font-family:var(--font-body);}
-.tgroup > summary::after, .tsec > summary::after{transition:transform .3s var(--ease);}
-.tgroup[open] > .tgbody, .tsec[open] > :not(summary){animation:r19drop .38s var(--ease) both;}
-.tsec{border:0; border-radius:var(--r-md)!important; background:var(--surface); box-shadow:var(--shadow-1);}
-:root[data-theme="dark"] .tsec{background:var(--surface-3); box-shadow:none;}
-.trow{border-top:1px solid var(--line);}
-.tgo{border-radius:12px; transition:background .2s;}
-.tgo:hover{background:color-mix(in srgb, var(--gc) 8%, transparent);}
-.tico{display:grid; place-items:center; width:46px; height:32px; border-radius:9px; flex:none;
-  background:linear-gradient(145deg, color-mix(in srgb, var(--gc) 85%, #fff), color-mix(in srgb, var(--gc) 60%, #0b1030));}
-.tico svg{width:17px; height:17px; color:#fff;}
-.ttxt b{font-weight:650; font-size:14.5px; letter-spacing:-.01em;}
-.tflat{border:0; border-radius:var(--r-lg)!important; background:var(--surface-2);}
-.tflat .trow{border-left:0;}
-.recs{border:0; border-radius:var(--r-lg)!important; background:var(--surface-2);}
-.recs.review{border:1.5px solid color-mix(in srgb, #f6c453 55%, transparent);}
-.rhead{background:transparent; font-family:var(--font-body); letter-spacing:.02em; text-transform:none; font-size:13px;}
-.rrow{border-left:0; position:relative; padding-left:20px;}
-.rrow::before{content:""; position:absolute; left:9px; top:50%; width:6px; height:6px; margin-top:-3px; border-radius:50%; background:var(--gc, var(--accent));}
-.rrow .btn.tgo{border-radius:999px!important;}
-.contcard{border:0!important; border-radius:var(--r-lg)!important; background:linear-gradient(135deg, color-mix(in srgb, var(--gc) 16%, var(--surface)), color-mix(in srgb, var(--gc) 5%, var(--surface)));}
-.libhead.seched{border-left:0!important; border-radius:var(--r-lg)!important; background:linear-gradient(135deg, color-mix(in srgb, var(--gc) 16%, var(--surface)), var(--surface-2));}
-#teacherLib > .lcard{border:0; border-radius:var(--r-lg); background:var(--surface-2);}
-
-/* ---------- My Plan: same quiet chips and soft cards ---------- */
-.pltabs{gap:8px; margin:0 -12px; padding:2px 12px 4px;}
-.plcard{border:0!important; border-radius:var(--r-lg)!important; background:var(--surface-2)!important;}
-.plcard h2{font-family:var(--font-display)!important; font-size:15px!important; color:var(--fg)!important; letter-spacing:-.01em!important;}
-.plprog{border:0!important; border-radius:var(--r-md)!important; background:var(--surface-2)!important;}
-.plbar{border-radius:999px; overflow:hidden;} .plbar i{border-radius:999px; transition:width .5s var(--ease)!important;}
-.plit{border-radius:14px!important; transition:transform .18s var(--ease), filter .2s;}
-.plit:active{transform:scale(.985);}
-.plchip{border-radius:999px!important;}
-.plplus{border-radius:999px!important;}
-.plsec h3{font-family:var(--font-display); font-size:15px!important; color:var(--fg)!important;}
-
-/* ---------- Aoi's caption, chat button and panels ---------- */
-#sub{border-radius:16px; border:1px solid var(--bubble-line); background:var(--bubble-bg); -webkit-backdrop-filter:saturate(1.6) blur(14px); backdrop-filter:saturate(1.6) blur(14px);
-  box-shadow:var(--shadow-2); padding:7px 11px 8px; transition:left .3s var(--ease), right .3s var(--ease);}
-#who{font-family:var(--font-body); letter-spacing:.04em; text-shadow:none;}
-#line{font-family:var(--font-body); font-weight:600; text-shadow:none; font-size:13.5px;}
-#host .frame{border-radius:20px;}
-#chatFab{border:0; background:var(--grad); color:#fff; box-shadow:0 8px 20px color-mix(in srgb, var(--accent) 40%, transparent); border-radius:999px; transition:transform .25s var(--spring);}
-#chatFab:hover{transform:scale(1.08);}
-.overlayPanel{border:0; border-top-left-radius:26px; border-top-right-radius:26px; box-shadow:0 -10px 40px rgba(0,0,0,.18); transition:transform .42s var(--ease);}
-.overlayPanel.kbd{border-radius:0 0 26px 26px;}
-.overlayPanel::before{content:""; display:block; width:38px; height:4px; border-radius:999px; background:var(--surface-3); margin:8px auto 0; flex:none;}
-.overlayPanel.kbd::before{display:none;}
-#overlayBackdrop{-webkit-backdrop-filter:blur(3px); backdrop-filter:blur(3px);}
-.panelHead{border-bottom:0;}
-.panelTitle{font-family:var(--font-display); font-size:18px; font-weight:800; letter-spacing:-.02em;}
-.chatmsg{border:0; border-radius:18px;}
-.chatForm input,.settingsField input,.settingsField select{border-radius:999px; border:0; background:var(--surface-2);}
-#aoiChoices button{border-radius:999px; font-family:var(--font-body); transition:transform .18s var(--ease);}
-.ledge span{transition:opacity .25s ease, transform .3s var(--spring);}
-
-/* ---------- motion ---------- */
-@keyframes r19in{from{opacity:0; transform:translateY(16px) scale(.985);} to{opacity:1; transform:none;}}
-@keyframes r19up{from{opacity:0; transform:translateY(22px) scale(.97);} to{opacity:1; transform:none;}}
-@keyframes r19drop{from{opacity:0; transform:translateY(-8px);} to{opacity:1; transform:none;}}
-@keyframes r19beat{from{opacity:.25; transform:translateX(18px);} to{opacity:1; transform:none;}}
-@keyframes r19spin{to{transform:rotate(360deg);}}
-@keyframes r19float{0%,100%{transform:translateY(0);} 50%{transform:translateY(-5px);}}
-@keyframes r19rip{from{transform:scale(0); opacity:.32;} to{transform:scale(1); opacity:0;}}
-@keyframes r19pop{0%{transform:scale(.6); opacity:0;} 60%{transform:scale(1.06); opacity:1;} 100%{transform:scale(1);}}
-#card > [id^="view-"]{animation:r19in .45s var(--ease) both;}
-#view-hub .hubsec, #view-hub .hubcard, #view-hub .hubsearch{animation:r19up .6s var(--ease) both;}
-#view-hub .hubsearch{animation-delay:.02s;}
-#view-hub .hubsec:nth-of-type(1){animation-delay:.05s;} #view-hub .hubsec:nth-of-type(2){animation-delay:.2s;} #view-hub .hubsec:nth-of-type(3){animation-delay:.42s;}
-#view-hub .hubgrid:nth-of-type(1) > *{--d:.08s;} #view-hub .hubgrid:nth-of-type(2) > *{--d:.24s;} #view-hub .hubgrid:nth-of-type(3) > *{--d:.46s;}
-#view-hub .hubgrid > *{animation-delay:calc(var(--d,0s) + var(--i,0) * 55ms);}
-.hubgrid > :nth-child(2){--i:1;} .hubgrid > :nth-child(3){--i:2;} .hubgrid > :nth-child(4){--i:3;} .hubgrid > :nth-child(5){--i:4;} .hubgrid > :nth-child(6){--i:5;} .hubgrid > :nth-child(7){--i:6;} .hubgrid > :nth-child(8){--i:7;}
-#teacherVisual.r19beat{animation:r19beat .42s var(--ease);}
-.r19rip{position:absolute; border-radius:50%; pointer-events:none; background:currentColor; animation:r19rip .6s var(--ease) forwards; z-index:0;}
-.r19rh{overflow:hidden!important;}
-#chatFab{animation:r19pop .6s var(--spring) .5s both;}
-@media (prefers-reduced-motion: reduce){
-  #card > [id^="view-"], #view-hub .hubsec, #view-hub .hubcard, #view-hub .hubsearch, #teacherVisual.r19beat, #chatFab,
-  #view-hub .hubcard .hic::before, #view-hub .hubcard .hic svg, .tgroup[open] > .tgbody, .tsec[open] > :not(summary){animation:none!important;}
-  .r19rip{display:none;} #top{transition:none;}
-}
-/* ---- end round 19 css ---- */
+/* ---- text size (Settings) ---- */
+.pbseg.pb4{grid-template-columns:repeat(4,1fr);} .pbseg.pb4 button{justify-content:center; align-items:center;}
+#cardZone, .chatMsgs, .settingsBody{zoom:var(--tz, 1);}
+#line{font-size:calc(13px * var(--tz, 1));}
 </style>
 </head><body data-view="hub">
 
@@ -2106,6 +1874,15 @@ input,select,textarea{border-radius:var(--r-sm);}
       </div>
     </div>
     <div class="settingsBody">
+      <div class="settingsField" id="setSize">
+        <label>Text size</label>
+        <div class="pbseg pb4" role="radiogroup" aria-label="Text size">
+          <button type="button" data-tsize="0.9" style="font-size:12px">Small</button>
+          <button type="button" data-tsize="1">Normal</button>
+          <button type="button" data-tsize="1.15" style="font-size:15px">Large</button>
+          <button type="button" data-tsize="1.3" style="font-size:17px">Huge</button>
+        </div>
+      </div>
       <div class="settingsField" id="setJp">
         <label>Japanese Aoi teaches</label>
         <div class="pbseg" role="radiogroup" aria-label="Formality">
@@ -2117,18 +1894,24 @@ input,select,textarea{border-radius:var(--r-sm);}
           <button type="button" data-setjp-d="o">Osaka<small lang="ja">大阪弁</small></button>
           <button type="button" data-setjp-d="k">Kyoto<small lang="ja">京都弁</small></button>
         </div>
-        <p class="hint">Standard Japanese is the default and works everywhere. This sets the phrasebook, stories, songs and haiku; you can still switch on any screen.</p>
+        <p class="hint">Standard works everywhere. You can switch on any screen too.</p>
+      </div>
+      <div class="settingsField">
+        <label style="display:flex; align-items:center; gap:8px; text-transform:none; letter-spacing:normal; font-size:13.5px; font-weight:600; color:var(--fg); cursor:pointer;">
+          <input type="checkbox" id="voiceOnToggle" style="width:auto;" checked> Aoi's voice
+        </label>
+        <p class="hint">Turn off for captions only.</p>
       </div>
       <h3 class="setHead">Chat</h3>
-      <p class="hint" id="settingsPhoneNote" hidden>On this phone, your key is saved once in the app's private storage and used for every chat and hint from then on. It's never put in a backup, and only ever sent to the Claude API.</p>
-      <p class="hint" id="settingsSampleNote" hidden>You're viewing this inside Claude, so Aoi can already talk using your Claude account (Claude Sonnet 5.5) &mdash; no key needed. A key below is only used if you add one.</p>
-      <p class="hint">Your API key is stored only in this browser (localStorage) on this device. It is never sent anywhere except directly from your browser to the provider's own API &mdash; not to Aoi Teacher's host, not to anyone else. Clearing it below removes it completely.</p>
+      <p class="hint" id="settingsPhoneNote" hidden>Your key stays on this phone. It only goes to Claude.</p>
+      <p class="hint" id="settingsSampleNote" hidden>Inside Claude, Aoi can chat without a key.</p>
+      <p class="hint">Your key stays on this device. It only goes to the provider you pick.</p>
 
       <div class="settingsField">
         <label for="providerSelect">Provider</label>
         <select id="providerSelect">
-          <option value="claude">Claude (Anthropic) &mdash; confirmed to allow direct browser requests</option>
-          <option value="custom">Custom endpoint (OpenAI-compatible) &mdash; works if your provider allows direct browser requests</option>
+          <option value="claude">Claude (Anthropic)</option>
+          <option value="custom">Other (OpenAI-style)</option>
         </select>
       </div>
 
@@ -2140,7 +1923,7 @@ input,select,textarea{border-radius:var(--r-sm);}
         <div class="settingsField">
           <label for="claudeModel">Model</label>
           <input type="text" id="claudeModel" placeholder="claude-sonnet-5-5">
-          <p class="hint">Leave blank to use Claude Sonnet 5.5. Check <a href="https://docs.anthropic.com/en/docs/about-claude/models" target="_blank" rel="noopener">Anthropic's model docs</a> if this stops working &mdash; model names change over time.</p>
+          <p class="hint">Leave blank for Claude Sonnet 5.5.</p>
         </div>
       </div>
 
@@ -2155,21 +1938,9 @@ input,select,textarea{border-radius:var(--r-sm);}
         </div>
         <div class="settingsField">
           <label for="customModel">Model name</label>
-          <input type="text" id="customModel" placeholder="e.g. gpt-4o-mini, llama-3.3-70b&hellip;">
+          <input type="text" id="customModel" placeholder="e.g. gpt-4o-mini">
         </div>
-        <p class="hint">This calls <code>&lt;base url&gt;/chat/completions</code> directly from your browser, OpenAI-compatible format. Whether it works depends entirely on that provider allowing direct browser (CORS) requests &mdash; OpenAI's own API does not allow this, so plain OpenAI won't work here even with a valid key. Many OpenAI-compatible gateways do allow it; if a provider you try fails immediately on every message, that's very likely the provider's own CORS policy, not a bug in this app.</p>
-      </div>
-
-      <div class="settingsField">
-        <label>Voice (Fish Audio)</label>
-        <p class="hint">Live in-app narration isn't possible here &mdash; checked directly against Fish Audio's API (<code>api.fish.audio/v1/tts</code>), and it refuses browser-origin requests outright (no CORS headers at all; a preflight check gets a bare 404). That's a limit on Fish Audio's side, not a missing feature here &mdash; it would need a server in between to relay the request, which this app doesn't have. The offline video pipeline (<code>anime-explainer/</code>) already uses Fish Audio successfully because it calls the API from a real server, not a browser.</p>
-      </div>
-
-      <div class="settingsField">
-        <label style="display:flex; align-items:center; gap:8px; text-transform:none; letter-spacing:normal; font-size:13.5px; font-weight:600; color:var(--fg); cursor:pointer;">
-          <input type="checkbox" id="voiceOnToggle" style="width:auto;" checked> Aoi's voice
-        </label>
-        <p class="hint">Plays her pre-recorded voice clips &mdash; lesson narration, the hub greeting, and full quiz explanations. Turn off to keep captions only.</p>
+        <p class="hint">Some providers block apps like this. If every message fails, that's why.</p>
       </div>
 
       <div class="settingsActions">
@@ -3133,8 +2904,7 @@ function applyTheme(mode){
   root.setAttribute("data-theme", mode === "dark" ? "dark" : "light");
   var btn = document.getElementById("themeToggle");
   btn.innerHTML = mode === "dark" ? "&#9789;" : "&#9728;";
-  btn.setAttribute("aria-label", mode === "dark" ? "Switch to light theme" : "Switch to dark theme");
-  var tc = document.querySelector('meta[name="theme-color"]'); if (tc) tc.setAttribute("content", mode === "dark" ? "#0f0f10" : "#ffffff");
+  btn.setAttribute("aria-label", mode === "dark" ? "Switch to light theme" : "Switch to dark, pixel theme");
 }
 function initTheme(){
   var saved = "light";
@@ -3200,9 +2970,6 @@ function setHeader(title, tag){
 }
 function showView(name, opts){
   Object.keys(views).forEach(function(k){ views[k].hidden = (k !== name); });
-  document.body.setAttribute("data-view", name);
-  document.body.setAttribute("data-view", name);
-  document.body.setAttribute("data-view", name);
   document.body.setAttribute("data-view", name);
   var backBtn = document.getElementById("btnBack");
   if (name === "hub"){ backBtn.hidden = true; }
@@ -4405,7 +4172,6 @@ function tutorRenderBeat(){
   var beat = TUTOR_LESSON[tutorIdx];
   musStop(); threeStop();
   document.getElementById("teacherVisual").innerHTML = beat.visual || "";
-  (function(tv){ tv.classList.remove("r19beat"); void tv.offsetWidth; tv.classList.add("r19beat"); })(document.getElementById("teacherVisual"));
   animateVisual(document.getElementById("teacherVisual"));
   window.scrollTo(0, 0);
   var nj = narrFor(beat.text);
@@ -10499,7 +10265,7 @@ var D_TODAY = [["03:00","HME","Prep up!","30 min","home"],["03:30","HME","Piano"
 var D_IDEAL = [["03:00","","Pushups, draw, breakfast","45 min","body"],["03:45","","Piano","1 hr","music"],["04:45","","Sing","1 hr 30 min","music"],["06:15","","Guitar","1 hr 30 min","music"],["07:45","","DAW or Aoi Act Agent","45 min","art"],["08:00","","Dance, waltz","30 min","body"],["08:30","","Back-care moves","20 min, from the Dance tab","body"],["08:50","","Shower","30 min","home"]];
 var D_WEEK = [[["body","Brisk walk, 30 min"],["home","Batch-cook lentil soup"]],[["body","Home strength, 20 min"]],[["body","Walk, 30 min"],["rest","Stretch and pelvic floor, 10 min"]],[["body","Home strength, 20 min"],["home","Eggs and veg dinner"]],[["body","Walk, cycle or dance, 30-45 min"]],[["body","Long outdoor walk, 45-60 min"],["home","Batch-cook a stew"]],[["rest","Rest day, early night"],["home","Plan next week's meals"]]];
 var D_LIST = [["Music","music",["Guitar improvise","Christmas songs","Zelda songs","Butterfly dream","Daw + song making Roselia","Sing practise","Piano","Guitar"]],["Home","home",["Room tidy","Bedsheet changes","Tidy kitchen","Tidy living room","Clean cupboard","Tidy fridge","Clean living room","Christmas decoration done"]],["Body","body",["Dance","Shower","Pushups"]],["Projects and people","art",["Epidemic Sounds, YT connector studio + Subscript app: find gap, test play, automation","Reply to Feet, Neko, Shuunpeisan","Japanese","Diary","Draw"]],["Big goals","work",["Find a way to get to Antarctica","Pilot lessons"]]];
-/* Wavy hair care guide, as to-dos in the List tab: [text, note, steps] */
+/* Wavy hair care guide. Wash day and detangling are guided steps; the rest are reminders (see hairRemCard). */
 var HAIR_G = "Hair care";
 var D_HAIR = [["Wash day", "2-3 times a week at most", ["Wash gently. Shampooing too often dries wavy hair out", "Finish with a cool rinse to smooth your hair", "Pat dry with a soft T-shirt or microfiber towel. Never rub", "Let it air-dry if you can", "Optional: pure aloe vera gel or a cooled rice-water rinse for softness and slip"]],
  ["Detangle the gentle way", "on damp hair", ["Make sure your hair is damp: not soaking, not bone dry", "Loosen the knots with your fingers first", "Start at the ends and work up to the roots, in small sections", "Hold the hair above the knot while you work on it", "Wide-tooth comb first. Once the big knots are out, a finer comb can smooth", "Never force a fine comb through a tangle. That's what snaps hair"]],
@@ -10510,6 +10276,16 @@ var D_HAIR = [["Wash day", "2-3 times a week at most", ["Wash gently. Shampooing
  ["Scalp massage", "a few minutes", null],
  ["Hair food", "eggs, beans, nuts, fish, leafy greens", ["Protein, iron, zinc and healthy fats today", "Drink water", "Get good sleep"]],
  ["Trim the split ends", "about 1/4 inch, every 2-3 months", null]];
+/* Reminders: when each one shows. "any" all day, "daily" once a day, "bed"/"out" from a set time, "wash" on wash days, "trim" every 10 weeks. */
+var D_HREM = [["out", "Going out? Braid, bun or clip", "Use a soft scrunchie, not a tight elastic"],
+ ["wash", "Wash day", "Gentle wash, cool rinse, pat dry. Never rub"],
+ ["detangle", "Detangle on damp hair", "Fingers first, then ends to roots"],
+ ["mist", "Feels dry? Mist with water", "Plain water in a spray bottle"],
+ ["brush", "Brush less", "Each extra brush adds frizz"],
+ ["scalp", "Scalp massage", "A few minutes"],
+ ["food", "Hair food", "Protein, iron, zinc and good fats"],
+ ["bed", "Bedtime hair", "Loose braid or bun, satin pillowcase"],
+ ["trim", "Trim split ends", "About 1/4 inch"]];
 function hairItems(m, t){ D_HAIR.forEach(function(h, i){ m["lh" + i] = {k: "l", group: HAIR_G, text: h[0], note: h[1], steps: h[2] || undefined, cat: "body", on: "", t: t + i}; }); }
 var D_HABITS = ["Protein at each meal", "Veg or fruit twice", "7-9 hours sleep", "Water with meals"];
 var SONGS = [["My Dearest","5:50",["0:00-1:57","1:57-3:53","3:53-5:50"]],["Hokori to Ogori","5:47",["0:00-1:56","1:56-3:51","3:51-5:47"]],["Dark Beast Ganon Battle","3:29",["0:00-1:10","1:10-2:19","2:19-3:29"]],["Sayonara Memories","6:14",["0:00-2:05","2:05-4:09","4:09-6:14"]],["Departures","4:21",["0:00-1:27","1:27-2:54","2:54-4:21"]]];
@@ -10573,6 +10349,10 @@ var SAY = {
   guideSpeak: "Let's practise speaking. I'll guide you step by step.",
   guideHair: "Hair care time! I'll guide you through wash day and detangling, step by step.",
   hairDone: "All done! Gentle care every time, and your hair will keep growing long.",
+  remBed: "Bedtime hair: a loose braid or bun, and your satin pillowcase.",
+  remOut: "Heading out? Put your hair in a braid, bun or clip.",
+  remWash: "It's wash day! Gentle wash, cool rinse, then pat dry.",
+  remTrim: "Time to trim your split ends. Just a quarter inch.",
   section: function(s){ return s[0] + ", " + s[1] + "."; },
   allTicked: "Everything for today is ticked. Amazing!",
   imported: "Got your plan! I've put it into today."
@@ -10604,10 +10384,10 @@ function defaults(){ var m = {}, t = 0;
   D_DANCE.forEach(function(ph, pi){ ph.forEach(function(s){ m["d" + pi + "-" + (t)] = {k: "d", phase: pi, text: s[0], note: s[1], cat: s[2], steps: s[3], on: "", t: t++}; }); });
   D_SPEAK.forEach(function(s){ m["sp" + t] = {k: "sp", text: s[0], note: s[1], cat: s[2], steps: s[3], on: "", t: t++}; });
   D_BOOKS.forEach(function(b){ m["bk" + t] = {k: "bk", text: b[0], note: b[1], cat: "art", on: "", t: t++}; });
-  hairItems(m, t); t += D_HAIR.length;
-  m._s = {k: "s", dphase: 0, hair: 1}; return m; }
+  m._s = {k: "s", dphase: 0, hair: 2}; return m; }
 var items = lsGet(LK, null); if (!items || !items._s) items = defaults();
-if (!items._s.hair){ var lt = Object.keys(items).reduce(function(a, id){ return items[id] && items[id].k === "l" ? Math.max(a, (items[id].t || 0) + 1) : a; }, 0); hairItems(items, lt); items._s.hair = 1; lsSet(LK, items); }
+if (items._s.hair !== 2){ Object.keys(items).forEach(function(id){ if (/^lh\d/.test(id)) delete items[id]; }); items._s.hair = 2; lsSet(LK, items); }
+if (!items._hr) items._hr = {k: "hr", days: [0, 3], bed: "18:30", out: "05:00", trim: "", ack: {}, said: {}};
 function save(){ lsSet(LK, items); }
 function put(id, obj){ if (obj) items[id] = obj; else delete items[id]; save(); }
 var list = function(k){ return Object.keys(items).filter(function(id){ return items[id] && items[id].k === k; }).map(function(id){ return Object.assign({id: id}, items[id]); }); };
@@ -10664,9 +10444,8 @@ function startGuide(kind){
     steps.push({say: SAY.sessionDone, secs: 0, label: "Done!"}); }
   else if (kind === "hair"){ title = "Wash day and detangling";
     steps.push({say: SAY.guideHair, secs: 4, label: title});
-    list("l").filter(function(x){ return x.group === HAIR_G && x.steps && /^(Wash day|Detangle)/.test(x.text); }).sort(byT).forEach(function(x){
-      steps.push({say: SAY.section([x.text, x.note || ""]), secs: 4, label: x.text, sec: x.id});
-      x.steps.forEach(function(s, i){ steps.push({say: s, secs: 45, label: s, sec: x.id, si: i}); }); });
+    D_HAIR.slice(0, 2).forEach(function(h){ steps.push({say: SAY.section(h), secs: 4, label: h[0]});
+      h[2].forEach(function(s, i){ steps.push({say: s, secs: 45, label: s, si: i}); }); });
     steps.push({say: SAY.hairDone, secs: 0, label: "Done!"}); }
   else { title = "Speaking practice";
     steps.push({say: SAY.guideSpeak, secs: 4, label: title});
@@ -10732,8 +10511,40 @@ function danceView(){ var p = items._s.dphase || 0, P = DPH[p] || DPH[0], xs = l
     sec("Today's session", {k: "d", phase: p}, "Add a section") + '<div class="plitems">' + (xs.filter(pass).map(slotOrForm).join("") || (formHere({k: "d", phase: p}) ? "" : '<p class="plempty">No sections yet.</p>')) + formHere({k: "d", phase: p}) + '</div>' +
     '<section class="plcard"><h2>Keep your back safe</h2><p>Keep a long spine and bend from your hips, not your lower back. Move slowly and breathe out on the effort.</p><p>Move to the next stage when every step feels easy for a week. Stop if a move causes back pain, numbness or tingling, and check with your GP or a physio if back pain lasts.</p></section>'; }
 
+/* ---- hair care reminders ---- */
+var HR = function(){ return items._hr; };
+function trimDue(){ var t = HR().trim; if (!t) return true; var d = new Date(t + "T00:00:00"); d.setDate(d.getDate() + 70); return ymd(d) <= TODAY; }
+function nextTrim(){ var t = HR().trim; if (!t) return "now"; var d = new Date(t + "T00:00:00"); d.setDate(d.getDate() + 70); return d.toLocaleDateString(undefined, {day: "numeric", month: "short"}); }
+/* which reminders are due today, and which are "now" (time-based ones once their time has come) */
+function hairDue(){ var h = HR(), nm = now.getHours() * 60 + now.getMinutes(), wash = h.days.indexOf(TI) >= 0, out = [];
+  D_HREM.forEach(function(r){ var id = r[0], when = "", show = true, hot = false;
+    if (id === "wash" || id === "detangle"){ show = wash; when = "today"; hot = wash && id === "wash"; }
+    else if (id === "bed"){ when = fmt(h.bed); hot = nm >= mins(h.bed); }
+    else if (id === "out"){ when = fmt(h.out); hot = nm >= mins(h.out) && nm < mins(h.out) + 240; }
+    else if (id === "trim"){ show = trimDue(); when = "due"; hot = show; }
+    else if (id === "mist" || id === "brush") when = "anytime";
+    else when = "daily";
+    if (show) out.push({id: id, text: r[1], note: r[2], when: when, hot: hot, done: (h.ack[id] || "") === TODAY}); });
+  return out; }
+function hairRemCard(){ var h = HR(), rs = hairDue();
+  var big = rs.filter(function(r){ return r.hot && !r.done; }), small = rs.filter(function(r){ return !(r.hot && !r.done); });
+  return '<section class="plcard plrem"><h2>💇 Hair care reminders</h2>' + (big.length ? '<div class="plrems">' + big.map(function(r){
+      return '<button type="button" class="plremi hot" data-prem="' + r.id + '"><span class="plck"></span><span class="plrt"><b>' + esc_(r.text) + '</b><small>' + esc_(r.note) + '</small></span><span class="plwhen">' + esc_(r.when === "today" || r.when === "due" ? "now" : r.when) + '</span></button>'; }).join("") + '</div>' : '<p class="plsub">Nothing due right now.</p>') +
+    '<div class="plremc">' + small.map(function(r){ return '<button type="button" class="plremchip' + (r.done ? " on" : "") + '" data-prem="' + r.id + '" title="' + esc_(r.note) + '"><span class="plck"></span>' + esc_(r.text) + (r.when !== "anytime" && r.when !== "daily" ? ' <i>' + esc_(r.when) + '</i>' : '') + '</button>'; }).join("") + '</div>' +
+    '<div class="plbtns left"><button type="button" class="btn primary plsm" data-pact="guide-hair">🎧 Wash day guide</button>' + (trimDue() ? '<button type="button" class="btn plsm" data-pact="trimmed">Trimmed today</button>' : '<span class="plsub">Next trim: ' + esc_(nextTrim()) + '</span>') + '</div>' +
+    '<details class="plremset"><summary>Reminder times</summary><div class="plremf"><span>Wash days</span><div class="pldays">' + DAYS.map(function(d, i){ return '<button type="button" data-pwd="' + i + '" aria-pressed="' + (h.days.indexOf(i) >= 0) + '">' + d.charAt(0) + d.charAt(1) + '</button>'; }).join("") + '</div></div>' +
+    '<label class="plremf"><span>Going out</span><input type="time" id="plRemOut" value="' + esc_(h.out) + '"></label><label class="plremf"><span>Bedtime</span><input type="time" id="plRemBed" value="' + esc_(h.bed) + '"></label></details>' +
+    hairCard() + '</section>'; }
+/* Aoi says a reminder out loud once, when its time comes, while the app is open */
+function hairNudge(){ var h = HR(), said = h.said || (h.said = {}), wash = h.days.indexOf(TI) >= 0, nm = now.getHours() * 60 + now.getMinutes(), line = null, key = null;
+  if (nm >= mins(h.bed) && said.bed !== TODAY && (h.ack.bed || "") !== TODAY){ line = SAY.remBed; key = "bed"; }
+  else if (nm >= mins(h.out) && nm < mins(h.out) + 240 && said.out !== TODAY && (h.ack.out || "") !== TODAY){ line = SAY.remOut; key = "out"; }
+  else if (wash && said.wash !== TODAY && (h.ack.wash || "") !== TODAY && nm >= 6 * 60){ line = SAY.remWash; key = "wash"; }
+  else if (trimDue() && said.trim !== TODAY && nm >= 9 * 60){ line = SAY.remTrim; key = "trim"; }
+  if (!line) return false; said[key] = TODAY; save(); say(line); return true; }
+
 /* ---- hair: the rest of the wavy hair guide ---- */
-function hairCard(){ return '<details class="plcard plhair"><summary>Wavy hair care guide</summary><p class="plsub">Healthy, long, low-tangle hair. No oils, no chemicals.</p>' +
+function hairCard(){ return '<details class="plhair"><summary>Wavy hair care guide</summary><p class="plsub">Healthy, long, low-tangle hair. No oils, no chemicals.</p>' +
   '<h3>Growing it long</h3><ul class="pltips"><li>Hair grows about half an inch a month. Length comes from <b>not losing what you grow</b>.</li><li>Protect the ends with braids, buns and gentle handling.</li><li>Trim only the split ends, about 1/4 inch at a time, not big cuts.</li><li>Limit heat and bleach. The breakage they cause cancels out growth.</li><li>With good care you can keep roughly 5-6 inches a year: about the length of a Samsung Galaxy A54 (6.2 in).</li></ul>' +
   '<h3>From the inside</h3><ul class="pltips"><li>Protein, iron, zinc and healthy fats: eggs, beans, nuts, fish and leafy greens.</li><li>Drink water and get good sleep.</li><li>Shedding a lot? Check in with a doctor. Biotin gummies only help if you are actually deficient.</li></ul>' +
   '<p class="plnote"><b>Honest note:</b> with no products at all, wavy hair has less slip and stays more tangle-prone. A plain water mist plus protective styling gets you most of the way. If it still tangles in seconds, a weekly deep conditioning mask is the next thing to try.</p></details>'; }
@@ -10772,7 +10583,7 @@ function planText(){ var ck = function(x){ return isDone(x) ? "[x] " : "[ ] "; }
   var pd = planDay(); if (items._p && pd >= 1 && pd <= 4) secT("Piano, day " + pd + " of 4", dayBlocks(pd), function(x){ return (x.loc || "") + " " + x.text + (x.note ? ", " + x.note : ""); });
   var dp = items._s.dphase || 0; secT("Dance, " + DPH[dp].n + " stage", list("d").filter(function(x){ return x.phase === dp; }).sort(byT), function(x){ return x.text + (x.note ? ", " + x.note : "") + st(x); });
   secT("Speaking practice", list("sp").sort(byT), function(x){ return x.text + (x.note ? ", " + x.note : "") + st(x); });
-  secT("Hair care (from the wavy hair guide)", list("l").filter(function(x){ return x.group === HAIR_G; }).sort(byT), function(x){ return x.text + (x.note ? ", " + x.note : "") + st(x); });
+  var hd = hairDue(); if (hd.length){ L.push("Hair care reminders today (from their wavy hair guide):"); hd.forEach(function(r){ L.push("- " + (r.done ? "[x] " : "[ ] ") + r.text + ", " + r.note + " (" + r.when + ")"); }); L.push(""); }
   var rm = list("rl").filter(function(x){ return x.day === TODAY; }).reduce(function(a, x){ return a + (x.min || 0); }, 0); L.push("Read aloud today: " + rm + " min");
   var goals = list("l").filter(function(x){ return !isDone(x) && x.group !== HAIR_G; }).map(function(x){ return x.text; }); if (goals.length) L.push("", "Open goals: " + goals.join("; "));
   return L.join("\n"); }
@@ -10800,7 +10611,7 @@ function importCard(){ var im = lsGet("aoi_plan_import_v1", null);
 function render(){ clock(); counted = [];
   var h = '<div class="pltabs" role="tablist">' + TABS.map(function(t){ return '<button type="button" role="tab" data-ptab="' + t[0] + '" aria-selected="' + (t[0] === tab) + '">' + t[1] + '</button>'; }).join("") + '</div>';
   var v = "", sub = "";
-  if (tab === "today"){ sub = DAYN[TI] + ". The slot you're in now is outlined. Ticks clear each day."; v = habitsCard() + slots("r", true) + weekDay(TI, true);
+  if (tab === "today"){ sub = DAYN[TI] + ". The slot you're in now is outlined. Ticks clear each day."; v = habitsCard() + hairRemCard() + slots("r", true) + weekDay(TI, true);
     var pd = planDay(); if (items._p && pd >= 1 && pd <= 4) v += sec("Piano, day " + pd, null, null, '<button type="button" class="btn plsm" data-ptab="piano">Open timer</button>') + '<div class="plitems">' + dayBlocks(pd).filter(pass).map(slotOrForm).join("") + '</div>';
     v += importCard(); }
   else if (tab === "ideal"){ sub = "Your ideal morning. Overlaps are flagged. Ticks clear each day."; v = slots("i", false); }
@@ -10842,6 +10653,9 @@ body.addEventListener("click", function(e){
   if (a === "guide-dance"){ startGuide("dance"); return; }
   if (a === "guide-speak"){ startGuide("speak"); return; }
   if (a === "guide-hair"){ startGuide("hair"); return; }
+  if (ds.prem){ var hk = HR().ack, was = hk[ds.prem] === TODAY; hk[ds.prem] = was ? "" : TODAY; save(); render(); return; }
+  if (ds.pwd){ var dd = HR().days, di = +ds.pwd, at = dd.indexOf(di); if (at >= 0) dd.splice(at, 1); else dd.push(di); save(); render(); return; }
+  if (a === "trimmed"){ HR().trim = TODAY; save(); toast("Trim logged. Next one in 10 weeks."); render(); return; }
   if (a === "edit"){ edit = !edit; form = null; render(); return; }
   if (a === "clear"){ var kk = {today: ["r", "h"], ideal: ["i"], week: ["w"], dance: ["d"], list: ["l"], piano: ["p"], speak: ["sp", "bk"]}[tab] || [];
     var ids = Object.keys(items).filter(function(id){ return items[id] && kk.indexOf(items[id].k) >= 0 && isDone(items[id]) && (tab !== "piano" || items[id].day === curDay()); });
@@ -10927,6 +10741,11 @@ setInterval(function(){ var vis = !views.plan.hidden, $c = function(id){ return 
   if (G && G.run && G.steps[G.i] && G.steps[G.i].secs){ var gl = G.end - Date.now(); if (vis && $c("plGClock")) $c("plGClock").textContent = mmss(gl); if (gl <= 0){ chime(); guideNext(); } }
 }, 1000);
 
+body.addEventListener("change", function(e){ var t = e.target;
+  if (t.id === "plRemOut" || t.id === "plRemBed"){ if (t.value){ HR()[t.id === "plRemOut" ? "out" : "bed"] = t.value; save(); } } });
+var hrT = 0;
+setInterval(function(){ if (++hrT % 30) return; clock(); hairNudge(); }, 1000);
+
 /* every line Aoi can say here, for recording her voice */
 function allLines(){ var L = [];
   Object.keys(SAY).forEach(function(k){ if (typeof SAY[k] === "string") L.push(SAY[k]); });
@@ -10940,39 +10759,26 @@ function allLines(){ var L = [];
   return L.filter(function(x, i){ return L.indexOf(x) === i; }); }
 
 window.AoiPlan = {
-  open: function(){ setHeader("My Plan", "Planner"); showView("plan", {backTo: "hub"}); render(); say(SAY.open); },
+  open: function(){ setHeader("My Plan", "Planner"); showView("plan", {backTo: "hub"}); render(); clock(); if (!hairNudge()) say(SAY.open); },
   text: planText, importText: importText, allLines: allLines,
   promptText: function(){ var im = lsGet("aoi_plan_import_v1", null), t = planText();
     return "Their plan for today, from the My Plan section of this app ([x] = done):\n" + t + (im && im.date !== TODAY ? "\n(The last plan they pasted from the My Week Plan planner was from " + im.date + "; if it comes up, gently ask for today's.)" : "") +
-      "\nHelp them understand today's activities (the waltz steps and back-care moves, the read-aloud and speaking practice, the piano blocks, the hair care to-dos from their wavy hair guide), suggest what to do next and cheer them on. In the app, My Plan has Guide me buttons where you talk them through the Dance, Speak and hair wash-day steps, and timers for reading and piano."; }
+      "\nHelp them understand today's activities (the waltz steps and back-care moves, the read-aloud and speaking practice, the piano blocks, the hair care reminders from their wavy hair guide), suggest what to do next and cheer them on. In the app, My Plan has Guide me buttons where you talk them through the Dance, Speak and hair wash-day steps, and timers for reading and piano."; }
 };
 document.getElementById("hubCardPlan").addEventListener("click", window.AoiPlan.open);
 })();
 /* ---- end round 18 ---- */
-/* ---- Round 19: premium UI motion: top bar that tucks away on scroll, touch ripples ---- */
+/* ---- text size (Settings) ---- */
 (function(){
-  var top = document.getElementById("top"), wrap = document.querySelector(".wrap"), lastY = window.scrollY || 0, ticking = false;
-  var still = function(){ var v = document.body.getAttribute("data-view"); return wrap.classList.contains("teachMode") || v === "quiz" || v === "learn" || v === "results"; };
-  function onScroll(){ ticking = false; var y = window.scrollY || 0, d = y - lastY;
-    top.classList.toggle("r19shadow", y > 4);
-    if (still() || y < 90 || d < -6) top.classList.remove("r19hide");
-    else if (d > 8) top.classList.add("r19hide");
-    lastY = y; }
-  window.addEventListener("scroll", function(){ if (!ticking){ ticking = true; requestAnimationFrame(onScroll); } }, {passive: true});
-  var RIP = ".btn, .hubcard, .tchip, .navbtn, .themebtn, .qtab, .choice, .tgo, .pltabs button, .modeSeg button, #aoiChoices button, .hubsearch button, .plit";
-  document.addEventListener("pointerdown", function(e){
-    if (e.button) return; var t = e.target.closest && e.target.closest(RIP); if (!t || t.disabled) return;
-    try{ if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return; }catch(x){}
-    var host = t.matches("#view-hub .hubcard") ? t.querySelector(".hic") : t; if (!host) return;
-    var cs = getComputedStyle(host); if (cs.position === "static") host.style.position = "relative"; else if (cs.position !== "relative") return;
-    var r = host.getBoundingClientRect(), s = Math.max(r.width, r.height) * 2.2, sp = document.createElement("span");
-    sp.className = "r19rip"; sp.setAttribute("aria-hidden", "true"); sp.style.width = sp.style.height = s + "px";
-    sp.style.left = (e.clientX - r.left - s / 2) + "px"; sp.style.top = (e.clientY - r.top - s / 2) + "px";
-    host.classList.add("r19rh"); host.appendChild(sp);
-    setTimeout(function(){ if (sp.parentNode) sp.parentNode.removeChild(sp); if (!host.querySelector(".r19rip")) host.classList.remove("r19rh"); }, 650);
-  }, {passive: true});
+  var K = "aoi_textsize_v1", z = 1; try{ z = +localStorage.getItem(K) || 1; }catch(e){}
+  function apply(v){ z = v; document.documentElement.style.setProperty("--tz", v);
+    Array.prototype.forEach.call(document.querySelectorAll("[data-tsize]"), function(b){ var on = +b.getAttribute("data-tsize") === v; b.classList.toggle("on", on); b.setAttribute("aria-checked", on); b.setAttribute("role", "radio"); });
+    if (window.AoiHost && window.AoiHost.relayout) try{ window.AoiHost.relayout(); }catch(e){} }
+  document.addEventListener("click", function(e){ var b = e.target.closest && e.target.closest("[data-tsize]"); if (!b) return;
+    apply(+b.getAttribute("data-tsize")); try{ localStorage.setItem(K, String(z)); }catch(x){} });
+  apply(z);
 })();
-/* ---- end round 19 ---- */
+
 function openTeacherLib(secId){
   teacherSec = secId;
   renderTeacherLib();

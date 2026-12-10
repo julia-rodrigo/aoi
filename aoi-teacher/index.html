@@ -1654,18 +1654,18 @@ body.hubplan #view-hub .hubcard.g-card.asq p{-webkit-line-clamp:2;}
 .ywmore{align-self:center; font:inherit; font-weight:800; font-size:12.5px; min-height:36px; padding:0 16px; border:2px solid var(--yw); background:var(--surface); color:var(--yw); cursor:pointer;}
 /* ---- Round 23: the Railway look (opt-in, body.hubrail) ---- */
 .hplook{align-items:center; gap:10px;} .hplook > span{font-size:12px; font-weight:800; color:var(--muted);}
-.hplook .pbseg{display:inline-grid; grid-template-columns:repeat(3,auto); width:auto;} .hplook .pbseg button{padding:0 14px; min-height:34px; border:0; font-size:12.5px; justify-content:center;}
+.hplook .pbseg{display:inline-grid; grid-template-columns:repeat(4,auto); width:auto;} .hplook .pbseg button{padding:0 14px; min-height:34px; border:0; font-size:12.5px; justify-content:center;}
 body.hubrail .pbseg{border:1px solid var(--line); border-radius:99px!important; padding:3px; gap:2px; background:#ffffff06;}
 body.hubrail .pbseg button{color:var(--muted);}
 .pbseg.pb3{grid-template-columns:repeat(3,1fr);}
-body.hubrail{--bg:#0e1013; --surface:#181c22; --surface-2:#15181d; --fg:#ebe7df; --muted:#8a919b; --accent:#e9a23b; --accent-fg:#0e1013; --accent-2:#e9a23b;
-  --good:#8fb8a0; --good-bg:#8fb8a01f; --bad:#e07a6a; --bad-bg:#e07a6a1f; --line:#2a3039; --row:#15181d;
+body.hubrail{--rg:#e9a23b; --rsel:#ebe7df; --rbg:#0f1115; --rbg2:#15181d; --rsurf:#181c22; --bg:var(--rbg); --surface:var(--rsurf); --surface-2:var(--rbg2); --fg:var(--rsel); --muted:#8a919b; --accent:var(--rg); --accent-fg:var(--rbg); --accent-2:var(--rg);
+  --good:#8fb8a0; --good-bg:#8fb8a01f; --bad:#e07a6a; --bad-bg:#e07a6a1f; --line:#2a3039; --row:var(--rbg2);
   --font-body:"Space Grotesk",system-ui,sans-serif; --font-display:"Space Grotesk",system-ui,sans-serif; --font-pixel:"Space Grotesk",system-ui,sans-serif; --font-mono:"IBM Plex Mono",ui-monospace,monospace;
-  --bubble-bg:#181c22ee; --bubble-line:#2a3039; --rg:#e9a23b; color-scheme:dark;
-  background:#0e1013; color:var(--fg); font-family:var(--font-body); -webkit-font-smoothing:antialiased;}
+  --bubble-bg:color-mix(in srgb, var(--rsurf) 92%, transparent); --bubble-line:#2a3039; color-scheme:dark;
+  background:var(--rbg); color:var(--fg); font-family:var(--font-body); -webkit-font-smoothing:antialiased;}
 body.hubrail h2, body.hubrail h3{font-family:var(--font-body); letter-spacing:-.2px;}
 body.hubrail #top h1{font-family:var(--font-body); font-weight:700; font-size:24px; letter-spacing:-.6px; display:flex; align-items:center; gap:10px;}
-body.hubrail #top h1::before{content:""; flex:none; width:9px; height:9px; border-radius:50%!important; background:#e9a23b; box-shadow:0 0 12px #e9a23b;}
+body.hubrail #top h1::before{content:""; flex:none; width:9px; height:9px; border-radius:50%!important; background:var(--rg); box-shadow:0 0 12px var(--rg);}
 body.hubrail #themeToggle{display:none;}
 /* no pixel notches: soft corners, hairline borders */
 body.hubrail #card, body.hubrail .navbtn, body.hubrail .themebtn, body.hubrail .btn, body.hubrail .choice, body.hubrail .hubcard, body.hubrail .quizcard, body.hubrail .card, body.hubrail .stat,
@@ -1673,18 +1673,18 @@ body.hubrail #host .frame, body.hubrail #chatPanel, body.hubrail #chatFab, body.
 body.hubrail .navbtn, body.hubrail .themebtn, body.hubrail #chatFab, body.hubrail .btn, body.hubrail #aoiChoices button, body.hubrail .pbseg button, body.hubrail .pltabs button, body.hubrail .qtab, body.hubrail .awtabs button, body.hubrail .ywmore{border-radius:99px!important;}
 body.hubrail .navbtn, body.hubrail .themebtn{background:none; border:1px solid var(--line); color:var(--muted);}
 body.hubrail .btn{border:1px solid var(--line); background:none; color:var(--fg); font-family:var(--font-body); font-weight:700;}
-body.hubrail .btn.primary, body.hubrail .hubsearch button{background:#ebe7df; color:#0e1013; border-color:#ebe7df; border-radius:99px!important;}
+body.hubrail .btn.primary, body.hubrail .hubsearch button{background:var(--rsel); color:var(--rbg); border-color:var(--rsel); border-radius:99px!important;}
 body.hubrail .choice, body.hubrail .card, body.hubrail .quizcard, body.hubrail .plcard, body.hubrail .plit, body.hubrail .plremi, body.hubrail #sub, body.hubrail #settingsPanel, body.hubrail #chatPanel, body.hubrail .tsec, body.hubrail .trow, body.hubrail .rrow{border-radius:12px!important;}
 body.hubrail #card{background:none; border:0; padding-left:2px; padding-right:2px;}
 body.hubrail #sub{border-radius:12px!important; border:1px solid var(--line);}
-body.hubrail #who{color:#e9a23b; font-family:var(--font-mono);}
+body.hubrail #who{color:var(--rg); font-family:var(--font-mono);}
 body.hubrail #line{font-family:var(--font-body); font-weight:500; font-size:14px;}
-body.hubrail #chatFab{background:#e9a23b; color:#0e1013; border-color:#e9a23b;}
+body.hubrail #chatFab{background:var(--rg); color:var(--rbg); border-color:var(--rg);}
 /* home: search */
 body.hubrail .tsearch{border-radius:12px!important; border:1px solid var(--line)!important; background:#ffffff06;}
 body.hubrail .tsearch input{font-family:var(--font-body);}
 /* home: section labels in amber mono, with a shape like Railway's */
-body.hubrail #view-hub .hubsec{font-family:var(--font-mono); font-size:11.5px; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:#e9a23b; margin:26px 2px 4px; display:flex; align-items:center; gap:7px;}
+body.hubrail #view-hub .hubsec{font-family:var(--font-mono); font-size:11.5px; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:var(--rg); margin:26px 2px 4px; display:flex; align-items:center; gap:7px;}
 body.hubrail #view-hub .hubsec::before{font-size:11px; letter-spacing:0;}
 body.hubrail #view-hub .hubsec.g-life::before{content:"★"; color:#f5d76e;} body.hubrail #view-hub .hubsec.g-fly::before{content:"▲"; color:#f4a6c6;} body.hubrail #view-hub .hubsec.g-jp::before{content:"◆"; color:#b9a4ff;}
 /* home: open rows strung on a track, no boxes */
@@ -1693,42 +1693,42 @@ body.hubrail #view-hub .hubgrid::before{content:""; position:absolute; left:19px
 body.hubrail #view-hub .hubcard.g-card{position:relative; background:none!important; border:0!important; border-radius:10px!important; padding:11px 6px; gap:14px; color:var(--fg); animation:railin .4s cubic-bezier(.2,.8,.2,1) both;}
 body.hubrail #view-hub .hubcard.g-card:hover{background:#ffffff06!important;}
 body.hubrail #view-hub .hubcard.g-card:active{transform:scale(.98);}
-body.hubrail #view-hub .hubcard.g-card .hic{position:relative; z-index:1; width:28px!important; height:28px!important; display:grid; place-items:center; background:#0e1013; border:1.5px solid var(--rc,#e9a23b); border-radius:50%!important; color:var(--rc,#e9a23b);}
+body.hubrail #view-hub .hubcard.g-card .hic{position:relative; z-index:1; width:28px!important; height:28px!important; display:grid; place-items:center; background:var(--rbg); border:1.5px solid var(--rc,var(--rg)); border-radius:50%!important; color:var(--rc,var(--rg));}
 body.hubrail #view-hub .hubcard.g-card .hic svg{width:15px; height:15px; color:currentColor;}
 body.hubrail #view-hub .hubcard.g-card h3{font-family:var(--font-body); font-size:16px; font-weight:600; letter-spacing:-.2px; color:var(--fg);}
 body.hubrail #view-hub .hubcard.g-card p{color:var(--muted); font-size:13px; opacity:1;}
 body.hubrail #view-hub .hubcard.g-card::after{content:"›"; margin-left:auto; flex:none; color:#4a515c; font-size:20px; line-height:1;}
 body.hubrail #view-hub .hubcard.g-card.asq::after{display:none;}
 body.hubrail .g-life{--rc:#f5d76e;} body.hubrail .g-fly{--rc:#f4a6c6;} body.hubrail .g-mus{--rc:#b9a4ff;} body.hubrail .g-jp{--rc:#b9a4ff;} body.hubrail .g-sci{--rc:#8fb8a0;}
-body.hubrail #hubCardPlan{--rc:#e9a23b;}
-body.hubrail #hubCardPlan .hic{background:#e9a23b; color:#0e1013; box-shadow:0 0 10px #e9a23b88;}
+body.hubrail #hubCardPlan{--rc:var(--rg);}
+body.hubrail #hubCardPlan .hic{background:var(--rg); color:var(--rbg); box-shadow:0 0 10px color-mix(in srgb, var(--rg) 53%, transparent);}
 @keyframes railin{from{opacity:0; transform:translateX(-8px);}}
 body.hubrail #view-hub .hubgrid > :nth-child(2){animation-delay:.04s;} body.hubrail #view-hub .hubgrid > :nth-child(3){animation-delay:.08s;} body.hubrail #view-hub .hubgrid > :nth-child(4){animation-delay:.12s;} body.hubrail #view-hub .hubgrid > :nth-child(5){animation-delay:.16s;}
 /* home: the clock, like Railway's departure board */
-body.hubrail .aw{--aw:#e9a23b; --awb:#15181d; border:1px solid var(--line); border-radius:14px!important;}
-body.hubrail .awclock b{font-family:var(--font-mono); font-weight:600; font-size:36px; color:#e9a23b; letter-spacing:0;}
+body.hubrail .aw{--aw:var(--rg); --awb:var(--rbg2); border:1px solid var(--line); border-radius:14px!important;}
+body.hubrail .awclock b{font-family:var(--font-mono); font-weight:600; font-size:36px; color:var(--rg); letter-spacing:0;}
 body.hubrail .awclock span{font-family:var(--font-body); font-weight:500;}
-body.hubrail .awaoi{border-width:2px; background:#0e1013;} body.hubrail .awaoi span{background:#e9a23b; color:#0e1013; border-radius:99px!important;}
-body.hubrail .awjp rt{color:#e9a23b;}
+body.hubrail .awaoi{border-width:2px; background:var(--rbg);} body.hubrail .awaoi span{background:var(--rg); color:var(--rbg); border-radius:99px!important;}
+body.hubrail .awjp rt{color:var(--rg);}
 body.hubrail .awstage{border:1px solid var(--line); border-radius:10px!important;}
 body.hubrail .awtabs button{border:1px solid var(--line)!important; background:none!important; color:var(--muted)!important; font-family:var(--font-body);}
-body.hubrail .awtabs button[aria-selected="true"]{background:#ebe7df!important; color:#0e1013!important; border-color:#ebe7df!important;}
+body.hubrail .awtabs button[aria-selected="true"]{background:var(--rsel)!important; color:var(--rbg)!important; border-color:var(--rsel)!important;}
 /* home: the year, crossed off in amber */
-body.hubrail .yw{--yw:#e9a23b; --ywb:#15181d; border:1px solid var(--line); border-radius:14px!important;}
+body.hubrail .yw{--yw:var(--rg); --ywb:var(--rbg2); border:1px solid var(--line); border-radius:14px!important;}
 body.hubrail .ywhead h3, body.hubrail .ywleft b{font-family:var(--font-mono); font-weight:600;}
-body.hubrail .ywbar{height:4px; border:0; border-radius:4px!important; background:var(--line);} body.hubrail .ywbar i{background:#e9a23b; animation:ywgrow 1.2s cubic-bezier(.2,.8,.2,1) both;}
-body.hubrail .ywm{background:none; border-radius:10px!important;} body.hubrail .ywm.now{border:1px solid #e9a23b;}
+body.hubrail .ywbar{height:4px; border:0; border-radius:4px!important; background:var(--line);} body.hubrail .ywbar i{background:var(--rg); animation:ywgrow 1.2s cubic-bezier(.2,.8,.2,1) both;}
+body.hubrail .ywm{background:none; border-radius:10px!important;} body.hubrail .ywm.now{border:1px solid var(--rg);}
 body.hubrail .ywg i{font-family:var(--font-mono); font-weight:500; color:#59606b; border-radius:6px!important;}
-body.hubrail .ywg i.x{color:#cfcac0;} body.hubrail .ywg i.x::before, body.hubrail .ywg i.x::after{background:#e9a23b99;}
-body.hubrail .ywg i.t{background:#e9a23b; color:#0e1013; animation:none; box-shadow:0 0 12px #e9a23b66;}
+body.hubrail .ywg i.x{color:#cfcac0;} body.hubrail .ywg i.x::before, body.hubrail .ywg i.x::after{background:color-mix(in srgb, var(--rg) 60%, transparent);}
+body.hubrail .ywg i.t{background:var(--rg); color:var(--rbg); animation:none; box-shadow:0 0 12px color-mix(in srgb, var(--rg) 40%, transparent);}
 body.hubrail .ywmore{border:1px solid var(--line); background:none; color:var(--fg);}
-body.hubrail .hplook .pbseg button.on, body.hubrail .pbseg button.on{background:#ebe7df; color:#0e1013; border-color:#ebe7df;}
+body.hubrail .hplook .pbseg button.on, body.hubrail .pbseg button.on{background:var(--rsel); color:var(--rbg); border-color:var(--rsel);}
 /* My Plan and other screens pick up the palette; tabs become pills */
 body.hubrail .pltabs button{border:1px solid var(--line); background:none; color:var(--muted); font-family:var(--font-body);}
-body.hubrail .pltabs button[aria-selected="true"]{background:#ebe7df; color:#0e1013; border-color:#ebe7df;}
-body.hubrail .plcard{border:1px solid var(--line); background:#15181d;}
+body.hubrail .pltabs button[aria-selected="true"]{background:var(--rsel); color:var(--rbg); border-color:var(--rsel);}
+body.hubrail .plcard{border:1px solid var(--line); background:var(--rbg2);}
 body.hubrail #view-plan .plremi .plrt b, body.hubrail #view-plan .plit{font-family:var(--font-body);}
-body.hubrail #view-plan{--pl-body:#8fb8a0;--pl-bodyb:#8fb8a01a;--pl-music:#b9a4ff;--pl-musicb:#b9a4ff1a;--pl-home:#e9a23b;--pl-homeb:#e9a23b1a;--pl-work:#8db4e8;--pl-workb:#8db4e81a;--pl-art:#f4a6c6;--pl-artb:#f4a6c61a;--pl-rest:#7fcfc6;--pl-restb:#7fcfc61a;--pl-ok:#8fb8a0;--pl-warn:#e07a6a;}
+body.hubrail #view-plan{--pl-body:#8fb8a0;--pl-bodyb:#8fb8a01a;--pl-music:#b9a4ff;--pl-musicb:#b9a4ff1a;--pl-home:var(--rg);--pl-homeb:color-mix(in srgb, var(--rg) 10%, transparent);--pl-work:#8db4e8;--pl-workb:#8db4e81a;--pl-art:#f4a6c6;--pl-artb:#f4a6c61a;--pl-rest:#7fcfc6;--pl-restb:#7fcfc61a;--pl-ok:#8fb8a0;--pl-warn:#e07a6a;}
 body.hubrail #planBody .plchip, body.hubrail #planBody .plhab, body.hubrail .plprog{border-radius:99px!important;}
 body.hubrail #planBody .plit, body.hubrail #planBody .plremi{border-radius:12px!important;}
 body.hubrail .plck, body.hubrail .plbox{border-radius:6px!important;}
@@ -1749,7 +1749,7 @@ body.hubrail #planBody .plit.pl-rest.done .plbox{background-image:url("data:imag
 body.hubrail #planBody .plhab .plck{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 20 20%22%3E%3Cg fill=%22%230f1115%22 stroke=%22%23f5d76e%22 stroke-width=%221.6%22 stroke-linejoin=%22round%22%3E%3Cpolygon points=%2210.0,2.6 12.1,7.7 17.6,8.1 13.4,11.7 14.7,17.1 10.0,14.2 5.3,17.1 6.6,11.7 2.4,8.1 7.9,7.7%22/%3E%3C/g%3E%3C/svg%3E");} body.hubrail #planBody .plhab.on .plck{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 20 20%22%3E%3Cg fill=%22%238fb8a0%22 stroke=%22%238fb8a0%22 stroke-width=%221.6%22 stroke-linejoin=%22round%22%3E%3Cpolygon points=%2210.0,2.6 12.1,7.7 17.6,8.1 13.4,11.7 14.7,17.1 10.0,14.2 5.3,17.1 6.6,11.7 2.4,8.1 7.9,7.7%22/%3E%3C/g%3E%3Cpath d=%22M7.4 11l1.8 1.8 3.4-3.7%22 fill=%22none%22 stroke=%22%230f1115%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/%3E%3C/svg%3E");}
 body.hubrail #planBody .plremi .plck{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 20 20%22%3E%3Cg fill=%22%230f1115%22 stroke=%22%23f4a6c6%22 stroke-width=%221.6%22 stroke-linejoin=%22round%22%3E%3Cpolygon points=%2210,2.8 17.8,16.6 2.2,16.6%22/%3E%3C/g%3E%3C/svg%3E");} body.hubrail #planBody .plremi.on .plck{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 20 20%22%3E%3Cg fill=%22%238fb8a0%22 stroke=%22%238fb8a0%22 stroke-width=%221.6%22 stroke-linejoin=%22round%22%3E%3Cpolygon points=%2210,2.8 17.8,16.6 2.2,16.6%22/%3E%3C/g%3E%3Cpath d=%22M7.2 12.4l2 2 3.8-4.1%22 fill=%22none%22 stroke=%22%230f1115%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/%3E%3C/svg%3E");}
 body.hubrail #planBody .plst .plck{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 20 20%22%3E%3Cg fill=%22%230f1115%22 stroke=%22%237fb6ff%22 stroke-width=%221.6%22 stroke-linejoin=%22round%22%3E%3Ccircle cx=%2210%22 cy=%2210%22 r=%226.6%22/%3E%3C/g%3E%3C/svg%3E");} body.hubrail #planBody .plst.on .plck{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 20 20%22%3E%3Cg fill=%22%238fb8a0%22 stroke=%22%238fb8a0%22 stroke-width=%221.6%22 stroke-linejoin=%22round%22%3E%3Ccircle cx=%2210%22 cy=%2210%22 r=%226.6%22/%3E%3C/g%3E%3Cpath d=%22M6.6 10.2l2.4 2.4 4.6-4.9%22 fill=%22none%22 stroke=%22%230f1115%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/%3E%3C/svg%3E");}
-body.hubrail{--bg:#0f1115; --line:#ffffff14; background:#0f1115;}
+body.hubrail{--line:#ffffff14; background:var(--rbg);}
 /* nodes: shapes, not tick boxes; a faint rail runs through them */
 body.hubrail #planBody .plbox, body.hubrail #planBody .plck{width:22px!important; height:22px!important; border:0!important; border-radius:0!important; opacity:1; background-color:transparent!important; background-repeat:no-repeat; background-position:center; background-size:contain; position:relative; z-index:1;}
 body.hubrail #planBody .plbox::after, body.hubrail #planBody .plck::after{display:none!important;}
@@ -1763,17 +1763,17 @@ body.hubrail #planBody .plhab::before{left:16px;}
 body.hubrail #planBody .plitems > :first-child .plit::before, body.hubrail #planBody .plrems > :first-child::before, body.hubrail #planBody .plhabits > :first-child::before{top:50%;}
 body.hubrail #planBody .plitems > :last-child .plit::before, body.hubrail #planBody .plrems > :last-child::before, body.hubrail #planBody .plhabits > :last-child::before{bottom:50%;}
 body.hubrail #planBody .plit small, body.hubrail #planBody .plremi small{color:var(--muted)!important; opacity:1; font-weight:400;}
-body.hubrail #planBody .plloc{color:#e9a23b; background:#ffffff0d;}
+body.hubrail #planBody .plloc{color:var(--rg); background:#ffffff0d;}
 body.hubrail #planBody .plremi .plrt b{color:var(--fg); font-family:var(--font-body); font-weight:600;}
 body.hubrail #planBody .plremi.on{opacity:1;} body.hubrail #planBody .plremi.on .plrt b, body.hubrail #planBody .plit.done .pltx, body.hubrail #planBody .plhab.on .plht{color:var(--muted); text-decoration-color:#8fb8a088;}
-body.hubrail #planBody .plslot.now .plit{box-shadow:none!important;} body.hubrail #planBody .plslot.now .pltm{color:#e9a23b;}
+body.hubrail #planBody .plslot.now .plit{box-shadow:none!important;} body.hubrail #planBody .plslot.now .pltm{color:var(--rg);}
 body.hubrail #planBody .plstc{color:var(--muted); background:#ffffff0a; border-radius:99px!important;}
 /* no boxes: content sits on the sky; gold mono headings separate the sections */
 body.hubrail .plcard, body.hubrail .aw, body.hubrail .yw, body.hubrail .plprog{background:none!important; border:0!important; padding-left:0; padding-right:0;}
-body.hubrail .plcard h2, body.hubrail .plsec h3, body.hubrail .plhair summary{font-family:var(--font-mono)!important; font-size:11px!important; font-weight:600!important; letter-spacing:.14em; text-transform:uppercase; color:#e9a23b!important;}
+body.hubrail .plcard h2, body.hubrail .plsec h3, body.hubrail .plhair summary{font-family:var(--font-mono)!important; font-size:11px!important; font-weight:600!important; letter-spacing:.14em; text-transform:uppercase; color:var(--rg)!important;}
 body.hubrail .plcard h2::before, body.hubrail .plsec h3::before{content:"◆ "; color:#b9a4ff; letter-spacing:0;}
-body.hubrail .plprog .plbar{height:3px; background:#ffffff12; border:0;} body.hubrail .plprog .plbar i{background:#e9a23b;}
-body.hubrail .ywm.now{border-color:#e9a23b66;}
+body.hubrail .plprog .plbar{height:3px; background:#ffffff12; border:0;} body.hubrail .plprog .plbar i{background:var(--rg);}
+body.hubrail .ywm.now{border-color:color-mix(in srgb, var(--rg) 40%, transparent);}
 body.hubrail .awstage{border:0;}
 /* the sky */
 #rcSky{display:none; position:fixed; inset:0; z-index:0; pointer-events:none; overflow:hidden;}
@@ -1784,7 +1784,7 @@ body.hubrail .wrap{position:relative; z-index:1;}
 @keyframes rctw{0%,100%{opacity:.12;} 50%{opacity:.8;}}
 .rcshoot{position:absolute; width:110px; height:2px; border-radius:2px; background:linear-gradient(90deg, transparent, #ffffffcc 70%, #f5d76e); box-shadow:0 0 8px #f5d76e88; transform-origin:right center; animation:rcshoot 1.4s ease-out forwards;}
 @keyframes rcshoot{0%{opacity:0; transform:rotate(var(--a)) translateX(0);} 15%{opacity:1;} 100%{opacity:0; transform:rotate(var(--a)) translateX(var(--d));}}
-#rcAurora{display:none; position:absolute; left:-20%; right:-20%; top:-120px; height:300px; filter:blur(50px); opacity:.35; background:radial-gradient(40% 50% at 25% 50%, #b9a4ff, transparent), radial-gradient(35% 45% at 60% 40%, #8fb8a0, transparent), radial-gradient(30% 40% at 85% 55%, #e9a23b, transparent); animation:rcaur 18s ease-in-out infinite alternate;}
+#rcAurora{display:none; position:absolute; left:-20%; right:-20%; top:-120px; height:300px; filter:blur(50px); opacity:.35; background:radial-gradient(40% 50% at 25% 50%, #b9a4ff, transparent), radial-gradient(35% 45% at 60% 40%, #8fb8a0, transparent), radial-gradient(30% 40% at 85% 55%, var(--rg), transparent); animation:rcaur 18s ease-in-out infinite alternate;}
 @keyframes rcaur{to{transform:translateX(12%);}}
 .rcdust{display:none; position:absolute; bottom:-10px; width:2px; height:2px; border-radius:50%; background:#f5d76e; box-shadow:0 0 6px #f5d76e; animation:rcdust linear infinite;}
 @keyframes rcdust{0%{transform:translateY(0); opacity:0;} 15%{opacity:.8;} 100%{transform:translateY(-105vh); opacity:0;}}
@@ -1798,7 +1798,7 @@ body.hubrail[data-motion="little"] #rcSky .tw, body.hubrail[data-motion="none"] 
 @keyframes rcspk{0%{opacity:1; transform:translate(0,0) scale(.6);} 100%{opacity:0; transform:translate(var(--x),var(--y)) scale(1.1) rotate(90deg);}}
 body.hubrail[data-motion="extra"] #planBody .done .plbox, body.hubrail[data-motion="extra"] #planBody .on .plck{animation:rcbreathe 2.6s ease-in-out infinite;}
 @keyframes rcbreathe{50%{filter:drop-shadow(0 0 9px #8fb8a0cc);}}
-body.hubrail[data-motion="extra"] .pltabs button[aria-selected="true"], body.hubrail[data-motion="extra"] .awtabs button[aria-selected="true"]{box-shadow:0 0 14px #e9a23b66;}
+body.hubrail[data-motion="extra"] .pltabs button[aria-selected="true"], body.hubrail[data-motion="extra"] .awtabs button[aria-selected="true"]{box-shadow:0 0 14px color-mix(in srgb, var(--rg) 40%, transparent);}
 /* rows rise in, one after another, when a screen opens */
 body.hubrail:not([data-motion="none"]):not([data-motion="little"]) #card > .viewin .plitems > *, body.hubrail:not([data-motion="none"]):not([data-motion="little"]) #card > .viewin .plhabits > *, body.hubrail:not([data-motion="none"]):not([data-motion="little"]) #card > .viewin .plrems > *{animation:rcrise .5s cubic-bezier(.2,.8,.2,1) both;}
 @keyframes rcrise{from{opacity:0; transform:translateY(10px);}}
@@ -1826,12 +1826,87 @@ body.hubrail:not([data-motion="none"]) :is(.hubcard,.btn,.plit,.plremi,.plhab,.c
 #setMotion{display:none;} body.hubrail #setMotion{display:block;}
 #rcMotSheet{position:fixed; inset:0; z-index:90; background:#000a; display:none; align-items:flex-end; justify-content:center;}
 #rcMotSheet.on{display:flex;}
-#rcMotSheet .rcs{width:100%; max-width:480px; background:#181c22; border:1px solid #ffffff14; border-radius:16px 16px 0 0!important; padding:16px 16px calc(18px + env(safe-area-inset-bottom)); animation:rcrise .3s ease-out; font-family:var(--font-body); color:var(--fg);}
+#rcMotSheet .rcs{width:100%; max-width:480px; background:var(--rsurf); border:1px solid #ffffff14; border-radius:16px 16px 0 0!important; padding:16px 16px calc(18px + env(safe-area-inset-bottom)); animation:rcrise .3s ease-out; font-family:var(--font-body); color:var(--fg);}
 #rcMotSheet h3{margin:0 0 4px; font-size:17px;} #rcMotSheet p{margin:0 0 10px; color:var(--muted); font-size:13px;}
 #rcMotSheet label{display:flex; align-items:center; gap:10px; padding:10px 2px; font-size:15px; cursor:pointer;} #rcMotSheet label small{display:block; color:var(--muted); font-size:12px;}
-#rcMotSheet input{accent-color:#e9a23b; width:18px; height:18px;}
-#rcMotSheet .rcclose{margin-top:8px; width:100%; min-height:42px; border-radius:99px!important; border:0; background:#ebe7df; color:#0f1115; font:700 14px var(--font-body); cursor:pointer;}
+#rcMotSheet input{accent-color:var(--rg); width:18px; height:18px;}
+#rcMotSheet .rcclose{margin-top:8px; width:100%; min-height:42px; border-radius:99px!important; border:0; background:var(--rsel); color:var(--rbg); font:700 14px var(--font-body); cursor:pointer;}
 @media (prefers-reduced-motion: reduce){ #rcSky .tw, .rcshoot, .rcdust, #rcAurora, .rcpop, .rcspk, .awcol{animation:none!important;} .rcshoot, .rcspk, .rcdust, #rcAurora{display:none!important;} }
+/* ---- Round 25: Home tabs (Start / Clock / Year), no boxes in the Railway looks, and Aoi's own look ---- */
+.hubtabs{display:flex; gap:20px; margin:0 2px 14px; border-bottom:1px solid var(--line);}
+.hubtabs button{background:none; border:0; padding:8px 0; margin-bottom:-1px; border-bottom:2px solid transparent; font:800 13.5px var(--font-body); color:var(--muted); cursor:pointer;}
+.hubtabs button[aria-selected="true"]{color:var(--accent); border-bottom-color:var(--accent);}
+#view-hub[data-tab="start"] #hubWidgets{display:none;}
+#view-hub:not([data-tab="start"]) > :not(#hubWidgets):not(.hubtabs){display:none!important;}
+#view-hub[data-tab="clock"] .yw, #view-hub[data-tab="year"] .aw{display:none;}
+#view-hub > .hubsearch:nth-child(2){margin-top:0;}
+/* the year tab: the whole year, this month big on top */
+.ywmonths .ywm.now{grid-column:1/-1; order:-1; padding:8px 10px;}
+.ywmonths .ywm.now h4{font-size:14px; margin-bottom:6px;}
+.ywmonths .ywm.now .ywg{gap:4px 2px;} .ywmonths .ywm.now .ywg i{font-size:13px; line-height:30px;}
+.ywmonths .ywm.now .ywg i.x::before, .ywmonths .ywm.now .ywg i.x::after{width:20px; height:2.5px; margin:-1.25px 0 0 -10px;}
+/* Railway looks: tabs like Railway's, mono with an underline */
+body.hubrail .hubtabs button, body.hubrail .pltabs button{font:600 11px var(--font-mono)!important; letter-spacing:.12em; text-transform:uppercase; background:none!important; border:0!important; border-bottom:2px solid transparent!important; border-radius:0!important; color:var(--muted)!important; padding:10px 0!important; min-height:0!important; box-shadow:none!important;}
+body.hubrail .hubtabs button[aria-selected="true"], body.hubrail .pltabs button[aria-selected="true"]{color:var(--rg)!important; border-bottom-color:var(--rg)!important;}
+body.hubrail .pltabs{gap:20px; border-bottom:1px solid var(--line);}
+/* Railway looks: no boxes. Things sit on the sky; spacing and gold headings do the separating */
+body.hubrail :is(.card, .quizcard, .stat, .tsec, .trow, .rrow, .plcard, .plchk, .plday, .plsg, .pladd, .plimp, .ywm, .ywm.now, .choice, .subjProgress, .drill, .mockScene, .takecard, .vowelchip){background:none!important; border-color:transparent!important; box-shadow:none!important; clip-path:none!important;}
+body.hubrail .card, body.hubrail .quizcard{padding-left:4px; padding-right:4px;}
+body.hubrail .card:hover, body.hubrail .trow:hover, body.hubrail .choice:hover{background:#ffffff06!important;}
+body.hubrail .choice{border-radius:10px!important; padding:11px 8px; font-family:var(--font-body); font-size:15px;}
+body.hubrail .choice .k{width:22px; height:22px; flex:none; display:grid; place-items:center; border:1.5px solid var(--rg); border-radius:50%!important; color:var(--rg); font-size:11px;}
+body.hubrail .choice.correct, body.hubrail .choice.right{background:color-mix(in srgb, #8fb8a0 14%, transparent)!important;} body.hubrail .choice.wrong{background:color-mix(in srgb, #e07a6a 14%, transparent)!important;}
+body.hubrail #sub{border:0!important; box-shadow:0 6px 24px #0008;}
+body.hubrail .tsearch{border:0!important; border-bottom:1px solid var(--line)!important; border-radius:0!important; background:none!important;}
+body.hubrail .plplus{border:0!important; color:var(--rg)!important; font-size:22px; background:none!important;}
+body.hubrail .awstage{border-radius:14px!important;}
+body.hubrail .yw .ywm.now{border:0!important;}
+body.hubrail .plchip{border:0!important;}
+/* Round 25b: the rest of the boxes, gone in the Railway looks */
+body.hubrail :is(.recs, .recs.review, .rhead, .tgroup, .tgroup > summary, .tsec, .libhead.seched, .pbcard, .rdsent, .rdsent.new, .lic, .qtabs, .modeSeg, .pbseg, #pbForm, #pbDial){background:none!important; border-color:transparent!important; box-shadow:none!important;}
+body.hubrail .tgroup{border-width:0!important; border-radius:0!important; margin:0 0 2px;}
+body.hubrail .tgroup > summary{font:700 11.5px var(--font-mono)!important; letter-spacing:.12em; text-transform:uppercase; color:var(--gc)!important; padding:14px 2px!important;}
+body.hubrail .tgroup .tgico{color:var(--gc);}
+body.hubrail .tgbody{padding:0 0 10px 6px;}
+body.hubrail .recs .rhead{font-family:var(--font-mono); letter-spacing:.1em; color:var(--rg); padding-left:2px;}
+body.hubrail .libhead.seched{border-left:0!important; padding:4px 2px!important;}
+body.hubrail .pbcard{padding:10px 4px!important;}
+body.hubrail .pbcard:hover, body.hubrail .rdsent:hover{background:#ffffff06!important;}
+body.hubrail .rdsent{padding:12px 4px 8px!important;}
+body.hubrail .rdsent.new{box-shadow:-2px 0 0 var(--rg)!important;}
+body.hubrail .lic{border:0!important; filter:drop-shadow(0 0 8px var(--rg));}
+/* switches like Learn/Quiz become underline tabs */
+body.hubrail :is(.modeSeg, .qtabs){display:flex!important; gap:20px; padding:0!important; border:0!important; border-bottom:1px solid var(--line)!important; border-radius:0!important;}
+body.hubrail :is(.modeSeg, .qtabs) > button{flex:none!important; background:none!important; border:0!important; border-bottom:2px solid transparent!important; border-radius:0!important; color:var(--muted)!important; font:600 11px var(--font-mono)!important; letter-spacing:.12em; text-transform:uppercase; padding:10px 0!important; box-shadow:none!important; min-height:0;}
+body.hubrail :is(.modeSeg, .qtabs) > button:is(.on, [aria-selected="true"], [aria-pressed="true"], .sel, .active){color:var(--rg)!important; border-bottom-color:var(--rg)!important;}
+body.hubrail .pbseg{padding:0!important; gap:6px;}
+/* fields: a line to write on, not a box */
+body.hubrail #card :is(input[type="text"], input[type="search"], input:not([type]), textarea, select){background:none!important; border:0!important; border-bottom:1px solid #ffffff2a!important; border-radius:0!important; box-shadow:none!important; color:var(--fg);}
+body.hubrail #card :is(input, textarea, select):focus{border-bottom-color:var(--rg)!important; outline:none;}
+body.hubrail #card select option{background:var(--rbg); color:var(--fg);}
+body.hubrail .jp-section + .jp-section{border-top:0;}
+body.hubrail #btnMissed{border:0!important; background:none!important; color:var(--rg)!important; font-family:var(--font-mono); letter-spacing:.08em; text-transform:uppercase; font-size:11.5px;}
+/* titles on inner pages: smaller, so long lesson names don't fill the screen */
+body.hubrail:not([data-view="hub"]) #top h1{font-size:21px; line-height:1.15;}
+body.hubrail #card .hubcard.g-card{border-color:transparent!important; background:none!important; box-shadow:none!important; clip-path:none!important;}
+body.hubrail #card .hubcard.g-card:hover{background:#ffffff06!important;}
+/* ---- Aoi's own look: Railway's quiet sky, in her colours ----
+   Her notes, in her words: "My night sky, my blue, my headset glow. Japanese whispered under each
+   heading, a pink spark for the things you finish, and music notes when you tick. Still quiet, still
+   no boxes: the stars do the dividing." */
+body.hubrail.hubaoi{--rg:#5cc8ff; --rsel:#e3f4ff; --rbg:#0a0f1f; --rbg2:#0f1629; --rsurf:#131b31; --fg:#eef3ff; --muted:#8d98b3; --line:#ffffff14; --bubble-line:#5cc8ff33;}
+body.hubaoi #top h1::before{content:"✦"; width:auto; height:auto; background:none; box-shadow:none; color:#5cc8ff; font-size:15px; text-shadow:0 0 10px #5cc8ff; margin-right:8px;}
+body.hubaoi #view-hub .hubsec::after{content:attr(data-jp); margin-left:6px; font-family:"M PLUS Rounded 1c", var(--font-body); letter-spacing:.02em; text-transform:none; color:var(--muted); font-weight:700; font-size:11px; height:auto; flex:none; background:none;}
+body.hubaoi #view-hub .hubsec.g-life::before{content:"★"; color:#ff9ecf;} body.hubaoi #view-hub .hubsec.g-fly::before{content:"✦"; color:#5cc8ff;} body.hubaoi #view-hub .hubsec.g-jp::before{content:"♪"; color:#b9a4ff;}
+body.hubaoi #hubCardPlan{--rc:#5cc8ff;} body.hubaoi #hubCardPlan .hic{box-shadow:0 0 12px #5cc8ff99;}
+body.hubaoi .g-life{--rc:#ff9ecf;} body.hubaoi .g-sci{--rc:#8fe3d0;}
+body.hubaoi #rcSky{background:radial-gradient(70% 40% at 80% 0%, #5cc8ff14, transparent 70%), radial-gradient(60% 35% at 10% 100%, #ff9ecf10, transparent 70%);}
+body.hubaoi .ywg i.t{box-shadow:0 0 12px #5cc8ff88;}
+body.hubaoi .awaoi{box-shadow:0 0 18px #5cc8ff55;}
+body.hubaoi #sub{background:color-mix(in srgb, #131b31 90%, transparent)!important;} body.hubaoi #who{color:#5cc8ff;}
+body.hubaoi .rcshoot{background:linear-gradient(90deg, transparent, #ffffffcc 70%, #5cc8ff); box-shadow:0 0 8px #5cc8ff88;}
+body.hubaoi #rcAurora{background:radial-gradient(40% 50% at 25% 50%, #5cc8ff, transparent), radial-gradient(35% 45% at 60% 40%, #ff9ecf, transparent), radial-gradient(30% 40% at 85% 55%, #b9a4ff, transparent);}
+body.hubaoi .hubtabs button[aria-selected="true"]{text-shadow:0 0 10px #5cc8ff66;}
 </style>
 </head><body data-view="hub">
 
@@ -1864,7 +1939,7 @@ body.hubrail:not([data-motion="none"]) :is(.hubcard,.btn,.plit,.plremi,.plhab,.c
     <div id="hubWidgets"></div>
     <form class="hubsearch" id="hubSearch" role="search"><div class="tsearch"><span class="tsico" data-ico="search" aria-hidden="true"></span><input type="search" id="hubSearchIn" placeholder="Find a lesson: dragons, chords, 柴犬…" aria-label="Find a lesson" autocomplete="off"></div><button type="submit">Find</button></form>
     <p class="hubsync" id="hubSync" hidden>&#9729; Your progress is saved to your account</p>
-    <h2 class="hubsec g-life">My day</h2>
+    <h2 class="hubsec g-life" data-jp="きょう">My day</h2>
     <div class="hubgrid">
       <button class="hubcard g-card g-life" id="hubCardPlan" type="button">
 <span class="hic" data-ico="check"></span><span class="hbody"><small>My Plan</small><h3>Plan My Day with Aoi</h3><p>Today, habits, dance, piano, speaking and hair care.</p></span>
@@ -1879,7 +1954,7 @@ body.hubrail:not([data-motion="none"]) :is(.hubcard,.btn,.plit,.plremi,.plhab,.c
         <span class="hic" data-ico="globe"></span><span class="hbody"><small>Aoi's Day</small><h3 id="daytripHubTitle">Where Aoi Went Today</h3><p>A new place every day.</p></span>
       </button>
     </div>
-    <h2 class="hubsec g-fly">Learn</h2>
+    <h2 class="hubsec g-fly" data-jp="まなぶ">Learn</h2>
     <div class="hubgrid">
       <button class="hubcard g-card g-fly" id="hubCardTeacher" type="button">
         <span class="hic" data-ico="book"></span><span class="hbody"><small>Teacher</small><h3>Learn with Aoi</h3><p>Every lesson, in folders.</p></span>
@@ -1888,7 +1963,7 @@ body.hubrail:not([data-motion="none"]) :is(.hubcard,.btn,.plit,.plremi,.plhab,.c
         <span class="hic" data-ico="check"></span><span class="hbody"><small>Quiz</small><h3>Test Yourself</h3><p>Practise by topic or take a timed test.</p></span>
       </button>
     </div>
-    <h2 class="hubsec g-jp">Practise with Aoi</h2>
+    <h2 class="hubsec g-jp" data-jp="れんしゅう">Practise with Aoi</h2>
     <div class="hubgrid">
       <button class="hubcard g-card g-jp" id="hubCardJapan" type="button">
         <span class="hic" data-ico="torii"></span><span class="hbody"><small>Japan Travel</small><h3>Speak Japanese on Your Trip</h3><p>Phrases for shops, trains and restaurants, voiced.</p></span>
@@ -11300,15 +11375,13 @@ function aoiWidget(){ var d = new Date(), t = jpTime(d), tp = aw.topic, st = tp 
 function yearWidget(){ var d = new Date(), y = d.getFullYear(), start = new Date(y, 0, 1), next = new Date(y + 1, 0, 1), total = Math.round((next - start) / 864e5),
     doy = Math.floor((new Date(y, d.getMonth(), d.getDate()) - start) / 864e5), pct = ((doy + (d.getHours() * 60 + d.getMinutes()) / 1440) / total * 100), left = total - doy - 1;
   var MN = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"], JM = ["1月", "2月", "3月", "4月", "5月", "6月", "7月", "8月", "9月", "10月", "11月", "12月"];
-  var all = !!aw.yall;
-  var months = MN.map(function(n, m){ if (!all && m !== d.getMonth()) return ""; var first = (new Date(y, m, 1).getDay() + 6) % 7, days = new Date(y, m + 1, 0).getDate(), cells = "";
+  var months = MN.map(function(n, m){ var first = (new Date(y, m, 1).getDay() + 6) % 7, days = new Date(y, m + 1, 0).getDate(), cells = "";
     for (var i = 0; i < first; i++) cells += '<i></i>';
     for (var dd = 1; dd <= days; dd++){ var past = m < d.getMonth() || (m === d.getMonth() && dd < d.getDate()), today = m === d.getMonth() && dd === d.getDate();
       cells += '<i class="' + (today ? "t" : past ? "x" : "f") + '">' + dd + '</i>'; }
     return '<div class="ywm' + (m === d.getMonth() ? " now" : m < d.getMonth() ? " done" : "") + '"><h4>' + n.slice(0, 3) + ' <span lang="ja">' + JM[m] + '</span></h4><div class="ywg">' + cells + '</div></div>'; }).join("");
   return '<section class="yw" id="awYear"><div class="ywhead"><div><h3>' + y + '</h3><p><b>' + pct.toFixed(1) + '%</b> of the year done</p></div><div class="ywleft"><b>' + (left + 1) + '</b><span>days to ' + (y + 1) + '</span></div></div>' +
-    '<div class="ywbar"><i style="width:' + pct.toFixed(2) + '%"></i></div><div class="ywmonths' + (all ? '' : ' one') + '">' + months + '</div>' +
-    '<button type="button" class="ywmore" data-awyear="1" aria-expanded="' + all + '">' + (all ? 'Just this month ▴' : 'See the whole year ▾') + '</button></section>'; }
+    '<div class="ywbar"><i style="width:' + pct.toFixed(2) + '%"></i></div><div class="ywmonths">' + months + '</div></section>'; }
 
 /* ---- mount on the home screen, keep it ticking ---- */
 var host = document.getElementById("hubWidgets");
@@ -11347,20 +11420,22 @@ window.AoiWidgets = {render: render, talk: talkAll, jpTime: jpTime,
    Railway borrows Julia's Railway app: graphite, one amber signal colour, Space Grotesk with mono
    labels, open lists strung on a thin track, star/triangle/diamond markers. It is dark only: its
    colours live on body.hubrail, so her saved light/dark choice is left alone and returns with the other looks. */
+var AOI_LOOK_LINE = "I designed this one myself: my night sky, my blue, and a little Japanese under every heading. Do you like it?";
 (function(){
-var K = "aoi_hubstyle_v1", LOOKS = [["classic", "Classic"], ["plan", "My Plan"], ["rail", "Railway"]], look = "classic";
+var K = "aoi_hubstyle_v1", LOOKS = [["classic", "Classic"], ["plan", "My Plan"], ["rail", "Railway"], ["aoi", "Aoi's"]], look = "classic";
 try{ look = localStorage.getItem(K) || "classic"; }catch(e){} if (!LOOKS.some(function(l){ return l[0] === look; })) look = "classic";
 var hub = document.getElementById("view-hub"); if (!hub) return;
-var seg = function(){ return '<div class="pbseg pb3" role="radiogroup" aria-label="Look">' + LOOKS.map(function(l){ return '<button type="button" data-look="' + l[0] + '">' + l[1] + '</button>'; }).join("") + '</div>'; };
+var seg = function(){ return '<div class="pbseg pb4" role="radiogroup" aria-label="Look">' + LOOKS.map(function(l){ return '<button type="button" data-look="' + l[0] + '">' + l[1] + '</button>'; }).join("") + '</div>'; };
 var box = document.createElement("div"); box.className = "hplook"; box.innerHTML = '<span>Look</span>' + seg(); hub.appendChild(box);
 /* the same choice in Settings */
 var sz = document.getElementById("setSize");
 if (sz){ var f = document.createElement("div"); f.className = "settingsField"; f.id = "setLook"; f.innerHTML = '<label>Look</label>' + seg(); sz.parentNode.insertBefore(f, sz); }
 function apply(){ var b = document.body;
-  b.classList.toggle("hubplan", look === "plan"); b.classList.toggle("hubrail", look === "rail");
+  b.classList.toggle("hubplan", look === "plan"); b.classList.toggle("hubrail", look === "rail" || look === "aoi"); b.classList.toggle("hubaoi", look === "aoi");
   Array.prototype.forEach.call(document.querySelectorAll("[data-look]"), function(x){ var o = x.getAttribute("data-look") === look; x.classList.toggle("on", o); x.setAttribute("role", "radio"); x.setAttribute("aria-checked", o); });
   if (window.AoiHost && AoiHost.relayout) setTimeout(AoiHost.relayout, 900); }
-function set(v){ look = v; try{ localStorage.setItem(K, look); }catch(e){} apply(); }
+function set(v){ var was = look; look = v; try{ localStorage.setItem(K, look); }catch(e){} apply();
+  if (v === "aoi" && was !== "aoi" && window.AoiHost) AoiHost.say(AOI_LOOK_LINE, {pose: "present_r", eyes: "eyes_happy"}); }
 document.addEventListener("click", function(e){ var x = e.target.closest && e.target.closest("[data-look]"); if (x) set(x.getAttribute("data-look")); });
 apply();
 })();
@@ -11401,9 +11476,9 @@ document.addEventListener("click", function(e){ if (!rail() || level() === "none
   var node = t.querySelector(".plbox,.plck"), r = (node || t).getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2;
   setTimeout(function(){ var sel = '[' + attr + '="' + val + '"]' + (idx != null ? '[data-i="' + idx + '"]' : ''), n = document.querySelector(sel); n = n && n.querySelector(".plbox,.plck"); if (n){ n.classList.remove("rcpop"); void n.offsetWidth; n.classList.add("rcpop"); } }, 0);
   if (!on || level() === "little") return;
-  var big = level() === "extra", C = ["#e9a23b", "#f4a6c6", "#b9a4ff", "#7fb6ff", "#8fb8a0", "#f5d76e"];
+  var big = level() === "extra", mine = document.body.classList.contains("hubaoi"), C = mine ? ["#5cc8ff", "#ff9ecf", "#b9a4ff", "#ffffff", "#8fe3d0", "#e3f4ff"] : ["#e9a23b", "#f4a6c6", "#b9a4ff", "#7fb6ff", "#8fb8a0", "#f5d76e"];
   for (var i = 0; i < 9; i++){ var sp = document.createElement("i"), a = (i / 9) * Math.PI * 2 + Math.random() * .5, dist = (big ? 44 : 22) + Math.random() * (big ? 30 : 16);
-    sp.className = "rcspk"; sp.textContent = i % 2 ? "✦" : "★"; sp.style.color = C[i % C.length]; sp.style.left = x + "px"; sp.style.top = y + "px"; if (big) sp.style.fontSize = "17px";
+    sp.className = "rcspk"; sp.textContent = mine ? ["♪", "✦", "★"][i % 3] : (i % 2 ? "✦" : "★"); sp.style.color = C[i % C.length]; sp.style.left = x + "px"; sp.style.top = y + "px"; if (big) sp.style.fontSize = "17px";
     sp.style.setProperty("--x", (Math.cos(a) * dist).toFixed(0) + "px"); sp.style.setProperty("--y", (Math.sin(a) * dist).toFixed(0) + "px");
     document.body.appendChild(sp); setTimeout(function(n){ return function(){ n.remove(); }; }(sp), 800); } }, true);
 /* the rise-in plays once per screen open, not on every re-render */
@@ -11424,6 +11499,56 @@ if (rm && rm.addEventListener) rm.addEventListener("change", paint);
 paint();
 })();
 /* ---- end round 24 ---- */
+/* ---------- Round 25: Home opens on Aoi's options; the clock and the year have their own tabs ----------
+   Swipe left and right to move between them. Tapping Aoi on Start gets a different short line each
+   time (picked for the time of day, never one of the last few); on the Clock tab she still reads the
+   time. Every line here is recorded in her voice. */
+var AOI_TAP_LINES = [
+ ["m", "Ohayō! New day, new page. What shall we start with?"],
+ ["m", "Morning! A little Japanese before breakfast? Learn is right there."],
+ ["e", "Long day? Tell me about it in How's Your Day."],
+ ["n", "It's late. One small thing, then rest, okay? Oyasumi soon!"],
+ ["", "Fun fact: ganbatte means do your best. Ganbatte today!"],
+ ["", "Tap My Plan and I'll walk you through today, step by step."],
+ ["", "Want a quick quiz? Ten questions, no pressure."],
+ ["", "Did you know? Star in Japanese is hoshi. Look up tonight!"],
+ ["", "Hmm, I'm in the mood for a song. Shall we warm up your voice?"],
+ ["", "Small steps count. Even five minutes today is a win."],
+ ["", "Psst… yatta means I did it! Say it when you tick something off."],
+ ["", "Hungry? Cook with me and I'll read every step out loud."],
+ ["", "Let's read today's story line. You first, then I'll say it."],
+ ["", "I wonder where I'll travel today. Want to come along?"],
+ ["", "Take a breath. Shoulders down. Okay, what shall we learn?"],
+ ["", "Swipe left for my clock and the calendar."],
+ ["", "Japanese tip: add san to a name to be polite. Like Aoi-san!"]];
+(function(){
+var hub = document.getElementById("view-hub"); if (!hub) return;
+var TABS = [["start", "Start"], ["clock", "Clock"], ["year", "Year"]], tab = "start";
+var bar = document.createElement("div"); bar.className = "hubtabs"; bar.setAttribute("role", "tablist");
+bar.innerHTML = TABS.map(function(t){ return '<button type="button" role="tab" data-htab="' + t[0] + '">' + t[1] + '</button>'; }).join("");
+hub.insertBefore(bar, hub.firstChild);
+function setTab(t){ tab = t; hub.setAttribute("data-tab", t);
+  Array.prototype.forEach.call(bar.children, function(b){ b.setAttribute("aria-selected", b.getAttribute("data-htab") === t); });
+  hub.classList.remove("viewin"); void hub.offsetWidth; hub.classList.add("viewin");
+  window.scrollTo(0, 0); if (window.AoiHost && AoiHost.relayout) setTimeout(AoiHost.relayout, 60); }
+bar.addEventListener("click", function(e){ var b = e.target.closest("[data-htab]"); if (b) setTab(b.getAttribute("data-htab")); });
+/* swipe between the tabs */
+var sx = null, sy = 0;
+hub.addEventListener("touchstart", function(e){ var t = e.target; if (t.closest && t.closest("input,textarea,.awstage,.hubsearch")) { sx = null; return; } sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, {passive: true});
+hub.addEventListener("touchend", function(e){ if (sx == null) return; var dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy; sx = null;
+  if (Math.abs(dx) < 60 || Math.abs(dy) > Math.abs(dx) * .6) return; var i = TABS.map(function(t){ return t[0]; }).indexOf(tab) + (dx < 0 ? 1 : -1);
+  if (i >= 0 && i < TABS.length) setTab(TABS[i][0]); }, {passive: true});
+setTab("start");
+/* tapping her: the clock on the Clock tab, something new everywhere else */
+var clockTalk = window.aoiIdleTap, recent = [];
+function bucket(h){ return h >= 5 && h < 11 ? "m" : h >= 17 && h < 22 ? "e" : h >= 22 || h < 5 ? "n" : "a"; }
+function pick(){ var b = bucket(new Date().getHours()), pool = AOI_TAP_LINES.filter(function(x){ return (!x[0] || x[0] === b) && recent.indexOf(x[1]) < 0; });
+  if (!pool.length){ recent = []; return pick(); } var l = pool[Math.floor(Math.random() * pool.length)][1]; recent.push(l); if (recent.length > 6) recent.shift(); return l; }
+window.aoiIdleTap = function(){ if (views.hub.hidden) return false; if (tab === "clock" && clockTalk) return clockTalk();
+  if (window.AoiHost) AoiHost.say(pick(), {pose: "present_r", eyes: "eyes_happy"}); return true; };
+window.AoiHomeTabs = {set: setTab, lines: function(){ return AOI_TAP_LINES.map(function(x){ return x[1]; }).concat([AOI_LOOK_LINE]); }};
+})();
+/* ---- end round 25 ---- */
 /* ---------- Round 21: speech bubble on/off, talking speed, and "what Aoi said" ----------
    Settings: the bubble can be turned off (she still talks; with her voice off it stays on, so
    she is never silent), and her talking speed applies to every recording and to the caption.

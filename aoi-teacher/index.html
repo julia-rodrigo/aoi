@@ -1779,7 +1779,7 @@ body.hubrail .awstage{border:0;}
 #rcSky{display:none; position:fixed; inset:0; z-index:0; pointer-events:none; overflow:hidden;}
 body.hubrail #rcSky{display:block;}
 body.hubrail .wrap{position:relative; z-index:1;}
-#rcSky svg{position:absolute; inset:0; width:100%; height:100%;}
+#rcSky > svg{position:absolute; inset:0; width:100%; height:100%;}
 #rcSky .tw{animation:rctw 4.5s ease-in-out infinite;}
 @keyframes rctw{0%,100%{opacity:.12;} 50%{opacity:.8;}}
 .rcshoot{position:absolute; width:110px; height:2px; border-radius:2px; background:linear-gradient(90deg, transparent, #ffffffcc 70%, #f5d76e); box-shadow:0 0 8px #f5d76e88; transform-origin:right center; animation:rcshoot 1.4s ease-out forwards;}
@@ -1862,6 +1862,66 @@ body.hubrail .plplus{border:0!important; color:var(--rg)!important; font-size:22
 body.hubrail .awstage{border-radius:14px!important;}
 body.hubrail .yw .ywm.now{border:0!important;}
 body.hubrail .plchip{border:0!important;}
+/* ---- Round 26: star icons, finger effects, and a little space in the sky ---- */
+/* Railway looks: each Home row is a star on the line, not a circle with a drawing in it */
+body.hubrail #view-hub .hubcard.g-card .hic{background:none!important; border:0!important; box-shadow:none!important; width:30px!important; height:30px!important;}
+body.hubrail #view-hub .hubcard.g-card .hic svg{display:none;}
+body.hubrail #view-hub .hubcard.g-card .hic::before{content:""; position:absolute; inset:5px; border-radius:50%; background:var(--rbg);}
+body.hubrail #view-hub .hubcard.g-card .hic::after{content:""; position:absolute; inset:2px; background:var(--rc,var(--rg)); -webkit-mask:var(--star) center/contain no-repeat; mask:var(--star) center/contain no-repeat; filter:drop-shadow(0 0 5px color-mix(in srgb, var(--rc,var(--rg)) 55%, transparent)); opacity:.92;}
+body.hubrail #view-hub .hubgrid{--star:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath d=%22M12 1.6l3.1 6.5 7.1 1-5.2 5 1.3 7.1L12 17.8l-6.3 3.4L7 14.1l-5.2-5 7.1-1z%22/%3E%3C/svg%3E");}
+body.hubrail #view-hub .hubsec.g-fly + .hubgrid{--star:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath d=%22M12 .8C12.9 7.6 16.4 11.1 23.2 12 16.4 12.9 12.9 16.4 12 23.2 11.1 16.4 7.6 12.9.8 12 7.6 11.1 11.1 7.6 12 .8z%22/%3E%3C/svg%3E");}
+body.hubrail #view-hub .hubsec.g-jp + .hubgrid{--star:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath d=%22M12 1l3 5.3h6.1L18 12l3.1 5.7H15L12 23l-3-5.3H2.9L6 12 2.9 6.3H9z%22/%3E%3C/svg%3E");}
+body.hubrail #view-hub #hubCardPlan .hic::after{background:var(--rg); filter:drop-shadow(0 0 8px var(--rg)); opacity:1;}
+body.hubrail #view-hub .hubcard.g-card:hover .hic::after, body.hubrail #view-hub .hubcard.g-card:focus-visible .hic::after{transform:scale(1.15) rotate(12deg); transition:transform .25s;}
+body.hubrail[data-motion="normal"] #view-hub .hubcard.g-card .hic::after, body.hubrail[data-motion="extra"] #view-hub .hubcard.g-card .hic::after{animation:rcstw 5s ease-in-out infinite;}
+body.hubrail #view-hub .hubcard.g-card:nth-child(2) .hic::after{animation-delay:-1.3s!important;} body.hubrail #view-hub .hubcard.g-card:nth-child(3) .hic::after{animation-delay:-2.6s!important;} body.hubrail #view-hub .hubcard.g-card:nth-child(4) .hic::after{animation-delay:-3.7s!important;} body.hubrail #view-hub .hubcard.g-card:nth-child(5) .hic::after{animation-delay:-.6s!important;}
+@keyframes rcstw{0%,100%{opacity:.92; transform:scale(1);} 50%{opacity:.6; transform:scale(.86);}}
+/* the headings get the same stars */
+body.hubrail #view-hub .hubsec::before{content:""!important; width:11px; height:11px; flex:none; background:var(--hs,var(--rg)); -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath d=%22M12 1.6l3.1 6.5 7.1 1-5.2 5 1.3 7.1L12 17.8l-6.3 3.4L7 14.1l-5.2-5 7.1-1z%22/%3E%3C/svg%3E") center/contain no-repeat; mask:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath d=%22M12 1.6l3.1 6.5 7.1 1-5.2 5 1.3 7.1L12 17.8l-6.3 3.4L7 14.1l-5.2-5 7.1-1z%22/%3E%3C/svg%3E") center/contain no-repeat;}
+body.hubrail #view-hub .hubsec.g-life{--hs:#f5d76e;} body.hubrail #view-hub .hubsec.g-fly{--hs:#f4a6c6;} body.hubrail #view-hub .hubsec.g-jp{--hs:#b9a4ff;}
+body.hubrail #view-hub .hubsec.g-fly::before{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath d=%22M12 .8C12.9 7.6 16.4 11.1 23.2 12 16.4 12.9 12.9 16.4 12 23.2 11.1 16.4 7.6 12.9.8 12 7.6 11.1 11.1 7.6 12 .8z%22/%3E%3C/svg%3E"); mask-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath d=%22M12 .8C12.9 7.6 16.4 11.1 23.2 12 16.4 12.9 12.9 16.4 12 23.2 11.1 16.4 7.6 12.9.8 12 7.6 11.1 11.1 7.6 12 .8z%22/%3E%3C/svg%3E");} body.hubrail #view-hub .hubsec.g-jp::before{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath d=%22M12 1l3 5.3h6.1L18 12l3.1 5.7H15L12 23l-3-5.3H2.9L6 12 2.9 6.3H9z%22/%3E%3C/svg%3E"); mask-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath d=%22M12 1l3 5.3h6.1L18 12l3.1 5.7H15L12 23l-3-5.3H2.9L6 12 2.9 6.3H9z%22/%3E%3C/svg%3E");}
+body.hubaoi #view-hub .hubsec.g-life{--hs:#ff9ecf;} body.hubaoi #view-hub .hubsec.g-fly{--hs:#5cc8ff;} body.hubaoi #view-hub .hubsec.g-jp{--hs:#b9a4ff;}
+/* finger effects: a soft ring where you tap, little stars following your finger or cursor */
+.rcring{position:fixed; z-index:9990; pointer-events:none; width:34px; height:34px; margin:-17px 0 0 -17px; border-radius:50%; border:1.5px solid var(--fxc,#f5d76e); box-shadow:0 0 10px var(--fxc,#f5d76e); animation:rcring .6s ease-out forwards;}
+@keyframes rcring{from{transform:scale(.3); opacity:.9;} to{transform:scale(1.5); opacity:0;}}
+.rctrail{position:fixed; z-index:9990; pointer-events:none; line-height:1; transform:translate(-50%,-50%); text-shadow:0 0 6px currentColor; animation:rctrail .7s ease-out forwards;}
+body[data-motion="extra"] .rctrail{animation-duration:.9s;}
+@keyframes rctrail{0%{opacity:1; transform:translate(-50%,-50%) scale(1);} 100%{opacity:0; transform:translate(-50%, calc(-50% + 14px)) scale(.3) rotate(60deg);}}
+.rcfx{position:fixed; z-index:9990; pointer-events:none; line-height:1; transform:translate(-50%,-50%); animation:rcfx .75s ease-out forwards;}
+@keyframes rcfx{to{opacity:0; transform:translate(calc(-50% + var(--x)), calc(-50% + var(--y))) scale(.4) rotate(90deg);}}
+/* the sparkly shooting star: once when you open the app, once more when you tap the clock */
+.rcss{position:absolute; left:0; top:0; margin:-9px 0 0 -9px; filter:drop-shadow(0 0 6px #fff) drop-shadow(0 0 14px var(--ssc,#f5d76e)); will-change:transform;}
+.rcsst{position:absolute; line-height:1; transform:translate(-50%,-50%); text-shadow:0 0 6px currentColor; animation:rcsst .9s ease-out forwards;}
+@keyframes rcsst{to{opacity:0; transform:translate(-50%, calc(-50% + 10px)) scale(.2);}}
+.rcboom{position:absolute; width:30px; height:30px; margin:-15px 0 0 -15px; border-radius:50%; background:radial-gradient(#fff 0, color-mix(in srgb, var(--ssc,#f5d76e) 55%, transparent) 30%, transparent 70%); animation:rcboom .7s ease-out forwards;}
+@keyframes rcboom{from{transform:scale(.2); opacity:1;} to{transform:scale(2.4); opacity:0;}}
+/* planets and a rocket */
+#rcPlanets svg{position:absolute; opacity:.55;}
+#rcPlanets .rp1{right:10px; top:112px; animation:rcbob 9s ease-in-out infinite;}
+#rcPlanets .rp2{left:8px; top:54%; animation:rcbob 12s ease-in-out infinite reverse;}
+#rcPlanets .rp3{right:24%; top:80%; animation:rcorbit 26s linear infinite;}
+@keyframes rcbob{0%,100%{transform:translateY(0) rotate(-4deg);} 50%{transform:translateY(-10px) rotate(4deg);}}
+@keyframes rcorbit{from{transform:rotate(0) translateX(18px) rotate(0);} to{transform:rotate(360deg) translateX(18px) rotate(-360deg);}}
+body.rcnoplanets #rcPlanets{display:none;}
+body[data-motion="little"] #rcPlanets svg{animation:none;} body[data-motion="none"] #rcPlanets svg{animation:none;}
+.rcrocket{position:absolute; left:0; top:0; filter:drop-shadow(0 0 6px #f4a6c655); will-change:transform;}
+body.hubaoi .rcrocket{filter:drop-shadow(0 0 7px #5cc8ff77);}
+.rcrocket .fl{animation:rcflame .12s steps(2) infinite; transform-origin:8px 15px;}
+@keyframes rcflame{50%{transform:scaleX(1.35);}}
+.rcpuff{position:absolute; width:6px; height:6px; border-radius:50%; background:var(--pc,#f5d76e); box-shadow:0 0 6px var(--pc,#f5d76e); animation:rcpuff 1s ease-out forwards;}
+@keyframes rcpuff{to{opacity:0; transform:scale(2.6);}}
+/* settings: the animation choices show in every look now */
+#setMotion{display:block!important;}
+.rcs h4{margin:14px 0 2px; font:600 11px var(--font-mono); letter-spacing:.12em; text-transform:uppercase; color:var(--rg,var(--accent));}
+.rcs .rcnote{margin:0 0 6px; font-size:12.5px; color:var(--muted);}
+.rcs .rctog{display:flex; gap:10px; align-items:flex-start; width:100%; background:none; border:0; color:inherit; font:inherit; text-align:left; padding:8px 0; cursor:pointer;}
+.rctog i{flex:none; width:30px; height:18px; border-radius:99px; background:#ffffff18; position:relative; margin-top:2px; transition:background .2s;}
+.rctog i::after{content:""; position:absolute; left:2px; top:2px; width:14px; height:14px; border-radius:50%; background:var(--muted); transition:transform .2s, background .2s;}
+.rctog[aria-pressed="true"] i{background:color-mix(in srgb, var(--rg,var(--accent)) 35%, transparent);} .rctog[aria-pressed="true"] i::after{transform:translateX(12px); background:var(--rg,var(--accent));}
+.rctog small{display:block; color:var(--muted); font-size:12px;}
+.settingsHint{margin:0; font-size:12.5px; color:var(--muted); line-height:1.4;}
+#setSpace{display:none;} body.hubrail #setSpace{display:block;}
+@media (prefers-reduced-motion: reduce){ .rcring, .rctrail, .rcfx, .rcss, .rcsst, .rcboom, .rcrocket, .rcpuff{display:none!important;} #rcPlanets svg{animation:none!important;} }
 /* Round 25b: the rest of the boxes, gone in the Railway looks */
 body.hubrail :is(.recs, .recs.review, .rhead, .tgroup, .tgroup > summary, .tsec, .libhead.seched, .pbcard, .rdsent, .rdsent.new, .lic, .qtabs, .modeSeg, .pbseg, #pbForm, #pbDial){background:none!important; border-color:transparent!important; box-shadow:none!important;}
 body.hubrail .tgroup{border-width:0!important; border-radius:0!important; margin:0 0 2px;}
@@ -11446,7 +11506,7 @@ apply();
    everything; normal adds shooting stars, tick pops with a sparkle burst and rows rising in; extra
    adds stardust, a slow aurora and quicker shooting stars. */
 (function(){
-var MK = "aoi_motion_v1", LV = [["none", "No animation", "Everything stays still."], ["little", "Little", "Soft fades and the tick pop."], ["normal", "Normal", "Twinkles, shooting stars and sparkles."], ["extra", "Extra", "Stardust, aurora and more shooting stars."]];
+var MK = "aoi_motion_v1", LV = [["none", "No animation", "Everything stays still."], ["little", "Little", "Soft fades and the tick pop."], ["normal", "Normal", "Twinkles, sparkles and finger stars."], ["extra", "Extra", "Stardust, aurora, three shooting stars and bigger sparkles."]];
 var rm = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)");
 function level(){ if (rm && rm.matches) return "none"; var v = "normal"; try{ v = localStorage.getItem(MK) || "normal"; }catch(e){} return LV.some(function(l){ return l[0] === v; }) ? v : "normal"; }
 window.MOT = level;
@@ -11461,14 +11521,7 @@ sky.innerHTML = '<div id="rcAurora"></div><svg viewBox="0 0 400 900" preserveAsp
 for (var k = 0; k < 14; k++){ var d = document.createElement("i"); d.className = "rcdust"; d.style.left = (rnd() * 100).toFixed(1) + "%"; d.style.animationDuration = (9 + rnd() * 9).toFixed(1) + "s"; d.style.animationDelay = "-" + (rnd() * 12).toFixed(1) + "s"; sky.appendChild(d); }
 document.body.insertBefore(sky, document.body.firstChild);
 var rail = function(){ return document.body.classList.contains("hubrail"); };
-/* shooting stars */
-function shoot(){ var v = level(), wait = v === "extra" ? 2000 + Math.random() * 3000 : 5000 + Math.random() * 9000;
-  if (rail() && !document.hidden && (v === "normal" || v === "extra")){ var s = document.createElement("i"); s.className = "rcshoot";
-    s.style.left = (15 + Math.random() * 70) + "%"; s.style.top = (4 + Math.random() * 45) + "%";
-    s.style.setProperty("--a", (150 + Math.random() * 40).toFixed(0) + "deg"); s.style.setProperty("--d", (160 + Math.random() * 140).toFixed(0) + "px");
-    sky.appendChild(s); setTimeout(function(){ s.remove(); }, 1500); }
-  setTimeout(shoot, wait); }
-setTimeout(shoot, 2500);
+/* shooting stars: round 26 draws one sparkly star on open instead of repeating streaks */
 /* tick: pop the node, and a burst of sparkles when ticking on */
 var TICK = "[data-pid],[data-phab],[data-prem],[data-pst]";
 document.addEventListener("click", function(e){ if (!rail() || level() === "none") return; var t = e.target.closest && e.target.closest(TICK); if (!t || document.querySelector('[data-pact="edit"][aria-pressed="true"]')) return;
@@ -11485,7 +11538,7 @@ document.addEventListener("click", function(e){ if (!rail() || level() === "none
 document.addEventListener("animationend", function(e){ if (e.animationName === "viewin" && e.target.classList) e.target.classList.remove("viewin"); });
 /* the setting: a sheet from the ✧ button, and the same choice in Settings */
 var sh = document.createElement("div"); sh.id = "rcMotSheet";
-sh.innerHTML = '<div class="rcs" role="dialog" aria-label="Animation"><h3>Animation</h3><p>How much the Railway look moves.</p>' + LV.map(function(l){ return '<label><input type="radio" name="rcmot" data-mot="' + l[0] + '"><span>' + l[1] + '<small>' + l[2] + '</small></span></label>'; }).join("") + '<button type="button" class="rcclose">Done</button></div>';
+sh.innerHTML = '<div class="rcs" role="dialog" aria-label="Animation"><h3>Animation</h3><p>How much the app moves.</p>' + LV.map(function(l){ return '<label><input type="radio" name="rcmot" data-mot="' + l[0] + '"><span>' + l[1] + '<small>' + l[2] + '</small></span></label>'; }).join("") + '<button type="button" class="rcclose">Done</button></div>';
 document.body.appendChild(sh);
 sh.addEventListener("click", function(e){ if (e.target === sh || e.target.classList.contains("rcclose")) sh.classList.remove("on"); });
 sh.addEventListener("change", function(e){ var v = e.target.getAttribute("data-mot"); if (v) setLevel(v); });
@@ -11549,6 +11602,105 @@ window.aoiIdleTap = function(){ if (views.hub.hidden) return false; if (tab === 
 window.AoiHomeTabs = {set: setTab, lines: function(){ return AOI_TAP_LINES.map(function(x){ return x[1]; }).concat([AOI_LOOK_LINE]); }};
 })();
 /* ---- end round 25 ---- */
+/* ---------- Round 26: finger effects, and a little space in the sky ----------
+   From her updated Railway skill. Finger effects work in every look: None, Tap glow, or Tap + star trail
+   (default), following a finger or the mouse cursor; off at No animation and Little. In the Railway
+   looks the sky also gets one sparkly shooting star when the app opens (three in Extra; tap the clock
+   for another), cute planets and a tiny rocket now and then, each with its own switch. */
+(function(){
+var FK = "aoi_fingerfx_v1", SK = "aoi_spacefx_v1";
+var FOPT = [["off", "None", "Nothing happens where you touch."], ["tap", "Tap glow", "A soft ring and tiny sparkles where you tap."], ["trail", "Star trail", "Plus little stars following your finger or cursor."]];
+var SOPT = [["shoot", "Shooting star", "One sparkly star over the sky when the app opens. Tap the clock for another."], ["planets", "Planets", "Cute planets floating in the background."], ["ship", "Rocket", "A tiny rocket flies by now and then."]];
+function FT(){ var v = "trail"; try{ v = localStorage.getItem(FK) || "trail"; }catch(e){} return v; }
+function SKY(){ var v = null; try{ v = JSON.parse(localStorage.getItem(SK) || "null"); }catch(e){} var o = {shoot: true, planets: true, ship: true}; if (v) for (var k in v) o[k] = !!v[k]; return o; }
+function MOTV(){ return window.MOT ? MOT() : "normal"; }
+function lively(){ var m = MOTV(); return m === "normal" || m === "extra"; }
+var rail = function(){ return document.body.classList.contains("hubrail"); }, aoi = function(){ return document.body.classList.contains("hubaoi"); };
+function cols(){ return aoi() ? ["#5cc8ff", "#ff9ecf", "#b9a4ff", "#ffffff", "#8fe3d0"] : rail() ? ["#f5d76e", "#8fb8a0", "#f4a6c6", "#b9a4ff", "#7fb6ff"] : ["#f5c542", "#ff8fb1", "#8fd3ff", "#b9a4ff", "#7fd6a8"]; }
+function add(el, ms, parent){ (parent || document.body).appendChild(el); setTimeout(function(){ el.remove(); }, ms); return el; }
+/* ---- finger effects ---- */
+var live = 0, lastT = 0;
+function fx(x, y, kind){ if (!lively()) return; var f = FT(); if (f === "off" || (kind === "trail" && f !== "trail")) return; var ex = MOTV() === "extra", C = cols();
+  if (kind === "tap"){ var r = document.createElement("i"); r.className = "rcring"; r.style.left = x + "px"; r.style.top = y + "px"; r.style.setProperty("--fxc", C[0]); add(r, 650);
+    for (var k = 0; k < (ex ? 6 : 3); k++){ var p = document.createElement("i"), an = Math.random() * Math.PI * 2, d = 10 + Math.random() * (ex ? 22 : 12); p.className = "rcfx"; p.textContent = "✦";
+      p.style.cssText = "left:" + x + "px;top:" + y + "px;color:" + C[k % C.length] + ";font-size:" + (6 + Math.random() * 4).toFixed(1) + "px;--x:" + (Math.cos(an) * d).toFixed(0) + "px;--y:" + (Math.sin(an) * d).toFixed(0) + "px"; add(p, 800); }
+    return; }
+  if (live > (ex ? 40 : 22)) return; live++;
+  var t = document.createElement("i"); t.className = "rctrail"; t.textContent = aoi() && Math.random() < .2 ? "♪" : Math.random() < .3 ? "★" : "✦";
+  t.style.cssText = "left:" + (x + (Math.random() - .5) * 10).toFixed(0) + "px;top:" + (y + (Math.random() - .5) * 10).toFixed(0) + "px;color:" + C[Math.floor(Math.random() * C.length)] + ";font-size:" + ((ex ? 7 : 5) + Math.random() * 5).toFixed(1) + "px";
+  document.body.appendChild(t); setTimeout(function(){ t.remove(); live--; }, ex ? 900 : 700); }
+addEventListener("pointerdown", function(e){ fx(e.clientX, e.clientY, "tap"); }, {passive: true});
+addEventListener("touchmove", function(e){ var n = Date.now(); if (n - lastT < (MOTV() === "extra" ? 22 : 40)) return; lastT = n; var t = e.touches[0]; if (t) fx(t.clientX, t.clientY, "trail"); }, {passive: true});
+addEventListener("pointermove", function(e){ if (e.pointerType === "touch") return; var n = Date.now(); if (n - lastT < (MOTV() === "extra" ? 22 : 36)) return; lastT = n; fx(e.clientX, e.clientY, "trail"); }, {passive: true});
+/* ---- the sky: shooting star, planets, rocket ---- */
+var sky = document.getElementById("rcSky"); if (!sky) return;
+var STAR4 = '<svg viewBox="-10 -10 20 20" width="18" height="18"><path d="M0-9C1-2 2-1 9 0 2 1 1 2 0 9-1 2-2 1-9 0-2-1-1-2 0-9Z" fill="#fffbea"/><circle r="2.2" fill="#fff"/></svg>';
+function shootArc(sx, sy, ex2, ey, dur){ var h = document.createElement("div"); h.className = "rcss"; h.innerHTML = STAR4; var ssc = aoi() ? "#5cc8ff" : "#f5d76e"; h.style.setProperty("--ssc", ssc); sky.appendChild(h);
+  var cx = (sx + ex2) / 2 + (ey - sy) * .35, cy = (sy + ey) / 2 - (ex2 - sx) * .35, t0 = performance.now(), last = 0, TC = aoi() ? ["#e3f4ff", "#5cc8ff", "#ff9ecf", "#b9a4ff"] : ["#fff3c9", "#f5d76e", "#f4a6c6", "#b9a4ff"];
+  function step(n){ var t = Math.min(1, (n - t0) / dur), e = 1 - Math.pow(1 - t, 2.2), u = 1 - e, x = u * u * sx + 2 * u * e * cx + e * e * ex2, y = u * u * sy + 2 * u * e * cy + e * e * ey;
+    h.style.transform = "translate(" + x + "px," + y + "px) rotate(" + (t * 540) + "deg) scale(" + (.6 + Math.sin(t * Math.PI) * .7) + ")"; h.style.opacity = t < .85 ? 1 : (1 - t) / .15;
+    if (n - last > 16){ last = n; for (var k = 0; k < 2; k++){ var p = document.createElement("i"); p.className = "rcsst"; p.textContent = Math.random() < .4 ? "✦" : "•";
+      p.style.cssText = "left:" + (x + (Math.random() - .5) * 6).toFixed(0) + "px;top:" + (y + (Math.random() - .5) * 6).toFixed(0) + "px;color:" + TC[Math.floor(Math.random() * 4)] + ";font-size:" + (4 + Math.random() * 7 * (1 - t * .6)).toFixed(1) + "px"; add(p, 900, sky); } }
+    if (t < 1) requestAnimationFrame(step); else { h.remove(); var b = document.createElement("i"); b.className = "rcboom"; b.style.left = x + "px"; b.style.top = y + "px"; b.style.setProperty("--ssc", ssc); add(b, 700, sky); } }
+  requestAnimationFrame(step); }
+function fireShoot(){ if (!rail() || !lively() || !SKY().shoot || document.hidden) return; var W = innerWidth, aw = document.querySelector(".aw"), r = aw && aw.offsetParent ? aw.getBoundingClientRect() : null, top = r ? r.top : 70;
+  shootArc(-20, top + 20, W * .78, top + (r ? Math.min(r.height, 260) * .55 : 170), 1500);
+  if (MOTV() === "extra"){ setTimeout(function(){ shootArc(W + 20, top + 10, W * .2, top + 150, 1700); }, 500); setTimeout(function(){ shootArc(-20, top + 90, W * .9, top + 60, 1600); }, 1100); } }
+window.aoiShootingStar = fireShoot;
+setTimeout(fireShoot, 900);
+document.addEventListener("click", function(e){ if (e.target.closest && e.target.closest(".awclock,.awtime,.awnow,[data-awclock]")) fireShoot(); });
+document.addEventListener("click", function(e){ var b = e.target.closest && e.target.closest('[data-htab="clock"]'); if (b) setTimeout(fireShoot, 350); });
+/* planets: my own, in the look's colours */
+var pl = document.createElement("div"); pl.id = "rcPlanets";
+function planetSVG(){ var a = aoi(), g1 = a ? ["#e3f4ff", "#5cc8ff", "#7a6cff"] : ["#ffd6e8", "#f4a6c6", "#b9a4ff"], ring = a ? "#ff9ecf" : "#f5d76e", g2 = a ? ["#ffe3f1", "#ff9ecf"] : ["#d9f2e4", "#8fb8a0"], m3 = a ? "#b9a4ff" : "#7fb6ff";
+  return '<svg class="rp1" viewBox="0 0 80 80" width="60" height="60"><defs><radialGradient id="rcpg1" cx="35%" cy="30%"><stop offset="0" stop-color="' + g1[0] + '"/><stop offset=".6" stop-color="' + g1[1] + '"/><stop offset="1" stop-color="' + g1[2] + '"/></radialGradient></defs><ellipse cx="40" cy="44" rx="36" ry="9" fill="none" stroke="' + ring + '" stroke-width="2.2" opacity=".5" transform="rotate(-16 40 44)"/><circle cx="40" cy="40" r="20" fill="url(#rcpg1)"/><circle cx="33" cy="33" r="3" fill="#ffffff66"/><path d="M5 51 Q40 63 75 37" fill="none" stroke="' + ring + '" stroke-width="2.2" opacity=".85"/><circle cx="34" cy="42" r="1.4" fill="#2a2f55"/><circle cx="45" cy="42" r="1.4" fill="#2a2f55"/><path d="M37.5 46 q2.2 1.8 4.4 0" fill="none" stroke="#2a2f55" stroke-width="1.1" stroke-linecap="round"/></svg>' +
+    '<svg class="rp2" viewBox="0 0 30 30" width="22" height="22"><defs><radialGradient id="rcpg2" cx="35%" cy="30%"><stop offset="0" stop-color="' + g2[0] + '"/><stop offset="1" stop-color="' + g2[1] + '"/></radialGradient></defs><circle cx="15" cy="15" r="10" fill="url(#rcpg2)"/><circle cx="11" cy="12" r="2" fill="#ffffff55"/><circle cx="18" cy="18" r="1.4" fill="#00000018"/></svg>' +
+    '<svg class="rp3" viewBox="0 0 20 20" width="13" height="13"><circle cx="10" cy="10" r="6" fill="' + m3 + '" opacity=".9"/><circle cx="8" cy="8" r="1.5" fill="#ffffff66"/></svg>'; }
+sky.appendChild(pl);
+function rocketSVG(){ var a = aoi(), body = "#f4f0e8", fin = a ? "#5cc8ff" : "#f4a6c6", win = a ? "#ff9ecf" : "#7fb6ff", rim = a ? "#e3f4ff" : "#b9a4ff", f1 = a ? "#5cc8ff" : "#e9a23b", f2 = a ? "#e3f4ff" : "#f5d76e";
+  return '<svg viewBox="-6 0 66 30" width="56" height="26"><g class="fl"><path d="M8 15 L-4 10 L1 15 L-4 20Z" fill="' + f1 + '"/><path d="M8 15 L0 12.5 L3 15 L0 17.5Z" fill="' + f2 + '"/></g><path d="M8 9 h30 q14 0 20 6 q-6 6-20 6 h-30z" fill="' + body + '"/><path d="M14 9 l-6-7 h8 l8 7z M14 21 l-6 7 h8 l8-7z" fill="' + fin + '"/><circle cx="40" cy="15" r="4.2" fill="' + win + '" stroke="' + rim + '" stroke-width="1.6"/><circle cx="38.8" cy="13.8" r="1.2" fill="#fff"/></svg>'; }
+var flying = false;
+function ship(){ if (flying || !rail() || !lively() || !SKY().ship || document.hidden) return; flying = true;
+  var r = document.createElement("div"); r.className = "rcrocket"; r.innerHTML = rocketSVG(); sky.appendChild(r);
+  var W = innerWidth, y0 = 90 + Math.random() * Math.min(260, innerHeight * .35), dir = Math.random() < .5 ? 1 : -1, dur = MOTV() === "extra" ? 6500 : 8500, t0 = performance.now(), last = 0, pc = aoi() ? "#5cc8ff" : "#f5d76e";
+  function step(n){ var t = (n - t0) / dur; if (t >= 1 || !rail()){ r.remove(); flying = false; return; }
+    var x = dir > 0 ? -70 + t * (W + 140) : W + 70 - t * (W + 140), y = y0 + Math.sin(t * Math.PI * 3) * 22, ang = Math.cos(t * Math.PI * 3) * 18;
+    r.style.transform = "translate(" + x + "px," + y + "px) scaleX(" + dir + ") rotate(" + ang + "deg)";
+    if (n - last > 70){ last = n; var p = document.createElement("i"); p.className = "rcpuff"; p.style.left = (x + (dir > 0 ? 0 : 52)) + "px"; p.style.top = (y + 13) + "px"; p.style.setProperty("--pc", pc); add(p, 1000, sky); }
+    requestAnimationFrame(step); }
+  requestAnimationFrame(step); }
+window.aoiRocket = ship;
+setTimeout(ship, 4000);
+(function loop(){ setTimeout(function(){ ship(); loop(); }, (MOTV() === "extra" ? 25000 : 45000) + Math.random() * 20000); })();
+var lastLook = "";
+function applySky(){ var k = aoi() ? "aoi" : "rail"; if (k !== lastLook){ lastLook = k; pl.innerHTML = planetSVG(); } document.body.classList.toggle("rcnoplanets", !SKY().planets); }
+new MutationObserver(applySky).observe(document.body, {attributes: true, attributeFilter: ["class"]}); applySky();
+/* ---- the settings: in the ✧ sheet and in Settings ---- */
+function paint(){ var f = FT(), o = SKY();
+  Array.prototype.forEach.call(document.querySelectorAll("[data-ft]"), function(b){ var on = b.getAttribute("data-ft") === f; b.classList.toggle("on", on); if (b.type === "radio") b.checked = on; else b.setAttribute("aria-pressed", on); });
+  Array.prototype.forEach.call(document.querySelectorAll("[data-sk]"), function(b){ var on = !!o[b.getAttribute("data-sk")]; b.setAttribute("aria-pressed", on); b.classList.toggle("on", on); });
+  applySky(); }
+function setFT(v){ try{ localStorage.setItem(FK, v); }catch(e){} paint(); }
+function togSK(k){ var o = SKY(); o[k] = !o[k]; try{ localStorage.setItem(SK, JSON.stringify(o)); }catch(e){} paint(); if (o[k] && k === "shoot") fireShoot(); if (o[k] && k === "ship") ship(); }
+var rcs = document.querySelector("#rcMotSheet .rcs"), done = rcs && rcs.querySelector(".rcclose");
+if (rcs){ var box = document.createElement("div");
+  box.innerHTML = '<h4>Space</h4><p class="rcnote">Little extras floating in your sky.</p>' + SOPT.map(function(o){ return '<button type="button" class="rctog" data-sk="' + o[0] + '"><i></i><span>' + o[1] + '<small>' + o[2] + '</small></span></button>'; }).join("") +
+    '<h4>Finger effects</h4><p class="rcnote">What happens where you touch or move the cursor.</p>' + FOPT.map(function(o){ return '<label><input type="radio" name="rcft" data-ft="' + o[0] + '"><span>' + o[1] + '<small>' + o[2] + '</small></span></label>'; }).join("");
+  while (box.firstChild) rcs.insertBefore(box.firstChild, done);
+  rcs.addEventListener("click", function(e){ var b = e.target.closest("[data-sk]"); if (b) togSK(b.getAttribute("data-sk")); });
+  rcs.addEventListener("change", function(e){ var v = e.target.getAttribute("data-ft"); if (v) setFT(v); }); }
+var sm = document.getElementById("setMotion");
+if (sm){ var ff = document.createElement("div"); ff.className = "settingsField"; ff.id = "setFinger";
+  ff.innerHTML = '<label>Finger effects</label><div class="pbseg pb3" role="radiogroup" aria-label="Finger effects">' + FOPT.map(function(o){ return '<button type="button" data-ft="' + o[0] + '">' + o[1] + '</button>'; }).join("") + '</div><p class="settingsHint">Little stars follow your finger or cursor. Turn it off here; it also rests at No animation or Little.</p>';
+  var sp = document.createElement("div"); sp.className = "settingsField"; sp.id = "setSpace";
+  sp.innerHTML = '<label>Space (Railway and Aoi\'s looks)</label><div class="pbseg pb3">' + SOPT.map(function(o){ return '<button type="button" data-sk="' + o[0] + '">' + o[1] + '</button>'; }).join("") + '</div>';
+  sm.parentNode.insertBefore(sp, sm.nextSibling); sm.parentNode.insertBefore(ff, sm.nextSibling);
+  ff.addEventListener("click", function(e){ var b = e.target.closest("[data-ft]"); if (b) setFT(b.getAttribute("data-ft")); });
+  sp.addEventListener("click", function(e){ var b = e.target.closest("[data-sk]"); if (b) togSK(b.getAttribute("data-sk")); }); }
+var mb = document.getElementById("rcMotBtn"); if (mb) mb.addEventListener("click", paint);
+paint();
+})();
+/* ---- end round 26 ---- */
 /* ---------- Round 21: speech bubble on/off, talking speed, and "what Aoi said" ----------
    Settings: the bubble can be turned off (she still talks; with her voice off it stays on, so
    she is never silent), and her talking speed applies to every recording and to the caption.

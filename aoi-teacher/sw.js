@@ -1,8 +1,10 @@
-const CACHE_NAME = 'aoi-teacher-v32';
+const CACHE_NAME = 'aoi-teacher-v33';
 const CORE_ASSETS = [
   './',
   './index.html',
   './manifest.json',
+  './fonts/inter.woff2',
+  './fonts/jakarta.woff2',
   './phrasebook/phrasebook.js',
   './grammar/japanese.js',
   './narration/narr.js',

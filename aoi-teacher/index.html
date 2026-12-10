@@ -2022,6 +2022,47 @@ body.hubaoi #sub{background:color-mix(in srgb, #131b31 90%, transparent)!importa
 body.hubaoi .rcshoot{background:linear-gradient(90deg, transparent, #ffffffcc 70%, #5cc8ff); box-shadow:0 0 8px #5cc8ff88;}
 body.hubaoi #rcAurora{background:radial-gradient(40% 50% at 25% 50%, #5cc8ff, transparent), radial-gradient(35% 45% at 60% 40%, #ff9ecf, transparent), radial-gradient(30% 40% at 85% 55%, #b9a4ff, transparent);}
 body.hubaoi .hubtabs button[aria-selected="true"]{text-shadow:0 0 10px #5cc8ff66;}
+/* ---- Round 28: one button language in Aoi's look ----
+   Main action: a filled blue pill. Everything else: a quiet outlined pill. Chosen/on: a soft blue
+   tint with blue text. Tags and highlights are coloured text with an underline, never a filled box. */
+body.hubaoi{--ac:#5cc8ff; --ac-ink:#06121f; --ac-soft:rgba(92,200,255,.14); --ac-edge:rgba(92,200,255,.55); --ln2:rgba(255,255,255,.14);}
+/* header: no dark slab behind it; a soft fade across the whole width instead */
+body.hubaoi #top{background:transparent!important; box-shadow:none!important; border:0!important;}
+body.hubaoi #top::after{content:""; position:absolute; top:0; bottom:-14px; left:calc(50% - 50vw); right:calc(50% - 50vw); z-index:-1; pointer-events:none;
+  background:linear-gradient(to bottom, rgba(10,15,31,.94) 0%, rgba(10,15,31,.80) 62%, rgba(10,15,31,0) 100%);}
+body.hubaoi #brandTag{background:transparent!important; color:var(--ac)!important; border:1px solid var(--ac-edge)!important; border-radius:999px!important; padding:2px 8px!important; font-size:9.5px!important; letter-spacing:.14em!important;}
+/* buttons */
+body.hubaoi .btn, body.hubaoi .pbtog, body.hubaoi .trbtn, body.hubaoi .pbseg button, body.hubaoi .tchip, body.hubaoi .tvotes, body.hubaoi .trchip{
+  border-radius:999px!important; font-family:var(--font-body)!important; transition:background .2s, color .2s, border-color .2s;}
+body.hubaoi .btn:not(.primary), body.hubaoi .pbtog, body.hubaoi .btn.ghost{
+  background:transparent!important; color:var(--fg)!important; border:1px solid var(--ln2)!important; font-weight:600!important; box-shadow:none!important;}
+body.hubaoi .btn.primary, body.hubaoi .trprimary{
+  background:var(--ac)!important; color:var(--ac-ink)!important; border:1px solid var(--ac)!important; font-weight:700!important; box-shadow:0 0 18px rgba(92,200,255,.22)!important;}
+body.hubaoi .btn.tgo:not(.primary){color:var(--ac)!important; border-color:var(--ac-edge)!important; padding:6px 12px!important;}
+body.hubaoi .pbtog[aria-pressed="true"]{background:var(--ac-soft)!important; color:var(--ac)!important; border-color:var(--ac-edge)!important;}
+/* segmented choices (Polite/Casual, dialects, text size...) */
+body.hubaoi .pbseg{border:0!important; gap:6px; background:none!important;}
+body.hubaoi .pbseg button{background:transparent!important; color:var(--muted)!important; border:1px solid transparent!important; padding:7px 6px!important; box-shadow:none!important;}
+body.hubaoi .pbseg button.on{background:var(--ac-soft)!important; color:var(--ac)!important; border-color:var(--ac-edge)!important;}
+body.hubaoi .pbseg button.on small{color:var(--fg); opacity:.85;}
+/* filter chips: outlined in their colour, chosen = tint */
+body.hubaoi .tchip, body.hubaoi .tvotes{background:transparent!important; border-width:1px!important;}
+body.hubaoi .tchip.on{background:var(--ac-soft)!important; color:var(--ac)!important; border-color:var(--ac-edge)!important;}
+body.hubaoi #trBody .trchip.on{background:var(--ac-soft)!important; color:var(--ac)!important; border-color:var(--ac-edge)!important; font-weight:600;}
+/* tags and highlights: coloured text, no filled boxes */
+body.hubaoi .pbchip{background:none!important; padding:0!important; font-family:"IBM Plex Mono",ui-monospace,monospace; letter-spacing:.12em;}
+body.hubaoi .pbchip::before{content:"\2726\00a0"; opacity:.8;}
+body.hubaoi .pblegend .pv{background:none!important; padding:0 1px!important; margin-right:6px;}
+body.hubaoi .pbjp mark, body.hubaoi .pbjp.pv mark{background:none!important; padding:0!important; box-shadow:inset 0 -3px 0 var(--pv-line, var(--pv, var(--ac)))!important;}
+body.hubaoi .pbjp.pv mark{color:var(--pv)!important;}
+body.hubaoi .pbcard{border:0!important; background:none!important; box-shadow:none!important; padding-left:2px!important; padding-right:2px!important;}
+body.hubaoi .pbcard.speaking .pbjp{text-shadow:0 0 14px rgba(92,200,255,.55);}
+body.hubaoi .ptag{background:rgba(10,15,31,.55)!important; color:#e3f4ff!important;}
+/* "Continue" row in Learn: no bordered box */
+body.hubaoi .contcard{border:0!important; background:none!important; box-shadow:none!important; padding-left:0!important; padding-right:0!important;}
+/* form controls */
+body.hubaoi select{background:transparent!important; border:0!important; border-bottom:1px solid var(--ln2)!important; border-radius:0!important; color:var(--fg)!important;}
+body.hubaoi input[type=text], body.hubaoi input[type=search], body.hubaoi textarea:not(.trin){border-radius:0!important;}
 </style>
 </head><body data-view="hub">
 
@@ -3762,7 +3803,7 @@ document.getElementById("hubCardSales").addEventListener("click", function(){ re
       speechSynthesis.speak(u);
     }catch(e){}
   }
-  function aoi(text, eyes){ if (window.AoiHost) window.AoiHost.say(text, {pose: "present_r", eyes: eyes || null, voice: null}); }
+  function aoi(text, eyes){ if (window.AoiHost) window.AoiHost.say(text, {pose: "present_r", eyes: eyes || null}); }
   function chips(list, val, attr){
     return list.map(function(x){ return '<button type="button" class="trchip' + (x[0] === val ? ' on' : '') + '" ' + attr + '="' + x[0] + '" aria-pressed="' + (x[0] === val) + '">' + esc_(x[1]) + '</button>'; }).join("");
   }
@@ -3834,11 +3875,12 @@ document.getElementById("hubCardSales").addEventListener("click", function(){ re
       current = {q: q, o: o, to: to, tone: tone, t: Date.now()};
       var hs = hist().filter(function(r){ return r.q !== q; }); hs.unshift(current); lsSet(K_HIST, JSON.stringify(hs.slice(0, 15)));
       busy = false; render();
-      aoi(o.note || "Here you go!", "eyes_happy");
+      aoi("Here's your translation! My tip is just under it.", "eyes_happy");
       var out = document.getElementById("trOut"); if (out && out.scrollIntoView) out.scrollIntoView({block: "nearest", behavior: "smooth"});
     }).catch(function(err){
       busy = false; render();
-      aoi((err && err.message) || "Something went wrong. Try again?", "eyes_think");
+      var out = document.getElementById("trOut"); if (out){ var w = document.createElement("p"); w.className = "trwarn"; w.textContent = (err && err.message) || "Something went wrong."; out.appendChild(w); }
+      aoi(/jumbled/.test(err && err.message) ? "I got a jumbled answer. Try again?" : "Hmm, that didn't work. Try again?", "eyes_think");
     });
   }
   body.addEventListener("input", function(e){ if (e.target.id === "trIn"){ draft = e.target.value; grow(e.target); } });

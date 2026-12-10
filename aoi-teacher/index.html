@@ -11031,7 +11031,7 @@ function aoiWidget(){ var d = new Date(), t = jpTime(d), tp = aw.topic, st = tp 
   var c = tp === "stars" ? curCons() : null, line = aw.star && c && c[2][aw.star] ? c[2][aw.star] : c ? "Tap a star to hear about it." : "";
   return '<section class="aw' + (aw.full ? " full" : "") + '" id="awClock">' +
     '<div class="awtop"><div class="awclock"><b id="awHM">' + pad2(d.getHours()) + ':' + pad2(d.getMinutes()) + '</b><span id="awDate">' + d.toLocaleDateString(undefined, {weekday: "long", day: "numeric", month: "long"}) + '</span></div>' +
-    '<button type="button" class="awaoi" data-awtalk="1" aria-label="Tap Aoi to hear it"><img src="icons/icon-192.png" alt=""><span>Tap me</span></button></div>' +
+    '<button type="button" class="awaoi" data-awtalk="1" aria-label="Tap Aoi to hear it"><img src="icons/apple-touch-icon-180.png" alt=""><span>Tap me</span></button></div>' +
     '<div class="awjp" id="awJp"><ruby lang="ja">' + esc(t.jp) + '<rt>' + esc(t.kana) + '</rt></ruby><small>' + esc(t.ro) + ' · ' + esc(t.en) + '</small></div>' +
     st + (line ? '<p class="awline">' + esc(line) + '</p>' : '') +
     '<div class="awtabs" role="tablist">' + TOPICS.map(function(x){ return '<button type="button" role="tab" data-awtopic="' + x[0] + '" aria-selected="' + (x[0] === tp) + '"><em aria-hidden="true">' + x[1] + '</em>' + x[2] + '</button>'; }).join("") +

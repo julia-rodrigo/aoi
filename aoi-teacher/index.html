@@ -6,7 +6,7 @@
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icons/favicon.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon-180.png">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800&family=Sora:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;700&family=Press+Start+2P&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800&family=Sora:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;700&family=Press+Start+2P&family=Space+Grotesk:wght@400;500;700&family=Instrument+Serif:ital@1&display=swap">
 <style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
 <style>
 /* Aoi Teacher: the real Aoi scene-player chrome (header + progress dots + card + dialogue bubble + portrait),
@@ -1652,6 +1652,87 @@ body.hubplan #view-hub .hubcard.g-card.asq p{-webkit-line-clamp:2;}
 .ywmonths.one .ywg i{font-size:13px; line-height:30px;}
 .ywmonths.one .ywg i.x::before, .ywmonths.one .ywg i.x::after{width:20px; height:2.5px; margin:-1.25px 0 0 -10px;}
 .ywmore{align-self:center; font:inherit; font-weight:800; font-size:12.5px; min-height:36px; padding:0 16px; border:2px solid var(--yw); background:var(--surface); color:var(--yw); cursor:pointer;}
+/* ---- Round 23: the Railway look (opt-in, body.hubrail) ---- */
+.hplook{align-items:center; gap:10px;} .hplook > span{font-size:12px; font-weight:800; color:var(--muted);}
+.hplook .pbseg{display:inline-grid; grid-template-columns:repeat(3,auto); width:auto;} .hplook .pbseg button{padding:0 14px; min-height:34px; border:0; font-size:12.5px; justify-content:center;}
+body.hubrail .pbseg{border:1px solid var(--line); border-radius:99px!important; padding:3px; gap:2px; background:#ffffff06;}
+body.hubrail .pbseg button{color:var(--muted);}
+.pbseg.pb3{grid-template-columns:repeat(3,1fr);}
+body.hubrail{--bg:#0e1013; --surface:#181c22; --surface-2:#15181d; --fg:#ebe7df; --muted:#8a919b; --accent:#e9a23b; --accent-fg:#0e1013; --accent-2:#e9a23b;
+  --good:#8fb8a0; --good-bg:#8fb8a01f; --bad:#e07a6a; --bad-bg:#e07a6a1f; --line:#2a3039; --row:#15181d;
+  --font-body:"Space Grotesk",system-ui,sans-serif; --font-display:"Space Grotesk",system-ui,sans-serif; --font-pixel:"Space Grotesk",system-ui,sans-serif; --font-mono:"IBM Plex Mono",ui-monospace,monospace;
+  --bubble-bg:#181c22ee; --bubble-line:#2a3039; --rg:#e9a23b; color-scheme:dark;
+  background:#0e1013; color:var(--fg); font-family:var(--font-body); -webkit-font-smoothing:antialiased;}
+body.hubrail h2, body.hubrail h3{font-family:var(--font-body); letter-spacing:-.2px;}
+body.hubrail #top h1{font-family:var(--font-body); font-weight:700; font-size:24px; letter-spacing:-.6px; display:flex; align-items:center; gap:10px;}
+body.hubrail #top h1::before{content:""; flex:none; width:9px; height:9px; border-radius:50%!important; background:#e9a23b; box-shadow:0 0 12px #e9a23b;}
+body.hubrail #themeToggle{display:none;}
+/* no pixel notches: soft corners, hairline borders */
+body.hubrail #card, body.hubrail .navbtn, body.hubrail .themebtn, body.hubrail .btn, body.hubrail .choice, body.hubrail .hubcard, body.hubrail .quizcard, body.hubrail .card, body.hubrail .stat,
+body.hubrail #host .frame, body.hubrail #chatPanel, body.hubrail #chatFab, body.hubrail #settingsPanel, body.hubrail #aoiChoices button{clip-path:none!important; border-width:1px; box-shadow:none;}
+body.hubrail .navbtn, body.hubrail .themebtn, body.hubrail #chatFab, body.hubrail .btn, body.hubrail #aoiChoices button, body.hubrail .pbseg button, body.hubrail .pltabs button, body.hubrail .qtab, body.hubrail .awtabs button, body.hubrail .ywmore{border-radius:99px!important;}
+body.hubrail .navbtn, body.hubrail .themebtn{background:none; border:1px solid var(--line); color:var(--muted);}
+body.hubrail .btn{border:1px solid var(--line); background:none; color:var(--fg); font-family:var(--font-body); font-weight:700;}
+body.hubrail .btn.primary, body.hubrail .hubsearch button{background:#ebe7df; color:#0e1013; border-color:#ebe7df; border-radius:99px!important;}
+body.hubrail .choice, body.hubrail .card, body.hubrail .quizcard, body.hubrail .plcard, body.hubrail .plit, body.hubrail .plremi, body.hubrail #sub, body.hubrail #settingsPanel, body.hubrail #chatPanel, body.hubrail .tsec, body.hubrail .trow, body.hubrail .rrow{border-radius:12px!important;}
+body.hubrail #card{background:none; border:0; padding-left:2px; padding-right:2px;}
+body.hubrail #sub{border-radius:12px!important; border:1px solid var(--line);}
+body.hubrail #who{color:#e9a23b; font-family:var(--font-mono);}
+body.hubrail #line{font-family:var(--font-body); font-weight:500; font-size:14px;}
+body.hubrail #chatFab{background:#e9a23b; color:#0e1013; border-color:#e9a23b;}
+/* home: search */
+body.hubrail .tsearch{border-radius:12px!important; border:1px solid var(--line)!important; background:#ffffff06;}
+body.hubrail .tsearch input{font-family:var(--font-body);}
+/* home: section labels in amber mono, with a shape like Railway's */
+body.hubrail #view-hub .hubsec{font-family:var(--font-mono); font-size:11.5px; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:#e9a23b; margin:26px 2px 4px; display:flex; align-items:center; gap:7px;}
+body.hubrail #view-hub .hubsec::before{font-size:11px; letter-spacing:0;}
+body.hubrail #view-hub .hubsec.g-life::before{content:"★"; color:#f5d76e;} body.hubrail #view-hub .hubsec.g-fly::before{content:"▲"; color:#f4a6c6;} body.hubrail #view-hub .hubsec.g-jp::before{content:"◆"; color:#b9a4ff;}
+/* home: open rows strung on a track, no boxes */
+body.hubrail #view-hub .hubgrid{display:flex; flex-direction:column; gap:0; position:relative;}
+body.hubrail #view-hub .hubgrid::before{content:""; position:absolute; left:19px; top:28px; bottom:28px; width:2px; background:#3a414c;}
+body.hubrail #view-hub .hubcard.g-card{position:relative; background:none!important; border:0!important; border-radius:10px!important; padding:11px 6px; gap:14px; color:var(--fg); animation:railin .4s cubic-bezier(.2,.8,.2,1) both;}
+body.hubrail #view-hub .hubcard.g-card:hover{background:#ffffff06!important;}
+body.hubrail #view-hub .hubcard.g-card:active{transform:scale(.98);}
+body.hubrail #view-hub .hubcard.g-card .hic{position:relative; z-index:1; width:28px!important; height:28px!important; display:grid; place-items:center; background:#0e1013; border:1.5px solid var(--rc,#e9a23b); border-radius:50%!important; color:var(--rc,#e9a23b);}
+body.hubrail #view-hub .hubcard.g-card .hic svg{width:15px; height:15px; color:currentColor;}
+body.hubrail #view-hub .hubcard.g-card h3{font-family:var(--font-body); font-size:16px; font-weight:600; letter-spacing:-.2px; color:var(--fg);}
+body.hubrail #view-hub .hubcard.g-card p{color:var(--muted); font-size:13px; opacity:1;}
+body.hubrail #view-hub .hubcard.g-card::after{content:"›"; margin-left:auto; flex:none; color:#4a515c; font-size:20px; line-height:1;}
+body.hubrail #view-hub .hubcard.g-card.asq::after{display:none;}
+body.hubrail .g-life{--rc:#f5d76e;} body.hubrail .g-fly{--rc:#f4a6c6;} body.hubrail .g-mus{--rc:#b9a4ff;} body.hubrail .g-jp{--rc:#b9a4ff;} body.hubrail .g-sci{--rc:#8fb8a0;}
+body.hubrail #hubCardPlan{--rc:#e9a23b;}
+body.hubrail #hubCardPlan .hic{background:#e9a23b; color:#0e1013; box-shadow:0 0 10px #e9a23b88;}
+@keyframes railin{from{opacity:0; transform:translateX(-8px);}}
+body.hubrail #view-hub .hubgrid > :nth-child(2){animation-delay:.04s;} body.hubrail #view-hub .hubgrid > :nth-child(3){animation-delay:.08s;} body.hubrail #view-hub .hubgrid > :nth-child(4){animation-delay:.12s;} body.hubrail #view-hub .hubgrid > :nth-child(5){animation-delay:.16s;}
+/* home: the clock, like Railway's departure board */
+body.hubrail .aw{--aw:#e9a23b; --awb:#15181d; border:1px solid var(--line); border-radius:14px!important;}
+body.hubrail .awclock b{font-family:var(--font-mono); font-weight:600; font-size:36px; color:#e9a23b; letter-spacing:0;}
+body.hubrail .awclock span{font-family:var(--font-body); font-weight:500;}
+body.hubrail .awaoi{border-width:2px; background:#0e1013;} body.hubrail .awaoi span{background:#e9a23b; color:#0e1013; border-radius:99px!important;}
+body.hubrail .awjp rt{color:#e9a23b;}
+body.hubrail .awstage{border:1px solid var(--line); border-radius:10px!important;}
+body.hubrail .awtabs button{border:1px solid var(--line)!important; background:none!important; color:var(--muted)!important; font-family:var(--font-body);}
+body.hubrail .awtabs button[aria-selected="true"]{background:#ebe7df!important; color:#0e1013!important; border-color:#ebe7df!important;}
+/* home: the year, crossed off in amber */
+body.hubrail .yw{--yw:#e9a23b; --ywb:#15181d; border:1px solid var(--line); border-radius:14px!important;}
+body.hubrail .ywhead h3, body.hubrail .ywleft b{font-family:var(--font-mono); font-weight:600;}
+body.hubrail .ywbar{height:4px; border:0; border-radius:4px!important; background:var(--line);} body.hubrail .ywbar i{background:#e9a23b; animation:ywgrow 1.2s cubic-bezier(.2,.8,.2,1) both;}
+body.hubrail .ywm{background:none; border-radius:10px!important;} body.hubrail .ywm.now{border:1px solid #e9a23b;}
+body.hubrail .ywg i{font-family:var(--font-mono); font-weight:500; color:#59606b; border-radius:6px!important;}
+body.hubrail .ywg i.x{color:#cfcac0;} body.hubrail .ywg i.x::before, body.hubrail .ywg i.x::after{background:#e9a23b99;}
+body.hubrail .ywg i.t{background:#e9a23b; color:#0e1013; animation:none; box-shadow:0 0 12px #e9a23b66;}
+body.hubrail .ywmore{border:1px solid var(--line); background:none; color:var(--fg);}
+body.hubrail .hplook .pbseg button.on, body.hubrail .pbseg button.on{background:#ebe7df; color:#0e1013; border-color:#ebe7df;}
+/* My Plan and other screens pick up the palette; tabs become pills */
+body.hubrail .pltabs button{border:1px solid var(--line); background:none; color:var(--muted); font-family:var(--font-body);}
+body.hubrail .pltabs button[aria-selected="true"]{background:#ebe7df; color:#0e1013; border-color:#ebe7df;}
+body.hubrail .plcard{border:1px solid var(--line); background:#15181d;}
+body.hubrail #view-plan .plremi .plrt b, body.hubrail #view-plan .plit{font-family:var(--font-body);}
+body.hubrail #view-plan{--pl-body:#8fb8a0;--pl-bodyb:#8fb8a01a;--pl-music:#b9a4ff;--pl-musicb:#b9a4ff1a;--pl-home:#e9a23b;--pl-homeb:#e9a23b1a;--pl-work:#8db4e8;--pl-workb:#8db4e81a;--pl-art:#f4a6c6;--pl-artb:#f4a6c61a;--pl-rest:#7fcfc6;--pl-restb:#7fcfc61a;--pl-ok:#8fb8a0;--pl-warn:#e07a6a;}
+body.hubrail #planBody .plchip, body.hubrail #planBody .plhab, body.hubrail .plprog{border-radius:99px!important;}
+body.hubrail #planBody .plit, body.hubrail #planBody .plremi{border-radius:12px!important;}
+body.hubrail .plck, body.hubrail .plbox{border-radius:6px!important;}
+@media (prefers-reduced-motion: reduce){ body.hubrail #view-hub .hubcard.g-card{animation:none;} }
 </style>
 </head><body data-view="hub">
 
@@ -11162,22 +11243,25 @@ window.AoiWidgets = {render: render, talk: talkAll, jpTime: jpTime,
     ["おはよう", "こんにちは", "こんばんは", "おやすみ"].forEach(function(g){ W["あいさつ:" + g] = g + "！"; }); return W; }};
 })();
 /* ---- end round 20 ---- */
-/* ---------- Round 20b: the whole app in the My Plan style (opt-in; the classic look stays the default) ---------- */
+/* ---------- Round 20b: looks. Classic (default), My Plan style, and Railway (round 23) ----------
+   Railway borrows Julia's Railway app: graphite, one amber signal colour, Space Grotesk with mono
+   labels, open lists strung on a thin track, star/triangle/diamond markers. It is dark only: its
+   colours live on body.hubrail, so her saved light/dark choice is left alone and returns with the other looks. */
 (function(){
-var K = "aoi_hubstyle_v1", on = false; try{ on = localStorage.getItem(K) === "plan"; }catch(e){}
+var K = "aoi_hubstyle_v1", LOOKS = [["classic", "Classic"], ["plan", "My Plan"], ["rail", "Railway"]], look = "classic";
+try{ look = localStorage.getItem(K) || "classic"; }catch(e){} if (!LOOKS.some(function(l){ return l[0] === look; })) look = "classic";
 var hub = document.getElementById("view-hub"); if (!hub) return;
-var box = document.createElement("div"); box.className = "hplook"; box.innerHTML = '<button type="button" id="hpLook"></button>'; hub.appendChild(box);
+var seg = function(){ return '<div class="pbseg pb3" role="radiogroup" aria-label="Look">' + LOOKS.map(function(l){ return '<button type="button" data-look="' + l[0] + '">' + l[1] + '</button>'; }).join("") + '</div>'; };
+var box = document.createElement("div"); box.className = "hplook"; box.innerHTML = '<span>Look</span>' + seg(); hub.appendChild(box);
 /* the same choice in Settings */
 var sz = document.getElementById("setSize");
-if (sz){ var f = document.createElement("div"); f.className = "settingsField"; f.id = "setLook";
-  f.innerHTML = '<label>Look</label><div class="pbseg" role="radiogroup" aria-label="Look"><button type="button" data-look="classic">Classic</button><button type="button" data-look="plan">My Plan style</button></div>';
-  sz.parentNode.insertBefore(f, sz); }
-function apply(){ document.body.classList.toggle("hubplan", on); var b = document.getElementById("hpLook"); if (b) b.textContent = on ? "↩ Back to the classic look" : "✨ Try the My Plan look";
-  Array.prototype.forEach.call(document.querySelectorAll("[data-look]"), function(x){ var o = (x.getAttribute("data-look") === "plan") === on; x.classList.toggle("on", o); x.setAttribute("role", "radio"); x.setAttribute("aria-checked", o); });
+if (sz){ var f = document.createElement("div"); f.className = "settingsField"; f.id = "setLook"; f.innerHTML = '<label>Look</label>' + seg(); sz.parentNode.insertBefore(f, sz); }
+function apply(){ var b = document.body;
+  b.classList.toggle("hubplan", look === "plan"); b.classList.toggle("hubrail", look === "rail");
+  Array.prototype.forEach.call(document.querySelectorAll("[data-look]"), function(x){ var o = x.getAttribute("data-look") === look; x.classList.toggle("on", o); x.setAttribute("role", "radio"); x.setAttribute("aria-checked", o); });
   if (window.AoiHost && AoiHost.relayout) setTimeout(AoiHost.relayout, 900); }
-function set(v){ on = v; try{ localStorage.setItem(K, on ? "plan" : "classic"); }catch(e){} apply(); }
-box.addEventListener("click", function(){ set(!on); });
-document.addEventListener("click", function(e){ var x = e.target.closest && e.target.closest("[data-look]"); if (x) set(x.getAttribute("data-look") === "plan"); });
+function set(v){ look = v; try{ localStorage.setItem(K, look); }catch(e){} apply(); }
+document.addEventListener("click", function(e){ var x = e.target.closest && e.target.closest("[data-look]"); if (x) set(x.getAttribute("data-look")); });
 apply();
 })();
 /* ---- end round 20b ---- */

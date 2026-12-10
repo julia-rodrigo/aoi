@@ -1258,6 +1258,153 @@ svg .barrow{stroke-dasharray:1 1; animation:bdraw 6s ease-in-out 1.4s infinite;}
 .pldays button[aria-pressed="true"]{background:var(--pl-art); border-color:var(--pl-art); color:var(--surface);}
 @media (prefers-reduced-motion: reduce){ .plremi.hot{animation:none;} }
 /* ---- end round 18 css ---- */
+/* ---- Round 20: Aoi's widgets ---- */
+#hubWidgets{display:flex; flex-direction:column; gap:10px; margin-bottom:12px;}
+.aw{--aw:#1f4fc0; --awb:#e7eefc; position:relative; background:var(--awb); border:2px solid var(--aw); padding:12px; display:flex; flex-direction:column; gap:8px;}
+:root[data-theme="dark"] .aw{--aw:#74c0fc; --awb:#1a2433;}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .aw{--aw:#74c0fc; --awb:#1a2433;} :root:not([data-theme="light"]) .yw{--yw:#8ce99a; --ywb:#1b2b1d;} }
+.awtop{display:flex; align-items:center; gap:10px;}
+.awclock{flex:1; min-width:0; display:flex; flex-direction:column;}
+.awclock b{font-family:var(--font-pixel); font-size:34px; line-height:1.1; color:var(--aw); letter-spacing:.02em; font-variant-numeric:tabular-nums;}
+.awclock span{font-size:12.5px; font-weight:700; color:var(--muted); margin-top:4px;}
+.awaoi{flex:none; position:relative; width:74px; height:74px; padding:0; border:3px solid var(--aw); background:#0b1430; cursor:pointer; border-radius:50%!important; overflow:visible; animation:awbob 3.2s ease-in-out infinite;}
+.awaoi img{width:100%; height:100%; display:block; border-radius:50%!important; image-rendering:pixelated;}
+.awaoi span{position:absolute; left:50%; bottom:-9px; transform:translateX(-50%); white-space:nowrap; font-size:10px; font-weight:800; color:#fff; background:var(--aw); padding:1px 6px;}
+.awaoi.talk{animation:awtalk .32s ease-in-out infinite alternate;}
+.awaoi.talk::after{content:""; position:absolute; inset:-8px; border-radius:50%!important; border:3px solid var(--aw); opacity:.6; animation:awping 1s ease-out infinite;}
+@keyframes awbob{0%,100%{transform:translateY(0);} 50%{transform:translateY(-4px);}}
+@keyframes awtalk{to{transform:scale(1.06) rotate(-2deg);}}
+@keyframes awping{from{transform:scale(.9); opacity:.7;} to{transform:scale(1.25); opacity:0;}}
+.awjp{display:flex; flex-direction:column; gap:1px;}
+.awjp ruby{font-family:"M PLUS Rounded 1c", var(--font-body); font-weight:800; font-size:22px; color:var(--fg); ruby-position:over;}
+.awjp rt{font-size:11px; font-weight:700; color:var(--aw);}
+.awjp small{font-size:12px; color:var(--muted); font-weight:600;}
+.awstage{position:relative; height:180px; overflow:hidden; border:2px solid color-mix(in srgb, var(--aw) 40%, transparent);}
+.aws-day{background:linear-gradient(180deg,#7cc4ff,#cdeaff 70%,#e9f6ff);}
+.aws-dawn{background:linear-gradient(180deg,#5b6bd6,#f6a9b8 60%,#ffd9a8);}
+.aws-dusk{background:linear-gradient(180deg,#3b3f9e,#d9719a 60%,#ffb27a);}
+.aws-night, .aws-stars{background:radial-gradient(120% 90% at 50% 40%,#13204a,#04070f);}
+.awsun{position:absolute; width:34px; height:34px; margin:-17px 0 0 -17px; border-radius:50%!important;}
+.awsun.sun{background:radial-gradient(circle,#fff7c2,#ffd43b 60%,#f59f00); box-shadow:0 0 24px 8px rgba(255,212,59,.55); animation:awglow 3s ease-in-out infinite;}
+.awsun.moon{background:radial-gradient(circle at 35% 35%,#fffbe6,#e6e1c8 60%,#bdb79b); box-shadow:0 0 18px 4px rgba(255,251,230,.35);}
+@keyframes awglow{50%{box-shadow:0 0 34px 14px rgba(255,212,59,.6);}}
+.awcloud{position:absolute; width:90px; height:26px; background:#fff; opacity:.85; border-radius:20px!important; animation:awdrift 26s linear infinite;}
+.awcloud::before{content:""; position:absolute; left:18px; top:-14px; width:40px; height:30px; background:#fff; border-radius:50%!important;}
+.awcloud.c1{top:26px; left:-100px;} .awcloud.c2{top:70px; left:-100px; transform:scale(.7); animation-duration:38s; animation-delay:-17s;}
+@keyframes awdrift{to{left:110%;}}
+.awword{position:absolute; left:10px; bottom:10px; right:44px; display:flex; flex-direction:column; text-shadow:0 2px 6px rgba(0,0,0,.45);}
+.awword b{font-family:"M PLUS Rounded 1c", var(--font-body); font-size:30px; font-weight:800; color:#fff; line-height:1.15;}
+.awword small{font-size:12.5px; font-weight:700; color:#fff;}
+.aws-day .awword b, .aws-day .awword small{color:#0b1a3a; text-shadow:0 1px 0 rgba(255,255,255,.7);}
+.aws-stars svg{position:absolute; inset:0; width:100%; height:100%;}
+.awlines{stroke-dasharray:1; stroke-dashoffset:1; animation:awdraw 2.6s ease-out .3s forwards;}
+@keyframes awdraw{to{stroke-dashoffset:0;}}
+.awtw{animation:awtwk 3.4s ease-in-out infinite;}
+@keyframes awtwk{50%{opacity:.35;}}
+.awstar{cursor:pointer; outline:none;}
+.awstar .awring{opacity:.0; transition:opacity .2s;}
+.awstar:hover .awring, .awstar:focus .awring{opacity:.6;}
+.awstar.on .awring{opacity:1; animation:awstarp 1.4s ease-in-out infinite; transform-box:fill-box; transform-origin:center;}
+@keyframes awstarp{50%{transform:scale(1.5);}}
+.awshoot{position:absolute; top:18%; left:70%; width:70px; height:2px; background:linear-gradient(90deg,#fff,transparent); transform:rotate(-25deg); opacity:0; animation:awshoot 7s ease-in 2s infinite;}
+@keyframes awshoot{0%{opacity:0; transform:translate(0,0) rotate(-25deg);} 3%{opacity:1;} 12%{opacity:0; transform:translate(-160px,75px) rotate(-25deg);} 100%{opacity:0;}}
+.awchead{display:flex; align-items:center; gap:8px; margin-bottom:-2px;}
+.awcname{flex:1; min-width:0; display:flex; flex-direction:column;}
+.awcname b{font-family:"M PLUS Rounded 1c", var(--font-body); font-size:20px; font-weight:800; color:var(--aw); line-height:1.15;}
+.awcname small{font-size:12px; font-weight:700; color:var(--muted);}
+.awcnav{display:flex; gap:6px;}
+.awcnav button{width:36px; height:36px; border:2px solid var(--aw); background:var(--surface); color:var(--aw); font-size:20px; line-height:1; cursor:pointer; padding:0;}
+.awnext{width:30px; height:30px; border:2px solid rgba(255,255,255,.5); background:rgba(4,7,15,.55); color:#fff; font-size:18px; line-height:1; cursor:pointer; padding:0;}
+.awnext{position:absolute; right:8px; bottom:10px;}
+.aws-photo{background:#0b1220;}
+.awimg{position:absolute; inset:-6%; background-size:cover; background-position:center; animation:awkb 18s ease-in-out infinite alternate;}
+.aws-photo::after{content:""; position:absolute; inset:0; background:linear-gradient(180deg,transparent 40%,rgba(0,0,0,.6));}
+.aws-photo .awword, .aws-photo .awnext{z-index:2;}
+@keyframes awkb{from{transform:scale(1) translate(0,0);} to{transform:scale(1.12) translate(-3%,2%);}}
+.awcr{position:absolute; right:6px; top:4px; z-index:2; font-size:8.5px; color:rgba(255,255,255,.8);}
+.awp{position:absolute; top:-10%; z-index:1; pointer-events:none; font-style:normal; animation:awfall linear infinite;}
+.awp-winter::before{content:"❄"; color:#fff;} .awp-spring::before{content:"🌸";} .awp-summer::before{content:"✦"; color:#fff59d;} .awp-autumn::before{content:"🍁";}
+.awp-paw{top:auto; bottom:-10%; animation-name:awpaw;} .awp-paw::before{content:"🐾";}
+.awp-twinkle{top:auto; animation:awtwk 3s ease-in-out infinite; width:2px; height:2px; background:#fff; border-radius:50%!important;}
+.awp-twinkle:nth-child(odd){top:12%;} .awp-twinkle:nth-child(3n){top:38%;} .awp-twinkle:nth-child(4n){top:62%;} .awp-twinkle:nth-child(5n){top:24%;}
+@keyframes awfall{from{transform:translateY(0) rotate(0);} to{transform:translateY(230px) rotate(320deg);}}
+@keyframes awpaw{0%{transform:translateY(0); opacity:0;} 20%{opacity:.9;} 100%{transform:translateY(-220px); opacity:0;}}
+.awline{margin:0; font-size:13px; font-weight:700; color:var(--fg); line-height:1.4;}
+.awtabs{display:grid; grid-template-columns:repeat(4, minmax(0,1fr)) 38px; gap:5px;}
+.awtabs button{min-width:0; min-height:38px; padding:0 2px; white-space:nowrap; overflow:hidden; text-overflow:clip; border:2px solid var(--aw); background:var(--surface); color:var(--aw); font:inherit; font-size:12px; font-weight:800; cursor:pointer;}
+.awtabs button[aria-selected="true"]{background:var(--aw); color:var(--surface);}
+.awtabs .awfull{padding:0; font-size:16px;}
+.awtabs button[data-awtopic]{display:flex; flex-direction:column; align-items:center; justify-content:center; gap:1px; min-height:46px; font-size:11.5px; line-height:1.1;}
+.awtabs button[data-awtopic] em{font-style:normal; font-size:16px;}
+/* full screen: a bedside / desk clock, on its own layer over everything */
+#awOverlay{position:fixed; inset:0; z-index:950; display:flex;}
+.aw.full{flex:1; border:0; padding:max(16px, env(safe-area-inset-top,0px)) 16px max(16px, env(safe-area-inset-bottom,0px)); overflow-y:auto;}
+.aw.full .awtop{flex-direction:column-reverse; text-align:center; gap:6px;}
+.aw.full .awclock, .aw.full .awjp{align-items:center; text-align:center;}
+.aw.full .awclock b{font-size:clamp(44px, 13vw, 120px);}
+.aw.full .awaoi{width:96px; height:96px;}
+.aw.full .awstage{flex:1; height:auto; min-height:200px;}
+.aw.full .awjp ruby{font-size:28px;}
+body.awfullon #aoiCorner, body.awfullon #chatFab{display:none;}
+/* the year */
+.yw{--yw:#2b8a3e; --ywb:#e2f3df; background:var(--ywb); border:2px solid var(--yw); padding:12px; display:flex; flex-direction:column; gap:8px;}
+:root[data-theme="dark"] .yw{--yw:#8ce99a; --ywb:#1b2b1d;}
+.ywhead{display:flex; align-items:flex-end; justify-content:space-between; gap:10px;}
+.ywhead h3{font-family:var(--font-pixel); font-size:22px; color:var(--yw); margin:0;}
+.ywhead p{margin:4px 0 0; font-size:13px; font-weight:700;} .ywhead p b{font-size:18px; color:var(--yw);}
+.ywleft{display:flex; flex-direction:column; align-items:flex-end;} .ywleft b{font-family:var(--font-pixel); font-size:20px; color:var(--yw);} .ywleft span{font-size:12px; font-weight:700; color:var(--muted);}
+.ywbar{height:12px; background:var(--surface); border:2px solid var(--yw); overflow:hidden;}
+.ywbar i{display:block; height:100%; background:repeating-linear-gradient(45deg,var(--yw) 0 8px,color-mix(in srgb,var(--yw) 75%,#fff) 8px 16px); animation:ywgrow 1.4s cubic-bezier(.2,.8,.2,1) both, ywstripe 1.2s linear infinite;}
+@keyframes ywgrow{from{width:0;}}
+@keyframes ywstripe{to{background-position:22px 0;}}
+.ywmonths{display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:8px;}
+@media (min-width:640px){ .ywmonths{grid-template-columns:repeat(4, minmax(0,1fr));} }
+.ywm{background:var(--surface); padding:5px; border:2px solid transparent;}
+.ywm.now{border-color:var(--yw);}
+.ywm h4{margin:0 0 3px; font-size:11.5px; font-weight:800; color:var(--yw); display:flex; justify-content:space-between;}
+.ywm h4 span{font-family:"M PLUS Rounded 1c", var(--font-body); color:var(--muted); font-weight:700;}
+.ywg{display:grid; grid-template-columns:repeat(7,1fr); gap:2px 1px;}
+.ywg i{position:relative; font-style:normal; font-family:var(--font-body); font-size:9.5px; line-height:15px; text-align:center; color:var(--fg); font-weight:700; font-variant-numeric:tabular-nums; letter-spacing:-.03em;}
+.ywg i.x{color:color-mix(in srgb, var(--fg) 30%, transparent);}
+.ywg i.x::before, .ywg i.x::after{content:""; position:absolute; left:50%; top:50%; width:11px; height:2px; margin:-1px 0 0 -5.5px; background:#e03131; border-radius:1px; transform:rotate(45deg);}
+.ywg i.x::after{transform:rotate(-45deg);}
+.ywm.done .ywg i.x::before, .ywm.done .ywg i.x::after{opacity:.75;}
+.ywg i.t{background:var(--yw); color:var(--surface); font-weight:900; animation:ywtoday 1.6s ease-in-out infinite;}
+@keyframes ywtoday{50%{box-shadow:0 0 0 3px color-mix(in srgb,var(--yw) 40%,transparent);}}
+@media (prefers-reduced-motion: reduce){ .awaoi, .awaoi.talk, .awaoi.talk::after, .awcloud, .awsun, .awlines, .awtw, .awshoot, .awimg, .awp, .ywbar i, .ywg i.t, .awstar.on .awring{animation:none!important;} .awlines{stroke-dashoffset:0;} .awp{display:none;} }
+/* ---- end round 20 css ---- */
+/* ---- Round 20b: Home in the My Plan style (preview, opt-in) ---- */
+body.hubplan #view-hub{--hp-fly:#1f5bb0;--hp-flyb:#e1ebf9;--hp-mus:#5a45b8;--hp-musb:#ebe7fb;--hp-jp:#a1296b;--hp-jpb:#fbe6f0;--hp-life:#8a5600;--hp-lifeb:#fbeed6;--hp-sci:#1d6f69;--hp-scib:#dff2f0;--hp-plan:#23712a;--hp-planb:#e2f3df;}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) body.hubplan #view-hub{--hp-fly:#78aef2;--hp-flyb:#1a2433;--hp-mus:#ab9df2;--hp-musb:#24213a;--hp-jp:#f39ac4;--hp-jpb:#33202a;--hp-life:#eaa53c;--hp-lifeb:#2c2418;--hp-sci:#6fd0c8;--hp-scib:#182c2a;--hp-plan:#73d16c;--hp-planb:#1b2b1d;} }
+:root[data-theme="dark"] body.hubplan #view-hub{--hp-fly:#78aef2;--hp-flyb:#1a2433;--hp-mus:#ab9df2;--hp-musb:#24213a;--hp-jp:#f39ac4;--hp-jpb:#33202a;--hp-life:#eaa53c;--hp-lifeb:#2c2418;--hp-sci:#6fd0c8;--hp-scib:#182c2a;--hp-plan:#73d16c;--hp-planb:#1b2b1d;}
+body.hubplan #view-hub .hubsec{margin:14px 0 6px; font-family:var(--font-mono); font-size:13px; font-weight:800; letter-spacing:.02em; text-transform:none; color:var(--muted); display:flex; align-items:center; gap:8px;}
+body.hubplan #view-hub .hubsec::after{content:""; flex:1; height:2px; background:var(--line);}
+body.hubplan #view-hub .hubgrid{display:flex; flex-direction:column; gap:6px; background:var(--surface); border:2px solid var(--line); padding:8px;}
+body.hubplan #view-hub .hubcard.g-card{--c:var(--hp-fly); --cb:var(--hp-flyb); position:relative; flex-direction:row; align-items:center; gap:10px; min-height:56px; padding:7px 8px; border:0; background:var(--cb); color:var(--c); text-align:left;
+  transition:transform .18s cubic-bezier(.3,1.4,.5,1), margin .25s ease; animation:hpin .42s cubic-bezier(.2,.9,.3,1.2) both;}
+body.hubplan #view-hub .g-mus{--c:var(--hp-mus)!important; --cb:var(--hp-musb)!important;}
+body.hubplan #view-hub .g-jp{--c:var(--hp-jp)!important; --cb:var(--hp-jpb)!important;}
+body.hubplan #view-hub .g-life{--c:var(--hp-life)!important; --cb:var(--hp-lifeb)!important;}
+body.hubplan #view-hub .g-sci{--c:var(--hp-sci)!important; --cb:var(--hp-scib)!important;}
+body.hubplan #view-hub #hubCardPlan{--c:var(--hp-plan)!important; --cb:var(--hp-planb)!important;}
+body.hubplan #view-hub .hubcard.g-card .hic{flex:none; width:40px!important; height:40px!important; display:grid; place-items:center; background:color-mix(in srgb, currentColor 16%, transparent);}
+body.hubplan #view-hub .hubcard.g-card .hic svg{width:24px; height:24px; color:currentColor;}
+body.hubplan #view-hub .hubcard.g-card .hbody{flex:1; gap:1px; min-width:0;}
+body.hubplan #view-hub .hubcard.g-card .hbody small{display:none;}
+body.hubplan #view-hub .hubcard.g-card h3{font-size:15px; font-weight:800; color:currentColor; margin:0;}
+body.hubplan #view-hub .hubcard.g-card p{font-size:12px; color:currentColor; opacity:.85; line-height:1.35; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+body.hubplan #view-hub .hubcard.g-card::after{content:"›"; flex:none; width:28px; height:28px; display:grid; place-items:center; font-size:20px; font-weight:800; background:color-mix(in srgb, currentColor 18%, transparent); transition:transform .18s;}
+body.hubplan #view-hub .hubcard.g-card:hover{transform:translateX(3px);}
+body.hubplan #view-hub .hubcard.g-card:hover::after{transform:translateX(3px);}
+body.hubplan #view-hub .hubcard.g-card:active{transform:scale(.97);}
+body.hubplan #view-hub .hubgrid > :nth-child(2){animation-delay:.05s;} body.hubplan #view-hub .hubgrid > :nth-child(3){animation-delay:.1s;}
+body.hubplan #view-hub .hubgrid > :nth-child(4){animation-delay:.15s;} body.hubplan #view-hub .hubgrid > :nth-child(5){animation-delay:.2s;}
+body.hubplan #view-hub .hubgrid > :nth-child(6){animation-delay:.25s;} body.hubplan #view-hub .hubgrid > :nth-child(n+7){animation-delay:.3s;}
+@keyframes hpin{from{opacity:0; transform:translateY(10px) scale(.97);}}
+.hplook{display:flex; justify-content:center; margin:18px 0 6px;}
+.hplook button{font:inherit; font-size:13px; font-weight:800; min-height:40px; padding:0 14px; border:2px dashed var(--muted); background:none; color:var(--fg); cursor:pointer;}
+@media (prefers-reduced-motion: reduce){ body.hubplan #view-hub .hubcard.g-card{animation:none; transition:none;} }
+/* ---- end round 20b css ---- */
 /* ---- Round 9: word photos, picture quiz, Aoi's Day, the Marine lesson ---- */
 .wpic{margin:0 0 10px; border-radius:14px!important; overflow:hidden; background:#0b1220; box-shadow:0 6px 18px rgba(2,6,23,.25);}
 .wpic img{display:block; width:100%; aspect-ratio:4/3; object-fit:cover; animation:kenburns 14s ease-in-out infinite alternate;}
@@ -1465,6 +1612,7 @@ svg .afade{animation:afade .5s ease-out both;}
 
   <!-- HUB (top-level modes) -->
   <div id="view-hub">
+    <div id="hubWidgets"></div>
     <form class="hubsearch" id="hubSearch" role="search"><div class="tsearch"><span class="tsico" data-ico="search" aria-hidden="true"></span><input type="search" id="hubSearchIn" placeholder="Find a lesson: dragons, chords, 柴犬…" aria-label="Find a lesson" autocomplete="off"></div><button type="submit">Find</button></form>
     <p class="hubsync" id="hubSync" hidden>&#9729; Your progress is saved to your account</p>
     <h2 class="hubsec g-fly">Learn</h2>
@@ -10768,6 +10916,182 @@ window.AoiPlan = {
 document.getElementById("hubCardPlan").addEventListener("click", window.AoiPlan.open);
 })();
 /* ---- end round 18 ---- */
+/* ---------- Round 20: Aoi's widgets on the home screen ----------
+   1. Aoi's clock: the time, and the time read in Japanese; a topic she teaches a little of every
+      15 minutes (Time, Stars, Animals, Nature), each with its own moving picture. Tap her (here
+      or the big Aoi) and she says it all, in her recorded voice. Stars shows the constellation of
+      the month from the real star catalogue; tap a star to hear about it.
+   2. The year: every day of the year, the days gone crossed out, how much of the year is done
+      and how long until the next one. */
+(function(){
+var AW_KEY = "aoi_widget_v1";
+var aw = (function(){ try{ return JSON.parse(localStorage.getItem(AW_KEY) || "null") || {}; }catch(e){ return {}; } })();
+var awSave = function(){ try{ localStorage.setItem(AW_KEY, JSON.stringify(aw)); }catch(e){} };
+var TOPICS = [["time", "🕐", "Time"], ["stars", "⭐", "Stars"], ["animals", "🐾", "Animals"], ["nature", "🌸", "Nature"]];
+if (!TOPICS.some(function(t){ return t[0] === aw.topic; })) aw.topic = "time";
+
+/* ---- the time in Japanese (each piece is a recording: narration/words.tsv, keys 時刻:…) ---- */
+var HK = ["", "いち", "に", "さん", "よ", "ご", "ろく", "しち", "はち", "く", "じゅう", "じゅういち"];
+var HR = ["", "ichi", "ni", "san", "yo", "go", "roku", "shichi", "hachi", "ku", "jū", "jūichi"];
+var MU = ["", "いっぷん", "にふん", "さんぷん", "よんぷん", "ごふん", "ろっぷん", "ななふん", "はっぷん", "きゅうふん"];
+var MUR = ["", "ippun", "nifun", "sanpun", "yonpun", "gofun", "roppun", "nanafun", "happun", "kyūfun"];
+var MT = ["", "じゅう", "にじゅう", "さんじゅう", "よんじゅう", "ごじゅう"], MTR = ["", "jū", "nijū", "sanjū", "yonjū", "gojū"];
+function minKana(m){ var t = Math.floor(m / 10), u = m % 10; return u ? MT[t] + MU[u] : MT[t].slice(0, -1) + "っぷん"; }
+function minRo(m){ var t = Math.floor(m / 10), u = m % 10; return u ? MTR[t] + MUR[u] : MTR[t].replace(/ū$/, "") + "ppun"; }
+function jpTime(d){
+  var h = d.getHours(), m = d.getMinutes(), hk, hj, hro, en;
+  if (h === 0){ hj = "夜中の12時"; hk = "よなかの じゅうにじ"; hro = "yonaka no jūni-ji"; }
+  else if (h === 12){ hj = "昼の12時"; hk = "ひるの じゅうにじ"; hro = "hiru no jūni-ji"; }
+  else { var ap = h < 12 ? "午前" : "午後", h12 = h % 12; hj = ap + h12 + "時"; hk = (h < 12 ? "ごぜん " : "ごご ") + HK[h12] + "じ"; hro = (h < 12 ? "gozen " : "gogo ") + HR[h12] + "-ji"; }
+  var mj = m ? m + "分" : "ちょうど", mk = m ? minKana(m) : "ちょうど", mro = m ? minRo(m) : "chōdo";
+  en = (h % 12 || 12) + ":" + (m < 10 ? "0" : "") + m + (h < 12 ? " am" : " pm");
+  return {jp: hj + mj, kana: hk + " " + mk, ro: hro + " " + mro, en: en, keys: ["時刻:" + hj, "時刻:" + mj]};
+}
+function greeting(h){ return h >= 5 && h < 11 ? ["おはよう", "ohayō", "good morning"] : h >= 11 && h < 18 ? ["こんにちは", "konnichiwa", "hello, good afternoon"] : h >= 18 && h < 23 ? ["こんばんは", "konbanwa", "good evening"] : ["おやすみ", "oyasumi", "good night"]; }
+
+/* ---- Stars: a constellation a month, from the real catalogue (images/sky/sky.js) ---- */
+var CONS = [
+ ["Ori", "This is Orion, オリオン座, the hunter. Look for the three stars of his belt, 三つ星.", {Rigel: "Rigel, リゲル. A blue-white supergiant, and Orion's brightest star.", Betelgeuse: "Betelgeuse, ベテルギウス. A red giant so big it would swallow the orbit of Mars. One day it will explode.", Bellatrix: "Bellatrix, ベラトリックス. Her name means the female warrior."}],
+ ["CMa", "This is Canis Major, おおいぬ座, the great dog. It holds Sirius, the brightest star in the night sky.", {Sirius: "Sirius, シリウス. The brightest star at night, only 8.6 light-years away.", Adhara: "Adhara, アダーラ. A hot blue star on the dog's back leg.", Wezen: "Wezen, ウェズン. A huge yellow supergiant, much farther away than Sirius."}],
+ ["Gem", "This is Gemini, ふたご座, the twins Castor and Pollux.", {Pollux: "Pollux, ポルックス. The brighter twin, an orange giant with a planet of its own.", Castor: "Castor, カストル. It looks like one star, but it is really six stars together.", Alhena: "Alhena, アルヘナ. It marks the foot of the twin Pollux."}],
+ ["Leo", "This is Leo, しし座, the lion. His head looks like a backwards question mark.", {Regulus: "Regulus, レグルス. Its name means little king. It spins so fast it is squashed.", Algieba: "Algieba, アルギエバ. Two golden stars that circle each other.", Denebola: "Denebola, デネボラ. The tip of the lion's tail."}],
+ ["UMa", "This is Ursa Major, おおぐま座, the great bear. Its seven brightest stars make the Big Dipper, 北斗七星.", {Dubhe: "Dubhe, ドゥーベ. Draw a line up through it to find the North Star.", Alioth: "Alioth, アリオト. The brightest star of the Big Dipper.", Alkaid: "Alkaid, アルカイド. The tip of the Dipper's handle."}],
+ ["Boo", "This is Boötes, うしかい座, the herdsman. Follow the arc of the Big Dipper's handle to Arcturus.", {Arcturus: "Arcturus, アークトゥルス. An orange giant, the brightest star in the northern sky.", Izar: "Izar, イザール. A pair of stars, one orange and one blue."}],
+ ["Sco", "This is Scorpius, さそり座, the scorpion. In Japan its curled tail is called the fishing hook, 魚釣り星.", {Antares: "Antares, アンタレス. A red supergiant, the scorpion's heart. Its name means rival of Mars.", Shaula: "Shaula, シャウラ. The sting at the very end of the tail.", Sargas: "Sargas, サルガス. A bright star in the curve of the tail."}],
+ ["Lyr", "This is Lyra, こと座, the lyre. Its star Vega is Orihime, the weaver in the Tanabata story.", {Vega: "Vega, ベガ. In Japan she is Orihime, 織姫星. She meets Hikoboshi once a year, on July 7th."}],
+ ["Cyg", "This is Cygnus, はくちょう座, the swan, flying down the Milky Way.", {Deneb: "Deneb, デネブ. Very far away, yet bright: one of the most powerful stars we can see.", Sadr: "Sadr, サドル. The swan's chest, where its wings cross.", Aljanah: "Aljanah, アルジャナー. The tip of one wing."}],
+ ["Peg", "This is Pegasus, ペガスス座, the winged horse. Look for the Great Square of autumn.", {Enif: "Enif, エニフ. The horse's nose.", Scheat: "Scheat, シェアト. A red giant on a corner of the Great Square.", Markab: "Markab, マルカブ. Another corner of the Great Square."}],
+ ["Cas", "This is Cassiopeia, カシオペヤ座, the queen. Her five stars make a W that points to the North Star.", {Shedar: "Shedar, シェダル. An orange giant at the bottom of the W.", Navi: "Navi, ナビ. The middle of the W. An astronaut named it after himself, spelled backwards.", Caph: "Caph, カフ. The end of the W."}],
+ ["Tau", "This is Taurus, おうし座, the bull. On its shoulder sit the Pleiades, すばる.", {Aldebaran: "Aldebaran, アルデバラン. The bull's red eye.", Elnath: "Elnath, エルナト. The tip of the bull's horn."}],
+ ["Aql", "This is Aquila, わし座, the eagle. Its star Altair is Hikoboshi, the cowherd.", {Altair: "Altair, アルタイル. In Japan he is Hikoboshi, 彦星, who meets Orihime on Tanabata."}]];
+/* constellation of the month (evenings): Jan Orion … Dec Taurus; Aquila joins August's Lyra */
+var MONTH_CONS = ["Ori", "CMa", "Gem", "Leo", "UMa", "Boo", "Sco", "Lyr", "Cyg", "Peg", "Cas", "Tau"];
+var consById = function(id){ for (var i = 0; i < CONS.length; i++) if (CONS[i][0] === id) return CONS[i]; return CONS[0]; };
+
+/* ---- Animals and Nature: the photo words from the Japanese lessons, with her recordings ---- */
+function wordList(ids){ var out = [], T = window.JP_LEARN && JP_LEARN.topics || [];
+  ids.forEach(function(id){ var t = T.filter(function(x){ return x.id === id; })[0]; if (!t) return;
+    t.words.forEach(function(w){ var pic = WORD_PIC[id + "/" + w.jp]; if (pic && !/^svg:/.test(pic[0]) && w.a) out.push({jp: w.jp, kana: w.kana || "", ro: w.ro, en: w.en, a: w.a, pic: pic[0], cr: pic[1]}); }); });
+  return out; }
+var LISTS = {};
+function items(topic){ if (!LISTS[topic]) LISTS[topic] = topic === "animals" ? wordList(["jw_animals", "jw_birds", "jw_insects"]) : topic === "nature" ? wordList(["jw_plants", "jw_planets", "jw_stars"]) : []; return LISTS[topic]; }
+/* a new word every 15 minutes (the same one all over the app); "next" skips ahead */
+function slot(){ return Math.floor(Date.now() / 9e5) + (aw.skip || 0); }
+function curItem(topic){ var L = items(topic); return L.length ? L[((slot() % L.length) + L.length) % L.length] : null; }
+function curCons(){ var id = aw.cons || MONTH_CONS[new Date().getMonth()]; return consById(id); }
+
+/* ---- speaking: time pieces, then the topic ---- */
+var awAudio = new Audio(), seqId = 0;
+function clipPath(kind, v){ if (kind === "w"){ var c = window.AOI_WORDS && AOI_WORDS[v]; return c ? "audio/narr/" + c : null; }
+  if (kind === "jp") return "audio/jp/" + v; var n = window.aoiNarrClip && aoiNarrClip(v); return n ? "audio/narr/" + n : null; }
+function playSeq(paths){ var my = ++seqId, i = 0; paths = paths.filter(Boolean);
+  try{ if (!(typeof aoiVoiceOn === "function" ? aoiVoiceOn() : true)) return; }catch(e){}
+  (function next(){ if (my !== seqId || i >= paths.length){ talking(false); return; } var p = paths[i++]; talking(true);
+    awAudio.onended = function(){ setTimeout(next, 120); };
+    awAudio.onerror = function(){ if (!jpFallback(awAudio, function(){ return my === seqId; }, next)) next(); };
+    setClip(awAudio, p); awAudio.play().catch(function(){ talking(false); }); })(); }
+var isTalk = false;
+function talking(on){ isTalk = on; Array.prototype.forEach.call(document.querySelectorAll(".awaoi"), function(b){ b.classList.toggle("talk", on); }); }
+function aoiSays(caption){ if (window.AoiHost) AoiHost.say(caption, {voice: null, pose: "present_r", eyes: "eyes_happy"}); }
+function talkAll(){ var d = new Date(), t = jpTime(d), tp = aw.topic, cap = t.jp + "だよ (" + t.en + ").", seq = [clipPath("w", t.keys[0]), clipPath("w", t.keys[1])];
+  if (tp === "time"){ var g = greeting(d.getHours()); cap += " " + g[0] + " means " + g[2] + "."; seq.push(clipPath("w", "あいさつ:" + g[0])); }
+  else if (tp === "stars"){ var c = curCons(); cap += " " + c[1]; seq.push(clipPath("n", c[1])); }
+  else { var it = curItem(tp); if (it){ cap += " " + it.jp + (it.kana ? " (" + it.kana + ")" : "") + " is " + it.en + "."; seq.push(clipPath("jp", it.a)); } }
+  aoiSays(cap); playSeq(seq); }
+function sayStar(name){ var c = curCons(), line = c[2][name]; if (!line) return; seqId++; talking(true); if (window.AoiHost) AoiHost.say(line, {pose: "point_r", eyes: "eyes_happy"}); setTimeout(function(){ talking(false); }, 3000); }
+
+/* ---- drawing ---- */
+var esc = function(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]; }); };
+var pad2 = function(n){ return (n < 10 ? "0" : "") + n; };
+function season(m){ return m <= 1 || m === 11 ? "winter" : m <= 4 ? "spring" : m <= 7 ? "summer" : "autumn"; }
+function particles(kind, n){ var h = ""; for (var i = 0; i < n; i++){ var x = (i * 37 + 11) % 100, dl = -((i * 1.7) % 9).toFixed(1), du = (7 + (i * 1.3) % 6).toFixed(1), sz = 0.7 + (i * 0.37) % 0.8;
+  h += '<i class="awp awp-' + kind + '" style="left:' + x + '%;animation-delay:' + dl + 's;animation-duration:' + du + 's;font-size:' + sz.toFixed(2) + 'em"></i>'; } return h; }
+function stageTime(d){ var h = d.getHours() + d.getMinutes() / 60, day = h >= 6 && h < 18, f = day ? (h - 6) / 12 : ((h + 6) % 24) / 12;
+  var x = 8 + f * 84, y = 78 - Math.sin(f * Math.PI) * 58, sky = h < 5 || h >= 20 ? "night" : h < 8 ? "dawn" : h < 17 ? "day" : "dusk";
+  var g = greeting(d.getHours());
+  return '<div class="awstage aws-' + sky + '">' + (sky === "night" ? particles("twinkle", 18) : '<i class="awcloud c1"></i><i class="awcloud c2"></i>') +
+    '<div class="awsun ' + (day ? "sun" : "moon") + '" style="left:' + x.toFixed(1) + '%;top:' + y.toFixed(1) + '%"></div>' +
+    '<div class="awword"><b lang="ja">' + g[0] + '</b><small>' + g[1] + ' · ' + g[2] + '</small></div></div>'; }
+function stageStars(){ var S = window.AOI_SKY, c = curCons(), k = S && S.cons[c[0]]; if (!k) return '<div class="awstage aws-night"></div>';
+  var stars = k.close.s.map(function(s, i){ var r = Math.max(0.45, (5.6 - s[2]) * 0.62), col = (window.SKY_COL && SKY_COL[s[3]]) || "#fff";
+    return '<circle class="awtw" style="animation-delay:-' + ((i * 0.37) % 4).toFixed(2) + 's" cx="' + s[0] + '" cy="' + s[1] + '" r="' + r.toFixed(2) + '" fill="' + col + '"/>'; }).join("");
+  var named = (k.close.lab || []).filter(function(l){ return c[2][l[2]]; }).map(function(l){ var on = aw.star === l[2];
+    return '<g class="awstar' + (on ? " on" : "") + '" data-awstar="' + esc(l[2]) + '" tabindex="0" role="button" aria-label="' + esc(l[2]) + '"><circle cx="' + l[0] + '" cy="' + l[1] + '" r="16" fill="transparent"/><circle class="awring" cx="' + l[0] + '" cy="' + l[1] + '" r="8" fill="none" stroke="#fde047" stroke-width="1.6"/>' +
+      '<text x="' + Math.min(330, Math.max(10, l[0])) + '" y="' + (l[1] > 190 ? l[1] - 13 : l[1] + 20) + '" text-anchor="middle" font-size="11" font-weight="800" fill="' + (on ? "#fde047" : "#e2e8f0") + '" stroke="#04070f" stroke-width="3" paint-order="stroke">' + esc(l[2]) + '</text></g>'; }).join("");
+  return '<div class="awchead"><div class="awcname"><b lang="ja">' + esc(k.ja) + '</b><small>' + esc(k.n) + ' · ' + esc(k.m) + '</small></div>' +
+    '<div class="awcnav"><button type="button" data-awc="-1" aria-label="Previous constellation">‹</button><button type="button" data-awc="1" aria-label="Next constellation">›</button></div></div>' +
+    '<div class="awstage aws-stars"><svg viewBox="0 0 340 220" preserveAspectRatio="xMidYMid slice" role="img" aria-label="' + esc(k.n) + '"><path class="awlines" pathLength="1" d="' + k.close.d + '" fill="none" stroke="#7dd3fc" stroke-opacity=".8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>' + stars + named + '</svg>' +
+    '<i class="awshoot"></i></div>'; }
+function stagePhoto(it, tp){ if (!it) return '<div class="awstage aws-day"></div>';
+  var m = new Date().getMonth(), fx = tp === "animals" ? particles("paw", 6) : particles(season(m), 14);
+  return '<div class="awstage aws-photo"><div class="awimg" style="background-image:url(' + esc(it.pic) + ')"></div>' + fx +
+    '<div class="awword"><b lang="ja">' + esc(it.jp) + '</b><small>' + esc((it.kana ? it.kana + " · " : "") + it.ro + " · " + it.en) + '</small></div><span class="awcr">' + esc(it.cr) + '</span>' +
+    '<button type="button" class="awnext" data-awnext="1" aria-label="Next word">›</button></div>'; }
+function aoiWidget(){ var d = new Date(), t = jpTime(d), tp = aw.topic, st = tp === "time" ? stageTime(d) : tp === "stars" ? stageStars() : stagePhoto(curItem(tp), tp);
+  var c = tp === "stars" ? curCons() : null, line = aw.star && c && c[2][aw.star] ? c[2][aw.star] : c ? "Tap a star to hear about it." : "";
+  return '<section class="aw' + (aw.full ? " full" : "") + '" id="awClock">' +
+    '<div class="awtop"><div class="awclock"><b id="awHM">' + pad2(d.getHours()) + ':' + pad2(d.getMinutes()) + '</b><span id="awDate">' + d.toLocaleDateString(undefined, {weekday: "long", day: "numeric", month: "long"}) + '</span></div>' +
+    '<button type="button" class="awaoi" data-awtalk="1" aria-label="Tap Aoi to hear it"><img src="icons/icon-192.png" alt=""><span>Tap me</span></button></div>' +
+    '<div class="awjp" id="awJp"><ruby lang="ja">' + esc(t.jp) + '<rt>' + esc(t.kana) + '</rt></ruby><small>' + esc(t.ro) + ' · ' + esc(t.en) + '</small></div>' +
+    st + (line ? '<p class="awline">' + esc(line) + '</p>' : '') +
+    '<div class="awtabs" role="tablist">' + TOPICS.map(function(x){ return '<button type="button" role="tab" data-awtopic="' + x[0] + '" aria-selected="' + (x[0] === tp) + '"><em aria-hidden="true">' + x[1] + '</em>' + x[2] + '</button>'; }).join("") +
+    '<button type="button" class="awfull" data-awfull="1" aria-label="' + (aw.full ? "Close full screen" : "Full screen") + '">' + (aw.full ? "✕" : "⛶") + '</button></div></section>'; }
+
+/* ---- the year ---- */
+function yearWidget(){ var d = new Date(), y = d.getFullYear(), start = new Date(y, 0, 1), next = new Date(y + 1, 0, 1), total = Math.round((next - start) / 864e5),
+    doy = Math.floor((new Date(y, d.getMonth(), d.getDate()) - start) / 864e5), pct = ((doy + (d.getHours() * 60 + d.getMinutes()) / 1440) / total * 100), left = total - doy - 1;
+  var MN = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"], JM = ["1月", "2月", "3月", "4月", "5月", "6月", "7月", "8月", "9月", "10月", "11月", "12月"];
+  var months = MN.map(function(n, m){ var first = (new Date(y, m, 1).getDay() + 6) % 7, days = new Date(y, m + 1, 0).getDate(), cells = "";
+    for (var i = 0; i < first; i++) cells += '<i></i>';
+    for (var dd = 1; dd <= days; dd++){ var past = m < d.getMonth() || (m === d.getMonth() && dd < d.getDate()), today = m === d.getMonth() && dd === d.getDate();
+      cells += '<i class="' + (today ? "t" : past ? "x" : "f") + '">' + dd + '</i>'; }
+    return '<div class="ywm' + (m === d.getMonth() ? " now" : m < d.getMonth() ? " done" : "") + '"><h4>' + n.slice(0, 3) + ' <span lang="ja">' + JM[m] + '</span></h4><div class="ywg">' + cells + '</div></div>'; }).join("");
+  return '<section class="yw" id="awYear"><div class="ywhead"><div><h3>' + y + '</h3><p><b>' + pct.toFixed(1) + '%</b> of the year done</p></div><div class="ywleft"><b>' + (left + 1) + '</b><span>days to ' + (y + 1) + '</span></div></div>' +
+    '<div class="ywbar"><i style="width:' + pct.toFixed(2) + '%"></i></div><div class="ywmonths">' + months + '</div></section>'; }
+
+/* ---- mount on the home screen, keep it ticking ---- */
+var host = document.getElementById("hubWidgets");
+function render(){ if (!host) return; var ov = document.getElementById("awOverlay");
+  if (aw.full && !views.hub.hidden){ if (!ov){ ov = document.createElement("div"); ov.id = "awOverlay"; document.body.appendChild(ov); ov.addEventListener("click", onClick); } ov.innerHTML = aoiWidget(); host.innerHTML = yearWidget(); }
+  else { if (ov) ov.remove(); aw.full = false; host.innerHTML = aoiWidget() + yearWidget(); }
+  document.body.classList.toggle("awfullon", !!aw.full); if (isTalk) talking(true); }
+var lastMin = -1, lastSlot = slot();
+setInterval(function(){ if (!host) return; if (views.hub.hidden){ if (aw.full) render(); return; } var d = new Date();
+  if (d.getMinutes() !== lastMin){ lastMin = d.getMinutes(); var s = slot();
+    if (s !== lastSlot || d.getMinutes() === 0){ lastSlot = s; render(); return; }
+    var hm = document.getElementById("awHM"), jp = document.getElementById("awJp"), t = jpTime(d);
+    if (hm) hm.textContent = pad2(d.getHours()) + ":" + pad2(d.getMinutes());
+    if (jp) jp.innerHTML = '<ruby lang="ja">' + esc(t.jp) + '<rt>' + esc(t.kana) + '</rt></ruby><small>' + esc(t.ro) + ' · ' + esc(t.en) + '</small>';
+    var sun = document.querySelector(".awsun"); if (sun && d.getMinutes() % 10 === 0) render(); } }, 1000);
+function onClick(e){ var b = e.target.closest("[data-awtopic],[data-awtalk],[data-awfull],[data-awnext],[data-awc],[data-awstar]"); if (!b) return; var ds = b.dataset;
+  if (ds.awtopic){ aw.topic = ds.awtopic; aw.star = null; awSave(); render(); talkAll(); return; }
+  if (ds.awtalk){ talkAll(); return; }
+  if (ds.awfull){ aw.full = !aw.full; awSave(); render(); return; }
+  if (ds.awnext){ aw.skip = (aw.skip || 0) + 1; awSave(); render(); talkAll(); return; }
+  if (ds.awc){ var i = CONS.indexOf(curCons()); aw.cons = CONS[(i + +ds.awc + CONS.length) % CONS.length][0]; aw.star = null; awSave(); render(); talkAll(); return; }
+  if (ds.awstar){ aw.star = ds.awstar; awSave(); render(); sayStar(ds.awstar); return; } }
+if (host) host.addEventListener("click", onClick);
+document.addEventListener("keydown", function(e){ if (e.key === "Escape" && aw.full){ aw.full = false; awSave(); render(); } });
+/* tapping the big Aoi on the home screen when she isn't mid-sentence: she says it all too */
+window.aoiIdleTap = function(){ if (views.hub.hidden) return false; talkAll(); return true; };
+render();
+window.AoiWidgets = {render: render, talk: talkAll, jpTime: jpTime,
+  lines: function(){ var L = []; CONS.forEach(function(c){ L.push(c[1]); Object.keys(c[2]).forEach(function(k){ L.push(c[2][k]); }); }); return L; },
+  words: function(){ var W = {}; for (var h = 0; h < 24; h++) for (var m = 0; m < 60; m++){ var t = jpTime(new Date(2026, 0, 1, h, m)); W[t.keys[0]] = "いまは、" + t.kana.split(" ").slice(0, -1).join(" "); W[t.keys[1]] = (m ? minKana(m) : "ちょうど") + "だよ。"; }
+    ["おはよう", "こんにちは", "こんばんは", "おやすみ"].forEach(function(g){ W["あいさつ:" + g] = g + "！"; }); return W; }};
+})();
+/* ---- end round 20 ---- */
+/* ---------- Round 20b: Home in the My Plan style (a preview; the classic Home stays the default) ---------- */
+(function(){
+var K = "aoi_hubstyle_v1", on = false; try{ on = localStorage.getItem(K) === "plan"; }catch(e){}
+var hub = document.getElementById("view-hub"); if (!hub) return;
+var box = document.createElement("div"); box.className = "hplook"; box.innerHTML = '<button type="button" id="hpLook"></button>'; hub.appendChild(box);
+function apply(){ document.body.classList.toggle("hubplan", on); var b = document.getElementById("hpLook"); if (b) b.textContent = on ? "↩ Back to the classic Home" : "✨ Try the new Home look";
+  if (window.AoiHost && AoiHost.relayout) setTimeout(AoiHost.relayout, 900); }
+box.addEventListener("click", function(){ on = !on; try{ localStorage.setItem(K, on ? "plan" : "classic"); }catch(e){} apply(); });
+apply();
+})();
+/* ---- end round 20b ---- */
 /* ---- text size (Settings) ---- */
 (function(){
   var K = "aoi_textsize_v1", z = 1; try{ z = +localStorage.getItem(K) || 1; }catch(e){}
@@ -12027,6 +12351,9 @@ window.AoiChoices = { show: showAoiChoices, clear: clearAoiChoices };
 function handleAoiTap(){
   if (typing){ shownChars = curText.length; typing = false; renderLine(); }
   else if (window.activeLessonAdvance){ window.activeLessonAdvance(); }
+  /* an idle tap on the home screen: she reads out her clock widget (unless it turns into a
+     double-tap reset, which clears aoiLastTap) */
+  else if (window.aoiIdleTap){ var stamp = aoiLastTap; setTimeout(function(){ if (aoiLastTap === stamp && !typing) window.aoiIdleTap(); }, 380); }
 }
 
 /* Paced lessons used to reserve the tallest caption of the whole lesson up front so her avatar

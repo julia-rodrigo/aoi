@@ -1373,38 +1373,77 @@ body.awfullon #aoiCorner, body.awfullon #chatFab{display:none;}
 @keyframes ywtoday{50%{box-shadow:0 0 0 3px color-mix(in srgb,var(--yw) 40%,transparent);}}
 @media (prefers-reduced-motion: reduce){ .awaoi, .awaoi.talk, .awaoi.talk::after, .awcloud, .awsun, .awlines, .awtw, .awshoot, .awimg, .awp, .ywbar i, .ywg i.t, .awstar.on .awring{animation:none!important;} .awlines{stroke-dashoffset:0;} .awp{display:none;} }
 /* ---- end round 20 css ---- */
-/* ---- Round 20b: Home in the My Plan style (preview, opt-in) ---- */
-body.hubplan #view-hub{--hp-fly:#1f5bb0;--hp-flyb:#e1ebf9;--hp-mus:#5a45b8;--hp-musb:#ebe7fb;--hp-jp:#a1296b;--hp-jpb:#fbe6f0;--hp-life:#8a5600;--hp-lifeb:#fbeed6;--hp-sci:#1d6f69;--hp-scib:#dff2f0;--hp-plan:#23712a;--hp-planb:#e2f3df;}
-@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) body.hubplan #view-hub{--hp-fly:#78aef2;--hp-flyb:#1a2433;--hp-mus:#ab9df2;--hp-musb:#24213a;--hp-jp:#f39ac4;--hp-jpb:#33202a;--hp-life:#eaa53c;--hp-lifeb:#2c2418;--hp-sci:#6fd0c8;--hp-scib:#182c2a;--hp-plan:#73d16c;--hp-planb:#1b2b1d;} }
-:root[data-theme="dark"] body.hubplan #view-hub{--hp-fly:#78aef2;--hp-flyb:#1a2433;--hp-mus:#ab9df2;--hp-musb:#24213a;--hp-jp:#f39ac4;--hp-jpb:#33202a;--hp-life:#eaa53c;--hp-lifeb:#2c2418;--hp-sci:#6fd0c8;--hp-scib:#182c2a;--hp-plan:#73d16c;--hp-planb:#1b2b1d;}
-body.hubplan #view-hub .hubsec{margin:14px 0 6px; font-family:var(--font-mono); font-size:13px; font-weight:800; letter-spacing:.02em; text-transform:none; color:var(--muted); display:flex; align-items:center; gap:8px;}
-body.hubplan #view-hub .hubsec::after{content:""; flex:1; height:2px; background:var(--line);}
-body.hubplan #view-hub .hubgrid{display:flex; flex-direction:column; gap:6px; background:var(--surface); border:2px solid var(--line); padding:8px;}
-body.hubplan #view-hub .hubcard.g-card{--c:var(--hp-fly); --cb:var(--hp-flyb); position:relative; flex-direction:row; align-items:center; gap:10px; min-height:56px; padding:7px 8px; border:0; background:var(--cb); color:var(--c); text-align:left;
+/* ---- Round 20b: the whole app in the My Plan style (opt-in from Home or Settings) ----
+   Every section's own colour (g-*) is recoloured with My Plan's palette, and the shared pieces
+   (menu rows, lesson rows, cards, quiz choices, tabs) become My Plan's tinted rows. */
+body.hubplan .g-fly{--gc:#1f5bb0;} body.hubplan .g-mus{--gc:#5a45b8;} body.hubplan .g-jp{--gc:#a1296b;} body.hubplan .g-life{--gc:#8a5600;}
+body.hubplan .g-sci{--gc:#1d6f69;} body.hubplan .g-his{--gc:#9a3d14;} body.hubplan .g-fan{--gc:#b5480d;} body.hubplan .g-all{--gc:#3d4466;} body.hubplan #hubCardPlan{--gc:#23712a;}
+:root[data-theme="dark"] body.hubplan .g-fly{--gc:#78aef2;} :root[data-theme="dark"] body.hubplan .g-mus{--gc:#ab9df2;} :root[data-theme="dark"] body.hubplan .g-jp{--gc:#f39ac4;}
+:root[data-theme="dark"] body.hubplan .g-life{--gc:#eaa53c;} :root[data-theme="dark"] body.hubplan .g-sci{--gc:#6fd0c8;} :root[data-theme="dark"] body.hubplan .g-his{--gc:#f2936b;}
+:root[data-theme="dark"] body.hubplan .g-fan{--gc:#ffa94d;} :root[data-theme="dark"] body.hubplan .g-all{--gc:#c9cede;} :root[data-theme="dark"] body.hubplan #hubCardPlan{--gc:#73d16c;}
+body.hubplan{--pt:13%;} :root[data-theme="dark"] body.hubplan{--pt:20%;}
+/* headings: small, muted, with a rule */
+body.hubplan .hubsec, body.hubplan .secgroup{margin:14px 0 6px; font-family:var(--font-mono); font-size:13px; font-weight:800; letter-spacing:.02em; text-transform:none; color:var(--muted); display:flex; align-items:center; gap:8px;}
+body.hubplan .hubsec::after, body.hubplan .secgroup::after{content:""; flex:1; height:2px; background:var(--line);}
+/* menu cards (Home, the quiz subjects): one tinted row each */
+body.hubplan .hubgrid{display:flex; flex-direction:column; gap:6px; background:var(--surface); border:2px solid var(--line); padding:8px;}
+body.hubplan .hubcard.g-card{position:relative; flex-direction:row; align-items:center; gap:10px; min-height:56px; padding:7px 8px; border:0; background:color-mix(in srgb, var(--gc) var(--pt), var(--surface)); color:var(--gc); text-align:left;
   transition:transform .18s cubic-bezier(.3,1.4,.5,1), margin .25s ease; animation:hpin .42s cubic-bezier(.2,.9,.3,1.2) both;}
-body.hubplan #view-hub .g-mus{--c:var(--hp-mus)!important; --cb:var(--hp-musb)!important;}
-body.hubplan #view-hub .g-jp{--c:var(--hp-jp)!important; --cb:var(--hp-jpb)!important;}
-body.hubplan #view-hub .g-life{--c:var(--hp-life)!important; --cb:var(--hp-lifeb)!important;}
-body.hubplan #view-hub .g-sci{--c:var(--hp-sci)!important; --cb:var(--hp-scib)!important;}
-body.hubplan #view-hub #hubCardPlan{--c:var(--hp-plan)!important; --cb:var(--hp-planb)!important;}
-body.hubplan #view-hub .hubcard.g-card .hic{flex:none; width:40px!important; height:40px!important; display:grid; place-items:center; background:color-mix(in srgb, currentColor 16%, transparent);}
-body.hubplan #view-hub .hubcard.g-card .hic svg{width:24px; height:24px; color:currentColor;}
-body.hubplan #view-hub .hubcard.g-card .hbody{flex:1; gap:1px; min-width:0;}
-body.hubplan #view-hub .hubcard.g-card .hbody small{display:none;}
-body.hubplan #view-hub .hubcard.g-card h3{font-size:15px; font-weight:800; color:currentColor; margin:0;}
-body.hubplan #view-hub .hubcard.g-card p{font-size:12px; color:currentColor; opacity:.85; line-height:1.35; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
-body.hubplan #view-hub .hubcard.g-card::after{content:"›"; flex:none; width:28px; height:28px; display:grid; place-items:center; font-size:20px; font-weight:800; background:color-mix(in srgb, currentColor 18%, transparent); transition:transform .18s;}
-body.hubplan #view-hub .hubcard.g-card:hover{transform:translateX(3px);}
-body.hubplan #view-hub .hubcard.g-card:hover::after{transform:translateX(3px);}
-body.hubplan #view-hub .hubcard.g-card:active{transform:scale(.97);}
-body.hubplan #view-hub .hubgrid > :nth-child(2){animation-delay:.05s;} body.hubplan #view-hub .hubgrid > :nth-child(3){animation-delay:.1s;}
-body.hubplan #view-hub .hubgrid > :nth-child(4){animation-delay:.15s;} body.hubplan #view-hub .hubgrid > :nth-child(5){animation-delay:.2s;}
-body.hubplan #view-hub .hubgrid > :nth-child(6){animation-delay:.25s;} body.hubplan #view-hub .hubgrid > :nth-child(n+7){animation-delay:.3s;}
+body.hubplan .hubcard.g-card .hic{flex:none; width:40px!important; height:40px!important; display:grid; place-items:center; background:color-mix(in srgb, currentColor 16%, transparent);}
+body.hubplan .hubcard.g-card .hic svg{width:24px; height:24px; color:currentColor;}
+body.hubplan .hubcard.g-card .hbody{flex:1; gap:1px; min-width:0;}
+body.hubplan .hubcard.g-card .hbody small{display:none;}
+body.hubplan .hubcard.g-card h3{font-size:15px; font-weight:800; color:currentColor; margin:0;}
+body.hubplan .hubcard.g-card p{font-size:12px; color:currentColor; opacity:.85; line-height:1.35; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+body.hubplan .hubcard.g-card .badge{background:color-mix(in srgb, currentColor 16%, transparent); color:currentColor;}
+body.hubplan .hubcard.g-card::after{content:"›"; flex:none; width:28px; height:28px; display:grid; place-items:center; font-size:20px; font-weight:800; background:color-mix(in srgb, currentColor 18%, transparent); transition:transform .18s;}
+body.hubplan .hubcard.g-card:hover, body.hubplan button.card:hover, body.hubplan .trow:hover{transform:translateX(3px);}
+body.hubplan .hubcard.g-card:active, body.hubplan button.card:active, body.hubplan .choice:active, body.hubplan .trow:active{transform:scale(.97);}
+/* lesson library: sections as cards, lessons as tinted rows */
+body.hubplan .tsec{border:2px solid var(--line); background:var(--surface);}
+body.hubplan .tsec > summary{color:var(--gc);}
+body.hubplan .trow, body.hubplan .rrow{margin:5px 8px; border:0; background:color-mix(in srgb, var(--gc) var(--pt), var(--surface)); transition:transform .18s cubic-bezier(.3,1.4,.5,1);}
+body.hubplan .trow .tgo{color:var(--gc);} body.hubplan .trow .ttxt b{color:var(--gc);}
+body.hubplan .trow .ttxt small, body.hubplan .rrow .ttxt small{color:var(--gc); opacity:.8;}
+body.hubplan .rrow .btn.tgo{background:var(--gc); color:var(--surface);}
+/* cards (recipes, customers, modules): tinted rows with a chevron */
+body.hubplan button.card{--gc2:var(--gc, var(--accent)); border:0; box-shadow:inset 4px 0 0 var(--gc2); background:color-mix(in srgb, var(--gc2) var(--pt), var(--surface)); color:var(--gc2); padding:10px 10px 10px 12px; transition:transform .18s cubic-bezier(.3,1.4,.5,1); animation:hpin .42s cubic-bezier(.2,.9,.3,1.2) both;}
+body.hubplan button.card h3{color:var(--gc2); font-weight:800;}
+body.hubplan button.card p, body.hubplan button.card .hint{color:var(--gc2); opacity:.85;}
+body.hubplan .grid{gap:6px;}
+/* quiz choices: My Plan's tick rows */
+body.hubplan .choice{border:0; background:color-mix(in srgb, var(--accent) 8%, var(--surface)); min-height:50px; font-weight:700; transition:transform .15s;}
+body.hubplan .choice .k{border:2px solid currentColor; background:none; opacity:.8;}
+body.hubplan .choice.correct{background:var(--good-bg);} body.hubplan .choice.wrong{background:var(--bad-bg);}
+/* tabs and chips: My Plan's tab strip */
+body.hubplan .qtab, body.hubplan .pltabs button{border:2px solid var(--line); background:var(--surface); color:var(--fg); font-weight:800;}
+body.hubplan .qtab.on{background:var(--fg); color:var(--bg); border-color:var(--fg);}
+/* section folders: My Plan's soft tinted blocks, square badge, no heavy outline */
+body.hubplan .tgroup{border:0; background:color-mix(in srgb, var(--gc) var(--pt), var(--surface)); animation:hpin .42s cubic-bezier(.2,.9,.3,1.2) both;}
+body.hubplan .tgroup > summary{font-size:16px; padding:12px; min-height:56px;}
+body.hubplan .tgroup > summary::after{content:"›"; width:28px; height:28px; display:grid; place-items:center; font-size:20px; background:color-mix(in srgb, var(--gc) 18%, transparent);}
+body.hubplan .tgroup[open] > summary::after{transform:rotate(90deg);}
+body.hubplan .tgn, body.hubplan .tgroup, body.hubplan .rrow .btn.tgo, body.hubplan .tsec{border-radius:0!important;}
+body.hubplan .seclist.tree{gap:6px;}
+/* every list slides in, one row after another */
+body.hubplan .hubgrid > :nth-child(2), body.hubplan .grid > :nth-child(2){animation-delay:.05s;} body.hubplan .hubgrid > :nth-child(3), body.hubplan .grid > :nth-child(3){animation-delay:.1s;}
+body.hubplan .hubgrid > :nth-child(4), body.hubplan .grid > :nth-child(4){animation-delay:.15s;} body.hubplan .hubgrid > :nth-child(5), body.hubplan .grid > :nth-child(5){animation-delay:.2s;}
+body.hubplan .hubgrid > :nth-child(6), body.hubplan .grid > :nth-child(6){animation-delay:.25s;} body.hubplan .hubgrid > :nth-child(n+7), body.hubplan .grid > :nth-child(n+7){animation-delay:.3s;}
 @keyframes hpin{from{opacity:0; transform:translateY(10px) scale(.97);}}
 .hplook{display:flex; justify-content:center; margin:18px 0 6px;}
 .hplook button{font:inherit; font-size:13px; font-weight:800; min-height:40px; padding:0 14px; border:2px dashed var(--muted); background:none; color:var(--fg); cursor:pointer;}
-@media (prefers-reduced-motion: reduce){ body.hubplan #view-hub .hubcard.g-card{animation:none; transition:none;} }
+@media (prefers-reduced-motion: reduce){ body.hubplan .hubcard.g-card, body.hubplan button.card, body.hubplan .trow{animation:none; transition:none;} }
 /* ---- end round 20b css ---- */
+/* ---- Round 21: bubble off, what Aoi said ---- */
+body.nobubble #sub:not(:has(#aoiChoices button)){display:none!important;}
+.aoisaid{display:flex; flex-direction:column; gap:6px; padding:12px 14px 16px; overflow-y:auto;}
+.aoisaidrow{display:flex; align-items:center; gap:10px; padding:10px 12px; background:color-mix(in srgb, var(--accent) 8%, var(--surface)); border:2px solid var(--line);}
+.aoisaidrow.last{border-color:var(--accent); background:color-mix(in srgb, var(--accent) 14%, var(--surface));}
+.aoisaidrow p{flex:1; margin:0; font-size:14px; line-height:1.45; color:var(--fg);}
+.aoisaidrow small{display:block; margin-top:3px; font-size:11px; color:var(--muted); font-weight:700;}
+.aoisaidrow button{flex:none; width:36px; height:36px; border:2px solid var(--accent); background:var(--surface); color:var(--accent); font-size:14px; cursor:pointer;}
+.aoisaidnone{margin:0; color:var(--muted); font-size:13px;}
+/* ---- end round 21 css ---- */
 /* ---- Round 9: word photos, picture quiz, Aoi's Day, the Marine lesson ---- */
 .wpic{margin:0 0 10px; border-radius:14px!important; overflow:hidden; background:#0b1220; box-shadow:0 6px 18px rgba(2,6,23,.25);}
 .wpic img{display:block; width:100%; aspect-ratio:4/3; object-fit:cover; animation:kenburns 14s ease-in-out infinite alternate;}
@@ -2050,6 +2089,21 @@ svg .afade{animation:afade .5s ease-out both;}
         </label>
         <p class="hint">Turn off for captions only.</p>
       </div>
+      <div class="settingsField">
+        <label style="display:flex; align-items:center; gap:8px; text-transform:none; letter-spacing:normal; font-size:13.5px; font-weight:600; color:var(--fg); cursor:pointer;">
+          <input type="checkbox" id="bubbleOnToggle" style="width:auto;" checked> Speech bubble
+        </label>
+        <p class="hint">Off: you just hear her. Hold Aoi to see what she said.</p>
+      </div>
+      <div class="settingsField" id="setTalk">
+        <label>Talking speed</label>
+        <div class="pbseg pb4" role="radiogroup" aria-label="Talking speed">
+          <button type="button" data-tspeed="0.8">Slow</button>
+          <button type="button" data-tspeed="1">Normal</button>
+          <button type="button" data-tspeed="1.25">Fast</button>
+          <button type="button" data-tspeed="1.5">Faster</button>
+        </div>
+      </div>
       <h3 class="setHead">Chat</h3>
       <p class="hint" id="settingsPhoneNote" hidden>Your key stays on this phone. It only goes to Claude.</p>
       <p class="hint" id="settingsSampleNote" hidden>Inside Claude, Aoi can chat without a key.</p>
@@ -2097,6 +2151,16 @@ svg .afade{animation:afade .5s ease-out both;}
       </div>
       <p class="hint" id="settingsSavedMsg" hidden>Saved.</p>
     </div>
+  </div>
+
+  <div id="aoiSaidPanel" class="overlayPanel" hidden>
+    <div class="panelHead">
+      <span class="panelTitle">What Aoi said</span>
+      <div class="panelHeadBtns">
+        <button type="button" id="aoiSaidCloseBtn" class="navbtn" aria-label="Close">&times;</button>
+      </div>
+    </div>
+    <div id="aoiSaidLog" class="aoisaid"></div>
   </div>
 
   <div id="jpTranscriptPanel" class="overlayPanel" hidden>
@@ -2161,6 +2225,9 @@ svg .afade{animation:afade .5s ease-out both;}
     /* Which recording is this? (Kept through the bundled data: copy, for her lip-sync.) */
     var m = /audio\/([^?#]+\.mp3)$/.exec(me.getAttribute("src") || "");
     if (m) me.__clip = m[1]; else if (!/^data:/.test(me.getAttribute("src") || "")) me.__clip = null;
+    /* her talking speed (Settings, or the 1x button in lessons) for every clip of her speaking */
+    if (me.__clip && /^(narr|jp|lines|intro|tutorial)\//.test(me.__clip) && window.aoiTalkRate){ try{ var r = window.aoiTalkRate(); me.playbackRate = r; me.defaultPlaybackRate = r; if ("preservesPitch" in me) me.preservesPitch = true; }catch(e){} }
+    if (window.aoiClipStarted) try{ window.aoiClipStarted(me); }catch(e){}
     if (!me.__aoiMix){
       if (players.indexOf(me) < 0) players.push(me);
       players.forEach(function(el){ if (el !== me && !el.paused){ try{ el.pause(); }catch(e){} } });
@@ -4150,7 +4217,7 @@ function setLessonPlaying(p){
 }
 
 /* Aoi's speaking speed for lessons and the quiz: 0.8x, 1x or 1.25x, remembered on this device. */
-var SPEED_KEY = "aoi_speed_v1", SPEEDS = [1, 1.25, 0.8];
+var SPEED_KEY = "aoi_speed_v1", SPEEDS = [1, 1.25, 1.5, 0.8];
 var aoiSpeed = (function(){ try{ var v = +localStorage.getItem(SPEED_KEY); return SPEEDS.indexOf(v) >= 0 ? v : 1; }catch(e){ return 1; } })();
 function speedLabel(){ return (aoiSpeed === 1 ? "1" : String(aoiSpeed)) + "\u00d7"; }
 function applySpeed(el){ try{ el.playbackRate = aoiSpeed; el.defaultPlaybackRate = aoiSpeed; if ("preservesPitch" in el) el.preservesPitch = true; }catch(e){} }
@@ -4162,7 +4229,11 @@ function applySpeed(el){ try{ el.playbackRate = aoiSpeed; el.defaultPlaybackRate
     aoiSpeed = SPEEDS[(SPEEDS.indexOf(aoiSpeed) + 1) % SPEEDS.length];
     try{ localStorage.setItem(SPEED_KEY, String(aoiSpeed)); }catch(err){}
     b.textContent = speedLabel(); applySpeed($tutorAudio); if (typeof quizVoice !== "undefined") applySpeed(quizVoice);
+    if (window.aoiSpeedChanged) window.aoiSpeedChanged();
   });
+  window.aoiTalkRate = function(){ return aoiSpeed; };
+  window.aoiSetSpeed = function(v){ if (SPEEDS.indexOf(v) < 0) return; aoiSpeed = v; try{ localStorage.setItem(SPEED_KEY, String(v)); }catch(err){} b.textContent = speedLabel();
+    applySpeed($tutorAudio); if (typeof quizVoice !== "undefined") applySpeed(quizVoice); var sp = window.aoiSpeaking && aoiSpeaking(); if (sp) applySpeed(sp.el); };
   /* every clip she starts in a lesson or quiz plays at the chosen speed */
   ["play"].forEach(function(ev){ document.addEventListener(ev, function(e){ var t = e.target; if (t === $tutorAudio || (typeof quizVoice !== "undefined" && t === quizVoice)) applySpeed(t); }, true); });
 })();
@@ -11081,17 +11152,76 @@ window.AoiWidgets = {render: render, talk: talkAll, jpTime: jpTime,
     ["おはよう", "こんにちは", "こんばんは", "おやすみ"].forEach(function(g){ W["あいさつ:" + g] = g + "！"; }); return W; }};
 })();
 /* ---- end round 20 ---- */
-/* ---------- Round 20b: Home in the My Plan style (a preview; the classic Home stays the default) ---------- */
+/* ---------- Round 20b: the whole app in the My Plan style (opt-in; the classic look stays the default) ---------- */
 (function(){
 var K = "aoi_hubstyle_v1", on = false; try{ on = localStorage.getItem(K) === "plan"; }catch(e){}
 var hub = document.getElementById("view-hub"); if (!hub) return;
 var box = document.createElement("div"); box.className = "hplook"; box.innerHTML = '<button type="button" id="hpLook"></button>'; hub.appendChild(box);
-function apply(){ document.body.classList.toggle("hubplan", on); var b = document.getElementById("hpLook"); if (b) b.textContent = on ? "↩ Back to the classic Home" : "✨ Try the new Home look";
+/* the same choice in Settings */
+var sz = document.getElementById("setSize");
+if (sz){ var f = document.createElement("div"); f.className = "settingsField"; f.id = "setLook";
+  f.innerHTML = '<label>Look</label><div class="pbseg" role="radiogroup" aria-label="Look"><button type="button" data-look="classic">Classic</button><button type="button" data-look="plan">My Plan style</button></div>';
+  sz.parentNode.insertBefore(f, sz); }
+function apply(){ document.body.classList.toggle("hubplan", on); var b = document.getElementById("hpLook"); if (b) b.textContent = on ? "↩ Back to the classic look" : "✨ Try the My Plan look";
+  Array.prototype.forEach.call(document.querySelectorAll("[data-look]"), function(x){ var o = (x.getAttribute("data-look") === "plan") === on; x.classList.toggle("on", o); x.setAttribute("role", "radio"); x.setAttribute("aria-checked", o); });
   if (window.AoiHost && AoiHost.relayout) setTimeout(AoiHost.relayout, 900); }
-box.addEventListener("click", function(){ on = !on; try{ localStorage.setItem(K, on ? "plan" : "classic"); }catch(e){} apply(); });
+function set(v){ on = v; try{ localStorage.setItem(K, on ? "plan" : "classic"); }catch(e){} apply(); }
+box.addEventListener("click", function(){ set(!on); });
+document.addEventListener("click", function(e){ var x = e.target.closest && e.target.closest("[data-look]"); if (x) set(x.getAttribute("data-look") === "plan"); });
 apply();
 })();
 /* ---- end round 20b ---- */
+/* ---------- Round 21: speech bubble on/off, talking speed, and "what Aoi said" ----------
+   Settings: the bubble can be turned off (she still talks; with her voice off it stays on, so
+   she is never silent), and her talking speed applies to every recording and to the caption.
+   Hold Aoi for a moment to see the last lines she said, and tap one to hear it again. */
+(function(){
+var BK = "aoi_bubble_v1", bubble = true; try{ bubble = localStorage.getItem(BK) !== "0"; }catch(e){}
+function applyBubble(){ var off = !bubble && aoiVoiceOn(); document.body.classList.toggle("nobubble", off);
+  var t = document.getElementById("bubbleOnToggle"); if (t) t.checked = bubble;
+  if (window.AoiHost && AoiHost.relayout) try{ AoiHost.relayout(); }catch(e){} }
+document.addEventListener("change", function(e){
+  if (e.target && e.target.id === "bubbleOnToggle"){ bubble = e.target.checked; try{ localStorage.setItem(BK, bubble ? "1" : "0"); }catch(x){} applyBubble(); }
+  if (e.target && e.target.id === "voiceOnToggle") setTimeout(applyBubble, 0); });
+document.addEventListener("click", function(e){ if (e.target && e.target.id === "settingsSaveBtn") setTimeout(applyBubble, 0); });
+applyBubble();
+
+/* talking speed buttons, kept in step with the 1x button in lessons */
+function paintSpeed(){ var v = window.aoiTalkRate ? aoiTalkRate() : 1;
+  Array.prototype.forEach.call(document.querySelectorAll("[data-tspeed]"), function(b){ var on = +b.getAttribute("data-tspeed") === v; b.classList.toggle("on", on); b.setAttribute("aria-checked", on); b.setAttribute("role", "radio"); }); }
+window.aoiSpeedChanged = paintSpeed;
+document.addEventListener("click", function(e){ var b = e.target.closest && e.target.closest("[data-tspeed]"); if (!b || !window.aoiSetSpeed) return;
+  aoiSetSpeed(+b.getAttribute("data-tspeed")); paintSpeed();
+  if (window.AoiHost) AoiHost.say(SAID_SPEED, {pose: "present_r", eyes: "eyes_happy"}); });
+var SAID_SPEED = "Like this? I'll talk at this speed now.";
+paintSpeed();
+
+/* what she said: the last 40 lines, each with the recording that played with it */
+var said = [], SAY_MAX = 40;
+window.aoiSaidPush = function(text){ text = String(text || "").trim(); if (!text) return;
+  if (said.length && said[said.length - 1].t === text && Date.now() - said[said.length - 1].at < 4000) return;
+  var c = pend && Date.now() - pend.at < 400 ? pend.clip : null; pend = null;
+  said.push({t: text, at: Date.now(), clip: c}); if (said.length > SAY_MAX) said.shift(); };
+/* the clip that starts with a line (or within a moment of it) belongs to it */
+var pend = null;
+window.aoiClipStarted = function(el){ if (!el || el === sayAudio || !el.__clip || !/^(narr|jp|lines|intro|tutorial)\//.test(el.__clip)) return;
+  var last = said[said.length - 1];
+  if (last && !last.clip && Date.now() - last.at < 2500) last.clip = el.__clip; else pend = {clip: el.__clip, at: Date.now()}; };
+var sayAudio = new Audio();
+function ago(t){ var s = Math.round((Date.now() - t) / 1000); return s < 10 ? "just now" : s < 60 ? s + " sec ago" : s < 3600 ? Math.round(s / 60) + " min ago" : Math.round(s / 3600) + " h ago"; }
+var esc = function(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]; }); };
+window.aoiSaidRender = function(){ var box = document.getElementById("aoiSaidLog"); if (!box) return;
+  if (!said.length){ box.innerHTML = '<p class="aoisaidnone">She hasn\'t said anything yet.</p>'; return; }
+  box.innerHTML = said.slice().reverse().map(function(x, i){ var idx = said.length - 1 - i;
+    return '<div class="aoisaidrow' + (i === 0 ? " last" : "") + '"><p>' + esc(x.t) + '<small>' + ago(x.at) + '</small></p>' +
+      (x.clip ? '<button type="button" data-saidplay="' + idx + '" aria-label="Hear it again">▶</button>' : '') + '</div>'; }).join(""); };
+document.addEventListener("click", function(e){ var b = e.target.closest && e.target.closest("[data-saidplay]"); if (!b) return;
+  var x = said[+b.getAttribute("data-saidplay")]; if (!x || !x.clip) return;
+  sayAudio.onerror = function(){ if (window.aoiClipFallback) aoiClipFallback(sayAudio, function(){ return true; }); };
+  setClip(sayAudio, "audio/" + x.clip); sayAudio.play().catch(function(){}); });
+window.AoiSaid = {list: function(){ return said.slice(); }};
+})();
+/* ---- end round 21 ---- */
 /* ---- text size (Settings) ---- */
 (function(){
   var K = "aoi_textsize_v1", z = 1; try{ z = +localStorage.getItem(K) || 1; }catch(e){}
@@ -12320,6 +12450,7 @@ function say(text, opts){
     } else playLineAudio(null);
   } else playLineAudio(opts.voice);
   curText = text; shownChars = 0; typing = true;
+  if (window.aoiSaidPush) window.aoiSaidPush(text);
   if ('pose' in opts) curPose = opts.pose;
   if ('eyes' in opts) curEyes = opts.eyes;
   renderLine();
@@ -12538,8 +12669,14 @@ $aoiCornerEl.addEventListener('pointerdown', function(e){
   } else if (ids.length === 1 && onHost){
     aoiDragCandidate = {id:e.pointerId, startX:e.clientX, startY:e.clientY, startTime:Date.now(), baseX:st.x, baseY:st.y};
     aoiDragging = false;
+    /* hold her still for a moment: the list of what she just said */
+    clearTimeout(aoiHoldTimer); aoiHeld = false;
+    aoiHoldTimer = setTimeout(function(){ if (aoiDragCandidate && !aoiDragging && !aoiPinch && window.openAoiSaid){ aoiHeld = true; try{ navigator.vibrate && navigator.vibrate(15); }catch(_){} window.openAoiSaid(); } }, 550);
   }
+  if (ids.length !== 1) clearTimeout(aoiHoldTimer);
 });
+var aoiHoldTimer = null, aoiHeld = false;
+$aoiCornerEl.addEventListener('contextmenu', function(e){ if (e.target.closest && e.target.closest('#host')) e.preventDefault(); });
 $aoiCornerEl.addEventListener('pointermove', function(e){
   if (!(e.pointerId in aoiPointers)) return;
   aoiPointers[e.pointerId] = {x:e.clientX, y:e.clientY};
@@ -12553,6 +12690,7 @@ $aoiCornerEl.addEventListener('pointermove', function(e){
   if (ids.length === 1 && aoiDragCandidate && e.pointerId === aoiDragCandidate.id){
     var dx = e.clientX - aoiDragCandidate.startX, dy = e.clientY - aoiDragCandidate.startY;
     var dist = Math.hypot(dx, dy), held = Date.now() - aoiDragCandidate.startTime;
+    if (dist > 10) clearTimeout(aoiHoldTimer);
     if (!aoiDragging && ((dist > 12 && held > 120) || dist > 36)) aoiDragging = true;
     if (aoiDragging){
       st.x = aoiDragCandidate.baseX + dx; st.y = aoiDragCandidate.baseY + dy;
@@ -12573,7 +12711,9 @@ function aoiEndPointer(e){
     aoiDragCandidate = null; aoiDragging = false;
   }
   if (wasDragging || movedHer){ saveAoiPos(); layoutAoi(); }
+  clearTimeout(aoiHoldTimer);
   if (remaining !== 0) return;
+  if (aoiHeld){ aoiHeld = false; aoiGestureWasPinch = false; return; }
   var wasPinch = aoiGestureWasPinch;
   aoiGestureWasPinch = false;
   /* A cancelled touch (the browser took the gesture over, e.g. to scroll the page from her text
@@ -12633,7 +12773,7 @@ var clock = 0, nextBlink = 1.5, last = performance.now();
 function frame(now){
   var dt = Math.min(0.1, (now - last) / 1000); last = now; clock += dt;
   if (typing){
-    shownChars += dt * CPS;
+    shownChars += dt * CPS * (window.aoiTalkRate ? window.aoiTalkRate() : 1);
     if (shownChars >= curText.length){ shownChars = curText.length; typing = false; }
     renderLine();
   }
@@ -13097,7 +13237,8 @@ function renderHistory(){
 }
 var $panelTitle = document.querySelector('#chatPanel .panelTitle');
 var $saveJournalBtn = document.getElementById('chatSaveJournalBtn');
-var OVERLAY_PANELS = [$panel, $settings, $jpTranscriptPanel, $daytripTranscriptPanel, $teacherTranscriptPanel, $quizTranscriptPanel];
+var $aoiSaidPanel = document.getElementById('aoiSaidPanel');
+var OVERLAY_PANELS = [$panel, $settings, $aoiSaidPanel, $jpTranscriptPanel, $daytripTranscriptPanel, $teacherTranscriptPanel, $quizTranscriptPanel];
 /* Slide/fade the panel+backdrop in via a .open class instead of an instant `hidden` toggle (see
    the .overlayPanel/#overlayBackdrop CSS) -- the double rAF lets the browser paint the "closed"
    state (hidden removed, .open not yet added) on one frame before adding .open on the next, which
@@ -13186,6 +13327,8 @@ $saveJournalBtn.addEventListener('click', function(){
 document.getElementById('chatCloseBtn').addEventListener('click', closeAllOverlays);
 document.getElementById('settingsCloseBtn').addEventListener('click', closeAllOverlays);
 document.getElementById('jpTranscriptCloseBtn').addEventListener('click', closeAllOverlays);
+document.getElementById('aoiSaidCloseBtn').addEventListener('click', closeAllOverlays);
+window.openAoiSaid = function(){ if (window.aoiSaidRender) window.aoiSaidRender(); showOverlayPanel($aoiSaidPanel); };
 document.getElementById('jpTranscriptBtn').addEventListener('click', openJpTranscript);
 
 /* Real pronunciation audio for the five vowels -- static clips of Aoi's own voice (Fish Audio,

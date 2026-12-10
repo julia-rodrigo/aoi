@@ -1232,6 +1232,8 @@ svg .barrow{stroke-dasharray:1 1; animation:bdraw 6s ease-in-out 1.4s infinite;}
 .plguide{border-color:var(--accent); background:color-mix(in srgb, var(--accent) 8%, var(--surface));}
 .plgnow{font-size:17px!important; font-weight:800;}
 .plimp summary{cursor:pointer; font-weight:800; font-size:13px;}
+.plhair summary{cursor:pointer; font-weight:800; font-size:15px;} .plhair h3{margin:12px 0 4px; font-size:14px;} .plhair .plsub{margin:6px 0 0;}
+.plnote{margin:12px 0 0; padding:10px 12px; background:var(--pl-artb); border-left:3px solid var(--pl-art); font-size:13.5px; line-height:1.5;}
 .plfoot{margin-top:6px;}
 #plToast{position:fixed; left:50%; bottom:max(20px, env(safe-area-inset-bottom,0px)); transform:translate(-50%,160%); visibility:hidden; background:var(--fg); color:var(--bg); padding:6px 6px 6px 14px; display:flex; gap:10px; align-items:center; z-index:60; max-width:calc(100% - 32px); transition:transform .25s, visibility .25s; font-size:14px;}
 #plToast.show{transform:translate(-50%,0); visibility:visible;}
@@ -10237,6 +10239,18 @@ var D_TODAY = [["03:00","HME","Prep up!","30 min","home"],["03:30","HME","Piano"
 var D_IDEAL = [["03:00","","Pushups, draw, breakfast","45 min","body"],["03:45","","Piano","1 hr","music"],["04:45","","Sing","1 hr 30 min","music"],["06:15","","Guitar","1 hr 30 min","music"],["07:45","","DAW or Aoi Act Agent","45 min","art"],["08:00","","Dance, waltz","30 min","body"],["08:30","","Back-care moves","20 min, from the Dance tab","body"],["08:50","","Shower","30 min","home"]];
 var D_WEEK = [[["body","Brisk walk, 30 min"],["home","Batch-cook lentil soup"]],[["body","Home strength, 20 min"]],[["body","Walk, 30 min"],["rest","Stretch and pelvic floor, 10 min"]],[["body","Home strength, 20 min"],["home","Eggs and veg dinner"]],[["body","Walk, cycle or dance, 30-45 min"]],[["body","Long outdoor walk, 45-60 min"],["home","Batch-cook a stew"]],[["rest","Rest day, early night"],["home","Plan next week's meals"]]];
 var D_LIST = [["Music","music",["Guitar improvise","Christmas songs","Zelda songs","Butterfly dream","Daw + song making Roselia","Sing practise","Piano","Guitar"]],["Home","home",["Room tidy","Bedsheet changes","Tidy kitchen","Tidy living room","Clean cupboard","Tidy fridge","Clean living room","Christmas decoration done"]],["Body","body",["Dance","Shower","Pushups"]],["Projects and people","art",["Epidemic Sounds, YT connector studio + Subscript app: find gap, test play, automation","Reply to Feet, Neko, Shuunpeisan","Japanese","Diary","Draw"]],["Big goals","work",["Find a way to get to Antarctica","Pilot lessons"]]];
+/* Wavy hair care guide, as to-dos in the List tab: [text, note, steps] */
+var HAIR_G = "Hair care";
+var D_HAIR = [["Wash day", "2-3 times a week at most", ["Wash gently. Shampooing too often dries wavy hair out", "Finish with a cool rinse to smooth your hair", "Pat dry with a soft T-shirt or microfiber towel. Never rub", "Let it air-dry if you can", "Optional: pure aloe vera gel or a cooled rice-water rinse for softness and slip"]],
+ ["Detangle the gentle way", "on damp hair", ["Make sure your hair is damp: not soaking, not bone dry", "Loosen the knots with your fingers first", "Start at the ends and work up to the roots, in small sections", "Hold the hair above the knot while you work on it", "Wide-tooth comb first. Once the big knots are out, a finer comb can smooth", "Never force a fine comb through a tangle. That's what snaps hair"]],
+ ["Water mist when it feels dry", "plain water in a spray bottle", null],
+ ["Bedtime hair", "every night", ["Loose braid or bun", "Silk or satin pillowcase, or a bonnet"]],
+ ["Out and moving: braid, bun or clip", "soft scrunchies, not tight elastics", null],
+ ["Brush less", "every extra pass adds frizz and tangles", null],
+ ["Scalp massage", "a few minutes", null],
+ ["Hair food", "eggs, beans, nuts, fish, leafy greens", ["Protein, iron, zinc and healthy fats today", "Drink water", "Get good sleep"]],
+ ["Trim the split ends", "about 1/4 inch, every 2-3 months", null]];
+function hairItems(m, t){ D_HAIR.forEach(function(h, i){ m["lh" + i] = {k: "l", group: HAIR_G, text: h[0], note: h[1], steps: h[2] || undefined, cat: "body", on: "", t: t + i}; }); }
 var D_HABITS = ["Protein at each meal", "Veg or fruit twice", "7-9 hours sleep", "Water with meals"];
 var SONGS = [["My Dearest","5:50",["0:00-1:57","1:57-3:53","3:53-5:50"]],["Hokori to Ogori","5:47",["0:00-1:56","1:56-3:51","3:51-5:47"]],["Dark Beast Ganon Battle","3:29",["0:00-1:10","1:10-2:19","2:19-3:29"]],["Sayonara Memories","6:14",["0:00-2:05","2:05-4:09","4:09-6:14"]],["Departures","4:21",["0:00-1:27","1:27-2:54","2:54-4:21"]]];
 var SPEEDS = ["Slow", "0.5x", "0.75x"];
@@ -10297,6 +10311,8 @@ var SAY = {
   speakDone: "Practice done! You sound more confident every day.",
   guideDance: function(p){ return "Let's dance! The " + p + " session. I'll guide you step by step."; },
   guideSpeak: "Let's practise speaking. I'll guide you step by step.",
+  guideHair: "Hair care time! I'll guide you through wash day and detangling, step by step.",
+  hairDone: "All done! Gentle care every time, and your hair will keep growing long.",
   section: function(s){ return s[0] + ", " + s[1] + "."; },
   allTicked: "Everything for today is ticked. Amazing!",
   imported: "Got your plan! I've put it into today."
@@ -10328,8 +10344,10 @@ function defaults(){ var m = {}, t = 0;
   D_DANCE.forEach(function(ph, pi){ ph.forEach(function(s){ m["d" + pi + "-" + (t)] = {k: "d", phase: pi, text: s[0], note: s[1], cat: s[2], steps: s[3], on: "", t: t++}; }); });
   D_SPEAK.forEach(function(s){ m["sp" + t] = {k: "sp", text: s[0], note: s[1], cat: s[2], steps: s[3], on: "", t: t++}; });
   D_BOOKS.forEach(function(b){ m["bk" + t] = {k: "bk", text: b[0], note: b[1], cat: "art", on: "", t: t++}; });
-  m._s = {k: "s", dphase: 0}; return m; }
+  hairItems(m, t); t += D_HAIR.length;
+  m._s = {k: "s", dphase: 0, hair: 1}; return m; }
 var items = lsGet(LK, null); if (!items || !items._s) items = defaults();
+if (!items._s.hair){ var lt = Object.keys(items).reduce(function(a, id){ return items[id] && items[id].k === "l" ? Math.max(a, (items[id].t || 0) + 1) : a; }, 0); hairItems(items, lt); items._s.hair = 1; lsSet(LK, items); }
 function save(){ lsSet(LK, items); }
 function put(id, obj){ if (obj) items[id] = obj; else delete items[id]; save(); }
 var list = function(k){ return Object.keys(items).filter(function(id){ return items[id] && items[id].k === k; }).map(function(id){ return Object.assign({id: id}, items[id]); }); };
@@ -10384,6 +10402,12 @@ function startGuide(kind){
       steps.push({say: SAY.section([x.text, x.note || ""]), secs: 4, label: x.text, sec: x.id});
       (x.steps || []).forEach(function(s, i){ steps.push({say: s, secs: guideSecs(x.note, x.steps.length), label: s, sec: x.id, si: i}); }); });
     steps.push({say: SAY.sessionDone, secs: 0, label: "Done!"}); }
+  else if (kind === "hair"){ title = "Wash day and detangling";
+    steps.push({say: SAY.guideHair, secs: 4, label: title});
+    list("l").filter(function(x){ return x.group === HAIR_G && x.steps && /^(Wash day|Detangle)/.test(x.text); }).sort(byT).forEach(function(x){
+      steps.push({say: SAY.section([x.text, x.note || ""]), secs: 4, label: x.text, sec: x.id});
+      x.steps.forEach(function(s, i){ steps.push({say: s, secs: 45, label: s, sec: x.id, si: i}); }); });
+    steps.push({say: SAY.hairDone, secs: 0, label: "Done!"}); }
   else { title = "Speaking practice";
     steps.push({say: SAY.guideSpeak, secs: 4, label: title});
     list("sp").sort(byT).forEach(function(x){ if (/through the day/.test(x.note || "")) return;
@@ -10448,6 +10472,12 @@ function danceView(){ var p = items._s.dphase || 0, P = DPH[p] || DPH[0], xs = l
     sec("Today's session", {k: "d", phase: p}, "Add a section") + '<div class="plitems">' + (xs.filter(pass).map(slotOrForm).join("") || (formHere({k: "d", phase: p}) ? "" : '<p class="plempty">No sections yet.</p>')) + formHere({k: "d", phase: p}) + '</div>' +
     '<section class="plcard"><h2>Keep your back safe</h2><p>Keep a long spine and bend from your hips, not your lower back. Move slowly and breathe out on the effort.</p><p>Move to the next stage when every step feels easy for a week. Stop if a move causes back pain, numbness or tingling, and check with your GP or a physio if back pain lasts.</p></section>'; }
 
+/* ---- hair: the rest of the wavy hair guide ---- */
+function hairCard(){ return '<details class="plcard plhair"><summary>Wavy hair care guide</summary><p class="plsub">Healthy, long, low-tangle hair. No oils, no chemicals.</p>' +
+  '<h3>Growing it long</h3><ul class="pltips"><li>Hair grows about half an inch a month. Length comes from <b>not losing what you grow</b>.</li><li>Protect the ends with braids, buns and gentle handling.</li><li>Trim only the split ends, about 1/4 inch at a time, not big cuts.</li><li>Limit heat and bleach. The breakage they cause cancels out growth.</li><li>With good care you can keep roughly 5-6 inches a year: about the length of a Samsung Galaxy A54 (6.2 in).</li></ul>' +
+  '<h3>From the inside</h3><ul class="pltips"><li>Protein, iron, zinc and healthy fats: eggs, beans, nuts, fish and leafy greens.</li><li>Drink water and get good sleep.</li><li>Shedding a lot? Check in with a doctor. Biotin gummies only help if you are actually deficient.</li></ul>' +
+  '<p class="plnote"><b>Honest note:</b> with no products at all, wavy hair has less slip and stays more tangle-prone. A plain water mist plus protective styling gets you most of the way. If it still tangles in seconds, a weekly deep conditioning mask is the next thing to try.</p></details>'; }
+
 /* ---- speak ---- */
 var rt = lsGet("aoi_plan_read_v1", {min: 5, ph: "idle", end: 0, left: 0, run: false, book: "", half: false});
 var saveRt = function(){ lsSet("aoi_plan_read_v1", rt); };
@@ -10482,8 +10512,9 @@ function planText(){ var ck = function(x){ return isDone(x) ? "[x] " : "[ ] "; }
   var pd = planDay(); if (items._p && pd >= 1 && pd <= 4) secT("Piano, day " + pd + " of 4", dayBlocks(pd), function(x){ return (x.loc || "") + " " + x.text + (x.note ? ", " + x.note : ""); });
   var dp = items._s.dphase || 0; secT("Dance, " + DPH[dp].n + " stage", list("d").filter(function(x){ return x.phase === dp; }).sort(byT), function(x){ return x.text + (x.note ? ", " + x.note : "") + st(x); });
   secT("Speaking practice", list("sp").sort(byT), function(x){ return x.text + (x.note ? ", " + x.note : "") + st(x); });
+  secT("Hair care (from the wavy hair guide)", list("l").filter(function(x){ return x.group === HAIR_G; }).sort(byT), function(x){ return x.text + (x.note ? ", " + x.note : "") + st(x); });
   var rm = list("rl").filter(function(x){ return x.day === TODAY; }).reduce(function(a, x){ return a + (x.min || 0); }, 0); L.push("Read aloud today: " + rm + " min");
-  var goals = list("l").filter(function(x){ return !isDone(x); }).map(function(x){ return x.text; }); if (goals.length) L.push("", "Open goals: " + goals.join("; "));
+  var goals = list("l").filter(function(x){ return !isDone(x) && x.group !== HAIR_G; }).map(function(x){ return x.text; }); if (goals.length) L.push("", "Open goals: " + goals.join("; "));
   return L.join("\n"); }
 /* Import text from the planner's "Send to Aoi": today's routine, habits and the day's tasks, with ticks. */
 function importText(txt){
@@ -10520,7 +10551,8 @@ function render(){ clock(); counted = [];
   else { sub = "Everything you want to get done. Ticks stay until you clear them.";
     var xs = list("l").sort(byT), groups = []; xs.forEach(function(x){ var g = x.group || "Other"; if (groups.indexOf(g) < 0) groups.push(g); });
     if (form && form.k === "l" && !form.id && groups.indexOf(form.group) < 0) groups.push(form.group);
-    v = groups.map(function(g){ var gx = xs.filter(function(x){ return (x.group || "Other") === g && pass(x); }); return sec(g, {k: "l", group: g}, "Add to " + g) + '<div class="plitems">' + gx.map(slotOrForm).join("") + formHere({k: "l", group: g}) + '</div>'; }).join("") || '<p class="plempty">Your list is empty.</p>';
+    v = groups.map(function(g){ var gx = xs.filter(function(x){ return (x.group || "Other") === g && pass(x); }), hr = g === HAIR_G;
+      return sec(g, {k: "l", group: g}, "Add to " + g, hr ? '<button type="button" class="btn primary plsm" data-pact="guide-hair">🎧 Guide me</button>' : '') + '<div class="plitems">' + gx.map(slotOrForm).join("") + formHere({k: "l", group: g}) + '</div>' + (hr ? hairCard() : ''); }).join("") || '<p class="plempty">Your list is empty.</p>';
     if (edit) v += '<form class="plmini" id="plGrpForm"><input id="plGrpText" maxlength="40" placeholder="New group, like Travel" autocomplete="off"><button class="btn primary">Add group</button></form>'; }
   var tot = counted.length, dn = counted.filter(isDone).length;
   h += '<div class="plhead"><p class="plsub">' + esc_(sub) + '</p><div class="plhb"><button type="button" class="btn plsm" data-pact="edit" aria-pressed="' + edit + '">' + (edit ? "Done" : "Edit") + '</button><button type="button" class="btn plsm" data-pact="clear">Clear ticks</button></div></div>' +
@@ -10549,6 +10581,7 @@ body.addEventListener("click", function(e){
     else { G = null; render(); } return; }
   if (a === "guide-dance"){ startGuide("dance"); return; }
   if (a === "guide-speak"){ startGuide("speak"); return; }
+  if (a === "guide-hair"){ startGuide("hair"); return; }
   if (a === "edit"){ edit = !edit; form = null; render(); return; }
   if (a === "clear"){ var kk = {today: ["r", "h"], ideal: ["i"], week: ["w"], dance: ["d"], list: ["l"], piano: ["p"], speak: ["sp", "bk"]}[tab] || [];
     var ids = Object.keys(items).filter(function(id){ return items[id] && kk.indexOf(items[id].k) >= 0 && isDone(items[id]) && (tab !== "piano" || items[id].day === curDay()); });
@@ -10643,6 +10676,7 @@ function allLines(){ var L = [];
   DPH.forEach(function(p){ L.push(SAY.guideDance(p.n)); });
   D_DANCE.forEach(function(ph){ ph.forEach(function(s){ L.push(SAY.section(s)); s[3].forEach(function(x){ L.push(x); }); }); });
   D_SPEAK.forEach(function(s){ L.push(SAY.section(s)); s[3].forEach(function(x){ L.push(x); }); });
+  D_HAIR.slice(0, 2).forEach(function(s){ L.push(SAY.section(s)); s[2].forEach(function(x){ L.push(x); }); });
   return L.filter(function(x, i){ return L.indexOf(x) === i; }); }
 
 window.AoiPlan = {
@@ -10650,7 +10684,7 @@ window.AoiPlan = {
   text: planText, importText: importText, allLines: allLines,
   promptText: function(){ var im = lsGet("aoi_plan_import_v1", null), t = planText();
     return "Their plan for today, from the My Plan section of this app ([x] = done):\n" + t + (im && im.date !== TODAY ? "\n(The last plan they pasted from the My Week Plan planner was from " + im.date + "; if it comes up, gently ask for today's.)" : "") +
-      "\nHelp them understand today's activities (the waltz steps and back-care moves, the read-aloud and speaking practice, the piano blocks), suggest what to do next and cheer them on. In the app, My Plan has Guide me buttons where you talk them through the Dance and Speak steps, and timers for reading and piano."; }
+      "\nHelp them understand today's activities (the waltz steps and back-care moves, the read-aloud and speaking practice, the piano blocks, the hair care to-dos from their wavy hair guide), suggest what to do next and cheer them on. In the app, My Plan has Guide me buttons where you talk them through the Dance, Speak and hair wash-day steps, and timers for reading and piano."; }
 };
 document.getElementById("hubCardPlan").addEventListener("click", window.AoiPlan.open);
 })();

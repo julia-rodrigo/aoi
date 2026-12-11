@@ -2110,6 +2110,38 @@ body.nobubble #subHide{display:none;}
 @media (prefers-reduced-motion: reduce){ .r8svg .ancalve, .r8svg .anbob, .r8svg .anroute, .r8svg .answirl, .r8svg .anbar{animation:none;} .anchat p{animation:none; opacity:1;} }
 body[data-motion="none"] .r8svg .ancalve, body[data-motion="none"] .r8svg .anroute, body[data-motion="none"] .r8svg .anbob, body[data-motion="none"] .r8svg .answirl{animation:none;}
 body.aoilight .anchat p{color:#1b2238;}
+/* ---- Round 30b: simpler My Plan (Now ring, 3 tabs + More) and Fewer words ---- */
+#planBody .plmain{overflow:visible;}
+#planBody .plmain button{flex:1 1 0; min-width:0; padding:0 8px;}
+#planBody .plmore{display:flex; flex-wrap:wrap; gap:6px; margin:8px 0 2px;}
+#planBody .plmore button{font:inherit; font-size:13px; font-weight:700; min-height:34px; padding:0 13px; border-radius:99px; border:1px solid var(--line); background:none; color:var(--muted); cursor:pointer;}
+#planBody .plmore button[aria-pressed="true"]{border-color:var(--rsel, #5cc8ff); color:var(--rsel, #5cc8ff);}
+#planBody .plprog2{gap:10px; padding:4px 0; border:0; background:none;}
+#planBody .plprog2 .plbar{flex:1;}
+#planBody .plprog2 .plsm{min-height:32px; padding:0 12px;}
+.plnow{display:flex; flex-direction:column; align-items:center; text-align:center; padding:6px 0 14px;}
+.plnow .plring{position:relative; width:min(220px,62vw); aspect-ratio:1/1;}
+.plnow .plring svg{width:100%; height:100%; overflow:visible;}
+.plnow .plrt{fill:none; stroke:var(--line); stroke-width:5;}
+.plnow .plra{fill:none; stroke:var(--nc); stroke-width:5; stroke-linecap:round; transition:stroke-dashoffset 1s linear;}
+.plnow .plping{fill:none; stroke:var(--nc); stroke-width:1.5; transform-box:fill-box; transform-origin:center; animation:plPing 2.4s ease-out infinite;}
+@keyframes plPing{from{transform:scale(.6); opacity:.9;} to{transform:scale(2.6); opacity:0;}}
+.plnow .plrm{position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center;}
+.plnow .plrm b{font:600 calc(38px * var(--tz,1))/1 var(--mono, ui-monospace, monospace); letter-spacing:-.02em;}
+.plnow .plrm small{font:calc(11.5px * var(--tz,1)) var(--mono, ui-monospace, monospace); color:var(--muted); margin-top:6px;}
+.plnow h2{margin:10px 0 0; font-size:calc(19px * var(--tz,1)); font-weight:700;}
+.plnow .plnn{margin:3px 0 0; color:var(--muted); font-size:calc(13.5px * var(--tz,1));}
+.plnow .pltick{margin-top:12px; font:inherit; font-weight:700; font-size:calc(13.5px * var(--tz,1)); min-height:40px; padding:0 20px; border-radius:99px!important; border:1.5px solid var(--nc)!important; background:none; color:var(--fg); cursor:pointer;}
+.plnow .pltick.on{background:var(--nc); color:#0a0f1f;}
+.plnow .plnext{margin:10px 0 0; font:calc(12px * var(--tz,1)) var(--mono, ui-monospace, monospace); color:var(--muted);}
+.plnow0{padding:14px 0;} .plnow0 b{font-size:calc(17px * var(--tz,1));} .plnow0 small{color:var(--muted);}
+body[data-motion="none"] .plnow .plping{animation:none; opacity:0;}
+@media (prefers-reduced-motion: reduce){ .plnow .plping{animation:none; opacity:0;} }
+body.aoifew #view-hub .hbody p, body.aoifew #view-hub .hbody small, body.aoifew .hubsync, body.aoifew .hint, body.aoifew .libhead p,
+body.aoifew .modcard .meta span:not(.done), body.aoifew .lhero p, body.aoifew .lchips, body.aoifew #planBody .plsub, body.aoifew #planBody .plnn,
+body.aoifew #planBody .plcard > p:not(.plmsg):not(.plempty), body.aoifew #planBody .plit small, body.aoifew #planBody .plrt small, body.aoifew #who,
+body.aoifew .seclist .tbar, body.aoifew .recs.review, body.aoifew .anVsNote{display:none!important;}
+body.aoifew #view-hub .hubcard{min-height:0;}
 body.hubaoi .btn:active, body.hubaoi .pbtog:active, body.hubaoi .trbtn:active, body.hubaoi .trprimary:active, body.hubaoi #aoiChoices button:active, body.hubaoi #hubSearch button:active{transform:scale(.96);}
 @media (hover:hover){ body.hubaoi .btn:not(.primary):hover, body.hubaoi .pbtog:hover, body.hubaoi .trbtn:hover{background:var(--glass2)!important; border-color:var(--ac-edge)!important;} }
 body.hubaoi .btn.tgo:not(.primary){color:var(--ac)!important;}
@@ -2242,6 +2274,9 @@ body.hubaoi.aoilight #aoiChoices button:not(.primary){background:#e8eefa!importa
       <button class="hubcard g-card g-mus" id="hubCardQuiz" type="button">
         <span class="hic" data-ico="quiz"></span><span class="hbody"><small>Quiz</small><h3>Test Yourself</h3><p>Practise by topic or take a timed test.</p></span>
       </button>
+      <button class="hubcard g-card g-life" id="hubCardPitch" type="button">
+        <span class="hic" data-ico="pitch"></span><span class="hbody"><small>Sales lessons</small><h3>Pitch It to Me</h3><p>Learn how to answer a customer's no, then practise.</p></span>
+      </button>
     </div>
     <h2 class="hubsec g-jp" data-jp="れんしゅう">Practise with Aoi</h2>
     <div class="hubgrid">
@@ -2260,7 +2295,7 @@ body.hubaoi.aoilight #aoiChoices button:not(.primary){background:#e8eefa!importa
       <button class="hubcard g-card g-life" id="hubCardCooking" type="button">
         <span class="hic" data-ico="pot"></span><span class="hbody"><small>Cooking</small><h3>Cook with Aoi</h3><p>She says every step while you cook.</p></span>
       </button>
-      <button class="hubcard g-card g-life" id="hubCardSales" type="button">
+      <button class="hubcard g-card g-life" id="hubCardSales" type="button" hidden>
         <span class="hic" data-ico="pitch"></span><span class="hbody"><small>Sales Practice</small><h3>Pitch It to Me</h3><p>Answer a real customer's objection.</p></span>
       </button>
     </div>
@@ -2644,6 +2679,11 @@ body.hubaoi.aoilight #aoiChoices button:not(.primary){background:#e8eefa!importa
           <button type="button" data-tsize="1.15" style="font-size:15px">Large</button>
           <button type="button" data-tsize="1.3" style="font-size:17px">Huge</button>
         </div>
+      </div>
+      <div class="settingsField" id="setWords">
+        <label>Words on screen</label>
+        <div class="pbseg pb2" role="radiogroup" aria-label="Words on screen"><button type="button" data-words="full">All</button><button type="button" data-words="few">Fewer words</button></div>
+        <p class="hint">Fewer words hides descriptions and tips, and keeps titles.</p>
       </div>
       <div class="settingsField" id="setJp">
         <label>Japanese Aoi teaches</label>
@@ -3884,6 +3924,7 @@ document.getElementById("hubCardFly").addEventListener("click", function(){ open
 document.getElementById("hubCardAnt").addEventListener("click", function(){ openTeacherLib("antarctica", true); });
 document.getElementById("hubCardJapan").addEventListener("click", function(){ openTeacherLib("japan"); });
 document.getElementById("hubCardSales").addEventListener("click", function(){ renderSalesSelect(); showView("sales", {backTo:"hub"}); });
+document.getElementById("hubCardPitch").addEventListener("click", function(){ openTeacherLib("sales", true); });
 
 /* ---------- Translate with Aoi: give her a line, she translates it (Claude, through Aoi's own chat route) ---------- */
 (function(){
@@ -10820,7 +10861,7 @@ var PPLGS = [
   quiz:[["What does turning the yoke control?", ["The ailerons, to roll", "The rudder", "The throttle", "The flaps"], 0, "Ailerons on the wings roll the plane left or right."], ["What colour is the mixture knob?", ["Red", "Black", "Blue", "Green"], 0, "Red for mixture; the throttle is black."], ["What does the attitude indicator show?", ["The plane against an artificial horizon", "Engine temperature", "Fuel level", "Radio frequency"], 0, "Your picture of the horizon, even in cloud."]]},
  {id:"pg_preflight", ch:"Getting started", title:"The preflight walkaround", icon:"check", blurb:"Before every flight: the paperwork on board, the fuel and oil checks, and a walk around the whole plane.",
   beats:[
-   {text:"Before every flight you check the plane yourself, following the checklist in the airplane's handbook. You're the one who decides it's safe.", visual:function(){ return anV("The preflight walkaround", anPh("ppl_c172", "Walking around the plane", "🔍")); }},
+   {text:"Before every flight you check the plane yourself, following the checklist in the airplane's handbook. You're the one who decides it's safe.", visual:function(){ return anV("The preflight walkaround", anSteps("Every flight", [["documents","ARROW","#5cc8ff"],["fuel and oil","check and sample","#ffb86b"],["walkaround","the whole plane","#8fe3d0"],["the pilot","IMSAFE","#ff9ecf"]])); }},
    {text:"First, the documents on board. Pilots remember ARROW: Airworthiness certificate, Registration, Radio licence for flights abroad, Operating handbook, and Weight and balance.", visual:function(){ return anV("The preflight walkaround", bsBadges("ARROW", [["Airworthiness","#5cc8ff"],["Registration","#b9a4ff"],["Radio (abroad)","#8fe3d0"],["Operating handbook","#ffd166"],["Weight & balance","#ff9ecf"]], "the papers that must be on board", "📄")); }},
    {text:"Check the fuel. Look in the tanks to see how much you have, then drain a little from each sump to check for water and dirt. Training fuel, 100LL, is blue.", visual:function(){ return anV("The preflight walkaround", bsBadges("Fuel check", [["how much?","#5cc8ff"],["sump drain: water?","#8fe3d0"],["colour: blue 100LL","#b9a4ff"]], "water sinks to the bottom of the sample", "⛽")); }},
    {text:"Check the oil with the dipstick, and make sure it's within the range in the handbook. Then close the cap firmly.", visual:function(){ return anV("The preflight walkaround", bsBadges("Oil", [["dipstick","#ffb86b"],["in range","#8fe3d0"],["cap tight","#5cc8ff"]], "a loose cap can spray oil over the windscreen", "🛢")); }},
@@ -10930,6 +10971,12 @@ PHOTO.ant_twinotter = ["ant_twinotter.jpg", "A Kenn Borek Air Twin Otter: small,
 PHOTO.ant_endurance = ["ant_endurance.jpg", "Shackleton's ship Endurance trapped in the pack ice, 1915. Photo by Frank Hurley.", "Frank Hurley, via Wikimedia Commons", "Public domain"];
 PHOTO.ant_amundsen = ["ant_amundsen.jpg", "Amundsen's team at the South Pole, December 1911.", "Olav Bjaaland (1863-1961), via Wikimedia Commons", "Public domain"];
 PHOTO.ant_pole = ["ant_pole.jpg", "The Amundsen–Scott South Pole Station, 2007.", "Bill Spindler, U.S. Antarctic Program, National Science Foun, via Wikimedia Commons", "Public domain"];
+PHOTO.ant_lockroy = ["ant_lockroy.jpg", "The mountains around Port Lockroy on the Antarctic Peninsula, where visitors post cards home.", "Liam Quinn, Flickr", "CC BY-SA 2.0"];
+PHOTO.ant_icecube = ["ant_icecube.jpg", "The IceCube Lab at dawn, at the South Pole.", "eliduke, Flickr", "CC BY-SA 2.0"];
+PHOTO.ppl_c172 = ["ppl_c172.jpg", "Lined up for landing, seen from the cockpit of a Cessna 172.", "jasonwoodhead23, Flickr", "CC BY 2.0"];
+PHOTO.ant_adelie = ["ant_adelie.jpg", "Adélie penguins near a research station, with a person keeping their distance.", "eliduke, Flickr", "CC BY-SA 2.0"];
+PHOTO.ant_weddell = ["ant_weddell.jpg", "A Weddell seal taking a nap.", "Gregory 'Slobirdr' Smith, Flickr", "CC BY-SA 2.0"];
+PHOTO.ant_ozone = ["ant_ozone.jpg", "The ozone hole over Antarctica, seen by NASA satellites.", "NASA", "public domain"];
 /* ---- end round 27 lessons ---- */
 /* ---- end round 12 ---- */
 /* ---------- Round 13: riichi mahjong lessons ---------- */
@@ -11467,7 +11514,7 @@ var TEACHER_SECTIONS = [
    modules:function(){ return subjectModules("gk"); }},
   {id:"kitchen", title:"Kitchen", icon:"pot", blurb:"Cook along with Aoi, one step at a time.",
    modules:function(){ return RECIPES.map(function(r){ return {title:r.title, icon:"pot", meta:r.time + " \u00b7 " + r.steps.length + " steps", start:function(){ startCookAlong(r, "teacher"); }}; }); }},
-  {id:"sales", title:"Sales", icon:"chat", blurb:"Meet a customer with a real reason to say no, learn how to answer it, then practise.",
+  {id:"sales", title:"Pitch It to Me", icon:"pitch", blurb:"Meet a customer with a real reason to say no, learn how to answer it, then practise.",
    modules:function(){ return SALES_SCENARIOS.map(function(sc){ return {title:sc.title, icon:"chat", meta:sc.tips.length + " tips + practice", start:function(){ startSalesCoach(sc, "teacher"); }}; }); }}
 ];
 /* Subjects, each with its own colour (g-*), holding the sections in order. */
@@ -11888,6 +11935,8 @@ document.getElementById("hubCardVocal").addEventListener("click", openVocal);
 (function(){
 var CATS = {body:{n:"Body", e:"🏃"}, music:{n:"Music", e:"🎵"}, home:{n:"Home and food", e:"🍲"}, work:{n:"Work and travel", e:"💼"}, art:{n:"Creative", e:"✨"}, rest:{n:"Rest", e:"🌙"}};
 var TABS = [["today", "Today"], ["ideal", "Ideal"], ["week", "Week"], ["dance", "Dance"], ["list", "List"], ["piano", "Piano"], ["speak", "Speak"], ["hair", "Hair"]];
+var TAB_MAIN = ["today", "week", "list"], moreOpen = false;
+var CAT_COL = {body:"#8fe3d0", music:"#ff9ecf", home:"#ffb86b", work:"#5cc8ff", art:"#b9a4ff", rest:"#ffd166"};
 var DAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"], DAYN = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
 var LOCS = ["HME", "CAR", "TRN", "OFF", "BDT"];
 var D_TODAY = [["03:00","HME","Prep up!","30 min","home"],["03:30","HME","Piano","1 hr 30 min, drive","music"],["05:30","CAR","Sing","1 hr 50 min","music"],["07:20","TRN","Guitar","30 min","music"],["08:00","OFF","Guitar","1 hr 30 min","music"],["09:30","OFF","Song, Claude lyrics","","art"],["16:10","TRN","Guitar lyrics","30 min","music"],["17:30","HME","Dance, workout, dinner, shower","dance session from the Dance tab","body"],["18:40","BDT","Waltz, dream","","rest"]];
@@ -12033,7 +12082,7 @@ var sDone = function(x){ return x.sd && x.sd.on === PER[x.k] ? x.sd.ix : []; };
 function stepsHTML(x){ if (!open[x.id] || !x.steps || !x.steps.length) return ""; var dn = sDone(x);
   return '<div class="plsteps">' + x.steps.map(function(s, i){ return '<button type="button" class="plst' + (dn.indexOf(i) >= 0 ? " on" : "") + '" data-pst="' + esc_(x.id) + '" data-i="' + i + '"><span class="plck"></span><span>' + esc_(s) + '</span></button>'; }).join("") + '</div>'; }
 function itemBtn(x){ counted.push(x); var c = CATS[x.cat] ? x.cat : "rest", d = isDone(x), ns = x.steps ? x.steps.length : 0;
-  return '<div class="plrow"><button type="button" class="plit pl-' + c + (d ? " done" : "") + '" data-pid="' + esc_(x.id) + '" aria-pressed="' + d + '"><span class="plem" aria-hidden="true">' + CATS[c].e + '</span><span class="pltx">' + (x.loc ? '<span class="plloc">' + esc_(x.loc) + '</span>' : '') + esc_(x.text) + (x.note ? '<small>' + esc_(x.note) + '</small>' : '') + '</span>' +
+  return '<div class="plrow"><button type="button" class="plit pl-' + c + (d ? " done" : "") + '" data-pid="' + esc_(x.id) + '" aria-pressed="' + d + '"><span class="plem" aria-hidden="true">' + CATS[c].e + '</span><span class="pltx">' + (x.loc && edit ? '<span class="plloc">' + esc_(x.loc) + '</span>' : '') + esc_(x.text) + (x.note ? '<small>' + esc_(x.note) + '</small>' : '') + '</span>' +
     (ns && !edit ? '<span class="plstc" data-pexp="' + esc_(x.id) + '">☰ ' + sDone(x).length + '/' + ns + '</span>' : '') + (edit ? '<span class="plx">✎</span>' : '<span class="plbox" aria-hidden="true"></span>') + '</button></div>' + stepsHTML(x); }
 function addBtn(ctx, label){ return '<button type="button" class="plplus" data-padd=\'' + esc_(JSON.stringify(ctx)) + '\' aria-label="' + esc_(label) + '">+</button>'; }
 function formHTML(){ var f = form, it = f.id ? items[f.id] : null, timed = f.k === "r" || f.k === "i";
@@ -12215,13 +12264,44 @@ function importText(txt){
 function importCard(){ var im = lsGet("aoi_plan_import_v1", null);
   return '<details class="plcard plimp"><summary>Paste from My Week Plan</summary><p>In the planner, tap <b>Send to Aoi</b>, then paste here. Today\'s routine, habits and tasks come in with their ticks.' + (im ? ' Last pasted: ' + esc_(im.date) + '.' : '') + '</p><textarea id="plImpText" placeholder="[My Week Plan] ..."></textarea><div class="plbtns left"><button type="button" class="btn primary" data-pact="import">Bring it in</button></div></details>'; }
 
+
+/* ---- the Now ring (Railway style): the routine slot you're in, time left, one tick ---- */
+function nowSlot(){ var xs = list("r").filter(function(x){ return x.time; }).sort(byTime); if (!xs.length) return null;
+  var nm = now.getHours() * 60 + now.getMinutes() + now.getSeconds() / 60, i = -1;
+  xs.forEach(function(x, j){ if (mins(x.time) <= nm) i = j; });
+  if (i < 0) return {before: xs[0]};
+  var x = xs[i], st = mins(x.time), nx = xs[i + 1], en = nx ? mins(nx.time) : Math.min(1440, st + (dur(x.note) || 60));
+  if (!nx && nm >= en) return {after: true};
+  return {x: x, st: st, en: en, nx: nx, nm: nm}; }
+function nowLeft(n){ var left = Math.max(0, n.en - n.nm), m = Math.floor(left), sec = Math.floor((left - m) * 60);
+  return left >= 60 ? Math.floor(left / 60) + ":" + pad(m % 60) : pad(m) + ":" + pad(sec); }
+function nowCard(){ var n = nowSlot(); if (!n) return "";
+  if (n.before) return '<section class="plnow plnow0"><b>Day starts at ' + fmt(n.before.time) + '</b><small>' + esc_(n.before.text) + '</small></section>';
+  if (n.after) return '<section class="plnow plnow0"><b>Day done</b><small>Rest well.</small></section>';
+  var x = n.x, col = CAT_COL[x.cat] || "#5cc8ff", d = isDone(x), R = 84, L = 2 * Math.PI * R, f = Math.min(1, Math.max(0, (n.nm - n.st) / (n.en - n.st))), a = -Math.PI / 2 + f * 2 * Math.PI;
+  return '<section class="plnow" data-nowid="' + esc_(x.id) + '" style="--nc:' + col + '"><div class="plring"><svg viewBox="0 0 200 200" aria-hidden="true">' +
+    '<circle cx="100" cy="100" r="' + R + '" class="plrt"/><circle id="plNowArc" cx="100" cy="100" r="' + R + '" class="plra" stroke-dasharray="' + L.toFixed(1) + '" stroke-dashoffset="' + (L * (1 - f)).toFixed(1) + '" transform="rotate(-90 100 100)"/>' +
+    '<g id="plNowTip" transform="translate(' + (100 + R * Math.cos(a)).toFixed(1) + ' ' + (100 + R * Math.sin(a)).toFixed(1) + ')"><circle r="6" class="plping"/><path d="M0 -7L1.8 -2.2L7 -2L2.9 1.2L4.3 6.3L0 3.4L-4.3 6.3L-2.9 1.2L-7 -2L-1.8 -2.2Z" fill="#ffd166"/></g></svg>' +
+    '<div class="plrm"><b id="plNowLeft">' + nowLeft(n) + '</b><small>' + fmt(x.time) + '–' + fmt(pad(Math.floor(n.en / 60) % 24) + ":" + pad(n.en % 60)) + '</small></div></div>' +
+    '<h2>' + esc_(x.text) + '</h2>' + (x.note ? '<p class="plnn">' + esc_(x.note) + '</p>' : '') +
+    '<button type="button" class="pltick' + (d ? ' on' : '') + '" data-pid="' + esc_(x.id) + '" aria-pressed="' + d + '">' + (d ? 'Done ✓' : 'Tick when done') + '</button>' +
+    (n.nx ? '<p class="plnext">Next ' + fmt(n.nx.time) + ' · ' + esc_(n.nx.text) + '</p>' : '') + '</section>'; }
+setInterval(function(){ var c = document.querySelector("#planBody .plnow[data-nowid]"); if (!c || edit || form) return; clock();
+  var n = nowSlot(); if (!n || !n.x || n.x.id !== c.getAttribute("data-nowid")){ render(); return; }
+  var R = 84, L = 2 * Math.PI * R, f = Math.min(1, Math.max(0, (n.nm - n.st) / (n.en - n.st))), a = -Math.PI / 2 + f * 2 * Math.PI;
+  var t = document.getElementById("plNowLeft"); if (t) t.textContent = nowLeft(n);
+  var arc = document.getElementById("plNowArc"); if (arc) arc.setAttribute("stroke-dashoffset", (L * (1 - f)).toFixed(1));
+  var tip = document.getElementById("plNowTip"); if (tip) tip.setAttribute("transform", "translate(" + (100 + R * Math.cos(a)).toFixed(1) + " " + (100 + R * Math.sin(a)).toFixed(1) + ")"); }, 1000);
 /* ---- render ---- */
 function render(){ clock(); counted = [];
-  var h = '<div class="pltabs" role="tablist">' + TABS.map(function(t){ return '<button type="button" role="tab" data-ptab="' + t[0] + '" aria-selected="' + (t[0] === tab) + '">' + t[1] + '</button>'; }).join("") + '</div>';
+  var inMore = TAB_MAIN.indexOf(tab) < 0;
+  var h = '<div class="pltabs plmain" role="tablist">' + TABS.filter(function(t){ return TAB_MAIN.indexOf(t[0]) >= 0; }).map(function(t){ return '<button type="button" role="tab" data-ptab="' + t[0] + '" aria-selected="' + (t[0] === tab) + '">' + t[1] + '</button>'; }).join("") +
+    '<button type="button" role="tab" data-pmore="1" aria-selected="' + inMore + '" aria-expanded="' + (inMore || moreOpen) + '">More ▾</button></div>' +
+    (inMore || moreOpen ? '<div class="plmore">' + TABS.filter(function(t){ return TAB_MAIN.indexOf(t[0]) < 0; }).map(function(t){ return '<button type="button" data-ptab="' + t[0] + '" aria-pressed="' + (t[0] === tab) + '">' + t[1] + '</button>'; }).join("") + '</div>' : '');
   var v = "", sub = "";
-  if (tab === "today"){ sub = DAYN[TI] + ". The slot you're in now is outlined. Ticks clear each day."; v = habitsCard() + slots("r", true) + weekDay(TI, true);
+  if (tab === "today"){ sub = DAYN[TI] + ". The slot you're in now is outlined. Ticks clear each day."; v = (edit ? "" : nowCard()) + habitsCard() + slots("r", true) + weekDay(TI, true);
     var pd = planDay(); if (items._p && pd >= 1 && pd <= 4) v += sec("Piano, day " + pd, null, null, '<button type="button" class="btn plsm" data-ptab="piano">Open timer</button>') + '<div class="plitems">' + dayBlocks(pd).filter(pass).map(slotOrForm).join("") + '</div>';
-    v += importCard(); }
+    if (edit) v += importCard(); }
   else if (tab === "ideal"){ sub = "Your ideal morning. Overlaps are flagged. Ticks clear each day."; v = slots("i", false); }
   else if (tab === "week"){ sub = "Tap a task to tick it off. Ticks clear each Monday."; v = DAYS.map(function(d, i){ return weekDay(i, false); }).join(""); }
   else if (tab === "dance"){ sub = "Waltz with back-strengthening moves built in. Ticks clear each day."; v = danceView(); }
@@ -12235,10 +12315,11 @@ function render(){ clock(); counted = [];
       return sec(g, {k: "l", group: g}, "Add to " + g, hr ? '<button type="button" class="btn primary plsm" data-pact="guide-hair">🎧 Guide me</button>' : '') + '<div class="plitems">' + gx.map(slotOrForm).join("") + formHere({k: "l", group: g}) + '</div>' + (hr ? hairCard() : ''); }).join("") || '<p class="plempty">Your list is empty.</p>';
     if (edit) v += '<form class="plmini" id="plGrpForm"><input id="plGrpText" maxlength="40" placeholder="New group, like Travel" autocomplete="off"><button class="btn primary">Add group</button></form>'; }
   var tot = counted.length, dn = counted.filter(isDone).length;
-  h += '<div class="plhead"><p class="plsub">' + esc_(sub) + '</p><div class="plhb">' + (tab === "hair" ? '' : '<button type="button" class="btn plsm" data-pact="edit" aria-pressed="' + edit + '">' + (edit ? "Done" : "Edit") + '</button>') + '<button type="button" class="btn plsm" data-pact="clear">Clear ticks</button></div></div>' +
-    '<div class="plprog"><span><b>' + dn + '</b> of <b>' + tot + '</b> done</span><div class="plbar"><i style="width:' + (tot ? Math.round(dn / tot * 100) : 0) + '%"></i></div></div>' +
-    (tab === "hair" ? '' : '<div class="plchips' + (filter ? " f" : "") + '">' + Object.keys(CATS).map(function(k){ return '<button type="button" class="plchip pl-' + k + '" data-pf="' + k + '" aria-pressed="' + (filter === k) + '">' + CATS[k].e + ' ' + CATS[k].n + '</button>'; }).join("") + '</div>');
-  body.innerHTML = h + guideCard() + v + '<p class="plsub plfoot">HME home, CAR car, TRN train, OFF office, BDT bed. Saved on this device.</p>';
+  h += '<div class="plprog plprog2"><span><b>' + dn + '</b>/' + tot + '</span><div class="plbar"><i style="width:' + (tot ? Math.round(dn / tot * 100) : 0) + '%"></i></div>' +
+    (tab === "hair" ? '' : '<button type="button" class="btn plsm" data-pact="edit" aria-pressed="' + edit + '">' + (edit ? "Done" : "Edit") + '</button>') + '<button type="button" class="btn plsm" data-pact="clear">Clear</button></div>' +
+    (edit && sub ? '<p class="plsub">' + esc_(sub) + '</p>' : '') +
+    (tab === "hair" || !(edit || filter) ? '' : '<div class="plchips' + (filter ? " f" : "") + '">' + Object.keys(CATS).map(function(k){ return '<button type="button" class="plchip pl-' + k + '" data-pf="' + k + '" aria-pressed="' + (filter === k) + '">' + CATS[k].e + ' ' + CATS[k].n + '</button>'; }).join("") + '</div>');
+  body.innerHTML = h + guideCard() + v + (edit ? '<p class="plsub plfoot">HME home, CAR car, TRN train, OFF office, BDT bed. Saved on this device.</p>' : '');
   var st = body.querySelector('.pltabs [aria-selected="true"]'); if (st) st.parentNode.scrollLeft = Math.max(0, st.offsetLeft - st.parentNode.offsetLeft - 12);
   var f = document.getElementById("plText"); if (f && document.activeElement !== f) f.focus(); }
 function toast(msg, fn){ undo = fn || null; var t = document.getElementById("plToast"); if (!t){ t = document.createElement("div"); t.id = "plToast"; t.setAttribute("role", "status"); document.body.appendChild(t); }
@@ -12251,7 +12332,8 @@ body.addEventListener("click", function(e){
   var ex = e.target.closest("[data-pexp]"); if (ex){ var eid = ex.getAttribute("data-pexp"); open[eid] = !open[eid]; render(); return; }
   var t = e.target.closest("button"); if (!t) return; var ds = t.dataset, a = ds.pact;
   var ctx = musCtx && musCtx(); if (ctx && ctx.state === "suspended") ctx.resume();
-  if (ds.ptab){ setTab(ds.ptab); return; }
+  if (ds.ptab){ moreOpen = false; setTab(ds.ptab); return; }
+  if (ds.pmore){ moreOpen = !moreOpen; render(); return; }
   if (ds.pst){ var all = tickStep(ds.pst, +ds.i, sDone(Object.assign({id: ds.pst}, items[ds.pst])).indexOf(+ds.i) < 0); if (all){ toast("All steps done. " + items[ds.pst].text + " ticked."); say(SAY.stepsDone); } render(); return; }
   if (ds.pdph){ items._s.dphase = +ds.pdph; save(); form = null; render(); return; }
   if (ds.pg){ if (!G) return;
@@ -12815,6 +12897,16 @@ document.addEventListener("click", function(e){ var b = e.target.closest && e.ta
 window.AoiSaid = {list: function(){ return said.slice(); }};
 })();
 /* ---- end round 21 ---- */
+/* ---- Round 30: fewer words (Settings): hides descriptions, tips and hints, keeps titles ---- */
+(function(){
+  var K = "aoi_words_v1", v = "full"; try{ v = localStorage.getItem(K) || "full"; }catch(e){}
+  function apply(x){ v = x; document.body.classList.toggle("aoifew", v === "few");
+    Array.prototype.forEach.call(document.querySelectorAll("[data-words]"), function(b){ var on = b.getAttribute("data-words") === v; b.classList.toggle("on", on); b.setAttribute("aria-checked", on); b.setAttribute("role", "radio"); });
+    if (window.AoiHost && window.AoiHost.relayout) try{ window.AoiHost.relayout(); }catch(e){} }
+  document.addEventListener("click", function(e){ var b = e.target.closest && e.target.closest("[data-words]"); if (!b) return;
+    apply(b.getAttribute("data-words")); try{ localStorage.setItem(K, v); }catch(x){} });
+  if (document.body) apply(v); else document.addEventListener("DOMContentLoaded", function(){ apply(v); });
+})();
 /* ---- text size (Settings) ---- */
 (function(){
   var K = "aoi_textsize_v1", z = 1; try{ z = +localStorage.getItem(K) || 1; }catch(e){}
@@ -13614,7 +13706,7 @@ var GOAL_SHORTCUTS = [
   {re:/\b(ppl|pilot|fly|flying|flight|checkride|aviation)\b/i, label:"Become a Pilot", go:function(){ openTeacherLib("ppl", true); }},
   {re:/\b(japan|japanese)\b/i, label:"Speak Japanese on Your Trip", go:function(){ document.getElementById("hubCardJapan").click(); }},
   {re:/\b(cook|cooking|dish|dishes|recipe|food)\b/i, label:"Cook with Aoi", go:function(){ document.getElementById("hubCardCooking").click(); }},
-  {re:/\b(sell|sales|pitch|money|business)\b/i, label:"Sales Practice", go:function(){ document.getElementById("hubCardSales").click(); }},
+  {re:/\b(sell|sales|pitch|money|business)\b/i, label:"Pitch It to Me", go:function(){ openTeacherLib("sales", true); }},
   {re:/\b(travel|adventure|explore|geo|geography|map)\b/i, label:"Aoi's Day", go:function(){ document.getElementById("hubCardDaytrip").click(); }},
   {re:/\b(bio|biology|anatomy|body|knowledge|learn)\b/i, label:"General Knowledge", go:function(){ openSubject("gk"); }}
 ];

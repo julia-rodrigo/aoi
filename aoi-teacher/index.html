@@ -2837,7 +2837,7 @@ body.hubaoi.aoilight #aoiChoices button:not(.primary){background:#e8eefa!importa
 
 <script src="phrasebook/phrasebook.js"></script>
 <script src="grammar/japanese.js"></script>
-<script src="narration/narr.js"></script>
+<script src="narration/narr.js?b=31"></script>
 <script src="feedback/votes.js"></script>
 <script src="mouth/mouth.js"></script>
 <script src="images/maps/maps.js"></script>
@@ -5658,13 +5658,19 @@ function jpStopAudio(){
    lesson clips in grammar/jpaudio.js, and Aoi's narration in twelve narration/narraudio_N.js
    files, picked by the first hex digit of the clip name (0-1 in _0, 2-3 in _1...). */
 var clipBundleWaiters = {};
-function clipBundle(url, cb){
-  if (clipBundleWaiters[url] === true){ cb(); return; }
-  if (clipBundleWaiters[url]){ clipBundleWaiters[url].push(cb); return; }
-  clipBundleWaiters[url] = [cb];
-  var sc = document.createElement("script");
-  sc.src = url;
-  sc.onload = sc.onerror = function(){ var w = clipBundleWaiters[url]; clipBundleWaiters[url] = true; w.forEach(function(f){ f(); }); };
+/* Narration bundles carry AOI_NARR_VER (from narr.js) in their URL, so an offline cache can never
+   hand back a bundle from an older build that doesn't hold this build's clips. `fresh` skips every
+   cache: used once when a clip is still missing after its bundle loaded. */
+function clipBundle(url, cb, fresh){
+  var key = url + (fresh ? "#fresh" : "");
+  if (clipBundleWaiters[key] === true){ cb(); return; }
+  if (clipBundleWaiters[key]){ clipBundleWaiters[key].push(cb); return; }
+  clipBundleWaiters[key] = [cb];
+  var sc = document.createElement("script"), q = [];
+  if (/narraudio_/.test(url) && window.AOI_NARR_VER) q.push("v=" + AOI_NARR_VER);
+  if (fresh) q.push("r=" + Date.now());
+  sc.src = url + (q.length ? "?" + q.join("&") : "");
+  sc.onload = sc.onerror = function(){ var w = clipBundleWaiters[key]; clipBundleWaiters[key] = true; w.forEach(function(f){ f(); }); };
   document.head.appendChild(sc);
 }
 /* Loading her voice ahead. When a lesson starts, every clip it needs starts loading at once. Where
@@ -5691,14 +5697,15 @@ function preloadClips(paths){
     a.src = p; return a;
   });
 }
+var clipRetried = {};
 function jpFallback(audio, shouldPlay, onFail){
   var src = audio.getAttribute("src") || "", m = /audio\/(jp|narr)\/([0-9a-f]{12}\.mp3)$/.exec(src);
   if (!m) return false;
   var url = m[1] === "jp" ? "grammar/jpaudio.js" : "narration/narraudio_" + narrBundleNo(m[2]) + ".js";
-  clipBundle(url, function(){
+  clipBundle(url, function got(){
     var d = (window.JP_AUDIO_DATA && window.JP_AUDIO_DATA[m[2]]) || (window.NARR_AUDIO_DATA && window.NARR_AUDIO_DATA[m[2]]);
     if (audio.getAttribute("src") !== src) return;
-    if (!d){ if (onFail) onFail(); return; }
+    if (!d){ if (!clipRetried[url]){ clipRetried[url] = 1; clipBundle(url, got, true); } else if (onFail) onFail(); return; }
     clipMode = "bundle";
     audio.src = "data:audio/mpeg;base64," + d;
     if (shouldPlay()) audio.play().catch(function(){});

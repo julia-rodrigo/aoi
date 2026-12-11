@@ -1,11 +1,11 @@
-const CACHE_NAME = 'aoi-teacher-v47';
+const CACHE_NAME = 'aoi-teacher-v48';
 const CORE_ASSETS = [
   './',
   './index.html',
   './manifest.json',
   './phrasebook/phrasebook.js',
   './grammar/japanese.js',
-  './narration/narr.js',
+  './narration/narr.js?b=31',
   './feedback/votes.js',
   './mouth/mouth.js',
   './images/maps/maps.js',
@@ -48,11 +48,15 @@ self.addEventListener('activate', (event) => {
    real regression -- is worse than requiring a network hit. Static, content-stable assets (sprites,
    audio, icons) stay cache-first for real offline support, since those don't change between builds. */
 const NETWORK_FIRST = (url) => url.pathname.endsWith('index.html') || url.pathname.endsWith('/') ||
-  url.pathname.endsWith('manifest.json');
+  url.pathname.endsWith('manifest.json') || url.pathname.endsWith('narration/narr.js');
+/* Aoi's line index (narr.js) is network-first too: it changes every build, and the voice bundles
+   it points at carry its version in their URL (?v=), so a new index never meets an old bundle. */
 
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
   const url = new URL(event.request.url);
+  /* ?r= is a one-off fetch that skips every cache (a clip missing from its bundle); not stored. */
+  if (url.searchParams.has('r')) return;
   if (NETWORK_FIRST(url)) {
     event.respondWith(
       fetch(event.request).then((resp) => {

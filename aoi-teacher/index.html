@@ -2063,6 +2063,79 @@ body.hubaoi .contcard{border:0!important; background:none!important; box-shadow:
 /* form controls */
 body.hubaoi select{background:transparent!important; border:0!important; border-bottom:1px solid var(--ln2)!important; border-radius:0!important; color:var(--fg)!important;}
 body.hubaoi input[type=text], body.hubaoi input[type=search], body.hubaoi textarea:not(.trin){border-radius:0!important;}
+/* ---- Round 29: Aoi's buttons, v2 (both light and dark) ----
+   Main action: a blue-to-periwinkle pill with a soft glow. Others: glass pills with a thin blue edge.
+   Icon buttons: round glass, drawn icons. Settings checkboxes are switches. */
+body.hubaoi{--ac2:#9aa8ff; --glass:rgba(255,255,255,.04); --glass2:rgba(255,255,255,.08); --ac-line:rgba(92,200,255,.28); --ac-glow:rgba(92,200,255,.45); --ia:#ff9ecf; --fade:10,15,31;}
+svg .ia{fill:var(--ia,#ff9ecf); stroke:none;}
+body.hubaoi .btn.primary, body.hubaoi .trprimary, body.hubaoi #hubSearch button[type=submit], body.hubaoi #chatSendBtn, body.hubaoi #aoiChoices button.primary{
+  background:linear-gradient(135deg, var(--ac) 0%, var(--ac2) 100%)!important; color:var(--ac-ink)!important; border:0!important; border-radius:999px!important;
+  font-weight:700!important; box-shadow:0 6px 20px -8px var(--ac-glow), inset 0 1px 0 rgba(255,255,255,.35)!important; letter-spacing:.1px;}
+body.hubaoi .btn:not(.primary), body.hubaoi .pbtog, body.hubaoi .trbtn, body.hubaoi #aoiChoices button:not(.primary){
+  background:var(--glass)!important; color:var(--fg)!important; border:1px solid var(--ac-line)!important; border-radius:999px!important; font-weight:600!important; box-shadow:none!important;}
+body.hubaoi #aoiChoices{flex-wrap:wrap;} body.hubaoi #aoiChoices button{padding:7px 12px!important; white-space:nowrap; flex:1 1 auto!important; overflow:visible!important;}
+body.hubaoi .btn:active, body.hubaoi .pbtog:active, body.hubaoi .trbtn:active, body.hubaoi .trprimary:active, body.hubaoi #aoiChoices button:active, body.hubaoi #hubSearch button:active{transform:scale(.96);}
+@media (hover:hover){ body.hubaoi .btn:not(.primary):hover, body.hubaoi .pbtog:hover, body.hubaoi .trbtn:hover{background:var(--glass2)!important; border-color:var(--ac-edge)!important;} }
+body.hubaoi .btn.tgo:not(.primary){color:var(--ac)!important;}
+body.hubaoi #aoiChoices button{padding:8px 12px!important; font-size:13px!important; white-space:nowrap;}
+/* round icon buttons in the header and the panels */
+body.hubaoi #top .navbtn, body.hubaoi #top .themebtn, body.hubaoi .panelHeadBtns .navbtn{
+  width:36px!important; height:36px!important; min-width:36px; padding:0!important; display:inline-grid; place-items:center; border-radius:50%!important;
+  background:var(--glass)!important; border:1px solid var(--ac-line)!important; color:var(--ac)!important; box-shadow:none!important; font-size:14px;}
+body.hubaoi #top .navbtn[hidden], body.hubaoi #top .themebtn[hidden]{display:none!important;}
+body.hubaoi #top .navbtn .hbi, body.hubaoi #top .themebtn .hbi, body.hubaoi .panelHeadBtns .hbi{width:18px; height:18px;}
+body.hubaoi #top .navbtn:active, body.hubaoi #top .themebtn:active, body.hubaoi .panelHeadBtns .navbtn:active{transform:scale(.92); box-shadow:0 0 14px var(--ac-glow)!important;}
+body.hubaoi #top .speedbtn{font-family:"IBM Plex Mono",ui-monospace,monospace!important; font-size:12px!important; font-weight:600;}
+body.hubaoi #themeToggle{display:none!important;}
+/* sheets (Settings, chat, transcripts): soft glass, no hard rule under the title */
+body.hubaoi .overlayPanel{background:color-mix(in srgb, var(--rsurf) 94%, transparent)!important; border:1px solid var(--ac-line)!important; border-radius:22px 22px 0 0!important; box-shadow:0 -12px 40px -12px rgba(0,0,0,.5)!important; backdrop-filter:blur(10px);}
+body.hubaoi .overlayPanel .panelHead{border-bottom:0!important; background:none!important;}
+body.hubaoi .overlayPanel .panelTitle{font-weight:700; letter-spacing:-.2px;}
+body.hubaoi .settingsField > label, body.hubaoi .settingsField > .lbl{font-family:"IBM Plex Mono",ui-monospace,monospace; letter-spacing:.14em; text-transform:uppercase; font-size:10.5px; color:var(--ac);}
+/* switches instead of tick boxes */
+body.hubaoi .overlayPanel input[type=checkbox]{appearance:none; -webkit-appearance:none; width:38px!important; height:22px; border-radius:999px; background:var(--glass2); border:1px solid var(--ac-line); position:relative; cursor:pointer; vertical-align:middle; margin-right:8px; transition:background .2s; flex:none;}
+body.hubaoi .overlayPanel input[type=checkbox]::after{content:""; position:absolute; top:2px; left:2px; width:16px; height:16px; border-radius:50%; background:var(--muted); transition:transform .2s, background .2s;}
+body.hubaoi .overlayPanel input[type=checkbox]:checked{background:var(--ac-soft); border-color:var(--ac-edge);}
+body.hubaoi .overlayPanel input[type=checkbox]:checked::after{transform:translateX(16px); background:var(--ac); box-shadow:0 0 8px var(--ac-glow);}
+/* inputs */
+body.hubaoi .overlayPanel input[type=text], body.hubaoi .overlayPanel input[type=password], body.hubaoi #chatInput{background:var(--glass)!important; border:1px solid var(--ac-line)!important; border-radius:14px!important; color:var(--fg)!important;}
+/* quiz answers: glass rows with a thin edge */
+body.hubaoi .choice{background:var(--glass)!important; border:1px solid var(--ac-line)!important; border-radius:16px!important; color:var(--fg)!important; box-shadow:none!important;}
+body.hubaoi .choice.correct, body.hubaoi .choice.is-correct{border-color:#8fe3d0!important; background:rgba(143,227,208,.12)!important;}
+body.hubaoi .choice.wrong, body.hubaoi .choice.is-wrong{border-color:#ff9ecf!important; background:rgba(255,158,207,.10)!important;}
+/* headings that still used the old condensed font */
+body.hubaoi #view-subject-home h2, body.hubaoi #view-subject-home h3.sechead, body.hubaoi .sechead{font-family:"IBM Plex Mono",ui-monospace,monospace!important; font-size:11px!important; letter-spacing:.14em!important; text-transform:uppercase; color:var(--ac)!important; font-weight:600!important;}
+/* chat bubble button */
+body.hubaoi #chatFab{background:linear-gradient(135deg, var(--ac), var(--ac2))!important; box-shadow:0 6px 20px -6px var(--ac-glow)!important; border:0!important;}
+/* Home: each row's node is now its own drawn icon inside a soft ring on the rail */
+body.hubaoi #view-hub .hubcard.g-card .hic{width:36px!important; height:36px!important;}
+body.hubaoi #view-hub .hubcard.g-card .hic::after{display:none!important;}
+body.hubaoi #view-hub .hubcard.g-card .hic::before{inset:0!important; background:var(--rbg)!important; border:1.5px solid color-mix(in srgb, var(--rc,var(--rg)) 70%, transparent); box-shadow:0 0 12px -2px color-mix(in srgb, var(--rc,var(--rg)) 55%, transparent);}
+body.hubaoi #view-hub .hubcard.g-card .hic svg{display:block!important; position:relative; z-index:1; width:19px!important; height:19px!important; color:var(--rc,var(--rg));}
+body.hubaoi #view-hub .hubgrid::before{left:21px!important;}
+body.hubaoi #view-hub .hubcard.g-card:hover .hic svg{transform:scale(1.1); transition:transform .25s;}
+/* Learn cards and other drawn icons pick up the sparkle colour too */
+body.hubaoi .modcard svg, body.hubaoi .hic svg{overflow:visible;}
+
+/* ---- Round 29: Aoi's look in light mode ---- */
+body.hubrail.hubaoi.aoilight{--rg:#1478c8; --rsel:#14213d; --rbg:#eef4ff; --rbg2:#e3ecfa; --rsurf:#ffffff; --bg:#eef4ff; --surface:#ffffff; --surface-2:#e3ecfa;
+  --fg:#14213d; --muted:#5a6684; --line:#14213d1f; --accent:#1478c8; --accent-2:#1478c8; --accent-fg:#ffffff; --bubble-line:#1478c833; --bubble-bg:rgba(255,255,255,.86);
+  --ac:#1478c8; --ac2:#6f7cf0; --ac-ink:#ffffff; --ac-soft:rgba(20,120,200,.10); --ac-edge:rgba(20,120,200,.45); --ln2:rgba(20,33,61,.16);
+  --glass:rgba(255,255,255,.72); --glass2:#ffffff; --ac-line:rgba(20,120,200,.22); --ac-glow:rgba(20,120,200,.35); --ia:#e0559a; --fade:238,244,255;}
+body.hubaoi.aoilight{background:#eef4ff;}
+body.hubaoi.aoilight #rcSky circle{fill:#4a74c4!important;}
+body.hubaoi.aoilight #rcSky{opacity:.55;}
+body.hubaoi #top::after{background:linear-gradient(to bottom, rgba(var(--fade),.94) 0%, rgba(var(--fade),.8) 62%, rgba(var(--fade),0) 100%)!important;}
+body.hubaoi.aoilight #view-hub .hubgrid::before{background:#c6d3ea!important;}
+body.hubaoi.aoilight #view-hub .hubcard.g-card::after{color:#9aa6bf!important;}
+body.hubaoi.aoilight #view-hub .hubcard.g-card:hover{background:#14213d08!important;}
+body.hubaoi.aoilight .overlayPanel{box-shadow:0 -12px 40px -16px rgba(20,33,61,.25)!important;}
+body.hubaoi.aoilight #trBody .trkana, body.hubaoi.aoilight #trBody .trr{color:#c2407f;}
+body.hubaoi.aoilight .ptag{background:rgba(255,255,255,.75)!important; color:#14213d!important;}
+body.hubaoi.aoilight #sub{background:rgba(255,255,255,.94)!important; color:#14213d!important; box-shadow:0 8px 28px -10px rgba(20,33,61,.35)!important; border:1px solid #d6e0f2!important;}
+body.hubaoi.aoilight #sub *:not(button):not(#who){color:inherit;}
+body.hubaoi.aoilight #who{color:#1478c8!important;}
+body.hubaoi.aoilight #aoiChoices button:not(.primary){background:#e8eefa!important; color:#14213d!important;}
 </style>
 </head><body data-view="hub">
 
@@ -2110,19 +2183,19 @@ body.hubaoi input[type=text], body.hubaoi input[type=search], body.hubaoi textar
     <h2 class="hubsec g-care" data-jp="からだ">Body &amp; care</h2>
     <div class="hubgrid">
       <button class="hubcard g-card g-life" id="hubCardHair" type="button">
-        <span class="hic" data-ico="heart"></span><span class="hbody"><small>Hair care</small><h3>Hair Care with Aoi</h3><p>Your reminders, and wash day talked through step by step.</p></span>
+        <span class="hic" data-ico="hair"></span><span class="hbody"><small>Hair care</small><h3>Hair Care with Aoi</h3><p>Your reminders, and wash day talked through step by step.</p></span>
       </button>
       <button class="hubcard g-card g-sci" id="hubCardBody" type="button">
-        <span class="hic" data-ico="person"></span><span class="hbody"><small>Body &amp; Vitamins</small><h3>How Your Body Works</h3><p>Vitamins, molecules, hair and food, with drawings.</p></span>
+        <span class="hic" data-ico="molecule"></span><span class="hbody"><small>Body &amp; Vitamins</small><h3>How Your Body Works</h3><p>Vitamins, molecules, hair and food, with drawings.</p></span>
       </button>
     </div>
     <h2 class="hubsec g-fly" data-jp="まなぶ">Learn</h2>
     <div class="hubgrid">
       <button class="hubcard g-card g-fly" id="hubCardTeacher" type="button">
-        <span class="hic" data-ico="book"></span><span class="hbody"><small>Teacher</small><h3>Learn with Aoi</h3><p>Every lesson, in folders.</p></span>
+        <span class="hic" data-ico="cap"></span><span class="hbody"><small>Teacher</small><h3>Learn with Aoi</h3><p>Every lesson, in folders.</p></span>
       </button>
       <button class="hubcard g-card g-mus" id="hubCardQuiz" type="button">
-        <span class="hic" data-ico="check"></span><span class="hbody"><small>Quiz</small><h3>Test Yourself</h3><p>Practise by topic or take a timed test.</p></span>
+        <span class="hic" data-ico="quiz"></span><span class="hbody"><small>Quiz</small><h3>Test Yourself</h3><p>Practise by topic or take a timed test.</p></span>
       </button>
     </div>
     <h2 class="hubsec g-jp" data-jp="れんしゅう">Practise with Aoi</h2>
@@ -2134,7 +2207,7 @@ body.hubaoi input[type=text], body.hubaoi input[type=search], body.hubaoi textar
         <span class="hic" data-ico="torii"></span><span class="hbody"><small>Japan Travel</small><h3>Speak Japanese on Your Trip</h3><p>Phrases for shops, trains and restaurants, voiced.</p></span>
       </button>
       <button class="hubcard g-card g-jp" id="hubCardVocal" type="button">
-<span class="hic" data-ico="note"></span><span class="hbody"><small>Vocal Studio</small><h3>Train Your Voice</h3><p>Warm up, match pitch and sing.</p></span>
+<span class="hic" data-ico="mic"></span><span class="hbody"><small>Vocal Studio</small><h3>Train Your Voice</h3><p>Warm up, match pitch and sing.</p></span>
 </button>
       <button class="hubcard g-card g-jp" id="hubCardSinging" type="button">
         <span class="hic" data-ico="note"></span><span class="hbody"><small>Singing</small><h3>Japanese Pronunciation</h3><p>Sing the vowels and sounds with Aoi.</p></span>
@@ -2143,13 +2216,13 @@ body.hubaoi input[type=text], body.hubaoi input[type=search], body.hubaoi textar
         <span class="hic" data-ico="pot"></span><span class="hbody"><small>Cooking</small><h3>Cook with Aoi</h3><p>She says every step while you cook.</p></span>
       </button>
       <button class="hubcard g-card g-life" id="hubCardSales" type="button">
-        <span class="hic" data-ico="chat"></span><span class="hbody"><small>Sales Practice</small><h3>Pitch It to Me</h3><p>Answer a real customer's objection.</p></span>
+        <span class="hic" data-ico="pitch"></span><span class="hbody"><small>Sales Practice</small><h3>Pitch It to Me</h3><p>Answer a real customer's objection.</p></span>
       </button>
     </div>
     <h2 class="hubsec g-side" data-jp="よこに">On the side</h2>
     <div class="hubgrid hubside">
       <button class="hubcard g-card g-life" id="hubCardPlan" type="button">
-<span class="hic" data-ico="check"></span><span class="hbody"><small>My Plan</small><h3>Plan My Day with Aoi</h3><p>Your planner, there when you want it.</p></span>
+<span class="hic" data-ico="calendar"></span><span class="hbody"><small>My Plan</small><h3>Plan My Day with Aoi</h3><p>Your planner, there when you want it.</p></span>
 </button>
     </div>
   </div>
@@ -3570,26 +3643,28 @@ function missedQuestions(subject){
     .sort(function(a, b){ return (missCounts[b.id] || 0) - (missCounts[a.id] || 0); });
 }
 
-/* ---------- theme ---------- */
-function applyTheme(mode){
-  var root = document.documentElement;
-  root.setAttribute("data-theme", mode === "dark" ? "dark" : "light");
+/* ---------- theme ----------
+   Round 29: one setting for every look: Dark (default), Light, or follow the phone. Aoi's look has
+   its own light palette (body.aoilight). Saved on this device. */
+var MODE_KEY = "aoi_mode_v1";
+function curMode(){ var m = "dark"; try{ m = localStorage.getItem(MODE_KEY) || "dark"; }catch(e){} return (m === "light" || m === "auto") ? m : "dark"; }
+function resolvedMode(){ var m = curMode(); if (m === "auto") return (window.matchMedia && matchMedia("(prefers-color-scheme: light)").matches) ? "light" : "dark"; return m; }
+function applyTheme(){
+  var r = resolvedMode(), root = document.documentElement;
+  root.setAttribute("data-theme", r);
+  if (document.body) document.body.classList.toggle("aoilight", r === "light");
+  var meta = document.querySelector('meta[name="theme-color"]'); if (meta) meta.setAttribute("content", r === "light" ? "#eef4ff" : "#0a0f1f");
   var btn = document.getElementById("themeToggle");
-  btn.innerHTML = mode === "dark" ? "&#9789;" : "&#9728;";
-  btn.setAttribute("aria-label", mode === "dark" ? "Switch to light theme" : "Switch to dark, pixel theme");
+  if (btn){ btn.innerHTML = typeof hbIco === "function" ? hbIco(r === "dark" ? "moon" : "sun") : (r === "dark" ? "&#9789;" : "&#9728;"); btn.setAttribute("aria-label", r === "dark" ? "Switch to light mode" : "Switch to dark mode"); }
+  var m = curMode();
+  Array.prototype.forEach.call(document.querySelectorAll("[data-mode]"), function(x){ var on = x.getAttribute("data-mode") === m; x.classList.toggle("on", on); x.setAttribute("role", "radio"); x.setAttribute("aria-checked", on); });
 }
+function setMode(m){ try{ localStorage.setItem(MODE_KEY, m); }catch(e){} applyTheme(); }
 function initTheme(){
-  var saved = "light";
-  try{ saved = localStorage.getItem(THEME_KEY) || "light"; }catch(e){}
-  applyTheme(saved);
+  applyTheme();
+  try{ matchMedia("(prefers-color-scheme: light)").addEventListener("change", function(){ if (curMode() === "auto") applyTheme(); }); }catch(e){}
 }
-function cycleTheme(){
-  var cur = "light";
-  try{ cur = localStorage.getItem(THEME_KEY) || "light"; }catch(e){}
-  var next = cur === "light" ? "dark" : "light";
-  try{ localStorage.setItem(THEME_KEY, next); }catch(e){}
-  applyTheme(next);
-}
+function cycleTheme(){ setMode(resolvedMode() === "light" ? "dark" : "light"); }
 
 
 /* ---------- utils ---------- */
@@ -4826,7 +4901,7 @@ document.getElementById("lessonPrev").addEventListener("click", function(){
 function setLessonPlaying(p){
   lessonPlaying = p;
   var btn = document.getElementById("lessonPlayBtn");
-  if (btn){ btn.innerHTML = p ? "&#10074;&#10074;" : "&#9654;"; btn.setAttribute("aria-label", p ? "Pause" : "Play"); }
+  if (btn){ btn.innerHTML = hbIco(p ? "pause" : "play"); btn.setAttribute("aria-label", p ? "Pause" : "Play"); }
   if (p){
     if ($tutorAudio.src && !$tutorAudio.ended) $tutorAudio.play().catch(function(){});
     if (!teacherEnded) scheduleTeacherAdvance(TUTOR_LESSON[tutorIdx].text.length);
@@ -5049,7 +5124,7 @@ function playLesson(lesson){
   document.getElementById("teacherReplayBtn").hidden = !lesson.beats.some(function(b){ return b.audio || b.sound || b.say || narrFor(b.text); });
   lessonPlaying = !lesson.manual;
   var btn = document.getElementById("lessonPlayBtn");
-  btn.innerHTML = lessonPlaying ? "&#10074;&#10074;" : "&#9654;";
+  btn.innerHTML = hbIco(lessonPlaying ? "pause" : "play");
   btn.setAttribute("aria-label", lessonPlaying ? "Pause" : "Play");
   tutorRenderBeat();
 }
@@ -5090,10 +5165,20 @@ var ICON_PATHS = {
   car:'<path d="M3 16v-3l2.2-5.2A2 2 0 0 1 7 6.5h10a2 2 0 0 1 1.8 1.3L21 13v3"/><path d="M3 13h18"/><rect x="3" y="13" width="18" height="4" rx="1"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/>',
   cell:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M6.5 8.5h.01M17 15.5h.01M8 16.5h.01"/>'
 };
+/* ---- Round 29: Aoi's own icons: one line style with a small pink sparkle ---- */
+Object.assign(ICON_PATHS, {"book": "<path d=\"M3 5.5c3-1.2 6-1 9 1 3-2 6-2.2 9-1v13c-3-1.2-6-1-9 1-3-2-6-2.2-9-1z\"/><path d=\"M12 6.5v13\"/><path class=\"ia\" d=\"M19.6 0.6L20.2 2L21.6 2.6L20.2 3.2L19.6 4.6L19 3.2L17.6 2.6L19 2Z\"/>", "chat": "<path d=\"M5 4.5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-7.5L7 20v-3.5H5a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2z\"/><circle class=\"ia\" cx=\"8\" cy=\"10.5\" r=\"1.15\"/><circle class=\"ia\" cx=\"12\" cy=\"10.5\" r=\"1.15\"/><circle class=\"ia\" cx=\"16\" cy=\"10.5\" r=\"1.15\"/>", "globe": "<circle cx=\"11\" cy=\"13\" r=\"8\"/><path d=\"M3 13h16\"/><path d=\"M11 5c2.4 2.3 3.6 5 3.6 8s-1.2 5.7-3.6 8c-2.4-2.3-3.6-5-3.6-8s1.2-5.7 3.6-8z\"/><path class=\"ia\" d=\"M20 1.4L20.78 3.22L22.6 4L20.78 4.78L20 6.6L19.22 4.78L17.4 4L19.22 3.22Z\"/>", "hair": "<path d=\"M6.5 3c-2 4 2 6 0 10s1 6.5 3 8\"/><path d=\"M11.5 3c-2 4 2 6 0 10s1 6.5 3 8\"/><path d=\"M16.5 3c-2 4 2 6 0 10s1 6.5 3 8\"/><path class=\"ia\" d=\"M20.6 4.8L21.26 6.34L22.8 7L21.26 7.66L20.6 9.2L19.94 7.66L18.4 7L19.94 6.34Z\"/>", "molecule": "<circle cx=\"12\" cy=\"7\" r=\"3\"/><circle cx=\"5.8\" cy=\"17.2\" r=\"2.6\"/><circle cx=\"18.2\" cy=\"17.2\" r=\"2.6\"/><path d=\"M10.4 9.6 7.2 14.9M13.6 9.6l3.2 5.3M8.4 17.2h7.2\"/><circle class=\"ia\" cx=\"12\" cy=\"7\" r=\"1.3\"/>", "cap": "<path d=\"M2.5 9 12 4.5 21.5 9 12 13.5z\"/><path d=\"M6.5 11.2v4.3c1.6 1.6 3.4 2.4 5.5 2.4s3.9-.8 5.5-2.4v-4.3\"/><path d=\"M21.5 9v5.5\"/><path class=\"ia\" d=\"M21.5 16L22.1 17.4L23.5 18L22.1 18.6L21.5 20L20.9 18.6L19.5 18L20.9 17.4Z\"/>", "quiz": "<circle cx=\"11\" cy=\"13\" r=\"8\"/><path d=\"m7.4 13.2 2.6 2.6 5.2-5.6\"/><path class=\"ia\" d=\"M19.8 1.4L20.58 3.22L22.4 4L20.58 4.78L19.8 6.6L19.02 4.78L17.2 4L19.02 3.22Z\"/>", "calendar": "<rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15.5\" rx=\"3\"/><path d=\"M3.5 10h17M8 3v4M16 3v4\"/><path class=\"ia\" d=\"M12 12.4L12.87 14.43L14.9 15.3L12.87 16.17L12 18.2L11.13 16.17L9.1 15.3L11.13 14.43Z\"/>", "mic": "<rect x=\"9\" y=\"3\" width=\"6\" height=\"11\" rx=\"3\"/><path d=\"M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7\"/><path class=\"ia\" d=\"M20 2.5L20.6 3.9L22 4.5L20.6 5.1L20 6.5L19.4 5.1L18 4.5L19.4 3.9Z\"/>", "note": "<path d=\"M9 18V5.5L20 3v12.5\"/><circle cx=\"6.5\" cy=\"18\" r=\"2.5\"/><circle cx=\"17.5\" cy=\"15.5\" r=\"2.5\"/><path class=\"ia\" d=\"M4 2.8L4.66 4.34L6.2 5L4.66 5.66L4 7.2L3.34 5.66L1.8 5L3.34 4.34Z\"/>", "pot": "<path d=\"M4 10.5h16v4.5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z\"/><path d=\"M2 10.5h20\"/><path d=\"M9 3.6c-.7 1 .7 2 0 3.2M12 3c-.7 1 .7 2 0 3.2M15 3.6c-.7 1 .7 2 0 3.2\"/>", "pitch": "<path d=\"M3.5 9.8v4.4h3l8 4.6V5.2l-8 4.6z\"/><path d=\"M6.5 14.2 7.8 19h2.8l-1.1-4.4\"/><path class=\"ia\" d=\"M19 5.7L19.69 7.31L21.3 8L19.69 8.69L19 10.3L18.31 8.69L16.7 8L18.31 7.31Z\"/><path class=\"ia\" d=\"M20.6 13.1L21.05 14.15L22.1 14.6L21.05 15.05L20.6 16.1L20.15 15.05L19.1 14.6L20.15 14.15Z\"/>", "torii": "<path d=\"M2.8 5.2c3 .9 6.1 1.4 9.2 1.4s6.2-.5 9.2-1.4\"/><path d=\"M4.5 9.8h15\"/><path d=\"M7 6.8V21M17 6.8V21M12 6.7v3.1\"/><circle class=\"ia\" cx=\"12\" cy=\"15.5\" r=\"1.8\"/>", "heart": "<path d=\"M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z\"/><path class=\"ia\" d=\"M19.8 1.8L20.4 3.2L21.8 3.8L20.4 4.4L19.8 5.8L19.2 4.4L17.8 3.8L19.2 3.2Z\"/>", "person": "<circle cx=\"11\" cy=\"8\" r=\"3.5\"/><path d=\"M4 20.5c.6-3.9 3.3-6 7-6s6.4 2.1 7 6\"/><path class=\"ia\" d=\"M19.6 2L20.2 3.4L21.6 4L20.2 4.6L19.6 6L19 4.6L17.6 4L19 3.4Z\"/>", "star": "<path d=\"M11 4.2l2.4 4.9 5.4.8-3.9 3.8.9 5.4L11 16.6l-4.8 2.5.9-5.4-3.9-3.8 5.4-.8z\"/><path class=\"ia\" d=\"M20.2 1.8L20.74 3.06L22 3.6L20.74 4.14L20.2 5.4L19.66 4.14L18.4 3.6L19.66 3.06Z\"/>", "search": "<circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"M20 20l-4.6-4.6\"/><path class=\"ia\" d=\"M10.5 8.1L11.22 9.78L12.9 10.5L11.22 11.22L10.5 12.9L9.78 11.22L8.1 10.5L9.78 9.78Z\"/>", "bulb": "<path d=\"M9 17.5h6M10 21h4\"/><path d=\"M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.4 1.1 2.2v1h5v-1c0-.8.4-1.6 1.1-2.2A6 6 0 0 0 12 3z\"/><path class=\"ia\" d=\"M12 7.1L12.63 8.57L14.1 9.2L12.63 9.83L12 11.3L11.37 9.83L9.9 9.2L11.37 8.57Z\"/>", "check": "<circle cx=\"11\" cy=\"13\" r=\"8\"/><path d=\"m7.4 13.2 2.6 2.6 5.2-5.6\"/><path class=\"ia\" d=\"M19.8 1.4L20.58 3.22L22.4 4L20.58 4.78L19.8 6.6L19.02 4.78L17.2 4L19.02 3.22Z\"/>", "cloud": "<path d=\"M7 18.5h10a4 4 0 0 0 .6-8 5.5 5.5 0 0 0-10.6 1.5A3.3 3.3 0 0 0 7 18.5z\"/><path class=\"ia\" d=\"M20 2.1L20.57 3.43L21.9 4L20.57 4.57L20 5.9L19.43 4.57L18.1 4L19.43 3.43Z\"/>", "lang": "<path d=\"M4 5h9\"/><path d=\"M8.5 3v2\"/><path d=\"M11 5c-.8 3.6-3.2 6.4-7 8\"/><path d=\"M6 8.5c1.2 1.8 2.8 3.2 4.8 4\"/><path d=\"M13 21l4-9 4 9\"/><path d=\"M14.4 18h5.2\"/><path class=\"ia\" d=\"M20.5 2.5L21.1 3.9L22.5 4.5L21.1 5.1L20.5 6.5L19.9 5.1L18.5 4.5L19.9 3.9Z\"/>"});
+var HB_ICONS = {"back": "<path d=\"M19 12H5\"/><path d=\"M11 6l-6 6 6 6\"/>", "replay": "<path d=\"M4 9.5h3.5L12 6v12l-4.5-3.5H4z\"/><path d=\"M15.5 9.5a3.5 3.5 0 0 1 0 5M18 7a7 7 0 0 1 0 10\"/>", "transcript": "<path d=\"M6 3.5h9l3 3v14H6z\"/><path d=\"M9 10h6M9 13.5h6M9 17h4\"/>", "flag": "<path d=\"M6 21V4\"/><path d=\"M6 4.5c4-2 7 2 12 0v8c-5 2-8-2-12 0\"/>", "play": "<path d=\"M8 5.5v13l10.5-6.5z\" fill=\"currentColor\"/>", "pause": "<path d=\"M8.5 5.5v13M15.5 5.5v13\" stroke-width=\"3\"/>", "motion": "<path d=\"M10 6.5L11.95 11.05L16.5 13L11.95 14.95L10 19.5L8.05 14.95L3.5 13L8.05 11.05Z\"/><path class=\"ia\" d=\"M18.5 2.9L19.28 4.72L21.1 5.5L19.28 6.28L18.5 8.1L17.72 6.28L15.9 5.5L17.72 4.72Z\"/>", "settings": "<path d=\"M4 7h9M17 7h3M4 17h3M11 17h9\"/><circle cx=\"15\" cy=\"7\" r=\"2.2\"/><circle cx=\"9\" cy=\"17\" r=\"2.2\"/>", "sun": "<circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4\"/>", "moon": "<path d=\"M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z\"/><path class=\"ia\" d=\"M17 3.2L17.54 4.46L18.8 5L17.54 5.54L17 6.8L16.46 5.54L15.2 5L16.46 4.46Z\"/>", "close": "<path d=\"M6.5 6.5l11 11M17.5 6.5l-11 11\"/>"};
+function hbIco(n){ return '<svg class="hbi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (HB_ICONS[n] || "") + '</svg>'; }
+function hbIcons(){
+  var map = {btnBack:"back", teacherReplayBtn:"replay", teacherTranscriptBtn:"transcript", quizTranscriptBtn:"transcript", lessonReportBtn:"flag", rcMotBtn:"motion", settingsBtn:"settings", chatSettingsBtn:"settings"};
+  Object.keys(map).forEach(function(id){ var b = document.getElementById(id); if (b) b.innerHTML = hbIco(map[id]); });
+  Array.prototype.forEach.call(document.querySelectorAll('.panelHeadBtns button[id$="CloseBtn"]'), function(b){ b.innerHTML = hbIco("close"); });
+}
+hbIcons(); if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", hbIcons); else setTimeout(hbIcons, 0);
 function ico(name){
   var fill = name === "plane";
   return '<svg viewBox="0 0 24 24" fill="' + (fill ? 'currentColor' : 'none') + '" stroke="' + (fill ? 'none' : 'currentColor') +
-    '" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (ICON_PATHS[name] || ICON_PATHS.book) + '</svg>';
+    '" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (ICON_PATHS[name] || ICON_PATHS.book) + '</svg>';
 }
 var CAT_ICON = {regs:"doc", airspace:"layers", wx:"cloud", aero:"plane", sys:"gear", perf:"gauge", nav:"compass", human:"person",
   instr:"dial", comm:"headset", airport:"runway", emg:"warn",
@@ -10829,7 +10914,7 @@ var TEACHER_SECTIONS = [
      .concat(BASS_PATTERNS.map(function(d){ return {title:d.name, icon:"note", meta:"bass line \u00b7 play along", start:function(){ openGroove({prog: "komuro", you: "bass", bass: d.id, bpm: 84}); }}; })); }},
   {id:"survival", title:"Survival Skills", icon:"star", blurb:"Calm first, then water, warmth, fire, finding your way, first aid, earthquakes and tsunami, and Japan's bears and hornets.",
    modules:function(){ return infoModules(SURVIVAL, "surv", "Survival"); }},
-  {id:"bodysci", title:"Body & Vitamins", icon:"heart", blurb:"How vitamins work, how molecules are built, reading a vitamin's structure, hair from the inside, and what's on your plate.",
+  {id:"bodysci", title:"Body & Vitamins", icon:"molecule", blurb:"How vitamins work, how molecules are built, reading a vitamin's structure, hair from the inside, and what's on your plate.",
    modules:function(){ return infoModules(BODYSCI, "bio", "Body"); }},
   {id:"inventions", title:"Inventions & New Tech", icon:"bulb", blurb:"The inventions that changed the world, how to get a patent, and the new technologies to watch.",
    modules:function(){ return infoModules(INVENT, "inv", "Inventions"); }},
@@ -11974,6 +12059,15 @@ document.addEventListener("click", function(e){ var x = e.target.closest && e.ta
 apply();
 })();
 /* ---- end round 20b ---- */
+/* Round 29: Light or dark, in Settings, right above Look */
+(function(){
+  var lk = document.getElementById("setLook"); if (!lk) return;
+  var f = document.createElement("div"); f.className = "settingsField"; f.id = "setMode";
+  f.innerHTML = '<label>Light or dark</label><div class="pbseg pb3" role="radiogroup" aria-label="Light or dark"><button type="button" data-mode="dark">Dark</button><button type="button" data-mode="light">Light</button><button type="button" data-mode="auto">Like my phone</button></div>';
+  lk.parentNode.insertBefore(f, lk);
+  document.addEventListener("click", function(e){ var x = e.target.closest && e.target.closest("[data-mode]"); if (x) setMode(x.getAttribute("data-mode")); });
+  applyTheme();
+})();
 /* ---------- Round 24: Railway Constellation motion (her railway-constellation-ui skill) ----------
    Only in the Railway look. Animation level: none / little / normal (default) / extra, saved on this
    device; prefers-reduced-motion turns it all off. A seeded starry sky with twinkles sits behind

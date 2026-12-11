@@ -1841,10 +1841,7 @@ body.hubrail:not([data-motion="none"]) :is(.hubcard,.btn,.plit,.plremi,.plhab,.c
 #view-hub[data-tab="clock"] .yw, #view-hub[data-tab="year"] .aw{display:none;}
 #view-hub > .hubsearch:nth-child(2){margin-top:0;}
 /* the year tab: the whole year, this month big on top */
-.ywmonths .ywm.now{grid-column:1/-1; order:-1; padding:8px 10px;}
-.ywmonths .ywm.now h4{font-size:14px; margin-bottom:6px;}
-.ywmonths .ywm.now .ywg{gap:4px 2px;} .ywmonths .ywm.now .ywg i{font-size:13px; line-height:30px;}
-.ywmonths .ywm.now .ywg i.x::before, .ywmonths .ywm.now .ywg i.x::after{width:20px; height:2.5px; margin:-1.25px 0 0 -10px;}
+.ywmonths .ywm.now{padding:5px;}
 /* Railway looks: tabs like Railway's, mono with an underline */
 body.hubrail .hubtabs button, body.hubrail .pltabs button{font:600 11px var(--font-mono)!important; letter-spacing:.12em; text-transform:uppercase; background:none!important; border:0!important; border-bottom:2px solid transparent!important; border-radius:0!important; color:var(--muted)!important; padding:10px 0!important; min-height:0!important; box-shadow:none!important;}
 body.hubrail .hubtabs button[aria-selected="true"], body.hubrail .pltabs button[aria-selected="true"]{color:var(--rg)!important; border-bottom-color:var(--rg)!important;}
@@ -2074,6 +2071,45 @@ body.hubaoi .btn.primary, body.hubaoi .trprimary, body.hubaoi #hubSearch button[
 body.hubaoi .btn:not(.primary), body.hubaoi .pbtog, body.hubaoi .trbtn, body.hubaoi #aoiChoices button:not(.primary){
   background:var(--glass)!important; color:var(--fg)!important; border:1px solid var(--ac-line)!important; border-radius:999px!important; font-weight:600!important; box-shadow:none!important;}
 body.hubaoi #aoiChoices{flex-wrap:wrap;} body.hubaoi #aoiChoices button{padding:7px 12px!important; white-space:nowrap; flex:1 1 auto!important; overflow:visible!important;}
+#view-hub .hubcard[hidden]{display:none!important;}
+.hic, #top .navbtn, #top .themebtn, .panelHeadBtns .navbtn, .panelHeadBtns button, #chatFab, .hbi{flex:none!important; aspect-ratio:1/1;}
+body.hubaoi #view-hub .hubcard.g-card .hic{min-width:36px!important; max-width:36px!important; min-height:36px!important; max-height:36px!important; border-radius:50%!important;}
+/* ---- Round 30: Aoi's own space + text box size ---- */
+#card{margin-top:var(--aoi-pad-t, 0px); transition:margin-top .3s cubic-bezier(.2,.8,.2,1), padding-bottom .3s cubic-bezier(.2,.8,.2,1);}
+#aoiBand{position:absolute; left:0; right:0; top:0; height:0; z-index:0; pointer-events:none; opacity:0; transition:opacity .25s ease, top .3s cubic-bezier(.2,.8,.2,1), height .3s cubic-bezier(.2,.8,.2,1);
+  background:var(--rbg, var(--bg));}
+#aoiBand.on{opacity:1;}
+#aoiBand.bottom{-webkit-mask-image:linear-gradient(to bottom, transparent 0, #000 16px); mask-image:linear-gradient(to bottom, transparent 0, #000 16px); border-top:0;}
+#aoiBand.top{-webkit-mask-image:linear-gradient(to top, transparent 0, #000 16px); mask-image:linear-gradient(to top, transparent 0, #000 16px);}
+#host.aoisnap{transition:transform .32s cubic-bezier(.2,.9,.3,1.15);}
+#sub{max-height:var(--sub-maxh, none); overflow-y:auto; overscroll-behavior:contain;}
+body.bub-s #line{font-size:calc(12px * var(--tz, 1))!important;} body.bub-s #sub{padding:4px 8px 5px;}
+body.bub-l #line{font-size:calc(17.5px * var(--tz, 1))!important; line-height:1.4;} body.bub-l #who{font-size:11px;}
+#subHide{position:absolute; top:3px; right:4px; width:22px; height:22px; border-radius:50%; border:0; background:transparent; color:var(--muted); display:grid; place-items:center; cursor:pointer; padding:0; z-index:3; opacity:.7;}
+#subHide svg{width:13px; height:13px;} #subHide:hover{opacity:1;}
+#sub{padding-right:26px!important;}
+body.nobubble #subHide{display:none;}
+/* ---- Round 30: chapter headings in a section, radio-call bubbles, small scene motion ---- */
+.catgrid .modch{grid-column:1/-1; margin:14px 2px 0; font:800 11px/1.2 var(--mono, ui-monospace, monospace); letter-spacing:.12em; text-transform:uppercase; color:var(--gc, #5cc8ff);}
+.catgrid .modch:first-child{margin-top:2px;}
+.anchat{display:flex; flex-direction:column; gap:10px; padding:6px 2px;}
+.anchat p{margin:0; max-width:86%; padding:9px 13px 10px; border-radius:16px; font-size:calc(14px * var(--tz, 1)); line-height:1.4; border:1.5px solid #5cc8ff; color:var(--ink, #eef3ff); opacity:0; animation:anIn .45s ease forwards;}
+.anchat p small{display:block; font-size:10.5px; font-weight:800; letter-spacing:.08em; text-transform:uppercase; opacity:.75; margin-bottom:2px;}
+.anchat p.atc{align-self:flex-start; border-bottom-left-radius:4px;}
+.anchat p.you{align-self:flex-end; border-color:#ff9ecf; border-bottom-right-radius:4px;}
+@keyframes anIn{from{opacity:0; transform:translateY(6px);} to{opacity:1; transform:none;}}
+.r8svg .anbar{transform-box:fill-box; transform-origin:left center; animation:anGrow .8s cubic-bezier(.2,.8,.2,1) both;}
+@keyframes anGrow{from{transform:scaleX(0);} to{transform:scaleX(1);}}
+.r8svg .ancalve{animation:anCalve 3.2s ease-in-out infinite alternate;}
+@keyframes anCalve{from{transform:translateX(-26px) rotate(0deg);} to{transform:translateX(0) rotate(-3deg);}}
+.r8svg .anbob{transform-box:fill-box; animation:anBob 3s ease-in-out infinite alternate;}
+@keyframes anBob{from{transform:translateY(0);} to{transform:translateY(2px);}}
+.r8svg .anroute{stroke-dashoffset:0; animation:anDash 1.6s linear infinite;}
+@keyframes anDash{to{stroke-dashoffset:-24;}}
+.r8svg .answirl{animation:anBob 1.2s ease-in-out infinite alternate;}
+@media (prefers-reduced-motion: reduce){ .r8svg .ancalve, .r8svg .anbob, .r8svg .anroute, .r8svg .answirl, .r8svg .anbar{animation:none;} .anchat p{animation:none; opacity:1;} }
+body[data-motion="none"] .r8svg .ancalve, body[data-motion="none"] .r8svg .anroute, body[data-motion="none"] .r8svg .anbob, body[data-motion="none"] .r8svg .answirl{animation:none;}
+body.aoilight .anchat p{color:#1b2238;}
 body.hubaoi .btn:active, body.hubaoi .pbtog:active, body.hubaoi .trbtn:active, body.hubaoi .trprimary:active, body.hubaoi #aoiChoices button:active, body.hubaoi #hubSearch button:active{transform:scale(.96);}
 @media (hover:hover){ body.hubaoi .btn:not(.primary):hover, body.hubaoi .pbtog:hover, body.hubaoi .trbtn:hover{background:var(--glass2)!important; border-color:var(--ac-edge)!important;} }
 body.hubaoi .btn.tgo:not(.primary){color:var(--ac)!important;}
@@ -2173,11 +2209,20 @@ body.hubaoi.aoilight #aoiChoices button:not(.primary){background:#e8eefa!importa
       <button class="hubcard g-card g-jp" id="hubCardRead" type="button">
 <span class="hic" data-ico="book"></span><span class="hbody"><small>Read First</small><h3>A Line Every Hour</h3><p>Read today’s story line yourself, then tap to hear Aoi.</p></span>
 </button>
-      <button class="hubcard g-card g-sci" id="hubCardDaily" type="button">
+      <button class="hubcard g-card g-sci" id="hubCardDaily" type="button" hidden>
         <span class="hic" data-ico="chat"></span><span class="hbody"><small>Daily Chat</small><h3>How's Your Day?</h3><p>Tell Aoi about your day.</p></span>
       </button>
       <button class="hubcard g-card g-sci" id="hubCardDaytrip" type="button">
         <span class="hic" data-ico="globe"></span><span class="hbody"><small>Aoi's Day</small><h3 id="daytripHubTitle">Where Aoi Went Today</h3><p>A new place every day.</p></span>
+      </button>
+    </div>
+    <h2 class="hubsec g-fly" data-jp="ゆめ">Your big goals</h2>
+    <div class="hubgrid">
+      <button class="hubcard g-card g-fly" id="hubCardFly" type="button">
+        <span class="hic" data-ico="plane"></span><span class="hbody"><small>Pilot licence</small><h3>Become a Pilot</h3><p>Ground school, the 12 knowledge areas and a practice checkride.</p></span>
+      </button>
+      <button class="hubcard g-card g-sci" id="hubCardAnt" type="button">
+        <span class="hic" data-ico="berg"></span><span class="hbody"><small>Antarctica</small><h3>Get to Antarctica</h3><p>The ice, the explorers, station life, and real ways to go.</p></span>
       </button>
     </div>
     <h2 class="hubsec g-care" data-jp="からだ">Body &amp; care</h2>
@@ -2206,10 +2251,10 @@ body.hubaoi.aoilight #aoiChoices button:not(.primary){background:#e8eefa!importa
       <button class="hubcard g-card g-jp" id="hubCardJapan" type="button">
         <span class="hic" data-ico="torii"></span><span class="hbody"><small>Japan Travel</small><h3>Speak Japanese on Your Trip</h3><p>Phrases for shops, trains and restaurants, voiced.</p></span>
       </button>
-      <button class="hubcard g-card g-jp" id="hubCardVocal" type="button">
+      <button class="hubcard g-card g-jp" id="hubCardVocal" type="button" hidden>
 <span class="hic" data-ico="mic"></span><span class="hbody"><small>Vocal Studio</small><h3>Train Your Voice</h3><p>Warm up, match pitch and sing.</p></span>
 </button>
-      <button class="hubcard g-card g-jp" id="hubCardSinging" type="button">
+      <button class="hubcard g-card g-jp" id="hubCardSinging" type="button" hidden>
         <span class="hic" data-ico="note"></span><span class="hbody"><small>Singing</small><h3>Japanese Pronunciation</h3><p>Sing the vowels and sounds with Aoi.</p></span>
       </button>
       <button class="hubcard g-card g-life" id="hubCardCooking" type="button">
@@ -2624,6 +2669,19 @@ body.hubaoi.aoilight #aoiChoices button:not(.primary){background:#e8eefa!importa
           <input type="checkbox" id="bubbleOnToggle" style="width:auto;" checked> Speech bubble
         </label>
         <p class="hint">Off: you just hear her. Hold Aoi to see what she said.</p>
+      </div>
+      <div class="settingsField" id="setBubSize">
+        <label>Text box size</label>
+        <div class="pbseg pb3" role="radiogroup" aria-label="Text box size"><button type="button" data-bsize="s">Small</button><button type="button" data-bsize="m">Normal</button><button type="button" data-bsize="l">Big</button></div>
+      </div>
+      <div class="settingsField" id="setBubPlace">
+        <label>Text box place</label>
+        <div class="pbseg pb2" role="radiogroup" aria-label="Text box place"><button type="button" data-bplace="side">Beside her</button><button type="button" data-bplace="wide">Full width</button></div>
+      </div>
+      <div class="settingsField" id="setPlace">
+        <label>Where Aoi sits</label>
+        <div class="pbseg pb2" role="radiogroup" aria-label="Where Aoi sits"><button type="button" data-aplace="own">Her own space</button><button type="button" data-aplace="float">Float over the page</button></div>
+        <p class="hint">Own space: drag her to the top or bottom and the page moves to make room. Double-tap her to put her back.</p>
       </div>
       <div class="settingsField" id="setTalk">
         <label>Talking speed</label>
@@ -3821,7 +3879,9 @@ document.getElementById("hubCardRead").addEventListener("click", function(){ ope
 document.getElementById("hubCardCooking").addEventListener("click", function(){ renderCookingSelect(); showView("cooking", {backTo:"hub"}); });
 document.getElementById("hubCardDaily").addEventListener("click", function(){ renderDaily(); showView("daily", {backTo:"hub"}); });
 document.getElementById("hubCardDaytrip").addEventListener("click", function(){ renderDaytrip(); showView("daytrip", {backTo:"hub"}); });
-document.getElementById("hubCardBody").addEventListener("click", function(){ openTeacherLib("bodysci"); });
+document.getElementById("hubCardBody").addEventListener("click", function(){ openTeacherLib("bodysci", true); });
+document.getElementById("hubCardFly").addEventListener("click", function(){ openTeacherLib("ppl", true); });
+document.getElementById("hubCardAnt").addEventListener("click", function(){ openTeacherLib("antarctica", true); });
 document.getElementById("hubCardJapan").addEventListener("click", function(){ openTeacherLib("japan"); });
 document.getElementById("hubCardSales").addEventListener("click", function(){ renderSalesSelect(); showView("sales", {backTo:"hub"}); });
 
@@ -5165,6 +5225,10 @@ var ICON_PATHS = {
   car:'<path d="M3 16v-3l2.2-5.2A2 2 0 0 1 7 6.5h10a2 2 0 0 1 1.8 1.3L21 13v3"/><path d="M3 13h18"/><rect x="3" y="13" width="18" height="4" rx="1"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/>',
   cell:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M6.5 8.5h.01M17 15.5h.01M8 16.5h.01"/>'
 };
+/* ---- Round 30: iceberg, flag and moon in the same line style ---- */
+Object.assign(ICON_PATHS, {berg:'<path d="M2.5 14.5h19"/><path d="M5.5 14.5L9 7.5l2 2 2.5-5 4.5 10"/><path d="M7 14.5l2 5.5h6.5l2.5-5.5" stroke-dasharray="2.2 2.2"/><path class="ia" d="M20 1.4L20.78 3.22L22.6 4L20.78 4.78L20 6.6L19.22 4.78L17.4 4L19.22 3.22Z"/>',
+  flag:'<path d="M5 21.5V3.5"/><path d="M5 4h11.5l-2.5 4 2.5 4H5"/><path class="ia" d="M20 13.4L20.78 15.22L22.6 16L20.78 16.78L20 18.6L19.22 16.78L17.4 16L19.22 15.22Z"/>',
+  moon:'<path d="M19.5 15A8 8 0 1 1 9 4.5a6.5 6.5 0 0 0 10.5 10.5z"/><path class="ia" d="M18 2.4L18.78 4.22L20.6 5L18.78 5.78L18 7.6L17.22 5.78L15.4 5L17.22 4.22Z"/>'});
 /* ---- Round 29: Aoi's own icons: one line style with a small pink sparkle ---- */
 Object.assign(ICON_PATHS, {"book": "<path d=\"M3 5.5c3-1.2 6-1 9 1 3-2 6-2.2 9-1v13c-3-1.2-6-1-9 1-3-2-6-2.2-9-1z\"/><path d=\"M12 6.5v13\"/><path class=\"ia\" d=\"M19.6 0.6L20.2 2L21.6 2.6L20.2 3.2L19.6 4.6L19 3.2L17.6 2.6L19 2Z\"/>", "chat": "<path d=\"M5 4.5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-7.5L7 20v-3.5H5a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2z\"/><circle class=\"ia\" cx=\"8\" cy=\"10.5\" r=\"1.15\"/><circle class=\"ia\" cx=\"12\" cy=\"10.5\" r=\"1.15\"/><circle class=\"ia\" cx=\"16\" cy=\"10.5\" r=\"1.15\"/>", "globe": "<circle cx=\"11\" cy=\"13\" r=\"8\"/><path d=\"M3 13h16\"/><path d=\"M11 5c2.4 2.3 3.6 5 3.6 8s-1.2 5.7-3.6 8c-2.4-2.3-3.6-5-3.6-8s1.2-5.7 3.6-8z\"/><path class=\"ia\" d=\"M20 1.4L20.78 3.22L22.6 4L20.78 4.78L20 6.6L19.22 4.78L17.4 4L19.22 3.22Z\"/>", "hair": "<path d=\"M6.5 3c-2 4 2 6 0 10s1 6.5 3 8\"/><path d=\"M11.5 3c-2 4 2 6 0 10s1 6.5 3 8\"/><path d=\"M16.5 3c-2 4 2 6 0 10s1 6.5 3 8\"/><path class=\"ia\" d=\"M20.6 4.8L21.26 6.34L22.8 7L21.26 7.66L20.6 9.2L19.94 7.66L18.4 7L19.94 6.34Z\"/>", "molecule": "<circle cx=\"12\" cy=\"7\" r=\"3\"/><circle cx=\"5.8\" cy=\"17.2\" r=\"2.6\"/><circle cx=\"18.2\" cy=\"17.2\" r=\"2.6\"/><path d=\"M10.4 9.6 7.2 14.9M13.6 9.6l3.2 5.3M8.4 17.2h7.2\"/><circle class=\"ia\" cx=\"12\" cy=\"7\" r=\"1.3\"/>", "cap": "<path d=\"M2.5 9 12 4.5 21.5 9 12 13.5z\"/><path d=\"M6.5 11.2v4.3c1.6 1.6 3.4 2.4 5.5 2.4s3.9-.8 5.5-2.4v-4.3\"/><path d=\"M21.5 9v5.5\"/><path class=\"ia\" d=\"M21.5 16L22.1 17.4L23.5 18L22.1 18.6L21.5 20L20.9 18.6L19.5 18L20.9 17.4Z\"/>", "quiz": "<circle cx=\"11\" cy=\"13\" r=\"8\"/><path d=\"m7.4 13.2 2.6 2.6 5.2-5.6\"/><path class=\"ia\" d=\"M19.8 1.4L20.58 3.22L22.4 4L20.58 4.78L19.8 6.6L19.02 4.78L17.2 4L19.02 3.22Z\"/>", "calendar": "<rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15.5\" rx=\"3\"/><path d=\"M3.5 10h17M8 3v4M16 3v4\"/><path class=\"ia\" d=\"M12 12.4L12.87 14.43L14.9 15.3L12.87 16.17L12 18.2L11.13 16.17L9.1 15.3L11.13 14.43Z\"/>", "mic": "<rect x=\"9\" y=\"3\" width=\"6\" height=\"11\" rx=\"3\"/><path d=\"M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7\"/><path class=\"ia\" d=\"M20 2.5L20.6 3.9L22 4.5L20.6 5.1L20 6.5L19.4 5.1L18 4.5L19.4 3.9Z\"/>", "note": "<path d=\"M9 18V5.5L20 3v12.5\"/><circle cx=\"6.5\" cy=\"18\" r=\"2.5\"/><circle cx=\"17.5\" cy=\"15.5\" r=\"2.5\"/><path class=\"ia\" d=\"M4 2.8L4.66 4.34L6.2 5L4.66 5.66L4 7.2L3.34 5.66L1.8 5L3.34 4.34Z\"/>", "pot": "<path d=\"M4 10.5h16v4.5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z\"/><path d=\"M2 10.5h20\"/><path d=\"M9 3.6c-.7 1 .7 2 0 3.2M12 3c-.7 1 .7 2 0 3.2M15 3.6c-.7 1 .7 2 0 3.2\"/>", "pitch": "<path d=\"M3.5 9.8v4.4h3l8 4.6V5.2l-8 4.6z\"/><path d=\"M6.5 14.2 7.8 19h2.8l-1.1-4.4\"/><path class=\"ia\" d=\"M19 5.7L19.69 7.31L21.3 8L19.69 8.69L19 10.3L18.31 8.69L16.7 8L18.31 7.31Z\"/><path class=\"ia\" d=\"M20.6 13.1L21.05 14.15L22.1 14.6L21.05 15.05L20.6 16.1L20.15 15.05L19.1 14.6L20.15 14.15Z\"/>", "torii": "<path d=\"M2.8 5.2c3 .9 6.1 1.4 9.2 1.4s6.2-.5 9.2-1.4\"/><path d=\"M4.5 9.8h15\"/><path d=\"M7 6.8V21M17 6.8V21M12 6.7v3.1\"/><circle class=\"ia\" cx=\"12\" cy=\"15.5\" r=\"1.8\"/>", "heart": "<path d=\"M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z\"/><path class=\"ia\" d=\"M19.8 1.8L20.4 3.2L21.8 3.8L20.4 4.4L19.8 5.8L19.2 4.4L17.8 3.8L19.2 3.2Z\"/>", "person": "<circle cx=\"11\" cy=\"8\" r=\"3.5\"/><path d=\"M4 20.5c.6-3.9 3.3-6 7-6s6.4 2.1 7 6\"/><path class=\"ia\" d=\"M19.6 2L20.2 3.4L21.6 4L20.2 4.6L19.6 6L19 4.6L17.6 4L19 3.4Z\"/>", "star": "<path d=\"M11 4.2l2.4 4.9 5.4.8-3.9 3.8.9 5.4L11 16.6l-4.8 2.5.9-5.4-3.9-3.8 5.4-.8z\"/><path class=\"ia\" d=\"M20.2 1.8L20.74 3.06L22 3.6L20.74 4.14L20.2 5.4L19.66 4.14L18.4 3.6L19.66 3.06Z\"/>", "search": "<circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"M20 20l-4.6-4.6\"/><path class=\"ia\" d=\"M10.5 8.1L11.22 9.78L12.9 10.5L11.22 11.22L10.5 12.9L9.78 11.22L8.1 10.5L9.78 9.78Z\"/>", "bulb": "<path d=\"M9 17.5h6M10 21h4\"/><path d=\"M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.4 1.1 2.2v1h5v-1c0-.8.4-1.6 1.1-2.2A6 6 0 0 0 12 3z\"/><path class=\"ia\" d=\"M12 7.1L12.63 8.57L14.1 9.2L12.63 9.83L12 11.3L11.37 9.83L9.9 9.2L11.37 8.57Z\"/>", "check": "<circle cx=\"11\" cy=\"13\" r=\"8\"/><path d=\"m7.4 13.2 2.6 2.6 5.2-5.6\"/><path class=\"ia\" d=\"M19.8 1.4L20.58 3.22L22.4 4L20.58 4.78L19.8 6.6L19.02 4.78L17.2 4L19.02 3.22Z\"/>", "cloud": "<path d=\"M7 18.5h10a4 4 0 0 0 .6-8 5.5 5.5 0 0 0-10.6 1.5A3.3 3.3 0 0 0 7 18.5z\"/><path class=\"ia\" d=\"M20 2.1L20.57 3.43L21.9 4L20.57 4.57L20 5.9L19.43 4.57L18.1 4L19.43 3.43Z\"/>", "lang": "<path d=\"M4 5h9\"/><path d=\"M8.5 3v2\"/><path d=\"M11 5c-.8 3.6-3.2 6.4-7 8\"/><path d=\"M6 8.5c1.2 1.8 2.8 3.2 4.8 4\"/><path d=\"M13 21l4-9 4 9\"/><path d=\"M14.4 18h5.2\"/><path class=\"ia\" d=\"M20.5 2.5L21.1 3.9L22.5 4.5L21.1 5.1L20.5 6.5L19.9 5.1L18.5 4.5L19.9 3.9Z\"/>"});
 var HB_ICONS = {"back": "<path d=\"M19 12H5\"/><path d=\"M11 6l-6 6 6 6\"/>", "replay": "<path d=\"M4 9.5h3.5L12 6v12l-4.5-3.5H4z\"/><path d=\"M15.5 9.5a3.5 3.5 0 0 1 0 5M18 7a7 7 0 0 1 0 10\"/>", "transcript": "<path d=\"M6 3.5h9l3 3v14H6z\"/><path d=\"M9 10h6M9 13.5h6M9 17h4\"/>", "flag": "<path d=\"M6 21V4\"/><path d=\"M6 4.5c4-2 7 2 12 0v8c-5 2-8-2-12 0\"/>", "play": "<path d=\"M8 5.5v13l10.5-6.5z\" fill=\"currentColor\"/>", "pause": "<path d=\"M8.5 5.5v13M15.5 5.5v13\" stroke-width=\"3\"/>", "motion": "<path d=\"M10 6.5L11.95 11.05L16.5 13L11.95 14.95L10 19.5L8.05 14.95L3.5 13L8.05 11.05Z\"/><path class=\"ia\" d=\"M18.5 2.9L19.28 4.72L21.1 5.5L19.28 6.28L18.5 8.1L17.72 6.28L15.9 5.5L17.72 4.72Z\"/>", "settings": "<path d=\"M4 7h9M17 7h3M4 17h3M11 17h9\"/><circle cx=\"15\" cy=\"7\" r=\"2.2\"/><circle cx=\"9\" cy=\"17\" r=\"2.2\"/>", "sun": "<circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4\"/>", "moon": "<path d=\"M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z\"/><path class=\"ia\" d=\"M17 3.2L17.54 4.46L18.8 5L17.54 5.54L17 6.8L16.46 5.54L15.2 5L16.46 4.46Z\"/>", "close": "<path d=\"M6.5 6.5l11 11M17.5 6.5l-11 11\"/>"};
@@ -5550,7 +5614,7 @@ function jpStopAudio(){
 }
 /* Where the clips can't be served as separate files (the hosted preview has a cap on file
    count), they ship as scripts of base64 data, loaded only when a clip file fails: the Japanese
-   lesson clips in grammar/jpaudio.js, and Aoi's narration in eight narration/narraudio_N.js
+   lesson clips in grammar/jpaudio.js, and Aoi's narration in twelve narration/narraudio_N.js
    files, picked by the first hex digit of the clip name (0-1 in _0, 2-3 in _1...). */
 var clipBundleWaiters = {};
 function clipBundle(url, cb){
@@ -5574,8 +5638,8 @@ function bundledData(path){
 function clipSrc(path){ return (clipMode === "bundle" && bundledData(path)) || path; }
 /* Points an audio element at a clip, remembering which clip it is (for her lip-sync). */
 function setClip(el, path){ el.__clip = String(path).replace(/^audio\//, ""); el.src = clipSrc(path); }
-/* Which narration bundle holds a clip: by its first two hex digits, so the eight files stay about the same size. */
-function narrBundleNo(name){ var n = parseInt(String(name).slice(0, 2), 16); return n < 192 ? (n >> 5) : (n < 220 ? 6 : 7); }
+/* Which narration bundle holds a clip: by its first two hex digits, so the twelve files stay about the same size. */
+function narrBundleNo(name){ var n = parseInt(String(name).slice(0, 2), 16); return Math.floor(n * 12 / 256); }
 function clipBundleUrl(path){ var m = /audio\/(jp|narr)\/([0-9a-f]{2})[0-9a-f]{10}\.mp3$/.exec(path || ""); return m ? (m[1] === "jp" ? "grammar/jpaudio.js" : "narration/narraudio_" + narrBundleNo(m[2]) + ".js") : null; }
 function preloadClips(paths){
   paths = paths.filter(Boolean);
@@ -10423,6 +10487,449 @@ var BODYSCI = [
   quiz:[["What are proteins made of?", ["Amino acids", "Sugars", "Vitamins", "Fibre"], 0, "Twenty kinds, nine of them essential."], ["What does fibre feed?", ["The good bacteria in your gut", "Your hair directly", "Your bones", "Nothing at all"], 0, "And it keeps you full."], ["What does iron do in your blood?", ["Carries oxygen", "Turns it blue", "Fights viruses", "Stores fat"], 0, "It sits in haemoglobin."], ["An easy plate is half…", ["Vegetables and fruit", "Meat", "Rice", "Dessert"], 0, "Then a quarter protein and a quarter grains."]]}
 ];
 infoSubject("bio", "Body & Vitamins", BODYSCI);
+/* ---------- Round 30: Big goals. Antarctica and Pilot Ground School ----------
+   Drawings for the two big-goal sections: a big number card, steps on a rail, a timeline, bars,
+   a two-sided compare, a photo (or a badge card when a host has no photo), and small scenes:
+   an ice shelf calving, the iceberg under the water, the routes south, the traffic pattern,
+   radio calls, the phonetic alphabet, angle of attack and a METAR read out. */
+function anFit(s, max, w){ return Math.min(max, w / Math.max(1, String(s).length * 0.6)); }
+function anStat(big, label, sub, emo, col){
+  col = col || "#5cc8ff";
+  return fcSvg(bsBg() + (emo ? bsT(170, 52, emo, "#fff", 30, 400) : "") +
+    bsT(170, 118, big, col, anFit(big, 44, 300), 800) + bsT(170, 150, label, "#eef3ff", 15, 800) +
+    (sub ? bsT(170, 176, sub, "#8d98b3", 11.5, 600) : ""), 210);
+}
+function anSteps(title, rows){
+  var h = 54 + rows.length * 36, out = bsBg() + bsT(170, 30, title, "#5cc8ff", 16, 800);
+  out += '<line x1="34" y1="' + 62 + '" x2="34" y2="' + (62 + (rows.length - 1) * 36) + '" stroke="#ffffff30" stroke-width="2"/>';
+  rows.forEach(function(r, i){ var y = 62 + i * 36;
+    out += '<circle cx="34" cy="' + y + '" r="8" fill="#0a0f1f" stroke="' + r[2] + '" stroke-width="2.4"/><circle cx="34" cy="' + y + '" r="3" fill="' + r[2] + '"/>' +
+      bsT(54, y - 2, r[0], r[2], 13, 800, "start") + bsT(54, y + 13, r[1], "#a9b3c9", 10.5, 600, "start"); });
+  return fcSvg(out, h);
+}
+function anTime(rows){
+  var h = 34 + rows.length * 34, out = bsBg();
+  out += '<line x1="96" y1="26" x2="96" y2="' + (26 + (rows.length - 1) * 34) + '" stroke="#ffd16655" stroke-width="2"/>';
+  rows.forEach(function(r, i){ var y = 26 + i * 34;
+    out += bsT(80, y + 5, r[0], "#ffd166", 14, 800, "end") + '<circle cx="96" cy="' + y + '" r="5" fill="#ffd166"/>' + bsT(110, y + 5, r[1], "#eef3ff", 12, 700, "start"); });
+  return fcSvg(out, h);
+}
+function anBars(title, rows, foot){
+  var max = 0; rows.forEach(function(r){ max = Math.max(max, +r[1]); });
+  var h = 50 + rows.length * 42 + (foot ? 26 : 6), out = bsBg() + bsT(170, 30, title, "#5cc8ff", 16, 800);
+  rows.forEach(function(r, i){ var y = 56 + i * 42, w = Math.max(6, 296 * (+r[1]) / (max || 1));
+    out += bsT(22, y + 2, r[0], "#eef3ff", 12, 700, "start") + bsT(318, y + 2, r[3], r[2], 12, 800, "end") +
+      '<rect class="anbar" x="22" y="' + (y + 9) + '" width="' + w.toFixed(1) + '" height="12" rx="6" fill="' + r[2] + '" style="animation-delay:' + (0.2 + i * 0.15) + 's"/>'; });
+  if (foot) out += bsT(170, h - 12, foot, "#8d98b3", 11, 600);
+  return fcSvg(out, h);
+}
+function anVs(t1, l1, t2, l2){
+  var n = Math.max(l1.length, l2.length), h = 70 + n * 30, out = bsBg() + '<line x1="170" y1="20" x2="170" y2="' + (h - 16) + '" stroke="#ffffff22" stroke-width="1.5"/>';
+  [[t1, l1, 87, "#5cc8ff"], [t2, l2, 253, "#ff9ecf"]].forEach(function(c){
+    out += bsT(c[2], 36, c[0], c[3], anFit(c[0], 15, 150), 800);
+    c[1].forEach(function(s, i){ var y = 72 + i * 30; out += '<circle cx="' + (c[2] - 70) + '" cy="' + (y - 4) + '" r="3" fill="' + c[3] + '"/>' + bsT(c[2] - 62, y, s, "#e5e7eb", anFit(s, 11.5, 140), 600, "start"); }); });
+  return fcSvg(out, h);
+}
+function anPh(key, alt, emo){ return PHOTO[key] ? photoCard(key) : fcSvg(bsBg() + bsT(170, 96, emo, "#fff", 46, 400) + bsT(170, 150, alt, "#eef3ff", anFit(alt, 16, 310), 800), 210); }
+/* The ice shelf calving (under false), or how much of an iceberg hides below the water (true). */
+function anBerg(under){
+  var sea = '<rect x="0" y="96" width="340" height="114" fill="#0d2f52" opacity=".85"/><path d="M0 96h340" stroke="#5cc8ff" stroke-width="1.5"/>';
+  if (under) return fcSvg(bsBg() + sea +
+    '<path class="anbob" d="M150 96 L162 74 L176 70 L190 80 L196 96 Z" fill="#eef3ff"/>' +
+    '<path d="M196 96 L232 128 L222 178 L180 196 L124 184 L104 140 L150 96 Z" fill="#9fd8ff" opacity=".55"/>' +
+    bsT(206, 80, "about 10% above", "#eef3ff", 13, 800, "start") + bsT(250, 150, "about 90%", "#9fd8ff", 14, 800, "start") + bsT(250, 166, "below the water", "#9fd8ff", 11, 700, "start") +
+    bsT(60, 82, "sea level", "#5cc8ff", 10.5, 700) + bsT(170, 36, "Only the tip shows", "#5cc8ff", 16, 800), 210);
+  return fcSvg(bsBg() + sea +
+    '<path d="M0 60 H150 L156 96 L150 122 H0 Z" fill="#eef3ff"/><path d="M0 96h150" stroke="#9fd8ff" stroke-width="1"/>' +
+    '<path d="M150 62 L146 76 L152 88" fill="none" stroke="#5cc8ff" stroke-width="1.6"/>' +
+    '<g class="ancalve"><path d="M196 74 H268 L272 96 L266 112 H198 L192 96 Z" fill="#eef3ff"/></g>' +
+    r8arrow(160, 70, 188, 70, "#ffd166", 2.2) + bsT(174, 58, "calving", "#ffd166", 12, 800) +
+    bsT(70, 48, "ice shelf", "#eef3ff", 13, 800) + bsT(70, 144, "floating on the sea", "#9fd8ff", 10.5, 600) +
+    bsT(232, 136, "tabular iceberg", "#eef3ff", 13, 800) + bsT(232, 152, "flat, table-topped", "#9fd8ff", 10.5, 600) +
+    bsT(170, 190, "the land ice flows out to sea", "#8d98b3", 11, 600), 210);
+}
+/* South America's tip, the Drake Passage and the Antarctic Peninsula: by ship, or fly then ship. */
+function anRoute(fly){
+  var out = bsBg() +
+    '<path d="M18 0 L104 0 L96 28 L80 52 L66 64 L52 60 L40 40 L26 20 Z" fill="#26476b" stroke="#5c7fa8" stroke-width="1.2"/>' +
+    '<path d="M330 210 L330 132 L300 148 L270 160 L250 170 L236 178 L226 190 L214 210 Z" fill="#e8eef4" opacity=".92"/>' +
+    '<path d="M252 150 L262 142 L272 146 L262 152 Z" fill="#e8eef4"/>' +
+    bsT(52, 80, "South America", "#9fb6d6", 10.5, 700) + bsT(274, 201, "Antarctic Peninsula", "#0a0f1f", 10.5, 800) +
+    bsT(110, 150, "Drake Passage", "#5cc8ff", 12, 800) + bsT(110, 165, fly ? "flown over" : "about 2 days each way", "#8d98b3", 10, 600);
+  if (fly){
+    out += '<circle cx="50" cy="44" r="4.5" fill="#ffd166"/>' + bsT(56, 30, "Punta Arenas", "#ffd166", 11, 800, "start") +
+      '<path class="anroute" d="M54 48 Q150 70 258 140" fill="none" stroke="#ffd166" stroke-width="2.4" stroke-dasharray="6 6"/>' +
+      bsT(150, 64, "✈", "#ffd166", 18, 400) + '<circle cx="260" cy="142" r="4.5" fill="#ff9ecf"/>' + bsT(334, 116, "King George Island", "#ff9ecf", 10.5, 800, "end") +
+      '<path class="anroute" d="M264 148 Q280 162 290 172" fill="none" stroke="#8fe3d0" stroke-width="2.4"/>' + bsT(296, 168, "🚢", "#fff", 14, 400);
+  } else {
+    out += '<circle cx="76" cy="58" r="4.5" fill="#ffd166"/>' + bsT(84, 42, "Ushuaia", "#ffd166", 11, 800, "start") +
+      '<path class="anroute" d="M80 62 Q160 110 250 168" fill="none" stroke="#8fe3d0" stroke-width="2.4" stroke-dasharray="6 6"/>' + bsT(214, 146, "🚢", "#fff", 16, 400);
+  }
+  return fcSvg(out, 210);
+}
+/* The left-hand traffic pattern around a runway; join: the 45° entry to midfield downwind. */
+function anPattern(join){
+  var x1 = 70, x2 = 270, yR = 150, yD = 66, col = "#5cc8ff";
+  var out = bsBg() + '<rect x="110" y="' + (yR - 9) + '" width="120" height="18" rx="2" fill="#2b3550"/><path d="M118 ' + yR + 'h104" stroke="#fff" stroke-width="1.4" stroke-dasharray="7 6"/>' +
+    bsT(118, yR + 4, "9", "#fff", 9, 800) + bsT(222, yR + 4, "27", "#fff", 9, 800) +
+    '<path class="anroute" d="M230 ' + yR + ' H' + x2 + ' Q' + (x2 + 18) + ' ' + yR + ' ' + (x2 + 18) + ' ' + (yR - 18) + ' V' + (yD + 18) + ' Q' + (x2 + 18) + ' ' + yD + ' ' + x2 + ' ' + yD +
+      ' H' + x1 + ' Q' + (x1 - 18) + ' ' + yD + ' ' + (x1 - 18) + ' ' + (yD + 18) + ' V' + (yR - 18) + ' Q' + (x1 - 18) + ' ' + yR + ' ' + x1 + ' ' + yR + ' H110" fill="none" stroke="' + col + '" stroke-width="2.4" stroke-dasharray="7 5"/>' +
+    r8arrow(170, yD, 150, yD, col, 2.4) + r8arrow(x1 - 18, 106, x1 - 18, 118, col, 2.4) + r8arrow(x2 + 18, 116, x2 + 18, 104, col, 2.4) +
+    bsT(130, yD - 10, "downwind", "#eef3ff", 12, 800) + bsT(x1 - 26, 112, "base", "#eef3ff", 12, 800, "end") + bsT(90, yR + 22, "final", "#eef3ff", 12, 800) +
+    bsT(258, yR + 22, "upwind", "#eef3ff", 12, 800) + bsT(x2 + 26, 112, "cross-", "#eef3ff", 11, 800, "start") + bsT(x2 + 26, 125, "wind", "#eef3ff", 11, 800, "start") +
+    bsT(170, 196, "left turns · about 1,000 ft above the ground", "#8d98b3", 11, 600) + bsT(170, 30, "wind ←", "#ffd166", 12, 800);
+  if (join) out += '<path d="M252 16 L206 ' + (yD - 2) + '" stroke="#ff9ecf" stroke-width="2.6" fill="none" marker-end="MARK"/>' + bsT(262, 36, "45° entry", "#ff9ecf", 12, 800, "start");
+  return fcSvg(out, 210);
+}
+function anChat(rows){
+  return '<div class="anchat">' + rows.map(function(r, i){ return '<p class="' + (r[0] === "you" ? "you" : "atc") + '" style="animation-delay:' + (0.2 + i * 0.5) + 's"><small>' + (r[0] === "you" ? "You" : "Tower / Ground") + '</small>' + esc_(r[1]) + '</p>'; }).join("") + '</div>';
+}
+var AN_PHON = [["N", "November"], ["1", "One"], ["2", "Two"], ["3", "Three"], ["A", "Alpha"], ["B", "Bravo"]];
+function anPhon(){
+  var out = bsBg() + bsT(170, 30, "N123AB, said on the radio", "#5cc8ff", 15, 800);
+  AN_PHON.forEach(function(p, i){ var x = 36 + i * 54;
+    out += '<circle cx="' + x + '" cy="72" r="18" fill="none" stroke="' + (i === 0 || i > 3 ? "#ff9ecf" : "#ffd166") + '" stroke-width="2"/>' + bsT(x, 78, p[0], "#fff", 17, 800) + bsT(x, 108, p[1], "#e5e7eb", 10.5, 700); });
+  out += bsT(170, 146, "A Alpha · B Bravo · C Charlie · D Delta · E Echo", "#a9b3c9", 11, 600) + bsT(170, 164, "F Foxtrot · G Golf · H Hotel · I India · J Juliett", "#a9b3c9", 11, 600) +
+    bsT(170, 194, "numbers: 9 is \"niner\", 3 is \"tree\"", "#8d98b3", 11, 600);
+  return fcSvg(out, 210);
+}
+/* A wing at a normal angle with smooth air, and past the critical angle with the flow torn away. */
+function anAoa(){
+  var wing = function(cx, cy, deg, col){ return '<g transform="translate(' + cx + ' ' + cy + ') rotate(' + (-deg) + ')"><path d="M-46 0 Q-40 -14 -6 -13 Q30 -10 48 0 Q20 2 -46 0Z" fill="' + col + '"/></g>'; };
+  var smooth = ""; [-24, -10, 6].forEach(function(dy){ smooth += '<path d="M14 ' + (104 + dy) + ' Q60 ' + (96 + dy) + ' 90 ' + (100 + dy) + ' T150 ' + (104 + dy) + '" fill="none" stroke="#5cc8ff" stroke-width="1.4" opacity=".8"/>'; });
+  var rough = '<path d="M184 82 Q220 76 238 88" fill="none" stroke="#5cc8ff" stroke-width="1.4"/><path d="M184 112 Q230 118 300 114" fill="none" stroke="#5cc8ff" stroke-width="1.4"/>' +
+    '<path class="answirl" d="M262 84 q8 -10 16 0 q8 10 -2 14 q-12 2 -10 -8 M286 98 q8 -8 14 2 q4 10 -6 10" fill="none" stroke="#ff9ecf" stroke-width="1.6"/>';
+  return fcSvg(bsBg() + smooth + wing(82, 104, 6, "#eef3ff") + rough + wing(252, 104, 22, "#eef3ff") +
+    bsT(82, 40, "small angle", "#8fe3d0", 13, 800) + bsT(82, 56, "air flows smoothly", "#8d98b3", 10.5, 600) +
+    bsT(252, 40, "past the critical angle", "#ff9ecf", 13, 800) + bsT(252, 56, "the airflow breaks away", "#8d98b3", 10.5, 600) +
+    bsT(82, 150, "flying ✓", "#8fe3d0", 13, 800) + bsT(252, 150, "stall", "#ff9ecf", 13, 800) +
+    bsT(170, 192, "push forward to make the angle smaller", "#ffd166", 11.5, 700), 210);
+}
+var AN_METAR = [["27012KT", "wind from 270° at 12 knots", "#5cc8ff"], ["10SM", "visibility 10 miles", "#8fe3d0"], ["FEW040", "a few clouds at 4,000 ft", "#eef3ff"], ["22/12", "temperature 22°C, dew point 12°C", "#ffb86b"], ["A3001", "altimeter 30.01 inches", "#b9a4ff"]];
+function anMetar(){
+  var out = bsBg() + bsT(170, 28, "METAR KSPI 121753Z", "#ffd166", 13, 800), x = 10;
+  AN_METAR.forEach(function(m){ var w = m[0].length * 8.4 + 10; out += bsT(x + w / 2, 54, m[0], m[2], 13, 800); x += w + 2; });
+  AN_METAR.forEach(function(m, i){ var y = 84 + i * 24;
+    out += '<circle cx="30" cy="' + (y - 4) + '" r="4" fill="' + m[2] + '"/>' + bsT(42, y, m[0], m[2], 11.5, 800, "start") + bsT(120, y, m[1], "#e5e7eb", 11.5, 600, "start"); });
+  return fcSvg(out, 210);
+}
+function anV(title, html){ return /^<svg/.test(html) ? r9b(title, html, null) : html; }
+
+var ANTARCTICA = [
+ {id:"an_meet", ch:"Meet the ice", title:"Meet Antarctica", icon:"berg", blurb:"The fifth biggest continent: almost all ice, no country of its own, and nobody born to live there.",
+  beats:[
+   {text:"Antarctica is the continent around the South Pole. It's bigger than Europe or Australia, about fourteen million square kilometres.", visual:function(){ return anV("Meet Antarctica", anPh("antarctica", "Antarctica from the air", "🧊")); }},
+   {text:"About ninety-eight percent of it is covered by ice. The ice sheet is about two kilometres thick on average, and almost five at its thickest.", visual:function(){ return anV("Meet Antarctica", anStat("98%", "covered by ice", "about 2 km thick on average", "🧊", "#5cc8ff")); }},
+   {text:"That ice holds about seventy percent of all the fresh water on Earth. If it all melted, the seas would rise by around fifty-eight metres.", visual:function(){ return anV("Meet Antarctica", anStat("~70%", "of Earth's fresh water", "all melted: seas up ~58 m", "💧", "#5cc8ff")); }},
+   {text:"It's the coldest, windiest and driest continent, and the highest on average, because the ice makes it so tall.", visual:function(){ return anV("Meet Antarctica", bsBadges("Antarctica is the most…", [["coldest","#5cc8ff"],["windiest","#b9a4ff"],["driest","#ffb86b"],["highest","#8fe3d0"]], "of all seven continents", "🏔")); }},
+   {text:"The Transantarctic Mountains split it in two: big, high East Antarctica, and smaller West Antarctica, where the ice sits on rock below sea level.", visual:function(){ return anV("Meet Antarctica", anVs("East Antarctica", ["bigger and higher","thick, old ice","most of the continent"], "West Antarctica", ["smaller","ice on rock below the sea","changing fastest"])); }},
+   {text:"No one lives there for good. A few thousand people come in summer to work and do science, and about a thousand stay through winter.", visual:function(){ return anV("Meet Antarctica", anBars("People on the ice", [["summer",4500,"#5cc8ff","a few thousand"],["winter",1000,"#b9a4ff","about 1,000"]], "no permanent population")); }},
+   {text:"It belongs to no single country. Since 1959, a treaty has kept it for peace and science, and we'll look at that in its own lesson.", visual:function(){ return anV("Meet Antarctica", bsBadges("Antarctica", [["peace","#8fe3d0"],["science","#5cc8ff"],["no single owner","#b9a4ff"]], "the Antarctic Treaty, 1959", "🕊")); }}],
+  quiz:[["How much of Antarctica is covered by ice?", ["About 98%", "About half", "About 25%", "None in summer"], 0, "Almost all of it, about 98 percent."], ["What splits East and West Antarctica?", ["The Transantarctic Mountains", "The Drake Passage", "The equator", "A big river"], 0, "The Transantarctic Mountains cross the whole continent."], ["Who lives in Antarctica all year round for good?", ["Nobody permanently", "About a million people", "Only penguin farmers", "Polar bears"], 0, "There's no permanent population, only people who come to work."]]},
+ {id:"an_cold", ch:"Meet the ice", title:"Cold, dark and dry", icon:"cloud", blurb:"Six months of light, six months of dark, the coldest temperature ever measured, and a desert made of ice.",
+  beats:[
+   {text:"The coldest air temperature ever measured was minus eighty-nine point two degrees, at Russia's Vostok Station in July 1983.", visual:function(){ return anV("Cold, dark and dry", anStat("−89.2°C", "coldest ever measured", "Vostok Station, July 1983", "🌡", "#5cc8ff")); }},
+   {text:"Satellites have spotted even colder ground on the high plateau, close to minus one hundred degrees, on still, clear winter nights.", visual:function(){ return anV("Cold, dark and dry", anBars("How cold?", [["high plateau, satellite",98,"#b9a4ff","about −98°C"],["Vostok record",89,"#5cc8ff","−89.2°C"],["coast in winter",30,"#8fe3d0","around −20 to −30°C"],["coast in summer",2,"#ffd166","around 0°C"]], "colder inland and higher up")); }},
+   {text:"Near the South Pole the sun rises once a year and sets once a year: about six months of daylight, then about six months of night.", visual:function(){ return anV("Cold, dark and dry", bsBadges("At the South Pole", [["~6 months of day","#ffd166"],["~6 months of night","#b9a4ff"]], "one sunrise and one sunset a year", "☀️")); }},
+   {text:"Summer there is roughly November to February. That's when ships and planes come, because winter is too dark and too cold for most travel.", visual:function(){ return anV("Cold, dark and dry", anSteps("The Antarctic year", [["Nov to Feb","summer: ships, planes, most people","#ffd166"],["Mar to Apr","autumn: last flights out","#ffb86b"],["May to Aug","winter: dark, only the winter crews","#b9a4ff"],["Sep to Oct","spring: the sun comes back","#8fe3d0"]])); }},
+   {text:"Cold, heavy air pours down off the high ice towards the coast. These katabatic winds can blow at more than two hundred kilometres an hour.", visual:function(){ return anV("Cold, dark and dry", anStat("200+ km/h", "katabatic winds", "cold air sliding off the ice", "🌬", "#b9a4ff")); }},
+   {text:"Antarctica is a desert. Inland, it gets about as little snow each year as the Sahara gets rain, and some dry valleys have no ice at all.", visual:function(){ return anV("Cold, dark and dry", anPh("ant_fieldcamp", "A field camp on the high ice", "⛺")); }},
+   {text:"So the snow you see there has built up over thousands of years. It hardly ever melts, it just piles up and turns into ice.", visual:function(){ return anV("Cold, dark and dry", bsBadges("Snow to ice", [["snow falls","#eef3ff"],["it never melts","#5cc8ff"],["pressed into ice","#b9a4ff"]], "layer on layer, for thousands of years", "❄️")); }}],
+  quiz:[["Where was the coldest air temperature ever measured?", ["Vostok Station, Antarctica", "Siberia", "The North Pole", "Mount Everest"], 0, "Minus 89.2 degrees at Vostok, in 1983."], ["Roughly when is summer in Antarctica?", ["November to February", "June to August", "March to May", "It never has summer"], 0, "The southern summer, when ships and planes can come."], ["Why is Antarctica called a desert?", ["Very little snow or rain falls", "It's covered in sand", "It's hot in summer", "It has no water at all"], 0, "A desert is about how little falls from the sky, not heat."]]},
+ {id:"an_ice", ch:"Meet the ice", title:"Ice sheets, shelves and icebergs", icon:"berg", blurb:"How the ice moves like a slow river, floats out over the sea, and breaks off as icebergs the size of cities.",
+  beats:[
+   {text:"The ice sheet isn't still. It slowly flows downhill from the middle towards the coast, like a very slow river.", visual:function(){ return anV("Ice sheets, shelves and icebergs", bsBadges("The ice is moving", [["snow piles up inland","#eef3ff"],["ice flows to the coast","#5cc8ff"],["it reaches the sea","#b9a4ff"]], "centimetres to kilometres a year", "🏔")); }},
+   {text:"Where it reaches the sea, the ice floats out as a huge shelf. The Ross Ice Shelf is about the size of France.", visual:function(){ return anV("Ice sheets, shelves and icebergs", anStat("≈ France", "the Ross Ice Shelf", "the biggest floating ice shelf", "🇫🇷", "#5cc8ff")); }},
+   {text:"Pieces break off the front of the shelves. That's called calving, and it makes flat, table-topped icebergs that can be bigger than a city.", visual:function(){ return anV("Ice sheets, shelves and icebergs", anBerg()); }},
+   {text:"Only about a tenth of an iceberg shows above the water. The rest, about ninety percent, hides underneath.", visual:function(){ return anV("Ice sheets, shelves and icebergs", anBerg(true)); }},
+   {text:"Every winter, the sea around Antarctica freezes too. The sea ice grows from about three to about eighteen million square kilometres, and the continent seems to double in size.", visual:function(){ return anV("Ice sheets, shelves and icebergs", anBars("Sea ice around Antarctica", [["late summer",3,"#8fe3d0","about 3 million km²"],["late winter",18,"#5cc8ff","about 18 million km²"]], "it grows and shrinks every year")); }},
+   {text:"Scientists drill ice cores, long tubes of old ice. Bubbles trapped inside hold real air from hundreds of thousands of years ago.", visual:function(){ return anV("Ice sheets, shelves and icebergs", anPh("ant_icecore", "Drilling an ice core", "🧪")); }},
+   {text:"One famous core goes back about eight hundred thousand years, and newer projects are drilling ice that's more than a million years old.", visual:function(){ return anV("Ice sheets, shelves and icebergs", anTime([["800,000","years: EPICA core"],["1,000,000+","years: newest cores"],["today","the air we breathe"]])); }},
+   {text:"Some glaciers in West Antarctica, like Thwaites, are melting from below as warmer ocean water reaches them. Scientists watch them closely.", visual:function(){ return anV("Ice sheets, shelves and icebergs", bsBadges("Thwaites Glacier", [["warm water underneath","#ffb86b"],["melting from below","#ff9ecf"],["watched closely","#5cc8ff"]], "one of the glaciers changing fastest", "🌊")); }}],
+  quiz:[["About how much of an iceberg is under the water?", ["About 90%", "About 10%", "About half", "None of it"], 0, "Only about a tenth shows above the water."], ["What is calving?", ["Ice breaking off into the sea", "A penguin hatching", "Snow falling", "Ice turning to rain"], 0, "Pieces break off the front of a shelf or glacier and become icebergs."], ["What do bubbles in ice cores hold?", ["Real air from long ago", "Sea water", "Penguin food", "Nothing at all"], 0, "Ancient air, so scientists can see how the climate changed."]]},
+ {id:"an_life", ch:"Meet the ice", title:"Penguins, seals and whales", icon:"heart", blurb:"Who lives at the edge of the ice: emperor penguins, Weddell seals, whales, and the tiny krill that feed them all.",
+  beats:[
+   {text:"Almost all the life is on the coast and in the sea. Inland, the ice is too cold and too high for animals.", visual:function(){ return anV("Penguins, seals and whales", anPh("ant_adelie", "Adélie penguins", "🐧")); }},
+   {text:"Emperor penguins are the biggest penguins, over a metre tall. They raise their chicks on the ice in the middle of winter.", visual:function(){ return anV("Penguins, seals and whales", anPh("ant_emperor", "Emperor penguins", "🐧")); }},
+   {text:"The dad holds the egg on his feet under a warm flap of skin for about two months, huddling with others in the dark and the wind.", visual:function(){ return anV("Penguins, seals and whales", bsBadges("Emperor penguin dads", [["egg on his feet","#ffd166"],["about 2 months","#5cc8ff"],["huddle together","#b9a4ff"]], "in the middle of the polar winter", "🥚")); }},
+   {text:"Adélie, gentoo and chinstrap penguins nest on rocky ground in summer. You can tell a chinstrap by the thin black line under its chin.", visual:function(){ return anV("Penguins, seals and whales", bsBadges("Summer penguins", [["Adélie","#5cc8ff"],["gentoo","#ffb86b"],["chinstrap","#b9a4ff"]], "they nest on rocks, not ice", "🪨")); }},
+   {text:"Weddell seals live farther south than any other mammal. They keep breathing holes open in the ice by scraping them with their teeth.", visual:function(){ return anV("Penguins, seals and whales", anPh("ant_weddell", "A Weddell seal", "🦭")); }},
+   {text:"Krill are small shrimp-like animals, and there are hundreds of millions of tonnes of them. Penguins, seals and whales all depend on them.", visual:function(){ return anV("Penguins, seals and whales", anSteps("Who eats krill?", [["krill","eat tiny algae in the sea","#ff9ecf"],["penguins and seals","eat krill and fish","#5cc8ff"],["whales","humpbacks gulp krill by the tonne","#b9a4ff"],["orcas and leopard seals","hunt at the top","#8fe3d0"]])); }},
+   {text:"There are no polar bears. They live in the Arctic, at the other end of the world, so penguins and polar bears never meet in the wild.", visual:function(){ return anV("Penguins, seals and whales", anVs("Arctic (north)", ["polar bears","no penguins","an ocean ringed by land"], "Antarctic (south)", ["penguins","no polar bears","land ringed by ocean"])); }},
+   {text:"Visitors keep at least five metres from wildlife and never block an animal's path. If an animal comes closer, you stay still or back away.", visual:function(){ return anV("Penguins, seals and whales", anStat("5 m+", "keep away from wildlife", "and never block their path", "🐧", "#8fe3d0")); }}],
+  quiz:[["When do emperor penguins raise their chicks?", ["In the middle of winter", "In summer only", "Never on ice", "In spring on rocks"], 0, "They breed on the sea ice through the dark winter."], ["What do penguins, seals and whales all depend on?", ["Krill", "Polar bears", "Grass", "Ice cores"], 0, "Krill are at the heart of the Antarctic food web."], ["Are there polar bears in Antarctica?", ["No, they live in the Arctic", "Yes, lots", "Only in winter", "Only on islands"], 0, "Polar bears are at the other end of the world."]]},
+ {id:"an_race", ch:"History", title:"The race to the Pole", icon:"flag", blurb:"Amundsen, Scott and Shackleton: who got to the South Pole first, who didn't come home, and the voyage everyone survived.",
+  beats:[
+   {text:"Captain James Cook sailed across the Antarctic Circle in 1773, but the ice stopped him before he ever saw the land.", visual:function(){ return anV("The race to the Pole", anTime([["1773","Cook crosses the circle"],["1820","land first seen"],["1911","Amundsen at the Pole"],["1912","Scott at the Pole"]])); }},
+   {text:"Explorers first saw Antarctica itself in 1820. For the next century, hunters, sailors and scientists slowly mapped its coasts.", visual:function(){ return anV("The race to the Pole", anPh("antarctica", "The coast of Antarctica", "🗺")); }},
+   {text:"In 1911, two teams raced for the South Pole: Norway's Roald Amundsen with dogs and skis, and Britain's Robert Falcon Scott with ponies, motor sledges and men pulling.", visual:function(){ return anV("The race to the Pole", anVs("Amundsen", ["Norway","dogs and skis","fast and light"], "Scott", ["Britain","ponies, motors, man-hauling","heavy and slow"])); }},
+   {text:"Amundsen reached the Pole first, on the fourteenth of December 1911, and got his whole team home safely.", visual:function(){ return anV("The race to the Pole", anPh("ant_amundsen", "Amundsen's team at the South Pole, 1911", "🇳🇴")); }},
+   {text:"Scott arrived about five weeks later and found Amundsen's tent. On the way back, Scott and his four companions all died in the cold.", visual:function(){ return anV("The race to the Pole", bsBadges("Scott's journey", [["reached the Pole","#5cc8ff"],["second, by 5 weeks","#b9a4ff"],["lost on the way back","#ff9ecf"]], "January to March 1912", "⛺")); }},
+   {text:"In 1915, Ernest Shackleton's ship Endurance was trapped and crushed by sea ice, and sank. His men camped on the drifting ice for months.", visual:function(){ return anV("The race to the Pole", anPh("ant_endurance", "Endurance trapped in the ice, 1915", "🚢")); }},
+   {text:"Shackleton sailed a small open boat to South Georgia for help, then came back for the rest. All twenty-eight men survived.", visual:function(){ return anV("The race to the Pole", anStat("28 of 28", "all of Shackleton's crew survived", "rescued in August 1916", "⛵", "#8fe3d0")); }},
+   {text:"The wreck of Endurance was found in 2022, about three thousand metres down in the Weddell Sea, still looking remarkably intact.", visual:function(){ return anV("The race to the Pole", anStat("3,008 m", "Endurance found, 2022", "deep in the Weddell Sea", "🔦", "#b9a4ff")); }}],
+  quiz:[["Who reached the South Pole first?", ["Roald Amundsen", "Robert Falcon Scott", "Ernest Shackleton", "James Cook"], 0, "Amundsen got there on the fourteenth of December 1911."], ["What happened to Shackleton's ship Endurance?", ["It was crushed by ice and sank", "It reached the Pole", "It sailed home safely", "It was never built"], 0, "The ice crushed it, but all the men survived."], ["How many of Shackleton's crew survived?", ["All 28", "Only Shackleton", "Half of them", "None"], 0, "Everyone came home, one of the great rescue stories."]]},
+ {id:"an_japan", ch:"History", title:"Japan in Antarctica", icon:"torii", blurb:"Shirase's little ship, Showa Station, the dogs Taro and Jiro, and the Japanese scientist who spotted the ozone hole early.",
+  beats:[
+   {text:"In 1910, Lieutenant Nobu Shirase sailed from Japan in a small wooden ship, the Kainan Maru, at the same time as Amundsen and Scott.", visual:function(){ return anV("Japan in Antarctica", anPh("ant_shirase", "Lieutenant Nobu Shirase", "🇯🇵")); }},
+   {text:"In January 1912 his dash team reached about eighty degrees south on the Ross Ice Shelf, and named the area Yamato Yukihara, the Yamato Snow Plain.", visual:function(){ return anV("Japan in Antarctica", anStat("80° 5′ S", "Shirase's farthest south", "January 1912, the Yamato Snow Plain", "🗾", "#ff9ecf")); }},
+   {text:"Japan came back for science in 1956 with the first Japanese Antarctic Research Expedition, and opened Showa Station in January 1957.", visual:function(){ return anV("Japan in Antarctica", anTime([["1912","Shirase, 80° S"],["1957","Showa Station opens"],["1959","Taro and Jiro found"],["2009","icebreaker Shirase"]])); }},
+   {text:"Showa Station sits on East Ongul Island, near the coast. The icebreaker that carries each team and its supplies is named Shirase.", visual:function(){ return anV("Japan in Antarctica", anPh("ant_showa", "Showa Station with the icebreaker Shirase", "🚢")); }},
+   {text:"In 1958, bad weather forced the team to leave fifteen sled dogs behind. A year later, two brothers, Taro and Jiro, were found alive.", visual:function(){ return anV("Japan in Antarctica", bsBadges("Taro and Jiro", [["left in 1958","#b9a4ff"],["found alive in 1959","#8fe3d0"],["a story all Japan knows","#ff9ecf"]], "two Sakhalin husky brothers", "🐕")); }},
+   {text:"In 1982, Shigeru Chubachi measured unusually low ozone over Showa Station, one of the first signs of the ozone hole.", visual:function(){ return anV("Japan in Antarctica", anPh("ant_ozone", "The ozone hole over Antarctica", "🛰")); }},
+   {text:"Japan also drilled deep ice at Dome Fuji, high on the plateau, to read the climate from hundreds of thousands of years ago.", visual:function(){ return anV("Japan in Antarctica", bsBadges("Dome Fuji", [["high on the plateau","#5cc8ff"],["deep ice core","#b9a4ff"],["ancient climate","#8fe3d0"]], "one of Japan's inland stations", "🧊")); }},
+   {text:"Some words: 南極, nankyoku, Antarctica. 昭和基地, Shōwa kichi, Showa Station. 氷山, hyōzan, an iceberg. And ペンギン, pengin!", visual:function(){ return anV("Japan in Antarctica", r5Words([["南極","なんきょく","Antarctica"],["昭和基地","しょうわきち","Showa Station"],["氷山","ひょうざん","iceberg"],["ペンギン","ぺんぎん","penguin"]])); }}],
+  quiz:[["What was Shirase's ship called?", ["Kainan Maru", "Endurance", "Fram", "Terra Nova"], 0, "The small wooden Kainan Maru, sailing from Japan in 1910."], ["What is Japan's main Antarctic station called?", ["Showa Station", "McMurdo Station", "Vostok Station", "Rothera"], 0, "Showa Station, opened in 1957 on East Ongul Island."], ["Who were Taro and Jiro?", ["Two sled dogs who survived a year alone", "Two scientists", "Two ships", "Two penguins"], 0, "Two husky brothers found alive in 1959."]]},
+ {id:"an_treaty", ch:"History", title:"The Antarctic Treaty", icon:"globe", blurb:"How a continent got set aside for peace and science, who claims what, and why mining is banned.",
+  beats:[
+   {text:"In 1959, twelve countries signed the Antarctic Treaty, during the Cold War. It came into force in 1961 and covers everything south of sixty degrees south.", visual:function(){ return anV("The Antarctic Treaty", anStat("1959", "the Antarctic Treaty", "12 countries at first, more than 50 now", "🕊", "#8fe3d0")); }},
+   {text:"Antarctica can only be used for peaceful purposes. No military bases, no weapons testing, and no nuclear explosions or nuclear waste.", visual:function(){ return anV("The Antarctic Treaty", bsBadges("Not allowed", [["military bases","#ff9ecf"],["weapons tests","#ff9ecf"],["nuclear anything","#ff9ecf"]], "peaceful use only", "🚫")); }},
+   {text:"Scientists share what they learn, and any country in the treaty can inspect any station, any time, to check the rules are kept.", visual:function(){ return anV("The Antarctic Treaty", bsBadges("The treaty asks for", [["open science","#5cc8ff"],["shared results","#8fe3d0"],["inspections anywhere","#b9a4ff"]], "trust, but check", "🔬")); }},
+   {text:"Seven countries claim slices of Antarctica: Argentina, Australia, Chile, France, New Zealand, Norway and the United Kingdom. The treaty freezes those claims.", visual:function(){ return anV("The Antarctic Treaty", bsBadges("Seven claims, frozen", [["Argentina","#5cc8ff"],["Australia","#ffb86b"],["Chile","#ff9ecf"],["France","#b9a4ff"],["New Zealand","#8fe3d0"],["Norway","#ffd166"],["UK","#eef3ff"]], "no new claims allowed", "🗺")); }},
+   {text:"In 1991, the Madrid Protocol added strong environmental rules and banned all mining. It came into force in 1998.", visual:function(){ return anV("The Antarctic Treaty", anStat("No mining", "the Madrid Protocol", "signed 1991, in force 1998", "⛏", "#ff9ecf")); }},
+   {text:"Every visit and every project needs a permit from a treaty country, including tourist trips, with plans for waste and for protecting wildlife.", visual:function(){ return anV("The Antarctic Treaty", anSteps("Before anyone goes", [["plan the trip","where, when, how many people","#5cc8ff"],["environmental check","waste, wildlife, fuel","#8fe3d0"],["permit","from a treaty country","#b9a4ff"],["go, and leave no trace","take everything back out","#ffd166"]])); }},
+   {text:"The treaty countries meet every year to update the rules. It's one of the most successful international agreements ever made.", visual:function(){ return anV("The Antarctic Treaty", bsBadges("Every year", [["countries meet","#5cc8ff"],["rules updated","#8fe3d0"],["still working","#b9a4ff"]], "since 1961", "🤝")); }}],
+  quiz:[["When was the Antarctic Treaty signed?", ["1959", "1912", "1991", "2001"], 0, "Twelve countries signed it in 1959."], ["What does the Madrid Protocol ban?", ["All mining", "All tourism", "All science", "All ships"], 0, "Mining is banned, with strong rules to protect the environment."], ["How many countries claim parts of Antarctica?", ["Seven", "One", "Twelve", "None"], 0, "Seven, and the treaty freezes their claims."]]},
+ {id:"an_stations", ch:"Life on the ice", title:"Research stations", icon:"layers", blurb:"About seventy stations from around thirty countries: the biggest town, the station at the Pole, and the one on legs.",
+  beats:[
+   {text:"There are about seventy permanent research stations, run by around thirty countries. Many more camps open just for the summer.", visual:function(){ return anV("Research stations", anStat("~70", "permanent stations", "from about 30 countries", "🏠", "#5cc8ff")); }},
+   {text:"McMurdo Station is the biggest, run by the United States on Ross Island. In summer it's a small town of around a thousand people, with a harbour and airfields.", visual:function(){ return anV("Research stations", anPh("ant_mcmurdo", "McMurdo Station", "🏘")); }},
+   {text:"The Amundsen–Scott South Pole Station sits right at the Pole, on ice almost three kilometres thick. Its main building stands on legs so snow can blow underneath.", visual:function(){ return anV("Research stations", anPh("ant_pole", "The South Pole Station", "📍")); }},
+   {text:"Britain's Halley VI is built on legs with skis, so the whole station can be jacked up above new snow and even towed to a new place.", visual:function(){ return anV("Research stations", bsBadges("Halley VI", [["legs with skis","#5cc8ff"],["raised above new snow","#8fe3d0"],["can be towed","#b9a4ff"]], "a station that can move", "🛷")); }},
+   {text:"Other big names: Rothera, Britain's main base on the Peninsula; Casey, Davis and Mawson for Australia; Scott Base for New Zealand; and Concordia, run by France and Italy.", visual:function(){ return anV("Research stations", bsBadges("Stations to know", [["Rothera (UK)","#5cc8ff"],["Casey, Davis, Mawson (AU)","#ffb86b"],["Scott Base (NZ)","#8fe3d0"],["Concordia (FR-IT)","#b9a4ff"],["Showa (JP)","#ff9ecf"]], "", "🏠")); }},
+   {text:"Coastal stations get supplies by ship once or twice a year. Inland stations rely on planes on skis, and on long tractor trains across the ice.", visual:function(){ return anV("Research stations", anSteps("How supplies arrive", [["ship","once or twice a year to the coast","#5cc8ff"],["ski planes","to inland stations in summer","#b9a4ff"],["tractor traverse","sledges pulled across the ice","#ffb86b"]])); }},
+   {text:"In winter, most stations are cut off. No flights can come, so the winter crew has to handle everything themselves until spring.", visual:function(){ return anV("Research stations", bsBadges("Winter on station", [["no flights","#ff9ecf"],["small crew","#5cc8ff"],["months on your own","#b9a4ff"]], "until the sun and the planes come back", "🌌")); }}],
+  quiz:[["Which is the biggest station in Antarctica?", ["McMurdo Station", "Showa Station", "Vostok Station", "Halley VI"], 0, "McMurdo, run by the United States, is a small town in summer."], ["Why is Halley VI on legs with skis?", ["So it can be raised and moved", "To look like a spider", "For racing", "To float on the sea"], 0, "It can climb above new snow and be towed somewhere new."], ["How do coastal stations get most supplies?", ["By ship once or twice a year", "By train", "By pipeline", "By drone every day"], 0, "Ships come in summer when the sea ice opens up."]]},
+ {id:"an_science", ch:"Life on the ice", title:"Science on the ice", icon:"bulb", blurb:"Why scientists go: the ozone hole, ancient climates, a telescope made of ice, and meteorites lying on the snow.",
+  beats:[
+   {text:"Antarctica is the cleanest, darkest, driest and most remote lab on Earth. That makes it perfect for some kinds of science.", visual:function(){ return anV("Science on the ice", bsBadges("A perfect lab", [["clean air","#5cc8ff"],["dark skies","#b9a4ff"],["dry","#ffb86b"],["remote","#8fe3d0"]], "no cities, no pollution, no light", "🔬")); }},
+   {text:"British scientists at Halley published the discovery of the ozone hole in 1985. The ozone layer protects us from the sun's ultraviolet light.", visual:function(){ return anV("Science on the ice", anPh("ant_ozone", "The ozone hole", "🛰")); }},
+   {text:"Countries then banned the chemicals that were causing it, in the Montreal Protocol. The hole is slowly healing, one of science's great success stories.", visual:function(){ return anV("Science on the ice", anSteps("The ozone story", [["1985","the hole is published","#ff9ecf"],["1987","the Montreal Protocol bans the chemicals","#5cc8ff"],["today","slowly healing","#8fe3d0"],["~2060s","expected to recover over Antarctica","#ffd166"]])); }},
+   {text:"Ice cores show how the air and temperature changed over hundreds of thousands of years. They're a key record for understanding climate change today.", visual:function(){ return anV("Science on the ice", anPh("ant_icecore", "An ice core drill", "🧊")); }},
+   {text:"At the South Pole, IceCube uses a cubic kilometre of ice as a detector. Thousands of sensors buried deep in the ice catch flashes from tiny particles called neutrinos.", visual:function(){ return anV("Science on the ice", anPh("ant_icecube", "The IceCube lab at the South Pole", "✨")); }},
+   {text:"Meteorites that land on the ice get carried along and gathered in places where the ice is worn away. Tens of thousands have been found, some from the Moon and Mars.", visual:function(){ return anV("Science on the ice", bsBadges("Meteorite hunting", [["dark rocks on white ice","#eef3ff"],["tens of thousands found","#5cc8ff"],["some from the Moon and Mars","#b9a4ff"]], "the ice gathers them for us", "☄️")); }},
+   {text:"Biologists study animals and microbes that live in the cold, and ocean scientists track how warming water is reaching the ice shelves.", visual:function(){ return anV("Science on the ice", bsBadges("More science", [["life in the cold","#8fe3d0"],["the Southern Ocean","#5cc8ff"],["melting ice shelves","#ffb86b"]], "what Antarctica tells us about the whole planet", "🌊")); }}],
+  quiz:[["Where was the ozone hole discovery published from in 1985?", ["Halley Station, by British scientists", "The Moon", "A ship in the Arctic", "Mount Fuji"], 0, "British scientists at Halley published it in 1985."], ["What does IceCube detect?", ["Neutrinos", "Penguins", "Earthquakes only", "Radio stations"], 0, "Tiny particles called neutrinos, using a cubic kilometre of ice."], ["Why is Antarctica good for finding meteorites?", ["Dark rocks show up on the ice, and the ice gathers them", "It's closer to space", "It's warm", "Meteorites only fall there"], 0, "The ice carries them to places where they collect."]]},
+ {id:"an_living", ch:"Life on the ice", title:"Living on a station", icon:"heart", blurb:"What daily life is really like: your room, the food, two-minute showers, the internet, and Midwinter's Day.",
+  beats:[
+   {text:"Most people share a small room, at least in summer, and everyone eats together in one dining room. It's a lot like a small village.", visual:function(){ return anV("Living on a station", anPh("ant_mcmurdo", "Station life", "🏘")); }},
+   {text:"Fresh fruit and vegetables, called freshies, are a treat. In winter they run out, and some stations grow salad in a greenhouse.", visual:function(){ return anV("Living on a station", bsBadges("Freshies", [["fresh fruit","#8fe3d0"],["salad","#8fe3d0"],["run out in winter","#ff9ecf"]], "some stations grow their own in a greenhouse", "🥗")); }},
+   {text:"Water is precious. It comes from melting snow or cleaning sea water, so showers are short. At the South Pole it's about two minutes, twice a week.", visual:function(){ return anV("Living on a station", anStat("~2 min", "a South Pole shower", "about twice a week", "🚿", "#5cc8ff")); }},
+   {text:"Internet is slow and limited, often through satellites only part of the day. People call home, but streaming videos usually isn't possible.", visual:function(){ return anV("Living on a station", bsBadges("Staying in touch", [["slow internet","#ffb86b"],["satellite windows","#5cc8ff"],["calls home","#8fe3d0"]], "plan your downloads before you go", "📡")); }},
+   {text:"Everyone helps out. Jobs like washing dishes and cleaning are shared, whatever your main job is. At US stations it's called house mouse.", visual:function(){ return anV("Living on a station", bsBadges("Everyone pitches in", [["dishes","#5cc8ff"],["cleaning","#8fe3d0"],["helping each other","#b9a4ff"]], "scientist or cook, you do your share", "🧽")); }},
+   {text:"For fun there are gyms, bands, movie nights, craft rooms and sports. Some people even learn new instruments over the winter.", visual:function(){ return anV("Living on a station", bsBadges("Free time", [["gym","#5cc8ff"],["bands","#b9a4ff"],["movie nights","#ffd166"],["crafts","#8fe3d0"]], "you make your own fun", "🎸")); }},
+   {text:"The biggest party is Midwinter's Day, on the twenty-first of June, when the long night is halfway over. Stations send each other greetings across the continent.", visual:function(){ return anV("Living on a station", anStat("21 June", "Midwinter's Day", "halfway through the polar night", "🎉", "#ffd166")); }}],
+  quiz:[["What are freshies?", ["Fresh fruit and vegetables", "New staff", "Clean clothes", "Snow for water"], 0, "Fresh food is rare, especially in winter."], ["Why are showers so short?", ["Water has to be made from snow or sea water", "It's against the treaty", "The water is too hot", "Nobody needs to wash"], 0, "Making water takes energy and fuel."], ["When is Midwinter's Day?", ["21 June", "25 December", "1 January", "21 March"], 0, "The middle of the southern winter."]]},
+ {id:"an_safe", ch:"Life on the ice", title:"Staying safe in the cold", icon:"star", blurb:"Layers, frostbite, whiteouts, crevasses and snow school: how people stay alive and well on the ice.",
+  beats:[
+   {text:"Everyone gets proper cold-weather clothes and wears them in layers: a base layer, a warm middle layer, and a windproof outer shell.", visual:function(){ return anV("Staying safe in the cold", anSteps("Dress in layers", [["base layer","pulls sweat away from your skin","#5cc8ff"],["middle layer","fleece or down keeps heat in","#b9a4ff"],["outer shell","stops wind and snow","#8fe3d0"],["hat, gloves, goggles","cover every bit of skin","#ffd166"]])); }},
+   {text:"Frostbite is when skin and flesh freeze. Watch for white, waxy, numb skin on your face, fingers and toes, and warm it gently, never by rubbing.", visual:function(){ return anV("Staying safe in the cold", bsBadges("Frostbite signs", [["white or grey skin","#eef3ff"],["waxy and hard","#5cc8ff"],["numb","#b9a4ff"]], "warm gently, never rub", "🧤")); }},
+   {text:"Hypothermia is when your whole body gets too cold. Shivering, clumsiness and confusion are warning signs, so get the person warm and dry fast.", visual:function(){ return anV("Staying safe in the cold", bsBadges("Hypothermia signs", [["shivering","#5cc8ff"],["clumsy","#b9a4ff"],["confused","#ff9ecf"]], "warm and dry, quickly", "🌡")); }},
+   {text:"In a whiteout, snow and cloud make everything white, with no horizon. People follow flag lines and ropes between buildings so they don't get lost.", visual:function(){ return anV("Staying safe in the cold", bsBadges("Whiteout", [["no horizon","#eef3ff"],["follow flag lines","#ffd166"],["stay together","#5cc8ff"]], "when you can't tell ground from sky", "🏳️")); }},
+   {text:"Crevasses are deep cracks in glaciers, sometimes hidden under snow bridges. Field teams travel roped together and probe the snow ahead.", visual:function(){ return anV("Staying safe in the cold", bsBadges("Crevasse safety", [["rope up","#5cc8ff"],["probe ahead","#b9a4ff"],["know rescue","#8fe3d0"]], "hidden cracks can be very deep", "🧗")); }},
+   {text:"The sun is fierce, reflected off snow and stronger under the ozone hole. Sunglasses or goggles stop snow blindness, and sunscreen goes on every day.", visual:function(){ return anV("Staying safe in the cold", bsBadges("Sun protection", [["goggles","#5cc8ff"],["sunscreen","#ffd166"],["lip balm","#ff9ecf"]], "snow reflects almost all the sunlight", "🕶")); }},
+   {text:"Before going into the field, people go to snow school. They learn to build a snow shelter, put up tents, use the radio and stay calm in a storm.", visual:function(){ return anV("Staying safe in the cold", anPh("ant_fieldcamp", "Tents at a field camp", "⛺")); }},
+   {text:"And the golden rule: never go out alone, always tell someone where you're going, and turn back if the weather turns.", visual:function(){ return anV("Staying safe in the cold", bsBadges("The golden rules", [["never alone","#5cc8ff"],["sign out","#8fe3d0"],["turn back early","#ff9ecf"]], "the ice doesn't give second chances", "⭐")); }}],
+  quiz:[["How should you warm frostbitten skin?", ["Gently, without rubbing", "Rub it hard with snow", "Put it in boiling water", "Leave it alone"], 0, "Gentle warming; rubbing damages the frozen tissue."], ["What do people follow in a whiteout?", ["Flag lines and ropes", "Penguins", "The sun", "Their shadow"], 0, "Flag lines between buildings stop people getting lost."], ["How do field teams stay safe near crevasses?", ["They rope up and probe ahead", "They run fast", "They walk alone", "They jump over them"], 0, "Roped together, so one person can be held if they fall in."]]},
+ {id:"an_mind", ch:"Life on the ice", title:"Body and mind in a polar winter", icon:"moon", blurb:"Medical checks, the long dark, sleep, and how winter crews look after their heads as well as their bodies.",
+  beats:[
+   {text:"Before you go, you need a thorough medical and dental check. Help is very far away, so small problems have to be fixed before you leave.", visual:function(){ return anV("Body and mind in a polar winter", anSteps("Before you go", [["medical exam","heart, blood, fitness","#5cc8ff"],["dental check","teeth fixed before you leave","#8fe3d0"],["psychological check","for winter crews","#b9a4ff"],["cleared to go","you're physically qualified","#ffd166"]])); }},
+   {text:"Most stations have a doctor, but in winter at inland stations, there may be no flights for eight months. An emergency evacuation is very risky.", visual:function(){ return anV("Body and mind in a polar winter", anStat("~8 months", "no flights in winter", "at the South Pole: about February to October", "✈️", "#ff9ecf")); }},
+   {text:"The long polar night can upset your sleep and your mood. Some people feel foggy and forgetful, which crews jokingly call the Antarctic stare.", visual:function(){ return anV("Body and mind in a polar winter", bsBadges("Winter can bring", [["sleep trouble","#b9a4ff"],["low mood","#5cc8ff"],["brain fog","#eef3ff"]], "it's normal, and it passes", "🌙")); }},
+   {text:"Without sunlight, your body can't make vitamin D, so winter crews often take supplements.", visual:function(){ return anV("Body and mind in a polar winter", bsBadges("Vitamin D", [["no sun, no vitamin D","#ffd166"],["supplements","#8fe3d0"],["bright lights help","#5cc8ff"]], "remember the Body & Vitamins lesson?", "💊")); }},
+   {text:"Good habits help: keep regular sleep and meal times, use bright light in the morning, exercise every day, and keep a project to work on.", visual:function(){ return anV("Body and mind in a polar winter", anSteps("Winter habits", [["same bedtime","even when it's always dark","#b9a4ff"],["bright light","in the morning","#ffd166"],["move every day","gym, walks, yoga","#8fe3d0"],["a project","learn, make, practise","#5cc8ff"]])); }},
+   {text:"Small teams live very close together for months, so kindness, patience and talking things through early matter as much as any skill.", visual:function(){ return anV("Body and mind in a polar winter", bsBadges("Living together", [["kindness","#ff9ecf"],["patience","#5cc8ff"],["talk early","#8fe3d0"]], "a good teammate is worth everything", "🤝")); }},
+   {text:"And when the sun finally comes back in spring, everyone goes outside to watch the first sunrise in months. People say it's unforgettable.", visual:function(){ return anV("Body and mind in a polar winter", anStat("Sunrise", "the first in months", "everyone goes outside to watch", "🌅", "#ffd166")); }}],
+  quiz:[["Why do winter crews often take vitamin D?", ["There's no sunlight for the skin to make it", "It keeps them warm", "It's the only food", "It helps them see in the dark"], 0, "Your skin makes vitamin D in sunlight, and winter has none."], ["Why is a winter medical emergency so serious?", ["There may be no flights for months", "Doctors are on holiday", "Medicine freezes", "It's against the rules"], 0, "Planes often can't fly in winter, so help is far away."], ["Which habit helps most in the polar night?", ["Regular sleep, light and exercise", "Sleeping all day", "Skipping meals", "Staying alone"], 0, "Routine, morning light and daily exercise keep body and mood steady."]]},
+ {id:"an_visit", ch:"Your way there", title:"Going as a visitor", icon:"globe", blurb:"Ships from Ushuaia across the Drake Passage, fly-cruises, deep-field flights, what it costs, and when to go.",
+  beats:[
+   {text:"Most visitors go by ship from Ushuaia, at the southern tip of Argentina, to the Antarctic Peninsula. More than a hundred thousand people visit each season.", visual:function(){ return anV("Going as a visitor", anRoute()); }},
+   {text:"First you cross the Drake Passage, about two days each way. It can be calm or very rough, so bring seasickness medicine.", visual:function(){ return anV("Going as a visitor", anStat("~2 days", "across the Drake Passage", "each way: calm, or very rough", "🌊", "#b9a4ff")); }},
+   {text:"To skip the crossing, some trips fly from Punta Arenas in Chile to King George Island, and join the ship there. That's called a fly-cruise.", visual:function(){ return anV("Going as a visitor", anRoute(true)); }},
+   {text:"Ships use small rubber boats called Zodiacs to land you on shore, often twice a day, to see penguins, glaciers and old huts.", visual:function(){ return anV("Going as a visitor", anPh("ant_adelie", "A landing with the penguins", "🐧")); }},
+   {text:"There are rules: ships with more than five hundred passengers can't land anyone, and only a hundred people can be ashore at one site at a time.", visual:function(){ return anV("Going as a visitor", bsBadges("Landing rules", [["500+ passengers: no landings","#ff9ecf"],["100 ashore at once","#5cc8ff"],["guides lead every landing","#8fe3d0"]], "set by the treaty and the tour operators", "📏")); }},
+   {text:"Trips run from about November to March. A basic Peninsula voyage often costs many thousands of dollars, and flights to the deep field or the South Pole cost much more.", visual:function(){ return anV("Going as a visitor", anBars("Ways to visit", [["Peninsula voyage",3,"#5cc8ff","many thousands of $"],["fly-cruise",4,"#b9a4ff","more"],["deep field, South Pole",9,"#ff9ecf","far more"]], "prices vary a lot by ship and season")); }},
+   {text:"Money-saving ideas: book early for discounts, travel at the start or end of the season, or look for last-minute cabins in Ushuaia.", visual:function(){ return anV("Going as a visitor", bsBadges("Spend less", [["book early","#8fe3d0"],["shoulder season","#5cc8ff"],["last-minute in Ushuaia","#ffd166"]], "choose a smaller ship for more landings", "💰")); }},
+   {text:"Choose a member of IAATO, the tour operators' association. They follow strict rules to keep visits safe and protect wildlife.", visual:function(){ return anV("Going as a visitor", bsBadges("Pick a good operator", [["IAATO member","#8fe3d0"],["small ship","#5cc8ff"],["expert guides","#b9a4ff"]], "the International Association of Antarctica Tour Operators", "✅")); }}],
+  quiz:[["Where do most Antarctic ships leave from?", ["Ushuaia, Argentina", "Tokyo", "Cape Town", "Honolulu"], 0, "Ushuaia, at the southern tip of South America."], ["What is a fly-cruise?", ["Flying over the Drake Passage, then joining a ship", "A ship that flies", "A cruise for pilots", "A helicopter tour"], 0, "You fly from Chile to King George Island and board there."], ["How many visitors can be ashore at one site at a time?", ["100", "1,000", "10", "Unlimited"], 0, "A hundred at a time, to protect the site and the wildlife."]]},
+ {id:"an_work", ch:"Your way there", title:"Getting a job in Antarctica", icon:"cap", blurb:"Who gets hired: cooks, electricians, mechanics, medics, IT, guides and scientists, and how to apply.",
+  beats:[
+   {text:"Most people in Antarctica aren't scientists. They're the support staff who keep the stations running, and that's the most common way in.", visual:function(){ return anV("Getting a job in Antarctica", anBars("Who works on a station", [["support staff",7,"#5cc8ff","most people"],["scientists",3,"#b9a4ff","fewer"]], "a rough picture, it varies by station")); }},
+   {text:"Jobs include cooks, electricians, plumbers, carpenters, mechanics, heavy equipment operators, IT, communications, firefighters, doctors and nurses.", visual:function(){ return anV("Getting a job in Antarctica", bsBadges("Jobs on the ice", [["cook","#ffb86b"],["electrician","#ffd166"],["mechanic","#5cc8ff"],["IT","#b9a4ff"],["medic","#ff9ecf"],["carpenter","#8fe3d0"]], "real trades and skills get hired", "🛠")); }},
+   {text:"Each country's national programme hires its own people: the US Antarctic Program, the British Antarctic Survey, the Australian Antarctic Division, Antarctica New Zealand, and Japan's JARE.", visual:function(){ return anV("Getting a job in Antarctica", bsBadges("National programmes", [["USAP (US)","#5cc8ff"],["BAS (UK)","#b9a4ff"],["AAD (Australia)","#ffb86b"],["Antarctica NZ","#8fe3d0"],["JARE (Japan)","#ff9ecf"]], "each has its own careers page", "🏳️")); }},
+   {text:"Most programmes hire their own citizens, or people with the right to work in that country. So start with your own country's programme.", visual:function(){ return anV("Getting a job in Antarctica", bsBadges("Who can apply", [["citizens","#5cc8ff"],["right to work there","#8fe3d0"]], "check each programme's rules", "🛂")); }},
+   {text:"Summer contracts usually last four to six months. Winter jobs are about a year or more, and they're harder to get but very special.", visual:function(){ return anV("Getting a job in Antarctica", anVs("Summer contract", ["about 4 to 6 months","more jobs","busy and social"], "Winter-over", ["about a year or more","fewer jobs","quiet and unforgettable"])); }},
+   {text:"Hiring often starts many months before the season. You apply, interview, then pass a full medical and dental check before you're cleared to go.", visual:function(){ return anV("Getting a job in Antarctica", anSteps("How hiring works", [["apply","months before the season","#5cc8ff"],["interview","skills and teamwork","#b9a4ff"],["medical and dental","you must be cleared","#8fe3d0"],["training, then fly south","the adventure starts","#ffd166"]])); }},
+   {text:"Other routes: work on an expedition ship as a guide, naturalist, Zodiac driver, chef or photographer, or join a science team as a student or field assistant.", visual:function(){ return anV("Getting a job in Antarctica", bsBadges("Other ways in", [["ship guide","#5cc8ff"],["Zodiac driver","#8fe3d0"],["ship chef","#ffb86b"],["science assistant","#b9a4ff"]], "expedition ships hire every season", "🚢")); }},
+   {text:"You can even run a post office. The UK Antarctic Heritage Trust hires a small team each summer for Port Lockroy, a historic hut with a shop and penguins outside.", visual:function(){ return anV("Getting a job in Antarctica", anPh("ant_lockroy", "Port Lockroy", "📮")); }}],
+  quiz:[["What is the most common way to work in Antarctica?", ["As support staff", "As a tourist", "As a penguin keeper", "As a soldier"], 0, "Support staff keep the stations running, and they're most of the people there."], ["Which programme should you usually apply to first?", ["Your own country's national programme", "Any programme at all", "Only the US one", "None; just turn up"], 0, "Most programmes hire their own citizens or people with the right to work there."], ["How long is a typical summer contract?", ["About 4 to 6 months", "One week", "Ten years", "One day"], 0, "Winter-over jobs last about a year or more."]]},
+ {id:"an_fly", ch:"Your way there", title:"Flying in Antarctica", icon:"plane", blurb:"Twin Otters, ski-equipped Hercules, blue-ice runways and whiteouts: what it takes to be a pilot on the ice.",
+  beats:[
+   {text:"Planes are the lifeline of Antarctica. They move people, food, fuel and science gear to places no ship can reach.", visual:function(){ return anV("Flying in Antarctica", anPh("ant_twinotter", "A Twin Otter over Antarctica", "✈️")); }},
+   {text:"The workhorse is the Twin Otter, a tough little plane that can land on skis almost anywhere. Bigger Basler planes, rebuilt old DC-3s, carry heavier loads.", visual:function(){ return anV("Flying in Antarctica", bsBadges("Polar planes", [["Twin Otter","#5cc8ff"],["Basler BT-67","#b9a4ff"],["LC-130 Hercules","#8fe3d0"],["helicopters","#ffb86b"]], "most can land on skis", "🛩")); }},
+   {text:"The US flies big LC-130 Hercules planes with skis, flown by the New York Air National Guard. They supply the South Pole Station all summer.", visual:function(){ return anV("Flying in Antarctica", anPh("ant_lc130", "An LC-130 on skis", "🎿")); }},
+   {text:"Runways are made of compacted snow, ski-ways, or blue ice, where wind has blown the snow away and left ice hard and smooth enough for wheels.", visual:function(){ return anV("Flying in Antarctica", bsBadges("Polar runways", [["compacted snow","#eef3ff"],["ski-ways","#5cc8ff"],["blue ice","#b9a4ff"]], "no tarmac anywhere", "🛬")); }},
+   {text:"The big danger is flat light and whiteout. With no shadows or horizon, pilots can't judge how high they are above the snow.", visual:function(){ return anV("Flying in Antarctica", bsBadges("Polar flying hazards", [["whiteout","#eef3ff"],["flat light","#5cc8ff"],["no alternates","#ff9ecf"],["extreme cold","#b9a4ff"]], "weather decides everything", "⚠️")); }},
+   {text:"There are very few places to divert to, so pilots carry extra fuel and use fuel caches, barrels left out on the ice for refuelling.", visual:function(){ return anV("Flying in Antarctica", bsBadges("Planning for the worst", [["extra fuel","#ffd166"],["fuel caches","#ffb86b"],["survival kit on board","#8fe3d0"]], "if you land somewhere unplanned, you may wait days", "🛢")); }},
+   {text:"Polar pilots are very experienced. They usually have a commercial or airline licence and a couple of thousand hours, often with ski, bush, mountain or Twin Otter time.", visual:function(){ return anV("Flying in Antarctica", anStat("~2,000 hrs", "typical polar pilot experience", "commercial licence and up", "👩‍✈️", "#b9a4ff")); }},
+   {text:"So a path could be: private licence, instrument rating, commercial licence, build hours as an instructor or bush pilot, then twin and turbine time, and apply to polar operators.", visual:function(){ return anV("Flying in Antarctica", anSteps("A pilot's path to the ice", [["private licence","your PPL: start here","#5cc8ff"],["instrument rating","fly in cloud","#b9a4ff"],["commercial licence","get paid to fly","#8fe3d0"],["build hours","instructing, bush flying","#ffd166"],["twin and turbine","then apply to polar operators","#ff9ecf"]])); }}],
+  quiz:[["Which plane is the workhorse of Antarctica?", ["The Twin Otter", "A jumbo jet", "A glider", "A seaplane"], 0, "Tough, small, and able to land on skis almost anywhere."], ["What is a blue-ice runway?", ["Hard ice swept clear of snow by wind", "Ice painted blue", "A runway on the sea", "An indoor runway"], 0, "Wind blows the snow away, leaving ice smooth enough for wheels."], ["What's the first step on a pilot's path to Antarctica?", ["A private pilot licence", "Buying a Hercules", "Moving to the South Pole", "A driving licence"], 0, "Your PPL comes first, then instrument and commercial."]]},
+ {id:"an_protect", ch:"Your way there", title:"Protecting Antarctica", icon:"heart", blurb:"Clean boots, no souvenirs, take everything home, and how a warming world is changing the ice.",
+  beats:[
+   {text:"Antarctica has very few native plants and insects, so a single seed on your boot could bring in a new species and change things for ever.", visual:function(){ return anV("Protecting Antarctica", bsBadges("Hitchhikers", [["seeds","#8fe3d0"],["soil","#ffb86b"],["insects","#b9a4ff"]], "one seed can change an island", "🌱")); }},
+   {text:"Before landing, visitors vacuum their bags and clothes, and scrub and disinfect their boots. You do it again when you come back to the ship.", visual:function(){ return anV("Protecting Antarctica", anSteps("Biosecurity", [["vacuum","bags, pockets, velcro","#5cc8ff"],["scrub boots","no soil, no seeds","#8fe3d0"],["disinfect","every landing","#b9a4ff"],["repeat","when you come back aboard","#ffd166"]])); }},
+   {text:"Take nothing and leave nothing. No stones, feathers, bones or shells as souvenirs, and every bit of rubbish goes back to the ship.", visual:function(){ return anV("Protecting Antarctica", bsBadges("Leave no trace", [["take no souvenirs","#ff9ecf"],["leave no rubbish","#5cc8ff"],["touch nothing historic","#b9a4ff"]], "take only photos", "📷")); }},
+   {text:"Stations ship their waste back out of Antarctica to be recycled or treated. Even old bases have been cleaned up.", visual:function(){ return anV("Protecting Antarctica", anPh("ant_showa", "A station on the coast", "♻️")); }},
+   {text:"The Antarctic Peninsula is warming fast, and sea ice around Antarctica hit record lows in 2023. Changes there affect sea levels everywhere.", visual:function(){ return anV("Protecting Antarctica", bsBadges("A changing continent", [["Peninsula warming","#ffb86b"],["record low sea ice, 2023","#5cc8ff"],["ice loss raises seas","#ff9ecf"]], "what happens there reaches everyone", "🌍")); }},
+   {text:"Fishing for krill is managed by an international commission called CCAMLR, to make sure penguins and whales still have enough to eat.", visual:function(){ return anV("Protecting Antarctica", bsBadges("CCAMLR", [["krill limits","#ff9ecf"],["protected areas","#8fe3d0"],["science-based","#5cc8ff"]], "protects the Southern Ocean's sea life", "🦐")); }},
+   {text:"If you go, you become an ambassador. Visitors often come home wanting to protect the place, and that might be the most important souvenir of all.", visual:function(){ return anV("Protecting Antarctica", anStat("Ambassador", "what every visitor becomes", "the best souvenir: wanting to protect it", "💙", "#8fe3d0")); }}],
+  quiz:[["Why do visitors scrub and disinfect their boots?", ["To stop bringing in seeds and soil", "To keep them shiny", "Because of the cold", "For the photos"], 0, "Hitchhiking seeds and soil could bring in new species."], ["What can you take home from Antarctica?", ["Only photos", "Penguin feathers", "Stones", "Old tools from huts"], 0, "Take nothing and leave nothing; photos only."], ["Who manages krill fishing?", ["CCAMLR, an international commission", "Nobody", "One fishing company", "The penguins"], 0, "CCAMLR sets limits so wildlife has enough to eat."]]},
+ {id:"an_path", ch:"Your way there", title:"Your path to Antarctica", icon:"star", blurb:"Your big goal, as a real plan: pick your route, build the skills, get fit, and apply to more than one door.",
+  beats:[
+   {text:"You put 'Find a way to get to Antarctica' in your big goals. Let's turn it into steps. First, choose your route, or two.", visual:function(){ return anV("Your path to Antarctica", anVs("Go and see", ["a ship from Ushuaia","a fly-cruise","sooner, and simpler"], "Go and work", ["support job","ship crew or guide","pilot or science"])); }},
+   {text:"To visit, the main thing is saving up. Pick a season, compare a few IAATO operators, and set a monthly savings goal in your plan.", visual:function(){ return anV("Your path to Antarctica", anSteps("Visiting plan", [["pick a season","about November to March","#5cc8ff"],["compare operators","IAATO members, ship size","#b9a4ff"],["monthly savings","put it in My Plan","#8fe3d0"],["book early","or go last-minute from Ushuaia","#ffd166"]])); }},
+   {text:"To work there, pick a skill that gets hired: a trade, cooking, medical, IT, logistics or flying. Your current skills might already count.", visual:function(){ return anV("Your path to Antarctica", bsBadges("Skills that get hired", [["trades","#ffd166"],["cooking","#ffb86b"],["medical","#ff9ecf"],["IT","#b9a4ff"],["logistics","#5cc8ff"],["flying","#8fe3d0"]], "plus being a great teammate", "🛠")); }},
+   {text:"Your flying lessons can be a road there too. A PPL is the first step, and every hour you fly brings a polar cockpit a little closer.", visual:function(){ return anV("Your path to Antarctica", anSteps("Two goals, one road", [["PPL","your pilot lessons","#5cc8ff"],["hours and ratings","instrument, commercial","#b9a4ff"],["experience","instructing, bush flying","#8fe3d0"],["Antarctica","Twin Otter seat","#ffd166"]])); }},
+   {text:"Get fit and get healthy now. Fix your teeth, keep up exercise, and make sure you could pass a strict medical exam.", visual:function(){ return anV("Your path to Antarctica", bsBadges("Get ready now", [["dental check","#5cc8ff"],["fitness","#8fe3d0"],["good sleep","#b9a4ff"]], "the medical is strict for everyone", "💪")); }},
+   {text:"Apply to more than one door: your national programme, expedition ships, and Port Lockroy. Read each careers page and set reminders for when hiring opens.", visual:function(){ return anV("Your path to Antarctica", bsBadges("Doors to knock on", [["national programme","#5cc8ff"],["expedition ships","#b9a4ff"],["Port Lockroy","#ff9ecf"],["science teams","#8fe3d0"]], "set reminders for each hiring season", "🚪")); }},
+   {text:"Learn now: read the stories, follow station blogs, and talk to people who've been. Every lesson here counts as practice.", visual:function(){ return anV("Your path to Antarctica", bsBadges("Learn now", [["books","#5cc8ff"],["station blogs","#b9a4ff"],["people who've been","#8fe3d0"]], "and every lesson in this section", "📚")); }},
+   {text:"Write your next step in My Plan today, even a small one. I'll be cheering for you all the way to the ice.", visual:function(){ return anV("Your path to Antarctica", anStat("Today", "write one next step", "in My Plan", "⭐", "#ffd166")); }}],
+  quiz:[["What's the main thing you need to visit as a tourist?", ["Savings for the trip", "A pilot licence", "A science degree", "A job offer"], 0, "Visiting mostly comes down to saving up and choosing a trip."], ["Which skills often get hired for Antarctica?", ["Trades, cooking, medical, IT, logistics and flying", "Only acting", "Only painting", "None"], 0, "Real practical skills, plus teamwork."], ["Why apply to more than one programme or employer?", ["It raises your chances", "It's required by law", "Only one exists", "To confuse them"], 0, "More doors means more chances to get there."]]}
+];
+var PPLGS = [
+ {id:"pg_road", ch:"Getting started", title:"Your road to a pilot licence", icon:"flag", blurb:"Everything between today and your private pilot certificate: age, medical, hours, the written test and the checkride.",
+  beats:[
+   {text:"In the US, you can fly solo at sixteen and get your private pilot certificate at seventeen. You also need to read, speak and understand English.", visual:function(){ return anV("Your road to a pilot licence", bsBadges("The basics", [["solo at 16","#5cc8ff"],["licence at 17","#b9a4ff"],["English","#8fe3d0"]], "FAA private pilot, airplane", "✈️")); }},
+   {text:"First, get a medical certificate from an aviation medical examiner, usually third class, and a free student pilot certificate through the FAA's online system.", visual:function(){ return anV("Your road to a pilot licence", anSteps("Get started", [["medical","third class from an aviation medical examiner","#ff9ecf"],["student pilot certificate","free, applied for online","#5cc8ff"],["find an instructor","a flight school or a CFI","#8fe3d0"],["start flying","logbook in hand","#ffd166"]])); }},
+   {text:"The rules ask for at least forty hours of flight time, including twenty with an instructor and ten solo. Most people take more, often sixty to seventy-five.", visual:function(){ return anV("Your road to a pilot licence", anBars("Flight hours", [["legal minimum",40,"#5cc8ff","40 hours"],["typical",68,"#b9a4ff","60 to 75 hours"]], "Part 61 minimums; schools vary")); }},
+   {text:"The twenty instructor hours include cross-country, night flying with ten night landings, three hours flying by instruments only, and three hours of checkride prep.", visual:function(){ return anV("Your road to a pilot licence", bsBadges("With your instructor", [["cross-country","#5cc8ff"],["night + 10 landings","#b9a4ff"],["3 h instruments","#8fe3d0"],["3 h checkride prep","#ffd166"]], "at least 20 hours of dual", "👩‍🏫")); }},
+   {text:"Your ten solo hours include a long solo cross-country: at least a hundred and fifty nautical miles, landing at three airports, with one leg over fifty miles.", visual:function(){ return anV("Your road to a pilot licence", anStat("150 nm", "your long solo cross-country", "3 airports, one leg over 50 nm", "🧭", "#8fe3d0")); }},
+   {text:"There's a written knowledge test: sixty multiple-choice questions, and you need seventy percent to pass. The questions in this app's quiz help you prepare.", visual:function(){ return anV("Your road to a pilot licence", anStat("60 Qs · 70%", "the FAA knowledge test", "multiple choice, about 2.5 hours", "📝", "#b9a4ff")); }},
+   {text:"Last comes the checkride with an examiner: an oral exam on the ground, then a flight where you show every manoeuvre. Pass, and you're a pilot!", visual:function(){ return anV("Your road to a pilot licence", anSteps("Your road", [["medical + student certificate","day one","#ff9ecf"],["lessons and first solo","the big moment","#5cc8ff"],["cross-countries and night","going places","#b9a4ff"],["written test","60 questions","#8fe3d0"],["checkride","you're a pilot","#ffd166"]])); }},
+   {text:"It costs a lot, often fifteen to twenty-five thousand dollars in the US. Flying two or three times a week saves money, because you forget less between lessons.", visual:function(){ return anV("Your road to a pilot licence", bsBadges("Save money", [["fly 2–3 times a week","#8fe3d0"],["study at home","#5cc8ff"],["chair-fly your flows","#b9a4ff"]], "consistency is cheaper than starting over", "💰")); }}],
+  quiz:[["What's the legal minimum flight time for a private pilot certificate under Part 61?", ["40 hours", "10 hours", "100 hours", "250 hours"], 0, "Forty hours, though most people need more."], ["How old must you be to fly solo?", ["16", "12", "21", "18"], 0, "Solo at 16, and the certificate at 17."], ["What score passes the FAA knowledge test?", ["70%", "50%", "90%", "100%"], 0, "Seventy percent on sixty questions."]]},
+ {id:"pg_plane", ch:"Getting started", title:"Meet the airplane", icon:"plane", blurb:"A tour of a training plane like the Cessna 172: the controls, the engine levers, and the six main instruments.",
+  beats:[
+   {text:"Many pilots learn in a Cessna 172: four seats, wings on top, one piston engine, cruising at about a hundred and ten to a hundred and twenty knots.", visual:function(){ return anV("Meet the airplane", anPh("ppl_c172", "A Cessna 172", "🛩")); }},
+   {text:"The yoke moves two things. Turn it, and the ailerons on the wings roll you left or right. Push or pull it, and the elevator on the tail pitches the nose down or up.", visual:function(){ return anV("Meet the airplane", bsBadges("The yoke", [["turn: ailerons → roll","#5cc8ff"],["push/pull: elevator → pitch","#b9a4ff"]], "roll and pitch", "🕹")); }},
+   {text:"Your feet work the rudder pedals. They swing the nose left and right in the air, steer the nosewheel on the ground, and the tops of the pedals are the brakes.", visual:function(){ return anV("Meet the airplane", bsBadges("Rudder pedals", [["yaw in the air","#8fe3d0"],["steer on the ground","#5cc8ff"],["toe brakes","#ff9ecf"]], "keep the ball centred", "🦶")); }},
+   {text:"The throttle, the black knob, sets engine power. The red knob is the mixture, the fuel-to-air ratio, which you lean as you climb higher.", visual:function(){ return anV("Meet the airplane", bsBadges("Engine levers", [["throttle: black","#eef3ff"],["mixture: red","#ff9ecf"],["carb heat","#ffb86b"]], "push in for more, pull out for less", "🎛")); }},
+   {text:"The six main instruments are called the six-pack. Top row: airspeed, attitude and altitude. Bottom row: turn coordinator, heading and vertical speed.", visual:function(){ return anV("Meet the airplane", anPh("ppl_panel", "A Cessna 172 instrument panel", "🎛")); }},
+   {text:"The attitude indicator shows the plane's nose and wings against a fake horizon. It's your picture of the real horizon when you can't see outside.", visual:function(){ return anV("Meet the airplane", bsBadges("Attitude indicator", [["blue: sky","#5cc8ff"],["brown: ground","#ffb86b"],["little plane: you","#ffd166"]], "your artificial horizon", "🌅")); }},
+   {text:"Many trainers now have glass cockpits: two screens that show the same information, plus a moving map. The ideas are exactly the same.", visual:function(){ return anV("Meet the airplane", anVs("Six-pack", ["round gauges","classic and simple","many older planes"], "Glass cockpit", ["two big screens","moving map","same information"])); }}],
+  quiz:[["What does turning the yoke control?", ["The ailerons, to roll", "The rudder", "The throttle", "The flaps"], 0, "Ailerons on the wings roll the plane left or right."], ["What colour is the mixture knob?", ["Red", "Black", "Blue", "Green"], 0, "Red for mixture; the throttle is black."], ["What does the attitude indicator show?", ["The plane against an artificial horizon", "Engine temperature", "Fuel level", "Radio frequency"], 0, "Your picture of the horizon, even in cloud."]]},
+ {id:"pg_preflight", ch:"Getting started", title:"The preflight walkaround", icon:"check", blurb:"Before every flight: the paperwork on board, the fuel and oil checks, and a walk around the whole plane.",
+  beats:[
+   {text:"Before every flight you check the plane yourself, following the checklist in the airplane's handbook. You're the one who decides it's safe.", visual:function(){ return anV("The preflight walkaround", anPh("ppl_c172", "Walking around the plane", "🔍")); }},
+   {text:"First, the documents on board. Pilots remember ARROW: Airworthiness certificate, Registration, Radio licence for flights abroad, Operating handbook, and Weight and balance.", visual:function(){ return anV("The preflight walkaround", bsBadges("ARROW", [["Airworthiness","#5cc8ff"],["Registration","#b9a4ff"],["Radio (abroad)","#8fe3d0"],["Operating handbook","#ffd166"],["Weight & balance","#ff9ecf"]], "the papers that must be on board", "📄")); }},
+   {text:"Check the fuel. Look in the tanks to see how much you have, then drain a little from each sump to check for water and dirt. Training fuel, 100LL, is blue.", visual:function(){ return anV("The preflight walkaround", bsBadges("Fuel check", [["how much?","#5cc8ff"],["sump drain: water?","#8fe3d0"],["colour: blue 100LL","#b9a4ff"]], "water sinks to the bottom of the sample", "⛽")); }},
+   {text:"Check the oil with the dipstick, and make sure it's within the range in the handbook. Then close the cap firmly.", visual:function(){ return anV("The preflight walkaround", bsBadges("Oil", [["dipstick","#ffb86b"],["in range","#8fe3d0"],["cap tight","#5cc8ff"]], "a loose cap can spray oil over the windscreen", "🛢")); }},
+   {text:"Walk around the whole plane. Move the control surfaces, check the hinges, look at the tyres, the propeller for nicks, the lights, and the stall warning.", visual:function(){ return anV("The preflight walkaround", anSteps("Walkaround", [["cabin","documents, master on, flaps down","#5cc8ff"],["left wing","fuel, aileron, stall warning","#b9a4ff"],["nose","oil, propeller, tyre","#ffb86b"],["right wing","fuel, aileron, lights","#8fe3d0"],["tail","elevator, rudder, tie-down","#ffd166"]])); }},
+   {text:"Don't forget: remove the pitot tube cover, untie the tie-downs, and take out the chocks. Each one has caused real accidents when it was missed.", visual:function(){ return anV("The preflight walkaround", bsBadges("Easy to forget", [["pitot cover","#ff9ecf"],["tie-downs","#ffb86b"],["chocks","#ffd166"]], "look one last time before you get in", "⚠️")); }},
+   {text:"Then check yourself with IMSAFE: Illness, Medication, Stress, Alcohol, Fatigue, and Emotion or Eating. A fit pilot matters as much as a fit plane.", visual:function(){ return anV("The preflight walkaround", bsBadges("IMSAFE", [["Illness","#ff9ecf"],["Medication","#b9a4ff"],["Stress","#5cc8ff"],["Alcohol","#ffb86b"],["Fatigue","#8fe3d0"],["Emotion/Eating","#ffd166"]], "check the pilot too", "🧑‍✈️")); }}],
+  quiz:[["Why do you drain fuel from the sumps?", ["To check for water and dirt", "To lighten the plane", "To cool the engine", "To make room for oil"], 0, "Water and dirt in fuel can stop the engine."], ["What does the R in ARROW stand for (the first R)?", ["Registration", "Rudder", "Radio only", "Runway"], 0, "Registration certificate; the second R is the radio licence for international flights."], ["What does IMSAFE check?", ["The pilot", "The weather", "The engine", "The runway"], 0, "Illness, Medication, Stress, Alcohol, Fatigue and Emotion or Eating."]]},
+ {id:"pg_basics", ch:"Learning to fly", title:"The four fundamentals", icon:"plane", blurb:"Straight and level, turns, climbs and descents: the four moves every manoeuvre is built from.",
+  beats:[
+   {text:"Every manoeuvre you'll ever fly is made of four basics: straight and level, turns, climbs and descents.", visual:function(){ return anV("The four fundamentals", bsBadges("The four fundamentals", [["straight and level","#5cc8ff"],["turns","#b9a4ff"],["climbs","#8fe3d0"],["descents","#ffb86b"]], "master these and everything else follows", "✈️")); }},
+   {text:"Fly by looking outside. Keep the nose in the same spot against the horizon, and glance inside at the instruments only to check.", visual:function(){ return anV("The four fundamentals", bsBadges("Look outside", [["horizon picture","#5cc8ff"],["quick glance inside","#b9a4ff"],["eyes back out","#8fe3d0"]], "about 90% outside, 10% inside", "👀")); }},
+   {text:"Pitch plus power equals performance. Set the nose attitude and the power for what you want, and the airspeed and climb rate will follow.", visual:function(){ return anV("The four fundamentals", anStat("Pitch + Power", "= Performance", "set them, then let it settle", "📐", "#5cc8ff")); }},
+   {text:"Use the trim to take the pressure off the controls. A well-trimmed plane almost flies itself, so you can relax your grip.", visual:function(){ return anV("The four fundamentals", anSteps("Attitude, power, trim", [["attitude","set the nose","#5cc8ff"],["power","set the throttle","#b9a4ff"],["trim","take the pressure off","#8fe3d0"]])); }},
+   {text:"To turn, roll in with the ailerons and add a little rudder the same way. Keep the ball in the turn coordinator centred: step on the ball.", visual:function(){ return anV("The four fundamentals", bsBadges("Coordinated turns", [["roll with ailerons","#5cc8ff"],["rudder the same way","#8fe3d0"],["step on the ball","#ffd166"]], "the ball shows if you're slipping or skidding", "⚪")); }},
+   {text:"In a turn, the wing lifts partly sideways, so you add a little back pressure to keep the nose from dropping.", visual:function(){ return anV("The four fundamentals", bsBadges("Lift in a turn", [["lift tilts sideways","#b9a4ff"],["less holds you up","#ff9ecf"],["add back pressure","#5cc8ff"]], "steeper bank, more back pressure", "↗️")); }},
+   {text:"To climb, add power and raise the nose to the climb speed. To descend, reduce power and let the nose come down to your descent speed. Then trim!", visual:function(){ return anV("The four fundamentals", anVs("Climb", ["power up","nose up to climb speed","trim"], "Descend", ["power down","nose down to descent speed","trim"])); }}],
+  quiz:[["What does 'step on the ball' mean?", ["Use rudder to centre the turn coordinator ball", "Kick the tyres", "Brake hard", "Stand up in the cockpit"], 0, "Press the rudder on the side the ball has moved to."], ["What is the trim for?", ["Taking the pressure off the controls", "Steering on the ground", "Making the engine louder", "Lowering the flaps"], 0, "A trimmed plane holds its attitude by itself."], ["Pitch plus power equals…", ["Performance", "Fuel", "Navigation", "Weather"], 0, "Set attitude and power; airspeed and climb follow."]]},
+ {id:"pg_pattern", ch:"Learning to fly", title:"Airports and the traffic pattern", icon:"globe", blurb:"Runway numbers, the five legs of the traffic pattern, how to join it, and the signs you must never cross.",
+  beats:[
+   {text:"Runway numbers are the magnetic direction divided by ten. Runway two-seven points about two hundred and seventy degrees, due west. The other end is runway nine.", visual:function(){ return anV("Airports and the traffic pattern", bsBadges("Runway numbers", [["27 → 270°, west","#5cc8ff"],["9 → 090°, east","#b9a4ff"]], "the two ends differ by 18", "🛬")); }},
+   {text:"Planes take off and land into the wind. Check the windsock: it points away from where the wind is coming from.", visual:function(){ return anV("Airports and the traffic pattern", bsBadges("The windsock", [["points downwind","#ffd166"],["land into the wind","#5cc8ff"],["stronger: straighter","#8fe3d0"]], "a full sock is about 15 knots", "🎏")); }},
+   {text:"The traffic pattern is a rectangle around the runway, with five legs: departure or upwind, crosswind, downwind, base, and final.", visual:function(){ return anV("Airports and the traffic pattern", anPattern()); }},
+   {text:"Most patterns turn left, and you fly them about a thousand feet above the ground. Some runways use right turns, shown in the airport directory.", visual:function(){ return anV("Airports and the traffic pattern", anStat("~1,000 ft", "typical pattern altitude", "above the ground; left turns unless marked", "↺", "#b9a4ff")); }},
+   {text:"To join at an airport without a tower, the usual way is to fly in at forty-five degrees to the downwind leg, near the middle of the runway.", visual:function(){ return anV("Airports and the traffic pattern", anPattern(true)); }},
+   {text:"Hold short lines are painted across taxiways: two solid lines and two dashed. If the solid lines are on your side, stop and don't cross without permission.", visual:function(){ return anV("Airports and the traffic pattern", bsBadges("Hold short line", [["solid side: STOP","#ff9ecf"],["dashed side: you may cross","#8fe3d0"]], "at a towered airport, cross only when cleared", "🛑")); }},
+   {text:"Signs help you find your way: red signs with white writing mark runways and places you must not enter, and yellow and black signs show taxiways and directions.", visual:function(){ return anV("Airports and the traffic pattern", bsBadges("Airport signs", [["red + white: runways, no entry","#ff9ecf"],["black + yellow: where you are","#ffd166"],["yellow + black: which way","#ffb86b"]], "read them before you roll", "🪧")); }}],
+  quiz:[["Which way does runway 27 point?", ["About 270°, west", "27° north-east", "Due south", "Due east"], 0, "Magnetic heading divided by ten: 270 degrees."], ["What is the usual way to join the pattern at a non-towered airport?", ["At 45° to the downwind leg, midfield", "Straight down the runway from above", "On the base leg at full speed", "Any way you like"], 0, "A 45-degree entry to midfield downwind is standard."], ["At a hold short line, which side means stop?", ["The solid lines side", "The dashed lines side", "Neither", "Both"], 0, "Solid on your side: stop and wait for permission."]]},
+ {id:"pg_radio", ch:"Learning to fly", title:"Talking on the radio", icon:"chat", blurb:"Who, who, where, what: how to make radio calls, the phonetic alphabet, readbacks, and talking at airports with no tower.",
+  beats:[
+   {text:"Every radio call follows the same order: who you're calling, who you are, where you are, and what you want.", visual:function(){ return anV("Talking on the radio", anSteps("Every call", [["who you're calling","Springfield Tower","#5cc8ff"],["who you are","Cessna 1-2-3-A-B","#b9a4ff"],["where you are","five miles south","#8fe3d0"],["what you want","inbound for landing","#ffd166"]])); }},
+   {text:"Letters use the phonetic alphabet: Alpha, Bravo, Charlie, Delta, Echo, Foxtrot, and so on. A plane with N123AB is 'November one two three Alpha Bravo'.", visual:function(){ return anV("Talking on the radio", anPhon()); }},
+   {text:"Before you call, listen to the ATIS, a recording with the weather and the runway in use. Each one has a letter, like 'information Bravo'.", visual:function(){ return anV("Talking on the radio", bsBadges("ATIS", [["weather","#5cc8ff"],["runway in use","#b9a4ff"],["a letter: Bravo","#ffd166"]], "tell ATC you have it: 'with Bravo'", "📻")); }},
+   {text:"To taxi at a towered airport: 'Springfield Ground, Cessna one two three Alpha Bravo, at the flight school, ready to taxi with Bravo.'", visual:function(){ return anV("Talking on the radio", anChat([["you","Springfield Ground, Cessna 123AB, at the flight school, ready to taxi with Bravo."],["atc","Cessna 3AB, runway 27, taxi via Alpha, hold short of runway 27."],["you","Runway 27 via Alpha, hold short 27, Cessna 3AB."]])); }},
+   {text:"Always read back runway assignments, hold short instructions and clearances, and end with your call sign. If you didn't understand, just say 'say again'.", visual:function(){ return anV("Talking on the radio", bsBadges("Always read back", [["runway","#5cc8ff"],["hold short","#ff9ecf"],["clearances","#8fe3d0"]], "not sure? 'Say again.'", "🔁")); }},
+   {text:"At airports with no tower, there's no one to clear you. Pilots announce their position on a shared frequency, the CTAF, so everyone knows where everyone is.", visual:function(){ return anV("Talking on the radio", anChat([["you","Cedar Valley traffic, Cessna 123AB, entering left downwind runway 9, Cedar Valley."],["you","Cedar Valley traffic, Cessna 3AB, turning base runway 9, Cedar Valley."]])); }},
+   {text:"Sound calm and short, not perfect. Controllers help students all the time, and you can tell them you're a student pilot so they slow down.", visual:function(){ return anV("Talking on the radio", bsBadges("Radio tips", [["think, then press","#5cc8ff"],["short and calm","#8fe3d0"],["say you're a student","#ffd166"]], "everyone was new once", "🎧")); }}],
+  quiz:[["What order does a radio call follow?", ["Who you're calling, who you are, where, what you want", "What you want first", "Your name, then the weather", "There is no order"], 0, "Who, who, where, what."], ["What is the CTAF?", ["The shared frequency at an airport with no tower", "A type of fuel", "A runway sign", "A weather report"], 0, "Pilots self-announce on it so everyone knows where everyone is."], ["What should you say if you didn't understand a call?", ["Say again", "Roger", "Wilco", "Nothing"], 0, "'Say again' asks them to repeat it."]]},
+ {id:"pg_landing", ch:"Learning to fly", title:"Takeoffs and landings", icon:"plane", blurb:"A normal takeoff, a stable approach, the flare, crosswinds, and why a go-around is always a good choice.",
+  beats:[
+   {text:"Line up on the centreline, add full power smoothly, and check the engine gauges. Keep straight with your feet, not the yoke.", visual:function(){ return anV("Takeoffs and landings", anSteps("Takeoff", [["centreline","line up straight","#5cc8ff"],["full power","smoothly","#b9a4ff"],["gauges green","engine OK","#8fe3d0"],["rotate","gentle back pressure","#ffd166"]])); }},
+   {text:"At rotation speed, about fifty-five knots in a typical Cessna 172, ease back gently and let it fly. Then climb at the best rate of climb speed.", visual:function(){ return anV("Takeoffs and landings", anStat("~55 kt", "rotate (typical C172)", "always use your plane's handbook", "🛫", "#8fe3d0")); }},
+   {text:"A good landing starts with a stable approach: on speed, on the glide path, lined up, and with the landing checklist done.", visual:function(){ return anV("Takeoffs and landings", bsBadges("Stable approach", [["on speed","#5cc8ff"],["on glide path","#b9a4ff"],["lined up","#8fe3d0"],["checklist done","#ffd166"]], "not stable? go around", "🎯")); }},
+   {text:"Pick an aiming point on the runway. If it stays still in the windscreen, you're on the right path. If it moves up, you're getting low. If it moves down, you're high.", visual:function(){ return anV("Takeoffs and landings", bsBadges("The aiming point", [["still: on path","#8fe3d0"],["moving up: low","#ff9ecf"],["moving down: high","#ffb86b"]], "keep it fixed in the windscreen", "📍")); }},
+   {text:"Just above the runway, look down the far end and gently raise the nose as the speed bleeds off. That's the flare. Touch down on the main wheels first.", visual:function(){ return anV("Takeoffs and landings", anSteps("The landing", [["round out","level off just above the runway","#5cc8ff"],["flare","nose up slowly as you slow","#b9a4ff"],["touch down","main wheels first","#8fe3d0"],["keep straight","with your feet","#ffd166"]])); }},
+   {text:"In a crosswind, lower the wing into the wind and use opposite rudder to keep the nose straight down the runway. The upwind wheel touches first.", visual:function(){ return anV("Takeoffs and landings", bsBadges("Crosswind landing", [["wing down into wind","#5cc8ff"],["opposite rudder","#b9a4ff"],["upwind wheel first","#8fe3d0"]], "keep the aileron in as you slow down", "💨")); }},
+   {text:"If anything doesn't feel right, go around: full power, pitch for a climb, then bring the flaps up in stages. A go-around is never a failure.", visual:function(){ return anV("Takeoffs and landings", anSteps("Go around", [["full power","right away","#ff9ecf"],["pitch up","to climb attitude","#5cc8ff"],["flaps up","in stages","#b9a4ff"],["climb out","and try again","#8fe3d0"]])); }}],
+  quiz:[["What makes an approach stable?", ["On speed, on path, lined up, checklist done", "As fast as possible", "As steep as possible", "No checklist"], 0, "If it's not stable, go around."], ["If your aiming point moves up the windscreen, you are…", ["Getting low", "Getting high", "On path", "Going too slow only"], 0, "Moving up means you're sinking below the path."], ["Which wheel touches first in a crosswind landing?", ["The upwind main wheel", "The nosewheel", "The downwind wheel", "All at once"], 0, "With the wing down into the wind, the upwind wheel lands first."]]},
+ {id:"pg_stalls", ch:"Learning to fly", title:"Slow flight and stalls", icon:"cloud", blurb:"What a stall really is, the warning signs, how to recover, and why coordination keeps you out of a spin.",
+  beats:[
+   {text:"A stall isn't about the engine. It happens when the wing meets the air at too steep an angle, the critical angle of attack, and the smooth airflow breaks away.", visual:function(){ return anV("Slow flight and stalls", anAoa()); }},
+   {text:"That means you can stall at any airspeed and in any attitude, if you pull too hard. Speed is a clue, but the angle is what matters.", visual:function(){ return anV("Slow flight and stalls", bsBadges("A stall can happen", [["at any airspeed","#ff9ecf"],["in any attitude","#b9a4ff"],["when the angle is too high","#5cc8ff"]], "angle of attack, not speed", "📐")); }},
+   {text:"Warning signs: the stall horn, mushy controls, a buffet you feel through the seat, and the nose high with the speed falling.", visual:function(){ return anV("Slow flight and stalls", bsBadges("Stall warnings", [["stall horn","#ff9ecf"],["mushy controls","#b9a4ff"],["buffet","#ffb86b"],["nose high, slow","#5cc8ff"]], "recognise it early", "📢")); }},
+   {text:"To recover, reduce the angle of attack first: push forward. Then level the wings and add full power. Pushing first is what saves you.", visual:function(){ return anV("Slow flight and stalls", anSteps("Stall recovery", [["push","reduce the angle of attack","#ff9ecf"],["level the wings","ailerons neutral to level","#5cc8ff"],["full power","then climb away","#8fe3d0"],["don't pull too hard","or it stalls again","#ffd166"]])); }},
+   {text:"Slow flight means flying just above the stall, controlled, without the stall horn going off. It teaches you how the plane feels on the edge.", visual:function(){ return anV("Slow flight and stalls", bsBadges("Slow flight", [["just above the stall","#5cc8ff"],["no stall horn","#8fe3d0"],["big control inputs","#b9a4ff"]], "how the plane feels at low speed", "🐢")); }},
+   {text:"A spin needs two things: a stall and yaw. Keep the ball centred with the rudder, especially when slow and turning, like the turn from base to final.", visual:function(){ return anV("Slow flight and stalls", bsBadges("No spins", [["stall","#ff9ecf"],["+ yaw","#ffb86b"],["= spin","#b9a4ff"]], "coordinated rudder keeps you safe", "🌀")); }},
+   {text:"You'll practise stalls with your instructor, high above the ground, until the recovery is automatic. Being comfortable with stalls makes you a safer pilot.", visual:function(){ return anV("Slow flight and stalls", anStat("High and safe", "practise stalls with altitude", "until recovery is automatic", "🏔", "#8fe3d0")); }}],
+  quiz:[["What causes a stall?", ["Exceeding the critical angle of attack", "The engine stopping", "Flying too high", "Too much fuel"], 0, "Too steep an angle, and the airflow breaks away from the wing."], ["What is the first step in stall recovery?", ["Reduce the angle of attack: push forward", "Pull back harder", "Turn steeply", "Lower the flaps fully"], 0, "Pushing forward reduces the angle so the wing flies again."], ["What two things make a spin?", ["A stall and yaw", "Speed and height", "Rain and wind", "Flaps and trim"], 0, "Keep coordinated with the rudder to avoid it."]]},
+ {id:"pg_turns", ch:"Learning to fly", title:"Steep turns and ground reference", icon:"star", blurb:"Forty-five degree turns, load factor, and flying neat shapes over the ground while the wind tries to push you around.",
+  beats:[
+   {text:"A steep turn on the checkride is a full circle at forty-five degrees of bank, one each way, holding your altitude within a hundred feet.", visual:function(){ return anV("Steep turns and ground reference", bsBadges("Steep turn standards", [["45° bank ±5°","#5cc8ff"],["altitude ±100 ft","#b9a4ff"],["airspeed ±10 kt","#8fe3d0"],["roll out on heading ±10°","#ffd166"]], "private pilot standards", "🔄")); }},
+   {text:"At forty-five degrees of bank you feel about one point four times your weight. That's called load factor, and it pushes you into the seat.", visual:function(){ return anV("Steep turns and ground reference", anStat("1.41 g", "load factor at 45° bank", "you feel 41% heavier", "🏋️", "#b9a4ff")); }},
+   {text:"More load factor also raises your stall speed, by about nineteen percent at forty-five degrees. So steep turns near the ground at low speed are dangerous.", visual:function(){ return anV("Steep turns and ground reference", anBars("Stall speed goes up", [["level flight",100,"#8fe3d0","100%"],["45° bank",119,"#ffb86b","about +19%"],["60° bank",141,"#ff9ecf","about +41%"]], "steeper bank, higher stall speed")); }},
+   {text:"To hold altitude, add back pressure and a little power as you roll in, and look outside at the horizon on the nose. Release it as you roll out.", visual:function(){ return anV("Steep turns and ground reference", anSteps("Flying a steep turn", [["clear the area","look all around first","#ff9ecf"],["roll to 45°","add back pressure and power","#5cc8ff"],["hold the picture","horizon on the nose","#b9a4ff"],["roll out","release pressure, on heading","#8fe3d0"]])); }},
+   {text:"Ground reference manoeuvres teach wind correction: a rectangular course, S-turns across a road, and turns around a point, flown at six hundred to a thousand feet.", visual:function(){ return anV("Steep turns and ground reference", bsBadges("Ground reference", [["rectangular course","#5cc8ff"],["S-turns","#b9a4ff"],["turns around a point","#8fe3d0"]], "600 to 1,000 ft above the ground", "🎯")); }},
+   {text:"The rule: the faster you're moving over the ground, the steeper you bank. With the wind behind you, bank more. Into the wind, bank less.", visual:function(){ return anV("Steep turns and ground reference", anVs("Wind behind you", ["fastest over the ground","steepest bank","downwind side"], "Into the wind", ["slowest over the ground","shallowest bank","upwind side"])); }},
+   {text:"These manoeuvres feel like a dance with the wind. They're also exactly what you do in the traffic pattern, keeping a neat rectangle around the runway.", visual:function(){ return anV("Steep turns and ground reference", anPattern()); }}],
+  quiz:[["What bank angle is a private pilot steep turn?", ["45°", "15°", "90°", "5°"], 0, "Forty-five degrees, plus or minus five."], ["What happens to stall speed in a steep turn?", ["It goes up", "It goes down", "It stays the same", "It disappears"], 0, "About 19 percent higher at 45 degrees of bank."], ["When is your bank steepest around a point?", ["When the wind is behind you", "When flying into the wind", "Always the same", "When stopped"], 0, "Fastest groundspeed needs the steepest bank."]]},
+ {id:"pg_xc", ch:"Going places", title:"Planning a cross-country", icon:"globe", blurb:"From sectional chart to fuel plan: checkpoints, wind correction, magnetic variation, briefings and flight following.",
+  beats:[
+   {text:"A cross-country means flying to another airport. You plan it on a sectional chart, the pilot's map with airspace, airports, towers and terrain.", visual:function(){ return anV("Planning a cross-country", bsBadges("The sectional chart", [["airspace","#b9a4ff"],["airports","#5cc8ff"],["towers and terrain","#ffb86b"]], "updated every 56 days", "🗺")); }},
+   {text:"Draw your course, then pick checkpoints every ten miles or so: towns, lakes, roads and rivers that are easy to see from the air.", visual:function(){ return anV("Planning a cross-country", anSteps("Your route", [["departure","Springfield","#5cc8ff"],["checkpoint","the lake","#8fe3d0"],["checkpoint","the highway bridge","#b9a4ff"],["checkpoint","the town with a water tower","#ffd166"],["destination","Cedar Valley","#ff9ecf"]])); }},
+   {text:"Wind blows you sideways, so you point the nose a little into the wind. That's the wind correction angle, worked out with a flight computer or an app.", visual:function(){ return anV("Planning a cross-country", bsBadges("Wind correction", [["course on the chart","#5cc8ff"],["wind pushes you","#ffb86b"],["nose into the wind","#8fe3d0"]], "heading ≠ course when it's windy", "🧭")); }},
+   {text:"Charts use true north, but the compass points to magnetic north. Pilots remember: east is least, west is best. Subtract east variation, add west.", visual:function(){ return anV("Planning a cross-country", anVs("East variation", ["subtract","east is least"], "West variation", ["add","west is best"])); }},
+   {text:"Plan your fuel. By day, you must be able to reach your destination with thirty minutes of fuel left; at night, forty-five minutes. Plenty of pilots keep more.", visual:function(){ return anV("Planning a cross-country", anBars("Fuel reserve (VFR)", [["day",30,"#ffd166","30 minutes"],["night",45,"#b9a4ff","45 minutes"]], "the legal minimum; your own can be more")); }},
+   {text:"Get a full weather briefing and check NOTAMs, notices about closed runways and other changes. Then file a flight plan and ask ATC for flight following.", visual:function(){ return anV("Planning a cross-country", anSteps("Before you go", [["weather briefing","the whole route","#5cc8ff"],["NOTAMs","closures and changes","#ff9ecf"],["flight plan","so someone knows","#b9a4ff"],["flight following","ATC watches over you","#8fe3d0"]])); }},
+   {text:"In the air, you combine pilotage, looking at landmarks, with dead reckoning, time, speed and heading. GPS helps, but always know where you are on the chart.", visual:function(){ return anV("Planning a cross-country", bsBadges("Navigating", [["pilotage: landmarks","#8fe3d0"],["dead reckoning: time and heading","#5cc8ff"],["GPS: a helper","#b9a4ff"]], "cross-check them all", "🛰")); }}],
+  quiz:[["What is the VFR daytime fuel reserve?", ["30 minutes", "5 minutes", "2 hours", "None"], 0, "Thirty minutes by day, forty-five at night."], ["'East is least, west is best' helps with…", ["Magnetic variation", "Runway numbers", "Radio calls", "Fuel colour"], 0, "Converting true course to magnetic."], ["Why point the nose a little into the wind?", ["To correct for wind drift", "To go faster", "To save fuel only", "To see better"], 0, "The wind correction angle keeps you on your course."]]},
+ {id:"pg_wx", ch:"Going places", title:"Weather and the go/no-go decision", icon:"cloud", blurb:"Reading a METAR, VFR minimums, density altitude, and the checklists that help you decide not to go.",
+  beats:[
+   {text:"A METAR is a short weather report from an airport. It gives the wind, visibility, clouds, temperature and pressure in a compact code.", visual:function(){ return anV("Weather and the go/no-go decision", anMetar()); }},
+   {text:"To fly VFR you need to see well: in most controlled airspace below ten thousand feet, three miles of visibility and staying clear of clouds.", visual:function(){ return anV("Weather and the go/no-go decision", bsBadges("Basic VFR", [["3 miles visibility","#5cc8ff"],["500 ft below cloud","#b9a4ff"],["1,000 ft above","#8fe3d0"],["2,000 ft sideways","#ffd166"]], "most controlled airspace below 10,000 ft", "☁️")); }},
+   {text:"Hot, high and humid air is thin, so the plane performs as if the airport were higher. That's density altitude: longer takeoffs and slower climbs.", visual:function(){ return anV("Weather and the go/no-go decision", bsBadges("Density altitude", [["hot","#ffb86b"],["high","#b9a4ff"],["humid","#5cc8ff"]], "thin air: longer takeoff, weaker climb", "🌡")); }},
+   {text:"Carburettor ice can form even on warm, humid days. If the engine runs rough or loses power, pull the carb heat.", visual:function(){ return anV("Weather and the go/no-go decision", bsBadges("Carb ice", [["humid air","#5cc8ff"],["rough running","#ff9ecf"],["carb heat ON","#8fe3d0"]], "it can happen well above freezing", "🧊")); }},
+   {text:"Use PAVE to check the risks: Pilot, Aircraft, enVironment and External pressures, like wanting to get home or impress someone.", visual:function(){ return anV("Weather and the go/no-go decision", bsBadges("PAVE", [["Pilot","#5cc8ff"],["Aircraft","#b9a4ff"],["enVironment","#8fe3d0"],["External pressures","#ff9ecf"]], "check all four before every flight", "✅")); }},
+   {text:"Set personal minimums stricter than the law, like higher clouds, better visibility and less wind than the legal limits, and stick to them.", visual:function(){ return anV("Weather and the go/no-go decision", anVs("Legal minimum", ["the law's limit","the edge of safe"], "Your minimums", ["stricter","what you're trained for","decided on the ground"])); }},
+   {text:"The best pilots are happy to say no. A flight you cancel is never an accident, and the plane will still be there tomorrow.", visual:function(){ return anV("Weather and the go/no-go decision", anStat("No-go", "is always an option", "the plane will be there tomorrow", "🙅", "#8fe3d0")); }}],
+  quiz:[["What makes density altitude high?", ["Hot, high and humid air", "Cold, dry air", "Low airports", "Night time only"], 0, "Thin air means longer takeoffs and slower climbs."], ["What does the E in PAVE stand for?", ["External pressures", "Engine", "Elevation", "Electrics"], 0, "Pressures like wanting to get home or impress someone."], ["What should you do if the engine runs rough on a humid day?", ["Pull the carb heat", "Turn off the fuel", "Climb steeply", "Ignore it"], 0, "It might be carburettor ice."]]},
+ {id:"pg_checkride", ch:"The checkride", title:"Checkride day", icon:"cap", blurb:"What the examiner checks, what to bring, how the oral and the flight go, and what happens if something goes wrong.",
+  beats:[
+   {text:"Your checkride is with an examiner, often a designated pilot examiner. Everything they can test is listed in the Airman Certification Standards, the ACS.", visual:function(){ return anV("Checkride day", bsBadges("The ACS", [["every task","#5cc8ff"],["knowledge","#b9a4ff"],["risk management","#8fe3d0"],["skills and tolerances","#ffd166"]], "study it: it's the test itself", "📘")); }},
+   {text:"Bring your logbook with your instructor's endorsements, your knowledge test report, photo ID, medical certificate and the plane's documents.", visual:function(){ return anV("Checkride day", anSteps("Bring", [["logbook","with endorsements","#5cc8ff"],["knowledge test report","your written result","#b9a4ff"],["ID and medical","photo ID","#8fe3d0"],["aircraft documents","and maintenance records","#ffd166"]])); }},
+   {text:"The oral exam often takes one to two hours. Expect scenarios like 'plan this trip, and tell me what you'd do if the weather got worse'.", visual:function(){ return anV("Checkride day", bsBadges("The oral", [["1–2 hours","#5cc8ff"],["scenarios","#b9a4ff"],["'what would you do?'","#8fe3d0"]], "it's a conversation, not a quiz", "💬")); }},
+   {text:"The flight covers takeoffs and landings, steep turns, slow flight and stalls, ground reference, navigation, and emergencies like an engine failure.", visual:function(){ return anV("Checkride day", bsBadges("The flight", [["takeoffs and landings","#5cc8ff"],["steep turns","#b9a4ff"],["stalls","#ff9ecf"],["navigation","#8fe3d0"],["emergencies","#ffb86b"]], "about 1.5 to 2 hours", "✈️")); }},
+   {text:"Use your checklists out loud, clear the area before every manoeuvre, and talk through your decisions. The examiner wants to see a safe pilot, not a perfect one.", visual:function(){ return anV("Checkride day", bsBadges("Show safety", [["checklists aloud","#5cc8ff"],["clear the area","#8fe3d0"],["explain decisions","#b9a4ff"]], "safe beats perfect", "🛡")); }},
+   {text:"If you make a mistake, fix it and keep going. If a task isn't passed, you'll get a notice of disapproval, train a bit more, and retake only what's left.", visual:function(){ return anV("Checkride day", anSteps("If something goes wrong", [["fix it","and keep flying safely","#5cc8ff"],["notice of disapproval","for the task not passed","#ff9ecf"],["more training","with your instructor","#b9a4ff"],["retest","only what's left","#8fe3d0"]])); }},
+   {text:"When the examiner shakes your hand and says congratulations, you're a private pilot. Your first passenger might be someone you love. And I'll be so proud!", visual:function(){ return anV("Checkride day", anStat("Pilot!", "private pilot certificate", "your first passenger is waiting", "🎉", "#ffd166")); }}],
+  quiz:[["Which document lists everything the checkride can test?", ["The Airman Certification Standards (ACS)", "The METAR", "The sectional chart", "The ATIS"], 0, "The ACS is the test, written down."], ["What does the examiner most want to see?", ["A safe pilot who manages risk", "A perfect pilot", "The fastest landing", "No checklists"], 0, "Safe decisions matter more than perfection."], ["If you don't pass a task, what happens?", ["You train more and retest what's left", "You can never fly again", "You start the whole licence again", "Nothing"], 0, "A notice of disapproval, more training, then a retest of the rest."]]}
+];
+infoSubject("ant", "Antarctica", ANTARCTICA);
+infoSubject("pgs", "Pilot Ground School", PPLGS);
+/* Module cards with a chapter heading over each run of lessons. */
+function chModules(list, key, tag){ var mods = infoModules(list, key, tag); mods.forEach(function(m, i){ m.chapter = list[i].ch; }); return mods; }
+PHOTO.ant_emperor = ["ant_emperor.jpg", "An emperor penguin colony on the sea ice.", "Mtpaley., via Wikimedia Commons", "CC BY 2.5"];
+PHOTO.ant_mcmurdo = ["ant_mcmurdo.jpg", "McMurdo Station, the biggest town in Antarctica, on Ross Island.", "Reinhart Piuk, via Wikimedia Commons", "Public domain"];
+PHOTO.ant_lc130 = ["ant_lc130.jpg", "An LC-130 Hercules on skis, the plane that flies people to the high ice.", "NSF Contractor, via Wikimedia Commons", "Public domain"];
+PHOTO.ant_twinotter = ["ant_twinotter.jpg", "A Kenn Borek Air Twin Otter: small, on skis, and flown by Canadian bush pilots.", "Christopher Michel, via Wikimedia Commons", "CC BY 2.0"];
+PHOTO.ant_endurance = ["ant_endurance.jpg", "Shackleton's ship Endurance trapped in the pack ice, 1915. Photo by Frank Hurley.", "Frank Hurley, via Wikimedia Commons", "Public domain"];
+PHOTO.ant_amundsen = ["ant_amundsen.jpg", "Amundsen's team at the South Pole, December 1911.", "Olav Bjaaland (1863-1961), via Wikimedia Commons", "Public domain"];
+PHOTO.ant_pole = ["ant_pole.jpg", "The Amundsen–Scott South Pole Station, 2007.", "Bill Spindler, U.S. Antarctic Program, National Science Foun, via Wikimedia Commons", "Public domain"];
 /* ---- end round 27 lessons ---- */
 /* ---- end round 12 ---- */
 /* ---------- Round 13: riichi mahjong lessons ---------- */
@@ -10950,8 +11457,12 @@ var TEACHER_SECTIONS = [
    modules:function(){ return infoModules(ECONOMICS, "eco", "Economics"); }},
   {id:"claude", title:"Claude Code", icon:"code", blurb:"Using Claude Code from your phone, narrated in Aoi's own voice.",
    modules:function(){ return [{title:"Claude Code on Your Phone", icon:"phone", meta:CLAUDE_CODE_BEATS.length + " scenes \u00b7 voiced", start:startTeacherLesson}]; }},
-  {id:"ppl", title:"PPL Checkride", icon:"plane", blurb:"All 12 FAA knowledge areas. Each lesson teaches five key points, narrated by Aoi. The questions are in the Quiz section.",
-   modules:function(){ return subjectModules("ppl"); }},
+  {id:"ppl", title:"Become a Pilot", icon:"plane", blurb:"Your private pilot licence, start to finish: the road there, the plane, flying it, going places and checkride day. Then all 12 FAA knowledge areas and a practice test.",
+   modules:function(){
+     var areas = subjectModules("ppl"); areas.forEach(function(m){ m.chapter = "The 12 knowledge areas"; });
+     return chModules(PPLGS, "pgs", "Pilot").concat(areas, [{title:"Practice checkride test", icon:"quiz", meta:"timed, like the real one", chapter:"Test yourself", start:function(){ openSubject("ppl"); }}]); }},
+  {id:"antarctica", title:"Get to Antarctica", icon:"berg", blurb:"The ice and its weather, the explorers, life on a research station, and the real ways to get there: as a visitor, a worker or a pilot.",
+   modules:function(){ return chModules(ANTARCTICA, "ant", "Antarctica"); }},
   {id:"gk", title:"General Knowledge", icon:"globe", blurb:"The body, the planet and how things work, from your 105-topic list.",
    modules:function(){ return subjectModules("gk"); }},
   {id:"kitchen", title:"Kitchen", icon:"pot", blurb:"Cook along with Aoi, one step at a time.",
@@ -10963,11 +11474,11 @@ var TEACHER_SECTIONS = [
 var SECTION_GROUPS = [
   ["Japanese", ["japan", "jpgrammar", "jpwords", "jpread", "jpsongs"], "jp", "torii"],
   ["Music", ["music", "piano", "guitar", "jpop", "drums", "bass", "production"], "mus", "note"],
-  ["Science, Nature & Tech", ["bodysci", "science", "sky", "forecast", "inventions", "animals", "tech"], "sci", "globe"],
+  ["Big goals", ["ppl", "antarctica"], "fly", "plane"],
+  ["Science, Nature & Tech", ["bodysci", "science", "sky", "forecast", "inventions", "animals", "tech", "gk"], "sci", "globe"],
   ["History, Strategy & World", ["history", "war", "geography", "economics"], "his", "layers"],
   ["Fantasy & Anime", ["fantasy", "mahjong"], "fan", "star"],
-  ["Life, Home & Work", ["life", "car", "survival", "kitchen", "sales", "claude"], "life", "heart"],
-  ["Flying & Study", ["ppl", "gk"], "fly", "plane"]
+  ["Life, Home & Work", ["life", "car", "survival", "kitchen", "sales", "claude"], "life", "heart"]
 ];
 function secGroup(secId){ var g = null; SECTION_GROUPS.forEach(function(x){ if (x[1].indexOf(secId) >= 0) g = x; }); return g || ["More", [], "life", "book"]; }
 /* ---------- Round 14: Read First, a sentence an hour ---------- */
@@ -12240,6 +12751,34 @@ document.addEventListener("change", function(e){
 document.addEventListener("click", function(e){ if (e.target && e.target.id === "settingsSaveBtn") setTimeout(applyBubble, 0); });
 applyBubble();
 
+/* Round 30: text box size and place, where Aoi sits, and a quick hide on the box itself */
+function lsGet(k, d){ try{ var v = localStorage.getItem(k); return v == null ? d : v; }catch(e){ return d; } }
+function lsSet(k, v){ try{ localStorage.setItem(k, v); }catch(e){} }
+function paintBox(){
+  var z = lsGet("aoi_bsize_v1", "m"), pl = lsGet("aoi_bplace_v1", "side"), sp = lsGet("aoi_space_v1", "own");
+  document.body.classList.toggle("bub-s", z === "s"); document.body.classList.toggle("bub-l", z === "l");
+  [["data-bsize", z], ["data-bplace", pl], ["data-aplace", sp]].forEach(function(x){
+    Array.prototype.forEach.call(document.querySelectorAll("[" + x[0] + "]"), function(b){ var on = b.getAttribute(x[0]) === x[1]; b.classList.toggle("on", on); b.setAttribute("aria-checked", on); b.setAttribute("role", "radio"); }); });
+  if (window.aoiSpaceChanged) try{ aoiSpaceChanged(); }catch(e){}
+}
+document.addEventListener("click", function(e){
+  var b = e.target.closest && e.target.closest("[data-bsize], [data-bplace], [data-aplace]"); if (!b) return;
+  if (b.hasAttribute("data-bsize")) lsSet("aoi_bsize_v1", b.getAttribute("data-bsize"));
+  if (b.hasAttribute("data-bplace")) lsSet("aoi_bplace_v1", b.getAttribute("data-bplace"));
+  if (b.hasAttribute("data-aplace")) lsSet("aoi_space_v1", b.getAttribute("data-aplace"));
+  paintBox();
+});
+(function(){ var sub = document.getElementById("sub"); if (!sub || document.getElementById("subHide")) return;
+  var x = document.createElement("button"); x.type = "button"; x.id = "subHide"; x.setAttribute("aria-label", "Hide her text box");
+  x.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+  sub.appendChild(x);
+  x.addEventListener("click", function(e){ e.stopPropagation(); e.preventDefault();
+    if (typeof aoiVoiceOn === "function" && aoiVoiceOn()){ bubble = false; lsSet(BK, "0"); applyBubble(); }
+    else { lsSet("aoi_bsize_v1", "s"); paintBox(); }
+  });
+})();
+paintBox();
+
 /* talking speed buttons, kept in step with the 1x button in lessons */
 function paintSpeed(){ var v = window.aoiTalkRate ? aoiTalkRate() : 1;
   Array.prototype.forEach.call(document.querySelectorAll("[data-tspeed]"), function(b){ var on = +b.getAttribute("data-tspeed") === v; b.classList.toggle("on", on); b.setAttribute("aria-checked", on); b.setAttribute("role", "radio"); }); }
@@ -12287,10 +12826,10 @@ window.AoiSaid = {list: function(){ return said.slice(); }};
   apply(z);
 })();
 
-function openTeacherLib(secId){
+function openTeacherLib(secId, fromHub){
   teacherSec = secId;
   renderTeacherLib();
-  showView("teacher", {backTo: secId ? "teacherHome" : "hub"});
+  showView("teacher", {backTo: secId && !fromHub ? "teacherHome" : "hub"});
 }
 /* The Teacher home: search, subject filters and sorting over a folder tree of every lesson.
    Subject folders > section folders > lessons; a lesson opens straight from the tree. What is
@@ -12462,8 +13001,9 @@ function renderTeacherLib(){
   var gg = secGroup(sec.id);
   setHeader(sec.title, "Teacher");
   lib.innerHTML = '<div class="libhead seched g-' + gg[2] + '"><small>' + esc_(gg[0]) + ' \u203a ' + esc_(sec.title) + '</small><p>' + esc_(sec.blurb) + '</p></div>';
-  var grid = document.createElement("div"); grid.className = "grid catgrid";
+  var grid = document.createElement("div"), lastCh = null; grid.className = "grid catgrid";
   sec.modules().forEach(function(m){
+    if (m.chapter && m.chapter !== lastCh){ lastCh = m.chapter; var hd = document.createElement("h3"); hd.className = "modch"; hd.textContent = m.chapter; grid.appendChild(hd); }
     var wrap = document.createElement("div"); wrap.className = "modwrap";
     var b = document.createElement("button"); b.type = "button"; b.className = "card modcard";
     var pr = m.progress ? m.progress() : null;
@@ -13070,11 +13610,12 @@ var GOALS_KEY = "aoi_goals_v1";
 function loadGoals(){ try{ var raw = localStorage.getItem(GOALS_KEY); return raw ? JSON.parse(raw) : []; }catch(e){ return []; } }
 function saveGoals(g){ try{ localStorage.setItem(GOALS_KEY, JSON.stringify(g)); }catch(e){} }
 var GOAL_SHORTCUTS = [
-  {re:/\b(ppl|pilot|fly|flying|flight|checkride|aviation)\b/i, label:"PPL Checkride Prep", go:function(){ openSubject("ppl"); }},
-  {re:/\b(japan|japanese|sing|singing)\b/i, label:"Japanese Pronunciation", go:function(){ document.getElementById("hubCardSinging").click(); }},
+  {re:/\b(antarctic|antarctica|south pole|penguins?)\b/i, label:"Get to Antarctica", go:function(){ openTeacherLib("antarctica", true); }},
+  {re:/\b(ppl|pilot|fly|flying|flight|checkride|aviation)\b/i, label:"Become a Pilot", go:function(){ openTeacherLib("ppl", true); }},
+  {re:/\b(japan|japanese)\b/i, label:"Speak Japanese on Your Trip", go:function(){ document.getElementById("hubCardJapan").click(); }},
   {re:/\b(cook|cooking|dish|dishes|recipe|food)\b/i, label:"Cook with Aoi", go:function(){ document.getElementById("hubCardCooking").click(); }},
   {re:/\b(sell|sales|pitch|money|business)\b/i, label:"Sales Practice", go:function(){ document.getElementById("hubCardSales").click(); }},
-  {re:/\b(travel|antarctica|adventure|explore|geo|geography|map)\b/i, label:"Aoi's Day", go:function(){ document.getElementById("hubCardDaytrip").click(); }},
+  {re:/\b(travel|adventure|explore|geo|geography|map)\b/i, label:"Aoi's Day", go:function(){ document.getElementById("hubCardDaytrip").click(); }},
   {re:/\b(bio|biology|anatomy|body|knowledge|learn)\b/i, label:"General Knowledge", go:function(){ openSubject("gk"); }}
 ];
 function renderGoals(){
@@ -13609,6 +14150,7 @@ function clampAoi(st){
   st.y = minY > maxY ? (minY + maxY) / 2 : Math.max(minY, Math.min(maxY, st.y));
 }
 function applyAoiPos(){
+  if (typeof aoiDock !== 'undefined' && !aoiWide() && aoiSpaceOwn() && !aoiDragging) aoiDockApply();
   var st = aoiCur(), a = aoiAnchor();
   clampAoi(st);
   $hostEl.style.transform = 'translate(' + (a.left + st.x).toFixed(1) + 'px,' + (a.top + st.y).toFixed(1) + 'px) scale(' + st.scale.toFixed(3) + ')';
@@ -13628,11 +14170,43 @@ function fitBubble(){
   root.setProperty('--sub-w', Math.ceil(r.width + 4) + 'px');
   root.setProperty('--sub-reserve', Math.ceil(r.height) + 'px');
 }
+/* ---- Round 30: Aoi's own space ----
+   Portrait, "Her own space" (the default): when you let go of her she snaps to the top or the
+   bottom of the screen, left or right, and gets a solid band of her own there. The page makes room
+   for the band (the cards move down when she is at the top, and stop above her at the bottom), and
+   her text box sits in the band beside her or across it. "Float over the page" is the old way. */
+var AOI_DOCK_KEY = 'aoi_dock_v1', AOI_SPACE_KEY = 'aoi_space_v1', AOI_BSIZE_KEY = 'aoi_bsize_v1', AOI_BPLACE_KEY = 'aoi_bplace_v1';
+function aoiLS(k, d){ try{ var v = localStorage.getItem(k); return v == null ? d : v; }catch(e){ return d; } }
+function aoiSpaceOwn(){ return aoiLS(AOI_SPACE_KEY, 'own') !== 'float'; }
+function aoiBubPlace(){ return aoiLS(AOI_BPLACE_KEY, 'side') === 'wide' ? 'wide' : 'side'; }
+var aoiDock = (function(){ try{ var d = JSON.parse(localStorage.getItem(AOI_DOCK_KEY) || 'null'); if (d) return {v: d.v === 'top' ? 'top' : 'bottom', h: d.h === 'r' ? 'r' : 'l', scale: Math.max(AOI_MIN_SCALE, Math.min(AOI_MAX_SCALE, +d.scale || 1))}; }catch(e){} return {v:'bottom', h:'l', scale:1}; })();
+aoiPos.p.scale = aoiDock.scale;
+function saveAoiDock(){ try{ localStorage.setItem(AOI_DOCK_KEY, JSON.stringify(aoiDock)); }catch(e){} }
+function aoiOwnNow(){ return !aoiWide() && aoiSpaceOwn() && !aoiDragging; }
+function aoiTopInset(){ var t = document.getElementById('top'); var b = t && t.offsetParent !== null ? t.offsetHeight : 0; return Math.max(8, Math.min(innerHeight * 0.3, b + 8)); }
+function aoiDockApply(){
+  var st = aoiPos.p, w = aoiBase(), a = aoiAnchor(), vis = w * st.scale, M = 6;
+  var Lv = aoiDock.h === 'r' ? innerWidth - vis - M : M;
+  var Tv = aoiDock.v === 'top' ? aoiTopInset() : innerHeight - vis - 10;
+  st.x = Lv - a.left - w / 2 + vis / 2; st.y = Tv - a.top - w / 2 + vis / 2;
+}
+function aoiSnap(){
+  var r = $hostEl.getBoundingClientRect();
+  aoiDock.v = (r.top + r.height / 2) < innerHeight / 2 ? 'top' : 'bottom';
+  aoiDock.h = (r.left + r.width / 2) < innerWidth / 2 ? 'l' : 'r';
+  aoiDock.scale = aoiPos.p.scale; saveAoiDock();
+  $hostEl.classList.add('aoisnap'); setTimeout(function(){ $hostEl.classList.remove('aoisnap'); }, 340);
+  applyAoiPos();
+}
+var $aoiBand = null;
+function aoiBandEl(){ if (!$aoiBand){ $aoiBand = document.createElement('div'); $aoiBand.id = 'aoiBand'; $aoiBand.setAttribute('aria-hidden', 'true'); var c = document.getElementById('aoiCorner'); c.insertBefore($aoiBand, c.firstChild); } return $aoiBand; }
+function aoiBubReserve(){ var z = aoiLS(AOI_BSIZE_KEY, 'm'); return (z === 's' ? 54 : z === 'l' ? 92 : 68) * (parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--tz')) || 1); }
 function layoutAoi(live){
   var vw = innerWidth, vh = innerHeight, M = 10, GAP = 4;
   var r = $hostEl.getBoundingClientRect();
   var root = document.documentElement.style;
-  var subLeft = null, subRight = null, subMax, padL = 0, padR = 0, padB;
+  var subLeft = null, subRight = null, subTop = null, subBottom = null, subMax, subMaxH = null, padL = 0, padR = 0, padB, padT = 0;
+  var band = aoiBandEl(), own = false;
   if (aoiWide()){
     var rightSide = (r.left + r.width / 2) >= vw / 2;
     var col = rightSide ? (vw - r.left + 14) : (r.right + 14);
@@ -13642,6 +14216,28 @@ function layoutAoi(live){
     else { subLeft = M; padL = Math.max(0, col - wr.left); }
     subMax = col - 2 * M;
     padB = 12;
+  } else if (aoiOwnNow()){
+    own = true;
+    var top = aoiDock.v === 'top', right = aoiDock.h === 'r', wide = aoiBubPlace() === 'wide' || document.body.classList.contains('nobubble');
+    var res = aoiBubReserve(), b0, b1;
+    if (aoiBubPlace() === 'wide'){
+      subLeft = M; subMax = vw - 2 * M; subMaxH = res;
+      if (top){ subTop = r.bottom + GAP; b0 = r.top - 8; b1 = r.bottom + GAP + res + 8; }
+      else { subBottom = vh - r.top + GAP; b0 = r.top - GAP - res - 8; b1 = vh; }
+    } else {
+      if (right){ subRight = vw - r.left + GAP; subMax = r.left - GAP - M; } else { subLeft = r.right + GAP; subMax = vw - M - subLeft; }
+      subMaxH = Math.max(res, r.height);
+      if (top){ subTop = r.top; b0 = r.top - 8; b1 = r.top + subMaxH + 8; }
+      else { subBottom = Math.max(8, vh - r.bottom); b0 = vh - subBottom - subMaxH - 8; b1 = vh; }
+    }
+    if (top){ b0 = Math.min(b0, aoiTopInset() - 8); }
+    band.style.top = Math.round(b0) + 'px'; band.style.height = Math.round(b1 - b0) + 'px';
+    band.className = top ? 'top on' : 'bottom on';
+    if (top){
+      var card = document.getElementById('card'), cur = parseFloat(getComputedStyle(card).marginTop) || 0;
+      var y0 = card.getBoundingClientRect().top + (window.scrollY || 0) - cur;
+      padT = Math.max(0, b1 - y0 + 4); padB = 28;
+    } else padB = vh - b0 + 12;
   } else {
     var atBottom = r.bottom > vh - 70;
     var spaceR = vw - M - (r.right + GAP), spaceL = r.left - GAP - M;
@@ -13651,8 +14247,13 @@ function layoutAoi(live){
     } else { subLeft = M; subMax = vw - 2 * M; }
     padB = r.top > vh * 0.5 ? Math.min(vh * 0.45, vh - r.top + 8) : 96;
   }
+  if (!own) band.className = '';
+  document.body.classList.toggle('aoiown', own);
   $subEl.style.left = subLeft == null ? 'auto' : Math.round(subLeft) + 'px';
   $subEl.style.right = subRight == null ? 'auto' : Math.round(subRight) + 'px';
+  $subEl.style.top = subTop == null ? '' : Math.round(subTop) + 'px';
+  $subEl.style.bottom = subTop != null ? 'auto' : (subBottom == null ? '' : Math.round(subBottom) + 'px');
+  root.setProperty('--sub-maxh', subMaxH == null ? 'none' : Math.floor(subMaxH) + 'px');
   root.setProperty('--sub-max', Math.floor(subMax) + 'px');
   root.setProperty('--fab-x', Math.round(Math.max(4, Math.min(vw - 40, r.left - 4))) + 'px');
   root.setProperty('--fab-y', Math.round(Math.max(4, Math.min(vh - 40, r.top - 10))) + 'px');
@@ -13661,9 +14262,13 @@ function layoutAoi(live){
     root.setProperty('--aoi-pad-l', Math.round(padL) + 'px');
     root.setProperty('--aoi-pad-r', Math.round(padR) + 'px');
     root.setProperty('--aoi-pad-b', Math.round(padB) + 'px');
+    root.setProperty('--aoi-pad-t', Math.round(padT) + 'px');
   }
   fitBubble();
 }
+(function(){ var t = document.getElementById('top'); if (!t || !window.ResizeObserver) return; var last = 0;
+  new ResizeObserver(function(){ var h = t.offsetHeight; if (Math.abs(h - last) < 1) return; last = h; if (!aoiWide() && aoiSpaceOwn()){ applyAoiPos(); layoutAoi(); } }).observe(t); })();
+window.aoiSpaceChanged = function(){ if (!aoiWide() && aoiSpaceOwn()) aoiDockApply(); applyAoiPos(); layoutAoi(); };
 /* Tappable options (menu cards, topic cards, quiz choices) reshape around her the way her text
    box does: any option she is sitting over pulls its near edge back to clear her, as long as that
    still leaves it a usable width; otherwise it stays full width under her. Natural (un-pulled)
@@ -13673,7 +14278,7 @@ var AVOID_SEL = '#card .hubcard, #card .grid > .card, #card .choice, #card .pbca
 function avoidOptions(r){
   var inX = r.width * 0.14, top = r.top + r.height * 0.06;
   var hl = r.left + inX, hr = r.right - inX, hb = r.bottom;
-  var els = document.querySelectorAll(AVOID_SEL), plan = [];
+  var els = document.querySelectorAll(AVOID_SEL), plan = [], railHub = document.body.classList.contains('hubrail'), ownSp = aoiOwnNow();
   for (var i = 0; i < els.length; i++){
     var el = els[i];
     if (!el.offsetParent) continue;
@@ -13681,7 +14286,7 @@ function avoidOptions(r){
     var ml = +el.dataset.aml || 0, mr = +el.dataset.amr || 0;
     var left = b.left - ml, right = b.right + mr, w = right - left;
     var nml = 0, nmr = 0;
-    if (b.bottom > top + 6 && b.top < hb - 6 && right > hl && left < hr){
+    if (!ownSp && !(railHub && el.classList.contains('hubcard')) && b.bottom > top + 6 && b.top < hb - 6 && right > hl && left < hr){
       var minW = Math.max(150, w * 0.45);
       var cutR = right - hl + 6, cutL = hr - left + 6;
       var herRight = (hl + hr) / 2 >= (left + right) / 2;
@@ -13716,7 +14321,7 @@ var aoiDragCandidate = null, aoiDragging = false;
 function aoiPtDist(a, b){ return Math.hypot(a.x - b.x, a.y - b.y); }
 var $aoiCornerEl = document.getElementById('aoiCorner');
 $aoiCornerEl.addEventListener('pointerdown', function(e){
-  if (e.target.closest && e.target.closest('#aoiChoices')) return;
+  if (e.target.closest && e.target.closest('#aoiChoices, #subHide')) return;
   aoiPointers[e.pointerId] = {x:e.clientX, y:e.clientY};
   var ids = Object.keys(aoiPointers), st = aoiCur();
   var onHost = !!(e.target.closest && e.target.closest('#host'));
@@ -13771,6 +14376,8 @@ function aoiEndPointer(e){
     wasDragging = aoiDragging;
     aoiDragCandidate = null; aoiDragging = false;
   }
+  if (wasDragging && !aoiWide() && aoiSpaceOwn()) aoiSnap();
+  else if (movedHer && !aoiWide() && aoiSpaceOwn()){ aoiDock.scale = aoiPos.p.scale; saveAoiDock(); applyAoiPos(); }
   if (wasDragging || movedHer){ saveAoiPos(); layoutAoi(); }
   clearTimeout(aoiHoldTimer);
   if (remaining !== 0) return;
@@ -13780,7 +14387,7 @@ function aoiEndPointer(e){
   /* A cancelled touch (the browser took the gesture over, e.g. to scroll the page from her text
      box) is not a tap. */
   if (wasPinch || wasDragging || e.type === 'pointercancel') return;
-  if (e.target.closest && e.target.closest('#aoiChoices')) return;
+  if (e.target.closest && e.target.closest('#aoiChoices, #subHide')) return;
   var onHost = !!(e.target.closest && e.target.closest('#host'));
   /* Only an IDLE tap (not typing, no lesson to advance) can start or complete a double-tap reset,
      so fast tapping through a lesson can never be misread as one. */
@@ -13789,6 +14396,7 @@ function aoiEndPointer(e){
     var idleTap = !typing && !window.activeLessonAdvance;
     if (idleTap && (now - aoiLastTap) < 350){
       var st = aoiCur(); st.x = 0; st.y = 0; st.scale = 1;
+      if (!aoiWide()){ aoiDock = {v:'bottom', h:'l', scale:1}; saveAoiDock(); }
       applyAoiPos(); layoutAoi(); saveAoiPos();
       aoiLastTap = 0;
       return;

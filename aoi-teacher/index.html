@@ -8487,6 +8487,37 @@ var ANIMALS = [
         ["The Japanese Bobtail is known for…", ["its short pom-pom tail", "having no fur", "being huge", "swimming"], 0, "A natural gene."]]}
 ];
 
+/* ---------- Round 32: Dynamic DNS drawings ---------- */
+/* The phone book: names on the left, the numbers computers use on the right. */
+function ddnsBook(){
+  var rows = [["example.com", "203.0.113.7", "#5cc8ff"], ["myhome.duckdns.org", "198.51.100.23", "#ff9ecf"], ["printer.local", "192.168.1.30", "#ffd166"]];
+  var out = bsBg() + bsT(170, 30, "DNS: names → numbers", "#5cc8ff", 16, 800);
+  rows.forEach(function(r, i){ var y = 70 + i * 44;
+    out += '<rect x="16" y="' + (y - 20) + '" width="308" height="34" rx="10" fill="#ffffff0a" stroke="' + r[2] + '55"/>' +
+      bsT(28, y + 2, r[0], "#eef3ff", anFit(r[0], 12.5, 150), 700, "start") + bsT(190, y + 2, "→", r[2], 14, 800) + bsT(312, y + 2, r[1], r[2], 12.5, 800, "end"); });
+  return fcSvg(out, 200);
+}
+/* Home, the DDNS service and you, away. o: {ip, update, lookup, connect, fail, newIp} */
+function ddnsMap(o){
+  o = o || {}; var ip = o.ip || "203.0.113.7", out = bsBg();
+  /* the DDNS service, top middle */
+  if (!o.fail) out += '<rect x="96" y="16" width="148" height="50" rx="14" fill="#13203d" stroke="#5cc8ff" stroke-width="1.6"/>' +
+    bsT(170, 36, "myhome.duckdns.org", "#eef3ff", 11, 800) + bsT(170, 54, "→ " + ip, o.newIp ? "#06d6a0" : "#5cc8ff", 11.5, 800);
+  /* home: a little house with its router */
+  out += '<path d="M30 150 L62 124 L94 150 Z" fill="#ff9ecf33" stroke="#ff9ecf" stroke-width="1.6" stroke-linejoin="round"/>' +
+    '<rect x="38" y="150" width="48" height="36" rx="3" fill="#ff9ecf22" stroke="#ff9ecf" stroke-width="1.6"/>' +
+    '<rect x="50" y="166" width="24" height="9" rx="2" fill="#0a0f1f" stroke="#ff9ecf"/><circle cx="56" cy="170.5" r="1.4" fill="#06d6a0"/><circle cx="61" cy="170.5" r="1.4" fill="#06d6a0"/>' +
+    bsT(62, 202, "Home · " + ip, "#ff9ecf", 10.5, 800);
+  /* you, away: a phone */
+  out += '<rect x="268" y="128" width="32" height="56" rx="7" fill="#ffd16622" stroke="#ffd166" stroke-width="1.6"/><rect x="274" y="136" width="20" height="36" rx="2" fill="#0a0f1f"/>' +
+    bsT(284, 202, "You, away", "#ffd166", 10.5, 800);
+  if (o.update) out += '<path d="M78 120 Q96 90 118 70" fill="none" stroke="#ff9ecf" stroke-width="2" stroke-dasharray="5 4" marker-end="MARK"/>' + bsT(108, 108, "update: my IP is " + ip, "#ff9ecf", 10, 700, "start");
+  if (o.lookup) out += '<path d="M276 122 Q256 92 226 70" fill="none" stroke="#5cc8ff" stroke-width="2" marker-end="MARK"/>' + bsT(240, 104, "where is myhome?", "#5cc8ff", 10, 700, "end");
+  if (o.connect) out += '<path d="M262 160 L104 160" fill="none" stroke="#06d6a0" stroke-width="2.4" marker-end="MARK"/>' + bsT(184, 152, "connect to " + ip, "#06d6a0", 10.5, 800);
+  if (o.fail) out += '<path d="M262 160 L104 160" fill="none" stroke="#ef476f" stroke-width="2" stroke-dasharray="4 4"/>' +
+    '<circle cx="184" cy="160" r="11" fill="#0a0f1f" stroke="#ef476f" stroke-width="2"/>' + bsT(184, 165, "✕", "#ef476f", 13, 800) + bsT(184, 140, "old address: " + o.fail, "#ef476f", 10.5, 800);
+  return fcSvg(out, 212);
+}
 var TECH = [
  {id:"tc_gpu", title:"How a GPU works", icon:"code", blurb:"Thousands of small cores working at once: graphics, shaders, VRAM, and why AI runs on GPUs.",
   beats:[
@@ -8556,6 +8587,35 @@ var TECH = [
         ["Chips are described in languages like…", ["Verilog or VHDL", "HTML only", "Japanese", "MIDI"], 0, "Hardware description languages."],
         ["An FPGA is…", ["a chip you can rewire with code", "a phone brand", "a kind of battery", "a screen"], 0, "Great for testing chip designs."]]},
 
+ {id:"tc_ddns", title:"Dynamic DNS: find your home from anywhere", icon:"globe", blurb:"How DNS turns names into addresses, why home IPs change, and how DDNS keeps a name pointing home. Port forwarding, CGNAT and staying safe.",
+  beats:[
+   {text:"DNS, the Domain Name System, is the internet's phone book. It turns names people can remember, like example.com, into the IP addresses computers use, like 203.0.113.7.",
+    visual:function(){ return ddnsBook(); }},
+   {text:"Your home router gets one public IP address from your internet provider. On most home plans it's dynamic: it can change when the router restarts or the provider hands out a new one.",
+    visual:function(){ return anTime([["Mon", "203.0.113.7"], ["Wed", "power cut, router restarts"], ["Wed", "198.51.100.23, a new address"], ["Sat", "could change again"]]); }},
+   {text:"That's a problem if you want to reach something at home while you're out, like a security camera, a game server, a NAS full of photos, or Home Assistant. Yesterday's address may lead nowhere today.",
+    visual:function(){ return ddnsMap({ip:"198.51.100.23", fail:"203.0.113.7"}); }},
+   {text:"Dynamic DNS, DDNS for short, fixes this. You get a name, like myhome.duckdns.org, and a small updater at home tells the DDNS service your new IP every time it changes.",
+    visual:function(){ return ddnsMap({ip:"198.51.100.23", update:true, newIp:true}); }},
+   {text:"Then you just use the name. DNS looks it up and answers with today's address, so your phone finds home even after the IP has changed.",
+    visual:function(){ return ddnsMap({ip:"198.51.100.23", lookup:true, connect:true}); }},
+   {text:"The updater can be built into your router or NAS, or it can be a tiny script. It checks your public IP every few minutes and sends an update over HTTPS with a secret token.",
+    visual:function(){ return termWin("Terminal — update DuckDNS", [["$", 'curl "https://www.duckdns.org/update?domains=myhome&token=YOUR-TOKEN"'], ["ok", "OK"], ["dim", "# run it every 5 minutes with cron"], ["$", "crontab -e"], ["o", '*/5 * * * * curl -s "https://www.duckdns.org/update?domains=myhome&token=YOUR-TOKEN"']]); }},
+   {text:"DDNS names use a short TTL, time to live, often about a minute, so other computers don't keep the old address in their cache for long.",
+    visual:function(){ return anStat("60 s", "TTL, time to live", "how long others may remember the old address", "⏱️"); }},
+   {text:"The name only gets you to your router's front door. To reach one device inside, the router needs a port forward. For example, outside port 443 goes to your NAS at 192.168.1.20.",
+    visual:function(){ return anSteps("Port forwarding", [["myhome.duckdns.org:443", "the name finds your router", "#5cc8ff"], ["Router, port 443", "a rule: send this port inside", "#ff9ecf"], ["NAS 192.168.1.20", "the one device you chose", "#06d6a0"]]); }},
+   {text:"Check for CGNAT first. Some providers share one public IP between many homes. If your router's internet address starts with 100.64 to 100.127, or doesn't match a what's my IP website, port forwarding can't work. Ask for a public IP, use IPv6, or use a tunnel like Tailscale or Cloudflare Tunnel.",
+    visual:function(){ return anVs("Your own public IP", ["DDNS + port forward work", "router IP = what's my IP"], "Behind CGNAT", ["shared with other homes", "router shows 100.64–100.127", "use a tunnel or IPv6"]); }},
+   {text:"Stay safe: anything you open can be found by the whole internet. Open only what you need, keep it updated, use HTTPS and strong passwords, and keep your update token secret. For cameras, a VPN like WireGuard or Tailscale is safer than an open port.",
+    visual:function(){ return anSteps("Before you open a port", [["Only what you need", "one port, one device", "#5cc8ff"], ["Update it", "router, NAS, camera", "#ffd166"], ["HTTPS + strong passwords", "and two-factor if it has it", "#06d6a0"], ["Token stays secret", "never post it online", "#ff9ecf"], ["Or use a VPN", "WireGuard or Tailscale", "#9b5de5"]]); }},
+   {text:"Popular DDNS services: DuckDNS is free and simple, No-IP has a free plan you confirm every month, Dynu is free too, and if you own a domain, Cloudflare can be updated through its API.",
+    visual:function(){ return r5Words([["DuckDNS", "free", "one token, simple"], ["No-IP", "free plan", "confirm monthly"], ["Dynu", "free", "many options"], ["Cloudflare", "your own domain", "update by API"]]); }}],
+  quiz:[["Dynamic DNS keeps…", ["a name pointing at an address that changes", "your Wi-Fi password safe", "files in the cloud", "your phone charged"], 0, "The updater sends each new IP."],
+        ["DNS turns…", ["names into IP addresses", "photos into text", "Wi-Fi into 5G", "text into speech"], 0, "The internet's phone book."],
+        ["A short TTL means…", ["caches forget the old address quickly", "the website is slow", "your password expires", "the router restarts"], 0, "Often about a minute for DDNS."],
+        ["To reach one device inside your home, the router also needs…", ["a port forward", "a bigger antenna", "a new SIM card", "a faster cable"], 0, "Outside port → inside device."],
+        ["Your router's internet address is 100.72.4.9. You're probably behind…", ["CGNAT", "a VPN", "IPv6", "DNS"], 0, "A shared public IP: use a tunnel, IPv6, or ask for a public IP."]]},
  {id:"tc_chip", title:"Build a simple chip", icon:"layers", blurb:"Tap the switches: logic gates, then a half adder, then a 4-bit adder, the heart of a CPU.",
   beats:[
    {text:"Every chip is built from logic gates: tiny circuits that take 1s and 0s in and give 1s and 0s out. Tap A and B and watch the gates change!",
@@ -11524,7 +11584,7 @@ var TEACHER_SECTIONS = [
    modules:function(){ return infoModules(FANTASY, "fan", "Fantasy"); }},
   {id:"animals", title:"Animals & Dinosaurs", icon:"globe", blurb:"Dinosaurs, Japan's dog breeds and Japanese cat culture, with real photos.",
    modules:function(){ return infoModules(ANIMALS, "ani", "Animals"); }},
-  {id:"tech", title:"Chips & Code", icon:"code", blurb:"How GPUs and phone chips work, how developers build software, and build a tiny chip yourself.",
+  {id:"tech", title:"Chips & Code", icon:"code", blurb:"How GPUs and phone chips work, how developers build software, Dynamic DNS for reaching home, and build a tiny chip yourself.",
    modules:function(){ return infoModules(TECH, "tech", "Tech"); }},
   {id:"life", title:"Life & Skills", icon:"heart", blurb:"Dance a waltz, write a cheque, get moving with an exercise timer, and herbs and teas, safely.",
    modules:function(){ return infoModules(LIFE, "life", "Life"); }},

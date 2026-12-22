@@ -1,0 +1,501 @@
+{
+ "section": "tech",
+ "existing": true,
+ "lessons": [
+  {
+   "id": "tc_gpu",
+   "title": "How a GPU works",
+   "beats": [
+    {
+     "text": "Thousands of small cores working at once: graphics, shaders, VRAM, and why AI runs on GPUs.",
+     "ja": "たくさんの小さなコアが一度に働く。グラフィックス、シェーダー、VRAM、そして AI が GPU で動く理由。"
+    },
+    {
+     "text": "A GPU, graphics processing unit, is a chip built to do thousands of small calculations at the same time.",
+     "ja": "GPU、グラフィックス・プロセッシング・ユニットは、何千もの小さな計算を同時にするために作られたチップだよ。"
+    },
+    {
+     "text": "A CPU has a few powerful cores that are great at doing different jobs one after another. A GPU has thousands of simpler cores that all do the same kind of job at once. That's called parallel processing.",
+     "ja": "CPU には、いろんな仕事を一つずつ順番にこなすのが得意な、強いコアが少しだけあるの。GPU には、同じ種類の仕事をいっせいにする、シンプルなコアが何千もある。これを並列処理って呼ぶよ。"
+    },
+    {
+     "text": "A Full HD screen is 1920 by 1080 pixels: over 2 million. The GPU works out the colour of every one of them 60 or more times every second.",
+     "ja": "フル HD の画面は、1920かける1080ピクセルで、200万以上。GPU はその一つ一つの色を、一秒に60回以上計算しているんだよ。"
+    },
+    {
+     "text": "The graphics pipeline: 3D models are made of triangles. A vertex shader moves and turns the triangles, rasterizing turns them into pixels, and a pixel shader colours each pixel with light and textures.",
+     "ja": "グラフィックスのパイプライン。3Dのモデルは三角形でできているの。頂点シェーダーが三角形を動かして回して、ラスタライズでピクセルにして、ピクセルシェーダーが光やテクスチャーで、一つ一つのピクセルに色をつけるよ。"
+    },
+    {
+     "text": "GPUs have their own fast memory, VRAM, so textures and models sit right next to the cores that need them.",
+     "ja": "GPU には、VRAM という専用の速いメモリーがあって、テクスチャーやモデルを、それを使うコアのすぐ近くに置いておけるの。"
+    },
+    {
+     "text": "AI runs on GPUs because neural networks are mostly giant matrix multiplications: the same multiply and add, millions of times over. Modern GPUs even have special matrix units, like NVIDIA's Tensor Cores, just for this.",
+     "ja": "AI が GPU で動くのは、ニューラルネットワークのほとんどが、巨大な行列のかけ算だから。同じかけ算と足し算を、何百万回もくり返すの。今の GPU には、NVIDIA の Tensor コアみたいな、そのための特別なユニットまであるんだよ。"
+    },
+    {
+     "text": "Programmers talk to GPUs through APIs: Vulkan, DirectX and Apple's Metal for graphics, and CUDA, NVIDIA's platform, for general computing. And the 3D planets and heart in this app are drawn by your phone's GPU, through WebGL!",
+     "ja": "プログラマーは API を通して GPU とやりとりするの。グラフィックスには Vulkan、DirectX、Apple の Metal。一般的な計算には、NVIDIA の CUDA。そしてこのアプリの3Dの惑星や心臓は、あなたのスマホの GPU が WebGL で描いているんだよ！"
+    }
+   ],
+   "quiz": [
+    [
+     "A GPU is built for…",
+     [
+      "many small calculations at once",
+      "one big task at a time",
+      "storing photos",
+      "making phone calls"
+     ],
+     0,
+     "Parallel processing."
+    ],
+    [
+     "A Full HD screen has about how many pixels?",
+     [
+      "2 million",
+      "2 thousand",
+      "200 million",
+      "20"
+     ],
+     0,
+     "1920 × 1080 = 2,073,600."
+    ],
+    [
+     "A pixel shader…",
+     [
+      "colours each pixel",
+      "stores files",
+      "charges the battery",
+      "sends Wi-Fi"
+     ],
+     0,
+     "With light and textures."
+    ],
+    [
+     "AI runs well on GPUs because neural networks are mostly…",
+     [
+      "matrix multiplications",
+      "text files",
+      "random guesses",
+      "sound waves"
+     ],
+     0,
+     "Multiply and add, over and over."
+    ],
+    [
+     "CUDA is…",
+     [
+      "NVIDIA's platform for computing on GPUs",
+      "a type of screen",
+      "a phone brand",
+      "a game"
+     ],
+     0,
+     "Graphics use Vulkan, DirectX or Metal."
+    ]
+   ]
+  },
+  {
+   "id": "tc_soc",
+   "title": "How phone chips work",
+   "beats": [
+    {
+     "text": "A whole computer on one chip: big and little CPU cores, GPU, NPU, camera ISP, modem, and why phones get hot.",
+     "ja": "一つのチップに一台のコンピューター。大きいコアと小さいコア、GPU、NPU、カメラの ISP、モデム、そしてスマホが熱くなる理由。"
+    },
+    {
+     "text": "A phone chip is a system on a chip, an SoC: a whole computer squeezed onto one piece of silicon about the size of a fingernail.",
+     "ja": "スマホのチップは、システム・オン・チップ、SoC。指の爪くらいのシリコン一枚に、コンピューターがまるごとつまっているの。"
+    },
+    {
+     "text": "Its CPU has two kinds of cores: big fast ones for heavy work, and small efficient ones that handle light jobs and save battery. Arm calls this idea big.LITTLE.",
+     "ja": "CPU には二種類のコアがあるの。重い仕事のための大きくて速いコアと、軽い仕事をこなしてバッテリーを節約する小さくて効率のいいコア。Arm はこの考え方を big.LITTLE と呼んでいるよ。"
+    },
+    {
+     "text": "There's a GPU for graphics, an NPU or neural engine for AI features like face unlock and photo tricks, and an ISP, image signal processor, that turns the camera sensor's data into photos.",
+     "ja": "グラフィックスのための GPU、顔認証や写真の加工みたいな AI 機能のための NPU、ニューラルエンジン。そして、カメラのセンサーのデータを写真にする ISP、画像信号プロセッサーがあるよ。"
+    },
+    {
+     "text": "The modem connects to mobile networks like 4G and 5G, with radios for Wi-Fi and Bluetooth too, though some phones use a separate modem chip.",
+     "ja": "モデムは 4G や 5G みたいなモバイルネットワークにつなぐの。Wi-Fi や Bluetooth の無線もあるよ。ただ、モデムが別のチップになっているスマホもあるの。"
+    },
+    {
+     "text": "Most phone chips use the Arm instruction set: Apple's A-series, Qualcomm's Snapdragon, Google's Tensor and MediaTek's Dimensity are all Arm-based.",
+     "ja": "スマホのチップのほとんどは、Arm の命令セットを使っているの。Apple の A シリーズ、Qualcomm の Snapdragon、Google の Tensor、MediaTek の Dimensity は、どれも Arm だよ。"
+    },
+    {
+     "text": "Transistors are tiny on and off switches, and a flagship phone chip has well over 10 billion of them. Names like 3 nanometre are labels for a manufacturing generation, not an exact measurement.",
+     "ja": "トランジスタは、オンとオフを切り替える小さなスイッチ。最上位のスマホのチップには、100億個よりずっと多く入っているの。3ナノメートルみたいな名前は、製造の世代のラベルで、正確な大きさじゃないんだよ。"
+    },
+    {
+     "text": "Heat is the enemy. Most phones have no fan, so when the chip gets too hot it slows itself down to stay safe. That's called thermal throttling.",
+     "ja": "熱は大敵！ほとんどのスマホにはファンがないから、チップが熱くなりすぎると、安全のために自分でスピードを落とすの。これをサーマルスロットリングって呼ぶよ。"
+    }
+   ],
+   "quiz": [
+    [
+     "SoC stands for…",
+     [
+      "system on a chip",
+      "speed of computing",
+      "screen on case",
+      "software of code"
+     ],
+     0,
+     "A whole computer on one chip."
+    ],
+    [
+     "big.LITTLE means…",
+     [
+      "big fast cores plus small efficient cores",
+      "two screens",
+      "a big battery",
+      "little apps"
+     ],
+     0,
+     "Power when needed, battery saving otherwise."
+    ],
+    [
+     "The ISP handles…",
+     [
+      "camera images",
+      "phone calls",
+      "charging",
+      "Wi-Fi"
+     ],
+     0,
+     "Image signal processor."
+    ],
+    [
+     "Most phone chips use the … instruction set.",
+     [
+      "Arm",
+      "x86",
+      "MIDI",
+      "HTML"
+     ],
+     0,
+     "Snapdragon, A-series, Tensor, Dimensity."
+    ],
+    [
+     "Thermal throttling is when a chip…",
+     [
+      "slows down because it's too hot",
+      "speeds up in the cold",
+      "turns off Wi-Fi",
+      "charges faster"
+     ],
+     0,
+     "Most phones have no fan to cool them."
+    ]
+   ]
+  },
+  {
+   "id": "tc_tools",
+   "title": "How developers build software (and chips)",
+   "beats": [
+    {
+     "text": "Code, editors, compilers, Git, debuggers, SDKs, AI helpers like Claude Code, and how chips are designed.",
+     "ja": "コード、エディター、コンパイラー、Git、デバッガー、SDK、Claude Code みたいな AI の助っ人、そしてチップの設計の仕方。"
+    },
+    {
+     "text": "Software starts as source code: text written in a programming language like Python, JavaScript, Swift or C.",
+     "ja": "ソフトウェアは、ソースコードから始まるの。Python、JavaScript、Swift、C みたいなプログラミング言語で書いた文章だよ。"
+    },
+    {
+     "text": "Developers write code in an editor or an IDE, an integrated development environment, like VS Code, Android Studio or Xcode. It highlights mistakes and helps you type.",
+     "ja": "開発者は、エディターや IDE、統合開発環境でコードを書くの。VS Code、Android Studio、Xcode みたいなものだよ。まちがいに色をつけて、入力も手伝ってくれるの。"
+    },
+    {
+     "text": "A compiler translates code into the machine instructions a chip can run. Some languages, like Python, use an interpreter, which runs the code step by step instead.",
+     "ja": "コンパイラーは、コードをチップが実行できる機械の命令に翻訳するの。Python みたいな言語は、インタープリターを使って、代わりにコードを一歩ずつ実行するよ。"
+    },
+    {
+     "text": "Git keeps every version of your code, so you can undo mistakes and work with a team. GitHub hosts Git projects online. This app lives in one!",
+     "ja": "Git はコードのすべてのバージョンを残してくれるから、まちがいを元に戻したり、チームで作業したりできるの。GitHub は Git のプロジェクトをオンラインで預かってくれるところ。このアプリも、そこに住んでいるんだよ！"
+    },
+    {
+     "text": "A debugger lets you pause a program and look inside it, line by line. Tests are small programs that check your program still works after every change.",
+     "ja": "デバッガーを使うと、プログラムを一時停止して、一行ずつ中をのぞけるの。テストは、変更するたびにプログラムがまだちゃんと動くか確かめる、小さなプログラムだよ。"
+    },
+    {
+     "text": "SDKs, software development kits, give you ready-made tools for a platform, like the Android SDK for Android apps. Package managers like npm and pip fetch libraries other people wrote.",
+     "ja": "SDK、ソフトウェア開発キットは、Android アプリのための Android SDK みたいに、その環境用の道具をそろえてくれるの。npm や pip みたいなパッケージマネージャーは、ほかの人が書いたライブラリーを持ってきてくれるよ。"
+    },
+    {
+     "text": "AI coding assistants like Claude Code can read a whole project, write code, run the tests and explain errors. This app was built that way!",
+     "ja": "Claude Code みたいな AI のコーディングアシスタントは、プロジェクト全体を読んで、コードを書いて、テストを動かして、エラーを説明してくれるの。このアプリも、そうやって作られたんだよ！"
+    },
+    {
+     "text": "Chips are coded too! Engineers describe circuits in hardware description languages like Verilog or VHDL, test them in simulators, try them on FPGAs, which are chips you can rewire with code, then send the design to a factory, called a foundry.",
+     "ja": "チップも、コードで作るんだよ！エンジニアは Verilog や VHDL みたいなハードウェア記述言語で回路を書いて、シミュレーターでテストして、コードで回路を組みかえられる FPGA で試してから、ファウンドリーっていう工場に設計を送るの。"
+    }
+   ],
+   "quiz": [
+    [
+     "A compiler…",
+     [
+      "turns code into machine instructions",
+      "draws pictures",
+      "charges phones",
+      "stores passwords"
+     ],
+     0,
+     "Interpreters run code step by step instead."
+    ],
+    [
+     "Git is for…",
+     [
+      "keeping every version of your code",
+      "making music",
+      "sending email",
+      "drawing chips"
+     ],
+     0,
+     "GitHub hosts Git projects online."
+    ],
+    [
+     "An IDE is…",
+     [
+      "an integrated development environment",
+      "an internet device",
+      "a type of chip",
+      "a game controller"
+     ],
+     0,
+     "Like Android Studio or Xcode."
+    ],
+    [
+     "Chips are described in languages like…",
+     [
+      "Verilog or VHDL",
+      "HTML only",
+      "Japanese",
+      "MIDI"
+     ],
+     0,
+     "Hardware description languages."
+    ],
+    [
+     "An FPGA is…",
+     [
+      "a chip you can rewire with code",
+      "a phone brand",
+      "a kind of battery",
+      "a screen"
+     ],
+     0,
+     "Great for testing chip designs."
+    ]
+   ]
+  },
+  {
+   "id": "tc_ddns",
+   "title": "Dynamic DNS: find your home from anywhere",
+   "beats": [
+    {
+     "text": "How DNS turns names into addresses, why home IPs change, and how DDNS keeps a name pointing home. Port forwarding, CGNAT and staying safe.",
+     "ja": "DNSがどうやって名前をアドレスに変えるか、なぜ家のIPが変わるのか、そしてDDNSがどうやって名前を家に向け続けるか。ポートフォワード、CGNAT、安全のことも話すよ。"
+    },
+    {
+     "text": "DNS, the Domain Name System, is the internet's phone book. It turns names people can remember, like example.com, into the IP addresses computers use, like 203.0.113.7.",
+     "ja": "DNS、ドメインネームシステムは、インターネットの電話帳なんだ。example.comみたいに人が覚えやすい名前を、203.0.113.7みたいなコンピューター用のIPアドレスに変えてくれるよ。"
+    },
+    {
+     "text": "Your home router gets one public IP address from your internet provider. On most home plans it's dynamic: it can change when the router restarts or the provider hands out a new one.",
+     "ja": "家のルーターは、プロバイダーから公開IPアドレスを一つもらうの。ほとんどの家庭プランでは動的で、ルーターを再起動したり、プロバイダーが新しいのを配ったりすると変わることがあるよ。"
+    },
+    {
+     "text": "That's a problem if you want to reach something at home while you're out, like a security camera, a game server, a NAS full of photos, or Home Assistant. Yesterday's address may lead nowhere today.",
+     "ja": "外にいるときに家のもの、たとえば防犯カメラやゲームサーバー、写真いっぱいのNAS、Home Assistantにつなぎたいと困っちゃう。昨日のアドレスが、今日はどこにもつながらないかもしれないの。"
+    },
+    {
+     "text": "Dynamic DNS, DDNS for short, fixes this. You get a name, like myhome.duckdns.org, and a small updater at home tells the DDNS service your new IP every time it changes.",
+     "ja": "それを解決するのがダイナミックDNS、略してDDNS。myhome.duckdns.orgみたいな名前をもらって、家の小さなアップデーターが、IPが変わるたびに新しいIPをDDNSサービスに知らせるんだ。"
+    },
+    {
+     "text": "Then you just use the name. DNS looks it up and answers with today's address, so your phone finds home even after the IP has changed.",
+     "ja": "あとは名前を使うだけ。DNSが調べて今日のアドレスを答えてくれるから、IPが変わってもスマホはちゃんと家を見つけられるよ。"
+    },
+    {
+     "text": "The updater can be built into your router or NAS, or it can be a tiny script. It checks your public IP every few minutes and sends an update over HTTPS with a secret token.",
+     "ja": "アップデーターはルーターやNASに入っていることもあるし、小さなスクリプトでもいいの。数分ごとに公開IPをチェックして、秘密のトークンを付けてHTTPSで更新を送るよ。"
+    },
+    {
+     "text": "DDNS names use a short TTL, time to live, often about a minute, so other computers don't keep the old address in their cache for long.",
+     "ja": "DDNSの名前は短いTTL、つまり有効期間を使うの。だいたい一分くらい。だから他のコンピューターが古いアドレスを長くキャッシュに残さないんだ。"
+    },
+    {
+     "text": "The name only gets you to your router's front door. To reach one device inside, the router needs a port forward. For example, outside port 443 goes to your NAS at 192.168.1.20.",
+     "ja": "名前で行けるのはルーターの玄関まで。中の一台につなぐには、ルーターにポートフォワードが必要だよ。たとえば、外からのポート443を、192.168.1.20のNASに送るの。"
+    },
+    {
+     "text": "Check for CGNAT first. Some providers share one public IP between many homes. If your router's internet address starts with 100.64 to 100.127, or doesn't match a what's my IP website, port forwarding can't work. Ask for a public IP, use IPv6, or use a tunnel like Tailscale or Cloudflare Tunnel.",
+     "ja": "まずCGNATかどうか確かめてね。一つの公開IPをたくさんの家で共有するプロバイダーもあるの。ルーターのインターネット側のアドレスが100.64から100.127で始まっていたり、IP確認サイトと違っていたりしたら、ポートフォワードは使えないよ。公開IPをお願いするか、IPv6を使うか、TailscaleやCloudflare Tunnelみたいなトンネルを使おう。"
+    },
+    {
+     "text": "Stay safe: anything you open can be found by the whole internet. Open only what you need, keep it updated, use HTTPS and strong passwords, and keep your update token secret. For cameras, a VPN like WireGuard or Tailscale is safer than an open port.",
+     "ja": "安全第一！開けたものは、インターネット中の誰からでも見つけられちゃう。必要なものだけ開けて、アップデートして、HTTPSと強いパスワードを使って、更新トークンは秘密にしてね。カメラなら、ポートを開けるよりWireGuardやTailscaleみたいなVPNのほうが安全だよ。"
+    },
+    {
+     "text": "Popular DDNS services: DuckDNS is free and simple, No-IP has a free plan you confirm every month, Dynu is free too, and if you own a domain, Cloudflare can be updated through its API.",
+     "ja": "人気のDDNSサービス：DuckDNSは無料でシンプル、No-IPには毎月確認する無料プランがあって、Dynuも無料。自分のドメインを持っているなら、CloudflareをAPIで更新できるよ。"
+    }
+   ],
+   "quiz": [
+    [
+     "Dynamic DNS keeps…",
+     [
+      "a name pointing at an address that changes",
+      "your Wi-Fi password safe",
+      "files in the cloud",
+      "your phone charged"
+     ],
+     0,
+     "The updater sends each new IP."
+    ],
+    [
+     "DNS turns…",
+     [
+      "names into IP addresses",
+      "photos into text",
+      "Wi-Fi into 5G",
+      "text into speech"
+     ],
+     0,
+     "The internet's phone book."
+    ],
+    [
+     "A short TTL means…",
+     [
+      "caches forget the old address quickly",
+      "the website is slow",
+      "your password expires",
+      "the router restarts"
+     ],
+     0,
+     "Often about a minute for DDNS."
+    ],
+    [
+     "To reach one device inside your home, the router also needs…",
+     [
+      "a port forward",
+      "a bigger antenna",
+      "a new SIM card",
+      "a faster cable"
+     ],
+     0,
+     "Outside port → inside device."
+    ],
+    [
+     "Your router's internet address is 100.72.4.9. You're probably behind…",
+     [
+      "CGNAT",
+      "a VPN",
+      "IPv6",
+      "DNS"
+     ],
+     0,
+     "A shared public IP: use a tunnel, IPv6, or ask for a public IP."
+    ]
+   ]
+  },
+  {
+   "id": "tc_chip",
+   "title": "Build a simple chip",
+   "beats": [
+    {
+     "text": "Tap the switches: logic gates, then a half adder, then a 4-bit adder, the heart of a CPU.",
+     "ja": "スイッチをタップしてね。論理ゲート、半加算器、そして CPU の心臓、4ビットの加算器。"
+    },
+    {
+     "text": "Every chip is built from logic gates: tiny circuits that take 1s and 0s in and give 1s and 0s out. Tap A and B and watch the gates change!",
+     "ja": "どんなチップも、論理ゲートからできているの。1と0を受け取って、1と0を出す小さな回路だよ。A と B をタップして、ゲートが変わるのを見てみて！"
+    },
+    {
+     "text": "AND gives 1 only if both inputs are 1. OR gives 1 if either is. NOT flips a bit, and XOR gives 1 when the inputs are different. Here's every case in a truth table.",
+     "ja": "AND は、両方が1のときだけ1。OR は、どちらかが1なら1。NOT はビットを反転させて、XOR は、二つが違うとき1になるの。ぜんぶの場合を、真理値表にまとめたよ。"
+    },
+    {
+     "text": "Gates are made of transistors acting as switches. A CMOS NAND gate needs just four transistors, and any circuit at all can be built from NAND gates alone.",
+     "ja": "ゲートは、スイッチとして働くトランジスタでできているの。CMOS の NAND ゲートは、たった四つのトランジスタで作れて、どんな回路も NAND ゲートだけで作れるんだよ。"
+    },
+    {
+     "text": "Let's build a half adder, which adds two bits. The sum is A XOR B, and the carry is A AND B. Try 1 plus 1: sum 0, carry 1, which is 10, two in binary!",
+     "ja": "半加算器を作ってみよう。二つのビットを足す回路だよ。和は A XOR B、桁上がりは A AND B。1たす1をやってみて。和が0、桁上がりが1で、二進数の10、つまり2だね！"
+    },
+    {
+     "text": "A full adder also takes a carry in, so adders can be chained. Four full adders make a 4-bit adder that adds numbers up to 15 plus 15. Tap the bits!",
+     "ja": "全加算器は、桁上がりも受け取るから、つなげていけるの。全加算器を四つつなぐと、15たす15まで足せる4ビットの加算器になるよ。ビットをタップしてみてね！"
+    },
+    {
+     "text": "This is the heart of a CPU's ALU, the arithmetic logic unit. Real chips are built from billions of transistors, wired into gates and blocks like these.",
+     "ja": "これが、CPU の ALU、算術論理演算装置の心臓部。本物のチップは、何十億個ものトランジスタでできていて、こういうゲートやブロックにつながっているんだよ。"
+    },
+    {
+     "text": "Want to make a real one? Beginners can design chips in Verilog, test them on an FPGA board, and even join open projects like Tiny Tapeout, which puts many small designs from different people onto one real chip.",
+     "ja": "本物を作ってみたい？初心者でも Verilog でチップを設計して、FPGA のボードで試せるし、Tiny Tapeout みたいなオープンなプロジェクトに参加することもできるの。いろんな人の小さな設計を、一つの本物のチップにのせてくれるんだよ。"
+    }
+   ],
+   "quiz": [
+    [
+     "AND gives 1 when…",
+     [
+      "both inputs are 1",
+      "either input is 1",
+      "the inputs differ",
+      "both are 0"
+     ],
+     0,
+     "OR is either; XOR is different."
+    ],
+    [
+     "1 + 1 in binary is…",
+     [
+      "10",
+      "11",
+      "2",
+      "01"
+     ],
+     0,
+     "Sum 0, carry 1."
+    ],
+    [
+     "A half adder's sum is…",
+     [
+      "A XOR B",
+      "A AND B",
+      "NOT A",
+      "A OR B"
+     ],
+     0,
+     "The carry is A AND B."
+    ],
+    [
+     "Any circuit can be built from only…",
+     [
+      "NAND gates",
+      "batteries",
+      "screens",
+      "resistors"
+     ],
+     0,
+     "NAND is a universal gate."
+    ],
+    [
+     "The ALU is…",
+     [
+      "the CPU's arithmetic logic unit",
+      "a kind of battery",
+      "a screen type",
+      "a Wi-Fi chip"
+     ],
+     0,
+     "Where the adding happens."
+    ]
+   ]
+  }
+ ]
+}

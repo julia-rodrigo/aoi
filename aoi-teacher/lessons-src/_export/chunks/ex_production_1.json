@@ -1,0 +1,318 @@
+{
+ "section": "production",
+ "existing": true,
+ "lessons": [
+  {
+   "id": "pr_record",
+   "title": "Recording in FL Studio",
+   "beats": [
+    {
+     "text": "Recording a mic or a guitar into FL Studio, step by step.",
+     "ja": "マイクやギターを、FL Studio に録音する方法を、一歩ずつ。"
+    },
+    {
+     "text": "You need an audio interface: it has a mic input with a preamp, an instrument input for guitar or bass, and headphone and speaker outputs.",
+     "ja": "オーディオインターフェースが必要だよ。プリアンプつきのマイク入力、ギターやベース用の楽器入力、それにヘッドホンとスピーカーの出力があるの。"
+    },
+    {
+     "text": "In Options, Audio settings, choose your interface's ASIO driver on Windows, or its device on a Mac. While recording, a small buffer, like 128 or 256 samples, keeps the delay low.",
+     "ja": "Options の Audio settings で、Windows ならインターフェースの ASIO ドライバー、Mac ならそのデバイスを選んでね。録音するときは、128 や 256 サンプルみたいな小さいバッファにすると、遅れが少なくなるよ。"
+    },
+    {
+     "text": "Open the Mixer and pick an empty insert track. In the insert's input menu, choose your interface's input: input 1 for a mic, for example.",
+     "ja": "ミキサーを開いて、空いているインサートトラックを選んでね。インサートの入力メニューで、インターフェースの入力を選ぶの。たとえば、マイクなら入力1。"
+    },
+    {
+     "text": "Arm the insert for recording with its record button, and set your level so the loudest bits peak around minus 12 to minus 6 dB. Never let it hit red.",
+     "ja": "インサートの録音ボタンで録音待機にして、一番大きいところがマイナス12からマイナス6 dB くらいになるようにレベルを合わせてね。赤いところまでは絶対に行かせないで。"
+    },
+    {
+     "text": "Press the record button, choose recording audio into the Playlist as an audio clip, turn on the metronome and a count-in, then press play and perform.",
+     "ja": "録音ボタンを押して、プレイリストにオーディオクリップとして録音する設定を選ぶの。メトロノームとカウントインをオンにして、再生を押したら演奏スタート！"
+    },
+    {
+     "text": "Tips: record without heavy effects (you can add them later), use a pop filter for vocals, and plug guitar into the instrument input, adding an amp-sim plugin afterwards.",
+     "ja": "コツだよ。エフェクトは強くかけずに録音すること。あとから足せるからね。歌にはポップフィルターを使って、ギターは楽器入力につないで、アンプシミュレーターのプラグインはあとからかけよう。"
+    }
+   ],
+   "quiz": [
+    [
+     "What connects a mic to your computer for good recordings?",
+     [
+      "An audio interface",
+      "A USB stick",
+      "A webcam",
+      "A guitar pedal"
+     ],
+     0,
+     "Preamps, inputs and outputs."
+    ],
+    [
+     "Where do you choose which input a track records from?",
+     [
+      "The mixer insert's input menu",
+      "The piano roll",
+      "The browser",
+      "The tempo box"
+     ],
+     0,
+     "Then arm it."
+    ],
+    [
+     "A good recording level peaks around…",
+     [
+      "-12 to -6 dB, never clipping",
+      "0 dB, in the red",
+      "-60 dB",
+      "as loud as possible"
+     ],
+     0,
+     "Headroom keeps it clean."
+    ],
+    [
+     "To keep latency low while recording, use…",
+     [
+      "a small buffer size",
+      "a huge buffer",
+      "more plugins",
+      "a longer cable"
+     ],
+     0,
+     "128 or 256 samples."
+    ]
+   ]
+  },
+  {
+   "id": "pr_mix",
+   "title": "Mixing in FL Studio",
+   "beats": [
+    {
+     "text": "Balancing your tracks so everything can be heard.",
+     "ja": "ぜんぶの音がちゃんと聞こえるように、トラックのバランスをとること。"
+    },
+    {
+     "text": "Send every instrument to its own mixer insert, so each one gets its own volume, panning and effects.",
+     "ja": "楽器はそれぞれ自分のミキサーインサートに送ろう。そうすれば、楽器ごとに音量、パン、エフェクトを調整できるよ。"
+    },
+    {
+     "text": "Start with levels and panning: get a rough balance with the faders before any plugins. Leave headroom on the master.",
+     "ja": "まずはレベルとパンから。プラグインを使う前に、フェーダーでだいたいのバランスをとってね。マスターには余裕、ヘッドルームを残しておくこと。"
+    },
+    {
+     "text": "EQ: with Fruity Parametric EQ 2, cut low rumble below about 80 to 100 Hz on things that aren't bass or kick, and cut clashing frequencies before boosting.",
+     "ja": "EQ では、Fruity Parametric EQ 2 を使って、ベースやキック以外の音の、80から100ヘルツより下の低いゴロゴロをカット。ぶつかっている周波数は、上げる前にまず削ろう。"
+    },
+    {
+     "text": "Compression evens out loud and soft moments, so a vocal sits steadily in the mix. Use gentle settings at first.",
+     "ja": "コンプレッサーは、大きい音と小さい音の差をならしてくれるの。だから歌がミックスの中で安定するよ。最初はやさしい設定でね。"
+    },
+    {
+     "text": "Put reverb and delay on send tracks, and send a little of each instrument to them. That glues everything into one space.",
+     "ja": "リバーブとディレイはセンドトラックに入れて、それぞれの楽器から少しずつ送るの。そうすると、ぜんぶの音が一つの空間にまとまるよ。"
+    },
+    {
+     "text": "Check your mix quietly, on headphones and on a phone speaker, compare it with a song you like, and take breaks: ears get tired.",
+     "ja": "ミックスは小さい音で、ヘッドホンでもスマホのスピーカーでも確認してね。好きな曲と聴き比べて、休憩もとること。耳は疲れるからね。"
+    }
+   ],
+   "quiz": [
+    [
+     "Why give each instrument its own mixer insert?",
+     [
+      "Separate volume, pan and effects",
+      "It's required to save",
+      "To make it louder",
+      "To record faster"
+     ],
+     0,
+     "Control per instrument."
+    ],
+    [
+     "A common EQ move on non-bass tracks is…",
+     [
+      "cutting the lows below about 80-100 Hz",
+      "boosting everything",
+      "cutting all highs",
+      "removing the mids entirely"
+     ],
+     0,
+     "Clears room for bass and kick."
+    ],
+    [
+     "Reverb is often placed on…",
+     [
+      "a send track",
+      "every insert separately",
+      "the piano roll",
+      "nothing"
+     ],
+     0,
+     "Shared space, less CPU."
+    ],
+    [
+     "Compression mainly…",
+     [
+      "evens out loud and soft moments",
+      "changes the key",
+      "adds echo",
+      "pans sound"
+     ],
+     0,
+     "Steadier dynamics."
+    ]
+   ]
+  },
+  {
+   "id": "pr_master",
+   "title": "Mastering basics",
+   "beats": [
+    {
+     "text": "The final polish before you share your song.",
+     "ja": "曲をみんなに聴いてもらう前の、最後の仕上げ。"
+    },
+    {
+     "text": "Mastering is the last step: gentle EQ and compression on the whole mix, then a limiter at the very end of the master chain.",
+     "ja": "マスタリングは最後のステップ。ミックス全体にやさしく EQ とコンプをかけて、マスターチェーンの一番最後にリミッターを入れるの。"
+    },
+    {
+     "text": "The limiter, like Fruity Limiter, stops peaks going over a ceiling. Set the ceiling around minus 1 dB so the file doesn't distort after streaming conversion.",
+     "ja": "Fruity Limiter みたいなリミッターは、ピークが天井を超えないようにしてくれるの。天井はマイナス1 dB くらいにしてね。そうすれば、配信用に変換されたあとも音が割れないよ。"
+    },
+    {
+     "text": "Streaming services turn loud songs down to about the same loudness, often around minus 14 LUFS, so squashing your song super loud doesn't win. A loudness meter helps.",
+     "ja": "配信サービスは、大きい曲の音量を下げて、だいたい同じ大きさにそろえるの。よくマイナス14 LUFS くらい。だから、ぎゅうぎゅうに音を大きくしても得しないんだよ。ラウドネスメーターがあると便利。"
+    },
+    {
+     "text": "Export a WAV at 24-bit for the master; make MP3s from that. Listen on several speakers before you release.",
+     "ja": "マスターは24ビットの WAV で書き出して、MP3 はそこから作ってね。公開する前に、いろんなスピーカーで聴いてみよう。"
+    }
+   ],
+   "quiz": [
+    [
+     "What goes last on the master chain?",
+     [
+      "A limiter",
+      "A reverb",
+      "A synth",
+      "A metronome"
+     ],
+     0,
+     "It catches the peaks."
+    ],
+    [
+     "A safe limiter ceiling is around…",
+     [
+      "-1 dB",
+      "+6 dB",
+      "-40 dB",
+      "0 dB exactly with no margin"
+     ],
+     0,
+     "Room for conversion."
+    ],
+    [
+     "Streaming services often normalise to about…",
+     [
+      "-14 LUFS",
+      "0 LUFS",
+      "-40 LUFS",
+      "+10 LUFS"
+     ],
+     0,
+     "Loudness wars don't pay."
+    ],
+    [
+     "Export your master as…",
+     [
+      "a 24-bit WAV",
+      "a 64 kbps MP3",
+      "a screenshot",
+      "MIDI"
+     ],
+     0,
+     "Make MP3s from it."
+    ]
+   ]
+  },
+  {
+   "id": "pr_pedals",
+   "title": "Guitar pedals",
+   "beats": [
+    {
+     "text": "What each kind of pedal does, the usual order, and a board you can hear.",
+     "ja": "エフェクターの種類ごとの役目、よくある並べ順、そして音が聴けるボード。"
+    },
+    {
+     "text": "Pedals change your guitar's sound before it reaches the amp. Switch some on and strum!",
+     "ja": "エフェクターは、ギターの音がアンプに届く前に音を変えるの。いくつかオンにして、ジャランと弾いてみて！"
+    },
+    {
+     "text": "Drive pedals add grit: overdrive is warm and light, distortion is heavy, fuzz is wild and woolly. Turn on Distortion and play the riff.",
+     "ja": "ドライブ系はざらっとした音を足すよ。オーバードライブは温かくて軽め、ディストーションは重く、ファズはワイルドでもこもこ。ディストーションをオンにして、リフを弾いてみて。"
+    },
+    {
+     "text": "Modulation pedals move the sound: chorus shimmers, tremolo pulses the volume, and phasers and flangers swoosh.",
+     "ja": "モジュレーション系は音を動かすの。コーラスはきらきら揺れて、トレモロは音量がふわふわ波打って、フェイザーとフランジャーはシュワーンってうねるよ。"
+    },
+    {
+     "text": "Time pedals add space: delay repeats what you play, reverb puts you in a room or hall.",
+     "ja": "空間系は広がりを足すよ。ディレイは弾いた音をくり返して、リバーブは部屋やホールにいるような響きにするの。"
+    },
+    {
+     "text": "Now play the riffs: a bright J-pop riff, a rock riff, chugging J-rock power chords, a clean arpeggio, and the 王道進行 and 小室進行 chord progressions. Switch pedals on and off to hear how each one changes them.",
+     "ja": "じゃあ、リフを弾いてみよう！明るい J-pop のリフ、ロックのリフ、ザクザクした J-rock のパワーコード、クリーンなアルペジオ、それに王道進行と小室進行のコード進行。エフェクターをオンにしたりオフにしたりして、音がどう変わるか聴いてみてね。"
+    },
+    {
+     "text": "A common order: tuner, wah, compressor, drive, modulation, delay, then reverb. Rules can be broken, but that's a great start.",
+     "ja": "よくある順番は、チューナー、ワウ、コンプ、ドライブ、モジュレーション、ディレイ、そして最後にリバーブ。ルールは破ってもいいけど、まずはここから始めるといいよ。"
+    }
+   ],
+   "quiz": [
+    [
+     "Which pedal makes echoes?",
+     [
+      "Delay",
+      "Compressor",
+      "Tuner",
+      "Wah"
+     ],
+     0,
+     "Reverb makes a room sound."
+    ],
+    [
+     "Overdrive vs distortion:",
+     [
+      "overdrive is lighter, distortion heavier",
+      "they're opposites",
+      "distortion is cleaner",
+      "overdrive is a reverb"
+     ],
+     0,
+     "Both add grit."
+    ],
+    [
+     "Tremolo…",
+     [
+      "pulses the volume up and down",
+      "changes the key",
+      "adds echoes",
+      "tunes the guitar"
+     ],
+     0,
+     "Surf and vintage."
+    ],
+    [
+     "A usual place for reverb is…",
+     [
+      "near the end of the chain",
+      "first",
+      "before the tuner",
+      "inside the guitar"
+     ],
+     0,
+     "Space after the sound is made."
+    ]
+   ]
+  }
+ ]
+}

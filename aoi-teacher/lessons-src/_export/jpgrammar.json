@@ -1,0 +1,656 @@
+{
+ "section": "jpgrammar",
+ "existing": true,
+ "lessons": [
+  {
+   "id": "jg_order",
+   "title": "How a sentence works",
+   "beats": [
+    {
+     "text": "Word order, the verb at the end, and leaving words out.",
+     "ja": "語順、文の最後に来る動詞、それから言葉を省略すること。"
+    },
+    {
+     "text": "In Japanese the verb comes last. The basic order is: the topic, then the details, then the verb.",
+     "ja": "日本語では、動詞が最後に来るの。基本の順番は、話題、それから詳しいこと、最後に動詞だよ。"
+    },
+    {
+     "text": "Little words called particles come after a word and give it its job. Here に marks where you're going.",
+     "ja": "助詞っていう小さな言葉が、単語のあとについて、その役割を決めるの。ここでは「に」が、行き先を表しているよ。"
+    },
+    {
+     "text": "If it's obvious who you mean, leave them out. Japanese drops 'I' and 'you' all the time.",
+     "ja": "誰のことか分かっているときは、省略していいの。日本語では「私」や「あなた」をしょっちゅう省くんだ。"
+    },
+    {
+     "text": "Time and place go before the verb too. A common order is: topic, time, place, object, verb.",
+     "ja": "時間や場所も、動詞の前に来るよ。よくある順番は、話題、時間、場所、目的語、そして動詞。"
+    },
+    {
+     "text": "The verb's ending shows the tense: 食べます is eat, 食べました is ate. More on that in Verbs and tenses.",
+     "ja": "動詞の終わりで時制が分かるの。「食べます」は今かこれから、「食べました」は過去。くわしくは「動詞と時制」でね。"
+    },
+    {
+     "text": "For 'X is Y', use X は Y です. です at the end is the polite 'is'.",
+     "ja": "「XはYです」で、XはYだ、と言えるよ。最後の「です」は丁寧な言い方なんだ。"
+    }
+   ],
+   "quiz": [
+    [
+     "Where does the verb go in a Japanese sentence?",
+     [
+      "At the end",
+      "At the start",
+      "Right after the subject",
+      "Anywhere"
+     ],
+     0,
+     "The verb (or です) comes last; everything else comes before it."
+    ],
+    [
+     "In 私はラーメンを食べます, what does を mark?",
+     [
+      "The thing being eaten",
+      "The topic",
+      "The time",
+      "A question"
+     ],
+     0,
+     "を marks the object: the thing the action is done to."
+    ],
+    [
+     "Which is natural Japanese for 'I'm going to the station'?",
+     [
+      "駅に行きます",
+      "行きます駅に",
+      "に駅行きます",
+      "駅行きますに"
+     ],
+     0,
+     "Place + に, then the verb last. 私は is left out because it's obvious."
+    ],
+    [
+     "How do you say 'This is tea'?",
+     [
+      "これはお茶です",
+      "これをお茶です",
+      "お茶これはです",
+      "これはお茶をです"
+     ],
+     0,
+     "X は Y です: これ (this) は お茶 (tea) です."
+    ],
+    [
+     "Can you leave out 私は (I)?",
+     [
+      "Yes, when it's clear who you mean",
+      "Never",
+      "Only in writing",
+      "Only with strangers"
+     ],
+     0,
+     "Japanese leaves out words that are clear from context, especially 'I' and 'you'."
+    ]
+   ]
+  },
+  {
+   "id": "jg_particles",
+   "title": "Particles",
+   "beats": [
+    {
+     "text": "The little words after each word that say what it's doing.",
+     "ja": "単語のあとについて、その単語の役割を表す小さな言葉、助詞だよ。"
+    },
+    {
+     "text": "は marks the topic: what the sentence is about. It's written は but said 'wa'.",
+     "ja": "「は」は話題を表すの。文が何についての話かを示すんだ。書くときは「は」だけど、発音は「わ」だよ。"
+    },
+    {
+     "text": "を marks the object, the thing you do something to. It's said 'o'.",
+     "ja": "「を」は目的語、つまり動作を受けるものを表すよ。発音は「お」。"
+    },
+    {
+     "text": "に is a point: the time something happens, or where you're going.",
+     "ja": "「に」は一つの点を表すの。何かが起きる時間や、行き先だよ。"
+    },
+    {
+     "text": "で is where something happens, or how you do it, like by train.",
+     "ja": "「で」は、何かをする場所や、電車で、みたいに手段を表すよ。"
+    },
+    {
+     "text": "へ means 'toward'. It's written へ but said 'e'. It's close to に for going places.",
+     "ja": "「へ」は方向、「〜のほうへ」っていう意味。書くときは「へ」だけど、発音は「え」。行き先を言うときは「に」とほとんど同じだよ。"
+    },
+    {
+     "text": "と means 'with', or 'and' between nouns.",
+     "ja": "「と」は「一緒に」、それから名詞と名詞をつなぐ「and」の意味だよ。"
+    },
+    {
+     "text": "も means 'too' or 'also'. It replaces は, が or を.",
+     "ja": "「も」は「〜も」、tooやalsoの意味。「は」「が」「を」の代わりに使うよ。"
+    },
+    {
+     "text": "の links two nouns, like 'of' or an apostrophe-s: 私の名前 is 'my name'.",
+     "ja": "「の」は名詞と名詞をつなぐの。英語のofや、アポストロフィーsみたいにね。「私の名前」は、my name。"
+    },
+    {
+     "text": "が points at the subject, and goes with likes and wants: 猫が好き, I like cats.",
+     "ja": "「が」は主語を指して、好きなものやほしいものにも使うよ。「猫が好き」は、I like cats。"
+    },
+    {
+     "text": "か at the end turns a polite sentence into a question.",
+     "ja": "丁寧な文の最後に「か」をつけると、質問になるよ。"
+    }
+   ],
+   "quiz": [
+    [
+     "'I'll go by train': 電車＿行きます",
+     [
+      "で",
+      "を",
+      "に",
+      "は"
+     ],
+     0,
+     "で marks the means: by train."
+    ],
+    [
+     "'I drink water': 水＿飲みます",
+     [
+      "を",
+      "で",
+      "が",
+      "へ"
+     ],
+     0,
+     "を marks the thing you drink."
+    ],
+    [
+     "'I get up at seven': 七時＿起きます",
+     [
+      "に",
+      "で",
+      "を",
+      "と"
+     ],
+     0,
+     "に marks a specific time."
+    ],
+    [
+     "'I'm going too': 私＿行きます",
+     [
+      "も",
+      "の",
+      "か",
+      "を"
+     ],
+     0,
+     "も means also/too and replaces は."
+    ],
+    [
+     "'With a friend': 友達＿",
+     [
+      "と",
+      "の",
+      "を",
+      "で"
+     ],
+     0,
+     "と means with."
+    ],
+    [
+     "'My name': 私＿名前",
+     [
+      "の",
+      "は",
+      "と",
+      "に"
+     ],
+     0,
+     "の links two nouns: my name."
+    ],
+    [
+     "How is the topic particle は pronounced?",
+     [
+      "wa",
+      "ha",
+      "o",
+      "e"
+     ],
+     0,
+     "As a particle, は is said 'wa'."
+    ]
+   ]
+  },
+  {
+   "id": "jg_verbs",
+   "title": "Verbs & tenses",
+   "beats": [
+    {
+     "text": "Two tenses, polite and casual, and the three kinds of verbs.",
+     "ja": "二つの時制、丁寧な形とカジュアルな形、そして三種類の動詞。"
+    },
+    {
+     "text": "Japanese has just two tenses: past, and not past. The same form covers now and the future.",
+     "ja": "日本語の時制は二つだけ。過去と、過去じゃないもの。同じ形で、今のこともこれからのことも言えるの。"
+    },
+    {
+     "text": "Here the same 行きます means 'will go', because of 明日, tomorrow.",
+     "ja": "ここでは同じ「行きます」が、明日行く、っていう意味になるよ。「明日」があるからね。"
+    },
+    {
+     "text": "For the past, ます becomes ました.",
+     "ja": "過去にするときは、「ます」を「ました」に変えるよ。"
+    },
+    {
+     "text": "For 'don't', ます becomes ません. The past negative is ませんでした.",
+     "ja": "否定にするときは、「ます」を「ません」に。過去の否定は「ませんでした」だよ。"
+    },
+    {
+     "text": "Casual speech uses the plain form instead. Same meaning, for friends and family.",
+     "ja": "カジュアルな話し方では、普通形を使うの。意味は同じで、友だちや家族と話すときに使うよ。"
+    },
+    {
+     "text": "Verbs come in three kinds. ru-verbs drop る, u-verbs change their last sound, and two are irregular.",
+     "ja": "動詞は三種類。る動詞は「る」を取って、う動詞は最後の音が変わる。そして、不規則動詞が二つあるよ。"
+    },
+    {
+     "text": "ています means doing right now, or a state that's ongoing.",
+     "ja": "「ています」は、今まさにしていること、または続いている状態を表すよ。"
+    },
+    {
+     "text": "To say you want to do something, add たいです to the verb stem.",
+     "ja": "何かをしたいときは、動詞の語幹に「たいです」をつけるの。"
+    }
+   ],
+   "quiz": [
+    [
+     "How many tenses does Japanese have?",
+     [
+      "Two: past and not past",
+      "Three",
+      "One",
+      "Four"
+     ],
+     0,
+     "Past (ました/た) and non-past (ます/る), which covers now and the future."
+    ],
+    [
+     "Polite past of 飲む (to drink)?",
+     [
+      "飲みました",
+      "飲みます",
+      "飲まない",
+      "飲んでいます"
+     ],
+     0,
+     "飲みます → 飲みました."
+    ],
+    [
+     "Casual negative of 食べる?",
+     [
+      "食べない",
+      "食べません",
+      "食べた",
+      "食べなかった"
+     ],
+     0,
+     "ru-verbs: drop る, add ない."
+    ],
+    [
+     "'I'll go tomorrow', polite:",
+     [
+      "明日行きます",
+      "明日行きました",
+      "明日行きませんでした",
+      "明日行かない"
+     ],
+     0,
+     "Non-past 行きます covers the future; 明日 says when."
+    ],
+    [
+     "Polite form of する (to do)?",
+     [
+      "します",
+      "すります",
+      "しります",
+      "さます"
+     ],
+     0,
+     "する is irregular: します."
+    ],
+    [
+     "'I want to eat':",
+     [
+      "食べたいです",
+      "食べています",
+      "食べました",
+      "食べません"
+     ],
+     0,
+     "Stem 食べ + たいです."
+    ]
+   ]
+  },
+  {
+   "id": "jg_adj",
+   "title": "Adjectives & 'to be'",
+   "beats": [
+    {
+     "text": "です, the two kinds of adjectives, and their past and negative.",
+     "ja": "「です」、二種類の形容詞、そしてその過去形と否定形。"
+    },
+    {
+     "text": "Nouns use です for 'is'. In casual speech it's だ, and often just dropped.",
+     "ja": "名詞には「です」を使うよ。カジュアルだと「だ」になって、よく省略されるの。"
+    },
+    {
+     "text": "い-adjectives end in い. You can add です to be polite.",
+     "ja": "い形容詞は「い」で終わるよ。丁寧に言うときは「です」をつけてね。"
+    },
+    {
+     "text": "い-adjectives change their own ending: 高い, 高くない, 高かった. Don't say 高いでした.",
+     "ja": "い形容詞は、自分の語尾が変わるの。「高い」「高くない」「高かった」。「高いでした」とは言わないよ。"
+    },
+    {
+     "text": "な-adjectives work like nouns, with です and だ.",
+     "ja": "な形容詞は名詞と同じように、「です」や「だ」と一緒に使うよ。"
+    },
+    {
+     "text": "Before a noun, な-adjectives add な: 静かな町, a quiet town. い-adjectives don't: 高い山.",
+     "ja": "名詞の前では、な形容詞に「な」がつくの。「静かな町」。い形容詞はそのまま、「高い山」だよ。"
+    },
+    {
+     "text": "One exception: いい, good, becomes よ in its other forms: よくない, よかった.",
+     "ja": "例外が一つ。「いい」は、ほかの形では「よ」に変わるの。「よくない」「よかった」。"
+    }
+   ],
+   "quiz": [
+    [
+     "Past of 高いです (it's expensive)?",
+     [
+      "高かったです",
+      "高いでした",
+      "高くです",
+      "高いだった"
+     ],
+     0,
+     "い-adjectives change their own ending: 高い → 高かった. 高いでした is a classic mistake."
+    ],
+    [
+     "Polite negative of 学生です?",
+     [
+      "学生じゃないです",
+      "学生くないです",
+      "学生ないです",
+      "学生ませんです"
+     ],
+     0,
+     "Nouns: じゃないです, or the formal ではありません."
+    ],
+    [
+     "'A quiet town':",
+     [
+      "静かな町",
+      "静か町",
+      "静かい町",
+      "静かの町"
+     ],
+     0,
+     "な-adjectives add な before a noun."
+    ],
+    [
+     "Past of いい (good)?",
+     [
+      "よかった",
+      "いかった",
+      "いいだった",
+      "よいでした"
+     ],
+     0,
+     "いい is irregular: よかった."
+    ],
+    [
+     "Casual 'it's a student' (often dropped in speech):",
+     [
+      "学生だ",
+      "学生です",
+      "学生い",
+      "学生ます"
+     ],
+     0,
+     "だ is the casual です."
+    ]
+   ]
+  },
+  {
+   "id": "jg_questions",
+   "title": "Asking questions",
+   "beats": [
+    {
+     "text": "か, what, where, when, who, and how to answer.",
+     "ja": "「か」、何、どこ、いつ、誰。それから、答え方。"
+    },
+    {
+     "text": "For a polite question, just add か to the end. No change in word order.",
+     "ja": "丁寧な質問は、文の最後に「か」をつけるだけ。語順は変わらないよ。"
+    },
+    {
+     "text": "何 means what. Before です it's said なん.",
+     "ja": "「何」は what。「です」の前では「なん」って読むよ。"
+    },
+    {
+     "text": "どこ means where. You'll use this one a lot.",
+     "ja": "「どこ」は where。これはたくさん使うよ！"
+    },
+    {
+     "text": "いつ means when.",
+     "ja": "「いつ」は when だよ。"
+    },
+    {
+     "text": "誰 means who.",
+     "ja": "「誰」は who だよ。"
+    },
+    {
+     "text": "Casually, drop か and raise your voice, or end with の.",
+     "ja": "カジュアルなときは、「か」を取って語尾を上げるか、「の」で終わるよ。"
+    },
+    {
+     "text": "To answer, people usually repeat the verb: 行きます, or 行きません. はい means yes.",
+     "ja": "答えるときは、動詞をくり返すのが普通。「行きます」とか「行きません」。「はい」は yes だよ。"
+    }
+   ],
+   "quiz": [
+    [
+     "'Where is the toilet?'",
+     [
+      "トイレはどこですか？",
+      "トイレはいつですか？",
+      "トイレは何ですか？",
+      "トイレは誰ですか？"
+     ],
+     0,
+     "どこ = where."
+    ],
+    [
+     "Make 行きます a polite question:",
+     [
+      "行きますか？",
+      "行きますの",
+      "行きか",
+      "か行きます"
+     ],
+     0,
+     "Add か at the end."
+    ],
+    [
+     "Which word means 'who'?",
+     [
+      "誰",
+      "何",
+      "どこ",
+      "いつ"
+     ],
+     0,
+     "誰 (dare) = who."
+    ],
+    [
+     "いくら asks about…",
+     [
+      "Price or amount",
+      "Time",
+      "A place",
+      "A person"
+     ],
+     0,
+     "いくら = how much."
+    ],
+    [
+     "A natural 'yes' to 行きますか？",
+     [
+      "はい、行きます",
+      "いいえ、行きます",
+      "はい、行きません",
+      "行きますか"
+     ],
+     0,
+     "はい (yes) + repeat the verb."
+    ]
+   ]
+  },
+  {
+   "id": "jg_requests",
+   "title": "Asking & inviting",
+   "beats": [
+    {
+     "text": "Please do, won't you, let's: the て-form and friends.",
+     "ja": "してください、しませんか、しましょう。て形と、その仲間たち。"
+    },
+    {
+     "text": "To ask someone to do something, use the て-form plus ください.",
+     "ja": "誰かに何かをお願いするときは、て形に「ください」をつけるよ。"
+    },
+    {
+     "text": "ru-verbs make the て-form by swapping る for て.",
+     "ja": "る動詞のて形は、「る」を「て」に変えるだけ。"
+    },
+    {
+     "text": "u-verbs change by their last sound. 行く is the one exception: 行って.",
+     "ja": "う動詞は、最後の音によって変わり方が違うの。「行く」だけは例外で、「行って」になるよ。"
+    },
+    {
+     "text": "To invite, ask in the negative with ませんか: won't you?",
+     "ja": "誘うときは、「ませんか」と否定の形で聞くの。英語の won't you? だね。"
+    },
+    {
+     "text": "ましょう means 'let's'.",
+     "ja": "「ましょう」は、let's の意味だよ。"
+    },
+    {
+     "text": "With friends, the casual 'let's' ends in おう or よう.",
+     "ja": "友だち同士なら、カジュアルな「〜しよう」は「おう」か「よう」で終わるよ。"
+    }
+   ],
+   "quiz": [
+    [
+     "て-form of 飲む (to drink)?",
+     [
+      "飲んで",
+      "飲みて",
+      "飲って",
+      "飲いて"
+     ],
+     0,
+     "む, ぶ, ぬ → んで."
+    ],
+    [
+     "て-form of 行く (to go)?",
+     [
+      "行って",
+      "行いて",
+      "行きて",
+      "行んで"
+     ],
+     0,
+     "行く is the exception to く → いて."
+    ],
+    [
+     "'Please wait':",
+     [
+      "待ってください",
+      "待ちてください",
+      "待つください",
+      "待たください"
+     ],
+     0,
+     "待つ → 待って + ください."
+    ],
+    [
+     "Polite 'let's go':",
+     [
+      "行きましょう",
+      "行きませんか",
+      "行きたい",
+      "行って"
+     ],
+     0,
+     "ましょう = let's. ませんか is 'won't you…?'"
+    ],
+    [
+     "て-form of 食べる?",
+     [
+      "食べて",
+      "食べって",
+      "食べんで",
+      "食べいて"
+     ],
+     0,
+     "ru-verbs: る → て."
+    ]
+   ]
+  },
+  {
+   "id": "jpgrammar_Verb & adjective charts",
+   "title": "Verb & adjective charts",
+   "beats": [
+    {
+     "text": "Verb groups: dictionary form → polite form. Tap any form to hear it.",
+     "ja": "動詞のグループ。辞書形から、ます形へ。どの形もタップすると聞けるよ。"
+    },
+    {
+     "text": "食べる, to eat. ru-verb: drop る and add the ending.",
+     "ja": "「食べる」、to eat。る動詞だから、「る」を取って語尾をつけるよ。"
+    },
+    {
+     "text": "行く, to go. u-verb: the last sound changes (く → き, か, こ…).",
+     "ja": "「行く」、to go。う動詞だから、最後の音が変わるの。く、き、か、こ、みたいにね。"
+    },
+    {
+     "text": "する, to do. Irregular: just memorise it. It also makes many verbs: 勉強する (to study).",
+     "ja": "「する」、to do。不規則動詞だから、そのまま覚えてね。「勉強する」みたいに、たくさんの動詞を作るよ。"
+    },
+    {
+     "text": "来る, to come. Irregular: the reading of 来 changes (く, こ, き).",
+     "ja": "「来る」、to come。不規則動詞で、「来」の読み方が、く、こ、き、と変わるの。"
+    },
+    {
+     "text": "て-form: dictionary form → て-form. Tap any form to hear it.",
+     "ja": "て形。辞書形から、て形へ。どの形もタップすると聞けるよ。"
+    },
+    {
+     "text": "高い, expensive, tall. い-adjective: it changes its own ending.",
+     "ja": "「高い」、expensive や tall の意味。い形容詞だから、自分の語尾が変わるよ。"
+    },
+    {
+     "text": "静か, quiet. な-adjective: works like a noun with だ/です; add な before a noun (静かな町).",
+     "ja": "「静か」、quiet。な形容詞だから、名詞みたいに「だ」や「です」を使うよ。名詞の前では「な」をつけて、「静かな町」。"
+    },
+    {
+     "text": "学生, student (a noun). Nouns use だ / です. Formal writing says ではありません for the negative.",
+     "ja": "「学生」、student。名詞だね。名詞は「だ」や「です」を使うよ。かたい書き言葉では、否定は「ではありません」。"
+    }
+   ],
+   "quiz": []
+  }
+ ]
+}

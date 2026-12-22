@@ -1,0 +1,258 @@
+{
+ "section": "forecast",
+ "existing": true,
+ "lessons": [
+  {
+   "id": "fc_make",
+   "title": "How a weather forecast is made",
+   "beats": [
+    {
+     "text": "No weather report here: how forecasters actually predict it, from balloons and satellites to supercomputers.",
+     "ja": "ここでは天気予報はしないよ。気球や衛星からスーパーコンピューターまで、予報をどうやって作っているのかを見ていこう。"
+    },
+    {
+     "text": "I won't tell you tomorrow's weather. I'll show you how anyone predicts it. Step one: measure the air everywhere, right now.",
+     "ja": "明日の天気は教えないよ。そのかわり、どうやって予報するのかを見せるね。まず最初は、今この瞬間の空気を、世界中ではかること。"
+    },
+    {
+     "text": "Weather stations, ships, buoys and aircraft all report all the time. And twice a day, at the same moment worldwide, hundreds of stations launch weather balloons that radio back readings as they climb.",
+     "ja": "気象台や船、ブイ、飛行機が、いつもデータを送っているの。それに一日二回、世界中で同じ時刻に、何百もの場所から気球を飛ばすんだ。のぼりながら、データを無線で送ってくるよ。"
+    },
+    {
+     "text": "Radar sees rain and snow inside clouds, and satellites watch clouds, temperature and wind over the whole planet, even the oceans where nobody lives.",
+     "ja": "レーダーは雲の中の雨や雪を見て、衛星は地球全体の雲や気温や風を見ているの。だれも住んでいない海の上もね。"
+    },
+    {
+     "text": "Next, the computer slices the whole atmosphere into a 3D grid of boxes, a few kilometres to a few tens of kilometres wide, stacked in dozens of layers.",
+     "ja": "次に、コンピューターは大気全体を、立体のマス目に分けるの。一辺が数キロから数十キロの箱を、何十層にも積み重ねるんだ。"
+    },
+    {
+     "text": "In every box it solves the laws of physics: how air moves, warms and cools, and how water evaporates and condenses. It steps forward a few minutes at a time, out to ten days or more.",
+     "ja": "それぞれの箱で、物理の法則を計算するの。空気がどう動いて、あたたまったり冷えたりするか、水がどう蒸発して雲になるか。数分ずつ先へ進めて、十日先くらいまで計算するよ。"
+    },
+    {
+     "text": "That takes some of the biggest supercomputers on Earth, like this one at NASA.",
+     "ja": "そのためには、このNASAのような、世界でもトップクラスのスーパーコンピューターが必要なの。"
+    },
+    {
+     "text": "Finally, human forecasters compare the model runs with what they see, and turn them into the forecasts and warnings on your phone.",
+     "ja": "最後に、予報官が計算結果と実際の空をくらべて、スマホに届く予報や警報にしているんだよ。"
+    }
+   ],
+   "quiz": [
+    [
+     "What's the first step in any weather forecast?",
+     [
+      "Measuring the air right now",
+      "Guessing",
+      "Looking at last year",
+      "Asking a computer to dream"
+     ],
+     0,
+     "Stations, balloons, radar and satellites."
+    ],
+    [
+     "How often are weather balloons launched worldwide?",
+     [
+      "Twice a day, at the same time",
+      "Once a year",
+      "Only in storms",
+      "Every minute"
+     ],
+     0,
+     "At the same moment everywhere."
+    ],
+    [
+     "What does the computer split the atmosphere into?",
+     [
+      "A 3D grid of boxes",
+      "Countries",
+      "Clouds only",
+      "Seasons"
+     ],
+     0,
+     "Then it solves physics in each box."
+    ],
+    [
+     "Who checks the models before you see the forecast?",
+     [
+      "Human forecasters",
+      "Nobody",
+      "Satellites",
+      "Pilots"
+     ],
+     0,
+     "They turn it into forecasts and warnings."
+    ]
+   ]
+  },
+  {
+   "id": "fc_chance",
+   "title": "What \"70% chance of rain\" means",
+   "beats": [
+    {
+     "text": "Chaos, the butterfly effect, and why forecasts give you a chance instead of a promise.",
+     "ja": "カオス、バタフライ効果、そして予報が約束じゃなくて「確率」で言うわけ。"
+    },
+    {
+     "text": "The atmosphere is chaotic: a tiny difference today can grow into a big difference next week. That's the butterfly effect, discovered by the meteorologist Edward Lorenz in the 1960s.",
+     "ja": "大気はカオスなの。今日のほんの小さなちがいが、来週には大きなちがいになる。これがバタフライ効果。1960年代に気象学者のエドワード・ローレンツが見つけたんだ。"
+    },
+    {
+     "text": "We can never measure every bit of air perfectly, so forecasters run the model many times, each from a slightly different start. That's called an ensemble.",
+     "ja": "空気を完ぺきにはかることはできないから、予報官は、少しずつちがう出発点から、何回も計算するの。これをアンサンブル予報っていうよ。"
+    },
+    {
+     "text": "When the runs agree, forecasters are confident. When they spread apart, the future is uncertain.",
+     "ja": "計算結果がそろっていれば自信あり。ばらばらに広がったら、先のことはよくわからない、ってこと。"
+    },
+    {
+     "text": "If 14 out of 20 runs bring rain to your town, that's a 70% chance of rain.",
+     "ja": "二十回のうち十四回、あなたの町に雨が降れば、降水確率七十パーセントなの。"
+    },
+    {
+     "text": "So 70% means that on days like this, it rains about seven times in ten. In Japan, the Japan Meteorological Agency counts it as rain when at least 1 millimetre falls in that time.",
+     "ja": "つまり七十パーセントは、こういう日なら十回のうち七回くらい雨が降るってこと。日本の気象庁は、その時間に一ミリ以上降ったら「雨」として数えているよ。"
+    },
+    {
+     "text": "That's why forecasts are best for the next few days and fuzzier after a week or so. They've been getting better by roughly one day every decade.",
+     "ja": "だから予報は、数日先までがいちばん正確で、一週間をこえるとぼやけてくるの。でも、十年ごとにおよそ一日ずつ、先まで当たるようになってきたんだ。"
+    },
+    {
+     "text": "Newer AI weather models learn from decades of past weather and can produce a forecast in minutes. Weather centres now run them alongside the physics models.",
+     "ja": "新しいAIの天気モデルは、何十年分もの過去の天気から学んで、数分で予報を出せるの。今は気象機関が、物理のモデルとならべて使っているよ。"
+    }
+   ],
+   "quiz": [
+    [
+     "What does a 70% chance of rain mean?",
+     [
+      "On days like this, it rains about 7 times in 10",
+      "It will rain for 70% of the day",
+      "70% of the town gets wet",
+      "The forecaster is 70% tired"
+     ],
+     0,
+     "It's a probability."
+    ],
+    [
+     "What is an ensemble forecast?",
+     [
+      "Running the model many times from slightly different starts",
+      "One perfect forecast",
+      "A forecast for music",
+      "A satellite photo"
+     ],
+     0,
+     "Their spread shows how sure we are."
+    ],
+    [
+     "Who discovered the butterfly effect?",
+     [
+      "Edward Lorenz",
+      "Isaac Newton",
+      "Charles Darwin",
+      "Albert Einstein"
+     ],
+     0,
+     "In the 1960s."
+    ],
+    [
+     "In Japan, how much must fall to count as rain in the chance of rain?",
+     [
+      "At least 1 millimetre",
+      "Any single drop",
+      "At least 1 centimetre",
+      "A full bucket"
+     ],
+     0,
+     "That's the Japan Meteorological Agency's rule."
+    ]
+   ]
+  },
+  {
+   "id": "fc_recipe",
+   "title": "Forecasting anything: the same recipe",
+   "beats": [
+    {
+     "text": "Typhoon tracks, earthquake warnings, election polls and the economy all use the same forecasting recipe.",
+     "ja": "台風の進路、緊急地震速報、選挙の世論調査、経済の見通し。みんな同じ予測のレシピを使っているの。"
+    },
+    {
+     "text": "Every good forecast uses the same recipe: gather data, understand how things work, run a model, give a range instead of one answer, then check what happened and improve.",
+     "ja": "いい予測は、みんな同じレシピなの。データを集めて、しくみを理解して、モデルで計算して、答えをひとつじゃなく幅で出して、結果をたしかめて改善する。"
+    },
+    {
+     "text": "Typhoon tracks: the Japan Meteorological Agency draws forecast circles that get bigger with time. There's a 70% chance the storm's centre will be inside each circle.",
+     "ja": "台風の進路。気象庁は、時間がたつほど大きくなる予報円をかくの。台風の中心がその円に入る確率は七十パーセントなんだ。"
+    },
+    {
+     "text": "Some things can't be forecast at all. Nobody can predict the day an earthquake will strike.",
+     "ja": "でも、まったく予測できないものもあるの。地震がいつ起きるかは、だれにも予測できないんだ。"
+    },
+    {
+     "text": "But Japan's Earthquake Early Warning spots the fast, gentle P-waves the moment a quake starts, and alerts phones before the slower, stronger S-waves arrive, sometimes giving a few seconds' warning.",
+     "ja": "でも日本の緊急地震速報は、地震が始まった瞬間の、速くて弱いP波をとらえて、遅くて強いS波が来る前にスマホに知らせるの。数秒前に知らせてくれることもあるよ。"
+    },
+    {
+     "text": "Elections use polls: ask a sample of people, then report the margin of error, like plus or minus three points.",
+     "ja": "選挙では世論調査を使うの。一部の人に聞いて、プラスマイナス三ポイントみたいに、誤差の幅もいっしょに出すんだ。"
+    },
+    {
+     "text": "Central banks forecast the economy with fan charts: the band gets wider the further ahead they look, because the future is less certain.",
+     "ja": "中央銀行は、ファンチャートで経済を予測するの。先になるほど帯が広がるのは、未来ほど不確かだからだよ。"
+    },
+    {
+     "text": "So when you hear any forecast, ask three things: what data is it based on, how sure are they, and how far ahead is it? That's thinking like a forecaster!",
+     "ja": "だから予測を聞いたら、三つ聞いてみて。どんなデータにもとづいているの？どのくらい自信があるの？どのくらい先の話なの？これで予報官みたいに考えられるよ！"
+    }
+   ],
+   "quiz": [
+    [
+     "What does a typhoon forecast circle show?",
+     [
+      "Where the centre will be, with a 70% chance",
+      "The storm's exact size",
+      "Where it rains",
+      "Nothing"
+     ],
+     0,
+     "The circles grow with time."
+    ],
+    [
+     "Can scientists predict the day an earthquake will happen?",
+     [
+      "No",
+      "Yes, a week ahead",
+      "Yes, a year ahead",
+      "Only on Mondays"
+     ],
+     0,
+     "Early warning works after it starts."
+    ],
+    [
+     "Earthquake Early Warning detects which waves first?",
+     [
+      "The fast P-waves",
+      "The slow S-waves",
+      "Ocean waves",
+      "Radio waves"
+     ],
+     0,
+     "Then it warns before the S-waves arrive."
+    ],
+    [
+     "Why does a fan chart get wider?",
+     [
+      "The further ahead, the less certain",
+      "It ran out of ink",
+      "Prices always double",
+      "To look pretty"
+     ],
+     0,
+     "Good forecasts show a range."
+    ]
+   ]
+  }
+ ]
+}

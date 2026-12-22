@@ -21456,6 +21456,78 @@
 "text": "Nice jam! Try it a little slower."
 },
 {
+"key": "8b2e2a06",
+"sec": "tech",
+"mod": "Dynamic DNS: find your home from anywhere",
+"text": "How DNS turns names into addresses, why home IPs change, and how DDNS keeps a name pointing home. Port forwarding, CGNAT and staying safe."
+},
+{
+"key": "107cb8b4",
+"sec": "tech",
+"mod": "Dynamic DNS: find your home from anywhere",
+"text": "DNS, the Domain Name System, is the internet's phone book. It turns names people can remember, like example.com, into the IP addresses computers use, like 203.0.113.7."
+},
+{
+"key": "69b55f82",
+"sec": "tech",
+"mod": "Dynamic DNS: find your home from anywhere",
+"text": "Your home router gets one public IP address from your internet provider. On most home plans it's dynamic: it can change when the router restarts or the provider hands out a new one."
+},
+{
+"key": "603cc169",
+"sec": "tech",
+"mod": "Dynamic DNS: find your home from anywhere",
+"text": "That's a problem if you want to reach something at home while you're out, like a security camera, a game server, a NAS full of photos, or Home Assistant. Yesterday's address may lead nowhere today."
+},
+{
+"key": "3f0175e6",
+"sec": "tech",
+"mod": "Dynamic DNS: find your home from anywhere",
+"text": "Dynamic DNS, DDNS for short, fixes this. You get a name, like myhome.duckdns.org, and a small updater at home tells the DDNS service your new IP every time it changes."
+},
+{
+"key": "93f59fa0",
+"sec": "tech",
+"mod": "Dynamic DNS: find your home from anywhere",
+"text": "Then you just use the name. DNS looks it up and answers with today's address, so your phone finds home even after the IP has changed."
+},
+{
+"key": "ea1a60e2",
+"sec": "tech",
+"mod": "Dynamic DNS: find your home from anywhere",
+"text": "The updater can be built into your router or NAS, or it can be a tiny script. It checks your public IP every few minutes and sends an update over HTTPS with a secret token."
+},
+{
+"key": "1b975ded",
+"sec": "tech",
+"mod": "Dynamic DNS: find your home from anywhere",
+"text": "DDNS names use a short TTL, time to live, often about a minute, so other computers don't keep the old address in their cache for long."
+},
+{
+"key": "b7155114",
+"sec": "tech",
+"mod": "Dynamic DNS: find your home from anywhere",
+"text": "The name only gets you to your router's front door. To reach one device inside, the router needs a port forward. For example, outside port 443 goes to your NAS at 192.168.1.20."
+},
+{
+"key": "01f283d9",
+"sec": "tech",
+"mod": "Dynamic DNS: find your home from anywhere",
+"text": "Check for CGNAT first. Some providers share one public IP between many homes. If your router's internet address starts with 100.64 to 100.127, or doesn't match a what's my IP website, port forwarding can't work. Ask for a public IP, use IPv6, or use a tunnel like Tailscale or Cloudflare Tunnel."
+},
+{
+"key": "9e3d4004",
+"sec": "tech",
+"mod": "Dynamic DNS: find your home from anywhere",
+"text": "Stay safe: anything you open can be found by the whole internet. Open only what you need, keep it updated, use HTTPS and strong passwords, and keep your update token secret. For cameras, a VPN like WireGuard or Tailscale is safer than an open port."
+},
+{
+"key": "174826f5",
+"sec": "tech",
+"mod": "Dynamic DNS: find your home from anywhere",
+"text": "Popular DDNS services: DuckDNS is free and simple, No-IP has a free plan you confirm every month, Dynu is free too, and if you own a domain, Cloudflare can be updated through its API."
+},
+{
 "key": "2c1f3f32",
 "sec": "antarctica",
 "mod": "Meet Antarctica",
@@ -23950,77 +24022,5 @@
 "sec": "ppl",
 "mod": "Checkride day",
 "text": "A notice of disapproval, more training, then a retest of the rest."
-},
-{
-"key": "8b2e2a06",
-"sec": "tech",
-"mod": "Dynamic DNS: find your home from anywhere",
-"text": "How DNS turns names into addresses, why home IPs change, and how DDNS keeps a name pointing home. Port forwarding, CGNAT and staying safe."
-},
-{
-"key": "107cb8b4",
-"sec": "tech",
-"mod": "Dynamic DNS: find your home from anywhere",
-"text": "DNS, the Domain Name System, is the internet's phone book. It turns names people can remember, like example.com, into the IP addresses computers use, like 203.0.113.7."
-},
-{
-"key": "69b55f82",
-"sec": "tech",
-"mod": "Dynamic DNS: find your home from anywhere",
-"text": "Your home router gets one public IP address from your internet provider. On most home plans it's dynamic: it can change when the router restarts or the provider hands out a new one."
-},
-{
-"key": "603cc169",
-"sec": "tech",
-"mod": "Dynamic DNS: find your home from anywhere",
-"text": "That's a problem if you want to reach something at home while you're out, like a security camera, a game server, a NAS full of photos, or Home Assistant. Yesterday's address may lead nowhere today."
-},
-{
-"key": "3f0175e6",
-"sec": "tech",
-"mod": "Dynamic DNS: find your home from anywhere",
-"text": "Dynamic DNS, DDNS for short, fixes this. You get a name, like myhome.duckdns.org, and a small updater at home tells the DDNS service your new IP every time it changes."
-},
-{
-"key": "93f59fa0",
-"sec": "tech",
-"mod": "Dynamic DNS: find your home from anywhere",
-"text": "Then you just use the name. DNS looks it up and answers with today's address, so your phone finds home even after the IP has changed."
-},
-{
-"key": "ea1a60e2",
-"sec": "tech",
-"mod": "Dynamic DNS: find your home from anywhere",
-"text": "The updater can be built into your router or NAS, or it can be a tiny script. It checks your public IP every few minutes and sends an update over HTTPS with a secret token."
-},
-{
-"key": "1b975ded",
-"sec": "tech",
-"mod": "Dynamic DNS: find your home from anywhere",
-"text": "DDNS names use a short TTL, time to live, often about a minute, so other computers don't keep the old address in their cache for long."
-},
-{
-"key": "b7155114",
-"sec": "tech",
-"mod": "Dynamic DNS: find your home from anywhere",
-"text": "The name only gets you to your router's front door. To reach one device inside, the router needs a port forward. For example, outside port 443 goes to your NAS at 192.168.1.20."
-},
-{
-"key": "01f283d9",
-"sec": "tech",
-"mod": "Dynamic DNS: find your home from anywhere",
-"text": "Check for CGNAT first. Some providers share one public IP between many homes. If your router's internet address starts with 100.64 to 100.127, or doesn't match a what's my IP website, port forwarding can't work. Ask for a public IP, use IPv6, or use a tunnel like Tailscale or Cloudflare Tunnel."
-},
-{
-"key": "9e3d4004",
-"sec": "tech",
-"mod": "Dynamic DNS: find your home from anywhere",
-"text": "Stay safe: anything you open can be found by the whole internet. Open only what you need, keep it updated, use HTTPS and strong passwords, and keep your update token secret. For cameras, a VPN like WireGuard or Tailscale is safer than an open port."
-},
-{
-"key": "174826f5",
-"sec": "tech",
-"mod": "Dynamic DNS: find your home from anywhere",
-"text": "Popular DDNS services: DuckDNS is free and simple, No-IP has a free plan you confirm every month, Dynu is free too, and if you own a domain, Cloudflare can be updated through its API."
 }
 ]

@@ -1,0 +1,136 @@
+{
+ "file": "medterms_2",
+ "role": "reference",
+ "lessons": {
+  "md_lungs": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lung",
+    "https://en.wikipedia.org/wiki/Pulmonary_alveolus",
+    "https://en.wikipedia.org/wiki/Pneumonia",
+    "https://en.wikipedia.org/wiki/Bronchitis",
+    "https://medlineplus.gov/pneumonia.html",
+    "https://medlineplus.gov/asthma.html",
+    "https://medlineplus.gov/copd.html",
+    "https://www.merriam-webster.com/medical/hypoxemia"
+   ],
+   "flags": []
+  },
+  "md_gut": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bile",
+    "https://en.wikipedia.org/wiki/Small_intestine",
+    "https://en.wikipedia.org/wiki/Appendicitis",
+    "https://en.wikipedia.org/wiki/Gastroenteritis",
+    "https://en.wikipedia.org/wiki/Gastroesophageal_reflux_disease",
+    "https://www.nhs.uk/conditions/appendicitis/",
+    "https://www.nhs.uk/conditions/gallstones/",
+    "https://www.nhs.uk/conditions/heartburn-and-acid-reflux/",
+    "https://www.merriam-webster.com/medical/emesis"
+   ],
+   "flags": []
+  },
+  "md_brain": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Human_brain",
+    "https://en.wikipedia.org/wiki/Meninges",
+    "https://en.wikipedia.org/wiki/Stroke",
+    "https://www.nhs.uk/conditions/epilepsy/",
+    "https://www.nhs.uk/conditions/migraine/",
+    "https://www.nhs.uk/conditions/meningitis/",
+    "https://www.merriam-webster.com/medical/syncope",
+    "https://www.merriam-webster.com/medical/paresthesia",
+    "https://www.merriam-webster.com/medical/cephalalgia"
+   ],
+   "flags": []
+  },
+  "md_bones": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bone",
+    "https://en.wikipedia.org/wiki/Human_skeleton",
+    "https://www.nhs.uk/conditions/sprains-and-strains/",
+    "https://medlineplus.gov/ency/article/000001.htm",
+    "https://medlineplus.gov/osteoporosis.html",
+    "https://www.merriam-webster.com/medical/abduction"
+   ],
+   "flags": [
+    {
+     "where": "beat 1",
+     "claim": "A newborn has around 300 bone pieces, and many of them fuse together as the child grows.",
+     "verdict": "unclear",
+     "why": "Reference sources disagree on the newborn count: Wikipedia 'Bone' says approximately 300 at birth, but Wikipedia 'Human skeleton' says around 270 at birth. A range covers both.",
+     "fix": "A newborn has roughly 270 to 300 bone pieces, and many of them fuse together as the child grows.",
+     "fix_ja": "赤ちゃんには約270から300個の骨のパーツがあって、成長するにつれて多くがくっついていくんだ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Human_skeleton",
+      "https://en.wikipedia.org/wiki/Bone"
+     ]
+    },
+    {
+     "where": "visual 1",
+     "claim": "newborns have about 300 pieces",
+     "verdict": "unclear",
+     "why": "Same as beat 1: sources give about 270 or about 300 at birth.",
+     "fix": "newborns have about 270–300 pieces",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Human_skeleton",
+      "https://en.wikipedia.org/wiki/Bone"
+     ]
+    },
+    {
+     "where": "quiz 5",
+     "claim": "Adults have 206; newborns about 300 pieces.",
+     "verdict": "unclear",
+     "why": "Same as beat 1: sources give about 270 or about 300 at birth. The quiz answer (206) is fine.",
+     "fix": "Adults have 206; newborns about 270 to 300 pieces.",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Human_skeleton",
+      "https://en.wikipedia.org/wiki/Bone"
+     ]
+    }
+   ]
+  },
+  "md_vitals": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vital_signs",
+    "https://en.wikipedia.org/wiki/Fever",
+    "https://en.wikipedia.org/wiki/Hypertension",
+    "https://en.wikipedia.org/wiki/Pulse_oximetry",
+    "https://en.wikipedia.org/wiki/Human_brain",
+    "https://ja.wikipedia.org/wiki/%E7%99%BA%E7%86%B1",
+    "https://ja.wikipedia.org/wiki/%E9%AB%98%E8%A1%80%E5%9C%A7",
+    "https://medlineplus.gov/ency/article/002341.htm",
+    "https://medlineplus.gov/ency/article/003399.htm",
+    "https://medlineplus.gov/ency/article/007490.htm",
+    "https://www.nhs.uk/symptoms/fever-in-adults/",
+    "https://www.nhs.uk/conditions/high-blood-pressure/",
+    "https://www.city.hiroshima.lg.jp/business/iryo/1005994/1011169.html"
+   ],
+   "flags": []
+  },
+  "md_abbr": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_abbreviations_used_in_medical_prescriptions",
+    "https://www.merriam-webster.com/medical/stat",
+    "https://www.merriam-webster.com/medical/npo",
+    "https://www.merriam-webster.com/medical/prn",
+    "https://www.jointcommission.org/facts_about_do_not_use_list/",
+    "https://online.ecri.org/hubfs/ISMP/Resources/ISMP_ErrorProneAbbreviation_List.pdf"
+   ],
+   "flags": [
+    {
+     "where": "ja 8",
+     "claim": "モルヒネかマグネシウムかわからないMS",
+     "verdict": "unclear",
+     "why": "The English says MS could mean morphine or magnesium sulfate; the Do Not Use list and Wikipedia say MS can mean morphine sulfate or magnesium sulfate. The Japanese says just 'magnesium', which is a different substance name. English is fine; only the Japanese needs the drug name.",
+     "fix": "",
+     "fix_ja": "リストにあるのは、0や4に見えることがあるユニットのU、IU、毎日と1日おきのQDとQOD、それに硫酸モルヒネか硫酸マグネシウムかわからないMSなんだ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/List_of_abbreviations_used_in_medical_prescriptions"
+     ]
+    }
+   ]
+  }
+ }
+}

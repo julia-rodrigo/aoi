@@ -1,0 +1,92 @@
+{
+ "file": "medterms_2",
+ "role": "reference",
+ "flags": [
+  {
+   "where": "beat 2",
+   "claim": "Adult lungs hold hundreds of millions of them.",
+   "verdict": "unclear",
+   "why": "Official sources disagree on the count. NHLBI (NIH) says 'Your lungs have about 150 million alveoli'. Other research counts put it nearer 480 million (Wikipedia, citing a stereology study). 'Hundreds of millions' fits the research figure but not NHLBI's.",
+   "fix": "Adult lungs hold a huge number of them: estimates range from about 150 million to nearly 500 million.",
+   "fix_ja": "大人の肺にはものすごくたくさんあって、1億5000万個くらいから5億個近くまでと見積もられているんだよ。",
+   "sources": [
+    "https://www.nhlbi.nih.gov/health/lungs/respiratory-system",
+    "https://en.wikipedia.org/wiki/Pulmonary_alveolus"
+   ],
+   "id": "official:md_lungs:0",
+   "role": "official",
+   "lesson": "md_lungs"
+  },
+  {
+   "where": "visual 2",
+   "claim": "hundreds of millions of air sacs",
+   "verdict": "unclear",
+   "why": "Same issue as beat 2: NHLBI gives about 150 million alveoli.",
+   "fix": "millions of tiny air sacs",
+   "fix_ja": "",
+   "sources": [
+    "https://www.nhlbi.nih.gov/health/lungs/respiratory-system"
+   ],
+   "id": "official:md_lungs:1",
+   "role": "official",
+   "lesson": "md_lungs"
+  },
+  {
+   "where": "beat 2",
+   "claim": "Chol/e means bile, the green fluid that helps digest fat.",
+   "verdict": "unclear",
+   "why": "OpenStax A&P describes bile as a yellow-brown or yellow-green alkaline solution; calling it simply 'green' overstates the colour (it gets greener when concentrated in the gallbladder).",
+   "fix": "Chol/e means bile, the yellow-green fluid that helps digest fat.",
+   "fix_ja": "手伝う臓器にもルートがあるよ。ヘパトは肝臓、コレシストは胆のう、パンクリアトはすい臓。コレは胆汁のことで、脂肪の消化を助ける黄緑色の液体なんだ。",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder"
+   ],
+   "id": "scholarly:md_gut:0",
+   "role": "scholarly",
+   "lesson": "md_gut"
+  },
+  {
+   "where": "visual 3",
+   "claim": "last, joins the colon",
+   "verdict": "unclear",
+   "why": "OpenStax: the ileum joins the cecum, the first part of the large intestine (via the ileocecal sphincter), not the colon proper.",
+   "fix": "last, joins the large intestine",
+   "fix_ja": "",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines"
+   ],
+   "id": "scholarly:md_gut:1",
+   "role": "scholarly",
+   "lesson": "md_gut"
+  },
+  {
+   "where": "beat 6",
+   "claim": "A fracture is usually set, which means putting the bone back in line, then held still with a cast or splint while it heals.",
+   "verdict": "unclear",
+   "why": "MSD Manual and NHS describe reduction (setting) as needed when the pieces are out of position (displaced); many fractures are only immobilized with a cast or splint. 'Usually set' cannot be confirmed.",
+   "fix": "If the broken pieces have moved, the bone is set, which means putting it back in line. Then it is held still with a cast or splint while it heals. Some need surgery with plates, screws or rods.",
+   "fix_ja": "骨折で骨がずれていたら、骨をまっすぐな位置に戻す整復をするよ。それから治るまでギプスや添え木で動かないようにするんだ。プレートやねじ、棒を使う手術が必要なこともあるよ。",
+   "sources": [
+    "https://www.msdmanuals.com/home/injuries-and-poisoning/fractures/overview-of-fractures",
+    "https://www.nhs.uk/conditions/broken-arm-or-wrist/"
+   ],
+   "id": "scholarly:md_bones:0",
+   "role": "scholarly",
+   "lesson": "md_bones"
+  },
+  {
+   "where": "ja 8",
+   "claim": "モルヒネかマグネシウムかわからないMS",
+   "verdict": "unclear",
+   "why": "The English says MS could mean morphine or magnesium sulfate (per The Joint Commission: morphine sulfate or magnesium sulfate); the Japanese drops 'sulfate' and says just 'magnesium'.",
+   "fix": "",
+   "fix_ja": "リストにあるのは、0や4に見えることがあるユニットのU、IU、毎日と1日おきのQDとQOD、それにモルヒネか硫酸マグネシウムかわからないMSなんだ。",
+   "sources": [
+    "https://www.jointcommission.org/facts_about_do_not_use_list/"
+   ],
+   "id": "scholarly:md_abbr:0",
+   "role": "scholarly",
+   "lesson": "md_abbr"
+  }
+ ]
+}

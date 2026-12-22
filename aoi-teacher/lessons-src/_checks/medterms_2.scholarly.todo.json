@@ -1,0 +1,94 @@
+{
+ "file": "medterms_2",
+ "role": "scholarly",
+ "flags": [
+  {
+   "where": "beat 1",
+   "claim": "A newborn has around 300 bone pieces, and many of them fuse together as the child grows.",
+   "verdict": "unclear",
+   "why": "Reference sources disagree on the newborn count: Wikipedia 'Bone' says approximately 300 at birth, but Wikipedia 'Human skeleton' says around 270 at birth. A range covers both.",
+   "fix": "A newborn has roughly 270 to 300 bone pieces, and many of them fuse together as the child grows.",
+   "fix_ja": "赤ちゃんには約270から300個の骨のパーツがあって、成長するにつれて多くがくっついていくんだ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Human_skeleton",
+    "https://en.wikipedia.org/wiki/Bone"
+   ],
+   "id": "reference:md_bones:0",
+   "role": "reference",
+   "lesson": "md_bones"
+  },
+  {
+   "where": "visual 1",
+   "claim": "newborns have about 300 pieces",
+   "verdict": "unclear",
+   "why": "Same as beat 1: sources give about 270 or about 300 at birth.",
+   "fix": "newborns have about 270–300 pieces",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Human_skeleton",
+    "https://en.wikipedia.org/wiki/Bone"
+   ],
+   "id": "reference:md_bones:1",
+   "role": "reference",
+   "lesson": "md_bones"
+  },
+  {
+   "where": "quiz 5",
+   "claim": "Adults have 206; newborns about 300 pieces.",
+   "verdict": "unclear",
+   "why": "Same as beat 1: sources give about 270 or about 300 at birth. The quiz answer (206) is fine.",
+   "fix": "Adults have 206; newborns about 270 to 300 pieces.",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Human_skeleton",
+    "https://en.wikipedia.org/wiki/Bone"
+   ],
+   "id": "reference:md_bones:2",
+   "role": "reference",
+   "lesson": "md_bones"
+  },
+  {
+   "where": "ja 8",
+   "claim": "モルヒネかマグネシウムかわからないMS",
+   "verdict": "unclear",
+   "why": "The English says MS could mean morphine or magnesium sulfate; the Do Not Use list and Wikipedia say MS can mean morphine sulfate or magnesium sulfate. The Japanese says just 'magnesium', which is a different substance name. English is fine; only the Japanese needs the drug name.",
+   "fix": "",
+   "fix_ja": "リストにあるのは、0や4に見えることがあるユニットのU、IU、毎日と1日おきのQDとQOD、それに硫酸モルヒネか硫酸マグネシウムかわからないMSなんだ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_abbreviations_used_in_medical_prescriptions"
+   ],
+   "id": "reference:md_abbr:0",
+   "role": "reference",
+   "lesson": "md_abbr"
+  },
+  {
+   "where": "beat 2",
+   "claim": "Adult lungs hold hundreds of millions of them.",
+   "verdict": "unclear",
+   "why": "Official sources disagree on the count. NHLBI (NIH) says 'Your lungs have about 150 million alveoli'. Other research counts put it nearer 480 million (Wikipedia, citing a stereology study). 'Hundreds of millions' fits the research figure but not NHLBI's.",
+   "fix": "Adult lungs hold a huge number of them: estimates range from about 150 million to nearly 500 million.",
+   "fix_ja": "大人の肺にはものすごくたくさんあって、1億5000万個くらいから5億個近くまでと見積もられているんだよ。",
+   "sources": [
+    "https://www.nhlbi.nih.gov/health/lungs/respiratory-system",
+    "https://en.wikipedia.org/wiki/Pulmonary_alveolus"
+   ],
+   "id": "official:md_lungs:0",
+   "role": "official",
+   "lesson": "md_lungs"
+  },
+  {
+   "where": "visual 2",
+   "claim": "hundreds of millions of air sacs",
+   "verdict": "unclear",
+   "why": "Same issue as beat 2: NHLBI gives about 150 million alveoli.",
+   "fix": "millions of tiny air sacs",
+   "fix_ja": "",
+   "sources": [
+    "https://www.nhlbi.nih.gov/health/lungs/respiratory-system"
+   ],
+   "id": "official:md_lungs:1",
+   "role": "official",
+   "lesson": "md_lungs"
+  }
+ ]
+}

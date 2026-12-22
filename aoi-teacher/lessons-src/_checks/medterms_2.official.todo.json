@@ -1,0 +1,122 @@
+{
+ "file": "medterms_2",
+ "role": "official",
+ "flags": [
+  {
+   "where": "beat 1",
+   "claim": "A newborn has around 300 bone pieces, and many of them fuse together as the child grows.",
+   "verdict": "unclear",
+   "why": "Reference sources disagree on the newborn count: Wikipedia 'Bone' says approximately 300 at birth, but Wikipedia 'Human skeleton' says around 270 at birth. A range covers both.",
+   "fix": "A newborn has roughly 270 to 300 bone pieces, and many of them fuse together as the child grows.",
+   "fix_ja": "赤ちゃんには約270から300個の骨のパーツがあって、成長するにつれて多くがくっついていくんだ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Human_skeleton",
+    "https://en.wikipedia.org/wiki/Bone"
+   ],
+   "id": "reference:md_bones:0",
+   "role": "reference",
+   "lesson": "md_bones"
+  },
+  {
+   "where": "visual 1",
+   "claim": "newborns have about 300 pieces",
+   "verdict": "unclear",
+   "why": "Same as beat 1: sources give about 270 or about 300 at birth.",
+   "fix": "newborns have about 270–300 pieces",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Human_skeleton",
+    "https://en.wikipedia.org/wiki/Bone"
+   ],
+   "id": "reference:md_bones:1",
+   "role": "reference",
+   "lesson": "md_bones"
+  },
+  {
+   "where": "quiz 5",
+   "claim": "Adults have 206; newborns about 300 pieces.",
+   "verdict": "unclear",
+   "why": "Same as beat 1: sources give about 270 or about 300 at birth. The quiz answer (206) is fine.",
+   "fix": "Adults have 206; newborns about 270 to 300 pieces.",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Human_skeleton",
+    "https://en.wikipedia.org/wiki/Bone"
+   ],
+   "id": "reference:md_bones:2",
+   "role": "reference",
+   "lesson": "md_bones"
+  },
+  {
+   "where": "ja 8",
+   "claim": "モルヒネかマグネシウムかわからないMS",
+   "verdict": "unclear",
+   "why": "The English says MS could mean morphine or magnesium sulfate; the Do Not Use list and Wikipedia say MS can mean morphine sulfate or magnesium sulfate. The Japanese says just 'magnesium', which is a different substance name. English is fine; only the Japanese needs the drug name.",
+   "fix": "",
+   "fix_ja": "リストにあるのは、0や4に見えることがあるユニットのU、IU、毎日と1日おきのQDとQOD、それに硫酸モルヒネか硫酸マグネシウムかわからないMSなんだ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_abbreviations_used_in_medical_prescriptions"
+   ],
+   "id": "reference:md_abbr:0",
+   "role": "reference",
+   "lesson": "md_abbr"
+  },
+  {
+   "where": "beat 2",
+   "claim": "Chol/e means bile, the green fluid that helps digest fat.",
+   "verdict": "unclear",
+   "why": "OpenStax A&P describes bile as a yellow-brown or yellow-green alkaline solution; calling it simply 'green' overstates the colour (it gets greener when concentrated in the gallbladder).",
+   "fix": "Chol/e means bile, the yellow-green fluid that helps digest fat.",
+   "fix_ja": "手伝う臓器にもルートがあるよ。ヘパトは肝臓、コレシストは胆のう、パンクリアトはすい臓。コレは胆汁のことで、脂肪の消化を助ける黄緑色の液体なんだ。",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder"
+   ],
+   "id": "scholarly:md_gut:0",
+   "role": "scholarly",
+   "lesson": "md_gut"
+  },
+  {
+   "where": "visual 3",
+   "claim": "last, joins the colon",
+   "verdict": "unclear",
+   "why": "OpenStax: the ileum joins the cecum, the first part of the large intestine (via the ileocecal sphincter), not the colon proper.",
+   "fix": "last, joins the large intestine",
+   "fix_ja": "",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines"
+   ],
+   "id": "scholarly:md_gut:1",
+   "role": "scholarly",
+   "lesson": "md_gut"
+  },
+  {
+   "where": "beat 6",
+   "claim": "A fracture is usually set, which means putting the bone back in line, then held still with a cast or splint while it heals.",
+   "verdict": "unclear",
+   "why": "MSD Manual and NHS describe reduction (setting) as needed when the pieces are out of position (displaced); many fractures are only immobilized with a cast or splint. 'Usually set' cannot be confirmed.",
+   "fix": "If the broken pieces have moved, the bone is set, which means putting it back in line. Then it is held still with a cast or splint while it heals. Some need surgery with plates, screws or rods.",
+   "fix_ja": "骨折で骨がずれていたら、骨をまっすぐな位置に戻す整復をするよ。それから治るまでギプスや添え木で動かないようにするんだ。プレートやねじ、棒を使う手術が必要なこともあるよ。",
+   "sources": [
+    "https://www.msdmanuals.com/home/injuries-and-poisoning/fractures/overview-of-fractures",
+    "https://www.nhs.uk/conditions/broken-arm-or-wrist/"
+   ],
+   "id": "scholarly:md_bones:0",
+   "role": "scholarly",
+   "lesson": "md_bones"
+  },
+  {
+   "where": "ja 8",
+   "claim": "モルヒネかマグネシウムかわからないMS",
+   "verdict": "unclear",
+   "why": "The English says MS could mean morphine or magnesium sulfate (per The Joint Commission: morphine sulfate or magnesium sulfate); the Japanese drops 'sulfate' and says just 'magnesium'.",
+   "fix": "",
+   "fix_ja": "リストにあるのは、0や4に見えることがあるユニットのU、IU、毎日と1日おきのQDとQOD、それにモルヒネか硫酸マグネシウムかわからないMSなんだ。",
+   "sources": [
+    "https://www.jointcommission.org/facts_about_do_not_use_list/"
+   ],
+   "id": "scholarly:md_abbr:0",
+   "role": "scholarly",
+   "lesson": "md_abbr"
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "file": "surgeon_2",
+ "agreed": [
+  {
+   "id": "reference:sg_breakthroughs:0",
+   "lesson": "sg_breakthroughs",
+   "where": "beat 2",
+   "claim": "his mother and wife helped test it, and his wife lost her sight.",
+   "why": "English Wikipedia says his wife volunteered in his experiments and lost her sight, but Japanese Wikipedia (華岡青洲) says no documents have been found confirming that his mother and wife took part in the trials; the story is mainly known through Ariyoshi Sawako's novel 'The Doctor's Wife'. Present it as the traditional story, not established fact.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "He spent about 20 years developing it. The famous story says his mother and wife volunteered to test it, and his wife lost her sight.",
+     "fix_ja": "完成まで約20年かかったんだ。お母さんと奥さんが自分から試す役を引き受けて、奥さんは目が見えなくなってしまったと伝えられているよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The claim is stated as plain fact, but the record does not back it up. Japanese Wikipedia's article, citing Terumo's history of medicine series and the anaesthesia historian Matsuki Akitomo, says his mother Otsugi and wife Kae are said (sareru) to have volunteered, with the mother dying and Kae going blind, and that the story became widely known through Ariyoshi Sawako's 1966 novel 'The Doctor's Wife'. It also says no documents have been found confirming that the mother and wife took part in the trials. Hanaoka left few writings of his own. Popular and prefectural write-ups (Wakayama Prefecture material, seen only as a search result because the host is blocked here) repeat the story as tradition. So hedging it as a traditional story is right. Official PMC/NDL/anaesthesia-society pages could not be fetched from this machine (blocked or rate-limited), so this vote rests on the Japanese Wikipedia sourcing. The fix ('The famous story says his mother and wife volunteered...') matches the tradition (they offered themselves, 申し出て), and the Japanese fix (伝えられているよ) hedges it correctly."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "He spent about 20 years developing it. The story goes that his mother and wife helped test it, and that his wife lost her sight.",
+     "fix_ja": "完成まで約20年かかったんだ。お母さんと奥さんが試すのに協力して、奥さんは目が見えなくなってしまったと伝えられているよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:sg_breakthroughs:0",
+   "lesson": "sg_breakthroughs",
+   "where": "visual 10",
+   "claim": "First kidney transplant",
+   "why": "Official and institutional accounts (Harvard, Nobel citation for Joseph Murray) describe the 1954 Herrick twins operation as the first SUCCESSFUL (long-term) kidney/organ transplant; earlier human kidney transplants had been attempted but failed. Beat 9 is worded correctly; only the timeline label overstates it.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "First successful kidney transplant",
+     "fix_ja": "",
+     "why": "Wikipedia's Kidney transplantation history lists earlier human kidney transplants (Voronyi 1933, Lawler 1950, Hamburger 1952) and calls the 23 December 1954 Herrick twins operation by Murray's team 'the first truly successful transplant of this kind'. The bare 'First kidney transplant' label overstates it; 'First successful' matches beat 9 and the sources. The label has no Japanese text, so fix_ja is empty."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "First successful kidney transplant",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "First successful kidney transplant",
+     "fix_ja": "",
+     "why": "Transplant history reviews say earlier human kidney transplants were tried, by Voronoy in Ukraine in the 1930s and by others in the 1940s-50s, and that they failed. The 23 December 1954 Boston identical-twin operation by Murray's team is called the first truly successful (long-term) kidney transplant. The timeline label should say 'successful'."
+    }
+   ]
+  },
+  {
+   "id": "scholarly:sg_breakthroughs:0",
+   "lesson": "sg_breakthroughs",
+   "where": "beat 2",
+   "claim": "his mother and wife helped test it, and his wife lost her sight",
+   "why": "English-language anaesthesia-history accounts state that his mother and his wife Kae took part in the tests and that Kae went blind. The Japanese Wikipedia article, citing Hanaoka-history writing, says the story became famous through Ariyoshi Sawako's novel 'The Doctor's Wife' and that no records have been found confirming that the mother and wife took part in the trials. A hedged wording is safer.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "He spent about 20 years developing it. The famous story says his mother and wife volunteered to test it, and his wife lost her sight.",
+     "fix_ja": "完成まで約20年かかったんだ。お母さんと奥さんが自分から試す役を引き受けて、奥さんは目が見えなくなってしまったと伝えられているよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The claim is stated as plain fact, but the record does not back it up. Japanese Wikipedia's article, citing Terumo's history of medicine series and the anaesthesia historian Matsuki Akitomo, says his mother Otsugi and wife Kae are said (sareru) to have volunteered, with the mother dying and Kae going blind, and that the story became widely known through Ariyoshi Sawako's 1966 novel 'The Doctor's Wife'. It also says no documents have been found confirming that the mother and wife took part in the trials. Hanaoka left few writings of his own. Popular and prefectural write-ups (Wakayama Prefecture material, seen only as a search result because the host is blocked here) repeat the story as tradition. So hedging it as a traditional story is right. Official PMC/NDL/anaesthesia-society pages could not be fetched from this machine (blocked or rate-limited), so this vote rests on the Japanese Wikipedia sourcing. The fix ('The story goes that his mother and wife helped test it, and that his wife lost her sight') is accurate and keeps the original wording; the Japanese fix hedges it the same way."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "He spent about 20 years developing it. The story goes that his mother and wife helped test it, and that his wife lost her sight.",
+     "fix_ja": "完成まで約20年かかったんだ。お母さんと奥さんが試すのに協力して、奥さんは目が見えなくなってしまったと伝えられているよ。",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": []
+}

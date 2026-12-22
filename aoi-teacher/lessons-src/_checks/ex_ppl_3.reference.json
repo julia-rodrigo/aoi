@@ -1,0 +1,128 @@
+{
+  "file": "ex_ppl_3",
+  "role": "reference",
+  "lessons": {
+    "regs": {
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pilot_certification_in_the_United_States",
+        "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-A/section-61.57",
+        "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-91/subpart-C/section-91.207",
+        "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_1.html"
+      ],
+      "flags": []
+    },
+    "airspace": {
+      "sources": [
+        "https://en.wikipedia.org/wiki/Airspace_class_(United_States)",
+        "https://en.wikipedia.org/wiki/NOTAM",
+        "https://en.wikipedia.org/wiki/Airway_(aviation)",
+        "https://en.wikipedia.org/wiki/Special_use_airspace",
+        "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_4.html",
+        "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_5.html",
+        "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_1.html"
+      ],
+      "flags": [
+        {
+          "where": "quiz 20",
+          "claim": "NOTAMs (Notices to Air Missions, formerly Notices to Airmen) are used to inform pilots of:",
+          "verdict": "wrong",
+          "why": "The FAA used 'Notice to Air Missions' only from December 2021 until February 2025; it has gone back to 'Notice to Airmen', which is also the ICAO term. The current AIM paragraph 5-1-3 is titled 'Notice to Airmen (NOTAM) System'.",
+          "fix": "NOTAMs (Notices to Airmen; called Notices to Air Missions in the U.S. from 2021 to 2025) are used to inform pilots of:",
+          "fix_ja": "",
+          "sources": [
+            "https://en.wikipedia.org/wiki/NOTAM",
+            "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_1.html"
+          ]
+        },
+        {
+          "where": "ja 6",
+          "claim": "一部の空港の近くでは地上700フィートから、地表まで下りてきているところもあるよ。",
+          "verdict": "unclear",
+          "why": "The English gives two separate cases (some Class E starts at 700 ft AGL near certain airports; some extends to the surface). The Japanese runs them together and can be read as 'from 700 ft down to the surface'.",
+          "fix": "Much of the Class E airspace over the United States begins at 1,200 feet AGL; some begins at 700 feet AGL near certain airports, and some extends to the surface.",
+          "fix_ja": "アメリカ上空のクラス E 空域の多くは、地上1200フィートから始まるの。一部の空港の近くでは地上700フィートから始まって、地表まで下りてきているところもあるよ。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Airspace_class_(United_States)"
+          ]
+        }
+      ]
+    },
+    "wx": {
+      "sources": [
+        "https://en.wikipedia.org/wiki/AIRMET",
+        "https://en.wikipedia.org/wiki/Terminal_aerodrome_forecast",
+        "https://en.wikipedia.org/wiki/METAR",
+        "https://en.wikipedia.org/wiki/Ceiling_(cloud)",
+        "https://en.wikipedia.org/wiki/Lapse_rate",
+        "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html",
+        "https://www.merriam-webster.com/dictionary/virga"
+      ],
+      "flags": []
+    },
+    "aero": {
+      "sources": [
+        "https://en.wikipedia.org/wiki/P-factor",
+        "https://en.wikipedia.org/wiki/Ground_effect_(aerodynamics)",
+        "https://en.wikipedia.org/wiki/Center_of_pressure_(fluid_mechanics)",
+        "https://en.wikipedia.org/wiki/Adverse_yaw",
+        "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5.pdf",
+        "https://www.merriam-webster.com/dictionary/angle%20of%20attack",
+        "https://www.merriam-webster.com/dictionary/aspect%20ratio"
+      ],
+      "flags": [
+        {
+          "where": "ja 4",
+          "claim": "急旋回中なら、速い速度でも失速するんだ。",
+          "verdict": "unclear",
+          "why": "The English says a stall CAN occur at high speed in a steep turn; the Japanese says it DOES stall (失速するんだ), which sounds like every steep turn at high speed stalls.",
+          "fix": "A stall is caused by exceeding the wing's critical angle of attack; it can occur at any airspeed and any attitude, including at high speed in a steep turn.",
+          "fix_ja": "失速は、翼の臨界迎え角を超えると起きるの。どんな速度でも、どんな姿勢でも起きるよ。急旋回中なら、速い速度でも失速することがあるんだ。",
+          "sources": [
+            "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5.pdf"
+          ]
+        }
+      ]
+    },
+    "sys": {
+      "sources": [
+        "https://en.wikipedia.org/wiki/Carburetor_icing",
+        "https://en.wikipedia.org/wiki/Static_wick",
+        "https://www.faa.gov/sites/faa.gov/files/09_phak_ch7.pdf",
+        "https://www.merriam-webster.com/dictionary/magneto"
+      ],
+      "flags": []
+    },
+    "perf": {
+      "sources": [
+        "https://en.wikipedia.org/wiki/Empty_weight",
+        "https://en.wikipedia.org/wiki/Density_altitude",
+        "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+        "https://www.merriam-webster.com/dictionary/service%20ceiling"
+      ],
+      "flags": [
+        {
+          "where": "quiz 25",
+          "claim": "Published performance figures are typically achieved by a new aircraft in top mechanical condition, flown by a skilled test pilot under precise technique",
+          "verdict": "unclear",
+          "why": "The FAA Pilot's Handbook of Aeronautical Knowledge (ch. 11) says chart data come from test flights in a new aircraft, under normal operating conditions, using average piloting skills, with the aircraft and engine in good working order. It does not say a skilled test pilot with precise technique. The 'new aircraft' part and the 'add a margin' advice are fine.",
+          "fix": "Published performance figures come from test flights in a new aircraft with the airframe and engine in good working order; an older, used aircraft often does somewhat worse, so prudent pilots add a safety margin.",
+          "fix_ja": "",
+          "sources": [
+            "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf"
+          ]
+        },
+        {
+          "where": "quiz 27",
+          "claim": "Because published performance is often achieved under near-ideal test conditions",
+          "verdict": "unclear",
+          "why": "PHAK ch. 11 describes the chart data as gathered in a new aircraft 'under normal operating conditions' with average piloting skill, not near-ideal conditions. Adding a safety margin is still sound advice.",
+          "fix": "Because published performance comes from a new aircraft in good condition, and a used aircraft and real-world conditions are often less favorable, prudent pilots commonly add a safety margin to planned takeoff and landing distances.",
+          "fix_ja": "",
+          "sources": [
+            "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,2171 @@
+{
+ "source": "surgeon.json",
+ "lessons": [
+  {
+   "id": "sg_anaesthesia",
+   "ch": "In the operating room",
+   "title": "Anaesthesia",
+   "icon": "lungs",
+   "blurb": "Anaesthesia makes surgery painless. Let's learn the three main kinds and what the anaesthetist watches during an operation.",
+   "blurb_ja": "麻酔のおかげで、手術は痛くないんだ。3つの主な種類と、手術中に麻酔科医が何を見守っているかを学ぼう。",
+   "beats": [
+    {
+     "text": "Anaesthesia means without sensation. Before it existed, patients were awake for surgery, so surgeons had to work incredibly fast. Today, operations can be slow and careful.",
+     "ja": "アネスシージアは「感覚がない」という意味なんだ。麻酔がなかったころ、患者さんは起きたまま手術を受けたから、外科医はものすごく速く手術しなきゃいけなかったんだよ。今は、ゆっくり丁寧に手術できるんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "麻酔",
+        "masui",
+        "anaesthesia",
+        "ますい"
+       ],
+       [
+        "全身麻酔",
+        "zenshin masui",
+        "general anaesthesia",
+        "ぜんしんますい"
+       ],
+       [
+        "局所麻酔",
+        "kyokusho masui",
+        "local anaesthesia",
+        "きょくしょますい"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "There are three main kinds. General anaesthesia puts you fully to sleep. Regional anaesthesia numbs a large area. Local anaesthesia numbs just a small spot.",
+     "ja": "主な種類は3つあるよ。全身麻酔は完全に眠らせるもの。区域麻酔は広い範囲の感覚をなくすもの。局所麻酔は小さな場所だけ感覚をなくすものなんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Three kinds",
+      "rows": [
+       [
+        "General",
+        "fully asleep, feel nothing",
+        "#b9a4ff"
+       ],
+       [
+        "Regional",
+        "numbs a big area, e.g. legs",
+        "#5cc8ff"
+       ],
+       [
+        "Local",
+        "numbs a small spot",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "For general anaesthesia, medicine is given through a drip in a vein or as a gas to breathe. You feel nothing and remember nothing until you wake up.",
+     "ja": "全身麻酔では、薬を静脈の点滴から入れたり、ガスとして吸ったりするんだ。目が覚めるまで、何も感じないし何も覚えていないよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Into a vein",
+      "l1": [
+       "Through a drip",
+       "Works in seconds"
+      ],
+      "t2": "As a gas",
+      "l2": [
+       "Breathed in",
+       "Keeps you asleep"
+      ]
+     }
+    },
+    {
+     "text": "General anaesthesia relaxes the body, including the breathing muscles, so a breathing tube or airway device is often used, and a machine helps the patient breathe.",
+     "ja": "全身麻酔は、呼吸の筋肉も含めて体をゆるめるんだ。だから、呼吸の管や気道を守る器具を使うことが多くて、機械が呼吸を助けてくれるよ。",
+     "visual": {
+      "type": "stat",
+      "big": "🫁",
+      "label": "a machine helps you breathe",
+      "sub": "through a breathing tube or airway device",
+      "emo": "",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "Regional anaesthesia blocks the nerves to one part of the body. A spinal or epidural injection in the back can numb from the waist down, for example for a caesarean birth.",
+     "ja": "区域麻酔は、体の一部につながる神経をブロックするんだ。背中に脊髄くも膜下麻酔や硬膜外麻酔の注射をすると、腰から下の感覚をなくせるよ。たとえば帝王切開のときに使われるんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Regional",
+        "e": "💉",
+        "jp": "区域麻酔",
+        "ro": "kuiki masui",
+        "kana": "くいきますい",
+        "facts": [
+         "Spinal or epidural",
+         "Waist down numb",
+         "Nerve blocks too"
+        ],
+        "c": "#5cc8ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Local anaesthesia is injected right where the work happens, like stitching a cut finger or removing a mole. You stay awake and may feel pressure, but not pain.",
+     "ja": "局所麻酔は、切れた指を縫うときやほくろを取るときみたいに、作業する場所に直接注射するよ。起きたままで、押される感じはあっても痛みは感じないんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "You feel",
+      "l1": [
+       "Pressure",
+       "Touch, maybe"
+      ],
+      "t2": "You don't feel",
+      "l2": [
+       "Sharp pain",
+       "The cutting"
+      ]
+     }
+    },
+    {
+     "text": "The anaesthetist watches the patient every moment. They track heart rhythm, blood pressure, oxygen level, breathing and carbon dioxide, and body temperature.",
+     "ja": "麻酔科医は、いつも患者さんを見守っているよ。心臓のリズム、血圧、酸素の量、呼吸と二酸化炭素、それに体温をチェックするんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "What's monitored",
+      "rows": [
+       [
+        "ECG",
+        "heart rhythm",
+        "#ef476f"
+       ],
+       [
+        "Blood pressure",
+        "cuff or a line in an artery",
+        "#ff9ecf"
+       ],
+       [
+        "Pulse oximeter",
+        "oxygen in the blood",
+        "#5cc8ff"
+       ],
+       [
+        "Capnography",
+        "breathing and carbon dioxide",
+        "#06d6a0"
+       ],
+       [
+        "Temperature",
+        "keep the patient warm",
+        "#ffd166"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "A pulse oximeter is a little clip on your finger. It shines light through your skin to measure how much oxygen your blood carries, and it's used in almost every operation.",
+     "ja": "パルスオキシメーターは、指にはさむ小さなクリップだよ。光を皮膚に通して、血液がどれくらい酸素を運んでいるかを測るんだ。ほとんどすべての手術で使われているよ。",
+     "visual": {
+      "type": "stat",
+      "big": "95-100%",
+      "label": "typical healthy oxygen level",
+      "sub": "read by a finger-clip pulse oximeter",
+      "emo": "☝️",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "Anaesthesia is very safe today, but it still needs experts. That's why the anaesthetist meets you before surgery to ask about your health, medicines and allergies.",
+     "ja": "今の麻酔はとても安全だけど、やっぱり専門家が必要なんだ。だから麻酔科医は手術の前に会って、体の調子や飲んでいる薬、アレルギーについて聞くんだよ。"
+    },
+    {
+     "text": "Afterwards, the anaesthetist also helps manage pain and sickness, and makes sure you wake up safely before you leave the operating room.",
+     "ja": "手術のあとも、麻酔科医は痛みや吐き気を和らげる手伝いをして、手術室を出る前に安全に目が覚めたかを確認するんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "麻酔科医",
+        "masuikai",
+        "anaesthetist",
+        "ますいかい"
+       ],
+       [
+        "目が覚める",
+        "me ga sameru",
+        "to wake up",
+        "めがさめる"
+       ],
+       [
+        "吐き気",
+        "hakike",
+        "nausea",
+        "はきけ"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What does anaesthesia mean?",
+     [
+      "Deep sleep",
+      "Fast surgery",
+      "Clean wound",
+      "Without sensation"
+     ],
+     3,
+     "It comes from Greek: without sensation."
+    ],
+    [
+     "Which kind numbs just a small spot?",
+     [
+      "General",
+      "Regional",
+      "Local",
+      "Epidural"
+     ],
+     2,
+     "Local anaesthesia is injected right where the work happens."
+    ],
+    [
+     "What does a pulse oximeter measure?",
+     [
+      "Blood oxygen level",
+      "Temperature",
+      "Blood sugar",
+      "Brain waves"
+     ],
+     0,
+     "It shines light through the finger to read oxygen."
+    ],
+    [
+     "A spinal injection that numbs from the waist down is which type?",
+     [
+      "Local",
+      "Regional",
+      "General",
+      "Herbal"
+     ],
+     1,
+     "Spinals and epidurals are regional anaesthesia."
+    ],
+    [
+     "During general anaesthesia, what often helps the patient breathe?",
+     [
+      "A fan",
+      "Holding their breath",
+      "A breathing tube and a machine",
+      "Singing"
+     ],
+     2,
+     "The breathing muscles relax, so a machine helps."
+    ]
+   ]
+  },
+  {
+   "id": "sg_closing",
+   "ch": "In the operating room",
+   "title": "Closing the wound",
+   "icon": "cell",
+   "blurb": "When the work inside is done, the surgeon closes the wound. Let's look at stitches, staples and glue, and how your body heals itself.",
+   "blurb_ja": "中の作業が終わったら、外科医は傷を閉じるよ。糸、ホチキス、接着剤、そして体が自分で治る仕組みを見てみよう。",
+   "beats": [
+    {
+     "text": "Closing is done in layers. Deeper layers, like the tough sheet over muscles, are stitched first, then the skin on top, so the wound is strong and heals neatly.",
+     "ja": "傷は層ごとに閉じるんだ。筋肉をおおう丈夫な膜みたいな深い層を先に縫って、そのあと上の皮膚を縫うよ。こうすると傷が丈夫で、きれいに治るんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "縫合",
+        "hōgō",
+        "suturing",
+        "ほうごう"
+       ],
+       [
+        "抜糸",
+        "basshi",
+        "removing stitches",
+        "ばっし"
+       ],
+       [
+        "傷",
+        "kizu",
+        "wound",
+        "きず"
+       ],
+       [
+        "傷あと",
+        "kizuato",
+        "scar",
+        "きずあと"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Sutures, or stitches, are threads attached to a curved needle. Absorbable sutures slowly dissolve inside the body, while non-absorbable ones stay in or are removed later.",
+     "ja": "縫合糸は、曲がった針についた糸のことだよ。吸収糸は体の中でゆっくり溶けていくけど、非吸収糸はそのまま残るか、あとで取り除くんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Absorbable",
+      "l1": [
+       "Dissolves slowly",
+       "Deep layers",
+       "No removal needed"
+      ],
+      "t2": "Non-absorbable",
+      "l2": [
+       "Stays strong",
+       "Often on skin",
+       "Removed later"
+      ]
+     }
+    },
+    {
+     "text": "Skin stitches usually come out after about 3 to 14 days, depending on the place. The face heals fast, so stitches come out sooner there than on the legs or back.",
+     "ja": "皮膚の糸は、場所によって、だいたい3日から14日くらいで抜くよ。顔は早く治るから、足や背中よりも早く抜糸するんだ。",
+     "visual": {
+      "type": "bars",
+      "title": "Stitch removal (typical days)",
+      "rows": [
+       [
+        "Face",
+        5,
+        "#ff9ecf",
+        "3-5"
+       ],
+       [
+        "Scalp",
+        9,
+        "#ffd166",
+        "7-10"
+       ],
+       [
+        "Arms and body",
+        11,
+        "#5cc8ff",
+        "7-14"
+       ],
+       [
+        "Legs and back",
+        13,
+        "#06d6a0",
+        "10-14"
+       ]
+      ],
+      "foot": "Varies: your doctor or nurse decides"
+     }
+    },
+    {
+     "text": "Staples are quick to put in and strong, which is great for long wounds like those on the scalp or belly. A special tool takes them out easily, usually after a week or two.",
+     "ja": "医療用ホチキスはすばやく留められて丈夫だから、頭やお腹の長い傷にぴったりなんだ。専用の道具で簡単に外せて、たいてい1、2週間後に取るよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Skin staples",
+        "e": "📎",
+        "facts": [
+         "Fast and strong",
+         "Long wounds",
+         "Out in 1-2 weeks"
+        ],
+        "c": "#8d98b3"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Skin glue is painted over a small, neat cut. It holds the edges together, protects the wound, and peels away by itself as the skin heals. Sticky strips work in a similar way.",
+     "ja": "皮膚用の接着剤は、小さくてきれいな切り傷の上に塗るんだ。傷の端をくっつけて守ってくれて、皮膚が治るにつれて自然にはがれるよ。テープも似たような働きをするんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Ways to close skin",
+      "rows": [
+       [
+        "Stitches",
+        "strong, any shape of wound",
+        "#5cc8ff"
+       ],
+       [
+        "Staples",
+        "fast, long straight wounds",
+        "#8d98b3"
+       ],
+       [
+        "Glue",
+        "small, neat cuts",
+        "#ffd166"
+       ],
+       [
+        "Sticky strips",
+        "small cuts, extra support",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Wounds heal in four overlapping stages. First comes haemostasis: within minutes, blood clots to stop the bleeding and seal the wound.",
+     "ja": "傷は、重なり合う4つの段階で治るんだ。最初は止血の段階。数分のうちに血が固まって、出血を止めて傷をふさぐよ。",
+     "visual": {
+      "type": "steps",
+      "title": "4 stages of healing",
+      "rows": [
+       [
+        "1 Haemostasis",
+        "a clot stops the bleeding",
+        "#ef476f"
+       ],
+       [
+        "2 Inflammation",
+        "the clean-up crew arrives",
+        "#ffd166"
+       ],
+       [
+        "3 Proliferation",
+        "new tissue fills the gap",
+        "#06d6a0"
+       ],
+       [
+        "4 Remodelling",
+        "the scar gets stronger",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Next is inflammation, lasting a few days. White blood cells clear away germs and damaged tissue, so a little redness and swelling is normal at first.",
+     "ja": "次は炎症の段階で、数日続くよ。白血球がばい菌や傷んだ組織を片づけるから、最初は少し赤くなったり腫れたりするのは普通なんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "🦠➜🧹",
+      "label": "white blood cells clean up",
+      "sub": "a little redness at first is normal",
+      "emo": "",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "Then comes proliferation: over the next weeks, the body builds new tissue and tiny blood vessels, and the skin edges grow together. Finally, remodelling strengthens the scar for a year or more.",
+     "ja": "それから増殖の段階。数週間かけて、体は新しい組織や細い血管を作って、皮膚の端がくっついていくよ。最後に、リモデリングの段階で、1年以上かけて傷あとが強くなるんだ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "Minutes",
+        "Haemostasis: a clot forms"
+       ],
+       [
+        "Days",
+        "Inflammation: clean-up"
+       ],
+       [
+        "Weeks",
+        "Proliferation: new tissue"
+       ],
+       [
+        "Months+",
+        "Remodelling: scar strengthens"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Scars start red and raised but usually fade and flatten over many months. A healed scar is never quite as strong as the original skin: at best, around 80 percent.",
+     "ja": "傷あとは最初赤く盛り上がっているけど、たいてい何か月もかけて薄く平らになっていくよ。治った傷あとは元の皮膚ほど強くはならなくて、いちばん強くても約80%なんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "~80%",
+      "label": "of normal skin strength, at best",
+      "sub": "scars keep strengthening for a year or more",
+      "emo": "🩹",
+      "col": "#b9a4ff"
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What are absorbable sutures?",
+     [
+      "Stitches that soak up blood",
+      "Stitches that slowly dissolve in the body",
+      "Metal staples",
+      "Skin glue"
+     ],
+     1,
+     "They dissolve, so they don't need removing."
+    ],
+    [
+     "What is the first stage of wound healing?",
+     [
+      "Remodelling",
+      "Proliferation",
+      "Haemostasis",
+      "Inflammation"
+     ],
+     2,
+     "A clot forms within minutes to stop bleeding."
+    ],
+    [
+     "Why do face stitches usually come out sooner?",
+     [
+      "The face heals fast",
+      "Face stitches are weaker",
+      "They dissolve",
+      "People ask nicely"
+     ],
+     0,
+     "Face wounds heal faster than legs or back."
+    ],
+    [
+     "How strong is a healed scar compared with original skin, at best?",
+     [
+      "About 10%",
+      "About 40%",
+      "About 150%",
+      "About 80%"
+     ],
+     3,
+     "Scars never quite reach full skin strength."
+    ],
+    [
+     "Which closure suits a small, neat cut and peels off by itself?",
+     [
+      "Skin glue",
+      "Staples",
+      "A cast",
+      "A retractor"
+     ],
+     0,
+     "Skin glue holds edges and peels away as skin heals."
+    ]
+   ]
+  },
+  {
+   "id": "sg_keyhole",
+   "ch": "In the operating room",
+   "title": "Keyhole and robotic surgery",
+   "icon": "dial",
+   "blurb": "Today many operations need only a few tiny cuts. Let's see how keyhole surgery works, and how surgeons work with robots.",
+   "blurb_ja": "今では、小さな切り口がいくつかあるだけでできる手術がたくさんあるんだ。腹腔鏡手術の仕組みと、外科医がロボットをどう使うかを見てみよう。",
+   "beats": [
+    {
+     "text": "Traditional open surgery uses one long cut so the surgeon can see and reach inside. Keyhole surgery, also called laparoscopic surgery, uses a few small cuts instead.",
+     "ja": "昔ながらの開腹手術では、外科医が中を見て手を入れられるように、長く1か所を切るんだ。キーホール手術、つまり腹腔鏡手術では、代わりに小さな切り口をいくつか作るよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Open",
+      "l1": [
+       "One long cut",
+       "Direct view",
+       "Hands inside"
+      ],
+      "t2": "Keyhole",
+      "l2": [
+       "A few tiny cuts",
+       "Camera on a screen",
+       "Long thin tools"
+      ]
+     }
+    },
+    {
+     "text": "Each cut is often only about half a centimetre to one and a half centimetres long. Thin tubes called ports go through them, so tools can slide in and out.",
+     "ja": "切り口はたいてい0.5センチから1.5センチくらいしかないんだ。そこにポートっていう細い管を入れて、道具を出し入れできるようにするよ。",
+     "visual": {
+      "type": "stat",
+      "big": "0.5-1.5",
+      "label": "cm: a typical keyhole cut",
+      "sub": "each holds a port for camera or tools",
+      "emo": "📏",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "Carbon dioxide gas gently inflates the belly like a tent, giving room to work. A thin camera called a laparoscope shows a bright, magnified view on a screen.",
+     "ja": "二酸化炭素のガスでお腹をテントみたいにやさしくふくらませて、作業する空間を作るんだ。腹腔鏡っていう細いカメラが、明るく拡大した映像を画面に映すよ。",
+     "visual": {
+      "type": "steps",
+      "title": "How keyhole surgery works",
+      "rows": [
+       [
+        "Tiny cuts + ports",
+        "doorways for the tools",
+        "#5cc8ff"
+       ],
+       [
+        "CO2 gas",
+        "inflates the belly like a tent",
+        "#8d98b3"
+       ],
+       [
+        "Laparoscope",
+        "camera shows a big view on screen",
+        "#ffd166"
+       ],
+       [
+        "Long thin tools",
+        "do the work through the ports",
+        "#ff9ecf"
+       ],
+       [
+        "Finish",
+        "let gas out, close tiny cuts",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Surgeons watch the screen, not their hands, and use long thin instruments. It takes lots of practice, because the view is flat and the tool tips move the opposite way to the hands.",
+     "ja": "外科医は手じゃなくて画面を見ながら、長くて細い器具を使うんだ。映像は平らで、道具の先は手と反対の方向に動くから、たくさんの練習が必要なんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "腹腔鏡手術",
+        "fukukūkyō shujutsu",
+        "keyhole surgery",
+        "ふくくうきょうしゅじゅつ"
+       ],
+       [
+        "画面",
+        "gamen",
+        "screen",
+        "がめん"
+       ],
+       [
+        "開腹手術",
+        "kaifuku shujutsu",
+        "open surgery",
+        "かいふくしゅじゅつ"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "The benefits are usually less pain, smaller scars, less blood loss, a shorter hospital stay and a quicker return to normal life. Gallbladder removal is now usually done this way.",
+     "ja": "いいところは、たいてい痛みが少なくて、傷あとが小さくて、出血が少なくて、入院が短くて、早くふだんの生活に戻れることだよ。胆のうを取る手術は、今ではたいていこの方法なんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Usual benefits",
+      "rows": [
+       [
+        "Less pain",
+        "smaller wounds hurt less",
+        "#06d6a0"
+       ],
+       [
+        "Smaller scars",
+        "tiny marks instead of one long one",
+        "#ff9ecf"
+       ],
+       [
+        "Shorter stay",
+        "often home sooner",
+        "#5cc8ff"
+       ],
+       [
+        "Faster recovery",
+        "back to normal life sooner",
+        "#ffd166"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Keyhole surgery isn't always possible. For some big operations or emergencies, open surgery is safer, and sometimes a keyhole operation is switched to open partway through.",
+     "ja": "腹腔鏡手術がいつもできるわけじゃないよ。大きな手術や緊急のときは開腹手術のほうが安全なこともあって、途中で開腹に切り替えることもあるんだ。"
+    },
+    {
+     "text": "In robotic surgery, the surgeon sits at a console, looking at a 3D view. Their hand movements are turned into tiny, steady movements of robot arms holding the instruments.",
+     "ja": "ロボット手術では、外科医はコンソールに座って3Dの映像を見るんだ。外科医の手の動きが、器具を持ったロボットアームの小さくて安定した動きに変わるよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Surgeon console",
+        "e": "🎮",
+        "facts": [
+         "3D view",
+         "Hand controls"
+        ],
+        "c": "#5cc8ff"
+       },
+       {
+        "name": "Robot arms",
+        "e": "🦾",
+        "facts": [
+         "Hold the tools",
+         "Tiny, steady moves"
+        ],
+        "c": "#b9a4ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "The robot doesn't decide anything by itself: the surgeon controls every move. It filters out hand tremor, and its tiny wrists can bend in ways a human wrist can't.",
+     "ja": "ロボットが自分で何かを決めることはないよ。動きはすべて外科医がコントロールしているんだ。手のふるえを取り除いてくれて、小さな手首は人間の手首ではできない方向にも曲がるんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Surgeon",
+      "l1": [
+       "Makes every decision",
+       "Controls every move"
+      ],
+      "t2": "Robot",
+      "l2": [
+       "Removes hand tremor",
+       "Bendy tiny wrists"
+      ]
+     }
+    },
+    {
+     "text": "Keyhole surgery spread fast after the first laparoscopic gallbladder removal in Germany in 1985. The da Vinci robot was approved in the US in 2000, and Japan's own hinotori robot in 2020.",
+     "ja": "腹腔鏡手術は、1985年にドイツで初めて腹腔鏡で胆のうを取ったあと、一気に広まったんだ。ロボットのダヴィンチは2000年にアメリカで承認されて、日本製のヒノトリは2020年に承認されたよ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "1985",
+        "First keyhole gallbladder removal"
+       ],
+       [
+        "2000",
+        "da Vinci robot approved in the US"
+       ],
+       [
+        "2020",
+        "Japan approves hinotori robot"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What gas inflates the belly in keyhole surgery?",
+     [
+      "Oxygen",
+      "Carbon dioxide",
+      "Helium",
+      "Nitrogen"
+     ],
+     1,
+     "Carbon dioxide gently inflates the belly like a tent."
+    ],
+    [
+     "What is a laparoscope?",
+     [
+      "A robot arm",
+      "A type of stitch",
+      "A thin camera",
+      "A scalpel"
+     ],
+     2,
+     "It sends a magnified view to a screen."
+    ],
+    [
+     "Who controls a surgical robot's moves?",
+     [
+      "The robot itself",
+      "The patient",
+      "The scrub nurse",
+      "The surgeon at a console"
+     ],
+     3,
+     "The surgeon controls every move."
+    ],
+    [
+     "When was Japan's hinotori surgical robot approved?",
+     [
+      "1985",
+      "2000",
+      "2010",
+      "2020"
+     ],
+     3,
+     "Japan approved hinotori, its first home-made surgical robot, in 2020."
+    ],
+    [
+     "Which is a usual benefit of keyhole surgery?",
+     [
+      "Smaller scars and quicker recovery",
+      "No anaesthesia needed",
+      "No training needed",
+      "A wider view by eye"
+     ],
+     0,
+     "Small cuts usually mean less pain and faster recovery."
+    ]
+   ]
+  },
+  {
+   "id": "sg_before",
+   "ch": "Safety & patients",
+   "title": "Before surgery",
+   "icon": "doc",
+   "blurb": "A safe operation starts long before the first cut. Let's see how patients get ready: consent, tests, and why you stop eating.",
+   "blurb_ja": "安全な手術は、最初に切るずっと前から始まっているんだ。同意、検査、食事を止める理由など、患者さんの準備を見てみよう。",
+   "beats": [
+    {
+     "text": "Before a planned operation, the surgeon explains what will happen, why it's needed, the risks and benefits, and any other options, including not operating.",
+     "ja": "計画された手術の前に、外科医は何をするのか、なぜ必要なのか、危険と利点、そして手術をしないことも含めたほかの選択肢を説明するよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Informed consent covers",
+      "rows": [
+       [
+        "What and why",
+        "the operation and its purpose",
+        "#5cc8ff"
+       ],
+       [
+        "Benefits",
+        "how it should help",
+        "#06d6a0"
+       ],
+       [
+        "Risks",
+        "what could go wrong",
+        "#ef476f"
+       ],
+       [
+        "Other options",
+        "including no operation",
+        "#ffd166"
+       ],
+       [
+        "Your questions",
+        "ask anything, anytime",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "This is called informed consent. The patient decides freely, and usually signs a form. You can ask questions, take your time, and change your mind before the operation.",
+     "ja": "これをインフォームド・コンセントって呼ぶんだ。患者さんが自由に決めて、たいてい書類にサインするよ。質問してもいいし、ゆっくり考えてもいいし、手術の前なら気が変わってもいいんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "同意",
+        "dōi",
+        "consent",
+        "どうい"
+       ],
+       [
+        "説明",
+        "setsumei",
+        "explanation",
+        "せつめい"
+       ],
+       [
+        "質問",
+        "shitsumon",
+        "question",
+        "しつもん"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Many patients have a pre-op check a few days or weeks before. Nurses and doctors look at your health, medicines and allergies, and plan for any risks.",
+     "ja": "多くの患者さんは、数日前か数週間前に手術前のチェックを受けるよ。看護師さんやお医者さんが、体の調子や薬、アレルギーを見て、危険に備えて計画を立てるんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Pre-op check",
+        "e": "📋",
+        "jp": "術前検査",
+        "ro": "jutsuzen kensa",
+        "kana": "じゅつぜんけんさ",
+        "facts": [
+         "Health and history",
+         "Medicines, allergies",
+         "Plan for risks"
+        ],
+        "c": "#5cc8ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Tests depend on the person and the operation. They may include blood tests, a heart tracing called an ECG, a chest X-ray, or scans like CT or MRI.",
+     "ja": "検査は人と手術によって違うよ。血液検査や、ECGっていう心電図、胸のレントゲン、CTやMRIみたいな画像検査をすることもあるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Possible tests",
+      "rows": [
+       [
+        "Blood tests",
+        "blood count, kidneys, blood group",
+        "#ef476f"
+       ],
+       [
+        "ECG",
+        "a tracing of the heart",
+        "#ff9ecf"
+       ],
+       [
+        "Chest X-ray",
+        "heart and lungs",
+        "#5cc8ff"
+       ],
+       [
+        "CT or MRI",
+        "detailed scans of the problem",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Before general anaesthesia you're asked to fast. A common rule for adults is no food for about 6 hours, but clear fluids until about 2 hours before. Always follow your own hospital's instructions.",
+     "ja": "全身麻酔の前には、絶食するように言われるよ。大人の場合、よくあるルールは食べ物は約6時間前まで、透明な飲み物は約2時間前までなんだ。でも、必ず自分の病院の指示に従ってね。",
+     "visual": {
+      "type": "stat",
+      "big": "6 h",
+      "label": "no food before (a common rule)",
+      "sub": "clear fluids often to ~2 h; follow your team",
+      "emo": "🍽️",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "Why fast? Under anaesthesia, the reflexes that protect the lungs are switched off. An empty stomach lowers the risk of food or acid getting into the lungs.",
+     "ja": "どうして絶食するのかな？麻酔中は、肺を守る反射が働かなくなるんだ。胃が空っぽだと、食べ物や胃酸が肺に入る危険が下がるんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Full stomach",
+      "l1": [
+       "Food could come up",
+       "Could reach the lungs"
+      ],
+      "t2": "Empty stomach",
+      "l2": [
+       "Much lower risk",
+       "Safer anaesthesia"
+      ]
+     }
+    },
+    {
+     "text": "You may be told to stop or change some medicines before surgery, such as blood thinners. Never change medicines on your own: only do what your doctors tell you.",
+     "ja": "手術の前に、血をサラサラにする薬などをやめたり変えたりするように言われることがあるよ。でも、自分だけで薬を変えちゃだめ。お医者さんの指示どおりにしてね。",
+     "visual": {
+      "type": "stat",
+      "big": "⚠️",
+      "label": "only change medicines if told to",
+      "sub": "ask your own doctors, never guess",
+      "emo": "💊",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "Smoking slows healing and raises the risk of lung problems, so stopping before surgery helps. Staying active and eating well also help the body recover faster.",
+     "ja": "たばこは傷の治りを遅くして、肺のトラブルの危険を上げるから、手術の前にやめると役に立つよ。体を動かして、しっかり食べることも、早く回復する助けになるんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Helps",
+      "l1": [
+       "Not smoking",
+       "Staying active",
+       "Eating well"
+      ],
+      "t2": "Slows healing",
+      "l2": [
+       "Smoking",
+       "No activity",
+       "Poor diet"
+      ]
+     }
+    },
+    {
+     "text": "On the day, the team checks your name and date of birth many times, and the surgeon may mark the operation site on your skin with a pen, especially when it's on the left or right side.",
+     "ja": "当日は、チームが名前と生年月日を何回も確認するよ。特に左か右かが大事な手術では、外科医がペンで皮膚に手術する場所の印をつけることもあるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "On the day",
+      "rows": [
+       [
+        "ID checks",
+        "name and date of birth, again",
+        "#5cc8ff"
+       ],
+       [
+        "Site marking",
+        "a pen mark on the right spot",
+        "#ffd166"
+       ],
+       [
+        "Meet the team",
+        "surgeon and anaesthetist",
+        "#ff9ecf"
+       ],
+       [
+        "Gown and wristband",
+        "ready for the operating room",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Feeling nervous is completely normal. It's always okay to ask the team to explain again, and to bring someone you trust to your appointments.",
+     "ja": "緊張するのはまったく普通のことだよ。もう一度説明してもらったり、信頼できる人を一緒に連れてきたりしても、いつでも大丈夫なんだ。"
+    }
+   ],
+   "quiz": [
+    [
+     "What is informed consent?",
+     [
+      "A hospital bill",
+      "Freely agreeing after hearing risks, benefits and options",
+      "A doctor's diploma",
+      "A type of anaesthesia"
+     ],
+     1,
+     "The patient decides freely, knowing the facts."
+    ],
+    [
+     "Why do patients fast before general anaesthesia?",
+     [
+      "To lower the risk of stomach contents reaching the lungs",
+      "To lose weight",
+      "To make surgery faster",
+      "Because hospitals have no food"
+     ],
+     0,
+     "Protective reflexes are switched off under anaesthesia."
+    ],
+    [
+     "Why might a surgeon draw on your skin before surgery?",
+     [
+      "For decoration",
+      "To test the pen",
+      "To mark the operation site",
+      "To sign their name"
+     ],
+     2,
+     "Marking helps make sure the right side and site are operated on."
+    ],
+    [
+     "What should you do about your medicines before surgery?",
+     [
+      "Stop all of them yourself",
+      "Double them",
+      "Ignore the question",
+      "Follow your doctors' instructions"
+     ],
+     3,
+     "Never change medicines on your own."
+    ],
+    [
+     "What is an ECG?",
+     [
+      "A heart tracing",
+      "A blood test",
+      "A lung scan",
+      "A kind of stitch"
+     ],
+     0,
+     "An ECG records the heart's electrical activity."
+    ]
+   ]
+  },
+  {
+   "id": "sg_checklist",
+   "ch": "Safety & patients",
+   "title": "The Surgical Safety Checklist",
+   "icon": "check",
+   "blurb": "A simple checklist has saved countless lives. Let's learn the WHO Surgical Safety Checklist and its three pauses: sign in, time out and sign out.",
+   "blurb_ja": "シンプルなチェックリストが、たくさんの命を救ってきたんだ。WHOの手術安全チェックリストと、サインイン、タイムアウト、サインアウトの3つの確認を学ぼう。",
+   "beats": [
+    {
+     "text": "Even expert teams can forget things when they're busy. Pilots use checklists before take-off, and in 2008 the World Health Organization launched a checklist for surgery too.",
+     "ja": "どんなにすごいチームでも、忙しいと忘れることがあるんだ。パイロットは離陸前にチェックリストを使うよね。2008年、世界保健機関、WHOは手術のためのチェックリストも作ったんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "2008",
+      "label": "WHO surgical checklist launched",
+      "sub": "part of the Safe Surgery Saves Lives campaign",
+      "emo": "✅",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "The checklist has 19 short items, split into three pauses: sign in before anaesthesia, time out before the first cut, and sign out before the patient leaves the room.",
+     "ja": "チェックリストには短い項目が19個あって、3つの確認に分かれているよ。麻酔の前のサインイン、最初に切る前のタイムアウト、患者さんが部屋を出る前のサインアウトだよ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "Pause 1",
+        "Sign in: before anaesthesia"
+       ],
+       [
+        "Pause 2",
+        "Time out: before the first cut"
+       ],
+       [
+        "Pause 3",
+        "Sign out: before patient leaves"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Sign in: the team confirms the patient's identity, the operation and the site, checks consent and site marking, and asks about allergies, airway problems and the risk of heavy bleeding.",
+     "ja": "サインインでは、患者さんがだれか、どんな手術か、どこを手術するかを確認して、同意と印をチェックするよ。それから、アレルギーや気道のトラブル、大出血の危険について確認するんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Sign in",
+      "rows": [
+       [
+        "Who, what, where",
+        "identity, operation, site",
+        "#5cc8ff"
+       ],
+       [
+        "Consent and mark",
+        "signed and drawn on",
+        "#ffd166"
+       ],
+       [
+        "Allergies?",
+        "any known allergy",
+        "#ef476f"
+       ],
+       [
+        "Airway?",
+        "any breathing difficulty",
+        "#b9a4ff"
+       ],
+       [
+        "Bleeding risk?",
+        "blood ready if needed",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Sign in also checks that the anaesthesia equipment works, and that a pulse oximeter is on the patient and working.",
+     "ja": "サインインでは、麻酔の機械がちゃんと動くか、パルスオキシメーターが患者さんにつけられて動いているかも確認するよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Equipment check",
+        "e": "🔌",
+        "facts": [
+         "Anaesthesia machine",
+         "Pulse oximeter on"
+        ],
+        "c": "#5cc8ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Time out happens right before the first cut. Everyone stops. Team members say their names and roles, and confirm the patient, the operation and the side of the body.",
+     "ja": "タイムアウトは、最初に切る直前に行うよ。みんな手を止めるんだ。チームのメンバーが名前と役割を言って、患者さん、手術、体のどちら側かを確認するよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Time out",
+      "rows": [
+       [
+        "Everyone stops",
+        "full attention",
+        "#ef476f"
+       ],
+       [
+        "Names and roles",
+        "everyone introduces themselves",
+        "#5cc8ff"
+       ],
+       [
+        "Confirm",
+        "patient, operation, side",
+        "#ffd166"
+       ],
+       [
+        "Worries?",
+        "each person shares concerns",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "In the time out, they also share any worries, check that antibiotics were given within the last hour when needed, and make sure key scans are on display.",
+     "ja": "タイムアウトでは、心配なことを共有して、必要なら抗生物質が1時間以内に投与されたかを確認して、大事な画像が見られるようになっているかも確かめるよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "確認",
+        "kakunin",
+        "check, confirm",
+        "かくにん"
+       ],
+       [
+        "抗生物質",
+        "kōsei busshitsu",
+        "antibiotics",
+        "こうせいぶっしつ"
+       ],
+       [
+        "安全",
+        "anzen",
+        "safety",
+        "あんぜん"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Sign out comes before the patient leaves the room. The team confirms which operation was done, checks the instrument, swab and needle counts, and labels any samples correctly.",
+     "ja": "サインアウトは、患者さんが部屋を出る前に行うよ。どの手術をしたかを確認して、器具やガーゼ、針の数をチェックして、採った検体に正しくラベルを貼るんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Sign out",
+      "rows": [
+       [
+        "Operation done",
+        "record what was done",
+        "#5cc8ff"
+       ],
+       [
+        "Counts correct",
+        "instruments, swabs, needles",
+        "#06d6a0"
+       ],
+       [
+        "Samples labelled",
+        "right name, right sample",
+        "#ffd166"
+       ],
+       [
+        "Recovery plan",
+        "key worries handed over",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "They also note any equipment problems and the key worries for the patient's recovery, so the next team knows what to watch for.",
+     "ja": "機械のトラブルや、回復で特に気をつけることも伝えるよ。そうすれば、次のチームが何に注意すればいいかわかるんだ。"
+    },
+    {
+     "text": "Does it work? A 2009 study in eight hospitals around the world found that after the checklist arrived, deaths fell from 1.5 to 0.8 percent and complications from 11 to 7 percent.",
+     "ja": "効果はあるのかな？2009年に世界の8つの病院で行われた研究では、チェックリストを使い始めたあと、死亡率は1.5%から0.8%に、合併症は11%から7%に下がったんだ。",
+     "visual": {
+      "type": "bars",
+      "title": "Before and after the checklist",
+      "rows": [
+       [
+        "Complications before",
+        11,
+        "#ef476f",
+        "11%"
+       ],
+       [
+        "Complications after",
+        7,
+        "#06d6a0",
+        "7%"
+       ],
+       [
+        "Deaths before",
+        1.5,
+        "#ef476f",
+        "1.5%"
+       ],
+       [
+        "Deaths after",
+        0.8,
+        "#06d6a0",
+        "0.8%"
+       ]
+      ],
+      "foot": "Study in 8 hospitals worldwide, published 2009"
+     }
+    },
+    {
+     "text": "The checklist's biggest lesson is about teamwork: anyone, even the most junior person in the room, should feel safe to speak up if something looks wrong.",
+     "ja": "チェックリストのいちばん大きな教えはチームワークなんだ。部屋でいちばん新人の人でも、何かおかしいと思ったら安心して声を上げられるべきなんだよ。"
+    }
+   ],
+   "quiz": [
+    [
+     "How many pauses does the WHO checklist have?",
+     [
+      "Three",
+      "One",
+      "Two",
+      "Five"
+     ],
+     0,
+     "Sign in, time out and sign out."
+    ],
+    [
+     "When is the time out?",
+     [
+      "After the patient wakes up",
+      "At lunchtime",
+      "Right before the first cut",
+      "Before the patient arrives"
+     ],
+     2,
+     "Everyone stops just before the first cut."
+    ],
+    [
+     "Which happens during sign out?",
+     [
+      "Giving the anaesthetic",
+      "Checking instrument, swab and needle counts",
+      "Signing the consent form",
+      "Booking the operation"
+     ],
+     1,
+     "Sign out checks counts, samples and the recovery plan."
+    ],
+    [
+     "Who created the Surgical Safety Checklist?",
+     [
+      "NASA",
+      "An airline",
+      "A medical school",
+      "The World Health Organization"
+     ],
+     3,
+     "The WHO launched it in 2008."
+    ],
+    [
+     "In the 2009 study, deaths fell from 1.5% to about what?",
+     [
+      "1.4%",
+      "0.8%",
+      "0.1%",
+      "3%"
+     ],
+     1,
+     "Deaths fell to 0.8% and complications from 11% to 7%."
+    ]
+   ]
+  },
+  {
+   "id": "sg_after",
+   "ch": "Safety & patients",
+   "title": "After surgery",
+   "icon": "heart",
+   "blurb": "The operation is over, but recovery is just starting. Let's see what happens in the recovery room and how patients get back on their feet.",
+   "blurb_ja": "手術は終わったけど、回復はこれからなんだ。回復室で何が起きるのか、患者さんがどうやって元気になっていくのかを見てみよう。",
+   "beats": [
+    {
+     "text": "After surgery, patients go to the recovery room, also called the PACU. Specially trained nurses watch them closely as the anaesthesia wears off.",
+     "ja": "手術のあと、患者さんは回復室に行くよ。PACUとも呼ばれるんだ。特別な訓練を受けた看護師さんが、麻酔が切れていく間、しっかり見守ってくれるよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "回復室",
+        "kaifukushitsu",
+        "recovery room",
+        "かいふくしつ"
+       ],
+       [
+        "痛み",
+        "itami",
+        "pain",
+        "いたみ"
+       ],
+       [
+        "感染",
+        "kansen",
+        "infection",
+        "かんせん"
+       ],
+       [
+        "退院",
+        "taiin",
+        "leaving hospital",
+        "たいいん"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Nurses check breathing, oxygen, heart rate, blood pressure, pain and sickness. When the patient is awake and stable, they move to a ward or go home.",
+     "ja": "看護師さんは、呼吸、酸素、心拍数、血圧、痛み、吐き気をチェックするよ。患者さんが目を覚まして落ち着いたら、病棟に移るか家に帰るんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "In the recovery room",
+      "rows": [
+       [
+        "Breathing and oxygen",
+        "checked again and again",
+        "#5cc8ff"
+       ],
+       [
+        "Heart and blood pressure",
+        "steady and safe?",
+        "#ef476f"
+       ],
+       [
+        "Pain and sickness",
+        "treated quickly",
+        "#ffd166"
+       ],
+       [
+        "Awake and stable",
+        "then to the ward or home",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Feeling sleepy, cold, sick or a bit confused for a while is common after general anaesthesia. Nurses help with warm blankets and medicine for sickness.",
+     "ja": "全身麻酔のあと、しばらく眠かったり、寒かったり、気持ち悪かったり、少しぼんやりしたりするのはよくあることだよ。看護師さんが温かい毛布や吐き気止めの薬で助けてくれるんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "😴🥶",
+      "label": "sleepy and cold? that's common",
+      "sub": "warm blankets and care help",
+      "emo": "",
+      "col": "#b9a4ff"
+     }
+    },
+    {
+     "text": "Pain control matters, because good pain relief helps you breathe deeply, cough and move. Doctors often combine different medicines, and sometimes numbing nerve blocks too.",
+     "ja": "痛みのコントロールは大事なんだ。痛みがやわらぐと、深呼吸したり、せきをしたり、動いたりしやすくなるからね。お医者さんはいろんな薬を組み合わせたり、神経ブロックで感覚をなくしたりすることもあるよ。"
+    },
+    {
+     "text": "Getting moving early is one of the best things for recovery. Sitting up and walking soon after surgery lowers the risk of blood clots and chest infections.",
+     "ja": "早く体を動かすことは、回復にいちばんいいことのひとつだよ。手術のあとすぐに起き上がったり歩いたりすると、血栓や肺の感染症の危険が下がるんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Moving early",
+      "l1": [
+       "Fewer blood clots",
+       "Clearer lungs",
+       "Home sooner"
+      ],
+      "t2": "Lying still",
+      "l2": [
+       "Clot risk rises",
+       "Chest infections",
+       "Weaker muscles"
+      ]
+     }
+    },
+    {
+     "text": "Many hospitals follow Enhanced Recovery After Surgery programs, called ERAS: eating and drinking soon, moving early and good pain control, so people can go home sooner.",
+     "ja": "多くの病院は、イーラスっていう術後回復強化プログラムを取り入れているよ。早めに食べたり飲んだり、早く動いたり、痛みをしっかりコントロールしたりして、早く家に帰れるようにするんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "ERAS ideas",
+      "rows": [
+       [
+        "Eat and drink early",
+        "fuel for healing",
+        "#ffd166"
+       ],
+       [
+        "Move early",
+        "sit, stand, walk",
+        "#06d6a0"
+       ],
+       [
+        "Good pain control",
+        "so you can move and breathe",
+        "#5cc8ff"
+       ],
+       [
+        "Plan ahead",
+        "ready to go home",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Deep breathing exercises help keep the lungs clear. Some patients also wear special stockings or get medicine to help prevent blood clots in the legs.",
+     "ja": "深呼吸の練習は、肺をきれいに保つ助けになるよ。足に血栓ができないように、特別なストッキングをはいたり、薬を使ったりする患者さんもいるんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Lungs",
+        "e": "🫁",
+        "facts": [
+         "Deep breaths",
+         "Gentle coughs"
+        ],
+        "c": "#5cc8ff"
+       },
+       {
+        "name": "Legs",
+        "e": "🦵",
+        "facts": [
+         "Walking",
+         "Special stockings"
+        ],
+        "c": "#06d6a0"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Watch the wound for signs of infection: spreading redness, swelling, warmth, worsening pain, pus or a bad smell, or a fever. If you notice these, contact your doctor.",
+     "ja": "傷に感染のサインがないか見ておこう。赤みが広がる、腫れる、熱を持つ、痛みがひどくなる、うみやいやなにおいが出る、熱が出る、などだよ。気づいたら、お医者さんに連絡してね。",
+     "visual": {
+      "type": "vs",
+      "t1": "Normal healing",
+      "l1": [
+       "Mild pain, easing",
+       "Slightly pink edges",
+       "Small bruise"
+      ],
+      "t2": "Call a doctor",
+      "l2": [
+       "Spreading redness",
+       "Pus or bad smell",
+       "Fever",
+       "Pain getting worse"
+      ]
+     }
+    },
+    {
+     "text": "Get urgent help for chest pain, trouble breathing, heavy bleeding, or a painful, swollen leg, which could be a blood clot.",
+     "ja": "胸の痛み、息苦しさ、大量の出血、足の痛みと腫れがあったら、すぐに助けを求めてね。足の痛みと腫れは血栓かもしれないんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Get urgent help for",
+      "rows": [
+       [
+        "Chest pain",
+        "don't wait",
+        "#ef476f"
+       ],
+       [
+        "Trouble breathing",
+        "call for help now",
+        "#ef476f"
+       ],
+       [
+        "Heavy bleeding",
+        "press on it, get help",
+        "#ef476f"
+       ],
+       [
+        "Painful, swollen leg",
+        "could be a blood clot",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Recovery takes time: a few days after small operations, but weeks or months after big ones. Follow-up visits let the surgeon check that everything is healing well.",
+     "ja": "回復には時間がかかるよ。小さな手術なら数日、大きな手術なら数週間から数か月なんだ。そのあとの診察で、外科医がちゃんと治っているかを確認するよ。"
+    }
+   ],
+   "quiz": [
+    [
+     "Where do patients first go after surgery?",
+     [
+      "The cafeteria",
+      "The recovery room (PACU)",
+      "The car park",
+      "Back to clinic"
+     ],
+     1,
+     "Trained nurses watch them as anaesthesia wears off."
+    ],
+    [
+     "Why is moving early after surgery good?",
+     [
+      "It burns calories",
+      "It's a hospital rule only",
+      "It lowers the risk of blood clots and chest infections",
+      "It tires you out"
+     ],
+     2,
+     "Sitting up and walking help the lungs and circulation."
+    ],
+    [
+     "Which is a sign of wound infection?",
+     [
+      "Spreading redness and pus",
+      "Feeling hungry",
+      "Yawning",
+      "A healing scab"
+     ],
+     0,
+     "Also swelling, warmth, worse pain or fever."
+    ],
+    [
+     "What does ERAS stand for?",
+     [
+      "Emergency Rescue And Safety",
+      "Early Rest After Sleep",
+      "Extra Rooms And Staff",
+      "Enhanced Recovery After Surgery"
+     ],
+     3,
+     "ERAS programs help people recover and go home sooner."
+    ],
+    [
+     "A painful, swollen leg after surgery could be what?",
+     [
+      "Normal tiredness",
+      "A blood clot",
+      "An allergy to stitches",
+      "Too much walking"
+     ],
+     1,
+     "Get urgent help: it could be a blood clot."
+    ]
+   ]
+  },
+  {
+   "id": "sg_ancient",
+   "ch": "History",
+   "title": "Surgery long ago",
+   "icon": "globe",
+   "blurb": "Surgery is one of the oldest kinds of medicine. Let's travel from Stone Age skull surgery to the barber-surgeons of Europe.",
+   "blurb_ja": "手術はいちばん古い医療のひとつなんだ。石器時代の頭の手術から、ヨーロッパの理髪外科医まで旅してみよう。",
+   "beats": [
+    {
+     "text": "Trepanation, drilling or scraping a hole in the skull, is one of the oldest operations we know. Skulls thousands of years old, from the Stone Age onward, show it.",
+     "ja": "穿頭術、つまり頭の骨に穴を開けたり削ったりする手術は、知られている中でいちばん古い手術のひとつなんだ。石器時代からの何千年も前の頭の骨に、その跡が残っているよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "穿頭術",
+        "sentōjutsu",
+        "trepanation",
+        "せんとうじゅつ"
+       ],
+       [
+        "頭蓋骨",
+        "zugaikotsu",
+        "skull",
+        "ずがいこつ"
+       ],
+       [
+        "歴史",
+        "rekishi",
+        "history",
+        "れきし"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Amazingly, many of those skulls show healed bone around the hole, so patients survived for years. We don't know every reason it was done: perhaps head injuries, or beliefs.",
+     "ja": "驚くことに、多くの頭の骨では、穴のまわりの骨が治っているんだ。つまり、患者さんは何年も生きていたんだよ。なぜ行われたのか、すべてはわかっていないけど、頭のけがのためか、信仰のためかもしれないね。",
+     "visual": {
+      "type": "stat",
+      "big": "💀✔️",
+      "label": "many skulls show healed holes",
+      "sub": "so many patients survived for years",
+      "emo": "",
+      "col": "#eef3ff"
+     }
+    },
+    {
+     "text": "In ancient India, the Sushruta Samhita, a text linked to the healer Sushruta, described more than 100 surgical instruments and many operations, including rebuilding a nose with skin from the cheek.",
+     "ja": "古代インドの「スシュルタ・サンヒター」は、治療者スシュルタと結びつけられた書物で、100以上の手術道具とたくさんの手術について書かれているよ。ほおの皮膚を使って鼻を作り直す方法もあるんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Sushruta",
+        "e": "📜",
+        "facts": [
+         "Ancient India",
+         "100+ instruments",
+         "Nose rebuilding"
+        ],
+        "c": "#ffd166"
+       }
+      ]
+     }
+    },
+    {
+     "text": "That's why Sushruta is often called a father of surgery, and especially of plastic surgery. The text even told students to practise cuts on fruit and vegetables.",
+     "ja": "だから、スシュルタはよく外科の父、特に形成外科の父って呼ばれるんだ。その書物では、学生に果物や野菜で切る練習をするように教えていたんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "🍉🔪",
+      "label": "practise on fruit and vegetables",
+      "sub": "advice for students in the Sushruta Samhita",
+      "emo": "",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "Galen was a Greek doctor in the Roman Empire in the 2nd century CE. Treating injured gladiators taught him a lot about the body, and his books were followed for over 1,000 years.",
+     "ja": "ガレノスは、2世紀のローマ帝国にいたギリシャ人のお医者さんだよ。けがをした剣闘士を治療して体についてたくさん学び、彼の本は1000年以上も手本にされたんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Galen",
+        "e": "🏛️",
+        "facts": [
+         "2nd century CE",
+         "Treated gladiators",
+         "Read for 1,000+ yrs"
+        ],
+        "c": "#b9a4ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "But Galen mostly studied animals, not humans, so some of his ideas were wrong. In 1543, Andreas Vesalius published a great anatomy book, based on human dissection, that corrected many errors.",
+     "ja": "でも、ガレノスは主に人間じゃなくて動物を調べていたから、まちがった考えもあったんだ。1543年、アンドレアス・ヴェサリウスが人体の解剖にもとづいたすばらしい解剖学の本を出して、たくさんのまちがいを正したよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Galen",
+      "l1": [
+       "Studied animals",
+       "Some ideas wrong"
+      ],
+      "t2": "Vesalius, 1543",
+      "l2": [
+       "Studied humans",
+       "Fixed many errors"
+      ]
+     }
+    },
+    {
+     "text": "In medieval and early modern Europe, many operations were done by barber-surgeons. Besides cutting hair, they pulled teeth, set bones, let blood and amputated limbs.",
+     "ja": "中世から近世のヨーロッパでは、多くの手術を理髪外科医がしていたんだ。髪を切るだけじゃなくて、歯を抜いたり、骨をつないだり、血を抜いたり、手足を切断したりしたんだよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Barber-surgeon",
+        "e": "💈",
+        "jp": "理髪外科医",
+        "ro": "rihatsu gekai",
+        "kana": "りはつげかい",
+        "facts": [
+         "Cut hair",
+         "Pulled teeth",
+         "Set bones, amputated"
+        ],
+        "c": "#ef476f"
+       }
+      ]
+     }
+    },
+    {
+     "text": "The red-and-white barber's pole is said to recall those days: red for blood, white for bandages. In London, barbers and surgeons were joined in one company in 1540.",
+     "ja": "赤と白の床屋さんのサインポールは、その時代の名残だと言われているよ。赤は血、白は包帯なんだって。ロンドンでは1540年に、理髪師と外科医がひとつの組合にまとめられたんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "1540",
+      "label": "London's barber-surgeons united",
+      "sub": "the pole: red for blood, white for bandages",
+      "emo": "💈",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "Ambroise Paré was a French barber-surgeon in the 1500s. Instead of burning gunshot wounds with boiling oil, he used gentle dressings, and he tied off arteries during amputations.",
+     "ja": "アンブロワーズ・パレは、1500年代のフランスの理髪外科医だよ。銃で撃たれた傷を煮えた油で焼く代わりに、やさしい手当てをして、手足を切断するときは動脈を糸でしばったんだ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "Ancient",
+        "Sushruta Samhita, India"
+       ],
+       [
+        "100s CE",
+        "Galen treats gladiators"
+       ],
+       [
+        "1540",
+        "London's barber-surgeons unite"
+       ],
+       [
+        "1543",
+        "Vesalius's anatomy book"
+       ],
+       [
+        "1500s",
+        "Paré: gentle wound care"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Surgery back then was terrifying: there was no anaesthesia and no idea of germs, so speed was everything. Many patients died of pain, shock or infection, until the great breakthroughs came.",
+     "ja": "そのころの手術はとてもこわいものだったんだ。麻酔もなく、ばい菌のことも知られていなかったから、スピードがすべてだったよ。大発見が生まれるまで、たくさんの患者さんが痛みやショック、感染で亡くなったんだ。"
+    }
+   ],
+   "quiz": [
+    [
+     "What is trepanation?",
+     [
+      "Removing an appendix",
+      "Making a hole in the skull",
+      "Setting a bone",
+      "Pulling a tooth"
+     ],
+     1,
+     "It's one of the oldest known operations."
+    ],
+    [
+     "What did the Sushruta Samhita describe?",
+     [
+      "Rebuilding a nose with cheek skin",
+      "X-ray machines",
+      "Ether anaesthesia",
+      "Robotic surgery"
+     ],
+     0,
+     "It described 100+ instruments and many operations."
+    ],
+    [
+     "Why were some of Galen's ideas wrong?",
+     [
+      "He never wrote books",
+      "He was a barber",
+      "He mostly studied animals, not humans",
+      "He lived in Japan"
+     ],
+     2,
+     "Vesalius later corrected many errors using human anatomy."
+    ],
+    [
+     "What did Ambroise Paré use instead of boiling oil on gunshot wounds?",
+     [
+      "Ice",
+      "Fire",
+      "Salt water",
+      "Gentle dressings"
+     ],
+     3,
+     "He also tied off arteries during amputations."
+    ],
+    [
+     "What did barber-surgeons do besides cutting hair?",
+     [
+      "Made X-rays",
+      "Pulled teeth, set bones and amputated",
+      "Gave ether",
+      "Built robots"
+     ],
+     1,
+     "They did much of Europe's everyday surgery."
+    ]
+   ]
+  },
+  {
+   "id": "sg_breakthroughs",
+   "ch": "History",
+   "title": "The great breakthroughs",
+   "icon": "bulb",
+   "blurb": "In about 150 years, surgery went from terrifying to safe. Let's meet the discoveries that changed everything, starting with one from Japan.",
+   "blurb_ja": "約150年で、手術はこわいものから安全なものに変わったんだ。すべてを変えた発見を、日本の発見から見ていこう。",
+   "beats": [
+    {
+     "text": "In 1804, the Japanese doctor Hanaoka Seishū removed a breast tumour from a 60-year-old woman while she was under general anaesthesia. It's the earliest well-documented operation of its kind.",
+     "ja": "1804年、日本のお医者さん、華岡青洲は、全身麻酔をかけた60歳の女性から乳がんを取り除いたんだ。これは、記録がしっかり残っている全身麻酔の手術として、いちばん古いものなんだよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Hanaoka Seishū",
+        "e": "🌸",
+        "jp": "華岡青洲",
+        "ro": "Hanaoka Seishū",
+        "kana": "はなおかせいしゅう",
+        "facts": [
+         "Kii Province, Japan",
+         "1804 operation",
+         "Herbal anaesthetic"
+        ],
+        "c": "#ff9ecf"
+       }
+      ]
+     }
+    },
+    {
+     "text": "His anaesthetic, tsūsensan, was a herbal mix including datura, a plant called chōsen-asagao in Japanese. He spent about 20 years developing it; his mother and wife helped test it, and his wife lost her sight.",
+     "ja": "青洲の麻酔薬「通仙散」は、チョウセンアサガオという植物などを混ぜた薬草の薬だよ。完成まで約20年かかったんだ。お母さんと奥さんが試すのに協力して、奥さんは目が見えなくなってしまったんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "通仙散",
+        "tsūsensan",
+        "Hanaoka's anaesthetic",
+        "つうせんさん"
+       ],
+       [
+        "麻沸散",
+        "mafutsusan",
+        "its other name",
+        "まふつさん"
+       ],
+       [
+        "朝鮮朝顔",
+        "chōsen-asagao",
+        "datura plant",
+        "ちょうせんあさがお"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "In the West, a public demonstration in Boston on 16 October 1846 showed that ether gas could put a patient to sleep for surgery. The news spread around the world within months.",
+     "ja": "西洋では、1846年10月16日にボストンで公開手術が行われて、エーテルのガスで患者さんを眠らせて手術できることが示されたんだ。このニュースは数か月で世界中に広まったよ。",
+     "visual": {
+      "type": "stat",
+      "big": "1846",
+      "label": "ether demonstrated in Boston",
+      "sub": "16 October, now remembered as Ether Day",
+      "emo": "💨",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "Infection was still deadly. Inspired by Louis Pasteur's germ theory, Joseph Lister used carbolic acid to clean wounds and instruments, and published his antiseptic method in 1867.",
+     "ja": "それでも、感染はまだ命取りだったんだ。ルイ・パスツールの細菌の考え方にヒントを得て、ジョゼフ・リスターは石炭酸で傷や器具を消毒して、1867年にその消毒法を発表したよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Joseph Lister",
+        "e": "🧴",
+        "facts": [
+         "Carbolic acid",
+         "Antiseptic, 1867",
+         "Fewer infections"
+        ],
+        "c": "#06d6a0"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Lister's antisepsis, killing germs, led to asepsis, keeping germs out altogether: sterile instruments, gowns and masks, and from around 1890, rubber gloves.",
+     "ja": "リスターの「消毒」、つまりばい菌を殺す考え方は、「無菌」、つまりばい菌をはじめから入れない考え方につながったんだ。滅菌した器具、ガウン、マスク、そして1890年ごろからはゴム手袋も使われるようになったよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Antisepsis",
+      "l1": [
+       "Kill the germs",
+       "Carbolic acid"
+      ],
+      "t2": "Asepsis",
+      "l2": [
+       "Keep germs out",
+       "Sterile gowns, gloves"
+      ]
+     }
+    },
+    {
+     "text": "In 1895, Wilhelm Röntgen discovered X-rays. For the first time, doctors could see broken bones and swallowed objects inside the body without cutting.",
+     "ja": "1895年、ヴィルヘルム・レントゲンがX線を発見したんだ。はじめて、切らずに体の中の折れた骨や飲みこんだ物を見られるようになったよ。",
+     "visual": {
+      "type": "stat",
+      "big": "1895",
+      "label": "Röntgen discovers X-rays",
+      "sub": "seeing inside the body without cutting",
+      "emo": "🩻",
+      "col": "#b9a4ff"
+     }
+    },
+    {
+     "text": "In 1901, Karl Landsteiner discovered blood groups. Matching blood types made transfusions much safer, so patients could survive heavy blood loss during surgery.",
+     "ja": "1901年、カール・ラントシュタイナーが血液型を発見したよ。血液型を合わせることで輸血がずっと安全になって、手術中にたくさん出血しても助かるようになったんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "血液型",
+        "ketsuekigata",
+        "blood group",
+        "けつえきがた"
+       ],
+       [
+        "輸血",
+        "yuketsu",
+        "blood transfusion",
+        "ゆけつ"
+       ],
+       [
+        "抗生物質",
+        "kōsei busshitsu",
+        "antibiotics",
+        "こうせいぶっしつ"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "In 1928, Alexander Fleming discovered penicillin, and by the 1940s it was being mass-produced. Antibiotics turned many deadly wound infections into treatable ones.",
+     "ja": "1928年、アレクサンダー・フレミングがペニシリンを発見して、1940年代には大量に作られるようになったんだ。抗生物質のおかげで、命取りだった傷の感染の多くが治せるようになったよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Penicillin",
+        "e": "🧫",
+        "facts": [
+         "Found 1928",
+         "Mass-made by 1940s",
+         "Fights infection"
+        ],
+        "c": "#ffd166"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Together, these made transplants possible. In 1954, Joseph Murray's team transplanted a kidney between identical twins, and in 1967 Christiaan Barnard did the first human heart transplant, in Cape Town.",
+     "ja": "これらが合わさって、移植ができるようになったんだ。1954年、ジョセフ・マレーのチームが一卵性双生児の間で腎臓を移植して、1967年にはクリスチャン・バーナードがケープタウンで初めて人間の心臓移植をしたよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Kidney, 1954",
+        "e": "🫘",
+        "facts": [
+         "Joseph Murray",
+         "Identical twins"
+        ],
+        "c": "#5cc8ff"
+       },
+       {
+        "name": "Heart, 1967",
+        "e": "❤️",
+        "facts": [
+         "Christiaan Barnard",
+         "Cape Town"
+        ],
+        "c": "#ef476f"
+       }
+      ]
+     }
+    },
+    {
+     "text": "In about 150 years, these breakthroughs turned surgery from a desperate last chance into safe, everyday care. Each one came from people curious and brave enough to try new ideas.",
+     "ja": "約150年の間に、こうした大発見によって、手術は最後の望みから、安全でふつうの医療に変わったんだ。どれも、好奇心があって新しいことに挑戦する勇気をもった人たちから生まれたんだよ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "1804",
+        "Hanaoka: general anaesthesia"
+       ],
+       [
+        "1846",
+        "Ether shown in Boston"
+       ],
+       [
+        "1867",
+        "Lister: antiseptic surgery"
+       ],
+       [
+        "1895",
+        "Röntgen discovers X-rays"
+       ],
+       [
+        "1901",
+        "Landsteiner: blood groups"
+       ],
+       [
+        "1928",
+        "Fleming finds penicillin"
+       ],
+       [
+        "1954",
+        "First kidney transplant"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "In what year did Hanaoka Seishū operate under general anaesthesia?",
+     [
+      "1704",
+      "1804",
+      "1846",
+      "1901"
+     ],
+     1,
+     "He removed a breast tumour in 1804, decades before ether."
+    ],
+    [
+     "What was Hanaoka's anaesthetic called?",
+     [
+      "Ether",
+      "Chloroform",
+      "Tsūsensan",
+      "Penicillin"
+     ],
+     2,
+     "Tsūsensan was a herbal mix including datura."
+    ],
+    [
+     "What did Joseph Lister use to kill germs?",
+     [
+      "Boiling oil",
+      "Ether",
+      "Penicillin",
+      "Carbolic acid"
+     ],
+     3,
+     "He published his antiseptic method in 1867."
+    ],
+    [
+     "What did Karl Landsteiner discover in 1901?",
+     [
+      "Blood groups",
+      "X-rays",
+      "Penicillin",
+      "Ether"
+     ],
+     0,
+     "Matching blood groups made transfusions safer."
+    ],
+    [
+     "Who did the first human heart transplant in 1967?",
+     [
+      "Joseph Lister",
+      "Christiaan Barnard",
+      "Alexander Fleming",
+      "Wilhelm Röntgen"
+     ],
+     1,
+     "Barnard operated in Cape Town, South Africa."
+    ]
+   ]
+  }
+ ]
+}

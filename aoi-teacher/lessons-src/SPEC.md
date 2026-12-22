@@ -60,4 +60,4 @@ Use a visual on most beats, and vary the types.
 
 Icons (lesson `icon`): bone book bulb car cell chat check cloud code compass dial doc gauge gear globe
 headset heart lang layers lungs note person phone plane pot runway search star torii warn berg flag
-moon molecule scalpel ballot coin leaf dragon steth.
+moon molecule scalpel ballot coin leaf dragon steth paw scales shield.

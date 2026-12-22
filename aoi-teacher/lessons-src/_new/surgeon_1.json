@@ -1,0 +1,2266 @@
+{
+ "source": "surgeon.json",
+ "lessons": [
+  {
+   "id": "sg_what",
+   "ch": "The job",
+   "title": "What a surgeon does",
+   "icon": "scalpel",
+   "blurb": "A surgeon is a doctor who treats illness and injury by operating: carefully opening the body, fixing what's wrong, and closing it up again.",
+   "blurb_ja": "外科医は、手術で病気やけがを治すお医者さんだよ。体を慎重に開いて、悪いところを治して、また閉じるんだ。",
+   "beats": [
+    {
+     "text": "A surgeon is a medical doctor who treats problems by operating. That means making a careful opening in the body to remove, repair or replace something, then closing it again.",
+     "ja": "外科医は、手術で問題を治すお医者さんなんだ。体を慎重に開いて、何かを取り除いたり、直したり、取り替えたりして、また閉じるんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "外科医",
+        "gekai",
+        "surgeon",
+        "げかい"
+       ],
+       [
+        "手術",
+        "shujutsu",
+        "operation",
+        "しゅじゅつ"
+       ],
+       [
+        "外科",
+        "geka",
+        "surgery (department)",
+        "げか"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "The word surgery comes from Greek words meaning hand work. It's a fitting name, because a surgeon heals with their hands, guided by years of knowledge.",
+     "ja": "サージェリーという言葉は、「手の仕事」という意味のギリシャ語から来ているんだ。外科医は長年の知識を頼りに、自分の手で治すから、ぴったりの名前だね。",
+     "visual": {
+      "type": "steps",
+      "title": "Surgery = hand work",
+      "rows": [
+       [
+        "kheir (Greek)",
+        "hand",
+        "#5cc8ff"
+       ],
+       [
+        "ergon (Greek)",
+        "work",
+        "#ff9ecf"
+       ],
+       [
+        "kheirourgia",
+        "hand work, which became surgery",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Surgeons fix many kinds of problems: they remove an inflamed appendix, repair broken bones, take out tumours, replace worn joints, and mend injuries after accidents.",
+     "ja": "外科医はいろんな問題を治すよ。炎症を起こした虫垂を取ったり、折れた骨を直したり、腫瘍を取り除いたり、すり減った関節を取り替えたり、事故のけがを治したりするんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "What surgery can do",
+      "rows": [
+       [
+        "Remove",
+        "an inflamed appendix, a tumour",
+        "#ef476f"
+       ],
+       [
+        "Repair",
+        "broken bones, hernias, torn tissue",
+        "#5cc8ff"
+       ],
+       [
+        "Replace",
+        "a worn hip or knee, a heart valve",
+        "#ffd166"
+       ],
+       [
+        "Rebuild",
+        "skin and shape after burns or injury",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Not every illness needs an operation. Often a surgeon's most important job is deciding whether surgery is the best choice at all, or whether medicine or waiting is safer.",
+     "ja": "すべての病気に手術が必要なわけじゃないよ。外科医のいちばん大事な仕事は、そもそも手術がいちばんいい方法なのか、薬や様子を見るほうが安全なのかを決めることも多いんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Operate",
+      "l1": [
+       "Fixable by hand",
+       "Benefits beat risks",
+       "Patient agrees"
+      ],
+      "t2": "Don't operate",
+      "l2": [
+       "Medicine works well",
+       "Risks too high",
+       "Safe to watch and wait"
+      ]
+     }
+    },
+    {
+     "text": "Some operations are planned weeks ahead; this is called elective surgery. Others are emergencies that can't wait, like a burst appendix or bleeding after a car crash.",
+     "ja": "何週間も前から計画される手術もあって、これを待機手術って呼ぶんだ。破れた虫垂や交通事故の出血みたいに、待てない緊急手術もあるよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Elective",
+      "l1": [
+       "Planned ahead",
+       "Time to prepare",
+       "e.g. hip replacement"
+      ],
+      "t2": "Emergency",
+      "l2": [
+       "Can't wait",
+       "Day or night",
+       "e.g. burst appendix"
+      ]
+     }
+    },
+    {
+     "text": "Operations range from small ones, like removing a mole in a few minutes, to huge ones, like a liver transplant that can take many hours.",
+     "ja": "手術には、数分でほくろを取るような小さなものから、何時間もかかる肝臓移植みたいな大きなものまであるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Small to huge",
+      "rows": [
+       [
+        "Minor",
+        "removing a mole: minutes",
+        "#06d6a0"
+       ],
+       [
+        "Medium",
+        "removing an appendix: about an hour",
+        "#ffd166"
+       ],
+       [
+        "Major",
+        "a liver transplant: many hours",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Surgery is a huge part of health care. Researchers have estimated that over 300 million major operations happen around the world each year.",
+     "ja": "手術は医療のとても大きな部分なんだ。世界では毎年3億件以上の大きな手術が行われていると推定されているよ。",
+     "visual": {
+      "type": "stat",
+      "big": "300M+",
+      "label": "major operations a year worldwide",
+      "sub": "an estimate from global health research",
+      "emo": "🌍",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "But many people still can't get safe surgery. A major 2015 report found that about 5 billion people lack access to safe, affordable surgery and anaesthesia when they need it.",
+     "ja": "でも、安全な手術を受けられない人もまだたくさんいるんだ。2015年の大きな報告では、必要なときに安全で手ごろな手術と麻酔を受けられない人が約50億人いるとされたよ。",
+     "visual": {
+      "type": "stat",
+      "big": "5 bn",
+      "label": "people lack safe surgery access",
+      "sub": "Lancet Commission on Global Surgery, 2015",
+      "emo": "🏥",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "Surgeons don't just operate. They also meet patients in clinic, check on them on the wards before and after surgery, and work with many other doctors and nurses.",
+     "ja": "外科医は手術をするだけじゃないよ。外来で患者さんに会ったり、手術の前後に病棟で様子を見たり、たくさんのお医者さんや看護師さんと一緒に働いたりするんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Beyond the operation",
+      "rows": [
+       [
+        "Clinic",
+        "meet patients, explain choices",
+        "#5cc8ff"
+       ],
+       [
+        "Operating room",
+        "do the operation with the team",
+        "#ff9ecf"
+       ],
+       [
+        "Wards",
+        "check recovery after surgery",
+        "#06d6a0"
+       ],
+       [
+        "Follow-up",
+        "make sure everything healed",
+        "#ffd166"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What does the word surgery originally mean?",
+     [
+      "Hand work",
+      "Body cutting",
+      "Healing sleep",
+      "Doctor's art"
+     ],
+     0,
+     "It comes from Greek kheir (hand) and ergon (work)."
+    ],
+    [
+     "What is elective surgery?",
+     [
+      "An emergency operation",
+      "An operation planned ahead",
+      "Surgery chosen by a robot",
+      "Surgery without anaesthesia"
+     ],
+     1,
+     "Elective operations are planned in advance; emergencies can't wait."
+    ],
+    [
+     "Which is often a surgeon's most important decision?",
+     [
+      "Which music to play",
+      "What colour gown to wear",
+      "Whether surgery is the best choice at all",
+      "Which nurse to hire"
+     ],
+     2,
+     "Sometimes medicine or waiting is safer than operating."
+    ],
+    [
+     "About how many people lack safe, affordable surgery (2015 report)?",
+     [
+      "5 million",
+      "50 million",
+      "500 million",
+      "5 billion"
+     ],
+     3,
+     "The Lancet Commission on Global Surgery estimated about 5 billion."
+    ],
+    [
+     "What is the Japanese word for surgeon?",
+     [
+      "Kangoshi",
+      "Gekai",
+      "Yakuzaishi",
+      "Sensei only"
+     ],
+     1,
+     "Gekai (外科医) means surgeon; geka is surgery."
+    ]
+   ]
+  },
+  {
+   "id": "sg_specialties",
+   "ch": "The job",
+   "title": "Surgical specialties",
+   "icon": "layers",
+   "blurb": "Surgery is so big that most surgeons focus on one part of the body or one kind of patient. Let's meet the main specialties.",
+   "blurb_ja": "手術の世界はとても広いから、ほとんどの外科医は体の一部分や、ある種類の患者さんに専念しているんだ。主な専門分野を見てみよう。",
+   "beats": [
+    {
+     "text": "Modern surgery has many specialties. Each one takes years of extra training, so a brain surgeon and a bone surgeon have very different skills.",
+     "ja": "今の外科にはたくさんの専門分野があるんだ。どれも何年も追加の研修が必要だから、脳の外科医と骨の外科医では、技術がぜんぜん違うんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "専門",
+        "senmon",
+        "specialty",
+        "せんもん"
+       ],
+       [
+        "脳神経外科",
+        "nōshinkei geka",
+        "neurosurgery",
+        "のうしんけいげか"
+       ],
+       [
+        "整形外科",
+        "seikei geka",
+        "orthopaedics",
+        "せいけいげか"
+       ],
+       [
+        "心臓外科",
+        "shinzō geka",
+        "heart surgery",
+        "しんぞうげか"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "General surgeons mostly work inside the abdomen: the stomach, bowel, gallbladder and appendix. They also repair hernias and treat many cancers.",
+     "ja": "一般外科医は、主にお腹の中で働くんだ。胃や腸、胆のう、虫垂などだね。ヘルニアを直したり、いろんながんを治療したりもするよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "General surgery",
+        "e": "🩺",
+        "jp": "一般外科",
+        "ro": "ippan geka",
+        "kana": "いっぱんげか",
+        "facts": [
+         "Abdomen organs",
+         "Appendix, gallbladder",
+         "Hernias, cancers"
+        ],
+        "c": "#5cc8ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Cardiothoracic surgeons operate on the heart and lungs. They bypass blocked heart arteries, replace heart valves and remove lung tumours. A heart-lung machine can take over while the heart is stopped.",
+     "ja": "心臓胸部外科医は、心臓と肺の手術をするよ。詰まった心臓の血管にバイパスを作ったり、心臓の弁を取り替えたり、肺の腫瘍を取ったりするんだ。心臓を止めている間は、人工心肺装置が代わりに働いてくれるよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Cardiothoracic",
+        "e": "❤️",
+        "jp": "心臓血管外科",
+        "ro": "shinzō kekkan geka",
+        "kana": "しんぞうけっかんげか",
+        "facts": [
+         "Heart and lungs",
+         "Bypass, valves",
+         "Heart-lung machine"
+        ],
+        "c": "#ef476f"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Neurosurgeons operate on the brain, spinal cord and nerves. They remove brain tumours, treat bleeding inside the skull and fix spine problems. Their training is one of the longest of all.",
+     "ja": "脳神経外科医は、脳や脊髄、神経の手術をするんだ。脳の腫瘍を取ったり、頭の中の出血を治療したり、背骨の問題を直したりするよ。研修はすべての中でもいちばん長いほうなんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Neurosurgery",
+        "e": "🧠",
+        "jp": "脳神経外科",
+        "ro": "nōshinkei geka",
+        "kana": "のうしんけいげか",
+        "facts": [
+         "Brain and spine",
+         "Brain tumours",
+         "Very long training"
+        ],
+        "c": "#b9a4ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Orthopaedic surgeons fix bones, joints, muscles and tendons. They hold broken bones together with plates and screws, and replace worn-out hips and knees with artificial ones.",
+     "ja": "整形外科医は、骨や関節、筋肉、腱を治すよ。折れた骨をプレートやねじで固定したり、すり減った股関節やひざを人工のものに取り替えたりするんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Orthopaedics",
+        "e": "🦴",
+        "jp": "整形外科",
+        "ro": "seikei geka",
+        "kana": "せいけいげか",
+        "facts": [
+         "Bones and joints",
+         "Plates and screws",
+         "New hips and knees"
+        ],
+        "c": "#eef3ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Plastic surgeons rebuild and repair. They treat burns, fix cleft lip and palate, and rebuild body parts after injury or cancer. Plastic here means shaping, from Greek, not the material.",
+     "ja": "形成外科医は、体を作り直したり修復したりするよ。やけどを治療したり、口唇口蓋裂を直したり、けがやがんのあとに体の一部を再建したりするんだ。ここでのプラスチックは素材じゃなくて、ギリシャ語の「形を作る」という意味なんだよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Plastic surgery",
+        "e": "🖐️",
+        "jp": "形成外科",
+        "ro": "keisei geka",
+        "kana": "けいせいげか",
+        "facts": [
+         "Burns, cleft lip",
+         "Rebuilding",
+         "Plastic = shaping"
+        ],
+        "c": "#ff9ecf"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Paediatric surgeons operate on babies and children, even newborns with problems they were born with. Children aren't just small adults, so they need special care and gentle, tiny tools.",
+     "ja": "小児外科医は、赤ちゃんや子どもの手術をするんだ。生まれつきの問題がある新生児の手術もするよ。子どもはただの小さな大人じゃないから、特別なケアと、やさしくて小さな道具が必要なんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Paediatric",
+        "e": "🧸",
+        "jp": "小児外科",
+        "ro": "shōni geka",
+        "kana": "しょうにげか",
+        "facts": [
+         "Babies and children",
+         "Even newborns",
+         "Tiny, gentle tools"
+        ],
+        "c": "#ffd166"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Trauma surgeons treat serious injuries from crashes, falls and violence. Speed matters a lot: they work fast to stop bleeding and keep the patient alive.",
+     "ja": "外傷外科医は、事故や転落、暴力による大けがを治療するよ。スピードがとても大事で、急いで出血を止めて、患者さんの命を守るんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Trauma surgery",
+        "e": "🚑",
+        "jp": "外傷外科",
+        "ro": "gaishō geka",
+        "kana": "がいしょうげか",
+        "facts": [
+         "Serious injuries",
+         "Stop bleeding fast",
+         "Works with the ER"
+        ],
+        "c": "#06d6a0"
+       }
+      ]
+     }
+    },
+    {
+     "text": "There are many more. Vascular surgeons fix blood vessels, urologists treat kidneys and the bladder, eye surgeons operate on eyes, and ENT surgeons work on the ears, nose and throat.",
+     "ja": "ほかにもたくさんあるよ。血管外科医は血管を、泌尿器科医は腎臓やぼうこうを治療するんだ。眼科医は目の手術をして、耳鼻咽喉科医は耳と鼻とのどを担当するよ。",
+     "visual": {
+      "type": "steps",
+      "title": "More specialties",
+      "rows": [
+       [
+        "Vascular",
+        "arteries and veins",
+        "#ef476f"
+       ],
+       [
+        "Urology",
+        "kidneys, bladder, prostate",
+        "#ffd166"
+       ],
+       [
+        "Ophthalmology",
+        "eyes, e.g. cataracts",
+        "#5cc8ff"
+       ],
+       [
+        "ENT",
+        "ears, nose and throat",
+        "#06d6a0"
+       ],
+       [
+        "Transplant",
+        "new kidneys, livers, hearts",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "Which surgeons operate on the heart and lungs?",
+     [
+      "Orthopaedic",
+      "Cardiothoracic",
+      "Plastic",
+      "ENT"
+     ],
+     1,
+     "Cardiothoracic surgeons work in the chest: heart and lungs."
+    ],
+    [
+     "What does plastic mean in plastic surgery?",
+     [
+      "Made of plastic",
+      "Beauty",
+      "Quick",
+      "Shaping"
+     ],
+     3,
+     "It comes from a Greek word meaning to shape."
+    ],
+    [
+     "Who replaces worn-out hips and knees?",
+     [
+      "Orthopaedic surgeons",
+      "Neurosurgeons",
+      "Eye surgeons",
+      "Vascular surgeons"
+     ],
+     0,
+     "Orthopaedic surgeons fix bones and joints."
+    ],
+    [
+     "What does an ENT surgeon work on?",
+     [
+      "Eyes, nerves and teeth",
+      "Elbows and knees",
+      "Ears, nose and throat",
+      "Every new tumour"
+     ],
+     2,
+     "ENT stands for ears, nose and throat."
+    ],
+    [
+     "What can take over while the heart is stopped?",
+     [
+      "An MRI scanner",
+      "A pacemaker",
+      "A dialysis machine",
+      "A heart-lung machine"
+     ],
+     3,
+     "The heart-lung machine pumps blood and adds oxygen."
+    ]
+   ]
+  },
+  {
+   "id": "sg_day",
+   "ch": "The job",
+   "title": "A surgeon's day and skills",
+   "icon": "person",
+   "blurb": "What does a surgeon actually do all day, and what makes a good one? Let's follow a typical day and look at the skills they need.",
+   "blurb_ja": "外科医は1日なにをしているのかな？そして、いい外科医には何が必要なんだろう？よくある1日を追って、必要な力を見てみよう。",
+   "beats": [
+    {
+     "text": "A surgeon's day often starts early, with a ward round at around 7 or 8 in the morning. The team checks on patients who had operations and plans the day.",
+     "ja": "外科医の1日は、朝7時か8時ごろの病棟回診から早めに始まることが多いんだ。チームで手術を受けた患者さんの様子を見て、その日の計画を立てるよ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "7:00",
+        "Ward round: check patients"
+       ],
+       [
+        "8:00",
+        "Team meeting, plan the list"
+       ],
+       [
+        "8:30",
+        "First operation starts"
+       ],
+       [
+        "13:00",
+        "More operations or clinic"
+       ],
+       [
+        "18:00",
+        "Hand over to the night team"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Many days are theatre days, with a list of planned operations one after another. Other days are clinic days, for meeting new patients and checking on old ones.",
+     "ja": "計画された手術を次々にする手術日がたくさんあるよ。ほかの日は外来の日で、新しい患者さんに会ったり、前の患者さんの様子を見たりするんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Theatre day",
+      "l1": [
+       "Planned operations",
+       "Hours in scrubs",
+       "Team in the OR"
+      ],
+      "t2": "Clinic day",
+      "l2": [
+       "Meet new patients",
+       "Explain options",
+       "Check healing"
+      ]
+     }
+    },
+    {
+     "text": "Surgeons also take turns being on call. That means staying ready, sometimes all night, to come in for emergencies like serious injuries or a burst appendix.",
+     "ja": "外科医は交代でオンコールも担当するよ。大けがや破れた虫垂みたいな緊急のときにすぐ来られるように、ときには一晩中待機するんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "24/7",
+      "label": "emergencies need a surgeon ready",
+      "sub": "surgeons take turns covering nights",
+      "emo": "📟",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "There's paperwork too: writing notes, ordering scans, checking test results and talking with families. Senior surgeons also teach trainees, and many do research.",
+     "ja": "書類の仕事もあるよ。記録を書いたり、検査を頼んだり、結果を確認したり、家族と話したりするんだ。ベテランの外科医は研修医を教えたり、研究をしたりもするよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Off the operating table",
+      "rows": [
+       [
+        "Notes",
+        "record every decision",
+        "#5cc8ff"
+       ],
+       [
+        "Tests",
+        "order scans, read results",
+        "#ffd166"
+       ],
+       [
+        "Families",
+        "explain and answer questions",
+        "#ff9ecf"
+       ],
+       [
+        "Teaching",
+        "train the next surgeons",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "So what skills does a surgeon need? Good hands are just the start. Staying calm, teamwork, good judgment and stamina matter just as much.",
+     "ja": "じゃあ、外科医にはどんな力が必要なのかな？器用な手はスタートにすぎないんだ。落ち着き、チームワーク、判断力、体力も同じくらい大事なんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Skills a surgeon needs",
+      "rows": [
+       [
+        "Hands",
+        "steady, precise movements",
+        "#5cc8ff"
+       ],
+       [
+        "Calm",
+        "clear thinking under pressure",
+        "#06d6a0"
+       ],
+       [
+        "Teamwork",
+        "listen and speak up",
+        "#ff9ecf"
+       ],
+       [
+        "Judgment",
+        "know when, and when not, to cut",
+        "#ffd166"
+       ],
+       [
+        "Stamina",
+        "focus for hours",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Steady, careful hands come from practice. Trainees practise knots and stitches for years, on models and simulators, before doing them on real patients.",
+     "ja": "落ち着いた丁寧な手は、練習から生まれるんだ。研修医は何年もかけて、模型やシミュレーターで結び目や縫い方を練習してから、本物の患者さんに行うんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "器用",
+        "kiyō",
+        "good with your hands",
+        "きよう"
+       ],
+       [
+        "練習",
+        "renshū",
+        "practice",
+        "れんしゅう"
+       ],
+       [
+        "結び目",
+        "musubime",
+        "knot",
+        "むすびめ"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Staying calm under pressure is vital. If bleeding starts suddenly, a surgeon must think clearly, give clear instructions and fix the problem without panicking.",
+     "ja": "プレッシャーの中で落ち着いていることはとても大切だよ。急に出血が始まっても、外科医ははっきり考えて、はっきり指示を出して、慌てずに問題を解決しなきゃいけないんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "When something goes wrong",
+      "rows": [
+       [
+        "Stay calm",
+        "slow breath, clear head",
+        "#06d6a0"
+       ],
+       [
+        "Tell the team",
+        "short, clear instructions",
+        "#5cc8ff"
+       ],
+       [
+        "Control it",
+        "e.g. press on the bleeding",
+        "#ef476f"
+       ],
+       [
+        "Get help",
+        "call a senior if needed",
+        "#ffd166"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Surgery is teamwork. The surgeon leads, but listens to nurses and anaesthetists. In good teams, anyone can speak up about a worry, whoever they are.",
+     "ja": "手術はチームワークなんだ。外科医がリードするけど、看護師さんや麻酔科医の話もよく聞くよ。いいチームでは、だれでも心配なことを言えるんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Team player",
+        "e": "🤝",
+        "jp": "チームワーク",
+        "ro": "chīmu wāku",
+        "kana": "ちーむわーく",
+        "facts": [
+         "Leads and listens",
+         "Anyone can speak up",
+         "Clear communication"
+        ],
+        "c": "#ff9ecf"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Stamina and focus matter too. Surgeons may stand and concentrate for hours, so they need to look after their own health, sleep and stress.",
+     "ja": "体力と集中力も大事だよ。外科医は何時間も立ったまま集中することがあるから、自分の健康や睡眠、ストレスにも気をつけなきゃいけないんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "10+ h",
+      "label": "some big operations can last",
+      "sub": "standing and focusing the whole time",
+      "emo": "⏱️",
+      "col": "#b9a4ff"
+     }
+    },
+    {
+     "text": "Most of all, a surgeon needs good judgment and kindness: knowing when not to operate, and explaining things honestly so patients can make their own choices.",
+     "ja": "何よりも、外科医には良い判断力とやさしさが必要なんだ。手術をしないほうがいいときを見極めて、患者さんが自分で選べるように正直に説明することだよ。"
+    }
+   ],
+   "quiz": [
+    [
+     "What is a ward round?",
+     [
+      "Checking on patients on the ward",
+      "A lap around the hospital",
+      "An operation on the ward floor",
+      "A meeting only with families"
+     ],
+     0,
+     "The team visits patients on the ward to check and plan."
+    ],
+    [
+     "How do trainees build steady hands?",
+     [
+      "Taking special vitamins",
+      "Years of practice on models and simulators",
+      "Only watching videos",
+      "They are simply born with it"
+     ],
+     1,
+     "Knots and stitches are practised for years before real patients."
+    ],
+    [
+     "What does being on call mean?",
+     [
+      "Selling things by phone",
+      "Taking a day off",
+      "Staying ready to come in for emergencies",
+      "Working only in clinic"
+     ],
+     2,
+     "On-call surgeons cover emergencies, sometimes all night."
+    ],
+    [
+     "If sudden bleeding starts, what should a surgeon do?",
+     [
+      "Leave the room",
+      "Wait for it to stop",
+      "Hurry and finish quickly",
+      "Stay calm and give clear instructions"
+     ],
+     3,
+     "Calm, clear thinking and clear instructions solve problems."
+    ],
+    [
+     "In a good surgical team, who can speak up about a worry?",
+     [
+      "Only the surgeon",
+      "Anyone in the team",
+      "Only the patient",
+      "Nobody during surgery"
+     ],
+     1,
+     "Good teams let anyone raise a concern."
+    ]
+   ]
+  },
+  {
+   "id": "sg_us",
+   "ch": "Becoming a surgeon",
+   "title": "The path in the US",
+   "icon": "star",
+   "blurb": "In the United States, becoming a surgeon takes well over a decade after high school. Let's walk the path step by step.",
+   "blurb_ja": "アメリカで外科医になるには、高校卒業から10年以上かかるんだ。その道を一歩ずつ見ていこう。",
+   "beats": [
+    {
+     "text": "In the US, you can't study medicine straight after high school. First you do a four-year college degree, usually with pre-med science courses like biology and chemistry.",
+     "ja": "アメリカでは、高校を出てすぐに医学を学ぶことはできないんだ。まず4年制の大学に行って、たいてい生物や化学みたいなプレメッドの理科の授業を取るよ。",
+     "visual": {
+      "type": "steps",
+      "title": "The US path",
+      "rows": [
+       [
+        "College (pre-med)",
+        "4 years",
+        "#5cc8ff"
+       ],
+       [
+        "Medical school (MD/DO)",
+        "4 years",
+        "#ff9ecf"
+       ],
+       [
+        "Residency",
+        "5 to 7+ years",
+        "#ffd166"
+       ],
+       [
+        "Fellowship (optional)",
+        "1 to 3 years",
+        "#06d6a0"
+       ],
+       [
+        "Board certification",
+        "written and oral exams",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Near the end of college, students take the MCAT, a long entrance exam. Medical schools also look at grades, volunteering, research and interviews.",
+     "ja": "大学の終わりごろに、エムキャットっていう長い入学試験を受けるんだ。医学部は成績やボランティア、研究、面接も見るよ。",
+     "visual": {
+      "type": "stat",
+      "big": "MCAT",
+      "label": "Medical College Admission Test",
+      "sub": "science, reasoning and reading",
+      "emo": "📝",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "Medical school takes four years and ends with an MD or DO degree. The first years are mostly classroom science; the later years are rotations through hospital departments.",
+     "ja": "医学部は4年間で、MDかDOの学位をもらって卒業するよ。最初の数年はほとんど教室での勉強で、あとの数年は病院のいろんな科を回る実習なんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Years 1-2",
+      "l1": [
+       "Anatomy, physiology",
+       "Labs and lectures",
+       "USMLE Step 1"
+      ],
+      "t2": "Years 3-4",
+      "l2": [
+       "Hospital rotations",
+       "Surgery, medicine...",
+       "USMLE Step 2"
+      ]
+     }
+    },
+    {
+     "text": "Students take national licensing exams called the USMLE, in steps. To find a job in training, a computer system called the Match pairs graduates with residency programs across the country.",
+     "ja": "学生はUSMLEっていう国の免許試験を、段階ごとに受けるよ。研修先を決めるときは、マッチングっていうコンピューターの仕組みが、卒業生と全国の研修プログラムを組み合わせるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "The Match",
+      "rows": [
+       [
+        "Apply",
+        "to many residency programs",
+        "#5cc8ff"
+       ],
+       [
+        "Interview",
+        "programs meet applicants",
+        "#ff9ecf"
+       ],
+       [
+        "Rank",
+        "both sides list favourites",
+        "#ffd166"
+       ],
+       [
+        "Match Day",
+        "results revealed in March",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Residency is paid hospital training as a real doctor. General surgery residency usually lasts five years, and some programs add one or two years of research.",
+     "ja": "レジデンシーは、本物のお医者さんとして給料をもらいながら病院で受ける研修だよ。一般外科のレジデンシーはふつう5年間で、1、2年の研究期間を足すプログラムもあるんだ。",
+     "visual": {
+      "type": "bars",
+      "title": "Typical US residency length",
+      "rows": [
+       [
+        "General surgery",
+        5,
+        "#5cc8ff",
+        "5 yrs"
+       ],
+       [
+        "Orthopaedic surgery",
+        5,
+        "#eef3ff",
+        "5 yrs"
+       ],
+       [
+        "Plastic (integrated)",
+        6,
+        "#ff9ecf",
+        "6 yrs"
+       ],
+       [
+        "Neurosurgery",
+        7,
+        "#b9a4ff",
+        "7 yrs"
+       ]
+      ],
+      "foot": "Some programs add research years"
+     }
+    },
+    {
+     "text": "Residents work long hours. US rules generally limit them to 80 hours a week, averaged over four weeks. Step by step, they take on more of each operation as their skills grow.",
+     "ja": "レジデントは長い時間働くんだ。アメリカのルールでは、4週間の平均で週80時間までと決められているよ。腕が上がるにつれて、少しずつ手術の多くの部分を任されるようになるんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "80 h",
+      "label": "max work a week (4-week average)",
+      "sub": "US rule for resident doctors",
+      "emo": "⏰",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "After residency, many surgeons do a fellowship: one to three more years in a narrow area, such as paediatric surgery, cancer surgery or hand surgery.",
+     "ja": "レジデンシーのあと、多くの外科医はフェローシップを受けるよ。小児外科やがんの手術、手の外科みたいな専門分野で、さらに1年から3年学ぶんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Fellowship",
+        "e": "🎯",
+        "facts": [
+         "1 to 3 extra years",
+         "One narrow area",
+         "e.g. hand surgery"
+        ],
+        "c": "#06d6a0"
+       }
+      ]
+     }
+    },
+    {
+     "text": "To become board certified, surgeons pass exams from their specialty board. For general surgery, the American Board of Surgery gives a written exam and then an oral exam.",
+     "ja": "専門医の資格をとるには、専門分野の委員会の試験に合格するんだ。一般外科の場合は、アメリカ外科専門医委員会が筆記試験と、そのあとに口頭試験を行うよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Board certification",
+      "rows": [
+       [
+        "Finish residency",
+        "all required operations logged",
+        "#5cc8ff"
+       ],
+       [
+        "Written exam",
+        "knowledge of surgery",
+        "#ffd166"
+       ],
+       [
+        "Oral exam",
+        "explain decisions out loud",
+        "#ff9ecf"
+       ],
+       [
+        "Certified!",
+        "keep learning to stay certified",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Add it all up: four years of college, four of medical school and five or more of residency. That's at least 13 years after high school, and often 15 or more.",
+     "ja": "全部足してみよう。大学4年、医学部4年、レジデンシー5年以上。高校卒業から少なくとも13年、15年以上かかることもよくあるんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "13-16+",
+      "label": "years after high school",
+      "sub": "college, med school, residency (+ fellowship)",
+      "emo": "🎓",
+      "col": "#b9a4ff"
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What do US students need before medical school?",
+     [
+      "Only a high school diploma",
+      "A four-year college degree",
+      "A nursing license",
+      "Two years of residency"
+     ],
+     1,
+     "US medical school comes after a college degree."
+    ],
+    [
+     "How long is a typical US general surgery residency?",
+     [
+      "2 years",
+      "3 years",
+      "5 years",
+      "10 years"
+     ],
+     2,
+     "General surgery residency usually lasts five years."
+    ],
+    [
+     "What pairs US graduates with residency programs?",
+     [
+      "The Match",
+      "The Draft",
+      "The Lottery",
+      "The Board"
+     ],
+     0,
+     "The Match pairs applicants and programs; results come in March."
+    ],
+    [
+     "What is a fellowship?",
+     [
+      "A college club",
+      "The first year of medical school",
+      "A surgeon's retirement",
+      "Extra training in a narrow area after residency"
+     ],
+     3,
+     "Fellowships add 1-3 years in one area."
+    ],
+    [
+     "Roughly how many years after high school does it take?",
+     [
+      "About 6",
+      "About 8",
+      "At least 13",
+      "Exactly 20"
+     ],
+     2,
+     "College, medical school and residency add up to 13 or more."
+    ]
+   ]
+  },
+  {
+   "id": "sg_uk",
+   "ch": "Becoming a surgeon",
+   "title": "The path in the UK",
+   "icon": "flag",
+   "blurb": "In the UK you can start medical school at 18, then train through foundation, core and specialty years to become a consultant surgeon.",
+   "blurb_ja": "イギリスでは18歳で医学部に入れるんだ。そのあと、ファウンデーション、コア、専門の研修を経て、コンサルタント外科医になるよ。",
+   "beats": [
+    {
+     "text": "In the UK, students usually start medical school straight from school, at around 18. Most courses last five or six years and include lots of time on hospital wards.",
+     "ja": "イギリスでは、ふつう18歳ごろに学校からそのまま医学部に入るんだ。ほとんどのコースは5年か6年で、病院の病棟で過ごす時間もたっぷりあるよ。",
+     "visual": {
+      "type": "steps",
+      "title": "The UK path",
+      "rows": [
+       [
+        "Medical school",
+        "5 to 6 years",
+        "#5cc8ff"
+       ],
+       [
+        "Foundation (FY1, FY2)",
+        "2 years",
+        "#ff9ecf"
+       ],
+       [
+        "Core surgical training",
+        "2 years, pass the MRCS",
+        "#ffd166"
+       ],
+       [
+        "Specialty (ST3-ST8)",
+        "about 6 years, pass the FRCS",
+        "#06d6a0"
+       ],
+       [
+        "Consultant",
+        "after the CCT",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "To get in, students need top grades, and usually an admissions test such as the UCAT, plus an interview. Many also gain work experience in caring roles first.",
+     "ja": "入学するには、とても良い成績と、たいていユーキャットみたいな入学試験、それに面接が必要なんだ。先に介護などの仕事を経験する人も多いよ。",
+     "visual": {
+      "type": "stat",
+      "big": "18",
+      "label": "typical age starting med school",
+      "sub": "straight from school, as in Japan",
+      "emo": "🎒",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "After graduating, new doctors join the two-year Foundation Programme. They rotate through jobs like surgery, medicine and emergency care, learning to be safe all-round doctors.",
+     "ja": "卒業すると、新しいお医者さんは2年間のファウンデーション・プログラムに入るよ。外科や内科、救急などを回って、どんな場面でも安全に働けるお医者さんになるための勉強をするんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "FY1",
+      "l1": [
+       "First year as a doctor",
+       "Several rotations",
+       "Then full GMC licence"
+      ],
+      "t2": "FY2",
+      "l2": [
+       "More responsibility",
+       "More rotations",
+       "Choose a career path"
+      ]
+     }
+    },
+    {
+     "text": "At the end of the first year, they get full registration with the GMC, the UK's medical regulator. In the second year they take on more responsibility.",
+     "ja": "1年目の終わりに、イギリスの医療の監督機関であるGMCに正式に登録されるんだ。2年目は、もっと責任のある仕事を任されるよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "研修",
+        "kenshū",
+        "training",
+        "けんしゅう"
+       ],
+       [
+        "登録",
+        "tōroku",
+        "registration",
+        "とうろく"
+       ],
+       [
+        "責任",
+        "sekinin",
+        "responsibility",
+        "せきにん"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Next comes Core Surgical Training, usually two years. Trainees work in different surgical specialties and learn the basic skills of operating.",
+     "ja": "次はコア外科研修で、ふつう2年間だよ。研修医はいろんな外科の分野で働いて、手術の基本的な技術を身につけるんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Core training",
+        "e": "🔧",
+        "facts": [
+         "Usually 2 years",
+         "Several specialties",
+         "Basic operating"
+        ],
+        "c": "#ffd166"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Along the way they must pass the MRCS exam, Membership of the Royal College of Surgeons. It's needed before moving on to higher specialty training.",
+     "ja": "その間に、MRCSっていう試験に合格しなきゃいけないんだ。王立外科医師会の会員資格のことで、上の専門研修に進む前に必要なんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "MRCS",
+      "label": "Member of the Royal College",
+      "sub": "written and practical exam parts",
+      "emo": "📜",
+      "col": "#ff9ecf"
+     }
+    },
+    {
+     "text": "Then comes specialty training, from ST3 to ST8: about six years in one area, such as urology, orthopaedics or general surgery. Some specialties use run-through training instead.",
+     "ja": "そのあとは専門研修で、ST3からST8まで、約6年間ひとつの分野を学ぶんだ。泌尿器科や整形外科、一般外科などだね。最初から続けて研修するランスルー方式の分野もあるよ。",
+     "visual": {
+      "type": "bars",
+      "title": "UK training, after med school",
+      "rows": [
+       [
+        "Foundation",
+        2,
+        "#ff9ecf",
+        "2 yrs"
+       ],
+       [
+        "Core surgical",
+        2,
+        "#ffd166",
+        "2 yrs"
+       ],
+       [
+        "Specialty ST3-ST8",
+        6,
+        "#06d6a0",
+        "~6 yrs"
+       ]
+      ],
+      "foot": "Medical school (5 to 6 years) comes before this"
+     }
+    },
+    {
+     "text": "Near the end, trainees sit the FRCS, the Fellowship exam in their specialty. With it and their training complete, they get a CCT and can apply to be a consultant.",
+     "ja": "終わりごろに、専門分野のフェローシップ試験であるFRCSを受けるよ。これに合格して研修を終えると、CCTっていう修了証をもらって、コンサルタントに応募できるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Finishing training",
+      "rows": [
+       [
+        "FRCS exam",
+        "specialty Fellowship exam",
+        "#5cc8ff"
+       ],
+       [
+        "CCT",
+        "Certificate of Completion of Training",
+        "#06d6a0"
+       ],
+       [
+        "Consultant",
+        "senior surgeon who leads a team",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "A fun British tradition: surgeons are called Mr, Miss, Ms or Mrs, not Doctor. It goes back to the days when surgeons trained as craftsmen rather than at university.",
+     "ja": "イギリスのおもしろい伝統があるよ。外科医は「ドクター」じゃなくて、ミスターやミス、ミズ、ミセスって呼ばれるんだ。昔、外科医が大学じゃなくて職人として修業していたころの名残なんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Physician",
+      "l1": [
+       "Dr Smith",
+       "University tradition"
+      ],
+      "t2": "UK surgeon",
+      "l2": [
+       "Mr or Ms Smith",
+       "Craft tradition"
+      ]
+     }
+    },
+    {
+     "text": "All together, it usually takes around 15 years or more from starting medical school to becoming a consultant surgeon, and many people also take time out for research.",
+     "ja": "全部合わせると、医学部に入ってからコンサルタント外科医になるまで、だいたい15年以上かかるんだ。研究のために時間をとる人もたくさんいるよ。"
+    }
+   ],
+   "quiz": [
+    [
+     "How long is the UK Foundation Programme?",
+     [
+      "6 months",
+      "2 years",
+      "4 years",
+      "8 years"
+     ],
+     1,
+     "The Foundation Programme lasts two years (FY1 and FY2)."
+    ],
+    [
+     "Which exam do UK trainees pass before higher specialty training?",
+     [
+      "MCAT",
+      "USMLE",
+      "MRCS",
+      "UCAT"
+     ],
+     2,
+     "The MRCS is Membership of the Royal College of Surgeons."
+    ],
+    [
+     "What title do UK surgeons traditionally use?",
+     [
+      "Doctor",
+      "Professor",
+      "Sir",
+      "Mr, Miss or Ms"
+     ],
+     3,
+     "It goes back to surgeons training as craftsmen."
+    ],
+    [
+     "What does a CCT let a trainee do?",
+     [
+      "Apply to be a consultant",
+      "Start medical school",
+      "Skip the FRCS",
+      "Drive an ambulance"
+     ],
+     0,
+     "The Certificate of Completion of Training ends training."
+    ],
+    [
+     "At about what age do UK students usually start medical school?",
+     [
+      "14",
+      "18",
+      "25",
+      "30"
+     ],
+     1,
+     "Most start straight from school at around 18."
+    ]
+   ]
+  },
+  {
+   "id": "sg_japan",
+   "ch": "Becoming a surgeon",
+   "title": "The path in Japan",
+   "icon": "torii",
+   "blurb": "In Japan, future surgeons study at a six-year medical school, pass the national exam, then train for years in hospitals. Let's see how.",
+   "blurb_ja": "日本では、6年間の医学部で学んで、国家試験に合格して、それから何年も病院で研修するんだ。どうなっているか見てみよう。",
+   "beats": [
+    {
+     "text": "In Japan, students enter medical school straight from high school, usually at 18. The course takes six years and mixes science, clinical skills and hospital practice.",
+     "ja": "日本では、ふつう18歳で高校からそのまま医学部に入るんだ。6年間で、科学の勉強と診察の技術、病院での実習を組み合わせて学ぶよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "医学部",
+        "igakubu",
+        "medical school",
+        "いがくぶ"
+       ],
+       [
+        "医師国家試験",
+        "ishi kokka shiken",
+        "national medical exam",
+        "いしこっかしけん"
+       ],
+       [
+        "研修医",
+        "kenshūi",
+        "trainee doctor",
+        "けんしゅうい"
+       ],
+       [
+        "専門医",
+        "senmon'i",
+        "certified specialist",
+        "せんもんい"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Getting in is very competitive. Students take tough entrance exams, and medical faculties are among the hardest university departments to enter in Japan.",
+     "ja": "入学はとても競争が激しいよ。難しい入学試験を受けるし、医学部は日本でいちばん入るのが難しい学部のひとつなんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Japan's path",
+      "rows": [
+       [
+        "Medical school",
+        "6 years",
+        "#5cc8ff"
+       ],
+       [
+        "National exam",
+        "once a year, in February",
+        "#ffd166"
+       ],
+       [
+        "Initial clinical training",
+        "2 years, required",
+        "#ff9ecf"
+       ],
+       [
+        "Surgery training",
+        "3+ years, then the exam",
+        "#06d6a0"
+       ],
+       [
+        "Subspecialty",
+        "e.g. digestive, heart surgery",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Before working with patients, students pass shared national tests called the CBT and OSCE, which check knowledge and clinical skills. Then they train on hospital wards as student doctors.",
+     "ja": "患者さんと関わる前に、CBTとOSCEっていう全国共通の試験に合格するんだ。知識と診察の技術をチェックするよ。そのあと、スチューデント・ドクターとして病棟で実習するんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "CBT",
+      "l1": [
+       "Computer test",
+       "Medical knowledge"
+      ],
+      "t2": "OSCE",
+      "l2": [
+       "Hands-on test",
+       "Clinical skills"
+      ]
+     }
+    },
+    {
+     "text": "In their final year, students sit the National Medical Licensing Examination, held once a year in February. Most pass: usually around 90 percent.",
+     "ja": "最終学年で、毎年2月に1回だけある医師国家試験を受けるよ。ほとんどの人が合格して、合格率はふつう90%くらいなんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "~90%",
+      "label": "national exam pass rate",
+      "sub": "held once a year, in February",
+      "emo": "📝",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "Passing gives a medical licence, but every new doctor must then do two years of initial clinical training. This has been required since 2004.",
+     "ja": "合格するとお医者さんの免許がもらえるけど、新しいお医者さんはみんな、そのあと2年間の初期臨床研修をしなきゃいけないんだ。これは2004年から必修になっているよ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "2004",
+        "Initial clinical training required"
+       ],
+       [
+        "2018",
+        "New specialist board system"
+       ],
+       [
+        "Now",
+        "2 years, then specialty training"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "During those two years, trainee doctors called kenshūi rotate through internal medicine, surgery, emergency care, paediatrics and more, learning to treat common problems.",
+     "ja": "その2年間、研修医は内科、外科、救急、小児科などを回って、よくある病気を治す力を身につけるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Kenshūi rotations",
+      "rows": [
+       [
+        "Internal medicine",
+        "the biggest part",
+        "#5cc8ff"
+       ],
+       [
+        "Surgery",
+        "first taste of the OR",
+        "#ff9ecf"
+       ],
+       [
+        "Emergency",
+        "urgent cases",
+        "#ef476f"
+       ],
+       [
+        "Paediatrics and more",
+        "children, mothers, mental health",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Then they choose a specialty. Surgery training lasts at least three years, after which they can take the exam to become a certified surgeon, a geka senmon'i.",
+     "ja": "そのあと専門分野を選ぶよ。外科の専門研修は3年以上で、それが終わると試験を受けて、外科専門医になれるんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Certified surgeon",
+        "e": "🏅",
+        "jp": "外科専門医",
+        "ro": "geka senmon'i",
+        "kana": "げかせんもんい",
+        "facts": [
+         "3+ years training",
+         "Then an exam",
+         "Renewed every 5 yrs"
+        ],
+        "c": "#06d6a0"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Many go further and train in a subspecialty, like digestive, heart, breast or paediatric surgery. That adds more years of operations and another certification exam.",
+     "ja": "さらに先へ進んで、消化器外科や心臓血管外科、乳腺外科、小児外科みたいなサブスペシャリティを学ぶ人も多いよ。さらに何年も手術の経験を積んで、また別の試験を受けるんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "消化器外科",
+        "shōkaki geka",
+        "digestive surgery",
+        "しょうかきげか"
+       ],
+       [
+        "乳腺外科",
+        "nyūsen geka",
+        "breast surgery",
+        "にゅうせんげか"
+       ],
+       [
+        "小児外科",
+        "shōni geka",
+        "paediatric surgery",
+        "しょうにげか"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "So how long does it take? In Japan, about 11 years after high school to become a certified surgeon. In the UK it's around 15, and in the US often 13 to 16 or more.",
+     "ja": "じゃあ、どれくらいかかるのかな？日本では高校卒業から約11年で外科専門医になれるよ。イギリスでは約15年、アメリカでは13年から16年以上かかることが多いんだ。",
+     "visual": {
+      "type": "bars",
+      "title": "Years after high school",
+      "rows": [
+       [
+        "Japan",
+        11,
+        "#ff9ecf",
+        "~11"
+       ],
+       [
+        "US",
+        13,
+        "#5cc8ff",
+        "13-16+"
+       ],
+       [
+        "UK",
+        15,
+        "#ffd166",
+        "~15+"
+       ]
+      ],
+      "foot": "Approximate; fellowships and research add more"
+     }
+    },
+    {
+     "text": "Training never really stops. Surgeons keep learning new techniques all their careers, and in Japan, specialist certification must be renewed every five years.",
+     "ja": "学びは本当に終わらないんだ。外科医は一生、新しい技術を学び続けるよ。日本では、専門医の資格は5年ごとに更新しなきゃいけないんだ。"
+    }
+   ],
+   "quiz": [
+    [
+     "How long is medical school in Japan?",
+     [
+      "4 years",
+      "5 years",
+      "6 years",
+      "8 years"
+     ],
+     2,
+     "Japanese medical school takes six years."
+    ],
+    [
+     "When is Japan's National Medical Licensing Examination held?",
+     [
+      "Every month",
+      "Once a year, in February",
+      "Twice a year",
+      "Only every 5 years"
+     ],
+     1,
+     "It's held once a year in February."
+    ],
+    [
+     "How long is initial clinical training in Japan?",
+     [
+      "6 months",
+      "1 year",
+      "5 years",
+      "2 years"
+     ],
+     3,
+     "Two years, required since 2004."
+    ],
+    [
+     "What are trainee doctors in initial training called?",
+     [
+      "Kenshūi",
+      "Kangoshi",
+      "Gakusei",
+      "Senpai"
+     ],
+     0,
+     "Kenshūi (研修医) means trainee doctor."
+    ],
+    [
+     "About how many years after high school to become a certified surgeon in Japan?",
+     [
+      "About 6",
+      "About 11",
+      "About 20",
+      "About 25"
+     ],
+     1,
+     "6 years of school, 2 of initial training and 3+ of surgery training."
+    ]
+   ]
+  },
+  {
+   "id": "sg_team",
+   "ch": "In the operating room",
+   "title": "The team and the sterile field",
+   "icon": "chat",
+   "blurb": "An operation needs a whole team working as one. Let's meet them, then learn how they scrub in and keep everything sterile.",
+   "blurb_ja": "手術には、ひとつになって働くチーム全員が必要なんだ。メンバーに会って、手洗いや無菌の守り方を学ぼう。",
+   "beats": [
+    {
+     "text": "The operating room, called the operating theatre in the UK, holds a carefully chosen team. Each person has a clear role, and they all share one goal: a safe operation.",
+     "ja": "手術室は、イギリスではオペレーティング・シアターって呼ばれるよ。そこには選ばれたチームがいて、それぞれにはっきりした役割があるんだ。みんなの目標はひとつ、安全な手術だよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "手術室",
+        "shujutsushitsu",
+        "operating room",
+        "しゅじゅつしつ"
+       ],
+       [
+        "執刀医",
+        "shittōi",
+        "lead surgeon",
+        "しっとうい"
+       ],
+       [
+        "助手",
+        "joshu",
+        "assistant",
+        "じょしゅ"
+       ],
+       [
+        "看護師",
+        "kangoshi",
+        "nurse",
+        "かんごし"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "The lead surgeon does the key parts of the operation and makes the main decisions. An assistant, often a trainee surgeon, helps by holding tissue, keeping the view clear and stitching.",
+     "ja": "執刀医は手術の大事な部分を行って、主な判断をするよ。助手はたいてい研修中の外科医で、組織を支えたり、視野をきれいに保ったり、縫ったりして手伝うんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Lead surgeon",
+        "e": "👩‍⚕️",
+        "jp": "執刀医",
+        "ro": "shittōi",
+        "kana": "しっとうい",
+        "facts": [
+         "Key steps",
+         "Main decisions"
+        ],
+        "c": "#5cc8ff"
+       },
+       {
+        "name": "Assistant",
+        "e": "🧑‍⚕️",
+        "jp": "助手",
+        "ro": "joshu",
+        "kana": "じょしゅ",
+        "facts": [
+         "Holds tissue",
+         "Keeps view clear"
+        ],
+        "c": "#8ecae6"
+       }
+      ]
+     }
+    },
+    {
+     "text": "The anaesthetist keeps the patient asleep or numb, safe and pain-free, watching their breathing, heart and blood pressure the whole time. In the US they're called anesthesiologists.",
+     "ja": "麻酔科医は、患者さんを眠らせたり感覚をなくしたりして、安全で痛くないようにするよ。その間ずっと、呼吸や心臓、血圧を見守るんだ。アメリカではアネスシージオロジストって呼ばれるよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Anaesthetist",
+        "e": "😴",
+        "jp": "麻酔科医",
+        "ro": "masuikai",
+        "kana": "ますいかい",
+        "facts": [
+         "Sleep or numbness",
+         "Watches vital signs",
+         "US: anesthesiologist"
+        ],
+        "c": "#b9a4ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "The scrub nurse is sterile and stands beside the surgeon. They prepare the instruments, pass each one as it's needed, and keep count of everything used.",
+     "ja": "器械出し看護師は無菌の状態で、外科医のとなりに立つよ。器具を準備して、必要なときにひとつずつ手渡して、使ったものを全部数えるんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Scrub nurse",
+      "l1": [
+       "Sterile",
+       "At the table",
+       "Passes instruments",
+       "Keeps the count"
+      ],
+      "t2": "Circulating",
+      "l2": [
+       "Not sterile",
+       "Moves around",
+       "Fetches supplies",
+       "Keeps records"
+      ]
+     }
+    },
+    {
+     "text": "The circulating nurse is not sterile. They move around the room, fetching supplies, opening sterile packs, keeping records and helping the patient feel safe before sleep.",
+     "ja": "外回り看護師は無菌ではないよ。部屋の中を動き回って、物を取ってきたり、無菌のパックを開けたり、記録をつけたり、眠る前の患者さんを安心させたりするんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "器械出し",
+        "kikai dashi",
+        "scrub (nurse role)",
+        "きかいだし"
+       ],
+       [
+        "外回り",
+        "sotomawari",
+        "circulating (role)",
+        "そとまわり"
+       ],
+       [
+        "無菌",
+        "mukin",
+        "sterile",
+        "むきん"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Everyone working at the table scrubs in. They wash their hands and forearms with antiseptic for several minutes, keeping their hands up so water runs off at the elbows.",
+     "ja": "手術台で働く人はみんな手洗いをするよ。消毒液で手と腕を数分間洗って、水がひじのほうへ流れ落ちるように手を上に向けておくんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Scrubbing in",
+      "rows": [
+       [
+        "Cap and mask on",
+        "before washing",
+        "#8d98b3"
+       ],
+       [
+        "Clean under nails",
+        "germs hide there",
+        "#ffd166"
+       ],
+       [
+        "Scrub hands and arms",
+        "antiseptic, several minutes",
+        "#5cc8ff"
+       ],
+       [
+        "Hands up",
+        "water runs off the elbows",
+        "#06d6a0"
+       ],
+       [
+        "Sterile towel",
+        "dry without touching",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Next they put on a sterile gown and gloves, usually with help from the scrub nurse, without touching the outside of the gown with bare hands.",
+     "ja": "次に、たいてい器械出し看護師に手伝ってもらいながら、無菌のガウンと手袋をつけるよ。素手でガウンの外側に触らないようにするんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "0",
+      "label": "bare-hand touches on the gown",
+      "sub": "the scrub nurse helps gown and glove",
+      "emo": "🧤",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "The sterile field is the germ-free zone around the patient, covered in sterile drapes and holding sterile instruments. Only sterile people and things may touch it.",
+     "ja": "無菌野は、患者さんのまわりのばい菌がいないエリアのことだよ。無菌の布で覆われて、無菌の器具が置いてあるんだ。触っていいのは無菌の人と物だけなんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Sterile",
+      "l1": [
+       "Gown front, chest down",
+       "Gloved hands",
+       "Drapes, instruments"
+      ],
+      "t2": "Not sterile",
+      "l2": [
+       "The gown's back",
+       "Below the table",
+       "Caps and masks"
+      ]
+     }
+    },
+    {
+     "text": "If a sterile glove touches something unsterile, it's changed right away. Anyone who sees a break in sterility should speak up, even if the surgeon made it.",
+     "ja": "無菌の手袋が無菌じゃないものに触ったら、すぐに取り替えるよ。無菌が破れたのに気づいたら、たとえ外科医がしたことでも、だれでも声を上げるべきなんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Broken sterility?",
+      "rows": [
+       [
+        "Notice",
+        "anyone can spot it",
+        "#ffd166"
+       ],
+       [
+        "Speak up",
+        "say it straight away",
+        "#ef476f"
+       ],
+       [
+        "Fix it",
+        "new gloves, gown or drape",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Everyone in the room wears scrubs, a cap and a mask. Operating rooms also have filtered air that is changed many times an hour, to keep germs away from the open wound.",
+     "ja": "部屋にいる人はみんな、スクラブと帽子とマスクをつけるよ。手術室の空気はフィルターを通して1時間に何回も入れ替えられて、開いた傷口にばい菌が近づかないようにしているんだ。"
+    }
+   ],
+   "quiz": [
+    [
+     "Who passes instruments to the surgeon?",
+     [
+      "The circulating nurse",
+      "The scrub nurse",
+      "The anaesthetist",
+      "The patient's family"
+     ],
+     1,
+     "The sterile scrub nurse prepares and passes instruments."
+    ],
+    [
+     "What does the circulating nurse do?",
+     [
+      "Operates on the patient",
+      "Keeps the patient asleep",
+      "Moves around fetching supplies and keeping records",
+      "Stays sterile at the table"
+     ],
+     2,
+     "The circulating nurse is not sterile and moves around the room."
+    ],
+    [
+     "Why keep hands up while scrubbing?",
+     [
+      "So water runs off at the elbows, away from clean hands",
+      "To wave to the team",
+      "To dry them faster",
+      "It's only a tradition"
+     ],
+     0,
+     "Water flows from clean hands down toward the elbows."
+    ],
+    [
+     "What is the sterile field?",
+     [
+      "The hospital car park",
+      "The waiting room",
+      "The recovery room",
+      "The germ-free zone around the patient"
+     ],
+     3,
+     "Only sterile people and things may touch it."
+    ],
+    [
+     "What is an anaesthetist called in the US?",
+     [
+      "Sterilist",
+      "Anesthesiologist",
+      "Radiologist",
+      "Dermatologist"
+     ],
+     1,
+     "In the US, the doctor is an anesthesiologist."
+    ]
+   ]
+  },
+  {
+   "id": "sg_tools",
+   "ch": "In the operating room",
+   "title": "Surgical instruments",
+   "icon": "gear",
+   "blurb": "Surgeons use a set of clever tools, each with one job: cutting, holding, clamping, sewing or cleaning up. Let's open the tray.",
+   "blurb_ja": "外科医は、それぞれ役目がある便利な道具を使うよ。切る、つかむ、はさむ、縫う、きれいにする。トレーを開けてみよう。",
+   "beats": [
+    {
+     "text": "The scalpel is a small, extremely sharp knife. Blades come in numbered shapes: a number 10 for large cuts, a pointed 11 for stab cuts, and a small 15 for fine work.",
+     "ja": "メスは、小さくてとても鋭いナイフだよ。刃には番号がついた形があって、大きく切るのは10番、とがった11番は突き刺すように切るため、小さな15番は細かい作業に使うんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Scalpel blades",
+      "rows": [
+       [
+        "No. 10",
+        "curved: long skin cuts",
+        "#5cc8ff"
+       ],
+       [
+        "No. 11",
+        "pointed: small stab cuts",
+        "#ff9ecf"
+       ],
+       [
+        "No. 15",
+        "small curve: fine work",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "In Japanese, a scalpel is called mesu, from the Dutch word mes, meaning knife. In the Edo period, Japan learned much Western medicine from Dutch books.",
+     "ja": "日本語ではスカルペルのことをメスって呼ぶよね。これは「ナイフ」という意味のオランダ語「メス」から来ているんだ。江戸時代、日本はオランダの本から西洋医学をたくさん学んだんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "メス",
+        "mesu",
+        "scalpel (from Dutch)",
+        "めす"
+       ],
+       [
+        "鑷子",
+        "sesshi",
+        "tissue forceps",
+        "せっし"
+       ],
+       [
+        "鉗子",
+        "kanshi",
+        "clamp",
+        "かんし"
+       ],
+       [
+        "持針器",
+        "jishinki",
+        "needle holder",
+        "じしんき"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Forceps work like tweezers, for picking up and holding tissue. Toothed forceps grip firmly for tough tissue like skin, while smooth ones are gentler on delicate tissue.",
+     "ja": "鑷子はピンセットみたいに、組織をつまんだり支えたりする道具だよ。歯のついた鑷子は皮膚みたいな丈夫な組織をしっかりつかんで、なめらかなものはデリケートな組織にやさしいんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Toothed",
+      "l1": [
+       "Tiny teeth at tip",
+       "Firm grip",
+       "Skin, tough tissue"
+      ],
+      "t2": "Smooth",
+      "l2": [
+       "Flat tips",
+       "Gentle grip",
+       "Delicate tissue"
+      ]
+     }
+    },
+    {
+     "text": "Retractors hold the wound open so the surgeon can see inside. Some are held by an assistant; others lock open on their own.",
+     "ja": "開創器は、外科医が中を見られるように傷口を開いておく道具だよ。助手が持つものもあれば、自分で開いたまま固定できるものもあるんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Retractor",
+        "e": "🪝",
+        "jp": "開創器",
+        "ro": "kaisōki",
+        "kana": "かいそうき",
+        "facts": [
+         "Holds wound open",
+         "Hand-held or locking",
+         "Gives a clear view"
+        ],
+        "c": "#ffd166"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Haemostats, also called artery forceps, are clamps that lock shut. They squeeze bleeding blood vessels closed until the surgeon ties or seals them.",
+     "ja": "止血鉗子は、動脈鉗子とも呼ばれる、カチッと閉じて固定できるクランプだよ。外科医が縛ったりふさいだりするまで、出血している血管をはさんで閉じておくんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Haemostat",
+        "e": "🩸",
+        "jp": "止血鉗子",
+        "ro": "shiketsu kanshi",
+        "kana": "しけつかんし",
+        "facts": [
+         "Locking clamp",
+         "Stops bleeding",
+         "Before tying a vessel"
+        ],
+        "c": "#ef476f"
+       }
+      ]
+     }
+    },
+    {
+     "text": "A needle holder grips curved surgical needles firmly so the surgeon can sew. It looks a bit like scissors, but has a lock and short, strong jaws.",
+     "ja": "持針器は、外科医が縫えるように、曲がった手術用の針をしっかりつかむ道具だよ。ちょっとはさみに似ているけど、ロックと短くて丈夫なあごがついているんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "🔒",
+      "label": "needle holders lock shut",
+      "sub": "short, strong jaws grip a curved needle",
+      "emo": "🪡",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "Suction is a thin tube connected to a vacuum. It sucks up blood and fluid so the surgeon has a clear view of where they are working.",
+     "ja": "吸引は、掃除機みたいな装置につながった細い管だよ。血や液体を吸い取って、外科医が作業する場所をよく見えるようにするんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "The instrument tray",
+      "rows": [
+       [
+        "Cut",
+        "scalpel, scissors",
+        "#ef476f"
+       ],
+       [
+        "Hold",
+        "forceps",
+        "#5cc8ff"
+       ],
+       [
+        "See",
+        "retractors, suction",
+        "#ffd166"
+       ],
+       [
+        "Stop bleeding",
+        "haemostats, cautery",
+        "#ff9ecf"
+       ],
+       [
+        "Sew",
+        "needle holder, sutures",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Electrocautery uses electric current to cut tissue and seal small bleeding vessels at the same time. In the UK it's often called diathermy.",
+     "ja": "電気メスは、電気の流れで組織を切りながら、同時に小さな出血している血管をふさぐんだ。イギリスではよくダイアサーミーって呼ばれるよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Electrocautery",
+        "e": "⚡",
+        "jp": "電気メス",
+        "ro": "denki mesu",
+        "kana": "でんきめす",
+        "facts": [
+         "Cuts and seals",
+         "Less bleeding",
+         "UK: diathermy"
+        ],
+        "c": "#b9a4ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Before and after an operation, the team counts every instrument, swab and needle. The counts must match, so nothing is ever left inside the patient.",
+     "ja": "手術の前とあとに、チームは器具やガーゼ、針を全部数えるよ。数がぴったり合わないといけないんだ。患者さんの体の中に何も残さないためだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "The count",
+      "rows": [
+       [
+        "Before starting",
+        "count everything on the tray",
+        "#5cc8ff"
+       ],
+       [
+        "Before closing",
+        "count again",
+        "#ffd166"
+       ],
+       [
+        "Final count",
+        "all must match",
+        "#06d6a0"
+       ],
+       [
+        "Missing item?",
+        "search, and X-ray if needed",
+        "#ef476f"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "Where does the Japanese word mesu come from?",
+     [
+      "Dutch, meaning knife",
+      "English, meaning mess",
+      "Chinese, meaning sharp",
+      "Latin, meaning cut"
+     ],
+     0,
+     "Japan learned Western medicine from Dutch books in the Edo period."
+    ],
+    [
+     "What do haemostats do?",
+     [
+      "Suck up blood",
+      "Clamp bleeding vessels shut",
+      "Hold the wound open",
+      "Cut skin"
+     ],
+     1,
+     "They are locking clamps, also called artery forceps."
+    ],
+    [
+     "What do retractors do?",
+     [
+      "Seal vessels",
+      "Sew skin",
+      "Hold the wound open",
+      "Count swabs"
+     ],
+     2,
+     "Retractors give the surgeon a clear view inside."
+    ],
+    [
+     "What is electrocautery often called in the UK?",
+     [
+      "Laser",
+      "Suction",
+      "Cryotherapy",
+      "Diathermy"
+     ],
+     3,
+     "It cuts tissue and seals small vessels with electric current."
+    ],
+    [
+     "Why does the team count instruments and swabs?",
+     [
+      "To bill the patient",
+      "For a hospital competition",
+      "To decide who cleans up",
+      "So nothing is left inside the patient"
+     ],
+     3,
+     "Counts before and after must match."
+    ]
+   ]
+  }
+ ]
+}

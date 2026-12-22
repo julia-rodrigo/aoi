@@ -1,0 +1,105 @@
+{
+ "file": "ex_survival_1",
+ "role": "scholarly",
+ "lessons": {
+  "sv_basics": {
+   "sources": [
+    "https://extension.msstate.edu/sites/default/files/publications/publications/p3323.pdf",
+    "https://www.fs.usda.gov/es/visit/know-before-you-go/if-you-get-lost",
+    "https://www.nps.gov/subjects/healthandsafety/trip-planning-guide.htm",
+    "https://www.torch.aetc.af.mil/About/Fact-Sheets/Display/Article/364742/rule-of-threes"
+   ],
+   "flags": []
+  },
+  "sv_water": {
+   "sources": [
+    "https://www.cdc.gov/healthywater/drinking/travel/backcountry_water_treatment.html",
+    "https://extension.colostate.edu/resource/guide-to-treating-water-in-the-backcountry",
+    "https://eawag.ch/en/department/sandec/projects/swp/solar-water-disinfection-sodis",
+    "https://www.eawag.ch/fileadmin/Domain1/Abteilungen/sandec/publikationen/SWP/SODIS_manual_2016.pdf",
+    "https://oceanservice.noaa.gov/facts/drinksw.html",
+    "https://www.usgs.gov/water-science-school/science/water-qa-why-cant-people-drink-seawater",
+    "https://www.maff.go.jp/j/zyukyu/foodstock/imadoki/imadoki02_10.html"
+   ],
+   "flags": [
+    {
+     "where": "beat 6",
+     "claim": "In bright sun, the WHO's SODIS method works",
+     "verdict": "wrong",
+     "why": "SODIS was not created by the WHO. Researchers at Eawag/Sandec, the Swiss Federal Institute of Aquatic Science and Technology, designed the standard method in the 1990s, and Eawag still coordinates it. The WHO lists it as one workable household water treatment. The exposure times are right: at least 6 hours in sun, or 2 days if more than half the sky is cloudy.",
+     "fix": "In bright sun, the SODIS method, which the WHO recommends, works: fill a clear plastic bottle, lay it in full sun for six hours, or two days if it's cloudy.",
+     "fix_ja": "晴れていれば、WHOもすすめているSODISっていう方法もあるよ。透明なペットボトルに水を入れて、直射日光に6時間。くもりなら2日間置くの。",
+     "sources": [
+      "https://eawag.ch/en/department/sandec/projects/swp/solar-water-disinfection-sodis",
+      "https://www.eawag.ch/fileadmin/Domain1/Abteilungen/sandec/publikationen/SWP/SODIS_manual_2016.pdf",
+      "https://akvopedia.org/wiki/Sodis"
+     ]
+    }
+   ]
+  },
+  "sv_warm": {
+   "sources": [
+    "https://www.merckmanuals.com/professional/injuries-poisoning/cold-injury/hypothermia",
+    "https://mayoclinic.org/diseases-conditions/hypothermia/symptoms-causes/syc-20352682",
+    "https://princeton.edu/~oa/safety/hypocold",
+    "https://link.springer.com/article/10.1186/s12245-025-01034-8",
+    "https://anzeninfo.mhlw.go.jp/yougo/yougo09_1.html",
+    "https://www.jma.go.jp/jma/kishou/know/yougo_hp/nettyusho.html",
+    "https://www.tfd.metro.tokyo.lg.jp/content/000026712.pdf",
+    "https://www.wbgt.env.go.jp/pdf/envman/full.pdf"
+   ],
+   "flags": [
+    {
+     "where": "beat 3",
+     "claim": "The cold ground steals heat fastest.",
+     "verdict": "unclear",
+     "why": "Everyone agrees you should insulate yourself from cold ground, but no source says the ground is the fastest way to lose heat. Princeton Outdoor Action says conduction is usually only about 2% of total heat loss. A 2025 study (Int J Emerg Med) found contact with the ground caused about one-fifth of heat loss. Wind and wet clothing are also major routes.",
+     "fix": "Cold ground pulls heat out of you quickly. Sit on your pack, branches or leaves, and get out of the wind.",
+     "fix_ja": "冷たい地面は、どんどん体温をうばうの。リュックや枝や葉っぱの上に座って、風をよけようね。",
+     "sources": [
+      "https://princeton.edu/~oa/safety/hypocold",
+      "https://link.springer.com/article/10.1186/s12245-025-01034-8",
+      "https://www.nols.edu/?p=745983"
+     ]
+    },
+    {
+     "where": "beat 6",
+     "claim": "Heatstroke, 熱中症, brings dizziness, a headache and confusion.",
+     "verdict": "unclear",
+     "why": "In Japanese medical and government usage (MHLW, JMA), 熱中症 is the umbrella term for all heat illness. Heatstroke (熱射病) is only its most severe form, marked by central nervous system problems such as confusion. Dizziness and headache are also signs of milder heat illness. NHK and other media often translate 熱中症 as 'heatstroke', so this is a common usage but not a precise one.",
+     "fix": "Heat illness, 熱中症, brings dizziness and a headache, and in serious cases confusion.",
+     "fix_ja": "暑さも同じくらい危ないの。熱中症になると、めまいや頭痛、重いときはぼんやりしてくるよ。",
+     "sources": [
+      "https://anzeninfo.mhlw.go.jp/yougo/yougo09_1.html",
+      "https://www.jma.go.jp/jma/kishou/know/yougo_hp/nettyusho.html",
+      "https://www.msdmanuals.com/ja-jp/professional/22-外傷と中毒/熱中症/熱射病"
+     ]
+    },
+    {
+     "where": "beat 6",
+     "claim": "Get into shade, cool the neck, armpits and groin, and sip water with a little salt.",
+     "verdict": "unclear",
+     "why": "The cooling sites are right (Tokyo Fire Department, MOE manual). But Japanese official first-aid guidance gives water and salt only to someone who is alert and can drink by themselves. Someone who is confused or unresponsive needs an ambulance and cooling, not drinks, because of the choking risk. This beat lists confusion and then says to sip, so it could mislead.",
+     "fix": "Get into shade, cool the neck, armpits and groin, and if they can drink by themselves, sip water with a little salt.",
+     "fix_ja": "日かげに入って、首、わきの下、足の付け根を冷やして、自分で飲めるなら、塩分の入った水を少しずつ飲もうね。",
+     "sources": [
+      "https://www.wbgt.env.go.jp/pdf/envman/full.pdf",
+      "https://www.tfd.metro.tokyo.lg.jp/content/000026712.pdf",
+      "https://www.pref.ibaraki.jp/nourinsuisan/nishinourin/keiei/documents/20230623necyuusyoutaisaku.pdf"
+     ]
+    }
+   ]
+  },
+  "sv_fire": {
+   "sources": [
+    "https://safeche.engin.umich.edu/tutorials/fire-triangle",
+    "https://ehs.okstate.edu/site-files/documents/fire_safety_factsheet.pdf",
+    "https://www.cdc.gov/mmwr/preview/mmwrhtml/mm4832a1.htm",
+    "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Portable-Heaters--Camping-Equipment",
+    "https://www.fs.usda.gov/r05/sierra/wilderness/things-remember",
+    "https://tfsweb.tamu.edu/wp-content/uploads/2024/12/Smokey-how-to-Campfire.pdf"
+   ],
+   "flags": []
+  }
+ }
+}

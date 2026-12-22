@@ -1,0 +1,90 @@
+{
+ "file": "ex_survival_1",
+ "role": "official",
+ "answers": [
+  {
+   "id": "reference:sv_water:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "SODIS is not a WHO method. Eawag/Sandec (Swiss Federal Institute of Aquatic Science and Technology) developed and spreads it, and the principle was first described by Aftim Acra in a 1984 UNICEF booklet. CDC's fact sheet lists it among proven household water treatment options. The 6 hours / 2 days times are correct. Dropping 'WHO's' is the safest fix, and the Japanese fix matches it.",
+   "sources": [
+    "https://eawag.ch/en/department/sandec/projects/swp/solar-water-disinfection-sodis",
+    "https://www.eawag.ch/fileadmin/Domain1/Abteilungen/sandec/publikationen/SWP/SODIS_manual_2016.pdf",
+    "https://webarchive.library.unt.edu/eot2008/20090116023921/http:/www.cdc.gov/safewater/publications_pages/options-sodis.pdf"
+   ]
+  },
+  {
+   "id": "scholarly:sv_water:0",
+   "vote": "fix-wrong",
+   "fix": "In bright sun, the SODIS method works: fill a clear plastic bottle, lay it in full sun for six hours, or two days if it's cloudy.",
+   "fix_ja": "晴れていれば、SODISっていう方法もあるよ。透明なペットボトルに水を入れて、直射日光に6時間。くもりなら2日間置くの。",
+   "why": "Agreed that the claim is wrong, because the method is Eawag's, not the WHO's. But the fix adds a new claim, 'which the WHO recommends', and I could not confirm it from a WHO page. Only secondary sources say it, and the WHO lists solar disinfection as one household option rather than recommending it specifically. Eawag and CDC both support SODIS as a proven method, so it is safer to drop the WHO wording completely.",
+   "sources": [
+    "https://eawag.ch/en/department/sandec/projects/swp/solar-water-disinfection-sodis",
+    "https://www.eawag.ch/fileadmin/Domain1/Abteilungen/sandec/publikationen/SWP/SODIS_manual_2016.pdf",
+    "https://webarchive.library.unt.edu/eot2008/20090116023921/http:/www.cdc.gov/safewater/publications_pages/options-sodis.pdf"
+   ]
+  },
+  {
+   "id": "reference:sv_warm:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "OSHA and NIOSH cold-stress guidance stresses wetness and water (heat loss up to 25 times faster in water and on wet feet) and wind. Official sources do not say cold ground is the fastest route. Insulating yourself from the ground is still sound advice, so 'pulls heat out of you fast' is accurate.",
+   "sources": [
+    "https://www.osha.gov/emergency-preparedness/guides/cold-stress",
+    "https://www.cdc.gov/niosh/cold-stress/about/related-illness.html",
+    "https://ars.usda.gov/ARSUserFiles/50620000/HealthandSafety/cold_stress.pdf"
+   ]
+  },
+  {
+   "id": "scholarly:sv_warm:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "Same finding. Official cold-stress sources name wet clothing, water and wind as the big accelerators of heat loss, not ground contact, so 'fastest' is unsupported. The fix 'pulls heat out of you quickly' is fine, and the Japanese fix matches it.",
+   "sources": [
+    "https://www.osha.gov/emergency-preparedness/guides/cold-stress",
+    "https://www.cdc.gov/niosh/cold-stress/about/related-illness.html",
+    "https://ars.usda.gov/ARSUserFiles/50620000/HealthandSafety/cold_stress.pdf"
+   ]
+  },
+  {
+   "id": "reference:sv_warm:1",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "The MHLW defines 熱中症 as the umbrella term (総称) for heat disorders. 熱けいれん, 熱疲労 and 熱射病 (heatstroke, the severe form with central nervous system problems) are its types. So 'heat illness' is the correct gloss. Note that the blurb ('Hypothermia and heatstroke') and quiz 3 ('someone with heatstroke') use the same word and could be aligned to 'heat illness'.",
+   "sources": [
+    "https://anzeninfo.mhlw.go.jp/yougo/yougo09_1.html",
+    "https://www.wbgt.env.go.jp/pdf/envman/2-1.pdf",
+    "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/kenkou/nettyuu/nettyuu_taisaku/happen.html"
+   ]
+  },
+  {
+   "id": "scholarly:sv_warm:1",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "The MHLW and the Ministry of the Environment (MOE) treat 熱中症 as an umbrella term. Dizziness and headache belong to the milder grades (I and II), and impaired consciousness marks grade III, heatstroke. The fix 'and in serious cases confusion' reflects this accurately, and the Japanese fix matches it.",
+   "sources": [
+    "https://anzeninfo.mhlw.go.jp/yougo/yougo09_1.html",
+    "https://www.wbgt.env.go.jp/pdf/envman/2-1.pdf",
+    "https://www.wbgt.env.go.jp/pdf/gline/heatillness_guideline_4-A.pdf"
+   ]
+  },
+  {
+   "id": "scholarly:sv_warm:2",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "MHLW first-aid flowcharts check whether the person can drink by themselves before giving water and salt. They call an ambulance if the person is unconscious or cannot drink. Tokyo Fire Department warns not to force drinks on someone who responds poorly. Cooling the neck, armpits and groin is confirmed. The fix with 'if they can drink by themselves' is correct.",
+   "sources": [
+    "https://www.mhlw.go.jp/bunya/roudoukijun/anzeneisei33/dl/05.pdf",
+    "https://www.tfd.metro.tokyo.lg.jp/content/000026712.pdf",
+    "https://www.wbgt.env.go.jp/pdf/envman/full.pdf"
+   ]
+  }
+ ]
+}

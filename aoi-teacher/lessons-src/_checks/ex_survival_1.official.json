@@ -1,0 +1,86 @@
+{
+ "file": "ex_survival_1",
+ "role": "official",
+ "lessons": {
+  "sv_basics": {
+   "sources": [
+    "https://www.fs.usda.gov/visit/know-before-you-go/if-you-get-lost",
+    "https://www.fs.usda.gov/r05/wilderness/backcountry-safety",
+    "https://www.nps.gov/subjects/healthandsafety/trip-planning-guide.htm",
+    "https://www.torch.aetc.af.mil/About/Fact-Sheets/Display/Article/364742/rule-of-threes"
+   ],
+   "flags": []
+  },
+  "sv_water": {
+   "sources": [
+    "https://www.cdc.gov/healthywater/drinking/travel/backcountry_water_treatment.html",
+    "https://wwwnc.cdc.gov/travel/yellowbook/2024/preparing/water-disinfection",
+    "https://www.eawag.ch/fileadmin/Domain1/Abteilungen/sandec/publikationen/SWP/SODIS_manual_2016.pdf",
+    "https://www.who.int/tools/international-scheme-to-evaluate-household-water-treatment-technologies/products-evaluated",
+    "https://www.maff.go.jp/j/zyukyu/foodstock/imadoki/imadoki02_10.html"
+   ],
+   "flags": [
+    {
+     "where": "beat 6",
+     "claim": "the WHO's SODIS method works",
+     "verdict": "unclear",
+     "why": "SODIS was developed and is promoted by the Swiss institute Eawag (Sandec), not the WHO. The WHO evaluates and recognises solar disinfection as a household water treatment method, but it isn't the WHO's own method. The 6-hour and 2-day figures are correct (Eawag: 2 days when the sky is more than 50% cloudy).",
+     "fix": "In bright sun, solar disinfection (SODIS) works: fill a clear plastic bottle, lay it in full sun for six hours, or two days if it's cloudy.",
+     "fix_ja": "晴れていれば、SODIS(太陽光消毒)っていう方法もあるよ。透明なペットボトルに水を入れて、直射日光に6時間。くもりなら2日間置くの。",
+     "sources": [
+      "https://www.eawag.ch/fileadmin/Domain1/Abteilungen/sandec/publikationen/SWP/SODIS_manual_2016.pdf",
+      "https://www.who.int/tools/international-scheme-to-evaluate-household-water-treatment-technologies/products-evaluated"
+     ]
+    }
+   ]
+  },
+  "sv_warm": {
+   "sources": [
+    "https://www.nhs.uk/conditions/hypothermia/",
+    "https://www.nps.gov/noat/planyourvisit/hypothermia.htm",
+    "https://cdc.gov/natural-disasters/media/pdfs/2026/09/Heat_Related_Illness-NEWLOGO.pdf",
+    "https://medlineplus.gov/ency/article/000056.htm",
+    "https://www.tfd.metro.tokyo.lg.jp/content/000026712.pdf",
+    "https://www.wbgt.env.go.jp/pdf/envman/full.pdf",
+    "https://www.betterhealth.vic.gov.au/health/HealthyLiving/hypothermia"
+   ],
+   "flags": [
+    {
+     "where": "beat 3",
+     "claim": "The cold ground steals heat fastest.",
+     "verdict": "unclear",
+     "why": "Official first-aid sources say to insulate a person from the cold ground, but none say the ground is where heat is lost fastest. Wind (convection) and wet clothing or water cause big losses too. Ground conduction is a major loss but not shown to be the biggest.",
+     "fix": "Cold ground pulls heat out of you fast. Sit on your pack, branches or leaves, and get out of the wind.",
+     "fix_ja": "冷たい地面は、体温をどんどんうばうの。リュックや枝や葉っぱの上に座って、風をよけようね。",
+     "sources": [
+      "https://www.betterhealth.vic.gov.au/health/HealthyLiving/hypothermia",
+      "https://www.aafp.org/pubs/afp/issues/2004/1215/p2325.html"
+     ]
+    },
+    {
+     "where": "beat 6",
+     "claim": "Heatstroke, 熱中症, brings dizziness, a headache and confusion. Get into shade, cool the neck, armpits and groin, and sip water with a little salt.",
+     "verdict": "wrong",
+     "why": "Cooling the neck, armpits and groin is correct. But CDC and MedlinePlus say not to give drinks to someone with heat stroke or who isn't fully alert. Japanese guidance (Ministry of the Environment, Tokyo Fire Department) says to give water and salt only if the person can drink by themselves. The beat tells a confused person to sip water.",
+     "fix": "Heat is just as dangerous. Heatstroke, 熱中症, brings dizziness, a headache and confusion. Get into shade and cool the neck, armpits and groin. If they're alert, let them sip water with a little salt.",
+     "fix_ja": "暑さも同じくらい危ないの。熱中症になると、めまいや頭痛、ぼんやりしてくるよ。日かげに入って、首、わきの下、足の付け根を冷やそう。意識がはっきりしていて自分で飲めるなら、塩分の入った水を少しずつ飲もうね。",
+     "sources": [
+      "https://cdc.gov/natural-disasters/media/pdfs/2026/09/Heat_Related_Illness-NEWLOGO.pdf",
+      "https://medlineplus.gov/ency/article/000056.htm",
+      "https://www.wbgt.env.go.jp/pdf/envman/full.pdf"
+     ]
+    }
+   ]
+  },
+  "sv_fire": {
+   "sources": [
+    "https://www.nps.gov/articles/wildlandfire-facts-fuel-heat-oxygen.htm",
+    "https://smokeybear.com/en/prevention-how-tos/campfire-safety/how-to-build-your-campfire",
+    "https://smokeybear.com/en/prevention-how-tos/campfire-safety/how-to-maintain-and-extinguish-your-campfire",
+    "https://www.cdc.gov/carbon-monoxide/index.html",
+    "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Portable-Heaters--Camping-Equipment"
+   ],
+   "flags": []
+  }
+ }
+}

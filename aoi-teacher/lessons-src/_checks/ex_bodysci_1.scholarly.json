@@ -1,0 +1,84 @@
+{
+ "file": "ex_bodysci_1",
+ "role": "scholarly",
+ "lessons": {
+  "bs_vit": {
+   "sources": [
+    "https://courses.lumenlearning.com/suny-orgbiochemistry/chapter/18-9-enzyme-cofactors-and-vitamins/",
+    "https://courses.lumenlearning.com/suny-mcc-ltnutrition/chapter/7-1-vitamins-basic-concepts/",
+    "https://med.libretexts.org/Bookshelves/Basic_Science/Cell_Biology_Genetics_and_Biochemistry_for_Pre-Clinical_Students/02%3A_Basic_laboratory_measurements/2.02%3A_Vitamins_as_coenzymes",
+    "https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/",
+    "https://ods.od.nih.gov/factsheets/VitaminB12-Consumer/"
+   ],
+   "flags": []
+  },
+  "bs_mol": {
+   "sources": [
+    "https://www.livescience.com/3505-chemistry-life-human-body.html",
+    "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=105403",
+    "https://askabiologist.asu.edu/content/atoms-life",
+    "https://www.ncbi.nlm.nih.gov/books/n/glyco2/glossary/def-item/glossary.gl1-d155",
+    "https://www.mun.ca/biology/scarr/Nitrogenous_bases.html",
+    "https://www.bch.cuhk.edu.hk/vr_biomolecules/purine-and-pyrimidine-base.html"
+   ],
+   "flags": [
+    {
+     "where": "beat 7",
+     "claim": "Six carbons can close into a ring, a hexagon. Rings like this are everywhere in biology, from sugars to the letters of your DNA.",
+     "verdict": "unclear",
+     "why": "Six-carbon rings exist (e.g. benzene, cyclohexane), but the examples given are not all-carbon rings: the glucose ring (pyranose) is five carbons plus one oxygen, and the DNA bases' rings contain nitrogen atoms (pyrimidines have two N in a six-membered ring; purines are a fused 6+5 ring with four N). 'Rings like this' implies six-carbon rings, which is misleading.",
+     "fix": "Atoms can close into rings, often hexagons. Rings like this are everywhere in biology: a sugar's ring has an oxygen in it, and the letters of your DNA have rings with nitrogen.",
+     "fix_ja": "原子は輪っかになれるの。六角形が多いよ。こういう輪は生き物のあちこちにあって、糖の輪には酸素が、DNAの文字の輪には窒素が入っているんだよ。",
+     "sources": [
+      "https://www.ncbi.nlm.nih.gov/books/n/glyco2/glossary/def-item/glossary.gl1-d155",
+      "https://www.mun.ca/biology/scarr/Nitrogenous_bases.html",
+      "https://www.bch.cuhk.edu.hk/vr_biomolecules/purine-and-pyrimidine-base.html"
+     ]
+    }
+   ]
+  },
+  "bs_read": {
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/6265564/",
+    "https://pubmed.ncbi.nlm.nih.gov/3030826/",
+    "https://application.wiley-vch.de/books/sample/390639073X_c01.pdf",
+    "https://pubchem.ncbi.nlm.nih.gov/compound/CIWBSHSKHKDKBQ-JLAZNSOCSA-N",
+    "https://courses.lumenlearning.com/suny-orgbiochemistry/chapter/18-9-enzyme-cofactors-and-vitamins/"
+   ],
+   "flags": [
+    {
+     "where": "beat 5",
+     "claim": "Sunlight snaps one ring open, and that makes vitamin D.",
+     "verdict": "unclear",
+     "why": "Simplified to the point of being slightly off: UVB opening the B ring of 7-dehydrocholesterol makes previtamin D3, which then turns into vitamin D3 by a heat-driven rearrangement in the skin over a couple of days. The ring-opening step itself does not directly yield vitamin D.",
+     "fix": "Sunlight snaps one ring open, and your body's warmth then turns it into vitamin D.",
+     "fix_ja": "日光が輪を一つパチンと開いて、それから体のあたたかさでビタミンDに変わるんだよ。",
+     "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/6265564/",
+      "https://pubmed.ncbi.nlm.nih.gov/3030826/"
+     ]
+    }
+   ]
+  },
+  "bs_hair": {
+   "sources": [
+    "https://chem.libretexts.org/Bookshelves/Biological_Chemistry/Supplemental_Modules_(Biological_Chemistry)/Proteins/Case_Studies:_Proteins/Permanent_Hair_Wave",
+    "https://teachers.yale.edu/curriculum/units/2011/5/4/4",
+    "https://library.scconline.org/v050n01/35",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9921463/",
+    "https://link.springer.com/article/10.1007/s13555-018-0278-6",
+    "https://pubmed.ncbi.nlm.nih.gov/20021982/"
+   ],
+   "flags": []
+  },
+  "bs_plate": {
+   "sources": [
+    "https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/",
+    "https://rupress.org/jcb/article/220/7/e202102136/212402/Lipid-droplets-in-the-nervous-system",
+    "https://courses.lumenlearning.com/suny-mcc-ltnutrition/chapter/7-1-vitamins-basic-concepts/",
+    "https://www.livescience.com/3505-chemistry-life-human-body.html"
+   ],
+   "flags": []
+  }
+ }
+}

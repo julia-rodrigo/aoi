@@ -36,6 +36,9 @@ ICONS = {
     'coin': '<ellipse cx="12" cy="7" rx="7" ry="3"/><path d="M5 7v5c0 1.7 3.1 3 7 3s7-1.3 7-3V7"/><path d="M5 12v5c0 1.7 3.1 3 7 3s7-1.3 7-3v-5"/>',
     'leaf': '<path d="M5 19c0-8 5-14 15-15-1 10-7 15-15 15z"/><path d="M5 19l8-8"/>',
     'dragon': '<path d="M4 16c3-1 4-4 7-4s4 3 7 2c1.5-.5 2.5-2 2.5-3.5"/><path d="M20.5 10.5l-2-1 .5-2"/><path d="M9 12.5L7.5 7l4 3 2-4.5 1 5.5"/><path d="M4 16l-1 3 3-1.5"/>',
+    'paw': '<ellipse cx="12" cy="16" rx="4.5" ry="3.8"/><circle cx="6" cy="10.5" r="1.8"/><circle cx="9.5" cy="6.5" r="1.8"/><circle cx="14.5" cy="6.5" r="1.8"/><circle cx="18" cy="10.5" r="1.8"/>',
+    'scales': '<path d="M12 3v18"/><path d="M7 21h10"/><path d="M4 7h16"/><path d="M6 7l-3 7a3 3 0 0 0 6 0z"/><path d="M18 7l-3 7a3 3 0 0 0 6 0z"/>',
+    'shield': '<path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M12 8l1.2 2.5 2.8.4-2 2 .5 2.8-2.5-1.3-2.5 1.3.5-2.8-2-2 2.8-.4z"/>',
     'steth': '<path d="M6 3v6a4 4 0 0 0 8 0V3"/><path d="M10 13v3a4 4 0 0 0 8 0v-2"/><circle cx="18" cy="12" r="2"/>',
 }
 
@@ -77,6 +80,16 @@ def lesson_js(L):
 
 files = sorted(glob.glob(os.path.join(HERE, '*.json')))
 files = [f for f in files if not os.path.basename(f).startswith('_')]
+# Only files whose fact-check is finished (all three checkers + agreed fixes applied) go into the app.
+_pp = os.path.join(HERE, '_checks', '_passed.txt')
+_passed = set(open(_pp).read().split()) if os.path.exists(_pp) else set()
+for f in files:
+    b = os.path.basename(f)[:-5]
+    if b not in _passed:
+        print('build_lessons: waiting for fact-check:', b)
+        t = os.path.join(APP, 'narration', 'ja', '50_%s.tsv' % b)
+        if t and os.path.exists(t): os.remove(t)
+files = [f for f in files if os.path.basename(f)[:-5] in _passed]
 sections, appends, lines, tsv_rows, words = [], {}, [], {}, {}
 
 for f in files:

@@ -1,0 +1,84 @@
+{
+ "file": "ex_bodysci_1",
+ "role": "official",
+ "flags": [
+  {
+   "where": "beat 3",
+   "claim": "Many vitamins work as coenzymes.",
+   "verdict": "unclear",
+   "why": "Reference sources say most vitamins (B1, B2, B6, B12, niacin, folate, pantothenic acid) are precursors that the body turns into coenzymes; only a few (e.g. vitamin C) act as coenzymes themselves. The beat implies the vitamin itself clicks onto the enzyme.",
+   "fix": "Many vitamins, especially the B vitamins, get turned into coenzymes. A coenzyme clicks onto an enzyme, one of your body's little machines, and helps it work, like a key that switches it on.",
+   "fix_ja": "多くのビタミン、とくにB群は、体の中で補酵素になるの。補酵素は、酵素っていう体の小さな機械にカチッとはまって、スイッチを入れる鍵みたいに、働きを助けるんだよ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cofactor_(biochemistry)",
+    "https://en.wikipedia.org/wiki/Vitamin"
+   ],
+   "id": "reference:bs_vit:0",
+   "role": "reference",
+   "lesson": "bs_vit"
+  },
+  {
+   "where": "beat 7",
+   "claim": "Six carbons can close into a ring, a hexagon. Rings like this are everywhere in biology, from sugars to the letters of your DNA.",
+   "verdict": "wrong",
+   "why": "The rings in sugars and DNA bases are not all-carbon hexagons. Glucose's ring (pyranose) is five carbons plus one oxygen; DNA's sugar, deoxyribose, is a five-membered ring of four carbons and one oxygen; the DNA bases (pyrimidines and purines) are rings containing nitrogen atoms.",
+   "fix": "Six carbons can close into a ring, a hexagon. Rings are everywhere in biology, though in sugars and the letters of your DNA, an oxygen or a nitrogen takes some of the corners.",
+   "fix_ja": "六つの炭素は、輪っか、六角形になれるの。生き物の中は輪だらけ。でも糖やDNAの文字の輪では、角のいくつかが酸素や窒素なんだよ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pyranose",
+    "https://en.wikipedia.org/wiki/Deoxyribose",
+    "https://en.wikipedia.org/wiki/Pyrimidine",
+    "https://en.wikipedia.org/wiki/Purine"
+   ],
+   "id": "reference:bs_mol:0",
+   "role": "reference",
+   "lesson": "bs_mol"
+  },
+  {
+   "where": "beat 6",
+   "claim": "Much of your brain is made of fat",
+   "verdict": "unclear",
+   "why": "Reference sources give the brain as about 12% lipid overall (it is mostly water), with the fat concentrated in myelin, which is 70-80% fat. The popular '60% fat' figure applies only to dry weight and could not be confirmed in reference works, so 'much of your brain' overstates it for the whole organ.",
+   "fix": "Fats aren't the enemy. Your brain is rich in fat, especially the coating around its nerves, and you need some fat to absorb vitamins A, D, E and K.",
+   "fix_ja": "脂質は敵じゃないよ。脳は脂が多くて、とくに神経をつつむ膜は脂がたっぷり。それに、ビタミンA、D、E、Kを吸収するにも脂が少し必要なの。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Brain_(as_food)",
+    "https://en.wikipedia.org/wiki/Talk:Brain/Archive_3"
+   ],
+   "id": "reference:bs_plate:0",
+   "role": "reference",
+   "lesson": "bs_plate"
+  },
+  {
+   "where": "beat 7",
+   "claim": "Six carbons can close into a ring, a hexagon. Rings like this are everywhere in biology, from sugars to the letters of your DNA.",
+   "verdict": "unclear",
+   "why": "Six-carbon rings exist (e.g. benzene, cyclohexane), but the examples given are not all-carbon rings: the glucose ring (pyranose) is five carbons plus one oxygen, and the DNA bases' rings contain nitrogen atoms (pyrimidines have two N in a six-membered ring; purines are a fused 6+5 ring with four N). 'Rings like this' implies six-carbon rings, which is misleading.",
+   "fix": "Atoms can close into rings, often hexagons. Rings like this are everywhere in biology: a sugar's ring has an oxygen in it, and the letters of your DNA have rings with nitrogen.",
+   "fix_ja": "原子は輪っかになれるの。六角形が多いよ。こういう輪は生き物のあちこちにあって、糖の輪には酸素が、DNAの文字の輪には窒素が入っているんだよ。",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/n/glyco2/glossary/def-item/glossary.gl1-d155",
+    "https://www.mun.ca/biology/scarr/Nitrogenous_bases.html",
+    "https://www.bch.cuhk.edu.hk/vr_biomolecules/purine-and-pyrimidine-base.html"
+   ],
+   "id": "scholarly:bs_mol:0",
+   "role": "scholarly",
+   "lesson": "bs_mol"
+  },
+  {
+   "where": "beat 5",
+   "claim": "Sunlight snaps one ring open, and that makes vitamin D.",
+   "verdict": "unclear",
+   "why": "Simplified to the point of being slightly off: UVB opening the B ring of 7-dehydrocholesterol makes previtamin D3, which then turns into vitamin D3 by a heat-driven rearrangement in the skin over a couple of days. The ring-opening step itself does not directly yield vitamin D.",
+   "fix": "Sunlight snaps one ring open, and your body's warmth then turns it into vitamin D.",
+   "fix_ja": "日光が輪を一つパチンと開いて、それから体のあたたかさでビタミンDに変わるんだよ。",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/6265564/",
+    "https://pubmed.ncbi.nlm.nih.gov/3030826/"
+   ],
+   "id": "scholarly:bs_read:0",
+   "role": "scholarly",
+   "lesson": "bs_read"
+  }
+ ]
+}

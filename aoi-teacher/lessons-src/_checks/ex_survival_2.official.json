@@ -1,0 +1,78 @@
+{
+ "file": "ex_survival_2",
+ "role": "official",
+ "lessons": {
+  "sv_nav": {
+   "sources": [
+    "https://archive.org/download/MManuals/UsArmyHowToFindYourWay2006.pdf",
+    "https://www.armystudyguide.com/content/SMCT_CTT_Tasks/Skill_Level_1/land-nav-task-14-determin.shtml",
+    "https://www.nps.gov/subjects/healthandsafety/upload/NPS-Outdoor-Emergency-Plan-508c.pdf",
+    "https://www.fs.usda.gov/r05/wilderness/backcountry-safety",
+    "https://www.mountain.rescue.org.uk/safety/",
+    "https://faraim.org/faa/aim/500/aim-500.html",
+    "https://ais.albcontrol.al/aip/07-Sep-2023-A/2023-09-07-AIRAC/graphics/eAIP/GEN362016092609135308560000.pdf"
+   ],
+   "flags": []
+  },
+  "sv_aid": {
+   "sources": [
+    "https://www.nhs.uk/conditions/burns-and-scalds/treatment/",
+    "https://www.nhs.uk/conditions/sprains-and-strains/",
+    "https://www.tfd.metro.tokyo.lg.jp/lfe/kyuu-adv/life01-2.html",
+    "https://www.fdma.go.jp/laws/tutatsu/assets/280425_kyu35.pdf",
+    "https://www.city.sendai.jp/kyukyukanri/kurashi/anzen/tobani/joho/kyoatsu.html"
+   ],
+   "flags": []
+  },
+  "sv_quake": {
+   "sources": [
+    "https://www.bousai.go.jp/taisaku/pdf/hinanjo_02.pdf",
+    "https://www.bousai.go.jp/kaigirep/hakusho/h27/honbun/1b_1s_02_02.html",
+    "https://www.gsi.go.jp/bousaichiri/hinanbasho.html",
+    "https://www.jma.go.jp/jma/kishou/know/jishin/tsunami/generation.html",
+    "https://www.jma.go.jp/jma/kishou/know/jishin/joho/tsunamiinfo.html",
+    "https://www.kantei.go.jp/jp/headline/bousai/jishin.html",
+    "https://www.gov-online.go.jp/tokusyu/bousai/disaster.html"
+   ],
+   "flags": [
+    {
+     "where": "beat 7",
+     "claim": "避難場所 is an open evacuation area",
+     "verdict": "unclear",
+     "why": "The Cabinet Office defines 指定緊急避難場所 as a place OR facility you flee to urgently to protect your life from a specific hazard (flood, tsunami, landslide, quake). Many are open spaces such as parks, but tsunami evacuation buildings and other facilities are also 避難場所, so 'open area' is an oversimplification. The key difference from 避難所 is 'flee to right away' vs 'stay for a while'.",
+     "fix": "Learn your local signs: 避難場所 is where you run to right away to be safe (like a big park or a tall building), and 避難所 is a shelter where people can stay. For typhoons, stay indoors away from windows.",
+     "fix_ja": "近所の看板を覚えておこう。避難場所は、危ないときにすぐ逃げて命を守る場所（広い公園や高い建物など）。避難所は、しばらく泊まれるところ。台風のときは、窓から離れて家の中にいようね。",
+     "sources": [
+      "https://www.bousai.go.jp/taisaku/pdf/hinanjo_02.pdf",
+      "https://www.bousai.go.jp/kaigirep/hakusho/h27/honbun/1b_1s_02_02.html",
+      "https://www.gsi.go.jp/bousaichiri/hinanbasho.html"
+     ]
+    },
+    {
+     "where": "quiz 3",
+     "claim": "避難場所 is an open evacuation area.",
+     "verdict": "unclear",
+     "why": "Same as beat 7: per the Cabinet Office, 指定緊急避難場所 can be a facility (e.g. a tsunami evacuation building) as well as an open space; what defines it is urgent, life-saving evacuation rather than staying.",
+     "fix": "避難場所 is where you run to right away to be safe.",
+     "fix_ja": "",
+     "sources": [
+      "https://www.bousai.go.jp/taisaku/pdf/hinanjo_02.pdf",
+      "https://www.gsi.go.jp/bousaichiri/hinanbasho.html"
+     ]
+    }
+   ]
+  },
+  "sv_wild": {
+   "sources": [
+    "https://www.env.go.jp/nature/choju/docs/docs5-4a/pdfs/manual_full.pdf",
+    "https://www.env.go.jp/nature/choju/plan/plan3-2c/R04_kumaguideline.pdf",
+    "https://www.env.go.jp/nature/choju/effort/effort12/effort12.html",
+    "https://www.rinya.maff.go.jp/j/kokusei/attach/pdf/nyuurin-3.pdf",
+    "https://www.rinya.maff.go.jp/hokkaido/policy/system/rekumori/0-2anzen/2-5kiken.html",
+    "https://jsite.mhlw.go.jp/iwate-roudoukyoku/content/contents/hachisasare_moriokasho_002_.pdf",
+    "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou19/sfts_qa.html"
+   ],
+   "flags": []
+  }
+ }
+}

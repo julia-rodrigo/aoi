@@ -1,0 +1,89 @@
+{
+ "file": "ex_ppl_2",
+ "role": "official",
+ "lessons": {
+  "pg_landing": {
+   "sources": [
+    "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/10_afh_ch9.pdf",
+    "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/07_afh_ch6.pdf",
+    "https://www.faasafety.gov/files/events/SO/SO15/2024/SO15134233/ApproachesAndLandings10_afh_ch9b.pdf",
+    "https://data.ntsb.gov/Docket/Document/docBLOB?ID=40419427&FileExtension=.PDF&FileName=FAA+H-8083-3A+Excerpt-Master.PDF"
+   ],
+   "flags": []
+  },
+  "pg_stalls": {
+   "sources": [
+    "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/06_afh_ch5.pdf",
+    "https://www.faa.gov/training_testing/testing/acs/private_airplane_acs_6.pdf",
+    "https://www.casa.gov.au/spin-avoidance-and-stall-recovery-training",
+    "https://www.ntsb.gov/news/events/Documents/2014_loc_SS_DougStewartSAFE.pdf"
+   ],
+   "flags": []
+  },
+  "pg_turns": {
+   "sources": [
+    "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/11_afh_ch10.pdf",
+    "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/08_afh_ch7.pdf",
+    "https://www.faa.gov/training_testing/testing/acs/private_airplane_acs_6.pdf",
+    "https://www.faasafety.gov/gslac/ALC/course_content.aspx?cID=557&sID=986&preview=true",
+    "https://data.ntsb.gov/Docket/Document/docBLOB?ID=15352909&FileExtension=pdf&FileName=ac_61-67c+stall+spin+recovery-Rel.pdf"
+   ],
+   "flags": []
+  },
+  "pg_xc": {
+   "sources": [
+    "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf",
+    "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-91/subpart-B/subject-group-ECFR4d5279ba676bedc/section-91.151",
+    "https://www.govinfo.gov/content/pkg/CFR-2012-title14-vol2/pdf/CFR-2012-title14-vol2-sec91-151.pdf",
+    "https://www.faasafety.gov/files/events/EA/EA03/2018/EA0383154/cug-complete.pdf"
+   ],
+   "flags": []
+  },
+  "pg_wx": {
+   "sources": [
+    "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_1.html",
+    "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf",
+    "https://www.govinfo.gov/content/pkg/CFR-2011-title14-vol2/pdf/CFR-2011-title14-vol2-sec91-155.pdf",
+    "https://www.weather.gov/asos/METAR.html",
+    "https://aviationweather.gov/help/data/"
+   ],
+   "flags": [
+    {
+     "where": "beat 3",
+     "claim": "in most controlled airspace below ten thousand feet, three miles of visibility and staying clear of clouds.",
+     "verdict": "wrong",
+     "why": "14 CFR 91.155 / AIM 3-1-4 table: 'clear of clouds' is the Class B rule only. In Class C, D and E airspace below 10,000 ft MSL (most controlled airspace) the minimums are 3 statute miles visibility and 500 ft below, 1,000 ft above and 2,000 ft horizontally from clouds. PHAK Ch. 15 shows the same table.",
+     "fix": "To fly VFR you need to see well: in most controlled airspace below ten thousand feet, three miles of visibility, and staying 500 feet below, 1,000 feet above and 2,000 feet sideways from clouds.",
+     "fix_ja": "有視界飛行には、よく見えることが必要なの。10000フィートより下のほとんどの管制空域では、視程3マイルと、雲の下に500フィート、上に1000フィート、横に2000フィート離れていること。",
+     "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_1.html",
+      "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf",
+      "https://www.govinfo.gov/content/pkg/CFR-2011-title14-vol2/pdf/CFR-2011-title14-vol2-sec91-155.pdf"
+     ]
+    }
+   ]
+  },
+  "pg_checkride": {
+   "sources": [
+    "https://www.faa.gov/training_testing/testing/acs/private_airplane_acs_6.pdf",
+    "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-A/section-61.43",
+    "https://fsims.faa.gov/wdocs/orders/8900_2.htm",
+    "https://www.faa.gov/documentlibrary/media/advisory_circular/ac_61-65J.pdf"
+   ],
+   "flags": [
+    {
+     "where": "beat 7",
+     "claim": "If a task isn't passed, you'll get a notice of disapproval, train a bit more, and retake only what's left.",
+     "verdict": "unclear",
+     "why": "ACS Appendix 1 and 14 CFR 61.43: failing a task fails the test; the Notice of Disapproval lists failed and untested Areas of Operation, and credit for passed areas only holds if the rest is passed within 60 days (61.43(f)). A retest also needs additional training and an instructor endorsement (61.49). 'Retake only what's left' is true only inside that window.",
+     "fix": "If a task isn't passed, you'll get a notice of disapproval. Train a bit more, get your instructor's sign-off, and if you retest within 60 days you only redo what's left.",
+     "fix_ja": "課目が合格しなかったら、不合格通知をもらうの。少し訓練して、教官のサインをもらって、60日以内にもう一度受ければ、残りの部分だけでいいんだよ。",
+     "sources": [
+      "https://www.faa.gov/training_testing/testing/acs/private_airplane_acs_6.pdf",
+      "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-A/section-61.43"
+     ]
+    }
+   ]
+  }
+ }
+}

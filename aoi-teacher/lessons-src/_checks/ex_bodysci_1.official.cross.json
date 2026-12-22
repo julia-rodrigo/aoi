@@ -1,0 +1,62 @@
+{
+ "file": "ex_bodysci_1",
+ "role": "official",
+ "answers": [
+  {
+   "id": "reference:bs_vit:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "The NIH Office of Dietary Supplements fact sheets describe most B vitamins as parts or precursors of coenzymes, not coenzymes themselves. Riboflavin is 'an essential component of two major coenzymes, FMN and FAD', niacin is converted to NAD, and thiamin acts as thiamin diphosphate. The original line is a common simplification, but the proposed fix is more accurate and just as friendly. NOTE: ods.od.nih.gov and ncbi.nlm.nih.gov could not be reached in this session, so this is based on known fact-sheet content and was not re-fetched.",
+   "sources": [
+    "https://ods.od.nih.gov/factsheets/Riboflavin-HealthProfessional/",
+    "https://ods.od.nih.gov/factsheets/Niacin-HealthProfessional/",
+    "https://ods.od.nih.gov/factsheets/Thiamin-HealthProfessional/"
+   ]
+  },
+  {
+   "id": "reference:bs_mol:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "The rings in sugars and in DNA are not all-carbon hexagons. Glucose's ring has one oxygen, DNA's sugar (deoxyribose) is a five-membered ring that includes an oxygen, and the DNA bases are nitrogen-containing rings (NHGRI calls them 'nitrogenous bases'). So 'rings like this' (six carbons) is wrong for these examples. The fix is correct and keeps the hexagon idea. NOTE: these hosts could not be reached in this session, so this was not re-fetched.",
+   "sources": [
+    "https://www.genome.gov/genetics-glossary/Nucleotide",
+    "https://www.genome.gov/genetics-glossary/Deoxyribonucleic-Acid-DNA",
+    "https://www.ncbi.nlm.nih.gov/books/n/glyco2/glossary/def-item/glossary.gl1-d155"
+   ]
+  },
+  {
+   "id": "scholarly:bs_mol:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "Same problem as reference:bs_mol:0. Sugar rings contain an oxygen and DNA base rings contain nitrogen, so they are not six-carbon rings. This fix is also correct ('often hexagons' is right: pyranose sugars and pyrimidines are six-membered). Either fix works, so the editor can pick one. NOTE: these hosts could not be reached in this session, so this was not re-fetched.",
+   "sources": [
+    "https://www.genome.gov/genetics-glossary/Nucleotide",
+    "https://www.ncbi.nlm.nih.gov/books/n/glyco2/glossary/def-item/glossary.gl1-d155"
+   ]
+  },
+  {
+   "id": "reference:bs_plate:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "The brain is about three-quarters water. Lipids are only about a tenth of its fresh weight, but roughly half or more of its dry weight, and most of that is in myelin (O'Brien and Sampson, J Lipid Res 1965, NIH-indexed). So 'much of your brain is made of fat' overstates things for the whole organ, while 'rich in fat, especially the coating around its nerves' is accurate. NOTE: pubmed could not be reached in this session, so this was not re-fetched.",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/5865382/"
+   ]
+  },
+  {
+   "id": "scholarly:bs_read:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "NIH ODS says UVB 'converts cutaneous 7-dehydrocholesterol to previtamin D3, which in turn becomes vitamin D3'. The ring-opening gives previtamin D3, and a heat-driven rearrangement then turns it into vitamin D3 (NCBI Endotext). The fix 'your body's warmth then turns it into vitamin D' is accurate, and quiz 2 ('Sunlight opens one of a molecule's rings') can stay. NOTE: ods.od.nih.gov and ncbi.nlm.nih.gov could not be reached in this session, so this was not re-fetched.",
+   "sources": [
+    "https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/",
+    "https://www.ncbi.nlm.nih.gov/books/NBK278935/"
+   ]
+  }
+ ]
+}

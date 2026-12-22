@@ -1,0 +1,97 @@
+{
+ "file": "ex_bodysci_1",
+ "role": "scholarly",
+ "flags": [
+  {
+   "where": "beat 3",
+   "claim": "Many vitamins work as coenzymes.",
+   "verdict": "unclear",
+   "why": "Reference sources say most vitamins (B1, B2, B6, B12, niacin, folate, pantothenic acid) are precursors that the body turns into coenzymes; only a few (e.g. vitamin C) act as coenzymes themselves. The beat implies the vitamin itself clicks onto the enzyme.",
+   "fix": "Many vitamins, especially the B vitamins, get turned into coenzymes. A coenzyme clicks onto an enzyme, one of your body's little machines, and helps it work, like a key that switches it on.",
+   "fix_ja": "多くのビタミン、とくにB群は、体の中で補酵素になるの。補酵素は、酵素っていう体の小さな機械にカチッとはまって、スイッチを入れる鍵みたいに、働きを助けるんだよ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cofactor_(biochemistry)",
+    "https://en.wikipedia.org/wiki/Vitamin"
+   ],
+   "id": "reference:bs_vit:0",
+   "role": "reference",
+   "lesson": "bs_vit"
+  },
+  {
+   "where": "beat 7",
+   "claim": "Six carbons can close into a ring, a hexagon. Rings like this are everywhere in biology, from sugars to the letters of your DNA.",
+   "verdict": "wrong",
+   "why": "The rings in sugars and DNA bases are not all-carbon hexagons. Glucose's ring (pyranose) is five carbons plus one oxygen; DNA's sugar, deoxyribose, is a five-membered ring of four carbons and one oxygen; the DNA bases (pyrimidines and purines) are rings containing nitrogen atoms.",
+   "fix": "Six carbons can close into a ring, a hexagon. Rings are everywhere in biology, though in sugars and the letters of your DNA, an oxygen or a nitrogen takes some of the corners.",
+   "fix_ja": "六つの炭素は、輪っか、六角形になれるの。生き物の中は輪だらけ。でも糖やDNAの文字の輪では、角のいくつかが酸素や窒素なんだよ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pyranose",
+    "https://en.wikipedia.org/wiki/Deoxyribose",
+    "https://en.wikipedia.org/wiki/Pyrimidine",
+    "https://en.wikipedia.org/wiki/Purine"
+   ],
+   "id": "reference:bs_mol:0",
+   "role": "reference",
+   "lesson": "bs_mol"
+  },
+  {
+   "where": "beat 6",
+   "claim": "Much of your brain is made of fat",
+   "verdict": "unclear",
+   "why": "Reference sources give the brain as about 12% lipid overall (it is mostly water), with the fat concentrated in myelin, which is 70-80% fat. The popular '60% fat' figure applies only to dry weight and could not be confirmed in reference works, so 'much of your brain' overstates it for the whole organ.",
+   "fix": "Fats aren't the enemy. Your brain is rich in fat, especially the coating around its nerves, and you need some fat to absorb vitamins A, D, E and K.",
+   "fix_ja": "脂質は敵じゃないよ。脳は脂が多くて、とくに神経をつつむ膜は脂がたっぷり。それに、ビタミンA、D、E、Kを吸収するにも脂が少し必要なの。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Brain_(as_food)",
+    "https://en.wikipedia.org/wiki/Talk:Brain/Archive_3"
+   ],
+   "id": "reference:bs_plate:0",
+   "role": "reference",
+   "lesson": "bs_plate"
+  },
+  {
+   "where": "beat 6",
+   "claim": "Every corner or line end is a carbon, and the hydrogens on carbon are left out to keep it tidy.",
+   "verdict": "unclear",
+   "why": "IUPAC Gold Book (skeletal formula): unlabelled vertices are carbon atoms; other atoms such as O and N are written as their chemical symbols, and they can sit at corners too (e.g. the oxygen in the vitamin C ring shown in the next lesson). 'Every corner' is only true of unlabelled ones.",
+   "fix": "Every corner or line end without a letter is a carbon. Other atoms, like O or N, are written as letters, and the hydrogens on carbon are left out to keep it tidy.",
+   "fix_ja": "文字のない角や線のはしは、全部炭素。OやNみたいなほかの原子は文字で書いて、炭素についた水素は、すっきりさせるために省略するよ。",
+   "sources": [
+    "https://goldbook.iupac.org/terms/view/08208",
+    "https://iupac.qmul.ac.uk/drawing/drawing.html"
+   ],
+   "id": "official:bs_mol:0",
+   "role": "official",
+   "lesson": "bs_mol"
+  },
+  {
+   "where": "beat 7",
+   "claim": "Six carbons can close into a ring, a hexagon. Rings like this are everywhere in biology, from sugars to the letters of your DNA.",
+   "verdict": "unclear",
+   "why": "Six-membered rings are common, but the ones in the cited examples are not six-carbon rings: a glucose (pyranose) ring closes through an oxygen (C-1–O–C-5, i.e. five carbons + one oxygen; NCBI Essentials of Glycobiology), the DNA bases' rings contain nitrogen atoms (pyrimidine ring = 4 C + 2 N), and DNA's sugar is a five-membered ring. Calling them 'rings like this' after 'six carbons' implies all-carbon hexagons.",
+   "fix": "Atoms can close into rings, often hexagons. Rings are everywhere in biology: a glucose ring is five carbons and one oxygen, and the letters of your DNA have rings with nitrogen in them.",
+   "fix_ja": "原子は、輪っかになれるの。よくあるのは六角形。輪は生き物のあちこちにあって、ブドウ糖の輪は炭素五つと酸素一つ、DNAの文字の輪には窒素も入っているんだよ。",
+   "sources": [
+    "https://ncbi.nlm.nih.gov/books/NBK579981",
+    "https://open.lib.umn.edu/introbio/chapter/geneticsdna/"
+   ],
+   "id": "official:bs_mol:1",
+   "role": "official",
+   "lesson": "bs_mol"
+  },
+  {
+   "where": "quiz 3",
+   "claim": "In a skeleton drawing, what is at each corner?",
+   "verdict": "unclear",
+   "why": "Same issue as beat 6: per IUPAC only unlabelled vertices are carbon; a corner labelled O or N is that atom.",
+   "fix": "In a skeleton drawing, what is at each unlabelled corner?",
+   "fix_ja": "",
+   "sources": [
+    "https://goldbook.iupac.org/terms/view/08208"
+   ],
+   "id": "official:bs_mol:2",
+   "role": "official",
+   "lesson": "bs_mol"
+  }
+ ]
+}

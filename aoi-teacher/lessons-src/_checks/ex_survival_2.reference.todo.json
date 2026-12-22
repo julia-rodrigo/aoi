@@ -1,0 +1,85 @@
+{
+ "file": "ex_survival_2",
+ "role": "reference",
+ "flags": [
+  {
+   "where": "beat 7",
+   "claim": "避難場所 is an open evacuation area",
+   "verdict": "unclear",
+   "why": "The Cabinet Office defines 指定緊急避難場所 as a place OR facility you flee to urgently to protect your life from a specific hazard (flood, tsunami, landslide, quake). Many are open spaces such as parks, but tsunami evacuation buildings and other facilities are also 避難場所, so 'open area' is an oversimplification. The key difference from 避難所 is 'flee to right away' vs 'stay for a while'.",
+   "fix": "Learn your local signs: 避難場所 is where you run to right away to be safe (like a big park or a tall building), and 避難所 is a shelter where people can stay. For typhoons, stay indoors away from windows.",
+   "fix_ja": "近所の看板を覚えておこう。避難場所は、危ないときにすぐ逃げて命を守る場所（広い公園や高い建物など）。避難所は、しばらく泊まれるところ。台風のときは、窓から離れて家の中にいようね。",
+   "sources": [
+    "https://www.bousai.go.jp/taisaku/pdf/hinanjo_02.pdf",
+    "https://www.bousai.go.jp/kaigirep/hakusho/h27/honbun/1b_1s_02_02.html",
+    "https://www.gsi.go.jp/bousaichiri/hinanbasho.html"
+   ],
+   "id": "official:sv_quake:0",
+   "role": "official",
+   "lesson": "sv_quake"
+  },
+  {
+   "where": "quiz 3",
+   "claim": "避難場所 is an open evacuation area.",
+   "verdict": "unclear",
+   "why": "Same as beat 7: per the Cabinet Office, 指定緊急避難場所 can be a facility (e.g. a tsunami evacuation building) as well as an open space; what defines it is urgent, life-saving evacuation rather than staying.",
+   "fix": "避難場所 is where you run to right away to be safe.",
+   "fix_ja": "",
+   "sources": [
+    "https://www.bousai.go.jp/taisaku/pdf/hinanjo_02.pdf",
+    "https://www.gsi.go.jp/bousaichiri/hinanbasho.html"
+   ],
+   "id": "official:sv_quake:1",
+   "role": "official",
+   "lesson": "sv_quake"
+  },
+  {
+   "where": "beat 5",
+   "claim": "Japan has them in stations, schools and many convenience stores.",
+   "verdict": "unclear",
+   "why": "Stations and schools are well supported (school coverage near 100%; stations are the commonest place public AEDs are used). For convenience stores, sources show only partial roll-outs through local agreements (e.g. 50 stores in Shinjuku from 2025; Kashiwa says not every store has one). No source supports 'many' nationwide.",
+   "fix": "Send someone for an AED. Japan has them in stations, schools and lots of public places, and some convenience stores too. Switch it on and it talks you through every step.",
+   "fix_ja": "だれかにAEDを持ってきてもらおう。日本では駅や学校、いろいろな公共の場所にあって、置いてあるコンビニもあるよ。電源を入れたら、やり方を声で教えてくれるの。",
+   "sources": [
+    "https://ir.library.osaka-u.ac.jp/repo/ouka/all/93356/IEEEIntConfCybern,CYBCONF_45.pdf",
+    "https://www.city.shinjuku.lg.jp/whatsnew/pub/2025/0701-01.html",
+    "https://www.city.kashiwa.lg.jp/kyukyu/fdk/anshinjoho/aed/201.html",
+    "https://www.city.ota.tokyo.jp/seikatsu/hoken/iryokikan_hoka/aed/setchi-kyoutei_20200116.html"
+   ],
+   "id": "scholarly:sv_aid:0",
+   "role": "scholarly",
+   "lesson": "sv_aid"
+  },
+  {
+   "where": "beat 7",
+   "claim": "避難場所 is an open evacuation area",
+   "verdict": "unclear",
+   "why": "The Cabinet Office defines a 指定緊急避難場所 as a place you flee to right away to save your life from a specific danger (tsunami, fire, flood...), not necessarily an open space: tsunami evacuation buildings are 避難場所 too. 'Open area' fits only some (e.g. 広域避難場所 parks). The 避難所 part is right.",
+   "fix": "Learn your local signs: 避難場所 is where you run to right away to be safe, and 避難所 is a shelter where people can stay. For typhoons, stay indoors away from windows.",
+   "fix_ja": "近所の看板を覚えておこう。避難場所は、命を守るためにすぐ逃げる場所。避難所は、しばらく泊まれるところ。台風のときは、窓から離れて家の中にいようね。",
+   "sources": [
+    "https://www.bousai.go.jp/taisaku/pdf/hinanjo_02.pdf",
+    "https://www.bousai.go.jp/taisaku/hinanbasyo.html",
+    "https://www.bousai.go.jp/kaigirep/hakusho/r06/honbun/1b_1s_02_03.html"
+   ],
+   "id": "scholarly:sv_quake:0",
+   "role": "scholarly",
+   "lesson": "sv_quake"
+  },
+  {
+   "where": "quiz 3",
+   "claim": "避難場所 is an open evacuation area.",
+   "verdict": "unclear",
+   "why": "Same as beat 7: a 避難場所 is a place to flee to right away for safety, and it can be a building (e.g. a tsunami evacuation building), not only an open area.",
+   "fix": "避難場所 is where you run to right away to be safe.",
+   "fix_ja": "",
+   "sources": [
+    "https://www.bousai.go.jp/taisaku/pdf/hinanjo_02.pdf",
+    "https://www.bousai.go.jp/kaigirep/hakusho/r06/honbun/1b_1s_02_03.html"
+   ],
+   "id": "scholarly:sv_quake:1",
+   "role": "scholarly",
+   "lesson": "sv_quake"
+  }
+ ]
+}

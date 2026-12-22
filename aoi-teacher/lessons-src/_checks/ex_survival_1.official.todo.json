@@ -1,0 +1,117 @@
+{
+ "file": "ex_survival_1",
+ "role": "official",
+ "flags": [
+  {
+   "where": "beat 6",
+   "claim": "In bright sun, the WHO's SODIS method works",
+   "verdict": "wrong",
+   "why": "SODIS is not a WHO method: the principle was found by Aftim Acra (American University of Beirut, 1984) and the method was developed and spread by the Swiss institute Eawag/Sandec. The WHO only lists it among acceptable household treatments (and that endorsement could not be confirmed from a WHO page). The 6 hours / 2 days figures are right (Eawag: 2 days when the sky is more than half cloudy).",
+   "fix": "In bright sun, the SODIS method works: fill a clear plastic bottle, lay it in full sun for six hours, or two days if it's cloudy.",
+   "fix_ja": "晴れていれば、SODISっていう方法もあるよ。透明なペットボトルに水を入れて、直射日光に6時間。くもりなら2日間置くの。",
+   "sources": [
+    "https://eawag.ch/en/department/sandec/projects/swp/solar-water-disinfection-sodis",
+    "https://en.wikipedia.org/wiki/Solar_water_disinfection",
+    "https://www.eawag.ch/fileadmin/Domain1/Abteilungen/sandec/publikationen/SWP/SODIS_manual_2016.pdf"
+   ],
+   "id": "reference:sv_water:0",
+   "role": "reference",
+   "lesson": "sv_water"
+  },
+  {
+   "where": "beat 3",
+   "claim": "The cold ground steals heat fastest.",
+   "verdict": "unclear",
+   "why": "Contact with cold ground is a real route of heat loss (Mayo advises insulating a person from the ground), but medical references say most body heat is lost by radiation from uncovered skin, and wind and wet clothing also speed loss sharply. 'Fastest' is not supported.",
+   "fix": "Sitting on cold ground pulls heat out of you fast. Sit on your pack, branches or leaves, and get out of the wind.",
+   "fix_ja": "冷たい地面にじかに座ると、どんどん体温がうばわれるの。リュックや枝や葉っぱの上に座って、風をよけようね。",
+   "sources": [
+    "https://mayoclinic.org/diseases-conditions/hypothermia/symptoms-causes/syc-20352682",
+    "https://en.wikipedia.org/wiki/Hypothermia"
+   ],
+   "id": "reference:sv_warm:0",
+   "role": "reference",
+   "lesson": "sv_warm"
+  },
+  {
+   "where": "beat 6",
+   "claim": "Heatstroke, 熱中症, brings dizziness, a headache and confusion.",
+   "verdict": "wrong",
+   "why": "熱中症 is the umbrella term for heat illness (heat cramps, heat exhaustion, heatstroke, etc.), not heatstroke itself; heatstroke is 熱射病, the most severe form. The listed symptoms span the whole range (dizziness/headache = milder heat illness, confusion = heatstroke), so 'heat illness' is the accurate gloss. The Japanese line already says 熱中症 and is fine.",
+   "fix": "Heat is just as dangerous. Heat illness, 熱中症, brings dizziness, a headache and confusion. Get into shade, cool the neck, armpits and groin, and sip water with a little salt.",
+   "fix_ja": "",
+   "sources": [
+    "https://anzeninfo.mhlw.go.jp/yougo/yougo09_1.html",
+    "https://www.msdmanuals.com/ja-jp/professional/22-外傷と中毒/熱中症/熱射病",
+    "https://www.msdmanuals.com/professional/injuries-poisoning/heat-illness/heatstroke"
+   ],
+   "id": "reference:sv_warm:1",
+   "role": "reference",
+   "lesson": "sv_warm"
+  },
+  {
+   "where": "beat 6",
+   "claim": "In bright sun, the WHO's SODIS method works",
+   "verdict": "wrong",
+   "why": "SODIS was not created by the WHO. Researchers at Eawag/Sandec, the Swiss Federal Institute of Aquatic Science and Technology, designed the standard method in the 1990s, and Eawag still coordinates it. The WHO lists it as one workable household water treatment. The exposure times are right: at least 6 hours in sun, or 2 days if more than half the sky is cloudy.",
+   "fix": "In bright sun, the SODIS method, which the WHO recommends, works: fill a clear plastic bottle, lay it in full sun for six hours, or two days if it's cloudy.",
+   "fix_ja": "晴れていれば、WHOもすすめているSODISっていう方法もあるよ。透明なペットボトルに水を入れて、直射日光に6時間。くもりなら2日間置くの。",
+   "sources": [
+    "https://eawag.ch/en/department/sandec/projects/swp/solar-water-disinfection-sodis",
+    "https://www.eawag.ch/fileadmin/Domain1/Abteilungen/sandec/publikationen/SWP/SODIS_manual_2016.pdf",
+    "https://akvopedia.org/wiki/Sodis"
+   ],
+   "id": "scholarly:sv_water:0",
+   "role": "scholarly",
+   "lesson": "sv_water"
+  },
+  {
+   "where": "beat 3",
+   "claim": "The cold ground steals heat fastest.",
+   "verdict": "unclear",
+   "why": "Everyone agrees you should insulate yourself from cold ground, but no source says the ground is the fastest way to lose heat. Princeton Outdoor Action says conduction is usually only about 2% of total heat loss. A 2025 study (Int J Emerg Med) found contact with the ground caused about one-fifth of heat loss. Wind and wet clothing are also major routes.",
+   "fix": "Cold ground pulls heat out of you quickly. Sit on your pack, branches or leaves, and get out of the wind.",
+   "fix_ja": "冷たい地面は、どんどん体温をうばうの。リュックや枝や葉っぱの上に座って、風をよけようね。",
+   "sources": [
+    "https://princeton.edu/~oa/safety/hypocold",
+    "https://link.springer.com/article/10.1186/s12245-025-01034-8",
+    "https://www.nols.edu/?p=745983"
+   ],
+   "id": "scholarly:sv_warm:0",
+   "role": "scholarly",
+   "lesson": "sv_warm"
+  },
+  {
+   "where": "beat 6",
+   "claim": "Heatstroke, 熱中症, brings dizziness, a headache and confusion.",
+   "verdict": "unclear",
+   "why": "In Japanese medical and government usage (MHLW, JMA), 熱中症 is the umbrella term for all heat illness. Heatstroke (熱射病) is only its most severe form, marked by central nervous system problems such as confusion. Dizziness and headache are also signs of milder heat illness. NHK and other media often translate 熱中症 as 'heatstroke', so this is a common usage but not a precise one.",
+   "fix": "Heat illness, 熱中症, brings dizziness and a headache, and in serious cases confusion.",
+   "fix_ja": "暑さも同じくらい危ないの。熱中症になると、めまいや頭痛、重いときはぼんやりしてくるよ。",
+   "sources": [
+    "https://anzeninfo.mhlw.go.jp/yougo/yougo09_1.html",
+    "https://www.jma.go.jp/jma/kishou/know/yougo_hp/nettyusho.html",
+    "https://www.msdmanuals.com/ja-jp/professional/22-外傷と中毒/熱中症/熱射病"
+   ],
+   "id": "scholarly:sv_warm:1",
+   "role": "scholarly",
+   "lesson": "sv_warm"
+  },
+  {
+   "where": "beat 6",
+   "claim": "Get into shade, cool the neck, armpits and groin, and sip water with a little salt.",
+   "verdict": "unclear",
+   "why": "The cooling sites are right (Tokyo Fire Department, MOE manual). But Japanese official first-aid guidance gives water and salt only to someone who is alert and can drink by themselves. Someone who is confused or unresponsive needs an ambulance and cooling, not drinks, because of the choking risk. This beat lists confusion and then says to sip, so it could mislead.",
+   "fix": "Get into shade, cool the neck, armpits and groin, and if they can drink by themselves, sip water with a little salt.",
+   "fix_ja": "日かげに入って、首、わきの下、足の付け根を冷やして、自分で飲めるなら、塩分の入った水を少しずつ飲もうね。",
+   "sources": [
+    "https://www.wbgt.env.go.jp/pdf/envman/full.pdf",
+    "https://www.tfd.metro.tokyo.lg.jp/content/000026712.pdf",
+    "https://www.pref.ibaraki.jp/nourinsuisan/nishinourin/keiei/documents/20230623necyuusyoutaisaku.pdf"
+   ],
+   "id": "scholarly:sv_warm:2",
+   "role": "scholarly",
+   "lesson": "sv_warm"
+  }
+ ]
+}

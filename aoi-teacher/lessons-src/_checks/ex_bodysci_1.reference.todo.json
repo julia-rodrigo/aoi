@@ -1,0 +1,81 @@
+{
+ "file": "ex_bodysci_1",
+ "role": "reference",
+ "flags": [
+  {
+   "where": "beat 6",
+   "claim": "Every corner or line end is a carbon, and the hydrogens on carbon are left out to keep it tidy.",
+   "verdict": "unclear",
+   "why": "IUPAC Gold Book (skeletal formula): unlabelled vertices are carbon atoms; other atoms such as O and N are written as their chemical symbols, and they can sit at corners too (e.g. the oxygen in the vitamin C ring shown in the next lesson). 'Every corner' is only true of unlabelled ones.",
+   "fix": "Every corner or line end without a letter is a carbon. Other atoms, like O or N, are written as letters, and the hydrogens on carbon are left out to keep it tidy.",
+   "fix_ja": "文字のない角や線のはしは、全部炭素。OやNみたいなほかの原子は文字で書いて、炭素についた水素は、すっきりさせるために省略するよ。",
+   "sources": [
+    "https://goldbook.iupac.org/terms/view/08208",
+    "https://iupac.qmul.ac.uk/drawing/drawing.html"
+   ],
+   "id": "official:bs_mol:0",
+   "role": "official",
+   "lesson": "bs_mol"
+  },
+  {
+   "where": "beat 7",
+   "claim": "Six carbons can close into a ring, a hexagon. Rings like this are everywhere in biology, from sugars to the letters of your DNA.",
+   "verdict": "unclear",
+   "why": "Six-membered rings are common, but the ones in the cited examples are not six-carbon rings: a glucose (pyranose) ring closes through an oxygen (C-1–O–C-5, i.e. five carbons + one oxygen; NCBI Essentials of Glycobiology), the DNA bases' rings contain nitrogen atoms (pyrimidine ring = 4 C + 2 N), and DNA's sugar is a five-membered ring. Calling them 'rings like this' after 'six carbons' implies all-carbon hexagons.",
+   "fix": "Atoms can close into rings, often hexagons. Rings are everywhere in biology: a glucose ring is five carbons and one oxygen, and the letters of your DNA have rings with nitrogen in them.",
+   "fix_ja": "原子は、輪っかになれるの。よくあるのは六角形。輪は生き物のあちこちにあって、ブドウ糖の輪は炭素五つと酸素一つ、DNAの文字の輪には窒素も入っているんだよ。",
+   "sources": [
+    "https://ncbi.nlm.nih.gov/books/NBK579981",
+    "https://open.lib.umn.edu/introbio/chapter/geneticsdna/"
+   ],
+   "id": "official:bs_mol:1",
+   "role": "official",
+   "lesson": "bs_mol"
+  },
+  {
+   "where": "quiz 3",
+   "claim": "In a skeleton drawing, what is at each corner?",
+   "verdict": "unclear",
+   "why": "Same issue as beat 6: per IUPAC only unlabelled vertices are carbon; a corner labelled O or N is that atom.",
+   "fix": "In a skeleton drawing, what is at each unlabelled corner?",
+   "fix_ja": "",
+   "sources": [
+    "https://goldbook.iupac.org/terms/view/08208"
+   ],
+   "id": "official:bs_mol:2",
+   "role": "official",
+   "lesson": "bs_mol"
+  },
+  {
+   "where": "beat 7",
+   "claim": "Six carbons can close into a ring, a hexagon. Rings like this are everywhere in biology, from sugars to the letters of your DNA.",
+   "verdict": "unclear",
+   "why": "Six-carbon rings exist (e.g. benzene, cyclohexane), but the examples given are not all-carbon rings: the glucose ring (pyranose) is five carbons plus one oxygen, and the DNA bases' rings contain nitrogen atoms (pyrimidines have two N in a six-membered ring; purines are a fused 6+5 ring with four N). 'Rings like this' implies six-carbon rings, which is misleading.",
+   "fix": "Atoms can close into rings, often hexagons. Rings like this are everywhere in biology: a sugar's ring has an oxygen in it, and the letters of your DNA have rings with nitrogen.",
+   "fix_ja": "原子は輪っかになれるの。六角形が多いよ。こういう輪は生き物のあちこちにあって、糖の輪には酸素が、DNAの文字の輪には窒素が入っているんだよ。",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/n/glyco2/glossary/def-item/glossary.gl1-d155",
+    "https://www.mun.ca/biology/scarr/Nitrogenous_bases.html",
+    "https://www.bch.cuhk.edu.hk/vr_biomolecules/purine-and-pyrimidine-base.html"
+   ],
+   "id": "scholarly:bs_mol:0",
+   "role": "scholarly",
+   "lesson": "bs_mol"
+  },
+  {
+   "where": "beat 5",
+   "claim": "Sunlight snaps one ring open, and that makes vitamin D.",
+   "verdict": "unclear",
+   "why": "Simplified to the point of being slightly off: UVB opening the B ring of 7-dehydrocholesterol makes previtamin D3, which then turns into vitamin D3 by a heat-driven rearrangement in the skin over a couple of days. The ring-opening step itself does not directly yield vitamin D.",
+   "fix": "Sunlight snaps one ring open, and your body's warmth then turns it into vitamin D.",
+   "fix_ja": "日光が輪を一つパチンと開いて、それから体のあたたかさでビタミンDに変わるんだよ。",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/6265564/",
+    "https://pubmed.ncbi.nlm.nih.gov/3030826/"
+   ],
+   "id": "scholarly:bs_read:0",
+   "role": "scholarly",
+   "lesson": "bs_read"
+  }
+ ]
+}

@@ -265,7 +265,7 @@
       "rows": [
        [
         "AD 6",
-        "Rome's vigiles: fire and night watch"
+        "Rome's vigiles: fire, night watch"
        ],
        [
         "1600s",
@@ -368,7 +368,7 @@
      "visual": {
       "type": "stat",
       "big": "1829",
-      "label": "London's Metropolitan Police begins",
+      "label": "London's Metropolitan Police born",
       "sub": "about 1,000 officers; first patrol 29 Sept",
       "emo": "👮",
       "col": "#5cc8ff"
@@ -566,7 +566,7 @@
       "t2": "Gendarmerie",
       "l2": [
        "Military status",
-       "Countryside, small towns",
+       "Rural, small towns",
        "About 95% of territory"
       ]
      }
@@ -1041,14 +1041,14 @@
       "type": "vs",
       "t1": "Stay unarmed",
       "l1": [
-       "Fits policing by consent",
+       "Fits consent ideal",
        "Calmer encounters",
        "Most officers prefer"
       ],
       "t2": "Arm everyone",
       "l2": [
        "More protection",
-       "Faster response",
+       "Ready for gun threats",
        "Some officers want"
       ]
      }
@@ -1338,8 +1338,8 @@
    "blurb_ja": "カナダの騎馬警察、オーストラリアの州警察、ドイツの州警察など。国がちがえば、警察のしくみもちがうんだ。",
    "beats": [
     {
-     "text": "Countries organise police in different ways, often shaped by their history and by how power is shared between national and local government.",
-     "ja": "国によって、警察のつくり方はいろいろなんだ。その国の歴史や、国と地方で権限をどう分けているかで決まることが多いよ。",
+     "text": "Countries organise police in different ways, shaped by history and how power is shared. National systems coordinate easily, while local forces are often closer to local needs.",
+     "ja": "国によって、警察のつくり方はいろいろなんだ。その国の歴史や、権限の分け方で決まるよ。国全体の警察は連携しやすくて、地域の警察は地元のニーズに近いことが多いんだ。",
      "visual": {
       "type": "vs",
       "t1": "Centralised",
@@ -1443,7 +1443,7 @@
       "t2": "Federal level",
       "l2": [
        "Federal Police",
-       "Borders, airports, rail",
+       "Borders, airports",
        "BKA: serious crime"
       ]
      }
@@ -1832,11 +1832,41 @@
     },
     {
      "text": "Good detectives keep an open mind. A well-known danger is tunnel vision: deciding too early who did it, then overlooking evidence that points somewhere else.",
-     "ja": "いい刑事は、先入観を持たないんだ。よく知られた落とし穴が「トンネル・ビジョン」。だれが犯人かを早く決めすぎて、ほかを指す証拠を見落としちゃうことだよ。"
+     "ja": "いい刑事は、先入観を持たないんだ。よく知られた落とし穴が「トンネル・ビジョン」。だれが犯人かを早く決めすぎて、ほかを指す証拠を見落としちゃうことだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Open mind",
+      "l1": [
+       "Test every theory",
+       "Follow all evidence",
+       "Rule people out"
+      ],
+      "t2": "Tunnel vision",
+      "l2": [
+       "Decide too early",
+       "Ignore other clues",
+       "Risk wrong person"
+      ]
+     }
     },
     {
      "text": "Witness memory is fragile. The cognitive interview, developed by psychologists in the 1980s, helps witnesses recall more by letting them talk freely and mentally return to the scene.",
-     "ja": "目撃者の記憶は、こわれやすいものなんだ。1980年代に心理学者がつくった「認知面接」では、目撃者に自由に話してもらって、頭の中で現場に戻ってもらうことで、もっと思い出しやすくするんだよ。"
+     "ja": "目撃者の記憶は、こわれやすいものなんだ。1980年代に心理学者がつくった「認知面接」では、目撃者に自由に話してもらって、頭の中で現場に戻ってもらうことで、もっと思い出しやすくするんだよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Cognitive method",
+        "e": "🧠",
+        "facts": [
+         "From the 1980s",
+         "Witness talks freely",
+         "Recall the scene"
+        ],
+        "c": "#b9a4ff"
+       }
+      ]
+     }
     },
     {
      "text": "Line-ups must be run carefully, because honest witnesses can pick the wrong person. Mistaken identification has played a part in many wrongful convictions later overturned by DNA evidence.",
@@ -3165,7 +3195,7 @@
         "e": "🕊️",
         "facts": [
          "Slow things down",
-         "Talk, listen, give space"
+         "Talk, listen, wait"
         ],
         "c": "#06d6a0"
        }

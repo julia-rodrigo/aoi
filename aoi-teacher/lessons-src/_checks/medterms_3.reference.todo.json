@@ -1,0 +1,48 @@
+{
+ "file": "medterms_3",
+ "role": "reference",
+ "flags": [
+  {
+   "where": "beat 4",
+   "claim": "you show your hokenshō, insurance card, which is now usually your My Number Card",
+   "verdict": "unclear",
+   "why": "MHLW: the old paper health insurance cards (健康保険証) stopped being issued on 2 Dec 2024 and their validity ended on 1 Dec 2025. At reception you now show your My Number Card registered as an insurance card (マイナ保険証), or a 資格確認書 (eligibility certificate) if you don't use one. Saying the hokenshō is 'usually' the My Number Card suggests the old card is still in use. People still say hokenshō in everyday speech, so the word itself is fine.",
+   "fix": "At the uketsuke, reception, you show your insurance: these days that's your My Number Card (maina hokenshō), or a shikaku kakuninsho certificate if you don't use one. Then you fill in a monshinhyō, a questionnaire, and wait for your shinsatsu, the exam.",
+   "fix_ja": "受付で保険の確認をするよ。今はマイナンバーカード（マイナ保険証）を見せるのが基本で、持っていない人は資格確認書を見せるんだ。それから問診票を書いて、診察を待つよ。",
+   "sources": [
+    "https://www.mhlw.go.jp/stf/newpage_08277.html"
+   ],
+   "id": "official:md_japan:0",
+   "role": "official",
+   "lesson": "md_japan"
+  },
+  {
+   "where": "beat 6",
+   "claim": "A harmful or unexpected reaction is called an adverse reaction or adverse event.",
+   "verdict": "unclear",
+   "why": "MSD Manual defines adverse drug reactions as 'any unwanted effects of drugs'; the standard definition is a harmful, unintended response. Being merely 'unexpected' does not make a reaction adverse (an unexpected harmless effect is not an adverse reaction), so 'or unexpected' is not supported.",
+   "fix": "A harmful or unwanted reaction is called an adverse reaction or adverse event.",
+   "fix_ja": "有害な、または望ましくない反応は、アドヴァース・リアクション、有害反応って呼ばれるんだ。",
+   "sources": [
+    "https://www.msdmanuals.com/home/drugs/overview-of-medications/adverse-drug-reactions"
+   ],
+   "id": "scholarly:md_pharm:0",
+   "role": "scholarly",
+   "lesson": "md_pharm"
+  },
+  {
+   "where": "visual 6",
+   "claim": "harmful or unexpected",
+   "verdict": "unclear",
+   "why": "Same as beat 6: adverse reactions are defined as unwanted/harmful effects, not simply unexpected ones.",
+   "fix": "harmful or unwanted",
+   "fix_ja": "",
+   "sources": [
+    "https://www.msdmanuals.com/home/drugs/overview-of-medications/adverse-drug-reactions"
+   ],
+   "id": "scholarly:md_pharm:1",
+   "role": "scholarly",
+   "lesson": "md_pharm"
+  }
+ ]
+}

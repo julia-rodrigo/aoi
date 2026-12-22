@@ -1,0 +1,126 @@
+{
+ "file": "ex_ppl_3",
+ "role": "scholarly",
+ "lessons": {
+  "regs": {
+   "sources": [
+    "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61",
+    "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-91",
+    "https://www.faa.gov/licenses_certificates/airmen_certification/basic_med",
+    "https://www.aopa.org/advocacy/pilots/medical/basicmed/basicmed-overview-faqs"
+   ],
+   "flags": []
+  },
+  "airspace": {
+   "sources": [
+    "https://www.faa.gov/sites/faa.gov/files/17_phak_ch15.pdf",
+    "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_2.html",
+    "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_5.html",
+    "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_1.html",
+    "https://www.flyingmag.com/trumps-faa-puts-men-back-in-notams/",
+    "https://avweb.com/aviation-news/notams-back-to-notice-to-airmen/"
+   ],
+   "flags": [
+    {
+     "where": "quiz 20",
+     "claim": "NOTAMs (Notices to Air Missions, formerly Notices to Airmen) are used to inform pilots of:",
+     "verdict": "wrong",
+     "why": "The name is out of date. The FAA changed 'Notice to Airmen' to 'Notice to Air Missions' in December 2021, but changed it back to 'Notice to Airmen' on February 10, 2025. The current AIM (para 5-1-3) is titled 'Notice to Airmen (NOTAM) System'.",
+     "fix": "NOTAMs (Notices to Airmen, called Notices to Air Missions from 2021 to 2025) are used to inform pilots of:",
+     "fix_ja": "",
+     "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_1.html",
+      "https://www.flyingmag.com/trumps-faa-puts-men-back-in-notams/",
+      "https://avweb.com/aviation-news/notams-back-to-notice-to-airmen/"
+     ]
+    }
+   ]
+  },
+  "wx": {
+   "sources": [
+    "https://www.faa.gov/sites/faa.gov/files/14_phak_ch12.pdf",
+    "https://www.faa.gov/sites/faa.gov/files/15_phak_ch13.pdf",
+    "https://ntrs.nasa.gov/citations/19840061121",
+    "https://www.aopa.org/news-and-media/all-news/2018/july/flight-training-magazine/feel-the-heat"
+   ],
+   "flags": []
+  },
+  "aero": {
+   "sources": [
+    "https://www.faa.gov/sites/faa.gov/files/06_phak_ch4.pdf",
+    "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5.pdf",
+    "https://www.aopa.org/news-and-media/all-news/2005/march/flight-training-magazine/stall-recovery",
+    "https://openstax.org/books/college-physics-2e/pages/12-2-bernoullis-equation"
+   ],
+   "flags": [
+    {
+     "where": "ja 4",
+     "claim": "急旋回中なら、速い速度でも失速するんだ。",
+     "verdict": "unclear",
+     "why": "The English says a stall CAN happen at high speed in a steep turn (if the critical angle of attack is exceeded). The Japanese says it DOES stall at high speed in a steep turn, which is stronger than the English and than the sources (a stall happens only when the critical angle is exceeded).",
+     "fix": "",
+     "fix_ja": "失速は、翼の臨界迎え角を超えると起きるの。どんな速度でも、どんな姿勢でも起きるよ。急旋回中なら、速い速度でも失速することがあるんだ。",
+     "sources": [
+      "https://www.aopa.org/news-and-media/all-news/2005/march/flight-training-magazine/stall-recovery",
+      "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5.pdf"
+     ]
+    }
+   ]
+  },
+  "sys": {
+   "sources": [
+    "https://www.faa.gov/sites/faa.gov/files/09_phak_ch7.pdf",
+    "https://www.faa.gov/regulationspolicies/handbooksmanuals/aviation/phak/chapter-6-flight-controls",
+    "https://www.aopa.org/news-and-media/all-news/2016/june/10/training-tip-the-ice-of-summer",
+    "https://data.ntsb.gov/Docket/Document/docBLOB?FileExtension=.PDF&FileName=FAA+Advisory+Circular+--+Engine+Induction+System+Icing-Master.PDF&ID=40408010"
+   ],
+   "flags": [
+    {
+     "where": "quiz 6",
+     "claim": "Flaps increase the wing's effective camber and area, increasing lift at a given airspeed and adding drag, which allows slower, steeper approaches.",
+     "verdict": "unclear",
+     "why": "The FAA handbook says all common flaps increase camber, but only some types (Fowler flaps) also increase wing area; plain, split and simple slotted flaps do not. Saying all flaps add area overstates it.",
+     "fix": "Flaps increase the wing's camber (and some types, like Fowler flaps, also add wing area), increasing lift at a given airspeed and adding drag, which allows slower, steeper approaches.",
+     "fix_ja": "",
+     "sources": [
+      "https://www.faa.gov/regulationspolicies/handbooksmanuals/aviation/phak/chapter-6-flight-controls"
+     ]
+    },
+    {
+     "where": "quiz 18",
+     "claim": "allowing gravity to feed fuel to the carburetor or fuel injection system, often with a pump as a backup.",
+     "verdict": "unclear",
+     "why": "The FAA handbook describes the gravity-feed system as fuel flowing by gravity from wing tanks into the carburetor, and says fuel pumps are installed when gravity cannot be used (such as in low-wing airplanes). It does not describe a backup pump as typical of gravity-feed systems, and fuel-injected engines need a pump to supply fuel under pressure.",
+     "fix": "In many high-wing designs, the fuel tanks in the wings sit above the engine, so gravity carries fuel down to the carburetor; when gravity cannot do the job, as in most low-wing airplanes, fuel pumps are used.",
+     "fix_ja": "",
+     "sources": [
+      "https://www.faa.gov/sites/faa.gov/files/09_phak_ch7.pdf"
+     ]
+    }
+   ]
+  },
+  "perf": {
+   "sources": [
+    "https://www.faa.gov/sites/faa.gov/files/12_phak_ch10.pdf",
+    "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+    "https://www.aopa.org/news-and-media/all-news/2018/july/flight-training-magazine/feel-the-heat",
+    "https://www.aopa.org/news-and-media/all-news/2019/august/pilot/performance-reality-check",
+    "https://www.scientificamerican.com/article/airlines-grapple-with-flights-delayed-by-climate-fueled-heat/"
+   ],
+   "flags": [
+    {
+     "where": "quiz 25",
+     "claim": "Published performance figures are typically achieved by a new aircraft in top mechanical condition, flown by a skilled test pilot under precise technique",
+     "verdict": "unclear",
+     "why": "Sources agree the figures come from test flights in a new aircraft in good condition, but they disagree on the piloting: AOPA describes company test pilots in ideal conditions, while the FAA Pilot's Handbook says the test flights use 'average piloting skills' under normal operating conditions. The 'skilled test pilot under precise technique' wording is not supported by both.",
+     "fix": "Published performance figures come from test flights in a new aircraft with the airframe and engine in good condition; an older aircraft flown day to day often does somewhat worse, so prudent pilots add a safety margin.",
+     "fix_ja": "",
+     "sources": [
+      "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf",
+      "https://www.aopa.org/news-and-media/all-news/2019/august/pilot/performance-reality-check"
+     ]
+    }
+   ]
+  }
+ }
+}

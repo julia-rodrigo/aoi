@@ -1,0 +1,96 @@
+{
+ "file": "ex_ppl_3",
+ "role": "reference",
+ "answers": [
+  {
+   "id": "official:regs:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "14 CFR 91.417(b)(1) says records of maintenance and of 100-hour/annual inspections are kept 'until the work is repeated or superseded by other work or for 1 year after the work is performed', and (b)(2) says total time, life-limited parts, current inspection status and AD status are kept and transferred with the aircraft when sold. The '12 months' distractor partly matches the real rule, so the proposed explanation and a clearly wrong distractor are right.",
+   "sources": [
+    "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-91/subpart-E/section-91.417"
+   ]
+  },
+  {
+   "id": "official:airspace:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "Wikipedia's NOTAM article: the FAA, ICAO and EASA use 'notice to airmen'; 'From December 2021 until February 2025, the meaning of the acronym was modified to \"Notice to Air Missions\" in the United States.' So 'Air Missions' is the former name, not the current one, and the fix is accurate.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/NOTAM"
+   ]
+  },
+  {
+   "id": "official:aero:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "失速は、翼の臨界迎え角を超えると起きるの。どんな速度でも、どんな姿勢でも起きるよ。急旋回中なら、速い速度でも失速することがあるんだ。",
+   "why": "The English is correct (a stall happens whenever the critical angle of attack is exceeded, at any airspeed or attitude). Only the Japanese is off: '失速するんだ' says it always stalls; '失速することがあるんだ' matches the English 'can occur'. The English needs no change.",
+   "sources": [
+    "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5.pdf"
+   ]
+  },
+  {
+   "id": "official:sys:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "PHAK ch. 7: the ammeter shows whether the alternator is producing enough power and whether the battery is charging or discharging; the loadmeter 'shows the load being placed on the alternator/generator', the percentage of generating capacity in use, and cannot show a discharge. The fix separates the two correctly.",
+   "sources": [
+    "https://www.faa.gov/sites/faa.gov/files/09_phak_ch7.pdf"
+   ]
+  },
+  {
+   "id": "scholarly:airspace:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "This repeats official:airspace:0. Wikipedia says 'Notice to Air Missions' was the US name only from December 2021 to February 2025, and 'notice to airmen' is the official name again.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/NOTAM"
+   ]
+  },
+  {
+   "id": "scholarly:aero:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "失速は、翼の臨界迎え角を超えると起きるの。どんな速度でも、どんな姿勢でも起きるよ。急旋回中なら、速い速度でも失速することがあるんだ。",
+   "why": "This repeats official:aero:0. The Japanese turns 'can occur' into a certainty; '失速することがあるんだ' fixes it, and the English is fine.",
+   "sources": [
+    "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5.pdf"
+   ]
+  },
+  {
+   "id": "scholarly:sys:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "PHAK ch. 6 lists plain, split, slotted and Fowler flaps, all of which increase camber; it says the Fowler flap 'not only changes the camber of the wing, it also increases the wing area'. So adding area belongs to some flap types only, and the fix is accurate.",
+   "sources": [
+    "https://www.faa.gov/sites/faa.gov/files/08_phak_ch6.pdf"
+   ]
+  },
+  {
+   "id": "scholarly:sys:1",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "PHAK ch. 7: on high-wing airplanes the tanks sit above the carburetor and fuel is gravity fed into it; 'If the design of the aircraft is such that gravity cannot be used to transfer fuel, fuel pumps are installed', for example on low-wing airplanes. Nothing there supports 'often with a pump as a backup'. The fix matches the handbook.",
+   "sources": [
+    "https://www.faa.gov/sites/faa.gov/files/09_phak_ch7.pdf"
+   ]
+  },
+  {
+   "id": "scholarly:perf:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "PHAK ch. 11 says performance chart data come from 'test flights conducted in a new aircraft, under normal operating conditions while using average piloting skills, and with the aircraft and engine in good working order', which contradicts 'skilled test pilot under precise technique'. The fix fits the handbook. The keyed answer 'A new aircraft flown by a test pilot' can stay.",
+   "sources": [
+    "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf"
+   ]
+  }
+ ]
+}

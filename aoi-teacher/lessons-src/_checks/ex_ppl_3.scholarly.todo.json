@@ -1,0 +1,135 @@
+{
+ "file": "ex_ppl_3",
+ "role": "scholarly",
+ "flags": [
+  {
+   "where": "quiz 20",
+   "claim": "NOTAMs (Notices to Air Missions, formerly Notices to Airmen) are used to inform pilots of:",
+   "verdict": "wrong",
+   "why": "The FAA used 'Notice to Air Missions' only from December 2021 until February 2025; it has gone back to 'Notice to Airmen', which is also the ICAO term. The current AIM paragraph 5-1-3 is titled 'Notice to Airmen (NOTAM) System'.",
+   "fix": "NOTAMs (Notices to Airmen; called Notices to Air Missions in the U.S. from 2021 to 2025) are used to inform pilots of:",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/NOTAM",
+    "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_1.html"
+   ],
+   "id": "reference:airspace:0",
+   "role": "reference",
+   "lesson": "airspace"
+  },
+  {
+   "where": "ja 6",
+   "claim": "一部の空港の近くでは地上700フィートから、地表まで下りてきているところもあるよ。",
+   "verdict": "unclear",
+   "why": "The English gives two separate cases (some Class E starts at 700 ft AGL near certain airports; some extends to the surface). The Japanese runs them together and can be read as 'from 700 ft down to the surface'.",
+   "fix": "Much of the Class E airspace over the United States begins at 1,200 feet AGL; some begins at 700 feet AGL near certain airports, and some extends to the surface.",
+   "fix_ja": "アメリカ上空のクラス E 空域の多くは、地上1200フィートから始まるの。一部の空港の近くでは地上700フィートから始まって、地表まで下りてきているところもあるよ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Airspace_class_(United_States)"
+   ],
+   "id": "reference:airspace:1",
+   "role": "reference",
+   "lesson": "airspace"
+  },
+  {
+   "where": "ja 4",
+   "claim": "急旋回中なら、速い速度でも失速するんだ。",
+   "verdict": "unclear",
+   "why": "The English says a stall CAN occur at high speed in a steep turn; the Japanese says it DOES stall (失速するんだ), which sounds like every steep turn at high speed stalls.",
+   "fix": "A stall is caused by exceeding the wing's critical angle of attack; it can occur at any airspeed and any attitude, including at high speed in a steep turn.",
+   "fix_ja": "失速は、翼の臨界迎え角を超えると起きるの。どんな速度でも、どんな姿勢でも起きるよ。急旋回中なら、速い速度でも失速することがあるんだ。",
+   "sources": [
+    "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5.pdf"
+   ],
+   "id": "reference:aero:0",
+   "role": "reference",
+   "lesson": "aero"
+  },
+  {
+   "where": "quiz 25",
+   "claim": "Published performance figures are typically achieved by a new aircraft in top mechanical condition, flown by a skilled test pilot under precise technique",
+   "verdict": "unclear",
+   "why": "The FAA Pilot's Handbook of Aeronautical Knowledge (ch. 11) says chart data come from test flights in a new aircraft, under normal operating conditions, using average piloting skills, with the aircraft and engine in good working order. It does not say a skilled test pilot with precise technique. The 'new aircraft' part and the 'add a margin' advice are fine.",
+   "fix": "Published performance figures come from test flights in a new aircraft with the airframe and engine in good working order; an older, used aircraft often does somewhat worse, so prudent pilots add a safety margin.",
+   "fix_ja": "",
+   "sources": [
+    "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf"
+   ],
+   "id": "reference:perf:0",
+   "role": "reference",
+   "lesson": "perf"
+  },
+  {
+   "where": "quiz 27",
+   "claim": "Because published performance is often achieved under near-ideal test conditions",
+   "verdict": "unclear",
+   "why": "PHAK ch. 11 describes the chart data as gathered in a new aircraft 'under normal operating conditions' with average piloting skill, not near-ideal conditions. Adding a safety margin is still sound advice.",
+   "fix": "Because published performance comes from a new aircraft in good condition, and a used aircraft and real-world conditions are often less favorable, prudent pilots commonly add a safety margin to planned takeoff and landing distances.",
+   "fix_ja": "",
+   "sources": [
+    "https://www.faa.gov/sites/faa.gov/files/13_phak_ch11.pdf"
+   ],
+   "id": "reference:perf:1",
+   "role": "reference",
+   "lesson": "perf"
+  },
+  {
+   "where": "quiz 30",
+   "claim": "Until superseded by equivalent work, or as regulations set / For 12 months, then they may be discarded",
+   "verdict": "unclear",
+   "why": "14 CFR 91.417(b)(1) says maintenance and inspection records (including the annual) must be kept until the work is repeated or superseded OR for 1 year after the work is performed. So the distractor 'For 12 months, then they may be discarded' is partly what the rule actually says, and the quiz could confuse learners. Records of total time, life-limited parts and AD status must stay with the aircraft and transfer when it is sold (91.417(b)(2)).",
+   "fix": "Explanation: Under 14 CFR 91.417, maintenance and inspection records are kept until the work is repeated or superseded, or for 1 year after it was done; records such as total time, life-limited parts and AD status stay with the aircraft and transfer when it is sold. Replace the distractor with one that is clearly wrong, such as 'For 30 days, then they may be discarded'.",
+   "fix_ja": "",
+   "sources": [
+    "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-91/subpart-E/section-91.417"
+   ],
+   "id": "official:regs:0",
+   "role": "official",
+   "lesson": "regs"
+  },
+  {
+   "where": "quiz 20",
+   "claim": "NOTAMs (Notices to Air Missions, formerly Notices to Airmen)",
+   "verdict": "wrong",
+   "why": "The FAA changed the name back to 'Notice to Airmen' effective February 10, 2025. The current AIM (para 5-1-3), FAA Order 7930.2 and the FAA website all say 'Notice to Airmen (NOTAM)', so 'Air Missions' is no longer the current name.",
+   "fix": "NOTAMs (Notices to Airmen; called Notices to Air Missions from 2021 to early 2025) are used to inform pilots of:",
+   "fix_ja": "",
+   "sources": [
+    "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_1.html",
+    "https://www.faa.gov/air_traffic/publications/atpubs/notam_html/index.html",
+    "https://doi.gov/sites/default/files/documents/2025-03/iaib-2025-02.pdf"
+   ],
+   "id": "official:airspace:0",
+   "role": "official",
+   "lesson": "airspace"
+  },
+  {
+   "where": "ja 4",
+   "claim": "急旋回中なら、速い速度でも失速するんだ。",
+   "verdict": "unclear",
+   "why": "The English says a stall CAN happen at high speed in a steep turn (if the critical angle of attack is exceeded); the Japanese says it DOES stall at high speed in a steep turn, which overstates it. PHAK: a stall occurs when the critical AOA is exceeded, at any airspeed or attitude.",
+   "fix": "A stall is caused by exceeding the wing's critical angle of attack; it can occur at any airspeed and any attitude, including at high speed in a steep turn.",
+   "fix_ja": "失速は、翼の臨界迎え角を超えると起きるの。どんな速度でも、どんな姿勢でも起きるよ。急旋回中なら、速い速度でも失速することがあるんだ。",
+   "sources": [
+    "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf"
+   ],
+   "id": "official:aero:0",
+   "role": "official",
+   "lesson": "aero"
+  },
+  {
+   "where": "quiz 21",
+   "claim": "An ammeter or loadmeter shows the flow of electrical current in the system, helping a pilot monitor whether the alternator is charging the battery properly or whether the battery is discharging.",
+   "verdict": "unclear",
+   "why": "The PHAK (ch. 7) separates the two gauges: an ammeter shows whether the alternator is producing enough power and whether the battery is charging or discharging, but a loadmeter only shows the load placed on the alternator/generator. A loadmeter does not show battery discharge.",
+   "fix": "An ammeter shows current flow, such as whether the alternator is charging the battery or the battery is discharging; a loadmeter shows how much load is placed on the alternator.",
+   "fix_ja": "",
+   "sources": [
+    "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf"
+   ],
+   "id": "official:sys:0",
+   "role": "official",
+   "lesson": "sys"
+  }
+ ]
+}

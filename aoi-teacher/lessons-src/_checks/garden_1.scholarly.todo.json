@@ -1,0 +1,195 @@
+{
+ "file": "garden_1",
+ "role": "scholarly",
+ "flags": [
+  {
+   "where": "beat 3",
+   "claim": "It soaks up mostly red and blue light and bounces green light back, which is why leaves look green to us.",
+   "verdict": "unclear",
+   "why": "Wikipedia (Chlorophyll) says chlorophyll absorbs mainly blue and red and absorbs green poorly. Leaves look green because green light that is not absorbed is scattered back by leaf structures such as cell walls. It cites Virtanen et al. 2022, 'Chlorophyll does not reflect green light - how to correct a misconception'. So 'chlorophyll bounces green light back' is the misconception that paper describes.",
+   "fix": "It soaks up mostly red and blue light and uses less of the green, so more green light bounces back out of the leaf. That's why leaves look green to us.",
+   "fix_ja": "おもに赤と青の光を吸収して、緑の光はあまり吸収しないんだ。だから緑の光が多く葉っぱからはね返ってきて、葉っぱは緑に見えるんだね。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chlorophyll"
+   ],
+   "id": "reference:gd_plant:0",
+   "role": "reference",
+   "lesson": "gd_plant"
+  },
+  {
+   "where": "quiz 4",
+   "claim": "Chlorophyll bounces green light back / Chlorophyll uses mostly red and blue light and reflects green.",
+   "verdict": "unclear",
+   "why": "This is the same issue as beat 3. The reference says chlorophyll absorbs little green light, and the leaf's structures scatter that green back. It does not say chlorophyll itself reflects green.",
+   "fix": "Answer: 'Chlorophyll absorbs little green light'. Explanation: 'Chlorophyll uses mostly red and blue light, so more green light bounces back to our eyes.'",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chlorophyll"
+   ],
+   "id": "reference:gd_plant:1",
+   "role": "reference",
+   "lesson": "gd_plant"
+  },
+  {
+   "where": "beat 8",
+   "claim": "Phosphorus, the P, helps flowers and fruit form and gives seedlings a good start. Potassium, the K, builds strong roots and stems and helps the plant resist disease and dry spells.",
+   "verdict": "unclear",
+   "why": "Sources disagree on which nutrient does what. Japanese Wikipedia (肥料) gives the Japanese convention: P is 実肥 (flowers and fruit) and K is 根肥 (roots). The RHS says P is 'needed for healthy root and shoot growth' and K is 'needed for flowering, fruiting and general hardiness'. English Wikipedia (Fertilizer) says P helps roots, flowers, seeds and fruit, and K helps strong stems, water movement, flowering and fruiting. All sources agree on N for leaves. For P and K they agree only on the wording in the fix. The hagoe/migoe/negoe nicknames in beat 9 are correct as Japanese terms.",
+   "fix": "Phosphorus, the P, helps roots, flowers and fruit form and gives seedlings a good start. Potassium, the K, keeps the whole plant tough, with strong stems, and helps it resist disease and dry spells.",
+   "fix_ja": "リン酸のPは、根や花や実が育つのを助けて、苗のスタートも助けるよ。カリのKは、茎をじょうぶにして株全体を強くし、病気や乾燥に負けない力をくれるんだ。",
+   "sources": [
+    "https://www.rhs.org.uk/prevention-protection/nutrient-deficiencies",
+    "https://en.wikipedia.org/wiki/Fertilizer",
+    "https://ja.wikipedia.org/wiki/%E8%82%A5%E6%96%99"
+   ],
+   "id": "reference:gd_needs:0",
+   "role": "reference",
+   "lesson": "gd_needs"
+  },
+  {
+   "where": "visual 7",
+   "claim": "K: potassium - strong roots, overall health",
+   "verdict": "unclear",
+   "why": "Only the Japanese convention (根肥) ties potassium to roots. The RHS gives 'flowering, fruiting and general hardiness', and English Wikipedia gives 'strong stem growth'. 'Overall health' is supported by every source.",
+   "fix": "K: potassium - strong stems, overall health",
+   "fix_ja": "",
+   "sources": [
+    "https://www.rhs.org.uk/prevention-protection/nutrient-deficiencies",
+    "https://en.wikipedia.org/wiki/Fertilizer"
+   ],
+   "id": "reference:gd_needs:1",
+   "role": "reference",
+   "lesson": "gd_needs"
+  },
+  {
+   "where": "visual 8",
+   "claim": "Potassium: Strong roots",
+   "verdict": "unclear",
+   "why": "Same issue as visual 7. English sources tie potassium to stems and general hardiness, not mainly to roots.",
+   "fix": "Potassium: Tough, strong stems",
+   "fix_ja": "",
+   "sources": [
+    "https://www.rhs.org.uk/prevention-protection/nutrient-deficiencies",
+    "https://en.wikipedia.org/wiki/Fertilizer"
+   ],
+   "id": "reference:gd_needs:2",
+   "role": "reference",
+   "lesson": "gd_needs"
+  },
+  {
+   "where": "ja 8",
+   "claim": "ダイコンやレタスの間引き菜は、サラダにするとおいしいよ。",
+   "verdict": "unclear",
+   "why": "The English says 'radish', but the Japanese says ダイコン. Beat 3 of this lesson treats ラディッシュ (radish) and ダイコン (daikon) as two different crops, so the Japanese no longer says the same thing as the English.",
+   "fix": "",
+   "fix_ja": "ラディッシュやレタスの間引き菜は、サラダにするとおいしいよ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Radish"
+   ],
+   "id": "reference:gd_seeds:0",
+   "role": "reference",
+   "lesson": "gd_seeds"
+  },
+  {
+   "where": "beat 8",
+   "claim": "Basil, sunflowers and marigolds are annuals.",
+   "verdict": "unclear",
+   "why": "RHS: many types of basil are actually perennial but need so much warmth and sun that they are usually treated as annuals. Sunflowers are true annuals.",
+   "fix": "Basil, sunflowers and marigolds are grown as annuals.",
+   "fix_ja": "バジル、ヒマワリ、マリーゴールドは一年草として育てるよ。",
+   "sources": [
+    "https://www.rhs.org.uk/herbs/basil/grow-your-own"
+   ],
+   "id": "official:gd_plant:0",
+   "role": "official",
+   "lesson": "gd_plant"
+  },
+  {
+   "where": "visual 8",
+   "claim": "An annual (Basil card)",
+   "verdict": "unclear",
+   "why": "RHS: many basils are perennial and are usually treated as annuals because they are tender.",
+   "fix": "Grown as an annual",
+   "fix_ja": "",
+   "sources": [
+    "https://www.rhs.org.uk/herbs/basil/grow-your-own"
+   ],
+   "id": "official:gd_plant:1",
+   "role": "official",
+   "lesson": "gd_plant"
+  },
+  {
+   "where": "beat 7",
+   "claim": "Turn the pile every week or two to add air.",
+   "verdict": "unclear",
+   "why": "RHS advises turning compost several times a year (or forking it through every few months) and says it still works if you can't; EPA says turn it 'occasionally' / 'from time to time'. Weekly turning is one hot-composting method, not the general rule.",
+   "fix": "Turn the pile now and then to add air; the more often you turn it, the faster it works.",
+   "fix_ja": "ときどき山をかき混ぜて、空気を入れよう。よく混ぜるほど、早く分解が進むよ。",
+   "sources": [
+    "https://www.rhs.org.uk/soil-composts-mulches/composting",
+    "https://www.epa.gov/recycle/composting-home"
+   ],
+   "id": "official:gd_compost:0",
+   "role": "official",
+   "lesson": "gd_compost"
+  },
+  {
+   "where": "visual 6",
+   "claim": "every week or two, for air",
+   "verdict": "unclear",
+   "why": "Same as beat 7: RHS says several times a year; EPA says occasionally.",
+   "fix": "now and then, for air",
+   "fix_ja": "",
+   "sources": [
+    "https://www.rhs.org.uk/soil-composts-mulches/composting",
+    "https://www.epa.gov/recycle/composting-home"
+   ],
+   "id": "official:gd_compost:1",
+   "role": "official",
+   "lesson": "gd_compost"
+  },
+  {
+   "where": "beat 8",
+   "claim": "That takes anywhere from about two months to a year.",
+   "verdict": "unclear",
+   "why": "EPA: a well-kept pile is ready in about three to five months, an untended one may take a year. RHS: compost can take between six months and two years. Neither supports two months as a typical minimum, and RHS goes beyond a year.",
+   "fix": "That takes anywhere from a few months to a year or more.",
+   "fix_ja": "だいたい数か月から1年以上かかるんだ。",
+   "sources": [
+    "https://www.epa.gov/recycle/composting-home",
+    "https://www.rhs.org.uk/soil-composts-mulches/composting"
+   ],
+   "id": "official:gd_compost:2",
+   "role": "official",
+   "lesson": "gd_compost"
+  },
+  {
+   "where": "beat 9",
+   "claim": "Over about 7 to 14 days, set them outside a little longer each day",
+   "verdict": "unclear",
+   "why": "RHS says hardening off typically takes two to three weeks (longer if plants were raised somewhere warm); many US guides say 7-14 days. Sources disagree, so a wider range is safer.",
+   "fix": "Over about one to three weeks, set them outside a little longer each day, so they get used to sun, wind and cold.",
+   "fix_ja": "1〜3週間くらいかけて、毎日少しずつ長く外に出して、日光や風や寒さに慣れさせるんだ。",
+   "sources": [
+    "https://www.rhs.org.uk/prevention-protection/hardening-off-tender-plants"
+   ],
+   "id": "official:gd_seeds:0",
+   "role": "official",
+   "lesson": "gd_seeds"
+  },
+  {
+   "where": "quiz 5",
+   "claim": "A week or two of gradual outdoor time prevents shock.",
+   "verdict": "unclear",
+   "why": "RHS gives two to three weeks for hardening off.",
+   "fix": "One to three weeks of gradual outdoor time prevents shock.",
+   "fix_ja": "",
+   "sources": [
+    "https://www.rhs.org.uk/prevention-protection/hardening-off-tender-plants"
+   ],
+   "id": "official:gd_seeds:1",
+   "role": "official",
+   "lesson": "gd_seeds"
+  }
+ ]
+}

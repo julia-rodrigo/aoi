@@ -1,0 +1,139 @@
+{
+ "file": "garden_1",
+ "role": "official",
+ "flags": [
+  {
+   "where": "beat 3",
+   "claim": "It soaks up mostly red and blue light and bounces green light back, which is why leaves look green to us.",
+   "verdict": "unclear",
+   "why": "Wikipedia (Chlorophyll) says chlorophyll absorbs mainly blue and red and absorbs green poorly. Leaves look green because green light that is not absorbed is scattered back by leaf structures such as cell walls. It cites Virtanen et al. 2022, 'Chlorophyll does not reflect green light - how to correct a misconception'. So 'chlorophyll bounces green light back' is the misconception that paper describes.",
+   "fix": "It soaks up mostly red and blue light and uses less of the green, so more green light bounces back out of the leaf. That's why leaves look green to us.",
+   "fix_ja": "おもに赤と青の光を吸収して、緑の光はあまり吸収しないんだ。だから緑の光が多く葉っぱからはね返ってきて、葉っぱは緑に見えるんだね。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chlorophyll"
+   ],
+   "id": "reference:gd_plant:0",
+   "role": "reference",
+   "lesson": "gd_plant"
+  },
+  {
+   "where": "quiz 4",
+   "claim": "Chlorophyll bounces green light back / Chlorophyll uses mostly red and blue light and reflects green.",
+   "verdict": "unclear",
+   "why": "This is the same issue as beat 3. The reference says chlorophyll absorbs little green light, and the leaf's structures scatter that green back. It does not say chlorophyll itself reflects green.",
+   "fix": "Answer: 'Chlorophyll absorbs little green light'. Explanation: 'Chlorophyll uses mostly red and blue light, so more green light bounces back to our eyes.'",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chlorophyll"
+   ],
+   "id": "reference:gd_plant:1",
+   "role": "reference",
+   "lesson": "gd_plant"
+  },
+  {
+   "where": "beat 8",
+   "claim": "Phosphorus, the P, helps flowers and fruit form and gives seedlings a good start. Potassium, the K, builds strong roots and stems and helps the plant resist disease and dry spells.",
+   "verdict": "unclear",
+   "why": "Sources disagree on which nutrient does what. Japanese Wikipedia (肥料) gives the Japanese convention: P is 実肥 (flowers and fruit) and K is 根肥 (roots). The RHS says P is 'needed for healthy root and shoot growth' and K is 'needed for flowering, fruiting and general hardiness'. English Wikipedia (Fertilizer) says P helps roots, flowers, seeds and fruit, and K helps strong stems, water movement, flowering and fruiting. All sources agree on N for leaves. For P and K they agree only on the wording in the fix. The hagoe/migoe/negoe nicknames in beat 9 are correct as Japanese terms.",
+   "fix": "Phosphorus, the P, helps roots, flowers and fruit form and gives seedlings a good start. Potassium, the K, keeps the whole plant tough, with strong stems, and helps it resist disease and dry spells.",
+   "fix_ja": "リン酸のPは、根や花や実が育つのを助けて、苗のスタートも助けるよ。カリのKは、茎をじょうぶにして株全体を強くし、病気や乾燥に負けない力をくれるんだ。",
+   "sources": [
+    "https://www.rhs.org.uk/prevention-protection/nutrient-deficiencies",
+    "https://en.wikipedia.org/wiki/Fertilizer",
+    "https://ja.wikipedia.org/wiki/%E8%82%A5%E6%96%99"
+   ],
+   "id": "reference:gd_needs:0",
+   "role": "reference",
+   "lesson": "gd_needs"
+  },
+  {
+   "where": "visual 7",
+   "claim": "K: potassium - strong roots, overall health",
+   "verdict": "unclear",
+   "why": "Only the Japanese convention (根肥) ties potassium to roots. The RHS gives 'flowering, fruiting and general hardiness', and English Wikipedia gives 'strong stem growth'. 'Overall health' is supported by every source.",
+   "fix": "K: potassium - strong stems, overall health",
+   "fix_ja": "",
+   "sources": [
+    "https://www.rhs.org.uk/prevention-protection/nutrient-deficiencies",
+    "https://en.wikipedia.org/wiki/Fertilizer"
+   ],
+   "id": "reference:gd_needs:1",
+   "role": "reference",
+   "lesson": "gd_needs"
+  },
+  {
+   "where": "visual 8",
+   "claim": "Potassium: Strong roots",
+   "verdict": "unclear",
+   "why": "Same issue as visual 7. English sources tie potassium to stems and general hardiness, not mainly to roots.",
+   "fix": "Potassium: Tough, strong stems",
+   "fix_ja": "",
+   "sources": [
+    "https://www.rhs.org.uk/prevention-protection/nutrient-deficiencies",
+    "https://en.wikipedia.org/wiki/Fertilizer"
+   ],
+   "id": "reference:gd_needs:2",
+   "role": "reference",
+   "lesson": "gd_needs"
+  },
+  {
+   "where": "ja 8",
+   "claim": "ダイコンやレタスの間引き菜は、サラダにするとおいしいよ。",
+   "verdict": "unclear",
+   "why": "The English says 'radish', but the Japanese says ダイコン. Beat 3 of this lesson treats ラディッシュ (radish) and ダイコン (daikon) as two different crops, so the Japanese no longer says the same thing as the English.",
+   "fix": "",
+   "fix_ja": "ラディッシュやレタスの間引き菜は、サラダにするとおいしいよ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Radish"
+   ],
+   "id": "reference:gd_seeds:0",
+   "role": "reference",
+   "lesson": "gd_seeds"
+  },
+  {
+   "where": "beat 8",
+   "claim": "Phosphorus, the P, helps flowers and fruit form and gives seedlings a good start. Potassium, the K, builds strong roots and stems and helps the plant resist disease and dry spells.",
+   "verdict": "unclear",
+   "why": "Sources split the roles differently. The RHS says phosphorus is 'needed for healthy root and shoot growth' and potassium is 'needed for flowering, fruiting and general hardiness'. The Japanese convention (K = negoe, root fertilizer; P = migoe, fruit fertilizer) matches the lesson. As written, the lesson leaves out potassium's main role in flowers and fruit.",
+   "fix": "Phosphorus, the P, helps roots and shoots get a good start and helps flowers and seeds form. Potassium, the K, helps flowers and fruit, keeps stems strong, and helps the plant resist disease and dry spells.",
+   "fix_ja": "リン酸のPは、根や芽のスタートを助けて、花やたねができるのも助けるよ。カリのKは、花や実を助けて、茎を丈夫にして、病気や乾燥に負けない力をくれるんだ。",
+   "sources": [
+    "https://www.rhs.org.uk/garden-jobs/fertilisers",
+    "https://www.rhs.org.uk/prevention-protection/nutrient-deficiencies",
+    "https://ja.wikipedia.org/wiki/%E8%82%A5%E6%96%99"
+   ],
+   "id": "scholarly:gd_needs:0",
+   "role": "scholarly",
+   "lesson": "gd_needs"
+  },
+  {
+   "where": "beat 8",
+   "claim": "That takes anywhere from about two months to a year.",
+   "verdict": "unclear",
+   "why": "The EPA says a well-kept pile is ready in about three to five months and an untended one may take a year. The RHS says garden compost can take six months to two years. Neither supports two months as a typical minimum, and the RHS goes past one year.",
+   "fix": "That takes anywhere from a few months to a year or more.",
+   "fix_ja": "だいたい数か月から1年以上かかるんだ。",
+   "sources": [
+    "https://www.epa.gov/recycle/composting-home",
+    "https://www.rhs.org.uk/soil-composts-mulches/composting"
+   ],
+   "id": "scholarly:gd_compost:0",
+   "role": "scholarly",
+   "lesson": "gd_compost"
+  },
+  {
+   "where": "ja 8",
+   "claim": "ダイコンやレタスの間引き菜は、サラダにするとおいしいよ。",
+   "verdict": "unclear",
+   "why": "The English says 'radish' (in this lesson, beat 3 uses ラディッシュ for radish and ダイコン for daikon as separate crops), but the Japanese says ダイコン. The two lines do not say the same thing.",
+   "fix": "",
+   "fix_ja": "ラディッシュやレタスの間引き菜は、サラダにするとおいしいよ。",
+   "sources": [
+    "https://www.rhs.org.uk/vegetables/radishes/grow-your-own"
+   ],
+   "id": "scholarly:gd_seeds:0",
+   "role": "scholarly",
+   "lesson": "gd_seeds"
+  }
+ ]
+}

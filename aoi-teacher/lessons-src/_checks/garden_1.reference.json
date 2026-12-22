@@ -1,0 +1,159 @@
+{
+ "file": "garden_1",
+ "role": "reference",
+ "lessons": {
+  "gd_plant": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chlorophyll",
+    "https://en.wikipedia.org/wiki/Stoma",
+    "https://en.wikipedia.org/wiki/Biennial_plant",
+    "https://en.wikipedia.org/wiki/Perennial_plant",
+    "https://en.wikipedia.org/wiki/Basil",
+    "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants",
+    "https://ja.wikipedia.org/wiki/%E8%82%A5%E6%96%99"
+   ],
+   "flags": [
+    {
+     "where": "beat 3",
+     "claim": "It soaks up mostly red and blue light and bounces green light back, which is why leaves look green to us.",
+     "verdict": "unclear",
+     "why": "Wikipedia (Chlorophyll) says chlorophyll absorbs mainly blue and red and absorbs green poorly. Leaves look green because green light that is not absorbed is scattered back by leaf structures such as cell walls. It cites Virtanen et al. 2022, 'Chlorophyll does not reflect green light - how to correct a misconception'. So 'chlorophyll bounces green light back' is the misconception that paper describes.",
+     "fix": "It soaks up mostly red and blue light and uses less of the green, so more green light bounces back out of the leaf. That's why leaves look green to us.",
+     "fix_ja": "おもに赤と青の光を吸収して、緑の光はあまり吸収しないんだ。だから緑の光が多く葉っぱからはね返ってきて、葉っぱは緑に見えるんだね。",
+     "sources": ["https://en.wikipedia.org/wiki/Chlorophyll"]
+    },
+    {
+     "where": "quiz 4",
+     "claim": "Chlorophyll bounces green light back / Chlorophyll uses mostly red and blue light and reflects green.",
+     "verdict": "unclear",
+     "why": "This is the same issue as beat 3. The reference says chlorophyll absorbs little green light, and the leaf's structures scatter that green back. It does not say chlorophyll itself reflects green.",
+     "fix": "Answer: 'Chlorophyll absorbs little green light'. Explanation: 'Chlorophyll uses mostly red and blue light, so more green light bounces back to our eyes.'",
+     "fix_ja": "",
+     "sources": ["https://en.wikipedia.org/wiki/Chlorophyll"]
+    }
+   ]
+  },
+  "gd_needs": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fertilizer",
+    "https://ja.wikipedia.org/wiki/%E8%82%A5%E6%96%99",
+    "https://www.rhs.org.uk/prevention-protection/nutrient-deficiencies",
+    "https://www.rhs.org.uk/garden-jobs/watering",
+    "https://en.wikipedia.org/wiki/Soil"
+   ],
+   "flags": [
+    {
+     "where": "beat 8",
+     "claim": "Phosphorus, the P, helps flowers and fruit form and gives seedlings a good start. Potassium, the K, builds strong roots and stems and helps the plant resist disease and dry spells.",
+     "verdict": "unclear",
+     "why": "Sources disagree on which nutrient does what. Japanese Wikipedia (肥料) gives the Japanese convention: P is 実肥 (flowers and fruit) and K is 根肥 (roots). The RHS says P is 'needed for healthy root and shoot growth' and K is 'needed for flowering, fruiting and general hardiness'. English Wikipedia (Fertilizer) says P helps roots, flowers, seeds and fruit, and K helps strong stems, water movement, flowering and fruiting. All sources agree on N for leaves. For P and K they agree only on the wording in the fix. The hagoe/migoe/negoe nicknames in beat 9 are correct as Japanese terms.",
+     "fix": "Phosphorus, the P, helps roots, flowers and fruit form and gives seedlings a good start. Potassium, the K, keeps the whole plant tough, with strong stems, and helps it resist disease and dry spells.",
+     "fix_ja": "リン酸のPは、根や花や実が育つのを助けて、苗のスタートも助けるよ。カリのKは、茎をじょうぶにして株全体を強くし、病気や乾燥に負けない力をくれるんだ。",
+     "sources": [
+      "https://www.rhs.org.uk/prevention-protection/nutrient-deficiencies",
+      "https://en.wikipedia.org/wiki/Fertilizer",
+      "https://ja.wikipedia.org/wiki/%E8%82%A5%E6%96%99"
+     ]
+    },
+    {
+     "where": "visual 7",
+     "claim": "K: potassium - strong roots, overall health",
+     "verdict": "unclear",
+     "why": "Only the Japanese convention (根肥) ties potassium to roots. The RHS gives 'flowering, fruiting and general hardiness', and English Wikipedia gives 'strong stem growth'. 'Overall health' is supported by every source.",
+     "fix": "K: potassium - strong stems, overall health",
+     "fix_ja": "",
+     "sources": [
+      "https://www.rhs.org.uk/prevention-protection/nutrient-deficiencies",
+      "https://en.wikipedia.org/wiki/Fertilizer"
+     ]
+    },
+    {
+     "where": "visual 8",
+     "claim": "Potassium: Strong roots",
+     "verdict": "unclear",
+     "why": "Same issue as visual 7. English sources tie potassium to stems and general hardiness, not mainly to roots.",
+     "fix": "Potassium: Tough, strong stems",
+     "fix_ja": "",
+     "sources": [
+      "https://www.rhs.org.uk/prevention-protection/nutrient-deficiencies",
+      "https://en.wikipedia.org/wiki/Fertilizer"
+     ]
+    }
+   ]
+  },
+  "gd_soil": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Soil",
+    "https://en.wikipedia.org/wiki/Soil_texture",
+    "https://en.wikipedia.org/wiki/Loam",
+    "https://en.wikipedia.org/wiki/Soil_pH",
+    "https://en.wikipedia.org/wiki/Hydrangea_macrophylla",
+    "https://en.wikipedia.org/wiki/Blueberry",
+    "https://ja.wikipedia.org/wiki/%E9%BB%92%E3%83%9C%E3%82%AF%E5%9C%9F",
+    "https://www.rhs.org.uk/soil-composts-mulches/composting"
+   ],
+   "flags": []
+  },
+  "gd_compost": {
+   "sources": [
+    "https://www.epa.gov/recycle/composting-home",
+    "https://en.wikipedia.org/wiki/Compost",
+    "https://en.wikipedia.org/wiki/Bokashi_(horticulture)",
+    "https://www.rhs.org.uk/soil-composts-mulches/composting",
+    "https://ja.wikipedia.org/wiki/%E7%94%9F%E3%81%94%E3%81%BF%E5%87%A6%E7%90%86%E6%A9%9F"
+   ],
+   "flags": []
+  },
+  "gd_water": {
+   "sources": [
+    "https://www.rhs.org.uk/garden-jobs/watering",
+    "https://www.rhs.org.uk/soil-composts-mulches/mulch",
+    "https://www.epa.gov/watersense/watering-tips",
+    "https://en.wikipedia.org/wiki/Mulch"
+   ],
+   "flags": []
+  },
+  "gd_seeds": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Germination",
+    "https://ja.wikipedia.org/wiki/%E5%85%89%E7%99%BA%E8%8A%BD%E7%A8%AE%E5%AD%90",
+    "https://en.wikipedia.org/wiki/Cotyledon",
+    "https://www.rhs.org.uk/garden-jobs/watering",
+    "https://www.rhs.org.uk/vegetables/tomatoes/grow-your-own"
+   ],
+   "flags": [
+    {
+     "where": "ja 8",
+     "claim": "ダイコンやレタスの間引き菜は、サラダにするとおいしいよ。",
+     "verdict": "unclear",
+     "why": "The English says 'radish', but the Japanese says ダイコン. Beat 3 of this lesson treats ラディッシュ (radish) and ダイコン (daikon) as two different crops, so the Japanese no longer says the same thing as the English.",
+     "fix": "",
+     "fix_ja": "ラディッシュやレタスの間引き菜は、サラダにするとおいしいよ。",
+     "sources": ["https://en.wikipedia.org/wiki/Radish"]
+    }
+   ]
+  },
+  "gd_pots": {
+   "sources": [
+    "https://www.rhs.org.uk/vegetables/tomatoes/grow-your-own",
+    "https://en.wikipedia.org/wiki/Potting_soil",
+    "https://en.wikipedia.org/wiki/Flowerpot",
+    "https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%A9%E3%83%B3%E3%83%80",
+    "https://www.rhs.org.uk/garden-jobs/watering"
+   ],
+   "flags": []
+  },
+  "gd_veg": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Radish",
+    "https://en.wikipedia.org/wiki/Bolting_(horticulture)",
+    "https://en.wikipedia.org/wiki/Root_nodule",
+    "https://en.wikipedia.org/wiki/Calcium_deficiency_(plant)",
+    "https://en.wikipedia.org/wiki/Tomatine",
+    "https://www.rhs.org.uk/vegetables/tomatoes/grow-your-own",
+    "https://ja.wikipedia.org/wiki/%E9%80%A3%E4%BD%9C%E9%9A%9C%E5%AE%B3"
+   ],
+   "flags": []
+  }
+ }
+}

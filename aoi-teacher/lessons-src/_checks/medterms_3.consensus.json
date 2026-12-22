@@ -1,0 +1,99 @@
+{
+ "file": "medterms_3",
+ "agreed": [
+  {
+   "id": "official:md_japan:0",
+   "lesson": "md_japan",
+   "where": "beat 4",
+   "claim": "you show your hokenshō, insurance card, which is now usually your My Number Card",
+   "why": "MHLW: the old paper health insurance cards (健康保険証) stopped being issued on 2 Dec 2024 and their validity ended on 1 Dec 2025. At reception you now show your My Number Card registered as an insurance card (マイナ保険証), or a 資格確認書 (eligibility certificate) if you don't use one. Saying the hokenshō is 'usually' the My Number Card suggests the old card is still in use. People still say hokenshō in everyday speech, so the word itself is fine.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "At the uketsuke, reception, you show your insurance. The old hokenshō card has been replaced: now you show your My Number Card (maina hokenshō), or a shikaku kakuninsho certificate if you don't use one. Then you fill in a monshinhyō, a questionnaire, and wait for your shinsatsu, the exam.",
+     "fix_ja": "受付で保険の確認をするよ。昔の保険証はもう使えなくて、今はマイナンバーカード（マイナ保険証）を見せるか、使っていない人は資格確認書を見せるんだ。それから問診票を書いて、診察を待つよ。",
+     "why": "ja.wikipedia 健康保険証: new paper/plastic health insurance cards stopped being issued on 2 Dec 2024 (資格確認書 issued instead) and all old cards became unusable as of 1 Dec 2025; the My Number Card is used as the insurance card (マイナ保険証, since 2021). So 'hokenshō ... is now usually your My Number Card' misdescribes the situation; the proposed fix is correct. Optional refinement above keeps the word hokenshō in the text, since the beat's visual still teaches 保険証 hokenshō."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "At the uketsuke, reception, you show your insurance: these days that's your My Number Card (maina hokenshō), or a shikaku kakuninsho certificate if you don't use one. Then you fill in a monshinhyō, a questionnaire, and wait for your shinsatsu, the exam.",
+     "fix_ja": "受付で保険の確認をするよ。今はマイナンバーカード（マイナ保険証）を見せるのが基本で、持っていない人は資格確認書を見せるんだ。それから問診票を書いて、診察を待つよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "MHLW says the old health insurance cards stopped being issued from 2 Dec 2024, their validity ended on 1 Dec 2025, and at reception you now show your My Number Card registered as an insurance card (マイナ保険証) or, if you don't have one, a 資格確認書. Japanese Wikipedia (マイナ保険証) says the same, and the temporary grace period for expired cards ran out in early 2026. So saying the hokenshō is 'usually' your My Number Card suggests the old card still works alongside it, which is out of date. The proposed fix and fix_ja are accurate."
+    }
+   ]
+  },
+  {
+   "id": "scholarly:md_pharm:0",
+   "lesson": "md_pharm",
+   "where": "beat 6",
+   "claim": "A harmful or unexpected reaction is called an adverse reaction or adverse event.",
+   "why": "MSD Manual defines adverse drug reactions as 'any unwanted effects of drugs'; the standard definition is a harmful, unintended response. Being merely 'unexpected' does not make a reaction adverse (an unexpected harmless effect is not an adverse reaction), so 'or unexpected' is not supported.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "MSD Manual (Consumer): 'Adverse drug reactions (adverse effects) are any unwanted effects of drugs.' Wikipedia describes an adverse event as an 'unexpected and inappropriate' occurrence and an ADR as an unintended event; being merely unexpected is not enough, so 'harmful or unexpected' overstates it. 'Harmful or unwanted' is supported."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "A harmful or unwanted reaction is called an adverse reaction or adverse event.",
+     "fix_ja": "有害な、または望ましくない反応は、アドヴァース・リアクション、有害反応って呼ばれるんだ。",
+     "why": "US FDA regulation 21 CFR 312.32 defines an adverse event as 'any untoward medical occurrence associated with the use of a drug', and treats 'unexpected' as a separate label that some adverse events also get (not listed in the drug's known risk information). So being unexpected does not by itself make a reaction adverse. The MSD Manual defines adverse drug reactions as 'any unwanted effects of drugs'. 'Harmful or unwanted' matches both sources."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "A harmful or unwanted reaction is called an adverse reaction or adverse event.",
+     "fix_ja": "有害な、または望ましくない反応は、アドヴァース・リアクション、有害反応って呼ばれるんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:md_pharm:1",
+   "lesson": "md_pharm",
+   "where": "visual 6",
+   "claim": "harmful or unexpected",
+   "why": "Same as beat 6: adverse reactions are defined as unwanted/harmful effects, not simply unexpected ones.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same as beat 6: reference definitions describe adverse reactions as unwanted/unintended harmful effects, not simply unexpected ones. Visual label 'harmful or unwanted' matches MSD Manual."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "harmful or unwanted",
+     "fix_ja": "",
+     "why": "Same as beat 6: official definitions say adverse events and reactions are untoward or unwanted. 'Unexpected' is a separate qualifier under 21 CFR 312.32, not part of the definition."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "harmful or unwanted",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": []
+}

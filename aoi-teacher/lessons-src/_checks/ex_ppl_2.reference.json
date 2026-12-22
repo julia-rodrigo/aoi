@@ -1,0 +1,108 @@
+{
+ "file": "ex_ppl_2",
+ "role": "reference",
+ "lessons": {
+  "pg_landing": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Takeoff",
+    "https://en.wikipedia.org/wiki/Landing_flare",
+    "https://en.wikipedia.org/wiki/Crosswind_landing",
+    "https://en.wikipedia.org/wiki/Go-around",
+    "https://en.wikipedia.org/wiki/Final_approach_(aeronautics)",
+    "https://docs.thrustflight.com/Fleet%20Docs/2%20-%20Cessna/C172-Private-and-Commercial-Maneuver-Guide.pdf"
+   ],
+   "flags": []
+  },
+  "pg_stalls": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Stall_(fluid_dynamics)",
+    "https://en.wikipedia.org/wiki/Spin_(aerodynamics)",
+    "https://en.wikipedia.org/wiki/Coordinated_flight",
+    "https://en.wikipedia.org/wiki/Airman_Certification_Standards",
+    "https://ja.wikipedia.org/wiki/%E5%A4%B1%E9%80%9F",
+    "https://ja.wikipedia.org/wiki/%E3%83%A8%E3%83%BC%E3%82%A4%E3%83%B3%E3%82%B0"
+   ],
+   "flags": [
+    {
+     "where": "ja 7",
+     "claim": "スピンには二つのことが必要なの。失速と、横すべり。",
+     "verdict": "unclear",
+     "why": "The English says 'a stall and yaw'. 横すべり means sideslip, not yaw; the Japanese term for yaw is ヨー (偏揺れ). Reference sources describe a spin as a stall combined with yaw.",
+     "fix": "A spin needs two things: a stall and yaw. Keep the ball centred with the rudder, especially when slow and turning, like the turn from base to final.",
+     "fix_ja": "スピンには二つのことが必要なの。失速と、ヨー（機首が左右にふれること）。とくに遅くて旋回しているとき、ベースからファイナルへの旋回みたいなときは、ラダーでボールを真ん中にたもってね。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Spin_(aerodynamics)",
+      "https://ja.wikipedia.org/wiki/%E3%83%A8%E3%83%BC%E3%82%A4%E3%83%B3%E3%82%B0"
+     ]
+    }
+   ]
+  },
+  "pg_turns": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Load_factor_(aeronautics)",
+    "https://en.wikipedia.org/wiki/Stall_(fluid_dynamics)",
+    "https://en.wikipedia.org/wiki/Airfield_traffic_pattern",
+    "https://en.wikipedia.org/wiki/Airman_Certification_Standards",
+    "https://www.aopa.org/training-and-safety/students/maneuvers/skills/steep-turns"
+   ],
+   "flags": []
+  },
+  "pg_xc": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sectional_aeronautical_chart",
+    "https://en.wikipedia.org/wiki/Magnetic_declination",
+    "https://en.wikipedia.org/wiki/Dead_reckoning",
+    "https://en.wikipedia.org/wiki/Pilotage",
+    "https://en.wikipedia.org/wiki/NOTAM",
+    "https://en.wikipedia.org/wiki/Flight_plan",
+    "https://www.law.cornell.edu/cfr/text/14/91.151"
+   ],
+   "flags": []
+  },
+  "pg_wx": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Visual_meteorological_conditions",
+    "https://en.wikipedia.org/wiki/METAR",
+    "https://en.wikipedia.org/wiki/Density_altitude",
+    "https://en.wikipedia.org/wiki/Carburetor_icing",
+    "https://en.wikipedia.org/wiki/Visual_flight_rules",
+    "https://pilotinstitute.com/pave-checklist/"
+   ],
+   "flags": [
+    {
+     "where": "beat 3",
+     "claim": "in most controlled airspace below ten thousand feet, three miles of visibility and staying clear of clouds.",
+     "verdict": "wrong",
+     "why": "In US Class C, D and E airspace below 10,000 ft MSL the VFR minimums are 3 statute miles visibility AND 500 ft below, 1,000 ft above and 2,000 ft horizontally from clouds. 'Clear of clouds' is the Class B minimum only.",
+     "fix": "To fly VFR you need to see well: in most controlled airspace below ten thousand feet, three miles of visibility, and staying 500 feet below, 1,000 feet above and 2,000 feet sideways from clouds.",
+     "fix_ja": "有視界飛行には、よく見えることが必要なの。10000フィートより下のほとんどの管制空域では、視程3マイルと、雲の下500フィート、上1000フィート、横2000フィート離れていること。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Visual_meteorological_conditions"
+     ]
+    }
+   ]
+  },
+  "pg_checkride": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Checkride",
+    "https://en.wikipedia.org/wiki/Pilot_certification_in_the_United_States",
+    "https://en.wikipedia.org/wiki/Airman_Certification_Standards",
+    "https://www.boldmethod.com/blog/article/2020/08/what-to-expect-on-your-private-pilot-checkride-oral-exam",
+    "https://inspire.eaa.org/2025/05/21/passing-the-private-checkride/"
+   ],
+   "flags": [
+    {
+     "where": "beat 7",
+     "claim": "train a bit more, and retake only what's left.",
+     "verdict": "unclear",
+     "why": "On a retest the evaluator re-tests the failed and uncompleted tasks, but also has discretion to re-test tasks already passed, so 'only' is not quite right.",
+     "fix": "If a task isn't passed, you'll get a notice of disapproval, train a bit more, and retake the tasks you didn't pass or finish.",
+     "fix_ja": "課目が合格しなかったら、不合格通知をもらって、少し訓練して、合格しなかった課目と、まだ終わっていない課目をもう一度受けるんだよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Checkride"
+     ]
+    }
+   ]
+  }
+ }
+}

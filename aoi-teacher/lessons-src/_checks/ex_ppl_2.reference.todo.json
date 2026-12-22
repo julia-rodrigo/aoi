@@ -1,0 +1,82 @@
+{
+ "file": "ex_ppl_2",
+ "role": "reference",
+ "flags": [
+  {
+   "where": "beat 3",
+   "claim": "in most controlled airspace below ten thousand feet, three miles of visibility and staying clear of clouds.",
+   "verdict": "wrong",
+   "why": "14 CFR 91.155 / AIM 3-1-4 table: 'clear of clouds' is the Class B rule only. In Class C, D and E airspace below 10,000 ft MSL (most controlled airspace) the minimums are 3 statute miles visibility and 500 ft below, 1,000 ft above and 2,000 ft horizontally from clouds. PHAK Ch. 15 shows the same table.",
+   "fix": "To fly VFR you need to see well: in most controlled airspace below ten thousand feet, three miles of visibility, and staying 500 feet below, 1,000 feet above and 2,000 feet sideways from clouds.",
+   "fix_ja": "有視界飛行には、よく見えることが必要なの。10000フィートより下のほとんどの管制空域では、視程3マイルと、雲の下に500フィート、上に1000フィート、横に2000フィート離れていること。",
+   "sources": [
+    "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_1.html",
+    "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf",
+    "https://www.govinfo.gov/content/pkg/CFR-2011-title14-vol2/pdf/CFR-2011-title14-vol2-sec91-155.pdf"
+   ],
+   "id": "official:pg_wx:0",
+   "role": "official",
+   "lesson": "pg_wx"
+  },
+  {
+   "where": "beat 7",
+   "claim": "If a task isn't passed, you'll get a notice of disapproval, train a bit more, and retake only what's left.",
+   "verdict": "unclear",
+   "why": "ACS Appendix 1 and 14 CFR 61.43: failing a task fails the test; the Notice of Disapproval lists failed and untested Areas of Operation, and credit for passed areas only holds if the rest is passed within 60 days (61.43(f)). A retest also needs additional training and an instructor endorsement (61.49). 'Retake only what's left' is true only inside that window.",
+   "fix": "If a task isn't passed, you'll get a notice of disapproval. Train a bit more, get your instructor's sign-off, and if you retest within 60 days you only redo what's left.",
+   "fix_ja": "課目が合格しなかったら、不合格通知をもらうの。少し訓練して、教官のサインをもらって、60日以内にもう一度受ければ、残りの部分だけでいいんだよ。",
+   "sources": [
+    "https://www.faa.gov/training_testing/testing/acs/private_airplane_acs_6.pdf",
+    "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-A/section-61.43"
+   ],
+   "id": "official:pg_checkride:0",
+   "role": "official",
+   "lesson": "pg_checkride"
+  },
+  {
+   "where": "ja 7",
+   "claim": "スピンには二つのことが必要なの。失速と、横すべり。",
+   "verdict": "unclear",
+   "why": "The English says a spin needs a stall and yaw. 横すべり means sideslip, not yaw (rotation of the nose left or right, ヨー/偏揺れ). Aviation sources describe the spin ingredient as yaw while stalled; the Japanese should match the English term.",
+   "fix": "",
+   "fix_ja": "スピンには二つのことが必要なの。失速と、ヨー（機首が左右にふれること）。とくに遅くて旋回しているとき、ベースからファイナルへの旋回みたいなときは、ラダーでボールを真ん中にたもってね。",
+   "sources": [
+    "https://eaglepubs.erau.edu/introductiontoaerospaceflightvehicles/chapter/maximum-lift-stalling-spinning/",
+    "https://www.aopa.org/news-and-media/all-news/2011/august/flight-training-magazine/technique"
+   ],
+   "id": "scholarly:pg_stalls:0",
+   "role": "scholarly",
+   "lesson": "pg_stalls"
+  },
+  {
+   "where": "beat 2",
+   "claim": "A steep turn on the checkride is a full circle at forty-five degrees of bank, one each way, holding your altitude within a hundred feet.",
+   "verdict": "unclear",
+   "why": "The 360-degree turn at about 45 degrees and the plus or minus 100 ft altitude limit are right. But AOPA (examiner column) says whether you must turn in both directions on the private checkride is up to the examiner; the standard says the opposite-direction turn is done 'as specified by the evaluator'. So 'one each way' is common but not guaranteed.",
+   "fix": "A steep turn on the checkride is a full circle at forty-five degrees of bank, often one each way if the examiner asks, holding your altitude within a hundred feet.",
+   "fix_ja": "実地試験の急旋回は、45度のバンクでぐるっと一周するの。試験官に言われたら左右一回ずつやることも多いよ。高度は100フィート以内にたもってね。",
+   "sources": [
+    "https://aopa.org/news-and-media/all-news/2017/april/03/training-tip",
+    "https://www.aopa.org/news-and-media/all-news/2023/august/15/training-and-safety-tip-refining-steep-turns"
+   ],
+   "id": "scholarly:pg_turns:0",
+   "role": "scholarly",
+   "lesson": "pg_turns"
+  },
+  {
+   "where": "beat 3",
+   "claim": "in most controlled airspace below ten thousand feet, three miles of visibility and staying clear of clouds.",
+   "verdict": "wrong",
+   "why": "Three miles of visibility is right, but 'clear of clouds' applies only in Class B. In Class C, D and E below 10,000 ft MSL (most controlled airspace) you must stay 500 ft below, 1,000 ft above and 2,000 ft horizontally from clouds.",
+   "fix": "To fly VFR you need to see well: in most controlled airspace below ten thousand feet, three miles of visibility, and staying 500 feet below, 1,000 feet above and 2,000 feet sideways from clouds.",
+   "fix_ja": "有視界飛行には、よく見えることが必要なの。10000フィートより下のほとんどの管制空域では、視程3マイルと、雲の下500フィート、上1000フィート、横2000フィート離れていること。",
+   "sources": [
+    "https://www.aopa.org/news-and-media/all-news/2025/march/pilot/wx-watch-traps-for-the-unwary",
+    "https://www.aopa.org/news-and-media/all-news/2005/june/flight-training-magazine/legal-briefing"
+   ],
+   "id": "scholarly:pg_wx:0",
+   "role": "scholarly",
+   "lesson": "pg_wx"
+  }
+ ]
+}

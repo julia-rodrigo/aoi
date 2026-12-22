@@ -1,0 +1,4769 @@
+{
+ "section": {
+  "id": "garden",
+  "key": "gdn",
+  "title": "Gardener",
+  "tag": "Gardener",
+  "icon": "leaf",
+  "blurb": "Grow anything from basil to bonsai: how plants work, soil and water, food and flowers, gentle care, and the gardens of Japan."
+ },
+ "group": "Callings",
+ "append_to": null,
+ "lessons": [
+  {
+   "id": "gd_plant",
+   "ch": "How plants work",
+   "title": "How a plant works",
+   "icon": "leaf",
+   "blurb": "Let's open up a plant and see how roots, stems and leaves work together to turn sunlight into food.",
+   "blurb_ja": "植物の中をのぞいて、根と茎と葉っぱがどうやって力を合わせて、太陽の光を食べ物に変えるのか見てみよう。",
+   "beats": [
+    {
+     "text": "A plant makes its own food. Animals have to go and find something to eat, but a plant builds sugar out of light, water and air, right where it stands.",
+     "ja": "植物は自分で食べ物を作るんだ。動物は食べ物を探しに行かなきゃいけないけど、植物はその場で、光と水と空気から糖を作るんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Animals",
+      "l1": [
+       "Must find food",
+       "Move around",
+       "Eat plants or animals"
+      ],
+      "t2": "Plants",
+      "l2": [
+       "Make their own food",
+       "Stay in one place",
+       "Release oxygen by day"
+      ]
+     }
+    },
+    {
+     "text": "This is called photosynthesis. Leaves take in carbon dioxide and water and use the energy of light to make sugar. Oxygen is left over and goes out into the air.",
+     "ja": "これを光合成っていうよ。葉っぱは二酸化炭素と水を取り込んで、光のエネルギーを使って糖を作るんだ。あまった酸素は空気の中に出ていくよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Photosynthesis",
+      "rows": [
+       [
+        "Carbon dioxide in",
+        "from the air, through the leaves",
+        "#8d98b3"
+       ],
+       [
+        "Water in",
+        "pulled up from the roots",
+        "#5cc8ff"
+       ],
+       [
+        "Light energy",
+        "sunlight or a grow lamp",
+        "#ffd166"
+       ],
+       [
+        "Sugar made",
+        "food for growing",
+        "#06d6a0"
+       ],
+       [
+        "Oxygen out",
+        "the air we breathe",
+        "#eef3ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "The green color comes from chlorophyll. It soaks up mostly red and blue light and bounces green light back, which is why leaves look green to us.",
+     "ja": "緑色のもとは葉緑素、クロロフィルだよ。おもに赤と青の光を吸収して、緑の光をはね返すんだ。だから葉っぱは緑に見えるんだね。",
+     "visual": {
+      "type": "stat",
+      "big": "Green",
+      "label": "the light leaves bounce back",
+      "sub": "red and blue light are used the most",
+      "emo": "🌿",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "Leaves are wide and flat to catch light. Underneath are tiny pores called stomata. They open to let carbon dioxide in, and water vapor escapes through them too.",
+     "ja": "葉っぱは光を受けるために、広くて平らなんだ。裏側には気孔っていう小さな穴があって、開くと二酸化炭素が入ってきて、水蒸気も出ていくんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "葉",
+        "ha",
+        "leaf",
+        "は"
+       ],
+       [
+        "気孔",
+        "kikō",
+        "stoma, a leaf pore",
+        "きこう"
+       ],
+       [
+        "光合成",
+        "kōgōsei",
+        "photosynthesis",
+        "こうごうせい"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Roots hold the plant in the ground and drink water and minerals from the soil. Most of the drinking happens through very fine root hairs near the tips. Roots need air too.",
+     "ja": "根は植物を土にしっかり固定して、土から水とミネラルを吸い上げるんだ。吸うのはおもに先のほうにある、とても細い根毛だよ。根にも空気が必要なんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "What roots do",
+      "rows": [
+       [
+        "Anchor",
+        "hold the plant steady",
+        "#ffd166"
+       ],
+       [
+        "Drink",
+        "water and minerals",
+        "#5cc8ff"
+       ],
+       [
+        "Store",
+        "food, like in a carrot",
+        "#ff9ecf"
+       ],
+       [
+        "Breathe",
+        "they need air in the soil",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "The stem holds the leaves up toward the light and works like plumbing. Xylem tubes carry water up from the roots, and phloem tubes carry sugar to wherever it's needed.",
+     "ja": "茎は葉っぱを光のほうへ持ち上げて、水道管みたいな役目もするんだ。道管は根から水を上へ運んで、師管は糖を必要なところへ運ぶんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Xylem",
+      "l1": [
+       "Carries water",
+       "Moves upward",
+       "Starts at the roots"
+      ],
+      "t2": "Phloem",
+      "l2": [
+       "Carries sugar",
+       "Moves up and down",
+       "Starts at the leaves"
+      ]
+     }
+    },
+    {
+     "text": "Flowers are how many plants make seeds. Bees, wind or other helpers carry pollen from flower to flower. Then the flower can turn into a fruit with seeds inside.",
+     "ja": "多くの植物にとって、花はたねを作るためのものなんだ。ハチや風が花粉を花から花へ運ぶと、花は実になって、中にたねができるんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "From flower to seed",
+      "rows": [
+       [
+        "Flower opens",
+        "color and scent call helpers",
+        "#ff9ecf"
+       ],
+       [
+        "Pollination",
+        "pollen moves flower to flower",
+        "#ffd166"
+       ],
+       [
+        "Fruit grows",
+        "it protects the seeds",
+        "#ef476f"
+       ],
+       [
+        "Seeds spread",
+        "the next generation",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Plants also live on different clocks. An annual sprouts, flowers, makes seeds and dies within one growing season. Basil, sunflowers and marigolds are annuals.",
+     "ja": "植物には、それぞれちがう時計もあるんだ。一年草は、1シーズンのうちに芽を出して、花を咲かせて、たねを作って枯れるよ。バジル、ヒマワリ、マリーゴールドは一年草だね。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Sunflower",
+        "e": "🌻",
+        "jp": "向日葵",
+        "ro": "himawari",
+        "kana": "ひまわり",
+        "facts": [
+         "An annual",
+         "Seeds in one summer"
+        ],
+        "c": "#ffd166"
+       },
+       {
+        "name": "Basil",
+        "e": "🌿",
+        "facts": [
+         "An annual",
+         "Dies at first frost"
+        ],
+        "c": "#06d6a0"
+       }
+      ]
+     }
+    },
+    {
+     "text": "A biennial grows leaves in its first year and flowers in its second, like parsley and carrots. A perennial lives three years or more, like mint, lavender and trees.",
+     "ja": "二年草は、1年目に葉っぱを育てて、2年目に花を咲かせるよ。パセリやニンジンがそうだね。多年草は3年以上生きるんだ。ミント、ラベンダー、木もそうだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Plant life clocks",
+      "rows": [
+       [
+        "Annual",
+        "1 season: basil, sunflower",
+        "#ffd166"
+       ],
+       [
+        "Biennial",
+        "2 years: parsley, carrot",
+        "#5cc8ff"
+       ],
+       [
+        "Perennial",
+        "3+ years: mint, lavender, trees",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Knowing the clock helps you plan. You sow annuals again every year, you wait a year for biennials to flower, and perennials come back on their own.",
+     "ja": "この時計を知っていると、計画が立てやすいよ。一年草は毎年たねをまき直して、二年草は花まで1年待って、多年草は自分でまた戻ってくるんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "一年草",
+        "ichinensō",
+        "annual plant",
+        "いちねんそう"
+       ],
+       [
+        "二年草",
+        "ninensō",
+        "biennial plant",
+        "にねんそう"
+       ],
+       [
+        "多年草",
+        "tanensō",
+        "perennial plant",
+        "たねんそう"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What do plants make during photosynthesis?",
+     [
+      "Sugar and oxygen",
+      "Salt and nitrogen",
+      "Soil and water",
+      "Only pollen"
+     ],
+     0,
+     "Light, water and carbon dioxide become sugar, with oxygen left over."
+    ],
+    [
+     "What are stomata?",
+     [
+      "Root hairs",
+      "Tiny pores on leaves",
+      "Seeds inside fruit",
+      "Tubes that carry sugar"
+     ],
+     1,
+     "Stomata let carbon dioxide in and water vapor out."
+    ],
+    [
+     "Which tubes carry water up from the roots?",
+     [
+      "Phloem",
+      "Stomata",
+      "Petals",
+      "Xylem"
+     ],
+     3,
+     "Xylem carries water up; phloem carries sugar around."
+    ],
+    [
+     "Why do leaves look green?",
+     [
+      "They're full of water",
+      "Chlorophyll bounces green light back",
+      "They store green sugar",
+      "Their roots are green"
+     ],
+     1,
+     "Chlorophyll uses mostly red and blue light and reflects green."
+    ],
+    [
+     "Parsley grows leaves one year and flowers the next. What is it?",
+     [
+      "An annual",
+      "A perennial",
+      "A biennial",
+      "A tree"
+     ],
+     2,
+     "Biennials take two years: leaves first, then flowers."
+    ]
+   ]
+  },
+  {
+   "id": "gd_needs",
+   "ch": "How plants work",
+   "title": "What plants need",
+   "icon": "molecule",
+   "blurb": "Light, water, air, nutrients and warmth: here's what every plant needs, and what the three numbers on a fertilizer bag mean.",
+   "blurb_ja": "光、水、空気、栄養、あたたかさ。植物に必要なものと、肥料の袋にある3つの数字の意味を学ぼう。",
+   "beats": [
+    {
+     "text": "Every plant needs five things: light, water, air, nutrients and the right warmth. When a plant looks unhappy, check these five first.",
+     "ja": "植物には5つのものが必要なんだ。光、水、空気、栄養、ちょうどいいあたたかさ。植物の元気がないときは、まずこの5つをチェックしてね。",
+     "visual": {
+      "type": "steps",
+      "title": "The five needs",
+      "rows": [
+       [
+        "Light",
+        "energy for making food",
+        "#ffd166"
+       ],
+       [
+        "Water",
+        "a drink, and the plumbing",
+        "#5cc8ff"
+       ],
+       [
+        "Air",
+        "for leaves and for roots",
+        "#eef3ff"
+       ],
+       [
+        "Nutrients",
+        "minerals from the soil",
+        "#06d6a0"
+       ],
+       [
+        "Warmth",
+        "each plant has its range",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Light is the energy for making food. Plants labeled full sun want at least 6 hours of direct sun a day. Part shade means about 3 to 6 hours, and shade plants manage with less.",
+     "ja": "光は食べ物を作るエネルギーだよ。日なたが好きな植物は、1日に6時間以上の直射日光がほしいんだ。半日陰は3〜6時間くらいで、日陰の植物はもっと少なくても大丈夫だよ。",
+     "visual": {
+      "type": "bars",
+      "title": "Direct sun per day",
+      "rows": [
+       [
+        "Full sun",
+        6,
+        "#ffd166",
+        "6+ hours"
+       ],
+       [
+        "Part shade",
+        4.5,
+        "#5cc8ff",
+        "3-6 hours"
+       ],
+       [
+        "Shade",
+        2,
+        "#8d98b3",
+        "under 3"
+       ]
+      ],
+      "foot": "Plant labels use these words"
+     }
+    },
+    {
+     "text": "A plant short on light grows long, thin and pale, stretching toward the window. Gardeners call this leggy. Too much harsh sun can scorch leaves with brown patches.",
+     "ja": "光が足りない植物は、窓のほうへ伸びて、細長くて色が薄くなるんだ。これを徒長っていうよ。逆に強すぎる日光は、葉っぱに茶色い葉焼けを作ることがあるよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Too little light",
+      "l1": [
+       "Long, thin stems",
+       "Pale leaves",
+       "Leans to the window"
+      ],
+      "t2": "Too much sun",
+      "l2": [
+       "Scorched patches",
+       "Crispy edges",
+       "Wilting at noon"
+      ]
+     }
+    },
+    {
+     "text": "Water carries nutrients and keeps the plant firm. But roots also breathe. In soil that stays soaked, the air spaces fill with water, and roots can drown and rot.",
+     "ja": "水は栄養を運んで、植物をシャキッと保つんだ。でも根も呼吸しているよ。ずっとびしょびしょの土だと、すき間が水でいっぱいになって、根がおぼれて腐ってしまうんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "Air",
+      "label": "roots need it too",
+      "sub": "soggy soil pushes the air out",
+      "emo": "🫧",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "Each plant has a comfortable temperature range. Frost kills tender plants like basil and tomatoes, while lettuce and peas like cool weather. Most houseplants come from warm tropical places.",
+     "ja": "植物にはそれぞれ心地いい温度があるんだ。霜はバジルやトマトみたいな寒さに弱い植物を枯らしちゃうけど、レタスやエンドウは涼しい気候が好きなんだ。観葉植物の多くは、あたたかい熱帯の出身だよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Cool lovers",
+      "l1": [
+       "Lettuce",
+       "Peas",
+       "Spinach",
+       "Radish"
+      ],
+      "t2": "Warmth lovers",
+      "l2": [
+       "Tomatoes",
+       "Basil",
+       "Peppers",
+       "Cucumbers"
+      ]
+     }
+    },
+    {
+     "text": "Plants take minerals from the soil. The big three are nitrogen, phosphorus and potassium. Fertilizer bags show their amounts as three numbers in that order, like 10-10-10 or 8-8-8.",
+     "ja": "植物は土からミネラルを吸うんだ。特に大事な3つが、窒素、リン酸、カリだよ。肥料の袋には、この3つの量がこの順番で、10-10-10や8-8-8みたいな数字で書いてあるんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "10-10-10",
+      "label": "N-P-K on a fertilizer label",
+      "sub": "always in the order N, P, K",
+      "emo": "🧪",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "Nitrogen, the N, builds green leaves and stems. A plant short on nitrogen turns pale yellow, starting with its older, lower leaves. Leafy crops like lettuce love it.",
+     "ja": "窒素はNで、緑の葉っぱや茎を作るんだ。窒素が足りないと、古い下の葉っぱから黄色っぽくなるよ。レタスみたいな葉物野菜は窒素が大好きなんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "N-P-K in short",
+      "rows": [
+       [
+        "N: nitrogen",
+        "leaves and stems",
+        "#06d6a0"
+       ],
+       [
+        "P: phosphorus",
+        "flowers, fruit, young roots",
+        "#ff9ecf"
+       ],
+       [
+        "K: potassium",
+        "strong roots, overall health",
+        "#ffd166"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Phosphorus, the P, helps flowers and fruit form and gives seedlings a good start. Potassium, the K, builds strong roots and stems and helps the plant resist disease and dry spells.",
+     "ja": "リン酸のPは、花や実をつけるのを助けて、苗のスタートも助けるよ。カリのKは、丈夫な根と茎を作って、病気や乾燥に負けない力をくれるんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Phosphorus",
+        "e": "🌸",
+        "facts": [
+         "Flowers and fruit",
+         "A good start"
+        ],
+        "c": "#ff9ecf"
+       },
+       {
+        "name": "Potassium",
+        "e": "💪",
+        "facts": [
+         "Strong roots",
+         "Resists disease"
+        ],
+        "c": "#ffd166"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Japanese gardeners have handy nicknames for them: nitrogen is hagoe, leaf fertilizer; phosphorus is migoe, fruit fertilizer; and potassium is negoe, root fertilizer.",
+     "ja": "日本の園芸では、便利なあだ名があるよ。窒素は葉肥、リン酸は実肥、カリは根肥っていうんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "葉肥",
+        "hagoe",
+        "nitrogen: leaf food",
+        "はごえ"
+       ],
+       [
+        "実肥",
+        "migoe",
+        "phosphorus: fruit food",
+        "みごえ"
+       ],
+       [
+        "根肥",
+        "negoe",
+        "potassium: root food",
+        "ねごえ"
+       ],
+       [
+        "肥料",
+        "hiryō",
+        "fertilizer",
+        "ひりょう"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "More fertilizer is not better. Too much can burn roots, and extra nitrogen makes lots of leaves but few flowers or fruit. Follow the label, and water dry soil before feeding.",
+     "ja": "肥料は多ければいいわけじゃないよ。あげすぎると根が傷むし、窒素が多すぎると葉っぱばかり茂って、花や実が少なくなるんだ。ラベルを守って、乾いた土には先に水をあげてね。",
+     "visual": {
+      "type": "vs",
+      "t1": "Just right",
+      "l1": [
+       "Green leaves",
+       "Good flowers",
+       "Healthy roots"
+      ],
+      "t2": "Too much",
+      "l2": [
+       "Burned roots",
+       "Leaves, little fruit",
+       "Salt crust on soil"
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "Full-sun plants want at least how much direct sun a day?",
+     [
+      "2 hours",
+      "6 hours",
+      "12 hours",
+      "1 hour"
+     ],
+     1,
+     "Full sun means 6 or more hours of direct sun."
+    ],
+    [
+     "What does the N in N-P-K mainly help?",
+     [
+      "Roots only",
+      "Flowers and fruit",
+      "Green leaves and stems",
+      "Seed coats"
+     ],
+     2,
+     "Nitrogen builds leaves and stems."
+    ],
+    [
+     "In Japanese, why is potassium called negoe?",
+     [
+      "It feeds roots",
+      "It feeds fruit",
+      "It feeds leaves",
+      "It kills weeds"
+     ],
+     0,
+     "Negoe means root fertilizer."
+    ],
+    [
+     "Why can soggy soil kill a plant?",
+     [
+      "Water is too sweet",
+      "Leaves get too much light",
+      "Soil turns into sand",
+      "Roots run out of air and rot"
+     ],
+     3,
+     "Water fills the air spaces, so roots drown and rot."
+    ],
+    [
+     "What happens with too much nitrogen?",
+     [
+      "Lots of fruit, no leaves",
+      "Lots of leaves, few flowers or fruit",
+      "The plant turns blue",
+      "Nothing at all"
+     ],
+     1,
+     "Extra nitrogen pushes leafy growth instead of flowers and fruit."
+    ]
+   ]
+  },
+  {
+   "id": "gd_soil",
+   "ch": "Soil and water",
+   "title": "Soil types and pH",
+   "icon": "layers",
+   "blurb": "Sand, silt, clay or loam? Learn to read your soil with your hands, and find out why pH changes what grows.",
+   "blurb_ja": "砂、シルト、粘土、それともローム?手で土を読む方法と、pHで育つものが変わる理由を学ぼう。",
+   "beats": [
+    {
+     "text": "Soil is more than dirt. In a classic picture of good soil, about half is tiny rock pieces plus a little organic matter, and the other half is spaces filled with air and water.",
+     "ja": "土はただの泥じゃないよ。いい土のお手本では、だいたい半分が小さな岩のかけらと少しの有機物で、残りの半分は空気と水が入ったすき間なんだ。",
+     "visual": {
+      "type": "bars",
+      "title": "A textbook garden soil",
+      "rows": [
+       [
+        "Minerals",
+        45,
+        "#ffd166",
+        "45%"
+       ],
+       [
+        "Water",
+        25,
+        "#5cc8ff",
+        "25%"
+       ],
+       [
+        "Air",
+        25,
+        "#eef3ff",
+        "25%"
+       ],
+       [
+        "Organic matter",
+        5,
+        "#06d6a0",
+        "5%"
+       ]
+      ],
+      "foot": "A classic picture; real soils vary"
+     }
+    },
+    {
+     "text": "The rock pieces come in three sizes. Sand is the biggest and feels gritty. Silt is finer and feels smooth, like flour. Clay is the tiniest and feels sticky when wet.",
+     "ja": "岩のかけらには3つの大きさがあるよ。砂がいちばん大きくてザラザラ。シルトはもっと細かくて、小麦粉みたいにすべすべ。粘土はいちばん小さくて、ぬれるとベタベタするんだ。",
+     "visual": {
+      "type": "bars",
+      "title": "Particle size",
+      "rows": [
+       [
+        "Sand: gritty",
+        100,
+        "#ffd166",
+        "0.05-2 mm"
+       ],
+       [
+        "Silt: smooth",
+        30,
+        "#b9a4ff",
+        "to 0.05 mm"
+       ],
+       [
+        "Clay: sticky",
+        8,
+        "#ff9ecf",
+        "< 0.002 mm"
+       ]
+      ],
+      "foot": "USDA size classes; bars not to scale"
+     }
+    },
+    {
+     "text": "Sandy soil drains fast and warms up quickly in spring, but it dries out and loses nutrients easily. Clay holds water and nutrients well, but drains slowly and can set hard.",
+     "ja": "砂っぽい土は水はけがよくて、春にすぐあたたまるけど、乾きやすくて栄養も流れやすいんだ。粘土は水と栄養をよく保つけど、水はけが悪くて、かたくしまりやすいよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Sandy soil",
+      "l1": [
+       "Drains fast",
+       "Warms quickly",
+       "Dries out",
+       "Loses nutrients"
+      ],
+      "t2": "Clay soil",
+      "l2": [
+       "Holds water",
+       "Holds nutrients",
+       "Drains slowly",
+       "Sets hard"
+      ]
+     }
+    },
+    {
+     "text": "Loam is a mix of all three, often around 40 percent sand, 40 percent silt and 20 percent clay. It holds moisture yet drains well, so most plants love it.",
+     "ja": "ロームは3つがまざった土で、だいたい砂40%、シルト40%、粘土20%くらいなんだ。水分を保ちながら水はけもいいから、ほとんどの植物が大好きなんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "Loam",
+      "label": "the gardener's favorite soil",
+      "sub": "about 40% sand, 40% silt, 20% clay",
+      "emo": "🌱",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "Try the squeeze test. Squeeze a handful of damp soil. Sand falls apart. Clay makes a sticky ball you can roll into a ribbon. Loam holds its shape, then crumbles when you poke it.",
+     "ja": "にぎるテストをしてみよう。しめった土をひとつかみして、ぎゅっとにぎるんだ。砂ならくずれる。粘土ならベタベタの玉になって、ひも状に伸ばせる。ロームは形を保って、つつくとほろっとくずれるよ。",
+     "visual": {
+      "type": "steps",
+      "title": "The squeeze test",
+      "rows": [
+       [
+        "Falls apart",
+        "sandy soil",
+        "#ffd166"
+       ],
+       [
+        "Sticky ribbon",
+        "clay soil",
+        "#ff9ecf"
+       ],
+       [
+        "Holds, then crumbles",
+        "loam: just right",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Whatever soil you have, the fix is the same: add organic matter like compost or leaf mold. It helps sand hold water and helps clay open up and drain.",
+     "ja": "どんな土でも、よくする方法は同じだよ。堆肥や腐葉土みたいな有機物を混ぜること。砂には水もちを、粘土には水はけをくれるんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "土",
+        "tsuchi",
+        "soil",
+        "つち"
+       ],
+       [
+        "粘土",
+        "nendo",
+        "clay",
+        "ねんど"
+       ],
+       [
+        "腐葉土",
+        "fuyōdo",
+        "leaf mold",
+        "ふようど"
+       ],
+       [
+        "水はけ",
+        "mizuhake",
+        "drainage",
+        "みずはけ"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Soil pH measures how acidic or alkaline soil is, on a scale from 0 to 14. Seven is neutral. Most garden plants are happiest slightly on the acid side, around 6 to 7.",
+     "ja": "土のpHは、酸性かアルカリ性かを0から14の目もりで表すんだ。7が中性だよ。ほとんどの植物は、少しだけ酸性寄りの6から7くらいがいちばん好きなんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "The soil pH scale",
+      "rows": [
+       [
+        "Under 6: acidic",
+        "blueberries, azaleas",
+        "#ff9ecf"
+       ],
+       [
+        "6 to 7: slightly acid",
+        "most vegetables and flowers",
+        "#06d6a0"
+       ],
+       [
+        "7: neutral",
+        "the middle of the scale",
+        "#eef3ff"
+       ],
+       [
+        "Over 7: alkaline",
+        "lavender copes well",
+        "#5cc8ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "pH matters because it changes which nutrients roots can take up. Blueberries want acid soil, around 4.5 to 5.5. Hydrangeas even change color: blue in acid soil, pink in alkaline soil.",
+     "ja": "pHが大事なのは、根が吸える栄養が変わるからなんだ。ブルーベリーは4.5から5.5くらいの酸性の土が好きだよ。アジサイは色まで変わって、酸性だと青、アルカリ性だとピンクになるんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Acid soil",
+      "l1": [
+       "Blue hydrangeas",
+       "Happy blueberries",
+       "Azaleas thrive"
+      ],
+      "t2": "Alkaline soil",
+      "l2": [
+       "Pink hydrangeas",
+       "Lavender is fine",
+       "Blueberries struggle"
+      ]
+     }
+    },
+    {
+     "text": "Many soils in Japan lean acidic, because heavy rain washes minerals out and much of the land has volcanic ash. Gardeners often mix in lime, such as kudo sekkai, before planting vegetables.",
+     "ja": "日本の土は酸性に傾きやすいんだ。雨が多くてミネラルが流れやすいし、火山灰の土地も多いからだよ。だから野菜を植える前に、苦土石灰みたいな石灰を混ぜることが多いんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Dolomite lime",
+        "e": "🪨",
+        "jp": "苦土石灰",
+        "ro": "kudo sekkai",
+        "kana": "くどせっかい",
+        "facts": [
+         "Raises soil pH",
+         "Adds magnesium too"
+        ],
+        "c": "#eef3ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Don't guess, test. Cheap kits and meters from garden centers show your pH. Then you can choose plants that suit your soil, or adjust it slowly over time.",
+     "ja": "当てずっぽうはやめて、測ってみよう。園芸店の安いキットや測定器でpHがわかるよ。そうしたら、土に合う植物を選んだり、時間をかけて少しずつ調整したりできるんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "7",
+      "label": "neutral on the pH scale",
+      "sub": "below is acidic, above is alkaline",
+      "emo": "🧪",
+      "col": "#b9a4ff"
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "Which soil particle is the smallest?",
+     [
+      "Sand",
+      "Silt",
+      "Gravel",
+      "Clay"
+     ],
+     3,
+     "Clay particles are under 0.002 mm."
+    ],
+    [
+     "In the squeeze test, what does clay do?",
+     [
+      "Falls apart at once",
+      "Makes a sticky ribbon",
+      "Turns to powder",
+      "Floats away"
+     ],
+     1,
+     "Clay is sticky and rolls into a ribbon."
+    ],
+    [
+     "What pH is neutral?",
+     [
+      "0",
+      "14",
+      "7",
+      "5"
+     ],
+     2,
+     "7 is the middle of the 0 to 14 scale."
+    ],
+    [
+     "A blue-pink hydrangea in acid soil usually flowers what color?",
+     [
+      "Blue",
+      "Pink",
+      "Yellow",
+      "Black"
+     ],
+     0,
+     "Acid soil gives blue flowers; alkaline gives pink."
+    ],
+    [
+     "What improves both sandy and clay soil?",
+     [
+      "Adding salt",
+      "Adding organic matter like compost",
+      "Adding more sand",
+      "Leaving it bare"
+     ],
+     1,
+     "Organic matter helps sand hold water and clay drain."
+    ]
+   ]
+  },
+  {
+   "id": "gd_compost",
+   "ch": "Soil and water",
+   "title": "Making compost",
+   "icon": "cell",
+   "blurb": "Turn kitchen scraps and fallen leaves into dark, crumbly compost that feeds your soil for free.",
+   "blurb_ja": "台所の生ごみや落ち葉を、土を元気にする黒くてふかふかの堆肥に変えよう。しかもタダだよ。",
+   "beats": [
+    {
+     "text": "Compost is plant and food waste that has broken down into a dark, crumbly, earthy material. Gardeners call it black gold, because it improves almost any soil.",
+     "ja": "堆肥は、植物や食べ物のくずが分解されてできた、黒くてほろほろした土みたいなものだよ。どんな土もよくしてくれるから、黒い金って呼ばれるんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "Free",
+      "label": "food for your soil",
+      "sub": "made from scraps you'd throw away",
+      "emo": "🍂",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "You don't make compost alone. Bacteria, fungi, worms and tiny insects do the work. Your job is to give them a good mix of food, water and air.",
+     "ja": "堆肥はひとりで作るんじゃないよ。細菌、カビやキノコの仲間、ミミズ、小さな虫たちが働いてくれるんだ。あなたの仕事は、エサと水と空気をいい感じにあげることだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "The compost crew",
+      "rows": [
+       [
+        "Bacteria",
+        "the fastest decomposers",
+        "#5cc8ff"
+       ],
+       [
+        "Fungi",
+        "break down tough, woody bits",
+        "#b9a4ff"
+       ],
+       [
+        "Worms",
+        "eat, mix and leave castings",
+        "#ff9ecf"
+       ],
+       [
+        "You",
+        "add food, water and air",
+        "#ffd166"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Compost needs two kinds of ingredients. Greens are fresh, wet and rich in nitrogen: vegetable and fruit scraps, coffee grounds, tea leaves, grass clippings and fresh plant trimmings.",
+     "ja": "堆肥には2種類の材料がいるよ。グリーンは新鮮でしめっていて、窒素が多いもの。野菜や果物のくず、コーヒーかす、茶がら、刈った草、切ったばかりの植物だよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Greens",
+      "l1": [
+       "Veg and fruit scraps",
+       "Coffee grounds",
+       "Grass clippings",
+       "Fresh trimmings"
+      ],
+      "t2": "Browns",
+      "l2": [
+       "Dry leaves",
+       "Straw",
+       "Cardboard",
+       "Paper"
+      ]
+     }
+    },
+    {
+     "text": "Browns are dry and rich in carbon: fallen leaves, straw, cardboard, paper and small twigs. They add air spaces and stop the pile from turning slimy.",
+     "ja": "ブラウンは乾いていて、炭素が多いもの。落ち葉、わら、段ボール、紙、小枝だよ。すき間を作って、山がドロドロになるのを防いでくれるんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "2-3 : 1",
+      "label": "browns to greens, by volume",
+      "sub": "a simple starting mix",
+      "emo": "🍂",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "A good start is two or three buckets of browns for every bucket of greens. Leave out meat, fish, dairy, oily food, pet poop and diseased plants. They smell, attract pests or spread trouble.",
+     "ja": "最初はグリーン1杯に、ブラウン2〜3杯がいいよ。肉、魚、乳製品、油っぽいもの、ペットのフン、病気の植物は入れないでね。においが出たり、虫が来たり、トラブルが広がったりするんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Add",
+      "l1": [
+       "Greens and browns",
+       "Crushed eggshells",
+       "Plain paper"
+      ],
+      "t2": "Leave out",
+      "l2": [
+       "Meat and fish",
+       "Dairy and oil",
+       "Pet poop",
+       "Diseased plants"
+      ]
+     }
+    },
+    {
+     "text": "To start, pick a shady spot or a bin with a lid. Layer browns and greens, chop big pieces small, and keep everything as damp as a wrung-out sponge.",
+     "ja": "始めるなら、日陰の場所か、ふた付きの容器を選ぼう。ブラウンとグリーンを重ねて、大きいものは小さく切って、しぼったスポンジくらいのしめり気を保ってね。",
+     "visual": {
+      "type": "steps",
+      "title": "Starting a pile",
+      "rows": [
+       [
+        "Pick a spot",
+        "shade, or a bin with a lid",
+        "#8d98b3"
+       ],
+       [
+        "Layer",
+        "browns, greens, browns...",
+        "#ffd166"
+       ],
+       [
+        "Chop small",
+        "small pieces rot faster",
+        "#06d6a0"
+       ],
+       [
+        "Keep damp",
+        "like a wrung-out sponge",
+        "#5cc8ff"
+       ],
+       [
+        "Turn it",
+        "every week or two, for air",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Turn the pile every week or two to add air. A big, busy pile heats up to about 55 to 65°C inside, which kills many weed seeds and speeds everything up.",
+     "ja": "1〜2週間ごとに山をかき混ぜて、空気を入れよう。大きくて元気な山は、中が55〜65°Cくらいまで熱くなって、雑草のたねの多くをやっつけて、分解も早くなるんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "60°C",
+      "label": "inside a hot compost pile",
+      "sub": "roughly 55 to 65°C when it's working well",
+      "emo": "🔥",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "Compost is ready when it's dark and crumbly, smells like a forest floor, and you can't recognize the scraps anymore. That takes anywhere from about two months to a year.",
+     "ja": "黒くてほろほろで、森の土みたいなにおいがして、元のくずがわからなくなったら完成だよ。だいたい2か月から1年くらいかかるんだ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "Start",
+        "Layer greens and browns"
+       ],
+       [
+        "Week 1",
+        "The middle heats up"
+       ],
+       [
+        "Later",
+        "Turn it, keep it damp"
+       ],
+       [
+        "Cooling",
+        "Worms and fungi move in"
+       ],
+       [
+        "Ready",
+        "Dark, crumbly, earthy smell"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "If it smells rotten or slimy, it's too wet or has too many greens, so add browns and turn it. If nothing happens, it's probably too dry, so add water and some greens.",
+     "ja": "腐ったにおいがしたりドロドロなら、水分かグリーンが多すぎるから、ブラウンを足してかき混ぜよう。何も変わらないなら、たぶん乾きすぎだから、水とグリーンを足してね。",
+     "visual": {
+      "type": "vs",
+      "t1": "Smelly, slimy",
+      "l1": [
+       "Too wet",
+       "Too many greens",
+       "Add browns, turn"
+      ],
+      "t2": "Nothing happens",
+      "l2": [
+       "Too dry",
+       "Too many browns",
+       "Add water, greens"
+      ]
+     }
+    },
+    {
+     "text": "In small Japanese homes, people often use bokashi buckets, which ferment scraps with special bran, or cardboard box compost on the balcony. Some cities even help pay for compost bins.",
+     "ja": "日本の小さな家では、特別なぬかで生ごみを発酵させるぼかしバケツや、ベランダでできる段ボールコンポストがよく使われるよ。コンポスト容器の購入を助成している市もあるんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "堆肥",
+        "taihi",
+        "compost",
+        "たいひ"
+       ],
+       [
+        "生ごみ",
+        "namagomi",
+        "kitchen scraps",
+        "なまごみ"
+       ],
+       [
+        "落ち葉",
+        "ochiba",
+        "fallen leaves",
+        "おちば"
+       ],
+       [
+        "段ボール",
+        "danbōru",
+        "cardboard",
+        "だんぼーる"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "Which of these is a 'green' for compost?",
+     [
+      "Dry leaves",
+      "Cardboard",
+      "Coffee grounds",
+      "Straw"
+     ],
+     2,
+     "Greens are fresh and nitrogen-rich, like coffee grounds."
+    ],
+    [
+     "What should you leave out of a home compost pile?",
+     [
+      "Fruit scraps",
+      "Meat and fish",
+      "Fallen leaves",
+      "Paper"
+     ],
+     1,
+     "Meat and fish smell and attract pests."
+    ],
+    [
+     "How damp should compost be?",
+     [
+      "Under water",
+      "Bone dry",
+      "Frozen solid",
+      "Like a wrung-out sponge"
+     ],
+     3,
+     "Damp but not dripping keeps the microbes working."
+    ],
+    [
+     "Your pile smells rotten and slimy. What helps?",
+     [
+      "Add browns and turn it",
+      "Add more greens",
+      "Pour on more water",
+      "Seal it in plastic"
+     ],
+     0,
+     "It's too wet or green-heavy; browns and air fix it."
+    ],
+    [
+     "About how hot can the middle of an active pile get?",
+     [
+      "About 10°C",
+      "About 60°C",
+      "About 150°C",
+      "It stays at air temperature"
+     ],
+     1,
+     "A busy pile reaches roughly 55 to 65°C."
+    ]
+   ]
+  },
+  {
+   "id": "gd_water",
+   "ch": "Soil and water",
+   "title": "Watering well, and mulch",
+   "icon": "cloud",
+   "blurb": "Water deeply, not daily: learn when and how to water, how to spot too much or too little, and how mulch helps.",
+   "blurb_ja": "毎日ちょっとより、たっぷりと。水やりのタイミングとやり方、水のあげすぎや不足のサインの見分け方、マルチの役目を学ぼう。",
+   "beats": [
+    {
+     "text": "Watering mistakes are one of the most common reasons plants die, and too much water is just as dangerous as too little. Good watering is a skill you can learn.",
+     "ja": "水やりの失敗は、植物が枯れるいちばんよくある原因のひとつなんだ。水のあげすぎも、足りないのと同じくらい危ないよ。上手な水やりは、練習で身につくスキルなんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "Deep",
+      "label": "water deeply, less often",
+      "sub": "the golden rule of watering",
+      "emo": "💧",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "Water deeply and less often. A good soak reaches down into the root zone and teaches roots to grow deep. Little sprinkles every day keep roots shallow and weak.",
+     "ja": "たっぷり、回数は少なめに。しっかり水をあげると根のあたりまで届いて、根が深く伸びるんだ。毎日ちょっとずつだと、根が浅くて弱くなっちゃうよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Deep soaks",
+      "l1": [
+       "Water reaches roots",
+       "Roots grow deep",
+       "Copes with dry days"
+      ],
+      "t2": "Daily sprinkles",
+      "l2": [
+       "Wets only the top",
+       "Roots stay shallow",
+       "Wilts in the heat"
+      ]
+     }
+    },
+    {
+     "text": "In open ground, many vegetable beds need around 2.5 centimeters of water a week, from rain plus watering. In hot, windy weather they need more.",
+     "ja": "地植えの野菜畑は、雨と水やりを合わせて、1週間に2.5センチくらいの水が必要なことが多いよ。暑くて風が強い日は、もっと必要なんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "2.5 cm",
+      "label": "of water a week for many veg beds",
+      "sub": "rain plus watering; more in heat and wind",
+      "emo": "🌧️",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "Water in the morning if you can. Less water is lost to the sun, and the leaves dry off during the day. Leaves that stay wet all night invite fungal diseases.",
+     "ja": "できれば朝に水やりしよう。太陽で蒸発する水が少なくて、葉っぱも昼のうちに乾くんだ。夜じゅうぬれたままの葉っぱは、カビの病気を呼んじゃうよ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "Morning",
+        "Best: cool, leaves dry by day"
+       ],
+       [
+        "Midday",
+        "Much is lost to evaporation"
+       ],
+       [
+        "Evening",
+        "OK for soil; keep leaves dry"
+       ],
+       [
+        "Night",
+        "Wet leaves invite disease"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Aim the water at the soil, not the leaves. To know when to water, push a finger into the soil up to the first knuckle, about 2 to 3 centimeters. If it's dry there, water.",
+     "ja": "水は葉っぱじゃなくて、土にあげよう。タイミングを知るには、土に指を第一関節まで、2〜3センチくらいさしてみてね。そこが乾いていたら水やりの合図だよ。",
+     "visual": {
+      "type": "steps",
+      "title": "The finger test",
+      "rows": [
+       [
+        "Push in a finger",
+        "to the first knuckle",
+        "#ffd166"
+       ],
+       [
+        "Dry?",
+        "water deeply now",
+        "#ef476f"
+       ],
+       [
+        "Damp?",
+        "wait, check again tomorrow",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Pots dry out much faster than the ground. Water until it runs out of the drainage holes, then empty the saucer. In midsummer, small pots may need water every day.",
+     "ja": "鉢は地面よりずっと早く乾くよ。鉢底の穴から流れ出るまでたっぷりあげて、受け皿の水は捨ててね。真夏は小さな鉢だと毎日水が必要なこともあるんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "水やり",
+        "mizuyari",
+        "watering",
+        "みずやり"
+       ],
+       [
+        "鉢底",
+        "hachizoko",
+        "bottom of a pot",
+        "はちぞこ"
+       ],
+       [
+        "受け皿",
+        "ukezara",
+        "saucer",
+        "うけざら"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Signs of too little water: drooping leaves that perk up after a drink, dry and crispy brown edges, and soil that shrinks away from the side of the pot.",
+     "ja": "水が足りないサインは、水をあげると元気になるしおれた葉っぱ、乾いてパリパリの茶色いふち、そして鉢のふちから離れて縮んだ土だよ。",
+     "visual": {
+      "type": "stat",
+      "big": "Wilt",
+      "label": "the first sign of thirst",
+      "sub": "check the soil first: wet soil can wilt too",
+      "emo": "🥀",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "Signs of too much water: yellowing lower leaves, wilting even though the soil is wet, soft or mushy stems, a sour smell, and tiny fungus gnats flying around.",
+     "ja": "水が多すぎるサインは、黄色くなる下の葉っぱ、土がぬれているのにしおれること、やわらかくぶよぶよの茎、すっぱいにおい、そして飛び回る小さなキノコバエだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Too little",
+      "l1": [
+       "Droops, then perks up",
+       "Crispy brown edges",
+       "Soil shrinks back"
+      ],
+      "t2": "Too much",
+      "l2": [
+       "Yellow lower leaves",
+       "Wilts in wet soil",
+       "Mushy stems",
+       "Fungus gnats"
+      ]
+     }
+    },
+    {
+     "text": "Mulch is a blanket on top of the soil. A layer about 5 to 8 centimeters deep keeps moisture in, keeps roots cool, blocks weeds and slowly feeds the soil.",
+     "ja": "マルチは土の上にかける毛布みたいなものだよ。5〜8センチくらいの厚さで敷くと、水分を保って、根を涼しくして、雑草をおさえて、少しずつ土に栄養もくれるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "What mulch does",
+      "rows": [
+       [
+        "Keeps water in",
+        "less evaporation",
+        "#5cc8ff"
+       ],
+       [
+        "Keeps roots cool",
+        "shade for the soil",
+        "#b9a4ff"
+       ],
+       [
+        "Blocks weeds",
+        "their seeds get no light",
+        "#06d6a0"
+       ],
+       [
+        "Feeds the soil",
+        "organic mulch breaks down",
+        "#ffd166"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Organic mulches include bark chips, straw, dry leaves and compost. Gravel and plastic sheets also work. Keep mulch a few centimeters away from stems and trunks so they don't rot.",
+     "ja": "有機のマルチには、バークチップ、わら、落ち葉、堆肥があるよ。砂利やビニールシートも使えるんだ。茎や幹からは数センチ離して敷いてね。くっつけると腐っちゃうよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Organic",
+      "l1": [
+       "Bark chips",
+       "Straw",
+       "Dry leaves",
+       "Compost"
+      ],
+      "t2": "Inorganic",
+      "l2": [
+       "Gravel",
+       "Black plastic",
+       "Weed fabric"
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What's the golden rule of watering?",
+     [
+      "A little every hour",
+      "Deeply and less often",
+      "Only at midnight",
+      "Never water pots"
+     ],
+     1,
+     "Deep soaks grow deep, strong roots."
+    ],
+    [
+     "Why is morning the best time to water?",
+     [
+      "Leaves dry during the day and less is lost",
+      "Plants sleep at night",
+      "Morning water is colder",
+      "Bugs drink it all at noon"
+     ],
+     0,
+     "Less evaporation, and leaves don't stay wet overnight."
+    ],
+    [
+     "How far do you push your finger in for the finger test?",
+     [
+      "Just touch the surface",
+      "Your whole hand",
+      "To the first knuckle, about 2-3 cm",
+      "About 20 cm"
+     ],
+     2,
+     "If it's dry at knuckle depth, it's time to water."
+    ],
+    [
+     "Which is a sign of too MUCH water?",
+     [
+      "Crispy brown edges",
+      "Soil shrinking from the pot",
+      "Wilting in wet soil, mushy stems",
+      "Leaves perk up after a drink"
+     ],
+     2,
+     "Wet soil plus wilting and mush means drowning roots."
+    ],
+    [
+     "Why keep mulch a few centimeters away from stems?",
+     [
+      "So it looks neater",
+      "Stems eat mulch",
+      "Mulch is poisonous",
+      "So stems don't rot"
+     ],
+     3,
+     "Mulch piled against stems keeps them wet and rotting."
+    ]
+   ]
+  },
+  {
+   "id": "gd_seeds",
+   "ch": "Growing",
+   "title": "Seeds and sowing",
+   "icon": "bulb",
+   "blurb": "Every garden starts with a seed. Learn how deep to sow, what seeds need to wake up, and how to toughen seedlings for the outdoors.",
+   "blurb_ja": "どんな庭も、1つのたねから始まるんだ。まく深さ、たねが目覚めるのに必要なもの、苗を外の世界にならす方法を学ぼう。",
+   "beats": [
+    {
+     "text": "A seed is a baby plant packed with a lunchbox of food, all inside a protective coat. It can wait, sometimes for years, until conditions are right to grow.",
+     "ja": "たねは、赤ちゃんの植物と、お弁当みたいな栄養を、じょうぶな皮で包んだものなんだ。育つのにいい条件がそろうまで、ときには何年も待てるんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Inside a seed",
+      "rows": [
+       [
+        "Seed coat",
+        "protects it from damage",
+        "#8d98b3"
+       ],
+       [
+        "Embryo",
+        "the baby plant",
+        "#06d6a0"
+       ],
+       [
+        "Food store",
+        "energy until leaves work",
+        "#ffd166"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Germination, or sprouting, needs water, the right warmth and air. Water wakes the seed up, warmth starts its clock, and oxygen gives it the energy to grow.",
+     "ja": "発芽、つまり芽が出るには、水と、ちょうどいいあたたかさと、空気が必要だよ。水でたねが目覚めて、あたたかさで時計が動き出して、酸素で育つエネルギーが出るんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "種",
+        "tane",
+        "seed",
+        "たね"
+       ],
+       [
+        "発芽",
+        "hatsuga",
+        "germination",
+        "はつが"
+       ],
+       [
+        "芽",
+        "me",
+        "sprout, bud",
+        "め"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Some seeds also care about light. Lettuce, carrot and shiso seeds sprout better with light, so cover them very thinly. Radish and daikon seeds prefer the dark, so cover them properly.",
+     "ja": "光を気にするたねもあるよ。レタス、ニンジン、シソのたねは光があるほうが芽が出やすいから、土はごく薄くかけてね。ラディッシュやダイコンのたねは暗いほうが好きだから、しっかり土をかけよう。",
+     "visual": {
+      "type": "vs",
+      "t1": "Like light",
+      "l1": [
+       "Lettuce",
+       "Carrot",
+       "Shiso",
+       "Cover very thinly"
+      ],
+      "t2": "Like dark",
+      "l2": [
+       "Radish",
+       "Daikon",
+       "Cover them well"
+      ]
+     }
+    },
+    {
+     "text": "How deep? A handy rule is to sow a seed about two to three times as deep as it is wide. Big beans go a few centimeters down; tiny seeds just get a dusting.",
+     "ja": "深さはどれくらい?便利なルールは、たねの幅の2〜3倍の深さにまくこと。大きな豆は数センチの深さに、小さなたねは土をうっすらかけるだけでいいよ。",
+     "visual": {
+      "type": "stat",
+      "big": "2-3x",
+      "label": "the seed's width: how deep to sow",
+      "sub": "big beans deep, tiny seeds barely covered",
+      "emo": "🌱",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "Read the seed packet. It tells you when to sow, how deep, how far apart, and how many days until sprouting and harvest. In Japan, packets often show a sowing calendar.",
+     "ja": "たねの袋を読もう。まく時期、深さ、間かく、芽が出るまでと収穫までの日数が書いてあるよ。日本の袋には、まきどきのカレンダーがのっていることが多いんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "On the seed packet",
+      "rows": [
+       [
+        "When to sow",
+        "often a calendar chart",
+        "#ffd166"
+       ],
+       [
+        "Depth",
+        "how deep to cover",
+        "#8d98b3"
+       ],
+       [
+        "Spacing",
+        "room to grow",
+        "#5cc8ff"
+       ],
+       [
+        "Days to sprout",
+        "so you know when to look",
+        "#06d6a0"
+       ],
+       [
+        "Days to harvest",
+        "when to expect food",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Keep the soil evenly moist but not soggy until seedlings appear. Once they're up, give them strong light right away, or they stretch into weak, floppy, leggy stems.",
+     "ja": "芽が出るまでは、土をむらなくしめらせて、でもびしょびしょにはしないでね。芽が出たら、すぐに強い光をあげよう。じゃないと、ひょろひょろの弱い茎に徒長しちゃうよ。",
+     "visual": {
+      "type": "stat",
+      "big": "Light!",
+      "label": "seedlings need it at once",
+      "sub": "or they stretch and flop over",
+      "emo": "☀️",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "The first leaves to open are seed leaves, often simple and round. The next are true leaves, shaped like the adult plant's. In Japanese, a pair of seed leaves is called futaba.",
+     "ja": "最初に開く葉っぱは子葉で、たいてい丸くてシンプルなんだ。次に出るのが本葉で、大人の植物と同じ形をしているよ。日本語では、2枚の子葉を双葉っていうんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "双葉",
+        "futaba",
+        "pair of seed leaves",
+        "ふたば"
+       ],
+       [
+        "本葉",
+        "honba",
+        "true leaf",
+        "ほんば"
+       ],
+       [
+        "間引き",
+        "mabiki",
+        "thinning seedlings",
+        "まびき"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Seeds are often sown thickly, so you thin them. Pull or snip the weakest seedlings so the strongest have room. Young thinnings of radish or lettuce are tasty in salads.",
+     "ja": "たねは多めにまくから、間引きをするよ。弱い苗を抜いたり切ったりして、いちばん元気な苗に場所をあげるんだ。ダイコンやレタスの間引き菜は、サラダにするとおいしいよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Thinning",
+      "rows": [
+       [
+        "Sow thickly",
+        "not every seed sprouts",
+        "#ffd166"
+       ],
+       [
+        "Pick the best",
+        "strong, sturdy seedlings",
+        "#06d6a0"
+       ],
+       [
+        "Snip the rest",
+        "at soil level",
+        "#ef476f"
+       ],
+       [
+        "Eat thinnings",
+        "great in salads",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Seedlings raised indoors must be hardened off before planting out. Over about 7 to 14 days, set them outside a little longer each day, so they get used to sun, wind and cold.",
+     "ja": "室内で育てた苗は、植える前に外にならす必要があるよ。7〜14日くらいかけて、毎日少しずつ長く外に出して、日光や風や寒さに慣れさせるんだ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "Day 1-2",
+        "1-2 hours outside, in shade"
+       ],
+       [
+        "Day 3-5",
+        "Half a day, some sun"
+       ],
+       [
+        "Day 6-9",
+        "Most of the day outside"
+       ],
+       [
+        "Day 10+",
+        "Out day and night, then plant"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Plant tender seedlings out after your last frost, ideally on a cloudy day or in the evening. Water well before and after, so the roots settle in without wilting.",
+     "ja": "寒さに弱い苗は、最後の霜の時期が過ぎてから、できればくもりの日か夕方に植えよう。植える前と後にたっぷり水をあげると、しおれずに根がなじむよ。",
+     "visual": {
+      "type": "stat",
+      "big": "No frost",
+      "label": "then plant tender seedlings out",
+      "sub": "cloudy days and evenings are kindest",
+      "emo": "🌤️",
+      "col": "#5cc8ff"
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What three things does germination need?",
+     [
+      "Water, warmth and air",
+      "Salt, sun and sand",
+      "Only darkness",
+      "Fertilizer and wind"
+     ],
+     0,
+     "Water, warmth and oxygen wake a seed and power it."
+    ],
+    [
+     "A rule of thumb for sowing depth is...",
+     [
+      "10 times the seed's width",
+      "2 to 3 times the seed's width",
+      "Always 20 cm",
+      "On top of the soil, for every seed"
+     ],
+     1,
+     "Big seeds deeper, tiny seeds barely covered."
+    ],
+    [
+     "Lettuce seeds sprout better with light. How should you cover them?",
+     [
+      "Bury them 10 cm deep",
+      "Under a brick",
+      "Very thinly",
+      "Not at all, keep them in the fridge"
+     ],
+     2,
+     "Light-loving seeds get only a thin dusting of soil."
+    ],
+    [
+     "What is futaba?",
+     [
+      "Root hairs",
+      "A type of pot",
+      "A seed packet",
+      "A pair of seed leaves"
+     ],
+     3,
+     "Futaba are the first two seed leaves."
+    ],
+    [
+     "Why harden off seedlings?",
+     [
+      "To make them sweeter",
+      "To help them adjust to sun, wind and cold",
+      "To kill pests",
+      "To stop them flowering"
+     ],
+     1,
+     "A week or two of gradual outdoor time prevents shock."
+    ]
+   ]
+  },
+  {
+   "id": "gd_pots",
+   "ch": "Growing",
+   "title": "Containers and balconies",
+   "icon": "pot",
+   "blurb": "No yard? No problem. Learn to choose pots and potting mix, and to grow safely on a balcony.",
+   "blurb_ja": "庭がなくても大丈夫。鉢と培養土の選び方と、ベランダで安全に育てる方法を学ぼう。",
+   "beats": [
+    {
+     "text": "You can grow a lot in pots: herbs, salad leaves, tomatoes, flowers, even small fruit trees. Containers let you garden on a balcony, a doorstep or a sunny windowsill.",
+     "ja": "鉢でもたくさん育てられるよ。ハーブ、サラダ菜、トマト、花、小さな果樹まで。鉢があれば、ベランダや玄関先、日当たりのいい窓辺でも園芸ができるんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Herbs",
+        "e": "🌿",
+        "facts": [
+         "Small pots are fine",
+         "An easy first step"
+        ],
+        "c": "#06d6a0"
+       },
+       {
+        "name": "Salad leaves",
+        "e": "🥬",
+        "facts": [
+         "Shallow pots OK",
+         "Pick leaf by leaf"
+        ],
+        "c": "#5cc8ff"
+       },
+       {
+        "name": "Cherry tomato",
+        "e": "🍅",
+        "facts": [
+         "Needs a big pot",
+         "Lots of sun"
+        ],
+        "c": "#ef476f"
+       }
+      ]
+     }
+    },
+    {
+     "text": "The number one rule: the pot must have drainage holes. Without them, water collects at the bottom and the roots rot. A square of mesh over each hole keeps the soil from washing out.",
+     "ja": "いちばん大事なルールは、鉢に水抜きの穴があること。穴がないと、底に水がたまって根が腐っちゃうんだ。穴の上に鉢底ネットをしけば、土が流れ出ないよ。",
+     "visual": {
+      "type": "stat",
+      "big": "Holes",
+      "label": "the must-have for every pot",
+      "sub": "no drainage means rotting roots",
+      "emo": "🪴",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "Bigger pots hold more soil and water, so they dry out more slowly and are easier to look after. A tomato plant wants at least about 20 liters of soil.",
+     "ja": "大きい鉢ほど土と水がたくさん入るから、乾きにくくて世話が楽なんだ。トマトなら、少なくとも20リットルくらいの土がほしいよ。",
+     "visual": {
+      "type": "bars",
+      "title": "Rough pot sizes",
+      "rows": [
+       [
+        "Herbs",
+        3,
+        "#06d6a0",
+        "2-5 L"
+       ],
+       [
+        "Lettuce",
+        8,
+        "#5cc8ff",
+        "5-10 L"
+       ],
+       [
+        "Tomato",
+        20,
+        "#ef476f",
+        "20 L+"
+       ],
+       [
+        "Small fruit tree",
+        40,
+        "#ffd166",
+        "40 L+"
+       ]
+      ],
+      "foot": "Bigger is easier: it dries out more slowly"
+     }
+    },
+    {
+     "text": "Terracotta pots breathe and dry quickly, which suits herbs like rosemary but means more watering. Plastic pots are light and hold water longer. Fabric grow bags drain well and keep roots cool.",
+     "ja": "素焼きの鉢は通気性があって早く乾くから、ローズマリーみたいなハーブ向きだけど、水やりは多めに必要だよ。プラスチック鉢は軽くて水もちがいいんだ。布製の鉢は水はけがよくて、根を涼しく保てるよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Pot materials",
+      "rows": [
+       [
+        "Terracotta",
+        "breathes, dries fast, heavy",
+        "#ffd166"
+       ],
+       [
+        "Plastic",
+        "light, holds water longer",
+        "#5cc8ff"
+       ],
+       [
+        "Glazed ceramic",
+        "pretty, heavy, holds water",
+        "#b9a4ff"
+       ],
+       [
+        "Fabric bag",
+        "drains well, keeps roots cool",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Fill pots with potting mix, not garden soil. Garden soil packs down hard in a pot and squeezes out the air. Potting mix is light, drains well and holds moisture. In Japan, look for baiyōdo.",
+     "ja": "鉢には庭の土じゃなくて、培養土を入れよう。庭の土は鉢の中でかたくしまって、空気を追い出しちゃうんだ。培養土は軽くて、水はけも水もちもいいよ。日本では「培養土」って書いてある袋を探してね。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "鉢",
+        "hachi",
+        "pot",
+        "はち"
+       ],
+       [
+        "培養土",
+        "baiyōdo",
+        "potting mix",
+        "ばいようど"
+       ],
+       [
+        "鉢底ネット",
+        "hachizoko netto",
+        "mesh for pot holes",
+        "はちぞこねっと"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Watering washes nutrients out of pots, and the mix runs low over a season. Feed during the growing season, following the label, often with a liquid feed every week or two.",
+     "ja": "鉢は水やりで栄養が流れ出るし、1シーズンのうちに土の栄養も減っていくんだ。育つ季節には、ラベルに従って肥料をあげよう。液体肥料を1〜2週間ごとにあげることが多いよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "In the ground",
+      "l1": [
+       "Roots spread wide",
+       "Holds water longer",
+       "Soil life feeds it"
+      ],
+      "t2": "In a pot",
+      "l2": [
+       "Roots are boxed in",
+       "Dries out fast",
+       "Needs regular feed"
+      ]
+     }
+    },
+    {
+     "text": "Before planting a balcony, watch the sun. In Japan, a south-facing balcony gets the most sun and a north-facing one the least. Wind dries pots fast and can knock tall plants over.",
+     "ja": "ベランダで育てる前に、日当たりを見てみよう。日本では南向きのベランダがいちばん日が当たって、北向きがいちばん少ないんだ。風は鉢をすぐ乾かすし、背の高い植物を倒すこともあるよ。",
+     "visual": {
+      "type": "bars",
+      "title": "Balcony sun in Japan",
+      "rows": [
+       [
+        "South-facing",
+        90,
+        "#ffd166",
+        "most"
+       ],
+       [
+        "East-facing",
+        55,
+        "#ff9ecf",
+        "mornings"
+       ],
+       [
+        "West-facing",
+        55,
+        "#ef476f",
+        "afternoons"
+       ],
+       [
+        "North-facing",
+        20,
+        "#8d98b3",
+        "least"
+       ]
+      ],
+      "foot": "Northern hemisphere; flipped south of the equator"
+     }
+    },
+    {
+     "text": "In Japanese apartments, the balcony is also an emergency escape route. Never block the escape hatch or the thin partition board to your neighbor, and keep heavy pots off the railings.",
+     "ja": "日本のマンションでは、ベランダは非常時の避難経路でもあるんだ。避難ハッチやおとなりとの隔て板の前には物を置かないで、重い鉢は手すりにのせないでね。",
+     "visual": {
+      "type": "steps",
+      "title": "Balcony safety rules",
+      "rows": [
+       [
+        "Keep the hatch clear",
+        "the escape hatch in the floor",
+        "#ef476f"
+       ],
+       [
+        "Clear the partition",
+        "it's made to be broken through",
+        "#ffd166"
+       ],
+       [
+        "Nothing on railings",
+        "falling pots hurt people",
+        "#ff9ecf"
+       ],
+       [
+        "Mind the drain",
+        "soil and leaves clog it",
+        "#5cc8ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Be a good neighbor: don't let water and soil drip onto the balcony below, and check weight limits, since wet soil is heavy. Before a typhoon, bring pots inside or lay them down.",
+     "ja": "いいお隣さんでいよう。下の階のベランダに水や土がたれないようにして、ぬれた土は重いから重さの制限も確認してね。台風の前は、鉢を中に入れるか、横に寝かせておこう。",
+     "visual": {
+      "type": "stat",
+      "big": "Typhoon",
+      "label": "bring pots in or lay them down",
+      "sub": "flying pots can break windows",
+      "emo": "🌀",
+      "col": "#b9a4ff"
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What must every plant pot have?",
+     [
+      "A glass lid",
+      "Drainage holes",
+      "A layer of sand on top",
+      "A saucer always full of water"
+     ],
+     1,
+     "Without holes, water pools and roots rot."
+    ],
+    [
+     "Why not fill pots with garden soil?",
+     [
+      "It packs down and squeezes out air",
+      "It's too light",
+      "It has no color",
+      "It's too expensive"
+     ],
+     0,
+     "Potting mix stays light and airy in a pot."
+    ],
+    [
+     "About how much soil does a tomato plant want?",
+     [
+      "0.5 liters",
+      "2 liters",
+      "At least about 20 liters",
+      "500 liters"
+     ],
+     2,
+     "Big pots hold enough water and room for roots."
+    ],
+    [
+     "On a Japanese apartment balcony, what must you never block?",
+     [
+      "The clothes pole",
+      "The window blinds",
+      "The air conditioner remote",
+      "The escape hatch and partition board"
+     ],
+     3,
+     "The balcony is an emergency escape route."
+    ],
+    [
+     "Which pots dry out fastest?",
+     [
+      "Plastic",
+      "Glazed ceramic",
+      "Terracotta",
+      "Pots with no holes"
+     ],
+     2,
+     "Terracotta breathes, so water escapes through its walls."
+    ]
+   ]
+  },
+  {
+   "id": "gd_veg",
+   "ch": "Growing",
+   "title": "Easy vegetables",
+   "icon": "star",
+   "blurb": "Radishes in about a month, lettuce you can keep picking, beans that feed the soil, and tomatoes on a balcony.",
+   "blurb_ja": "1か月くらいで育つラディッシュ、何度も収穫できるレタス、土を育てる豆、そしてベランダのトマト。",
+   "beats": [
+    {
+     "text": "The easiest vegetables grow fast, forgive mistakes and give a lot back. Radishes, lettuce, beans and cherry tomatoes are perfect first crops, even in pots.",
+     "ja": "いちばん簡単な野菜は、早く育って、失敗に強くて、たくさん収穫できるものだよ。ラディッシュ、レタス、豆、ミニトマトは、鉢でも育てられる最初の野菜にぴったりなんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Radish",
+        "e": "🔴",
+        "facts": [
+         "Ready in about a month",
+         "Likes cool weather"
+        ],
+        "c": "#ef476f"
+       },
+       {
+        "name": "Lettuce",
+        "e": "🥬",
+        "facts": [
+         "Pick and pick again",
+         "Likes cool days"
+        ],
+        "c": "#06d6a0"
+       },
+       {
+        "name": "Beans",
+        "e": "🫘",
+        "jp": "豆",
+        "ro": "mame",
+        "kana": "まめ",
+        "facts": [
+         "Big, easy seeds",
+         "Feed the soil"
+        ],
+        "c": "#ffd166"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Radishes are the speed champions. Many are ready three to five weeks after sowing. Their Japanese name, hatsuka daikon, means twenty-day radish. Pick them young, before they turn woody and hot.",
+     "ja": "ラディッシュはスピードのチャンピオン。多くはまいてから3〜5週間で収穫できるよ。日本語の名前は二十日大根で、20日の大根っていう意味なんだ。かたく辛くなる前に、若いうちに抜いてね。",
+     "visual": {
+      "type": "stat",
+      "big": "20 days",
+      "label": "hatsuka daikon: twenty-day radish",
+      "sub": "in practice, about 3 to 5 weeks",
+      "emo": "🌱",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "Lettuce loves cool spring and autumn weather. Pick the outer leaves and let the center keep growing, and you can harvest again and again. In summer heat it bolts, shooting up flowers and turning bitter.",
+     "ja": "レタスは春や秋の涼しい季節が大好き。外側の葉っぱからつんで、まん中はそのまま育てれば、何度も収穫できるよ。夏の暑さではとう立ちして、花の茎が伸びて苦くなっちゃうんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "とう立ち",
+        "tōdachi",
+        "bolting",
+        "とうだち"
+       ],
+       [
+        "収穫",
+        "shūkaku",
+        "harvest",
+        "しゅうかく"
+       ],
+       [
+        "葉物",
+        "hamono",
+        "leafy vegetables",
+        "はもの"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Beans are big, easy seeds. Bush beans stay short; pole beans climb and need a support. Like peas, they team up with soil bacteria in root nodules that turn nitrogen from the air into plant food.",
+     "ja": "豆は大きくてまきやすいたねだよ。つるなしインゲンは低いままで、つるありインゲンは支柱が必要なんだ。エンドウと同じで、根っこのこぶにいる土の細菌と協力して、空気中の窒素を栄養に変えるんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Bush beans",
+      "l1": [
+       "Stay short",
+       "No support needed",
+       "Crop all at once"
+      ],
+      "t2": "Pole beans",
+      "l2": [
+       "Climb tall",
+       "Need a support",
+       "Crop over weeks"
+      ]
+     }
+    },
+    {
+     "text": "Tomatoes are warm-season plants. They want at least 6 to 8 hours of sun, warm nights, and a stake or cage to hold them up. Plant them out once frost is over.",
+     "ja": "トマトは暑い季節の植物だよ。1日6〜8時間以上の日光と、あたたかい夜と、支える支柱やケージがほしいんだ。霜の心配がなくなってから植えてね。",
+     "visual": {
+      "type": "stat",
+      "big": "6-8 h",
+      "label": "of sun a day for tomatoes",
+      "sub": "plus warm nights, after the last frost",
+      "emo": "🍅",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "On tall vining tomatoes, small side shoots grow where a leaf meets the main stem. In Japan they're called wakime. Pinching them off keeps the plant tidy and sends energy into fruit.",
+     "ja": "背が高くなるトマトでは、葉っぱと主茎のつけねに小さなわき芽が出てくるよ。日本語ではわき芽っていうんだ。これをつみ取ると、株がすっきりして、実に力が回るんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "わき芽",
+        "wakime",
+        "side shoot",
+        "わきめ"
+       ],
+       [
+        "支柱",
+        "shichū",
+        "plant stake",
+        "しちゅう"
+       ],
+       [
+        "ミニトマト",
+        "mini tomato",
+        "cherry tomato",
+        "みにとまと"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Water tomatoes evenly. Swinging between bone dry and soaked can split the fruit and cause blossom end rot, a dark sunken patch on the bottom linked to poor calcium uptake.",
+     "ja": "トマトにはむらなく水をあげよう。カラカラとびしょびしょをくり返すと、実が割れたり、尻腐れ病になったりするんだ。実のおしりが黒くへこむ症状で、カルシウムがうまく吸えないことが関係しているよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Even watering",
+      "l1": [
+       "Smooth fruit",
+       "Steady growth"
+      ],
+      "t2": "Dry, then soaked",
+      "l2": [
+       "Split fruit",
+       "Blossom end rot"
+      ]
+     }
+    },
+    {
+     "text": "For a balcony, choose cherry tomatoes. One plant in a 20-liter pot in full sun can give dozens of fruits over summer. Pick them when fully colored and they'll taste sweetest.",
+     "ja": "ベランダならミニトマトがおすすめ。20リットルの鉢に1株、日当たりのいい場所に置けば、夏のあいだに何十個も実がなるよ。しっかり色づいてから収穫すると、いちばん甘いんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Balcony cherry tomatoes",
+      "rows": [
+       [
+        "Plant in spring",
+        "after frost: May in much of Japan",
+        "#06d6a0"
+       ],
+       [
+        "Stake it",
+        "tie loosely as it grows",
+        "#ffd166"
+       ],
+       [
+        "Pinch side shoots",
+        "remove the wakime",
+        "#ff9ecf"
+       ],
+       [
+        "Water evenly",
+        "deep, regular drinks",
+        "#5cc8ff"
+       ],
+       [
+        "Pick when ripe",
+        "fully colored = sweetest",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Tomato leaves and stems belong to the nightshade family and contain compounds that can upset pets' stomachs. Keep curious cats and dogs from chewing the plants. The ripe fruit is the part we eat.",
+     "ja": "トマトの葉っぱや茎はナス科の植物で、ペットのおなかをこわす成分を含んでいるんだ。好奇心の強いネコやイヌがかじらないようにしてね。食べるのは熟した実のほうだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "Careful",
+      "label": "tomato leaves and stems",
+      "sub": "can upset cats' and dogs' stomachs",
+      "emo": "🐈",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "Don't grow tomatoes or their relatives, like eggplants and peppers, in the same soil every year, or diseases build up. Japanese gardeners call this rensaku shōgai, and move crops or change the potting mix.",
+     "ja": "トマトや、ナス、ピーマンみたいな仲間を、毎年同じ土で育てないでね。病気がたまっちゃうんだ。日本ではこれを連作障害っていって、場所を変えたり、鉢の土を新しくしたりするんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "連作障害",
+        "rensaku shōgai",
+        "same-crop soil trouble",
+        "れんさくしょうがい"
+       ],
+       [
+        "ナス科",
+        "nasu-ka",
+        "nightshade family",
+        "なすか"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What does hatsuka daikon mean?",
+     [
+      "Red ball",
+      "Spring onion",
+      "Twenty-day radish",
+      "Winter radish"
+     ],
+     2,
+     "Hatsuka means twenty days: radishes are fast."
+    ],
+    [
+     "What is bolting?",
+     [
+      "Lettuce shooting up flowers and turning bitter",
+      "Beans climbing a pole",
+      "Tomatoes splitting",
+      "Seeds floating away"
+     ],
+     0,
+     "Heat makes lettuce bolt to flower."
+    ],
+    [
+     "On a tomato plant, what are wakime?",
+     [
+      "Ripe fruits",
+      "Side shoots between leaf and stem",
+      "Root hairs",
+      "Seed leaves"
+     ],
+     1,
+     "Pinching wakime keeps vining tomatoes tidy."
+    ],
+    [
+     "What can cause split tomatoes and blossom end rot?",
+     [
+      "Too much sun on the leaves",
+      "Planting in May",
+      "Using a stake",
+      "Uneven watering"
+     ],
+     3,
+     "Swinging between dry and soaked causes both."
+    ],
+    [
+     "How do beans help the soil?",
+     [
+      "Bacteria in their roots turn air nitrogen into plant food",
+      "They suck up all the water",
+      "They make the soil acidic",
+      "They scare away worms"
+     ],
+     0,
+     "Root nodule bacteria fix nitrogen from the air."
+    ]
+   ]
+  },
+  {
+   "id": "gd_herbs",
+   "ch": "Growing",
+   "title": "Herbs for the kitchen",
+   "icon": "leaf",
+   "blurb": "Basil, mint, shiso and parsley: grow fresh flavor on a sunny windowsill and keep it coming all season.",
+   "blurb_ja": "バジル、ミント、シソ、パセリ。日当たりのいい窓辺で新鮮な香りを育てて、シーズン中ずっと楽しもう。",
+   "beats": [
+    {
+     "text": "Herbs are a perfect place to start. They grow happily in small pots, you use a little at a time, and fresh herbs taste far brighter than dried ones.",
+     "ja": "ハーブは最初にぴったり。小さな鉢でも元気に育つし、少しずつ使えるし、新鮮なハーブは乾燥したものよりずっと香りがいいんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Basil",
+        "e": "🌿",
+        "facts": [
+         "Warmth-loving annual",
+         "Pinch the tips"
+        ],
+        "c": "#06d6a0"
+       },
+       {
+        "name": "Mint",
+        "e": "🌱",
+        "facts": [
+         "Spreading perennial",
+         "Give it its own pot"
+        ],
+        "c": "#5cc8ff"
+       },
+       {
+        "name": "Shiso",
+        "e": "🍃",
+        "jp": "紫蘇",
+        "ro": "shiso",
+        "kana": "しそ",
+        "facts": [
+         "Japan's summer herb",
+         "Green and red types"
+        ],
+        "c": "#b9a4ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Basil is a warmth-loving annual. It sulks in cold weather and dies at the first frost. Give it full sun, rich soil and steady water, and keep it away from chilly drafts.",
+     "ja": "バジルはあたたかさが大好きな一年草だよ。寒いと元気がなくなって、最初の霜で枯れちゃうんだ。日当たりと、栄養のある土と、安定した水やりをあげて、冷たいすき間風からは守ってね。",
+     "visual": {
+      "type": "stat",
+      "big": "Warm",
+      "label": "basil hates the cold",
+      "sub": "plant it out once nights stay warm",
+      "emo": "🌿",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "Pinch basil often. Snip the top just above a pair of leaves and two new stems grow there, making a bushy plant. Pinch off flower buds too, or leaf growth slows and the flavor fades.",
+     "ja": "バジルはこまめに摘芯しよう。葉っぱが2枚並んだすぐ上を切ると、そこから新しい茎が2本伸びて、こんもりした株になるよ。花のつぼみもつみ取ってね。そうしないと葉っぱの育ちが落ちて、香りも弱くなるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Pinching basil",
+      "rows": [
+       [
+        "Find a leaf pair",
+        "near the top of a stem",
+        "#06d6a0"
+       ],
+       [
+        "Snip just above it",
+        "with clean scissors",
+        "#ffd166"
+       ],
+       [
+        "Two shoots grow",
+        "from that point",
+        "#5cc8ff"
+       ],
+       [
+        "Remove flower buds",
+        "keeps the leaves coming",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Mint is a tough perennial that spreads with underground runners. Planted in a bed it can take over, so grow it in its own pot. It's fine in part shade and likes moist soil.",
+     "ja": "ミントは地下茎で広がるタフな多年草だよ。花だんに植えると、どんどん占領しちゃうから、専用の鉢で育ててね。半日陰でも大丈夫で、しめった土が好きなんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Mint in a bed",
+      "l1": [
+       "Spreads underground",
+       "Takes over",
+       "Hard to remove"
+      ],
+      "t2": "Mint in a pot",
+      "l2": [
+       "Stays put",
+       "Easy to harvest",
+       "Fresh tea anytime"
+      ]
+     }
+    },
+    {
+     "text": "A note for pet owners: the ASPCA, an American animal charity, lists mint as toxic to cats and dogs, and eating a lot can upset their stomachs. Keep pots where pets can't nibble.",
+     "ja": "ペットを飼っている人へ。アメリカの動物保護団体ASPCAは、ミントをネコやイヌに有害な植物としているんだ。たくさん食べるとおなかをこわすことがあるから、ペットがかじれない場所に置いてね。",
+     "visual": {
+      "type": "stat",
+      "big": "Pets",
+      "label": "keep mint pots out of reach",
+      "sub": "eating a lot can upset cats and dogs",
+      "emo": "🐈",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "Shiso, or perilla, is Japan's favorite summer herb. Green shiso, also called ōba, goes with sashimi, tempura and cold noodles. Red shiso gives umeboshi pickled plums their color.",
+     "ja": "シソは日本でいちばん人気の夏のハーブだよ。青じそは大葉とも呼ばれて、刺身や天ぷら、冷たいめんによく合うんだ。赤じそは梅干しに色をつけるんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "紫蘇",
+        "shiso",
+        "perilla",
+        "しそ"
+       ],
+       [
+        "大葉",
+        "ōba",
+        "green shiso leaves",
+        "おおば"
+       ],
+       [
+        "梅干し",
+        "umeboshi",
+        "pickled plum",
+        "うめぼし"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Shiso is easy. Sow it in late spring when it's warm, barely cover the seeds since they like light, and pinch from the top so it branches. It often drops seeds and comes back next year.",
+     "ja": "シソは簡単だよ。あたたかくなった春の終わりにまいて、光が好きなたねだから土はうっすらかけるだけ。上からつむと枝分かれするよ。こぼれだねで、次の年もまた生えてくることが多いんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Growing shiso",
+      "rows": [
+       [
+        "Sow when warm",
+        "late spring",
+        "#ffd166"
+       ],
+       [
+        "Cover thinly",
+        "the seeds like light",
+        "#eef3ff"
+       ],
+       [
+        "Pick from the top",
+        "so it branches out",
+        "#06d6a0"
+       ],
+       [
+        "Let some go to seed",
+        "it often returns next year",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Parsley is a biennial, usually grown for its leaves in the first year. Its seeds are slow, often taking two to four weeks to sprout, so soaking them overnight helps. Pick outer stems first.",
+     "ja": "パセリは二年草で、ふつうは1年目に葉っぱを収穫するよ。たねは芽が出るのが遅くて、2〜4週間かかることも多いから、ひと晩水につけておくといいんだ。外側の茎からつんでね。",
+     "visual": {
+      "type": "vs",
+      "t1": "Curly parsley",
+      "l1": [
+       "Frilly leaves",
+       "Classic garnish"
+      ],
+      "t2": "Flat-leaf",
+      "l2": [
+       "Flat leaves",
+       "Stronger flavor"
+      ]
+     }
+    },
+    {
+     "text": "Harvest herbs in the morning, when their flavor oils are strongest, and never take more than about a third of the plant at once. Regular picking keeps most herbs growing.",
+     "ja": "ハーブは香りの油がいちばん強い朝に収穫しよう。一度に株の3分の1以上はとらないでね。こまめにつむと、ほとんどのハーブは元気に育ち続けるよ。",
+     "visual": {
+      "type": "stat",
+      "big": "1/3",
+      "label": "the most to pick at once",
+      "sub": "morning harvests taste best",
+      "emo": "✂️",
+      "col": "#b9a4ff"
+     }
+    },
+    {
+     "text": "A fun kitchen trick: stand the white root ends of green onions in a glass of water, and new green tops grow back within days. In Japan this is called ribobe, short for reborn vegetables.",
+     "ja": "台所でできる楽しいワザ。ネギの白い根元をコップの水に立てておくと、数日で緑の部分がまた伸びてくるよ。日本ではリボベジっていうんだ。「リボーン・ベジタブル」の略だよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Regrowing green onions",
+      "rows": [
+       [
+        "Keep the roots",
+        "with 3-5 cm of white stem",
+        "#eef3ff"
+       ],
+       [
+        "Stand in water",
+        "on a bright windowsill",
+        "#5cc8ff"
+       ],
+       [
+        "Change the water",
+        "every day or two",
+        "#8d98b3"
+       ],
+       [
+        "Snip and eat",
+        "the new green tops",
+        "#06d6a0"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "Why pinch the top of basil?",
+     [
+      "To kill it",
+      "To make it flower sooner",
+      "To make it bushy with more stems",
+      "To make it taller and thinner"
+     ],
+     2,
+     "Two new shoots grow from each pinch."
+    ],
+    [
+     "Why grow mint in its own pot?",
+     [
+      "It spreads underground and takes over",
+      "It needs no water",
+      "It's too small for beds",
+      "It only grows indoors"
+     ],
+     0,
+     "Mint's runners invade garden beds."
+    ],
+    [
+     "What gives umeboshi their red color?",
+     [
+      "Basil",
+      "Red shiso",
+      "Parsley",
+      "Mint"
+     ],
+     1,
+     "Red shiso leaves color pickled plums."
+    ],
+    [
+     "About how much of a herb plant can you safely pick at once?",
+     [
+      "All of it",
+      "About a third",
+      "Only one leaf a month",
+      "Half of the roots"
+     ],
+     1,
+     "Leave at least two thirds so it keeps growing."
+    ],
+    [
+     "What is ribobe?",
+     [
+      "A Japanese pot",
+      "A kind of shiso",
+      "A garden pest",
+      "Regrowing vegetables like green onions from scraps"
+     ],
+     3,
+     "Ribobe is short for reborn vegetables."
+    ]
+   ]
+  },
+  {
+   "id": "gd_house",
+   "ch": "Growing",
+   "title": "Houseplants",
+   "icon": "pot",
+   "blurb": "Read your room's light, meet some easy houseplants, and learn why too much love, in the form of water, is the biggest danger.",
+   "blurb_ja": "部屋の明るさを読んで、育てやすい観葉植物と出会おう。それから、いちばんの危険は愛情、つまり水のあげすぎだってことも学ぼう。",
+   "beats": [
+    {
+     "text": "Indoors, light is the biggest limit. Even a bright room is far dimmer than outdoors. Learn three levels: bright direct sun, bright indirect light, and low light.",
+     "ja": "室内では、光がいちばんの限界なんだ。明るい部屋でも、外よりずっと暗いんだよ。3つの明るさを覚えよう。明るい直射日光、明るい間接光、そして暗めの光だよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Indoor light levels",
+      "rows": [
+       [
+        "Bright direct",
+        "sun on the leaves for hours",
+        "#ffd166"
+       ],
+       [
+        "Bright indirect",
+        "near a window, no direct sun",
+        "#5cc8ff"
+       ],
+       [
+        "Low light",
+        "far from any window",
+        "#8d98b3"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "'Low light' on a label means a plant survives there, not that it thrives. Most houseplants do best in bright indirect light, like near a window with a sheer curtain.",
+     "ja": "ラベルの「暗い場所でも大丈夫」は、そこで生きのびられるって意味で、元気に育つって意味じゃないんだ。ほとんどの観葉植物は、レースのカーテン越しの窓辺みたいな、明るい間接光がいちばん好きなんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "Indirect",
+      "label": "most houseplants' favorite light",
+      "sub": "a sheer curtain softens strong sun",
+      "emo": "🪟",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "Some easy starters: pothos, a trailing vine that copes with low light; the snake plant, which stores water and can go weeks without a drink; and the ZZ plant, which is almost as tough.",
+     "ja": "育てやすいおすすめは、暗めの場所でも大丈夫なつる性のポトス、水をためこんで何週間も水なしでいられるサンスベリア、そして同じくらいタフなザミオクルカスだよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Pothos",
+        "e": "🌿",
+        "jp": "ポトス",
+        "ro": "potosu",
+        "kana": "ぽとす",
+        "facts": [
+         "Trailing vine",
+         "Copes with low light"
+        ],
+        "c": "#06d6a0"
+       },
+       {
+        "name": "Snake plant",
+        "e": "🪴",
+        "jp": "サンスベリア",
+        "ro": "sansuberia",
+        "kana": "さんすべりあ",
+        "facts": [
+         "Stores water",
+         "Hates soggy soil"
+        ],
+        "c": "#ffd166"
+       },
+       {
+        "name": "ZZ plant",
+        "e": "🌱",
+        "jp": "ザミオクルカス",
+        "ro": "zamiokurukasu",
+        "kana": "ざみおくるかす",
+        "facts": [
+         "Very drought-tough",
+         "Glossy leaves"
+        ],
+        "c": "#5cc8ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "The spider plant grows fast and makes baby plants on long stems, which you can root in water. Monstera, with its big split leaves, loves bright indirect light and room to grow.",
+     "ja": "オリヅルランは成長が早くて、長い茎の先に赤ちゃん株をつけるんだ。それを水にさせば根が出るよ。大きな切れこみのある葉っぱのモンステラは、明るい間接光と広いスペースが好きなんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "観葉植物",
+        "kan'yō shokubutsu",
+        "foliage houseplant",
+        "かんようしょくぶつ"
+       ],
+       [
+        "折鶴蘭",
+        "orizuru-ran",
+        "spider plant",
+        "おりづるらん"
+       ],
+       [
+        "モンステラ",
+        "monsutera",
+        "monstera",
+        "もんすてら"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Overwatering is the classic way houseplants die. Roots sitting in wet soil can't breathe and begin to rot. Water only when the top few centimeters are dry, and less in winter.",
+     "ja": "水のあげすぎは、観葉植物が枯れる定番の原因だよ。ぬれた土にずっとつかった根は息ができなくて、腐りはじめるんだ。表面から数センチが乾いてから水をあげて、冬は少なめにしてね。",
+     "visual": {
+      "type": "vs",
+      "t1": "Summer",
+      "l1": [
+       "Growing actively",
+       "Water when top dries",
+       "Feed by the label"
+      ],
+      "t2": "Winter",
+      "l2": [
+       "Growing slowly",
+       "Water much less",
+       "Usually no feed"
+      ]
+     }
+    },
+    {
+     "text": "Many houseplants sit in a decorative outer pot without holes. Lift the inner pot out to water, or empty the outer pot after about 15 to 30 minutes, so roots never sit in a puddle.",
+     "ja": "観葉植物は、穴のないおしゃれな鉢カバーに入っていることが多いよね。水やりのときは中の鉢を取り出すか、15〜30分くらいしたら鉢カバーにたまった水を捨てて、根が水たまりにつからないようにしてね。",
+     "visual": {
+      "type": "steps",
+      "title": "Watering a covered pot",
+      "rows": [
+       [
+        "Lift it out",
+        "take the inner pot out",
+        "#5cc8ff"
+       ],
+       [
+        "Water through",
+        "until it drains",
+        "#06d6a0"
+       ],
+       [
+        "Let it drip",
+        "then put it back",
+        "#ffd166"
+       ],
+       [
+        "No puddles",
+        "never leave water inside",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Check your plants if you have pets. Pothos, monstera and ZZ plants contain tiny needle-like crystals that irritate a pet's mouth. Snake plants can upset stomachs. Spider plants and calatheas are considered non-toxic.",
+     "ja": "ペットがいるなら植物をチェックしよう。ポトス、モンステラ、ザミオクルカスには針みたいな小さな結晶があって、ペットの口を刺激するんだ。サンスベリアはおなかをこわすことがあるよ。オリヅルランやカラテアは毒がないとされているよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Pet caution",
+      "l1": [
+       "Pothos",
+       "Monstera",
+       "ZZ plant",
+       "Snake plant"
+      ],
+      "t2": "Pet friendlier",
+      "l2": [
+       "Spider plant",
+       "Calathea",
+       "Boston fern"
+      ]
+     }
+    },
+    {
+     "text": "Lilies are the big danger for cats. Every part, even the pollen or the water in the vase, can cause sudden kidney failure. If a cat touches or nibbles a lily, call a vet right away.",
+     "ja": "ネコにとって、ユリはとても危険なんだ。花粉や花びんの水まで、すべての部分が急性腎不全を引き起こすことがあるよ。ネコがユリにふれたりかじったりしたら、すぐに獣医さんに連絡してね。",
+     "visual": {
+      "type": "stat",
+      "big": "Lilies",
+      "label": "deadly to cats, even the pollen",
+      "sub": "if exposed, call a vet right away",
+      "emo": "⚠️",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "A few habits keep houseplants happy: wipe the dust off leaves, turn pots now and then so they grow evenly, and keep plants away from heaters and air-conditioner drafts, which dry them out.",
+     "ja": "観葉植物を元気に保つコツは、葉っぱのほこりをふくこと、ときどき鉢を回して均等に育てること、そして乾燥させてしまう暖房やエアコンの風から離すことだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Happy habits",
+      "rows": [
+       [
+        "Dust the leaves",
+        "so more light reaches them",
+        "#eef3ff"
+       ],
+       [
+        "Turn the pot",
+        "for even growth",
+        "#ffd166"
+       ],
+       [
+        "Avoid drafts",
+        "heaters and AC dry them",
+        "#ef476f"
+       ],
+       [
+        "Repot when needed",
+        "roots out of the holes",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "When roots poke out of the drainage holes or water runs straight through, it's time to repot, usually in spring. Go up just one pot size, a few centimeters wider.",
+     "ja": "根が鉢底の穴から出てきたり、水がすぐに流れ抜けたりしたら、植え替えの時期だよ。ふつうは春にするんだ。鉢はひと回りだけ、数センチ大きいものにしてね。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "植え替え",
+        "uekae",
+        "repotting",
+        "うえかえ"
+       ],
+       [
+        "根詰まり",
+        "nezumari",
+        "root-bound",
+        "ねづまり"
+       ],
+       [
+        "鉢カバー",
+        "hachi kabā",
+        "decorative outer pot",
+        "はちかばー"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What does 'low light' on a plant label really mean?",
+     [
+      "It needs no light at all",
+      "It survives there, but may not thrive",
+      "It must live in a closet",
+      "It grows fastest there"
+     ],
+     1,
+     "Most houseplants do best in bright indirect light."
+    ],
+    [
+     "What is the classic way houseplants die?",
+     [
+      "Too little dusting",
+      "Being turned",
+      "Overwatering",
+      "Too much music"
+     ],
+     2,
+     "Soggy soil suffocates and rots roots."
+    ],
+    [
+     "Which plant is a serious danger to cats, even its pollen?",
+     [
+      "Spider plant",
+      "Calathea",
+      "Boston fern",
+      "Lilies"
+     ],
+     3,
+     "Lilies can cause sudden kidney failure in cats."
+    ],
+    [
+     "Which houseplant makes baby plants on long stems?",
+     [
+      "Spider plant",
+      "Snake plant",
+      "ZZ plant",
+      "Monstera"
+     ],
+     0,
+     "Spider plant babies root easily in water."
+    ],
+    [
+     "When repotting, how much bigger should the new pot be?",
+     [
+      "Ten times bigger",
+      "Just one size, a few cm wider",
+      "Smaller",
+      "Exactly the same"
+     ],
+     1,
+     "A huge pot holds too much wet soil."
+    ]
+   ]
+  },
+  {
+   "id": "gd_prune",
+   "ch": "Care",
+   "title": "Pruning basics",
+   "icon": "scalpel",
+   "blurb": "Why we cut plants, when to do it, and how to make clean cuts that heal well.",
+   "blurb_ja": "どうして植物を切るのか、いつ切るのか、そしてきれいに治る切り方を学ぼう。",
+   "beats": [
+    {
+     "text": "Pruning means cutting off parts of a plant on purpose. Done well, it keeps plants healthy, shapely and productive. Done badly, it can invite disease or cut off next year's flowers.",
+     "ja": "剪定は、植物の一部をわざと切ることだよ。上手にすれば、植物は健康で、形がよくて、たくさん実をつけるんだ。下手にすると、病気を呼んだり、来年の花を切ってしまったりするよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "剪定",
+        "sentei",
+        "pruning",
+        "せんてい"
+       ],
+       [
+        "剪定ばさみ",
+        "sentei basami",
+        "pruning shears",
+        "せんていばさみ"
+       ],
+       [
+        "枝",
+        "eda",
+        "branch",
+        "えだ"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "We prune for four main reasons: to remove dead or damaged wood, to let light and air into crowded growth, to shape the plant, and to get more flowers or fruit.",
+     "ja": "剪定するおもな理由は4つ。枯れた枝や傷んだ枝を取るため、混み合ったところに光と風を通すため、形を整えるため、そして花や実を増やすためだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Why prune?",
+      "rows": [
+       [
+        "Health",
+        "remove dead, damaged wood",
+        "#ef476f"
+       ],
+       [
+        "Airflow",
+        "light and air into the middle",
+        "#5cc8ff"
+       ],
+       [
+        "Shape",
+        "a tidy, strong frame",
+        "#b9a4ff"
+       ],
+       [
+        "Flowers and fruit",
+        "more, and better",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Start with the three Ds: dead, damaged and diseased. You can remove these at almost any time of year, and it's the safest pruning a beginner can do.",
+     "ja": "まずは3つのDから始めよう。デッド、ダメージ、ディジーズ、つまり枯れた枝、傷んだ枝、病気の枝だよ。これはほぼ1年中いつでも切れて、初心者にもいちばん安全な剪定なんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "3 Ds",
+      "label": "dead, damaged, diseased",
+      "sub": "safe to remove almost any time",
+      "emo": "✂️",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "Many deciduous trees and shrubs are pruned in late winter, while they're dormant and bare. You can see the branch shape clearly, and new growth soon covers the cuts in spring.",
+     "ja": "多くの落葉樹や低木は、休眠していて葉がない冬の終わりに剪定するよ。枝の形がよく見えるし、春になれば新しい芽がすぐに切り口をおおってくれるんだ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "Winter",
+        "Dormant pruning of many trees"
+       ],
+       [
+        "Spring",
+        "Prune after spring flowers fade"
+       ],
+       [
+        "Summer",
+        "Light trims, pinching, deadheading"
+       ],
+       [
+        "Autumn",
+        "Mostly rest; cut only the 3 Ds"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Shrubs that flower in spring, like azaleas, form next year's buds during summer. Prune them soon after they finish flowering. If you cut them in autumn or winter, you cut off the buds.",
+     "ja": "ツツジみたいに春に咲く低木は、夏のあいだに来年の花芽を作るんだ。だから花が終わったらすぐに剪定してね。秋や冬に切ると、花芽ごと切っちゃうよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "After blooming",
+      "l1": [
+       "Buds form later",
+       "Flowers next year"
+      ],
+      "t2": "Autumn or winter",
+      "l2": [
+       "Buds already set",
+       "You cut them off",
+       "Few flowers"
+      ]
+     }
+    },
+    {
+     "text": "Make clean cuts with sharp tools. Cut about 5 millimeters above an outward-facing bud, sloping slightly away from it. The new shoot will grow outward, keeping the center open.",
+     "ja": "よく切れる道具で、きれいに切ろう。外向きの芽の5ミリくらい上を、芽から離れるように少しななめに切るんだ。新しい枝が外へ伸びて、まん中がすっきり保てるよ。",
+     "visual": {
+      "type": "steps",
+      "title": "A good cut",
+      "rows": [
+       [
+        "Pick a bud",
+        "one facing outward",
+        "#06d6a0"
+       ],
+       [
+        "About 5 mm above",
+        "no long stub left behind",
+        "#ffd166"
+       ],
+       [
+        "Slight slope",
+        "angled away from the bud",
+        "#5cc8ff"
+       ],
+       [
+        "One clean snip",
+        "sharp blades, no tearing",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "When removing a whole branch, don't cut flush with the trunk and don't leave a stub. Cut just outside the slightly swollen ring at its base, the branch collar, which helps the wound seal.",
+     "ja": "枝をまるごと切るときは、幹とぴったり同じ面で切らないで、切り株も残さないでね。つけねの少しふくらんだ輪、ブランチカラーのすぐ外側で切ると、傷口がふさがりやすいんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Good cut",
+      "l1": [
+       "Just outside collar",
+       "Clean and smooth",
+       "Seals over"
+      ],
+      "t2": "Bad cut",
+      "l2": [
+       "Flush with trunk",
+       "Long stub left",
+       "Torn bark"
+      ]
+     }
+    },
+    {
+     "text": "For a heavy branch, use three cuts: an undercut a little way out, a top cut further out so the weight drops, and a final cut at the collar. This stops bark tearing down the trunk.",
+     "ja": "重い枝は3回に分けて切るよ。少し先の下側に切れこみを入れて、さらに先を上から切って重さを落として、最後にカラーのところで切るんだ。こうすると、幹の皮が裂けるのを防げるよ。",
+     "visual": {
+      "type": "steps",
+      "title": "The three-cut method",
+      "rows": [
+       [
+        "1. Undercut",
+        "a short way out from the trunk",
+        "#ffd166"
+       ],
+       [
+        "2. Top cut",
+        "further out; the branch drops",
+        "#ff9ecf"
+       ],
+       [
+        "3. Final cut",
+        "just outside the collar",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Clean blades between plants with rubbing alcohol, especially after cutting diseased wood. And don't overdo it: removing more than about a quarter of a plant in one year can stress it.",
+     "ja": "とくに病気の枝を切ったあとは、植物ごとに消毒用アルコールで刃をふこう。それから、やりすぎないでね。1年に株の4分の1以上を切ると、植物に負担がかかることがあるよ。",
+     "visual": {
+      "type": "stat",
+      "big": "1/4",
+      "label": "about the most to remove in a year",
+      "sub": "a gentle rule for most shrubs and trees",
+      "emo": "🌳",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "Small jobs count as pruning too. Deadheading, snipping off faded flowers, keeps many plants blooming longer. In Japanese it's hanagara-tsumi, and pinching out tips is tekishin.",
+     "ja": "小さな作業も剪定のなかまだよ。しおれた花をつみ取る花がら摘みをすると、多くの植物が長く咲き続けるんだ。先っぽをつむのは摘芯っていうよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "花がら摘み",
+        "hanagara-tsumi",
+        "deadheading",
+        "はながらつみ"
+       ],
+       [
+        "摘芯",
+        "tekishin",
+        "pinching out tips",
+        "てきしん"
+       ],
+       [
+        "花芽",
+        "haname",
+        "flower bud",
+        "はなめ"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What are the three Ds of pruning?",
+     [
+      "Dry, dark, dusty",
+      "Dig, drop, drag",
+      "Dead, damaged, diseased",
+      "Deep, daily, dawn"
+     ],
+     2,
+     "These can be removed almost any time."
+    ],
+    [
+     "When should you prune spring-flowering azaleas?",
+     [
+      "Soon after they finish flowering",
+      "In autumn",
+      "In midwinter",
+      "Only when they're in bud"
+     ],
+     0,
+     "They set next year's buds in summer."
+    ],
+    [
+     "Where should you cut above a bud?",
+     [
+      "Right through the bud",
+      "About 5 mm above an outward-facing bud",
+      "10 cm above any bud",
+      "Below the bud"
+     ],
+     1,
+     "Close but not touching, sloping away."
+    ],
+    [
+     "Why use the three-cut method on heavy branches?",
+     [
+      "To grow more branches",
+      "To save time",
+      "To make fruit sweeter",
+      "To stop bark tearing down the trunk"
+     ],
+     3,
+     "Dropping the weight first prevents a long tear."
+    ],
+    [
+     "What is deadheading?",
+     [
+      "Removing faded flowers",
+      "Cutting roots",
+      "Felling a dead tree",
+      "Watering at night"
+     ],
+     0,
+     "In Japanese: hanagara-tsumi."
+    ]
+   ]
+  },
+  {
+   "id": "gd_pests",
+   "ch": "Care",
+   "title": "Pests and diseases",
+   "icon": "search",
+   "blurb": "Meet aphids, slugs and powdery mildew, and learn gentle ways to deal with them, with help from ladybirds and clever planting.",
+   "blurb_ja": "アブラムシ、ナメクジ、うどんこ病と出会って、テントウムシやかしこい植え方の力を借りた、やさしい対処法を学ぼう。",
+   "beats": [
+    {
+     "text": "A healthy plant in the right spot fights off most trouble on its own. Check your plants often, especially under the leaves, so you catch problems early while they're small.",
+     "ja": "合った場所で育つ元気な植物は、ほとんどのトラブルを自分ではね返せるんだ。植物をこまめに見て、とくに葉っぱの裏をチェックすれば、問題が小さいうちに見つけられるよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Gentle pest control",
+      "rows": [
+       [
+        "Prevent",
+        "right plant, right place",
+        "#06d6a0"
+       ],
+       [
+        "Watch",
+        "check under leaves weekly",
+        "#5cc8ff"
+       ],
+       [
+        "Act gently",
+        "water, hands, traps",
+        "#ffd166"
+       ],
+       [
+        "Spray last",
+        "only if needed, by the label",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Aphids are tiny soft insects, green, black or other colors, that crowd on new shoots and suck sap. They leave sticky honeydew, where black sooty mold can grow, and ants often guard them.",
+     "ja": "アブラムシは、緑や黒などの小さくてやわらかい虫で、新しい芽にびっしり集まって汁を吸うんだ。ベタベタの甘い液を出して、そこに黒いすす病が生えることもあるし、アリが守っていることも多いよ。",
+     "visual": {
+      "type": "stat",
+      "big": "Sticky",
+      "label": "honeydew left by aphids",
+      "sub": "ants guard aphids to collect it",
+      "emo": "🐜",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "Gentle fixes for aphids: knock them off with a jet of water, squash them with your fingers, or snip off a badly covered shoot. Insecticidal soap sprays work when they hit the insects directly.",
+     "ja": "アブラムシのやさしい対処法は、水を勢いよくかけて落とすこと、指でつぶすこと、びっしりついた芽を切り取ること。殺虫石けんのスプレーは、虫に直接かかると効くよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Beating aphids",
+      "rows": [
+       [
+        "Water jet",
+        "knock them off",
+        "#5cc8ff"
+       ],
+       [
+        "Fingers",
+        "squash small groups",
+        "#ff9ecf"
+       ],
+       [
+        "Snip",
+        "remove the worst shoots",
+        "#06d6a0"
+       ],
+       [
+        "Soap spray",
+        "must hit the insects",
+        "#ffd166"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Many insects are on your side. Ladybirds and their larvae, lacewing larvae and hoverfly larvae all eat aphids, and bees help fruit form. Broad sprays kill these helpers too.",
+     "ja": "たくさんの虫があなたの味方なんだ。テントウムシとその幼虫、クサカゲロウの幼虫、ヒラタアブの幼虫は、みんなアブラムシを食べるし、ハチは実をつけるのを助けてくれるよ。強いスプレーは、この味方まで殺しちゃうんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Aphid",
+        "e": "🟢",
+        "jp": "アブラムシ",
+        "ro": "aburamushi",
+        "kana": "あぶらむし",
+        "facts": [
+         "Sucks sap",
+         "Crowds on new shoots"
+        ],
+        "c": "#06d6a0"
+       },
+       {
+        "name": "Ladybird",
+        "e": "🐞",
+        "jp": "天道虫",
+        "ro": "tentōmushi",
+        "kana": "てんとうむし",
+        "facts": [
+         "Eats aphids",
+         "Larvae eat them too"
+        ],
+        "c": "#ef476f"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Slugs and snails feed at night and in damp weather, chewing ragged holes and leaving shiny slime trails. Young seedlings are their favorite food.",
+     "ja": "ナメクジやカタツムリは、夜や雨の日に出てきて、葉っぱにギザギザの穴をあけて、ひかるぬめりの跡を残すんだ。若い苗が大好物だよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "蛞蝓",
+        "namekuji",
+        "slug",
+        "なめくじ"
+       ],
+       [
+        "蝸牛",
+        "katatsumuri",
+        "snail",
+        "かたつむり"
+       ],
+       [
+        "害虫",
+        "gaichū",
+        "pest insect",
+        "がいちゅう"
+       ],
+       [
+        "益虫",
+        "ekichū",
+        "helpful insect",
+        "えきちゅう"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Gentle slug control: pick them off by flashlight after rain, sink a shallow cup of beer as a trap, or put up barriers. Some slug pellets harm pets and wildlife, so read labels carefully.",
+     "ja": "ナメクジのやさしい対策は、雨のあとに懐中電灯で探して取ること、ビールを入れた浅いカップを埋めてわなにすること、バリアを作ることだよ。ナメクジ用の薬には、ペットや野生動物に害があるものもあるから、ラベルをよく読んでね。",
+     "visual": {
+      "type": "steps",
+      "title": "Slug patrol",
+      "rows": [
+       [
+        "Night patrol",
+        "flashlight, after rain",
+        "#b9a4ff"
+       ],
+       [
+        "Beer trap",
+        "a cup sunk in the soil",
+        "#ffd166"
+       ],
+       [
+        "Barriers",
+        "grit, copper tape, collars",
+        "#8d98b3"
+       ],
+       [
+        "Tidy up",
+        "fewer damp hiding spots",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Powdery mildew is a fungus that looks like white flour dusted on leaves. It loves crowded plants and still air, and often hits cucumbers, squash and roses. In Japan it's udonko-byō, from an old word for flour.",
+     "ja": "うどんこ病は、葉っぱに小麦粉をまぶしたように見えるカビの病気だよ。混み合っていて風通しの悪い場所が好きで、キュウリ、カボチャ、バラによく出るんだ。うどんこっていうのは、小麦粉の古い呼び方なんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "White",
+      "label": "powder on leaves = mildew",
+      "sub": "loves crowding and still, humid air",
+      "emo": "🥒",
+      "col": "#8d98b3"
+     }
+    },
+    {
+     "text": "To prevent mildew, space plants well for airflow, water the soil rather than the leaves, and pick off infected leaves early. Put them in the trash instead of the compost.",
+     "ja": "うどんこ病を防ぐには、株の間をあけて風通しをよくして、葉っぱじゃなく土に水をあげて、かかった葉っぱは早めに取ろう。取った葉っぱは堆肥にしないで、ごみに出してね。",
+     "visual": {
+      "type": "vs",
+      "t1": "Mildew likes",
+      "l1": [
+       "Crowded plants",
+       "Still air",
+       "Stressed plants"
+      ],
+      "t2": "Mildew hates",
+      "l2": [
+       "Good spacing",
+       "A breeze",
+       "Quick removal"
+      ]
+     }
+    },
+    {
+     "text": "Companion planting means growing plants together that help each other. Basil is a classic partner for tomatoes, French marigolds are said to discourage some pests, and nasturtiums can lure aphids away as a trap crop.",
+     "ja": "コンパニオンプランツは、助け合う植物をいっしょに植えることだよ。バジルはトマトの定番の相棒で、フレンチマリーゴールドは一部の害虫を遠ざけるといわれているんだ。ナスタチウムは、アブラムシを引きつけるおとりになるよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Classic companions",
+      "rows": [
+       [
+        "Tomato + basil",
+        "a classic pairing",
+        "#ef476f"
+       ],
+       [
+        "Marigolds",
+        "said to deter some pests",
+        "#ffd166"
+       ],
+       [
+        "Nasturtium",
+        "a trap crop for aphids",
+        "#ff9ecf"
+       ],
+       [
+        "Negi + cucumber",
+        "a traditional Japanese pair",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Invite helpers in: grow a mix of flowers so beneficial insects have food all season, leave a small wild corner, and add water for the birds and frogs that eat slugs. Variety keeps pests in balance.",
+     "ja": "味方を呼びこもう。いろいろな花を植えて、益虫に季節中ずっとエサがあるようにして、小さな野生のすみっこを残して、ナメクジを食べる鳥やカエルのために水場を作ろう。多様さが害虫のバランスを保ってくれるんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "Variety",
+      "label": "the best long-term pest control",
+      "sub": "flowers, shelter and water for helpers",
+      "emo": "🐞",
+      "col": "#ff9ecf"
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What sticky substance do aphids leave behind?",
+     [
+      "Slime trails",
+      "Honeydew",
+      "Sap glue",
+      "Pollen"
+     ],
+     1,
+     "Honeydew can grow black sooty mold."
+    ],
+    [
+     "Which insect is a gardener's friend against aphids?",
+     [
+      "Slug",
+      "Fungus gnat",
+      "Ladybird",
+      "Aphid"
+     ],
+     2,
+     "Ladybirds and their larvae eat aphids."
+    ],
+    [
+     "What does powdery mildew look like?",
+     [
+      "White flour on the leaves",
+      "Silver slime trails",
+      "Holes in the roots",
+      "Purple stripes"
+     ],
+     0,
+     "In Japanese it's udonko-byō, flour disease."
+    ],
+    [
+     "What should you do with mildewed leaves you pick off?",
+     [
+      "Compost them",
+      "Leave them on the soil",
+      "Feed them to slugs",
+      "Put them in the trash"
+     ],
+     3,
+     "Keeping them out of compost avoids spreading it."
+    ],
+    [
+     "What is a trap crop like nasturtium for?",
+     [
+      "Feeding slugs on purpose",
+      "Luring pests away from other plants",
+      "Making soil acidic",
+      "Shading tomatoes"
+     ],
+     1,
+     "Aphids gather on it instead of your crops."
+    ]
+   ]
+  },
+  {
+   "id": "gd_weeds",
+   "ch": "Care",
+   "title": "Weeds",
+   "icon": "warn",
+   "blurb": "What makes a plant a weed, how to beat weeds without chemicals, and why a few are worth keeping.",
+   "blurb_ja": "どんな植物が雑草になるのか、薬を使わずに雑草に勝つ方法、そして残しておく価値のある雑草のことを学ぼう。",
+   "beats": [
+    {
+     "text": "A weed is simply a plant growing where you don't want it. Weeds compete with your plants for light, water and nutrients, and some give shelter to pests and diseases.",
+     "ja": "雑草は、ただ「ここにいてほしくない場所に生えている植物」なんだ。雑草は光や水や栄養をあなたの植物とうばい合うし、害虫や病気のかくれ家になるものもあるよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "雑草",
+        "zassō",
+        "weed",
+        "ざっそう"
+       ],
+       [
+        "草むしり",
+        "kusamushiri",
+        "weeding by hand",
+        "くさむしり"
+       ],
+       [
+        "根",
+        "ne",
+        "root",
+        "ね"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Weeds are survival champions. They grow fast, and many make huge numbers of seeds that can wait in the soil for years. An old English saying warns: one year's seeding, seven years' weeding.",
+     "ja": "雑草は生き残りのチャンピオン。成長が早くて、多くはものすごい数のたねを作って、それが土の中で何年も待てるんだ。イギリスの古いことわざでは「1年たねを落とせば、7年草取り」っていうよ。",
+     "visual": {
+      "type": "stat",
+      "big": "7 years",
+      "label": "of weeding after one year's seeds",
+      "sub": "an old English gardening saying",
+      "emo": "🌾",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "The best time to weed is while weeds are small, and always before they flower and drop seeds. Weed after rain, when the soil is soft and roots slide out more easily.",
+     "ja": "草取りにいちばんいいのは、雑草が小さいうち。そして必ず、花が咲いてたねを落とす前にね。雨のあとは土がやわらかくて、根がするっと抜けやすいよ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "Tiny",
+        "Easiest: pull or hoe"
+       ],
+       [
+        "Young",
+        "Get the whole root"
+       ],
+       [
+        "Flower",
+        "Last chance: act now!"
+       ],
+       [
+        "Seeds",
+        "Too late: seeds spread"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Know your enemy's roots. Dandelions have a long taproot that regrows from pieces left behind. Creeping weeds like horsetail, sugina in Japanese, spread through deep underground stems and are very hard to remove.",
+     "ja": "相手の根を知ろう。タンポポは長い直根を持っていて、残ったかけらからまた生えてくるんだ。スギナみたいに、地下深くの茎で広がる雑草は、取りのぞくのがとても大変だよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Taproot weeds",
+      "l1": [
+       "Dandelion",
+       "Dock",
+       "Dig out the whole root"
+      ],
+      "t2": "Creeping weeds",
+      "l2": [
+       "Horsetail (sugina)",
+       "Bindweed",
+       "Spread underground"
+      ]
+     }
+    },
+    {
+     "text": "A hoe is great for big areas of tiny weeds. Slice them off just below the surface on a dry, sunny day, and the cut weeds shrivel up and die where they fall.",
+     "ja": "広い場所の小さな雑草には、ホーやくわが便利だよ。乾いた晴れの日に、地面のすぐ下で切れば、切られた雑草はそのまましおれて枯れるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Hoeing right",
+      "rows": [
+       [
+        "Dry, sunny day",
+        "cut weeds wilt fast",
+        "#ffd166"
+       ],
+       [
+        "Shallow slice",
+        "just under the surface",
+        "#8d98b3"
+       ],
+       [
+        "Leave them",
+        "to shrivel in the sun",
+        "#06d6a0"
+       ],
+       [
+        "Repeat weekly",
+        "before new ones grow up",
+        "#5cc8ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Many weed seeds need light to sprout, so cover bare soil. Thick mulch, ground-cover plants and closely spaced crops all shade the soil. Nature hates bare ground and fills it with weeds.",
+     "ja": "多くの雑草のたねは、芽を出すのに光が必要だから、むき出しの土をおおってしまおう。厚いマルチ、グラウンドカバーの植物、間をつめて植えた野菜は、どれも土に影を作るよ。自然はむき出しの地面がきらいで、すぐに雑草でうめちゃうんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "Cover",
+      "label": "never leave soil bare",
+      "sub": "mulch and ground cover block weed seeds",
+      "emo": "🍂",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "Young weeds without seeds can go in the compost. But don't compost seed heads or the roots of creeping weeds unless your pile gets really hot, or you'll plant them all over again.",
+     "ja": "たねのない若い雑草は、堆肥に入れていいよ。でも、たねがついた雑草や、地下で広がる雑草の根は、すごく熱くなる堆肥の山じゃないなら入れないでね。そうしないと、また全部まき直すことになっちゃうよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Compost OK",
+      "l1": [
+       "Young weeds",
+       "No seeds yet",
+       "Leafy tops"
+      ],
+      "t2": "Keep out",
+      "l2": [
+       "Seed heads",
+       "Creeping roots",
+       "Diseased weeds"
+      ]
+     }
+    },
+    {
+     "text": "Not every weed is bad. Dandelions and clover feed early bees, and clover adds nitrogen to the soil. Some spring weeds, like nazuna and hakobera, are even among the seven herbs of nanakusa-gayu.",
+     "ja": "雑草がぜんぶ悪いわけじゃないよ。タンポポやクローバーは春早くのハチのごはんになるし、クローバーは土に窒素を足してくれるんだ。ナズナやハコベラみたいな春の野草は、七草がゆの7つの草にも入っているんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "七草がゆ",
+        "nanakusa-gayu",
+        "seven-herb rice porridge",
+        "ななくさがゆ"
+       ],
+       [
+        "薺",
+        "nazuna",
+        "shepherd's purse",
+        "なずな"
+       ],
+       [
+        "繁縷",
+        "hakobera",
+        "chickweed",
+        "はこべら"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "A well-known Japanese saying puts it kindly: there is no plant called a weed. Every plant has a name and a place. Weeding is simply choosing which plants grow where.",
+     "ja": "日本には「雑草という名の草はない」っていう有名な言葉があるんだ。どの植物にも名前と居場所がある。草取りは、どこに何を育てるかを選ぶことなんだね。",
+     "visual": {
+      "type": "stat",
+      "big": "No weeds",
+      "label": "there's no plant called a weed",
+      "sub": "a well-known Japanese saying",
+      "emo": "🌼",
+      "col": "#ff9ecf"
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What is a weed?",
+     [
+      "Any plant with yellow flowers",
+      "A plant with no roots",
+      "A plant growing where you don't want it",
+      "Only grass"
+     ],
+     2,
+     "It's about place, not the plant itself."
+    ],
+    [
+     "When is the best time to pull weeds?",
+     [
+      "While they're small, before they seed",
+      "After they drop seeds",
+      "Only in midwinter",
+      "Never"
+     ],
+     0,
+     "One year's seeding, seven years' weeding."
+    ],
+    [
+     "Why hoe on a dry, sunny day?",
+     [
+      "Weeds grow faster",
+      "The cut weeds shrivel and die",
+      "The soil is sticky",
+      "Seeds sprout better"
+     ],
+     1,
+     "Sun and dry air finish off the cut weeds."
+    ],
+    [
+     "What is sugina?",
+     [
+      "A tomato variety",
+      "A pot",
+      "A pruning tool",
+      "A creeping horsetail weed"
+     ],
+     3,
+     "Its deep underground stems make it very hard to remove."
+    ],
+    [
+     "Which weeds should NOT go in an ordinary compost pile?",
+     [
+      "Ones with seed heads",
+      "Young weeds without seeds",
+      "Leafy tops",
+      "Fallen leaves"
+     ],
+     0,
+     "Seeds survive a cool pile and spread again."
+    ]
+   ]
+  },
+  {
+   "id": "gd_jstyle",
+   "ch": "Gardens of Japan",
+   "title": "Japanese garden styles",
+   "icon": "torii",
+   "blurb": "Dry gardens of stone and gravel, stroll gardens around ponds, quiet tea gardens and velvet moss: meet Japan's great garden styles.",
+   "blurb_ja": "石と砂利の枯山水、池のまわりを歩く回遊式庭園、静かな茶庭、そしてビロードみたいな苔。日本の代表的な庭のスタイルに会いに行こう。",
+   "beats": [
+    {
+     "text": "Japanese gardens try to capture nature in a small space. Instead of neat flowerbeds, they use stones, water, plants and open space to suggest mountains, rivers, islands and the sea.",
+     "ja": "日本の庭は、小さな空間に自然をぎゅっと表そうとするんだ。きちんとした花だんのかわりに、石、水、植物、空間を使って、山や川、島や海を思わせるんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Garden building blocks",
+      "rows": [
+       [
+        "Stone",
+        "mountains and islands",
+        "#8d98b3"
+       ],
+       [
+        "Water",
+        "ponds, streams, or gravel",
+        "#5cc8ff"
+       ],
+       [
+        "Plants",
+        "pines, maples, moss",
+        "#06d6a0"
+       ],
+       [
+        "Space",
+        "emptiness is part of it",
+        "#eef3ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Karesansui means dry landscape. These gardens use no water at all: raked white gravel stands for water, and stones stand for mountains or islands. Many belong to Zen temples.",
+     "ja": "枯山水は、かわいた山水っていう意味だよ。水を使わない庭で、模様をつけた白い砂利が水を、石が山や島を表しているんだ。多くは禅寺にあるよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "枯山水",
+        "karesansui",
+        "dry landscape garden",
+        "かれさんすい"
+       ],
+       [
+        "庭",
+        "niwa",
+        "garden",
+        "にわ"
+       ],
+       [
+        "砂紋",
+        "samon",
+        "raked gravel pattern",
+        "さもん"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "The most famous is Ryōan-ji in Kyoto: 15 stones in five groups on a rectangle of white gravel about 25 by 10 meters. Visitors sit on the wooden veranda and simply look.",
+     "ja": "いちばん有名なのは京都の龍安寺だよ。よこ25メートル、たて10メートルくらいの白い砂利の長方形に、15個の石が5つのグループに分かれて置かれているんだ。訪れた人は木の縁側に座って、ただながめるんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "15",
+      "label": "stones in Ryōan-ji's rock garden",
+      "sub": "in 5 groups on white gravel, Kyoto",
+      "emo": "🪨",
+      "col": "#8d98b3"
+     }
+    },
+    {
+     "text": "A famous puzzle: from any spot on the veranda, at least one of the 15 stones is always hidden behind another. Ryōan-ji is part of a UNESCO World Heritage Site.",
+     "ja": "有名なふしぎがあるよ。縁側のどこから見ても、15個のうち少なくとも1個は、いつもほかの石のかげにかくれて見えないんだ。龍安寺はユネスコの世界遺産の一部なんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "14",
+      "label": "most stones you can see at once",
+      "sub": "one always hides, wherever you sit",
+      "emo": "👀",
+      "col": "#b9a4ff"
+     }
+    },
+    {
+     "text": "Stroll gardens, kaiyū-shiki teien, are made for walking. A path circles a large pond, and every turn reveals a new view: a bridge, an island, a teahouse, a carefully shaped pine.",
+     "ja": "回遊式庭園は、歩いて楽しむための庭だよ。大きな池のまわりを道がめぐっていて、曲がるたびに、橋や島、茶室、ていねいに形づくられた松みたいな新しい景色が現れるんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Dry garden",
+      "l1": [
+       "Viewed while seated",
+       "Gravel as water",
+       "Zen temples"
+      ],
+      "t2": "Stroll garden",
+      "l2": [
+       "Walked around",
+       "A real pond",
+       "Lords' estates"
+      ]
+     }
+    },
+    {
+     "text": "Japan's Three Great Gardens are all stroll gardens made for Edo-period lords: Kenroku-en in Kanazawa, Kōraku-en in Okayama, and Kairaku-en in Mito, famous for about 3,000 plum trees.",
+     "ja": "日本三名園は、どれも江戸時代の大名のために作られた回遊式庭園なんだ。金沢の兼六園、岡山の後楽園、そして約3000本の梅で有名な水戸の偕楽園だよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Kenroku-en",
+        "e": "❄️",
+        "jp": "兼六園",
+        "ro": "Kenroku-en",
+        "kana": "けんろくえん",
+        "facts": [
+         "Kanazawa",
+         "Famous in the snow"
+        ],
+        "c": "#5cc8ff"
+       },
+       {
+        "name": "Kōraku-en",
+        "e": "🌕",
+        "jp": "後楽園",
+        "ro": "Kōraku-en",
+        "kana": "こうらくえん",
+        "facts": [
+         "Okayama",
+         "Completed in 1700"
+        ],
+        "c": "#ffd166"
+       },
+       {
+        "name": "Kairaku-en",
+        "e": "🌸",
+        "jp": "偕楽園",
+        "ro": "Kairaku-en",
+        "kana": "かいらくえん",
+        "facts": [
+         "Mito",
+         "About 3,000 plum trees"
+        ],
+        "c": "#ff9ecf"
+       }
+      ]
+     }
+    },
+    {
+     "text": "At Kenroku-en, gardeners tie ropes from tall poles to the pine branches each autumn. This yukitsuri, snow hanging, stops heavy snow from breaking the branches, and it looks beautiful too.",
+     "ja": "兼六園では、毎年秋になると、庭師さんが高い柱から松の枝へ縄を張るんだ。この雪吊りは、重い雪で枝が折れるのを防ぐためのもので、見た目もとてもきれいなんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "雪吊り",
+        "yukitsuri",
+        "snow ropes on trees",
+        "ゆきつり"
+       ],
+       [
+        "庭師",
+        "niwashi",
+        "garden craftsman",
+        "にわし"
+       ],
+       [
+        "松",
+        "matsu",
+        "pine",
+        "まつ"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "A tea garden, or roji, is the path to a tea house. Stepping stones slow your walk, stone lanterns light the way, and at a low stone basin called a tsukubai, guests crouch to wash their hands.",
+     "ja": "茶庭、つまり露地は、茶室へ向かう道なんだ。飛び石が歩みをゆっくりにして、石灯籠が道を照らして、つくばいっていう低い石の手水鉢で、客はかがんで手を清めるんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Walking the roji",
+      "rows": [
+       [
+        "Stepping stones",
+        "tobi-ishi slow your pace",
+        "#8d98b3"
+       ],
+       [
+        "Stone lantern",
+        "a tōrō lights the path",
+        "#ffd166"
+       ],
+       [
+        "Water basin",
+        "crouch at the tsukubai",
+        "#5cc8ff"
+       ],
+       [
+        "Tea house",
+        "calm, and ready for tea",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Moss gardens glow green in shady, humid places. Saihō-ji in Kyoto, nicknamed Koke-dera, the Moss Temple, has around 120 kinds of moss. Visits need a reservation made in advance.",
+     "ja": "苔の庭は、日陰でしめった場所で緑にかがやくんだ。京都の西芳寺は苔寺って呼ばれていて、約120種類もの苔があるよ。見学には事前の予約が必要なんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "120",
+      "label": "kinds of moss at Saihō-ji",
+      "sub": "the Moss Temple, Kyoto, by reservation",
+      "emo": "🌿",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "One clever trick is shakkei, borrowed scenery. Designers frame a distant mountain or forest so it becomes part of the garden, making a small space feel endless.",
+     "ja": "かしこい工夫のひとつが借景、つまり景色を借りることだよ。遠くの山や森を枠に入れるようにデザインして、庭の一部にしてしまうんだ。小さな空間が、どこまでも広く感じられるよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "借景",
+        "shakkei",
+        "borrowed scenery",
+        "しゃっけい"
+       ],
+       [
+        "苔",
+        "koke",
+        "moss",
+        "こけ"
+       ],
+       [
+        "露地",
+        "roji",
+        "tea garden path",
+        "ろじ"
+       ],
+       [
+        "灯籠",
+        "tōrō",
+        "stone lantern",
+        "とうろう"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "In a karesansui garden, what does raked gravel stand for?",
+     [
+      "Snow",
+      "Water",
+      "Clouds",
+      "Sand dunes"
+     ],
+     1,
+     "Karesansui means dry landscape: gravel is the water."
+    ],
+    [
+     "How many stones are in Ryōan-ji's rock garden?",
+     [
+      "7",
+      "10",
+      "15",
+      "33"
+     ],
+     2,
+     "15 stones in five groups."
+    ],
+    [
+     "Which of the Three Great Gardens is famous for about 3,000 plum trees?",
+     [
+      "Kenroku-en",
+      "Kairaku-en",
+      "Kōraku-en",
+      "Ryōan-ji"
+     ],
+     1,
+     "Kairaku-en is in Mito."
+    ],
+    [
+     "What is a tsukubai?",
+     [
+      "A stone lantern",
+      "A raked pattern",
+      "A tea bowl",
+      "A low stone basin for washing hands"
+     ],
+     3,
+     "Guests crouch at it on the way to tea."
+    ],
+    [
+     "What is shakkei?",
+     [
+      "Borrowed scenery",
+      "A type of moss",
+      "Snow ropes",
+      "A pruning saw"
+     ],
+     0,
+     "Distant views become part of the garden."
+    ]
+   ]
+  },
+  {
+   "id": "gd_bonsai",
+   "ch": "Gardens of Japan",
+   "title": "Bonsai basics",
+   "icon": "leaf",
+   "blurb": "Bonsai are real trees kept small with patient care. Learn the styles, the tools, and how to keep one alive.",
+   "blurb_ja": "盆栽は、根気のいる手入れで小さく保った本物の木なんだ。樹形、道具、そして元気に育てる方法を学ぼう。",
+   "beats": [
+    {
+     "text": "Bonsai means tray planting. A bonsai is not a special dwarf species. It's an ordinary tree, like a pine or a maple, kept small by pruning its branches and roots and growing it in a shallow pot.",
+     "ja": "盆栽は、盆に植えるっていう意味だよ。盆栽は特別な小さい品種じゃなくて、松やモミジみたいなふつうの木を、枝と根を切りながら浅い鉢で育てて、小さく保ったものなんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "盆栽",
+        "bonsai",
+        "tray planting",
+        "ぼんさい"
+       ],
+       [
+        "盆",
+        "bon",
+        "tray",
+        "ぼん"
+       ],
+       [
+        "樹形",
+        "jukei",
+        "tree shape, style",
+        "じゅけい"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "The art came to Japan from China, where it's called penjing, many centuries ago. Japanese growers developed their own refined style, and today bonsai is loved all around the world.",
+     "ja": "この芸術は、何百年も前に中国から日本へ伝わったんだ。中国では盆景っていうよ。日本の職人たちが独自の洗練されたスタイルに育てて、今では世界中で愛されているんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "Penjing",
+      "label": "the Chinese art behind bonsai",
+      "sub": "trees and landscapes in trays",
+      "emo": "🌳",
+      "col": "#ff9ecf"
+     }
+    },
+    {
+     "text": "Most bonsai are outdoor trees. Pines, junipers and maples need sun, fresh air and the cold rest of winter, and kept indoors all year they slowly weaken. Ficus is one of the few that copes inside.",
+     "ja": "ほとんどの盆栽は外で育てる木なんだ。松や真柏、モミジは、日光と新鮮な空気と、冬の寒い休みが必要で、1年中室内に置くと少しずつ弱ってしまうよ。フィカスは室内でも育つ数少ない木のひとつだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Outdoor",
+      "l1": [
+       "Pine",
+       "Juniper",
+       "Japanese maple",
+       "Needs winter cold"
+      ],
+      "t2": "Indoor-tolerant",
+      "l2": [
+       "Ficus",
+       "Bright window",
+       "Warm all year"
+      ]
+     }
+    },
+    {
+     "text": "Bonsai have classic shapes. Chokkan is formal upright, straight as a pole. Moyōgi is informal upright, with gentle curves. Shakan leans as if pushed by wind. Kengai cascades below the pot, like a cliff tree.",
+     "ja": "盆栽には決まった樹形があるよ。直幹はまっすぐ立つ形。模様木はゆるやかに曲がりながら立つ形。斜幹は風に押されたようにかたむく形。懸崖は崖の木みたいに、鉢より下へたれ下がる形だよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "直幹",
+        "chokkan",
+        "formal upright",
+        "ちょっかん"
+       ],
+       [
+        "模様木",
+        "moyōgi",
+        "informal upright",
+        "もようぎ"
+       ],
+       [
+        "斜幹",
+        "shakan",
+        "slanting",
+        "しゃかん"
+       ],
+       [
+        "懸崖",
+        "kengai",
+        "cascade",
+        "けんがい"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Watering is the hardest part. A shallow pot holds little soil, so it can dry out in hours. In summer, many bonsai need water once or twice a day. Check daily, and never let it dry out completely.",
+     "ja": "いちばん難しいのは水やりなんだ。浅い鉢には土が少ないから、数時間で乾いちゃうこともあるよ。夏は1日1〜2回水が必要な盆栽も多いんだ。毎日チェックして、完全に乾かさないようにしてね。",
+     "visual": {
+      "type": "stat",
+      "big": "1-2x",
+      "label": "waterings a day in summer",
+      "sub": "shallow pots dry fast; check daily",
+      "emo": "💧",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "Pruning keeps the tree small and shapely. Pinch or trim new shoots in the growing season, and remove larger branches carefully to open up the design and let light reach inside.",
+     "ja": "剪定で、木を小さく形よく保つんだ。育つ季節には新しい芽をつんだり切ったりして、大きな枝はていねいに取りのぞいて、形をすっきりさせて中まで光が届くようにするんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Bonsai tools",
+      "rows": [
+       [
+        "Concave cutter",
+        "leaves a hollow that heals flat",
+        "#5cc8ff"
+       ],
+       [
+        "Bonsai shears",
+        "for shoots and leaves",
+        "#ffd166"
+       ],
+       [
+        "Wire",
+        "copper or aluminum",
+        "#ff9ecf"
+       ],
+       [
+        "Wire cutter",
+        "removes wire safely",
+        "#8d98b3"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Wiring shapes branches. Copper or aluminum wire is coiled around a branch so it can be gently bent into place. Remove it before it bites into the growing bark, often within a few months.",
+     "ja": "針金かけで枝の形を作るよ。銅やアルミの針金を枝に巻いて、そっと曲げて形を決めるんだ。育つ樹皮に食いこむ前に、たいてい数か月以内に外してね。",
+     "visual": {
+      "type": "vs",
+      "t1": "Good wiring",
+      "l1": [
+       "Even coils",
+       "Snug, not tight",
+       "Removed in time"
+      ],
+      "t2": "Bad wiring",
+      "l2": [
+       "Too loose",
+       "Too tight",
+       "Left on: scars"
+      ]
+     }
+    },
+    {
+     "text": "Every two to five years, depending on its age and species, a bonsai is repotted, usually in early spring. Some roots are trimmed and fresh soil is added, keeping the tree healthy in its small pot.",
+     "ja": "盆栽は、年齢や種類によって2〜5年ごとに植え替えるよ。ふつうは早春にするんだ。根を少し切って新しい土を入れると、小さな鉢の中でも木が元気でいられるんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "2-5 yrs",
+      "label": "between repottings",
+      "sub": "usually early spring, with roots trimmed",
+      "emo": "🪴",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "To see masters' trees, visit Ōmiya Bonsai Village in Saitama. It was founded in 1925 by Tokyo bonsai growers who moved there after the 1923 Great Kantō Earthquake. A bonsai museum is nearby.",
+     "ja": "名人の木を見たいなら、埼玉の大宮盆栽村に行ってみよう。1923年の関東大震災のあと、東京から移ってきた盆栽職人たちが、1925年に作った村なんだ。近くには盆栽美術館もあるよ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "1923",
+        "The Great Kantō Earthquake"
+       ],
+       [
+        "1925",
+        "Ōmiya Bonsai Village founded"
+       ],
+       [
+        "c.1930",
+        "About 30 bonsai gardens"
+       ],
+       [
+        "Today",
+        "Gardens and a bonsai museum"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "To start, buy a young nursery tree, like a juniper or a maple, instead of growing from seed, which takes years. A bonsai can live for decades, even centuries, passed down through families.",
+     "ja": "始めるなら、たねからだと何年もかかるから、真柏やモミジの若い苗木を買うのがおすすめ。盆栽は何十年、ときには何百年も生きて、家族で受けつがれることもあるんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Your first bonsai",
+      "rows": [
+       [
+        "Pick a tough tree",
+        "a juniper or a maple",
+        "#06d6a0"
+       ],
+       [
+        "Keep it outdoors",
+        "sun and fresh air",
+        "#ffd166"
+       ],
+       [
+        "Check water daily",
+        "never let it dry out",
+        "#5cc8ff"
+       ],
+       [
+        "Be patient",
+        "shaping takes years",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What is a bonsai?",
+     [
+      "A special dwarf species",
+      "An ordinary tree kept small by pruning",
+      "A plastic model tree",
+      "A kind of moss"
+     ],
+     1,
+     "Pruning branches and roots keeps a normal tree small."
+    ],
+    [
+     "Which style cascades below the pot?",
+     [
+      "Chokkan",
+      "Moyōgi",
+      "Kengai",
+      "Shakan"
+     ],
+     2,
+     "Kengai looks like a tree on a cliff."
+    ],
+    [
+     "Where do pine and juniper bonsai belong most of the year?",
+     [
+      "In a dark closet",
+      "Under water",
+      "In the fridge",
+      "Outdoors, with winter cold"
+     ],
+     3,
+     "They need sun, fresh air and a winter rest."
+    ],
+    [
+     "Why was Ōmiya Bonsai Village founded?",
+     [
+      "Tokyo growers moved there after the 1923 earthquake",
+      "A shogun ordered it",
+      "For the Olympics",
+      "It was a temple farm"
+     ],
+     0,
+     "It was founded in 1925 in Saitama."
+    ],
+    [
+     "Why remove wire from a branch in time?",
+     [
+      "The wire rusts the pot",
+      "So the tree can flower",
+      "Before it bites into the bark",
+      "It's only for show"
+     ],
+     2,
+     "Wire left on cuts into growing bark and scars it."
+    ]
+   ]
+  },
+  {
+   "id": "gd_seasons",
+   "ch": "Gardens of Japan",
+   "title": "Flowers of the Japanese year",
+   "icon": "star",
+   "blurb": "Plum, cherry, wisteria, hydrangea, morning glory, spider lily and chrysanthemum: follow Japan's year through its flowers, and learn handy gardening words.",
+   "blurb_ja": "梅、桜、藤、紫陽花、朝顔、彼岸花、菊。日本の1年を花でたどって、園芸の便利な言葉も覚えよう。",
+   "beats": [
+    {
+     "text": "In Japan, flowers mark the turning of the seasons, and people travel to see them at their peak. Gardeners plan so that something is blooming in every season.",
+     "ja": "日本では、花が季節の移り変わりを教えてくれるんだ。見ごろには、みんな花を見に出かけるよ。園芸家は、どの季節にも何かが咲いているように計画するんだ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "Feb",
+        "Ume: plum blossoms"
+       ],
+       [
+        "Apr",
+        "Sakura: cherry blossoms"
+       ],
+       [
+        "May",
+        "Fuji: wisteria"
+       ],
+       [
+        "Jun",
+        "Ajisai: hydrangeas in the rain"
+       ],
+       [
+        "Aug",
+        "Asagao: morning glories"
+       ],
+       [
+        "Sep",
+        "Higanbana: red spider lilies"
+       ],
+       [
+        "Nov",
+        "Kiku: chrysanthemums"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "The year opens with ume, plum blossoms, in late winter, often in February. They're small, sweetly scented and brave the cold, and their fruit becomes umeboshi and plum wine.",
+     "ja": "1年のはじまりは、冬の終わり、たいてい2月ごろに咲く梅の花だよ。小さくて甘い香りがして、寒さに負けずに咲くんだ。実は梅干しや梅酒になるよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Ume plum",
+        "e": "🌸",
+        "jp": "梅",
+        "ro": "ume",
+        "kana": "うめ",
+        "facts": [
+         "Late winter",
+         "Sweet scent"
+        ],
+        "c": "#ff9ecf"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Then come sakura, cherry blossoms. The most planted variety is Somei Yoshino. The sakura front, the line of first blooms, moves north from Okinawa in January to Hokkaido around May.",
+     "ja": "次は桜だよ。いちばん多く植えられている品種はソメイヨシノなんだ。咲きはじめの線を表す桜前線は、1月の沖縄から、5月ごろの北海道まで、北へ進んでいくんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "桜",
+        "sakura",
+        "cherry blossom",
+        "さくら"
+       ],
+       [
+        "花見",
+        "hanami",
+        "flower viewing",
+        "はなみ"
+       ],
+       [
+        "桜前線",
+        "sakura zensen",
+        "cherry blossom front",
+        "さくらぜんせん"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Wisteria, fuji, hangs in purple curtains in late April and May. In June's rainy season come ajisai, hydrangeas. Remember: their blue or pink depends on the soil's pH.",
+     "ja": "藤は4月の終わりから5月に、むらさきのカーテンみたいにたれ下がって咲くよ。6月の梅雨には紫陽花が咲くんだ。青になるかピンクになるかは、土のpHで決まるのを覚えてる?",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Wisteria",
+        "e": "💜",
+        "jp": "藤",
+        "ro": "fuji",
+        "kana": "ふじ",
+        "facts": [
+         "Late Apr to May",
+         "Hanging purple"
+        ],
+        "c": "#b9a4ff"
+       },
+       {
+        "name": "Hydrangea",
+        "e": "💠",
+        "jp": "紫陽花",
+        "ro": "ajisai",
+        "kana": "あじさい",
+        "facts": [
+         "Rainy season, June",
+         "Acid soil: blue"
+        ],
+        "c": "#5cc8ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Summer belongs to asagao, morning glories, which open at dawn and fade by afternoon. Many Japanese first graders grow one at school, watching it climb and keeping a diary.",
+     "ja": "夏は朝顔の季節。朝早くに開いて、午後にはしぼんじゃうんだ。日本の小学1年生の多くは、学校で朝顔を育てて、つるが伸びるのを観察して日記をつけるんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "Dawn",
+      "label": "when morning glories open",
+      "sub": "a classic first-grade school project",
+      "emo": "☀️",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "Around the autumn equinox, red spider lilies, higanbana, suddenly appear along rice field edges. They're beautiful but poisonous, especially the bulbs, to people and pets, so look but don't touch or nibble.",
+     "ja": "秋分のころ、田んぼのあぜに彼岸花が急に咲き出すよ。きれいだけど、とくに球根に毒があって、人にもペットにも危ないから、見るだけにして、さわったりかじったりしないでね。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Spider lily",
+        "e": "🌺",
+        "jp": "彼岸花",
+        "ro": "higanbana",
+        "kana": "ひがんばな",
+        "facts": [
+         "Blooms near equinox",
+         "Poisonous bulbs"
+        ],
+        "c": "#ef476f"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Autumn is the season of kiku, chrysanthemums. The chrysanthemum is the emblem of the Imperial family, and autumn shows display huge, carefully trained blooms. They're toxic to cats and dogs, too.",
+     "ja": "秋は菊の季節。菊は皇室の紋章になっている花で、秋の菊花展では、ていねいに育てられた大きな花が並ぶんだ。菊もネコやイヌには毒になるから気をつけてね。",
+     "visual": {
+      "type": "stat",
+      "big": "Kiku",
+      "label": "chrysanthemum: autumn's flower",
+      "sub": "toxic to cats and dogs, so take care",
+      "emo": "🌼",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "Even winter has color: camellias, tsubaki, bloom in the cold, and nanten bushes carry red berries. And gardeners plant spring bulbs, like tulips, in autumn so they flower the next spring.",
+     "ja": "冬にも色があるよ。椿は寒さの中で咲くし、南天の木には赤い実がなるんだ。それから、チューリップみたいな春の球根は、秋に植えて次の春に咲かせるんだよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Camellia",
+        "e": "🌺",
+        "jp": "椿",
+        "ro": "tsubaki",
+        "kana": "つばき",
+        "facts": [
+         "Winter to spring",
+         "Glossy leaves"
+        ],
+        "c": "#ef476f"
+       },
+       {
+        "name": "Tulip bulbs",
+        "e": "🌷",
+        "jp": "球根",
+        "ro": "kyūkon",
+        "kana": "きゅうこん",
+        "facts": [
+         "Plant in autumn",
+         "Bloom in spring"
+        ],
+        "c": "#ff9ecf"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Let's gather some everyday gardening words. Engei is gardening as a hobby, niwa is a garden, hana is a flower, and ueki are garden trees and shrubs, often grown in pots.",
+     "ja": "毎日の園芸の言葉を集めよう。園芸は趣味としてのガーデニング、庭はお庭、花はお花、植木は庭や鉢で育てる木や低木のことだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "園芸",
+        "engei",
+        "gardening",
+        "えんげい"
+       ],
+       [
+        "庭",
+        "niwa",
+        "garden",
+        "にわ"
+       ],
+       [
+        "花",
+        "hana",
+        "flower",
+        "はな"
+       ],
+       [
+        "植木",
+        "ueki",
+        "garden trees, shrubs",
+        "うえき"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "When a flower is at its best, say migoro, the best time to see it, or mankai, full bloom. With these words, you can share Japan's love of the seasons in any garden.",
+     "ja": "花がいちばんきれいなときは、見ごろとか満開っていうよ。この言葉があれば、どんな庭でも、日本の季節を愛する気持ちをいっしょに楽しめるね。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "見ごろ",
+        "migoro",
+        "best time to view",
+        "みごろ"
+       ],
+       [
+        "満開",
+        "mankai",
+        "full bloom",
+        "まんかい"
+       ],
+       [
+        "つぼみ",
+        "tsubomi",
+        "flower bud",
+        "つぼみ"
+       ],
+       [
+        "散る",
+        "chiru",
+        "petals fall",
+        "ちる"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "Which flower opens Japan's flowering year in late winter?",
+     [
+      "Asagao",
+      "Kiku",
+      "Ume, plum blossom",
+      "Higanbana"
+     ],
+     2,
+     "Ume often blooms around February."
+    ],
+    [
+     "Which way does the sakura front move?",
+     [
+      "North, from Okinawa to Hokkaido",
+      "South, from Hokkaido to Okinawa",
+      "East to west",
+      "It doesn't move"
+     ],
+     0,
+     "Blooms start in Okinawa in January and reach Hokkaido around May."
+    ],
+    [
+     "Why should you look at higanbana but not touch or nibble them?",
+     [
+      "They sting like bees",
+      "They're poisonous, especially the bulbs",
+      "They're very expensive",
+      "They only bloom at night"
+     ],
+     1,
+     "All parts are poisonous, the bulbs most of all."
+    ],
+    [
+     "What does mankai mean?",
+     [
+      "Flower bud",
+      "Watering",
+      "Garden tree",
+      "Full bloom"
+     ],
+     3,
+     "Migoro is best viewing time; mankai is full bloom."
+    ],
+    [
+     "When do you plant tulip bulbs for spring flowers?",
+     [
+      "In autumn",
+      "In midsummer",
+      "Only on New Year's Day",
+      "Whenever it snows"
+     ],
+     0,
+     "Spring bulbs go in the ground in autumn."
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "file": "ex_ppl_1",
+ "role": "official",
+ "flags": [
+  {
+   "where": "beat 2",
+   "claim": "You also need to read, speak and understand English.",
+   "verdict": "unclear",
+   "why": "For the private pilot certificate the listed requirement is to read, speak, write and understand English (the student pilot certificate omits 'write'). The beat leaves out writing.",
+   "fix": "In the US, you can fly solo at sixteen and get your private pilot certificate at seventeen. You also need to read, speak, write and understand English.",
+   "fix_ja": "アメリカでは、16歳で一人で飛べて、17歳で自家用操縦士の資格がとれるの。英語を読んで、書いて、話して、理解できることも必要だよ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pilot_certification_in_the_United_States"
+   ],
+   "id": "reference:pg_road:0",
+   "role": "reference",
+   "lesson": "pg_road"
+  },
+  {
+   "where": "beat 9",
+   "claim": "often fifteen to twenty-five thousand dollars in the US",
+   "verdict": "unclear",
+   "why": "Reference works give no cost figure, so it cannot be confirmed there. Industry surveys found in search results put the typical US total at about $15,000 to $20,000, with higher costs in some places.",
+   "fix": "It costs a lot, often around fifteen to twenty thousand dollars or more in the US. Flying two or three times a week saves money, because you forget less between lessons.",
+   "fix_ja": "費用はかなりかかって、アメリカでは1万5千から2万ドル以上のことが多いの。週に2、3回飛ぶと節約になるよ。レッスンの間に忘れることが少ないからね。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pilot_certification_in_the_United_States"
+   ],
+   "id": "reference:pg_road:1",
+   "role": "reference",
+   "lesson": "pg_road"
+  },
+  {
+   "where": "beat 8",
+   "claim": "two screens that show the same information, plus a moving map",
+   "verdict": "unclear",
+   "why": "A trainer glass cockpit such as the Garmin G1000 has two different displays: a primary flight display showing the flight instruments and a multi-function display showing the moving map and engine data. The wording can be read as both screens showing the same thing.",
+   "fix": "Many trainers now have glass cockpits: one screen shows the same flight instruments, and a second shows a moving map and engine gauges. The ideas are exactly the same.",
+   "fix_ja": "今は、グラスコックピットの練習機も多いの。1つの画面に同じ計器の情報が出て、もう1つの画面には動く地図とエンジン計器が出るんだよ。考え方はまったく同じだよ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Garmin_G1000",
+    "https://ja.wikipedia.org/wiki/グラスコックピット"
+   ],
+   "id": "reference:pg_plane:0",
+   "role": "reference",
+   "lesson": "pg_plane"
+  },
+  {
+   "where": "ja 3",
+   "claim": "運用規程",
+   "verdict": "unclear",
+   "why": "The 'O' in ARROW is the airplane's operating handbook or limitations (the AFM/POH). In Japanese this document is called 飛行規程. 運用規程 is not the usual term and does not clearly mean the airplane's handbook.",
+   "fix": "First, the documents on board. Pilots remember ARROW: Airworthiness certificate, Registration, Radio licence for flights abroad, Operating handbook, and Weight and balance.",
+   "fix_ja": "まず、機内の書類。パイロットはARROWっておぼえるの。耐空証明、登録証明、海外に飛ぶときの無線局免許、飛行規程（飛行機の取扱書）、それから重量と重心の資料。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aircraft_flight_manual"
+   ],
+   "id": "reference:pg_preflight:0",
+   "role": "reference",
+   "lesson": "pg_preflight"
+  },
+  {
+   "where": "beat 2",
+   "claim": "Runway two-seven points about two hundred and seventy degrees, due west.",
+   "verdict": "unclear",
+   "why": "Runway numbers use magnetic headings, which differ from true north by the local magnetic declination, so runway 27 points to magnetic west, not necessarily due (true) west.",
+   "fix": "Runway numbers are the magnetic direction divided by ten. Runway two-seven points about two hundred and seventy degrees magnetic, roughly west. The other end is runway nine.",
+   "fix_ja": "滑走路の番号は、磁方位を10で割ったものなの。滑走路27は、磁方位でだいたい270度、ほぼ西を向いているよ。反対のはしは、滑走路9。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Runway",
+    "https://ja.wikipedia.org/wiki/滑走路"
+   ],
+   "id": "reference:pg_pattern:0",
+   "role": "reference",
+   "lesson": "pg_pattern"
+  },
+  {
+   "where": "beat 4",
+   "claim": "with five legs: departure or upwind, crosswind, downwind, base, and final",
+   "verdict": "unclear",
+   "why": "Encyclopedia sources (citing the FAA AIM) treat the departure leg and the upwind leg as different legs: departure is the climb-out along the runway centreline, while upwind is a path parallel to the runway, offset on the side opposite downwind.",
+   "fix": "The traffic pattern is a rectangle around the runway, with five main legs: departure, crosswind, downwind, base, and final. An upwind leg runs beside the runway.",
+   "fix_ja": "場周経路は、滑走路のまわりの四角形で、おもな区間は5つ。出発、横風、風下、ベース、それからファイナル。滑走路の横をとぶ風上区間もあるよ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Airfield_traffic_pattern"
+   ],
+   "id": "reference:pg_pattern:1",
+   "role": "reference",
+   "lesson": "pg_pattern"
+  },
+  {
+   "where": "beat 8",
+   "claim": "Many trainers now have glass cockpits: two screens that show the same information, plus a moving map.",
+   "verdict": "unclear",
+   "why": "In a typical glass-cockpit trainer (e.g. Garmin G1000 in the Cessna 172) the two screens do different jobs: the primary flight display shows the six-pack information, and the multi-function display shows a moving map and engine instruments. The wording (and especially the Japanese, which says both screens show the same information) suggests the two screens are duplicates.",
+   "fix": "Many trainers now have glass cockpits: one screen shows the same flight information as the six-pack, and the other shows a moving map and engine data. The ideas are exactly the same.",
+   "fix_ja": "今は、グラスコックピットの練習機も多いの。1つの画面にはシックスパックと同じ飛行の情報、もう1つの画面には動く地図とエンジンの情報が出るんだよ。考え方はまったく同じだよ。",
+   "sources": [
+    "https://planeandpilotmag.com/?p=10160",
+    "https://www.flightglobal.com/flight-test-cessna-182t-glass-act/58083.article",
+    "https://www.flyingmag.com/photo-gallery-garmin-g1000-ignites-new-passion/"
+   ],
+   "id": "scholarly:pg_plane:0",
+   "role": "scholarly",
+   "lesson": "pg_plane"
+  },
+  {
+   "where": "beat 7",
+   "claim": "If the solid lines are on your side, stop and don't cross without permission.",
+   "verdict": "unclear",
+   "why": "Needing permission (an ATC clearance) to cross applies at towered airports. Beat 6 is about airports without a tower, where nobody gives permission; there the pilot stops at the line, checks for traffic, announces on the CTAF and crosses only when the runway is clear. As written, the rule doesn't fit non-towered airports.",
+   "fix": "If the solid lines are on your side, stop. At a towered airport, don't cross without a clearance; at one with no tower, make sure the runway is clear first.",
+   "fix_ja": "実線があなたの側にあったら、止まってね。管制塔のある空港では、許可なしでこえないで。管制塔のない空港では、まず滑走路があいているか確かめてね。",
+   "sources": [
+    "https://www.aopa.org/-/media/Files/AOPA/Home/Online-Education/Flash-Cards/RWcards_lo.pdf",
+    "https://www.aopa.org/training-and-safety/online-learning/safety-spotlights/collision-avoidance/maintaining-separation-on-the-ground",
+    "https://www.aopa.org/news-and-media/all-news/2013/october/flight-training-magazine/stop-look-listen"
+   ],
+   "id": "scholarly:pg_pattern:0",
+   "role": "scholarly",
+   "lesson": "pg_pattern"
+  },
+  {
+   "where": "quiz 3",
+   "claim": "Solid on your side: stop and wait for permission.",
+   "verdict": "unclear",
+   "why": "Same issue as beat 7: you wait for a clearance only at towered airports; at non-towered airports you stop and check the runway is clear yourself.",
+   "fix": "Solid on your side: stop, and cross only with a clearance (or, with no tower, when the runway is clear).",
+   "fix_ja": "",
+   "sources": [
+    "https://www.aopa.org/-/media/Files/AOPA/Home/Online-Education/Flash-Cards/RWcards_lo.pdf",
+    "https://www.aopa.org/training-and-safety/online-learning/safety-spotlights/collision-avoidance/maintaining-separation-on-the-ground"
+   ],
+   "id": "scholarly:pg_pattern:1",
+   "role": "scholarly",
+   "lesson": "pg_pattern"
+  }
+ ]
+}

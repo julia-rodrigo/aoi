@@ -1,0 +1,1932 @@
+{
+ "source": "aviator.json",
+ "lessons": [
+  {
+   "id": "av_engines",
+   "ch": "Aircraft",
+   "title": "Jets, propellers and rotors",
+   "icon": "gear",
+   "blurb": "How does a plane push itself forward, and how does a helicopter hang in the air? Let's look inside engines, propellers and rotors.",
+   "blurb_ja": "飛行機はどうやって前に進むのかな。ヘリコプターはどうやって空中に止まっていられるのかな。エンジンやプロペラ、ローターの中をのぞいてみよう。",
+   "beats": [
+    {
+     "text": "Every aircraft engine works by Newton's third law: push air or gas backwards hard, and the aircraft is pushed forwards. This forward push is called thrust.",
+     "ja": "どの航空機のエンジンも、ニュートンの第3法則で動いているんだ。空気やガスを後ろに強く押し出すと、機体は前に押される。この前に進む力を『推力』っていうんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "推力",
+        "suiryoku",
+        "thrust",
+        "すいりょく"
+       ],
+       [
+        "揚力",
+        "yōryoku",
+        "lift",
+        "ようりょく"
+       ],
+       [
+        "抗力",
+        "kōryoku",
+        "drag",
+        "こうりょく"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "A propeller is really a set of small spinning wings. Each blade is twisted and curved, so as it turns it makes lift pointing forwards, pulling the plane through the air.",
+     "ja": "プロペラは、実は回転する小さな翼の集まりなんだ。それぞれの羽根はねじれて曲がっているから、回ると前向きの揚力が生まれて、飛行機を空気の中で引っぱるんだよ。"
+    },
+    {
+     "text": "Small planes like the Cessna 172 turn their propeller with a piston engine, much like a car engine. Bigger propeller planes use a turboprop, where a jet-style turbine spins the propeller.",
+     "ja": "セスナ172みたいな小型機は、車のエンジンによく似たピストンエンジンでプロペラを回すんだ。もっと大きなプロペラ機は『ターボプロップ』を使うよ。ジェットのようなタービンでプロペラを回す仕組みなんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Piston",
+      "l1": [
+       "Like a car engine",
+       "Burns aviation petrol",
+       "Small planes"
+      ],
+      "t2": "Turboprop",
+      "l2": [
+       "Turbine spins prop",
+       "Burns jet fuel",
+       "Regional airliners"
+      ]
+     }
+    },
+    {
+     "text": "A jet engine works in four steps that pilots remember as suck, squeeze, bang, blow. Air is sucked in, squeezed by compressor blades, burned with fuel, then blasted out of the back.",
+     "ja": "ジェットエンジンは4つのステップで動くんだ。パイロットは『吸って、圧縮して、燃やして、吹き出す』って覚えるよ。空気を吸いこんで、圧縮機の羽根でぎゅっと押しつぶして、燃料と一緒に燃やして、後ろから勢いよく吹き出すんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Inside a jet engine",
+      "rows": [
+       [
+        "1. Suck",
+        "The fan pulls air in",
+        "#5cc8ff"
+       ],
+       [
+        "2. Squeeze",
+        "The compressor squashes it",
+        "#ffd166"
+       ],
+       [
+        "3. Bang",
+        "Fuel burns in the combustor",
+        "#ef476f"
+       ],
+       [
+        "4. Blow",
+        "Hot gas rushes out the back",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "On the way out, the hot gas spins a turbine. The turbine is joined by a shaft to the compressor and fan at the front, so the engine keeps itself turning.",
+     "ja": "外に出る途中で、熱いガスがタービンを回すんだ。タービンは軸で前の圧縮機やファンとつながっているから、エンジンは自分で回り続けられるんだよ。"
+    },
+    {
+     "text": "Airliners use turbofans. A huge fan at the front pushes most of the air around the engine's core, not through it. This bypass air gives most of the thrust and makes the engine quieter and more efficient.",
+     "ja": "旅客機はターボファンエンジンを使っているんだ。前にある大きなファンが、空気の大部分をエンジンの中心ではなく、そのまわりに送るんだよ。このバイパス空気が推力の大部分を生んで、エンジンを静かで燃費よくしてくれるんだ。",
+     "visual": {
+      "type": "bars",
+      "title": "Air through a modern turbofan",
+      "rows": [
+       [
+        "Bypass air (around)",
+        10,
+        "#5cc8ff",
+        "~10 parts"
+       ],
+       [
+        "Core air (burned)",
+        1,
+        "#ef476f",
+        "1 part"
+       ]
+      ],
+      "foot": "Many new engines have a bypass ratio near 10 to 1"
+     }
+    },
+    {
+     "text": "A helicopter's rotor blades are long, thin wings that make lift as they spin, so it can rise straight up and hover. Igor Sikorsky's VS-300 of 1939 set the pattern most helicopters still follow.",
+     "ja": "ヘリコプターのローターの羽根は細長い翼で、回ると揚力が生まれるんだ。だから、まっすぐ上がったり、空中で止まったりできるんだよ。1939年のイーゴリ・シコルスキーのVS-300が、今のほとんどのヘリコプターの基本の形を作ったんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "1939",
+      "label": "Sikorsky's VS-300 first flies",
+      "sub": "a main rotor plus a small tail rotor",
+      "emo": "🚁",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "The pilot uses the collective lever to change the angle of all the blades at once, to climb or descend. The cyclic stick tilts the spinning rotor, so the helicopter moves forward, back or sideways.",
+     "ja": "パイロットは『コレクティブ・レバー』で全部の羽根の角度を一度に変えて、上昇したり降下したりするんだ。『サイクリック・スティック』は回るローターを傾けて、前や後ろ、横に進ませるんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Helicopter controls",
+      "rows": [
+       [
+        "Collective lever",
+        "Up and down (all blades)",
+        "#5cc8ff"
+       ],
+       [
+        "Cyclic stick",
+        "Tilts the rotor: any direction",
+        "#ffd166"
+       ],
+       [
+        "Pedals",
+        "Tail rotor: turns the nose",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "When the big rotor spins one way, the body wants to spin the other way. The small tail rotor pushes sideways to stop this, and the pedals change its push to turn the nose.",
+     "ja": "大きなローターが一方向に回ると、機体は反対向きに回ろうとするんだ。小さなテールローターが横に押してそれを止めて、ペダルでその力を変えると、機首の向きが変わるんだよ。"
+    },
+    {
+     "text": "If a helicopter's engine stops, it can still land. In autorotation, air rushing up through the rotor keeps it spinning, like a maple seed, and the pilot uses that spin to cushion the landing.",
+     "ja": "もしヘリコプターのエンジンが止まっても、着陸はできるんだ。『オートローテーション』では、下から吹き上がる空気がローターを回し続けるよ。カエデの種みたいにね。パイロットはその回転を使って、やさしく着地するんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "回転翼",
+        "kaitenyoku",
+        "rotor",
+        "かいてんよく"
+       ],
+       [
+        "ヘリコプター",
+        "herikoputā",
+        "helicopter",
+        "ヘリコプター"
+       ],
+       [
+        "着陸",
+        "chakuriku",
+        "landing",
+        "ちゃくりく"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What are the four steps of a jet engine?",
+     [
+      "Spin, lift, glide, land",
+      "Suck, squeeze, bang, blow",
+      "Push, pull, twist, turn",
+      "Heat, cool, mix, spray"
+     ],
+     1,
+     "Air in, compressed, burned with fuel, blasted out."
+    ],
+    [
+     "In a turbofan, where does most of the air go?",
+     [
+      "Through the combustor",
+      "Into the cabin",
+      "Around the engine core",
+      "Out of the top"
+     ],
+     2,
+     "This bypass air makes most of the thrust."
+    ],
+    [
+     "What is a propeller blade really like?",
+     [
+      "A spinning wing",
+      "A fan that only cools",
+      "A paddle in water",
+      "A spring"
+     ],
+     0,
+     "Each twisted blade makes lift pointing forwards."
+    ],
+    [
+     "What does a helicopter's tail rotor do?",
+     [
+      "Makes the main lift",
+      "Stops the body spinning around",
+      "Cools the engine",
+      "Lowers the wheels"
+     ],
+     1,
+     "It pushes sideways against the main rotor's turning force."
+    ],
+    [
+     "What lets a helicopter land if its engine stops?",
+     [
+      "A parachute on every seat",
+      "Turning on the tail rotor",
+      "Dropping fuel",
+      "Autorotation"
+     ],
+     3,
+     "Air flowing up keeps the rotor spinning for a soft landing."
+    ]
+   ]
+  },
+  {
+   "id": "av_cockpit",
+   "ch": "Aircraft",
+   "title": "Inside an airliner cockpit",
+   "icon": "dial",
+   "blurb": "Let's peek into the front office of an airliner: the screens, the autopilot, and how two pilots share the work.",
+   "blurb_ja": "旅客機のコックピットをのぞいてみよう。画面や自動操縦、そして2人のパイロットがどうやって仕事を分けているのかを見ていくよ。",
+   "beats": [
+    {
+     "text": "An airliner has two pilots. The captain usually sits on the left and is in charge; the first officer sits on the right. Both are fully qualified to fly the plane.",
+     "ja": "旅客機にはパイロットが2人いるんだ。機長はふつう左の席に座って、全体の責任を持つよ。副操縦士は右の席に座るんだ。2人とも、その飛行機を操縦する資格をしっかり持っているんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Captain",
+      "l1": [
+       "Left seat",
+       "Usually 4 stripes",
+       "In charge, final say"
+      ],
+      "t2": "First officer",
+      "l2": [
+       "Right seat",
+       "Usually 3 stripes",
+       "Second in command"
+      ]
+     }
+    },
+    {
+     "text": "On each flight one pilot is the pilot flying, and the other is the pilot monitoring, who handles the radio and checklists and double-checks everything. They often swap roles on the next flight.",
+     "ja": "どのフライトでも、1人が操縦を担当する『パイロット・フライング』、もう1人が『パイロット・モニタリング』になるんだ。モニター役は無線やチェックリストを担当して、全部をダブルチェックするよ。次の便では役割を交代することも多いんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Sharing the work",
+      "rows": [
+       [
+        "Pilot flying",
+        "Flies, or manages the autopilot",
+        "#5cc8ff"
+       ],
+       [
+        "Pilot monitoring",
+        "Radio, checklists, double-checks",
+        "#ffd166"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Old cockpits had dozens of round dials. Modern airliners have a glass cockpit: large screens that show flight information, maps, engine data and warnings.",
+     "ja": "昔のコックピットには、丸いメーターが何十個も並んでいたんだ。今の旅客機は『グラスコックピット』で、飛行の情報や地図、エンジンのデータ、警告を大きな画面に表示するんだよ。"
+    },
+    {
+     "text": "Right in front of each pilot is the primary flight display. The artificial horizon sits in the middle, with speed on a tape to the left, altitude to the right, and heading along the bottom.",
+     "ja": "それぞれのパイロットの正面には『プライマリー・フライト・ディスプレイ』があるんだ。真ん中に人工水平儀があって、左に速度、右に高度、下に機首の方位が表示されるよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Primary flight display",
+      "rows": [
+       [
+        "Centre",
+        "Artificial horizon (attitude)",
+        "#5cc8ff"
+       ],
+       [
+        "Left tape",
+        "Airspeed",
+        "#ffd166"
+       ],
+       [
+        "Right tape",
+        "Altitude",
+        "#06d6a0"
+       ],
+       [
+        "Bottom",
+        "Heading (compass)",
+        "#ff9ecf"
+       ],
+       [
+        "Far right",
+        "Vertical speed",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Next to it, the navigation display shows the route like a map, with weather radar on top. Centre screens show engine data and warnings, called EICAS on Boeings and ECAM on Airbuses.",
+     "ja": "その隣の『ナビゲーション・ディスプレイ』は、ルートを地図みたいに表示して、気象レーダーも重ねて見られるんだ。真ん中の画面はエンジンの情報や警告を出すよ。ボーイングでは『アイキャス』、エアバスでは『イーカム』と呼ぶんだ。"
+    },
+    {
+     "text": "Boeing airliners have a control column, or yoke, in front of each pilot. Most Airbus airliners use a small sidestick at the side, like a games controller, with computers between it and the controls.",
+     "ja": "ボーイングの旅客機は、それぞれのパイロットの前に操縦桿、つまりヨークがあるんだ。エアバスのほとんどの旅客機は、横にある小さな『サイドスティック』を使うよ。ゲームのコントローラーみたいで、スティックと舵のあいだにはコンピューターが入っているんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Boeing",
+      "l1": [
+       "Yoke in front",
+       "Yokes move together"
+      ],
+      "t2": "Airbus",
+      "l2": [
+       "Sidestick at the side",
+       "Fly-by-wire computers"
+      ]
+     }
+    },
+    {
+     "text": "The autopilot can hold height, speed and heading, and follow the whole route planned in the flight management computer. Pilots still watch it all the time and take over when needed.",
+     "ja": "自動操縦は、高度や速度、方位を保って、フライト・マネジメント・コンピューターに入れたルート全体をたどることができるんだ。それでもパイロットはずっと見張っていて、必要なときは自分で操縦するんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "機長",
+        "kichō",
+        "captain",
+        "きちょう"
+       ],
+       [
+        "副操縦士",
+        "fuku-sōjūshi",
+        "first officer",
+        "ふくそうじゅうし"
+       ],
+       [
+        "自動操縦",
+        "jidō sōjū",
+        "autopilot",
+        "じどうそうじゅう"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Pilots usually take off by hand. In thick fog, many airliners can even land themselves using autoland, guided by radio beams from the runway.",
+     "ja": "離陸は、ふつうパイロットが手で操縦するんだ。濃い霧のときは、多くの旅客機が、滑走路からの電波に導かれて『オートランド』で自動着陸することもできるんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "Autoland",
+      "label": "the plane lands itself in fog",
+      "sub": "guided by radio beams from the runway",
+      "emo": "🌫️",
+      "col": "#8d98b3"
+     }
+    },
+    {
+     "text": "Above their heads is the overhead panel, with switches for fuel pumps, electrics, lights, air conditioning and anti-ice. Pilots check it carefully before every flight.",
+     "ja": "頭の上には『オーバーヘッドパネル』があって、燃料ポンプや電気、ライト、エアコン、防氷装置のスイッチが並んでいるんだ。パイロットは毎回のフライトの前に、しっかり確認するよ。"
+    },
+    {
+     "text": "Pilots read checklists out loud at every stage of flight. In the US it's the law that below 10,000 feet they follow the sterile cockpit rule: only talk about flying, no chit-chat.",
+     "ja": "パイロットは、飛行のどの段階でもチェックリストを声に出して読むんだ。アメリカでは、高度1万フィートより下では『ステライル・コックピット』のルールを守るのが法律なんだよ。飛行のことだけ話して、おしゃべりはしないんだ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "Gate",
+        "Before-start checklist"
+       ],
+       [
+        "Taxi",
+        "Before-takeoff checklist"
+       ],
+       [
+        "Takeoff",
+        "Usually flown by hand"
+       ],
+       [
+        "Climb",
+        "Autopilot on"
+       ],
+       [
+        "Cruise",
+        "Monitor, plan, check fuel"
+       ],
+       [
+        "Descend",
+        "Approach checklist"
+       ],
+       [
+        "Land",
+        "Landing checklist"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "Where does the captain usually sit?",
+     [
+      "Right seat",
+      "Left seat",
+      "Behind the pilots",
+      "In the cabin"
+     ],
+     1,
+     "The captain sits on the left, the first officer on the right."
+    ],
+    [
+     "On the primary flight display, what is shown on the right-hand tape?",
+     [
+      "Airspeed",
+      "Altitude",
+      "Fuel",
+      "Time"
+     ],
+     1,
+     "Speed is on the left tape, altitude on the right."
+    ],
+    [
+     "What do most Airbus airliners use instead of a yoke?",
+     [
+      "A steering wheel",
+      "Foot pedals only",
+      "A sidestick",
+      "A touchscreen"
+     ],
+     2,
+     "A small sidestick at the side, with computers in between."
+    ],
+    [
+     "What does the pilot monitoring do?",
+     [
+      "Serves the meals",
+      "Handles the radio and checklists, and double-checks",
+      "Sleeps until landing",
+      "Fixes the engines"
+     ],
+     1,
+     "They watch everything closely and back up the pilot flying."
+    ],
+    [
+     "What is the sterile cockpit rule?",
+     [
+      "No food in the cockpit",
+      "Pilots must wear gloves",
+      "The door stays open",
+      "No chit-chat below 10,000 feet"
+     ],
+     3,
+     "Only talk about flying during busy, low-level phases."
+    ]
+   ]
+  },
+  {
+   "id": "av_become",
+   "ch": "Careers",
+   "title": "Becoming an airline pilot",
+   "icon": "runway",
+   "blurb": "Want to fly airliners one day? Here are the licences, the hours and the different paths, in the US, Europe and Japan.",
+   "blurb_ja": "いつか旅客機を飛ばしてみたい？ 必要な免許や飛行時間、アメリカ、ヨーロッパ、日本でのいろいろな道を紹介するね。",
+   "beats": [
+    {
+     "text": "Pilots earn licences step by step. First comes the private pilot licence, then a commercial licence so you can be paid to fly, and an instrument rating to fly through cloud using instruments.",
+     "ja": "パイロットは免許を一歩ずつとっていくんだ。まず自家用操縦士の免許、次にお金をもらって飛べる事業用操縦士の免許、そして雲の中を計器だけで飛ぶための計器飛行証明だよ。",
+     "visual": {
+      "type": "steps",
+      "title": "The licence ladder",
+      "rows": [
+       [
+        "Private (PPL)",
+        "Fly for fun, no pay",
+        "#06d6a0"
+       ],
+       [
+        "Commercial (CPL)",
+        "Can be paid to fly",
+        "#5cc8ff"
+       ],
+       [
+        "Instrument rating",
+        "Fly in cloud by instruments",
+        "#ffd166"
+       ],
+       [
+        "Airline transport (ATPL)",
+        "Command an airliner",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "The top licence is the airline transport pilot licence, or ATPL. You need it to be an airline captain, and it requires at least 1,500 hours of flying.",
+     "ja": "いちばん上の免許は、定期運送用操縦士、ATPLなんだ。航空会社の機長になるにはこれが必要で、最低1,500時間の飛行経験がいるんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "1,500 h",
+      "label": "flight hours for an ATPL",
+      "sub": "the licence an airline captain needs",
+      "emo": "🧑‍✈️",
+      "col": "#ff9ecf"
+     }
+    },
+    {
+     "text": "In the US, even airline first officers need an ATP certificate, so most must fly 1,500 hours first. Graduates of some aviation degrees and former military pilots can qualify with fewer hours.",
+     "ja": "アメリカでは、航空会社の副操縦士でもATPが必要だから、ほとんどの人はまず1,500時間飛ばないといけないんだ。航空系の学位をとった人や元軍のパイロットは、もっと少ない時間で資格をとれることもあるよ。",
+     "visual": {
+      "type": "bars",
+      "title": "US airline first officer hours",
+      "rows": [
+       [
+        "Standard ATP",
+        1500,
+        "#5cc8ff",
+        "1,500 h"
+       ],
+       [
+        "Aviation associate's",
+        1250,
+        "#ffd166",
+        "1,250 h"
+       ],
+       [
+        "Aviation bachelor's",
+        1000,
+        "#06d6a0",
+        "1,000 h"
+       ],
+       [
+        "Military pilots",
+        750,
+        "#ff9ecf",
+        "750 h"
+       ]
+      ],
+      "foot": "Minimum hours for a restricted ATP in the US"
+     }
+    },
+    {
+     "text": "Many US pilots build their hours by working as flight instructors, teaching new students. Others fly skydivers, tow advertising banners or carry cargo in small planes.",
+     "ja": "アメリカの多くのパイロットは、飛行教官として新しい生徒を教えながら飛行時間をためるんだ。スカイダイバーを運んだり、広告の幕を引いて飛んだり、小型機で荷物を運んだりする人もいるよ。"
+    },
+    {
+     "text": "In Europe and much of Asia, you can join an airline as a first officer with about 200 to 250 hours, after an intensive training course. You complete the full ATPL later, while flying for the airline.",
+     "ja": "ヨーロッパやアジアの多くの国では、集中訓練コースを終えれば、200から250時間くらいで副操縦士として航空会社に入れるんだ。完全なATPLは、航空会社で乗務しながら、あとでとるんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "US route",
+      "l1": [
+       "Need ~1,500 h first",
+       "Teach to build hours",
+       "Then join an airline"
+      ],
+      "t2": "Europe / Japan",
+      "l2": [
+       "~200-250 h at hiring",
+       "Cadet or MPL course",
+       "Hours built on the job"
+      ]
+     }
+    },
+    {
+     "text": "Many airlines run cadet programmes. They choose trainees, often with no flying experience, and train them from zero for their own jets, sometimes with a multi-crew pilot licence, the MPL.",
+     "ja": "多くの航空会社は、訓練生のプログラムをやっているんだ。飛行経験がない人も多い訓練生を選んで、自分たちのジェット機のためにゼロから育てるよ。マルチクルー・パイロット・ライセンス、MPLを使うこともあるんだ。"
+    },
+    {
+     "text": "In Japan, the licences are called private pilot, commercial pilot and airline transport pilot, plus the instrument rating. They are issued by the Civil Aviation Bureau of the transport ministry.",
+     "ja": "日本では、免許は自家用操縦士、事業用操縦士、定期運送用操縦士と呼ばれて、それに計器飛行証明があるんだ。国土交通省の航空局が出しているよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "自家用操縦士",
+        "jikayō sōjūshi",
+        "private pilot",
+        "じかようそうじゅうし"
+       ],
+       [
+        "事業用操縦士",
+        "jigyōyō sōjūshi",
+        "commercial pilot",
+        "じぎょうようそうじゅうし"
+       ],
+       [
+        "定期運送用操縦士",
+        "teiki unsōyō sōjūshi",
+        "airline transport pilot",
+        "ていきうんそうようそうじゅうし"
+       ],
+       [
+        "計器飛行証明",
+        "keiki hikō shōmei",
+        "instrument rating",
+        "けいきひこうしょうめい"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Paths to the cockpit in Japan include airline cadet hiring of university graduates, the national Civil Aviation College in Miyazaki, university pilot courses, and the Self-Defense Forces.",
+     "ja": "日本でコックピットへ向かう道には、大学を卒業した人を航空会社が採用して育てる『自社養成』、宮崎にある国の航空大学校、大学のパイロットコース、そして自衛隊があるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Routes in Japan",
+      "rows": [
+       [
+        "Airline cadet",
+        "JAL or ANA trains graduates",
+        "#5cc8ff"
+       ],
+       [
+        "Civil Aviation College",
+        "National school, Miyazaki",
+        "#ffd166"
+       ],
+       [
+        "University course",
+        "Pilot programmes at colleges",
+        "#06d6a0"
+       ],
+       [
+        "Self-Defense Forces",
+        "Military pilots, later airlines",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Every pilot must pass regular aviation medicals. Airline pilots need the strictest class, which checks eyesight, hearing, heart and more. Glasses are fine if your vision corrects well.",
+     "ja": "どのパイロットも、定期的に航空身体検査に合格しないといけないんだ。旅客機のパイロットにはいちばん厳しい種類が必要で、視力や聴力、心臓などを調べるよ。メガネでも、きちんと見えるようになれば大丈夫なんだ。"
+    },
+    {
+     "text": "Each airliner model needs its own type rating, trained mostly in full-motion simulators. New pilots start as first officers and usually wait several years or more before becoming captains.",
+     "ja": "旅客機は機種ごとに『型式限定』が必要で、訓練はほとんど、本物そっくりに動くシミュレーターでやるんだ。新人パイロットは副操縦士から始めて、機長になるまでふつう何年もかかるんだよ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "Step 1",
+        "Private licence"
+       ],
+       [
+        "Step 2",
+        "Commercial + instrument"
+       ],
+       [
+        "Step 3",
+        "Join an airline as FO"
+       ],
+       [
+        "Step 4",
+        "Type rating in a simulator"
+       ],
+       [
+        "Later",
+        "Upgrade to captain"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "Which licence do you need to be an airline captain?",
+     [
+      "Private pilot licence",
+      "Airline transport pilot licence",
+      "Drone licence",
+      "Glider licence"
+     ],
+     1,
+     "The ATPL is the top licence."
+    ],
+    [
+     "How many flight hours does a standard US ATP need?",
+     [
+      "150",
+      "500",
+      "1,500",
+      "15,000"
+     ],
+     2,
+     "1,500 hours, with fewer for some degrees and military pilots."
+    ],
+    [
+     "How do many US pilots build their hours?",
+     [
+      "Playing flight games",
+      "Working at an airport café",
+      "Riding as passengers",
+      "Working as flight instructors"
+     ],
+     3,
+     "Teaching new students builds hours."
+    ],
+    [
+     "Where is Japan's national Civil Aviation College?",
+     [
+      "Sapporo",
+      "Miyazaki",
+      "Okinawa",
+      "Kyoto"
+     ],
+     1,
+     "It is one of the main routes to the cockpit in Japan."
+    ],
+    [
+     "What is a type rating?",
+     [
+      "Permission to fly one airliner model",
+      "A hotel rating",
+      "A medical exam",
+      "A grade for typing"
+     ],
+     0,
+     "Each airliner model needs its own, trained in simulators."
+    ]
+   ]
+  },
+  {
+   "id": "av_jobs",
+   "ch": "Careers",
+   "title": "Other flying jobs",
+   "icon": "compass",
+   "blurb": "Airlines are only one way to earn a living in the sky. Let's look at cargo, bush, firefighting, rescue, teaching, military and test flying.",
+   "blurb_ja": "空でお仕事をする方法は、航空会社だけじゃないんだ。貨物、ブッシュ、消火、救助、教官、軍、テストパイロットの仕事を見ていこう。",
+   "beats": [
+    {
+     "text": "Cargo pilots fly parcels, mail and goods, often through the night so they arrive by morning. Big companies like FedEx and UPS run hundreds of jets.",
+     "ja": "貨物機のパイロットは、荷物や郵便、商品を運ぶんだ。朝までに届くように、夜通し飛ぶことも多いよ。フェデックスやUPSみたいな大きな会社は、何百機ものジェット機を飛ばしているんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Passenger pilot",
+      "l1": [
+       "People on board",
+       "Mostly daytime flying",
+       "Cabin crew too"
+      ],
+      "t2": "Cargo pilot",
+      "l2": [
+       "Boxes, no passengers",
+       "Lots of night flying",
+       "Often just the pilots"
+      ]
+     }
+    },
+    {
+     "text": "Bush pilots fly small planes to remote places with no roads, like villages in Alaska or northern Canada. They need great judgement about weather and short, rough landing strips.",
+     "ja": "ブッシュパイロットは、道路のない遠い場所、たとえばアラスカやカナダ北部の村へ、小型機で飛ぶんだ。天気や、短くてでこぼこの滑走路をしっかり判断する力が必要なんだよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "DHC-2 Beaver",
+        "e": "🛶",
+        "facts": [
+         "A classic bush plane",
+         "Floats, skis or wheels"
+        ],
+        "c": "#ffd166"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Firefighting pilots drop water or fire retardant on wildfires. A Canadair water bomber can skim across a lake and scoop around 6,000 litres of water in seconds, then drop it on the flames.",
+     "ja": "消防のパイロットは、山火事に水や消火剤をまくんだ。カナデアの消防飛行艇は、湖の上をすべるように飛んで、数秒で約6,000リットルの水をくみ上げて、炎の上に落とすんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "~6,000 L",
+      "label": "water scooped by a Canadair",
+      "sub": "skimming a lake in about 12 seconds",
+      "emo": "🔥",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "Air ambulance and rescue pilots carry patients and doctors fast. Japan's doctor-heli system began in 2001, and now more than 50 helicopters bring emergency doctors to patients.",
+     "ja": "ドクターヘリや救難のパイロットは、患者さんや医師を急いで運ぶんだ。日本の『ドクターヘリ』は2001年に始まって、今は50機以上のヘリコプターが、救急の医師を患者さんのもとへ届けているよ。",
+     "visual": {
+      "type": "stat",
+      "big": "57",
+      "label": "doctor-heli in Japan (Feb 2024)",
+      "sub": "in 46 of Japan's 47 prefectures",
+      "emo": "🚑",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "Flight instructors teach new pilots, from first lessons to licence tests. It's a great way to build hours, and many pilots say teaching made them better flyers.",
+     "ja": "飛行教官は、最初のレッスンから免許の試験まで、新しいパイロットを教えるんだ。飛行時間をためるいい方法で、教えることで自分の腕も上がったっていうパイロットは多いよ。"
+    },
+    {
+     "text": "Military pilots fly fighters, transports, tankers and helicopters for their country's armed forces. In Japan, Self-Defense Forces pilots also fly disaster relief and rescue missions.",
+     "ja": "軍のパイロットは、国の軍隊で戦闘機や輸送機、空中給油機、ヘリコプターを飛ばすんだ。日本では、自衛隊のパイロットが、災害派遣や救難の任務でも飛んでいるよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "自衛隊",
+        "Jieitai",
+        "Self-Defense Forces",
+        "じえいたい"
+       ],
+       [
+        "救助",
+        "kyūjo",
+        "rescue",
+        "きゅうじょ"
+       ],
+       [
+        "教官",
+        "kyōkan",
+        "instructor",
+        "きょうかん"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Test pilots fly brand-new aircraft before anyone else, checking how they handle at the edges of speed, height and weight. Most have engineering degrees and graduate from special test pilot schools.",
+     "ja": "テストパイロットは、誰よりも先に新しい飛行機を飛ばして、速度や高度、重さの限界でどう動くかを確かめるんだ。ほとんどの人は工学の学位を持っていて、特別なテストパイロット学校を卒業しているよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Test pilot",
+        "e": "🧪",
+        "facts": [
+         "Flies new planes first",
+         "Often an engineer too"
+        ],
+        "c": "#b9a4ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "There's more: farm pilots who spray crops, survey pilots who map land from above, corporate jet pilots, and helicopter pilots for news, police and offshore platforms.",
+     "ja": "ほかにもいろいろあるよ。畑に農薬をまく農業パイロット、空から土地を測量するパイロット、企業のビジネスジェットのパイロット、それに報道や警察、海の上の施設へ飛ぶヘリのパイロットもいるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "More flying jobs",
+      "rows": [
+       [
+        "Agricultural",
+        "Spraying crops",
+        "#06d6a0"
+       ],
+       [
+        "Survey and mapping",
+        "Photos and scans from above",
+        "#5cc8ff"
+       ],
+       [
+        "Corporate jets",
+        "Flying business travellers",
+        "#ffd166"
+       ],
+       [
+        "Police and news",
+        "Helicopters over cities",
+        "#ef476f"
+       ],
+       [
+        "Offshore",
+        "Crews to oil and wind platforms",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Not a pilot? Aviation also needs mechanics, dispatchers, air traffic controllers, cabin crew, aircraft engineers and airport staff. Every flight is a big team effort.",
+     "ja": "パイロットじゃなくても大丈夫。航空の世界には、整備士、運航管理者、航空管制官、客室乗務員、航空機エンジニア、空港スタッフも必要なんだ。どのフライトも、大きなチームの仕事なんだよ。"
+    }
+   ],
+   "quiz": [
+    [
+     "Why do cargo pilots often fly at night?",
+     [
+      "The sky is emptier of birds",
+      "Planes can't fly by day",
+      "So parcels arrive by morning",
+      "Passengers are asleep"
+     ],
+     2,
+     "Night flights get goods delivered the next morning."
+    ],
+    [
+     "About how much water can a Canadair scoop from a lake?",
+     [
+      "6,000 litres",
+      "60 litres",
+      "600 litres",
+      "600,000 litres"
+     ],
+     0,
+     "It skims the surface and fills up in seconds."
+    ],
+    [
+     "When did Japan's doctor-heli system begin?",
+     [
+      "1964",
+      "2001",
+      "1985",
+      "2020"
+     ],
+     1,
+     "Now more than 50 helicopters fly across Japan."
+    ],
+    [
+     "What does a test pilot do?",
+     [
+      "Checks passengers' tickets",
+      "Only flies simulators",
+      "Paints planes",
+      "Flies brand-new aircraft first"
+     ],
+     3,
+     "They check how new aircraft handle at their limits."
+    ],
+    [
+     "Which job helps many pilots build hours while teaching?",
+     [
+      "Air traffic controller",
+      "Flight instructor",
+      "Dispatcher",
+      "Mechanic"
+     ],
+     1,
+     "Instructors teach from first lessons to licence tests."
+    ]
+   ]
+  },
+  {
+   "id": "av_life",
+   "ch": "Careers",
+   "title": "Life as an airline pilot",
+   "icon": "person",
+   "blurb": "What is a pilot's real working life like? Let's look at schedules, nights in hotels far from home, health checks and all that simulator practice.",
+   "blurb_ja": "パイロットの本当の毎日ってどんな感じかな。スケジュール、家から遠いホテルでの夜、健康チェック、そしてたくさんのシミュレーター訓練を見ていこう。",
+   "beats": [
+    {
+     "text": "Airline pilots don't work nine to five. They get a monthly roster of flights, which can include early mornings, nights, weekends and holidays.",
+     "ja": "旅客機のパイロットは、9時から5時の仕事じゃないんだ。月ごとの乗務スケジュールをもらって、そこには早朝や夜、週末や祝日も入っているよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "乗務",
+        "jōmu",
+        "flight duty",
+        "じょうむ"
+       ],
+       [
+        "時差ぼけ",
+        "jisaboke",
+        "jet lag",
+        "じさぼけ"
+       ],
+       [
+        "休養",
+        "kyūyō",
+        "rest",
+        "きゅうよう"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "At many airlines, especially in the US, seniority decides a lot. Pilots who joined earlier get first pick of routes, aircraft, holidays and the move up to captain.",
+     "ja": "多くの航空会社、とくにアメリカでは、入社した順番、つまりシニオリティがとても大事なんだ。先に入ったパイロットから、路線や機種、休暇、機長への昇格を選べるんだよ。"
+    },
+    {
+     "text": "Rules limit how long pilots fly and require rest, to fight tiredness. In the US, airline pilots may log no more than 1,000 flight hours in any 365 days.",
+     "ja": "疲れを防ぐために、パイロットが飛べる時間には上限があって、休みも決められているんだ。アメリカでは、どの365日をとっても、旅客機のパイロットの飛行時間は1,000時間までなんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "1,000 h",
+      "label": "most flight hours in 365 days",
+      "sub": "the limit for US airline pilots",
+      "emo": "⏱️",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "On long trips pilots stay at a hotel between flights, called a layover. They might get a day in Honolulu or Paris, but they must sleep well and fight jet lag.",
+     "ja": "長い旅では、パイロットはフライトとフライトのあいだにホテルに泊まるんだ。これを『レイオーバー』っていうよ。ホノルルやパリで1日過ごせることもあるけど、しっかり眠って、時差ぼけと戦わないといけないんだ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "Day 1",
+        "Briefing, then fly to Paris"
+       ],
+       [
+        "Day 2",
+        "Layover: rest and explore"
+       ],
+       [
+        "Day 3",
+        "Fly home"
+       ],
+       [
+        "Day 4-6",
+        "Days off to recover"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Before each flight the crew meets for a briefing on the weather, fuel, route, aircraft and any problems. The captain decides how much fuel to carry, working with the airline's dispatchers.",
+     "ja": "毎回のフライトの前に、乗務員はブリーフィングで、天気や燃料、ルート、機体、問題点を確認するんだ。どれだけ燃料を積むかは、航空会社の運航管理者と相談しながら機長が決めるんだよ。"
+    },
+    {
+     "text": "Pilots keep proving they are healthy. In the US, airline captains renew their first-class medical every 12 months, or every 6 months from age 40.",
+     "ja": "パイロットは、健康であることをずっと証明し続けるんだ。アメリカでは、機長は第1種の航空身体検査を12か月ごとに、40歳からは6か月ごとに受け直すんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "US, under 40",
+      "l1": [
+       "Medical every 12 mths",
+       "First heart ECG at 35"
+      ],
+      "t2": "US, 40 and over",
+      "l2": [
+       "Medical every 6 mths",
+       "Heart ECG every year"
+      ]
+     }
+    },
+    {
+     "text": "Pilots return to full-motion simulators regularly, often every six months to a year. There they practise engine failures, fires and other emergencies that are too risky to try in a real plane.",
+     "ja": "パイロットは定期的に、本物そっくりに動くシミュレーターに戻るんだ。だいたい半年から1年ごとだよ。そこで、エンジンの故障や火災など、本物の飛行機では危なすぎて練習できない緊急事態を訓練するんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Simulator check practice",
+      "rows": [
+       [
+        "Engine failure",
+        "Even at the worst moment",
+        "#ef476f"
+       ],
+       [
+        "Fire",
+        "Engine or cabin fire drills",
+        "#ffd166"
+       ],
+       [
+        "Bad weather",
+        "Fog, wind shear, icing",
+        "#5cc8ff"
+       ],
+       [
+        "Go-around",
+        "Abandon a landing safely",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Many airlines have the two pilots eat different meals, so one bad meal can't make both of them sick. It's a small rule that shows how carefully aviation plans for risk.",
+     "ja": "多くの航空会社では、2人のパイロットが別々の食事を食べるんだ。もし片方の食事が悪くても、2人とも具合が悪くならないようにね。航空がどれだけ慎重にリスクに備えているかがわかる、小さなルールだよ。"
+    },
+    {
+     "text": "International ICAO rules let airline pilots fly international flights until age 65. In Japan, every pilot also takes an alcohol breath test before each flight.",
+     "ja": "ICAOの国際ルールでは、旅客機のパイロットは65歳まで国際線を飛べるんだ。それに日本では、どのパイロットも、毎回のフライトの前にアルコールの呼気検査を受けるんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "65",
+      "label": "age limit on international flights",
+      "sub": "an ICAO rule for airline pilots",
+      "emo": "🎂",
+      "col": "#b9a4ff"
+     }
+    },
+    {
+     "text": "It's demanding, but pilots get amazing views, travel, good pay at major airlines, and the pride of bringing hundreds of people home safely every day.",
+     "ja": "大変な仕事だけど、パイロットはすばらしい景色や旅、大手の航空会社ならいいお給料、そして毎日何百人もの人を無事に家に送り届けるという誇りを手に入れられるんだ。"
+    }
+   ],
+   "quiz": [
+    [
+     "What is a layover?",
+     [
+      "A type of landing",
+      "A cockpit switch",
+      "A hotel rest stop between flights",
+      "A pilot's uniform"
+     ],
+     2,
+     "Pilots rest in a hotel before the next flight."
+    ],
+    [
+     "Why do the two pilots often eat different meals?",
+     [
+      "To save money",
+      "So one bad meal can't make both sick",
+      "Because they dislike each other",
+      "Captains get bigger meals"
+     ],
+     1,
+     "It's a simple way to manage risk."
+    ],
+    [
+     "How often must a 45-year-old US airline captain renew their first-class medical?",
+     [
+      "Every 5 years",
+      "Every 2 years",
+      "Every 12 months",
+      "Every 6 months"
+     ],
+     3,
+     "From age 40 it is every 6 months."
+    ],
+    [
+     "What do pilots practise in simulators?",
+     [
+      "Emergencies too risky to try in real planes",
+      "Cabin service",
+      "Loading baggage",
+      "Airport shopping"
+     ],
+     0,
+     "Engine failures, fires and bad weather, for example."
+    ],
+    [
+     "What does seniority decide at many US airlines?",
+     [
+      "The plane's colour",
+      "The weather",
+      "Who sits by the window",
+      "Who picks routes and holidays first"
+     ],
+     3,
+     "Pilots who joined earlier choose first."
+    ]
+   ]
+  },
+  {
+   "id": "av_atc",
+   "ch": "Careers",
+   "title": "Air traffic control and radio talk",
+   "icon": "headset",
+   "blurb": "Pilots and controllers talk all day in a special radio language. Let's learn how air traffic control works, the phonetic alphabet, and key words like roger and mayday.",
+   "blurb_ja": "パイロットと管制官は、一日じゅう特別な無線の言葉で話しているんだ。航空管制の仕組み、フォネティックコード、そしてラジャーやメーデーみたいな大事な言葉を覚えよう。",
+   "beats": [
+    {
+     "text": "Air traffic controllers keep aircraft safely apart and moving in order. They don't fly the planes, but they give instructions and clearances, such as which height, heading and runway to use.",
+     "ja": "航空管制官は、航空機どうしを安全に離して、順番よく動かしているんだ。飛行機を操縦するわけじゃないけど、高度や方位、使う滑走路などの指示や許可を出すんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "航空管制官",
+        "kōkū kanseikan",
+        "air traffic controller",
+        "こうくうかんせいかん"
+       ],
+       [
+        "管制塔",
+        "kanseitō",
+        "control tower",
+        "かんせいとう"
+       ],
+       [
+        "無線",
+        "musen",
+        "radio",
+        "むせん"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "A flight is passed from controller to controller: ground control for taxiing, the tower for takeoff and landing, departure and approach near the airport, and area control for the cruise.",
+     "ja": "1つのフライトは、管制官から管制官へとリレーされるんだ。地上を走るときはグランド、離着陸はタワー、空港の近くでは出発管制と進入管制、巡航中は航空路管制が担当するよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Who the pilots talk to",
+      "rows": [
+       [
+        "Ground",
+        "Taxiing around the airport",
+        "#06d6a0"
+       ],
+       [
+        "Tower",
+        "Takeoff and landing",
+        "#5cc8ff"
+       ],
+       [
+        "Departure / Approach",
+        "Climbing out, coming in",
+        "#ffd166"
+       ],
+       [
+        "Area control",
+        "Cruising between airports",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "English is the international language of aviation. Pilots and controllers on international flights must prove their aviation English is at least ICAO level 4. Japan's controllers use English with airliners too.",
+     "ja": "英語は航空の世界の共通語なんだ。国際線のパイロットと管制官は、航空英語がICAOのレベル4以上だと証明しないといけないよ。日本の管制官も、旅客機とは英語で話すんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "Level 4",
+      "label": "minimum ICAO English level",
+      "sub": "for international pilots and controllers",
+      "emo": "🗣️",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "In Japan, air traffic controllers are national civil servants. They train at the Aeronautical Safety College in Izumisano, Osaka, close to Kansai Airport.",
+     "ja": "日本の航空管制官は、国家公務員なんだ。大阪府泉佐野市にある、関西空港の近くの航空保安大学校で訓練を受けるんだよ。"
+    },
+    {
+     "text": "Letters are easy to mishear on a crackly radio, so aviation spells with code words: Alfa, Bravo, Charlie, Delta, Echo, Foxtrot, Golf, Hotel, India, Juliett, Kilo, Lima, Mike...",
+     "ja": "雑音の多い無線では文字を聞きまちがえやすいから、航空ではコードワードでつづるんだ。アルファ、ブラボー、チャーリー、デルタ、エコー、フォックストロット、ゴルフ、ホテル、インディア、ジュリエット、キロ、リマ、マイク…",
+     "visual": {
+      "type": "steps",
+      "title": "Phonetic alphabet A to M",
+      "rows": [
+       [
+        "A B C D",
+        "Alfa Bravo Charlie Delta",
+        "#5cc8ff"
+       ],
+       [
+        "E F G H",
+        "Echo Foxtrot Golf Hotel",
+        "#ffd166"
+       ],
+       [
+        "I J K L M",
+        "India Juliett Kilo Lima Mike",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "...November, Oscar, Papa, Quebec, Romeo, Sierra, Tango, Uniform, Victor, Whiskey, X-ray, Yankee and Zulu. A Japanese plane registered JA801A is read as Juliett Alfa Eight Zero One Alfa.",
+     "ja": "…ノベンバー、オスカー、パパ、ケベック、ロミオ、シエラ、タンゴ、ユニフォーム、ビクター、ウィスキー、エックスレイ、ヤンキー、ズールーだよ。日本の機体記号JA801Aなら、『ジュリエット・アルファ・エイト・ゼロ・ワン・アルファ』と読むんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Phonetic alphabet N to Z",
+      "rows": [
+       [
+        "N O P Q",
+        "November Oscar Papa Quebec",
+        "#ff9ecf"
+       ],
+       [
+        "R S T U",
+        "Romeo Sierra Tango Uniform",
+        "#b9a4ff"
+       ],
+       [
+        "V W X Y Z",
+        "Victor Whiskey X-ray Yankee Zulu",
+        "#ffd166"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Numbers are said digit by digit, and nine is said niner to make it clearer. So runway 34 becomes runway three four.",
+     "ja": "数字は1けたずつ読んで、9は聞きやすいように『ナイナー』と言うんだ。だから滑走路34なら『ランウェイ・スリー・フォー』になるよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Everyday talk",
+      "l1": [
+       "nine",
+       "runway 34",
+       "yes",
+       "OK, will do"
+      ],
+      "t2": "Radio talk",
+      "l2": [
+       "niner",
+       "runway three four",
+       "affirm",
+       "wilco"
+      ]
+     }
+    },
+    {
+     "text": "Short words save time. Roger means I received your message. Wilco means I will comply. Affirm means yes, negative means no, and say again asks for a repeat.",
+     "ja": "短い言葉は時間の節約になるんだ。『ラジャー』は『メッセージを受け取った』、『ウィルコ』は『指示に従います』。『アファーム』は『はい』、『ネガティブ』は『いいえ』、『セイ・アゲイン』は『もう一度言って』という意味だよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Radio words",
+      "rows": [
+       [
+        "Roger",
+        "I received your message",
+        "#5cc8ff"
+       ],
+       [
+        "Wilco",
+        "I will comply",
+        "#06d6a0"
+       ],
+       [
+        "Affirm / Negative",
+        "Yes / No",
+        "#ffd166"
+       ],
+       [
+        "Say again",
+        "Please repeat",
+        "#b9a4ff"
+       ],
+       [
+        "Standby",
+        "Wait, I'll call you back",
+        "#8d98b3"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Pilots read back important instructions, like altitudes and runways, so the controller can catch mistakes. For example: climb flight level three five zero, Aoi two one.",
+     "ja": "パイロットは、高度や滑走路などの大事な指示を復唱して、管制官がまちがいに気づけるようにするんだ。たとえば『クライム・フライトレベル・スリー・ファイブ・ゼロ、アオイ・ツー・ワン』みたいにね。"
+    },
+    {
+     "text": "For emergencies there are special calls. Mayday, said three times, means grave and immediate danger. Pan-pan, said three times, means an urgent problem that is not yet life-threatening. Pilots can also set the transponder code 7700.",
+     "ja": "緊急のときには特別な呼びかけがあるんだ。『メーデー』を3回言うと、重大ですぐにせまった危険という意味。『パンパン』を3回言うと、急ぎだけど、まだ命に関わるほどではない問題という意味だよ。トランスポンダーのコードを7700にすることもできるんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Mayday",
+      "l1": [
+       "Distress",
+       "Grave, instant danger",
+       "Said 3 times",
+       "Code 7700"
+      ],
+      "t2": "Pan-pan",
+      "l2": [
+       "Urgency",
+       "Serious, not deadly",
+       "Said 3 times"
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What does wilco mean?",
+     [
+      "Say again",
+      "I will comply",
+      "Wait",
+      "Goodbye"
+     ],
+     1,
+     "Wilco is short for will comply."
+    ],
+    [
+     "How do you say the letter J in the phonetic alphabet?",
+     [
+      "Jack",
+      "Japan",
+      "Juliett",
+      "Joker"
+     ],
+     2,
+     "A, B, C... J is Juliett."
+    ],
+    [
+     "Which call means grave and immediate danger?",
+     [
+      "Pan-pan",
+      "Roger",
+      "Standby",
+      "Mayday"
+     ],
+     3,
+     "Mayday is said three times."
+    ],
+    [
+     "Which controller handles takeoff and landing?",
+     [
+      "Ground",
+      "Tower",
+      "Area control",
+      "Approach"
+     ],
+     1,
+     "Ground handles taxiing; the tower handles the runway."
+    ],
+    [
+     "Where do Japan's air traffic controllers train?",
+     [
+      "The Aeronautical Safety College in Izumisano",
+      "The Civil Aviation College in Miyazaki",
+      "A school inside Haneda Airport",
+      "Abroad in the US"
+     ],
+     0,
+     "It is near Kansai Airport in Osaka."
+    ]
+   ]
+  },
+  {
+   "id": "av_shows",
+   "ch": "Air shows and records",
+   "title": "Air shows and display teams",
+   "icon": "star",
+   "blurb": "Loops, rolls and smoke hearts in the sky! Let's learn the classic aerobatic moves and meet famous display teams, including Japan's Blue Impulse.",
+   "blurb_ja": "空に描く宙返りや横転、スモークのハート！ 代表的な曲技飛行の技と、日本のブルーインパルスをはじめとする有名な展示飛行チームを紹介するね。",
+   "beats": [
+    {
+     "text": "Aerobatics means flying planned moves that a normal flight never needs, like loops, rolls and spins. Aerobatic planes are built extra strong to take the big forces.",
+     "ja": "曲技飛行は、ふつうのフライトでは必要ない、計画された技を飛ぶことなんだ。宙返りや横転、きりもみなどだよ。曲技機は、大きな力に耐えられるように、とても丈夫に作られているんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "曲技飛行",
+        "kyokugi hikō",
+        "aerobatics",
+        "きょくぎひこう"
+       ],
+       [
+        "宙返り",
+        "chūgaeri",
+        "loop",
+        "ちゅうがえり"
+       ],
+       [
+        "横転",
+        "ōten",
+        "roll",
+        "おうてん"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Classic moves include the loop, the aileron roll, the Immelmann, the hammerhead and the Cuban eight. Each has an exact shape that judges score in competitions.",
+     "ja": "代表的な技には、ループ、エルロンロール、インメルマンターン、ハンマーヘッド、キューバンエイトがあるんだ。どれも決まった形があって、競技会では審査員が採点するんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Classic manoeuvres",
+      "rows": [
+       [
+        "Loop",
+        "A full circle up and over",
+        "#5cc8ff"
+       ],
+       [
+        "Aileron roll",
+        "Spin around the plane's length",
+        "#ffd166"
+       ],
+       [
+        "Immelmann",
+        "Half loop, then half roll",
+        "#06d6a0"
+       ],
+       [
+        "Hammerhead",
+        "Straight up, pivot, straight down",
+        "#ff9ecf"
+       ],
+       [
+        "Cuban eight",
+        "Two loops in a figure 8",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Pulling hard in a loop presses pilots into their seats with several times their body weight, called G-force. Fighter pilots can pull about 9 G, so they tense their muscles and breathe in a special way to stay awake.",
+     "ja": "宙返りで強く機首を引き上げると、パイロットは体重の何倍もの力でシートに押しつけられるんだ。これを『G』っていうよ。戦闘機のパイロットは約9Gにもなるから、筋肉に力を入れて、特別な呼吸をして、気を失わないようにするんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "9 G",
+      "label": "what fighter pilots can pull",
+      "sub": "you'd feel 9 times your own weight",
+      "emo": "🏋️",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "Japan's display team is Blue Impulse of the Air Self-Defense Force, based at Matsushima Air Base in Miyagi. It gave its first show in 1960 and today flies six Kawasaki T-4 jets.",
+     "ja": "日本の展示飛行チームは、航空自衛隊のブルーインパルスなんだ。宮城県の松島基地にいて、1960年に初めての展示飛行をしたよ。今は川崎重工のT-4という練習機6機で飛んでいるんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Blue Impulse",
+        "e": "💙",
+        "jp": "ブルーインパルス",
+        "ro": "Burū Inparusu",
+        "kana": "ブルーインパルス",
+        "facts": [
+         "Matsushima, Miyagi",
+         "6 Kawasaki T-4 jets"
+        ],
+        "c": "#5cc8ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "At the opening of the Tokyo Olympics on 10 October 1964, Blue Impulse drew the five Olympic rings in coloured smoke. In 2021 they drew the rings over Tokyo again for the next Tokyo Games.",
+     "ja": "1964年10月10日の東京オリンピック開会式で、ブルーインパルスはカラースモークで五輪のマークを空に描いたんだ。2021年には、次の東京大会のために、もう一度東京の空に五輪を描いたよ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "1960",
+        "First show, at Hamamatsu"
+       ],
+       [
+        "1964",
+        "Olympic rings over Tokyo"
+       ],
+       [
+        "1982",
+        "Switch to Mitsubishi T-2"
+       ],
+       [
+        "1996",
+        "Switch to Kawasaki T-4"
+       ],
+       [
+        "2021",
+        "Rings over Tokyo again"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Blue Impulse is famous for drawing pictures with white smoke, like a huge heart pierced by an arrow, and a cherry blossom.",
+     "ja": "ブルーインパルスは、白いスモークで絵を描くことで有名なんだ。矢が刺さった大きなハートや、桜の花などだよ。"
+    },
+    {
+     "text": "Britain's Royal Air Force Red Arrows formed in 1964 and fly red BAE Hawk jets. They are famous for the Diamond Nine, nine jets in a tight diamond, trailing red, white and blue smoke.",
+     "ja": "イギリス空軍のレッドアローズは1964年に結成されて、赤いBAEホークで飛ぶんだ。9機がきっちりひし形に並ぶ『ダイヤモンド・ナイン』で有名で、赤・白・青のスモークを出すよ。"
+    },
+    {
+     "text": "The US Navy's Blue Angels, formed in 1946, fly blue and gold F/A-18 Super Hornets. Other famous teams include the US Air Force Thunderbirds, Italy's Frecce Tricolori and the Patrouille de France.",
+     "ja": "アメリカ海軍のブルーエンジェルスは1946年に結成されて、青と金のF/A-18スーパーホーネットで飛ぶんだ。ほかにも、アメリカ空軍のサンダーバーズ、イタリアのフレッチェ・トリコローリ、フランスのパトルイユ・ド・フランスなどが有名だよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Red Arrows",
+        "e": "🇬🇧",
+        "facts": [
+         "UK, RAF, since 1964",
+         "Red BAE Hawks"
+        ],
+        "c": "#ef476f"
+       },
+       {
+        "name": "Blue Angels",
+        "e": "🇺🇸",
+        "facts": [
+         "US Navy, since 1946",
+         "F/A-18 Super Hornets"
+        ],
+        "c": "#5cc8ff"
+       },
+       {
+        "name": "Frecce Tricolori",
+        "e": "🇮🇹",
+        "facts": [
+         "Italy, 10 jets",
+         "Green-white-red smoke"
+        ],
+        "c": "#06d6a0"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Air racing is another sport. In the Red Bull Air Race, pilots raced one at a time through tall inflatable gates. Japan's Muroya Yoshihide won the world championship in 2017.",
+     "ja": "エアレースというスポーツもあるんだ。レッドブル・エアレースでは、パイロットが1機ずつ、空気で膨らませた高いゲートのあいだを飛んでタイムを競ったよ。日本の室屋義秀さんは、2017年に世界チャンピオンになったんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Muroya Yoshihide",
+        "e": "🏆",
+        "jp": "室屋義秀",
+        "ro": "Muroya Yoshihide",
+        "kana": "むろやよしひで",
+        "facts": [
+         "2017 world champion",
+         "Based in Fukushima"
+        ],
+        "c": "#ffd166"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Display flying looks wild, but it is carefully planned and practised for months. Shows have strict rules about height and distance from the crowd to keep everyone safe.",
+     "ja": "展示飛行はすごく危なそうに見えるけど、何か月もかけて計画して練習しているんだ。みんなの安全を守るために、高度や観客からの距離について厳しいルールがあるんだよ。"
+    }
+   ],
+   "quiz": [
+    [
+     "Which Japanese team drew the Olympic rings over Tokyo in 1964?",
+     [
+      "Red Arrows",
+      "Blue Impulse",
+      "Blue Angels",
+      "Thunderbirds"
+     ],
+     1,
+     "Blue Impulse drew them in coloured smoke on 10 October 1964."
+    ],
+    [
+     "What is a loop?",
+     [
+      "A spin around the plane's length",
+      "Flying upside down only",
+      "A full circle up and over",
+      "Landing on water"
+     ],
+     2,
+     "A spin around the length is a roll."
+    ],
+    [
+     "What is the Red Arrows' famous formation?",
+     [
+      "The Diamond Nine",
+      "The Big Heart",
+      "The Cherry Blossom",
+      "The Cuban Eight"
+     ],
+     0,
+     "Nine jets in a tight diamond shape."
+    ],
+    [
+     "What aircraft does Blue Impulse fly today?",
+     [
+      "F/A-18 Super Hornet",
+      "BAE Hawk",
+      "Boeing 747",
+      "Kawasaki T-4"
+     ],
+     3,
+     "Six Kawasaki T-4 jets, flown since 1996."
+    ],
+    [
+     "What is G-force?",
+     [
+      "Wind from the propeller",
+      "Being pressed down by several times your weight",
+      "A radio signal",
+      "A type of fuel"
+     ],
+     1,
+     "Fighter pilots can pull about 9 G."
+    ]
+   ]
+  },
+  {
+   "id": "av_records",
+   "ch": "Air shows and records",
+   "title": "Speed, height and distance records",
+   "icon": "gauge",
+   "blurb": "How fast, how high and how far can aircraft go? Let's open the record books, from the SR-71 Blackbird to round-the-world balloons and the longest airline flights.",
+   "blurb_ja": "航空機はどれだけ速く、高く、遠くまで飛べるのかな。SR-71ブラックバードから、世界一周の気球、いちばん長い定期便まで、記録の本を開いてみよう。",
+   "beats": [
+    {
+     "text": "Official aviation records are checked by the FAI, the World Air Sports Federation, founded in Paris in 1905. Records are kept in many classes, so a glider is never compared with a jet.",
+     "ja": "航空の公式記録は、1905年にパリでできた国際航空連盟、FAIが確認しているんだ。記録はたくさんの種類に分けられているから、グライダーとジェット機を比べたりはしないんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "1905",
+      "label": "the FAI is founded in Paris",
+      "sub": "it checks world air sport records",
+      "emo": "🏅",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "The fastest jet-powered plane is the American SR-71 Blackbird spy plane. In July 1976 it set a speed record of about 3,530 km/h, more than three times the speed of sound.",
+     "ja": "ジェットエンジンでいちばん速い飛行機は、アメリカの偵察機SR-71ブラックバードなんだ。1976年7月に、時速約3,530キロの速度記録を作ったよ。音速の3倍以上なんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "3,530",
+      "label": "km/h, SR-71 Blackbird record",
+      "sub": "set in July 1976, still unbeaten",
+      "emo": "⚡",
+      "col": "#b9a4ff"
+     }
+    },
+    {
+     "text": "At that speed, rubbing against the air heated the Blackbird's titanium skin to hundreds of degrees, and its crew wore pressure suits like astronauts.",
+     "ja": "その速さだと、空気とのこすれ合いで、ブラックバードのチタンの外板は何百度にも熱くなったんだ。乗員は宇宙飛行士みたいな与圧服を着ていたよ。"
+    },
+    {
+     "text": "Rocket planes went even faster. The X-15, dropped from under a B-52 bomber, reached Mach 6.7, about 7,274 km/h, in 1967, flown by Pete Knight.",
+     "ja": "ロケット機はもっと速かったんだ。B-52爆撃機の下から切り離されるX-15は、1967年にピート・ナイトの操縦で、マッハ6.7、時速約7,274キロに達したんだよ。",
+     "visual": {
+      "type": "bars",
+      "title": "Speeds compared (km/h)",
+      "rows": [
+       [
+        "X-15 rocket plane",
+        7274,
+        "#ef476f",
+        "7,274"
+       ],
+       [
+        "SR-71 Blackbird",
+        3530,
+        "#b9a4ff",
+        "3,530"
+       ],
+       [
+        "Concorde cruise",
+        2180,
+        "#ff9ecf",
+        "~2,180"
+       ],
+       [
+        "Boeing 747 cruise",
+        900,
+        "#5cc8ff",
+        "~900"
+       ],
+       [
+        "Wright Flyer, 1903",
+        11,
+        "#ffd166",
+        "~11"
+       ]
+      ],
+      "foot": "Bars drawn to scale"
+     }
+    },
+    {
+     "text": "For height, the X-15 also climbed to about 108 km in 1963, above the edge of space. The record for a jet plane is 37,650 metres, set by a Soviet MiG-25 in 1977.",
+     "ja": "高さでは、X-15が1963年に高度約108キロまで上がって、宇宙の入り口を越えたんだ。ジェット機の高度記録は3万7,650メートルで、1977年にソ連のミグ25が作ったよ。",
+     "visual": {
+      "type": "stat",
+      "big": "37,650m",
+      "label": "jet plane altitude record",
+      "sub": "MiG-25, 1977 (airliners: ~12,000 m)",
+      "emo": "🏔️",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "The longest airline route by distance is Singapore to New York, about 15,300 km, taking around 19 hours nonstop on an Airbus A350.",
+     "ja": "距離でいちばん長い定期便は、シンガポール〜ニューヨーク線なんだ。約1万5,300キロを、エアバスA350でノンストップで約19時間かけて飛ぶんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "~19 h",
+      "label": "Singapore to New York nonstop",
+      "sub": "about 15,300 km on an Airbus A350",
+      "emo": "🌙",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "In 1999 Bertrand Piccard and Brian Jones made the first nonstop balloon flight around the world, in Breitling Orbiter 3. It took almost 20 days.",
+     "ja": "1999年、ベルトラン・ピカールとブライアン・ジョーンズが、『ブライトリング・オービター3』で、気球として初めて無着陸で世界一周したんだ。20日近くかかったよ。"
+    },
+    {
+     "text": "Piccard later flew Solar Impulse 2, a plane powered only by sunlight. Taking turns with André Borschberg, he flew it around the world in stages, finishing in July 2016.",
+     "ja": "ピカールはそのあと、太陽の光だけで飛ぶ『ソーラー・インパルス2』を操縦したんだ。アンドレ・ボルシュベルグと交代しながら、区間ごとに世界一周して、2016年7月にゴールしたよ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "1933",
+        "Wiley Post, first solo"
+       ],
+       [
+        "1986",
+        "Voyager: nonstop, no refuel"
+       ],
+       [
+        "1999",
+        "Breitling Orbiter 3 balloon"
+       ],
+       [
+        "2016",
+        "Solar Impulse 2, sun power"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "The plane with the widest wings ever flown is Stratolaunch, with a wingspan of 117 metres, longer than a football pitch. It was built to launch rockets and test vehicles from the air.",
+     "ja": "これまでに飛んだ中でいちばん翼が長い飛行機は、ストラトローンチなんだ。翼幅は117メートルで、サッカー場の長さより長いんだよ。空中からロケットや試験機を発射するために作られたんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "117 m",
+      "label": "wingspan of Stratolaunch",
+      "sub": "the widest wings ever flown",
+      "emo": "📏",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "Records show how far aviation has come: from 12 seconds at Kitty Hawk to about 19 hours nonstop, in just over a century.",
+     "ja": "記録を見ると、航空がどれだけ進歩したかがわかるね。キティホークの12秒から、ノンストップで約19時間まで、たった100年ちょっとで来たんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "1903",
+      "l1": [
+       "12 seconds",
+       "About 37 metres",
+       "1 person"
+      ],
+      "t2": "Today",
+      "l2": [
+       "About 19 hours nonstop",
+       "About 15,300 km",
+       "Hundreds of people"
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "Which jet-powered plane holds the speed record?",
+     [
+      "Concorde",
+      "SR-71 Blackbird",
+      "Boeing 747",
+      "MiG-25"
+     ],
+     1,
+     "About 3,530 km/h in July 1976."
+    ],
+    [
+     "Who checks official aviation records?",
+     [
+      "The UN",
+      "FIFA",
+      "The FAI",
+      "NASA"
+     ],
+     2,
+     "The World Air Sports Federation, founded in 1905."
+    ],
+    [
+     "How did the X-15 start its flights?",
+     [
+      "From a catapult on a ship",
+      "Pulled by a car",
+      "From a balloon",
+      "Dropped from under a B-52"
+     ],
+     3,
+     "Then its rocket fired, reaching Mach 6.7."
+    ],
+    [
+     "What powered Solar Impulse 2?",
+     [
+      "Jet fuel",
+      "Only sunlight",
+      "Hydrogen gas",
+      "Rubber bands"
+     ],
+     1,
+     "It flew around the world in stages, finishing in 2016."
+    ],
+    [
+     "What is the longest airline route by distance?",
+     [
+      "Singapore to New York",
+      "Tokyo to Paris",
+      "London to Sydney",
+      "Osaka to Honolulu"
+     ],
+     0,
+     "About 15,300 km, taking around 19 hours."
+    ]
+   ]
+  }
+ ]
+}

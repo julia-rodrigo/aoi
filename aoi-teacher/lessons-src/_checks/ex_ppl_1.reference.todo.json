@@ -1,0 +1,109 @@
+{
+ "file": "ex_ppl_1",
+ "role": "reference",
+ "flags": [
+  {
+   "where": "beat 6",
+   "claim": "with one leg over fifty miles",
+   "verdict": "unclear",
+   "why": "14 CFR 61.109(a)(5)(ii) requires one segment with a straight-line distance of MORE THAN 50 nautical miles between takeoff and landing points. The English drops 'nautical' (50 statute miles would not be enough), and the Japanese '50海里以上' says 'at least 50', while the rule says 'more than 50'.",
+   "fix": "Your ten solo hours include a long solo cross-country: at least a hundred and fifty nautical miles, landing at three airports, with one leg of more than fifty nautical miles.",
+   "fix_ja": "一人での10時間には、長いソロのクロスカントリーが入っているの。全部で150海里以上、3つの空港に着陸して、一つの区間は50海里をこえるよ。",
+   "sources": [
+    "https://www.law.cornell.edu/cfr/text/14/61.109"
+   ],
+   "id": "official:pg_road:0",
+   "role": "official",
+   "lesson": "pg_road"
+  },
+  {
+   "where": "beat 9",
+   "claim": "often fifteen to twenty-five thousand dollars in the US",
+   "verdict": "unclear",
+   "why": "The FAA does not publish cost figures. AOPA's student cost page gives about $6,000 to $20,000 or more and says there is no industry-wide data, so the $15,000 to $25,000 range cannot be confirmed and its top end goes beyond AOPA's estimate.",
+   "fix": "It costs a lot, often well over ten thousand dollars in the US. Flying two or three times a week saves money, because you forget less between lessons.",
+   "fix_ja": "費用はかなりかかって、アメリカでは1万ドルをかなりこえることが多いの。週に2、3回飛ぶと節約になるよ。レッスンの間に忘れることが少ないからね。",
+   "sources": [
+    "https://aopa.org/training-and-safety/students/pilot-license-cost"
+   ],
+   "id": "official:pg_road:1",
+   "role": "official",
+   "lesson": "pg_road"
+  },
+  {
+   "where": "beat 8",
+   "claim": "two screens that show the same information, plus a moving map",
+   "verdict": "unclear",
+   "why": "PHAK ch. 8 says the six-pack is combined on ONE screen, the primary flight display (PFD). The second screen, the multi-function display (MFD), shows the moving map and engine data such as the tachometer, and takes over the flight instruments only if the other screen fails. The two screens do not normally show the same information.",
+   "fix": "Many trainers now have glass cockpits: one screen shows all six instruments, and a second shows a moving map and the engine gauges. The ideas are exactly the same.",
+   "fix_ja": "今は、グラスコックピットの練習機も多いの。1つの画面に6つの計器が全部出て、もう1つの画面には動く地図とエンジン計器が出るんだよ。考え方はまったく同じだよ。",
+   "sources": [
+    "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/phak/10_phak_ch8.pdf"
+   ],
+   "id": "official:pg_plane:0",
+   "role": "official",
+   "lesson": "pg_plane"
+  },
+  {
+   "where": "beat 3",
+   "claim": "Operating handbook",
+   "verdict": "unclear",
+   "why": "The Airplane Flying Handbook (ch. 2) lists the O item as 'operating limitations', which may be in the FAA-approved AFM/POH, placards or instrument markings (14 CFR 91.9). 'Operating handbook' only partly covers this. The Japanese '運用規程' is a different term (an operator's operations manual), not the flight manual.",
+   "fix": "First, the documents on board. Pilots remember ARROW: Airworthiness certificate, Registration, Radio licence for flights abroad, Operating limitations (the flight manual and placards), and Weight and balance.",
+   "fix_ja": "まず、機内の書類。パイロットはARROWっておぼえるの。耐空証明、登録証明、海外に飛ぶときの無線局免許、運用限界（飛行規程やプラカード）、それから重量と重心の資料。",
+   "sources": [
+    "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/03_afh_ch2.pdf"
+   ],
+   "id": "official:pg_preflight:0",
+   "role": "official",
+   "lesson": "pg_preflight"
+  },
+  {
+   "where": "beat 8",
+   "claim": "Many trainers now have glass cockpits: two screens that show the same information, plus a moving map.",
+   "verdict": "unclear",
+   "why": "In a typical glass-cockpit trainer (e.g. Garmin G1000 in the Cessna 172) the two screens do different jobs: the primary flight display shows the six-pack information, and the multi-function display shows a moving map and engine instruments. The wording (and especially the Japanese, which says both screens show the same information) suggests the two screens are duplicates.",
+   "fix": "Many trainers now have glass cockpits: one screen shows the same flight information as the six-pack, and the other shows a moving map and engine data. The ideas are exactly the same.",
+   "fix_ja": "今は、グラスコックピットの練習機も多いの。1つの画面にはシックスパックと同じ飛行の情報、もう1つの画面には動く地図とエンジンの情報が出るんだよ。考え方はまったく同じだよ。",
+   "sources": [
+    "https://planeandpilotmag.com/?p=10160",
+    "https://www.flightglobal.com/flight-test-cessna-182t-glass-act/58083.article",
+    "https://www.flyingmag.com/photo-gallery-garmin-g1000-ignites-new-passion/"
+   ],
+   "id": "scholarly:pg_plane:0",
+   "role": "scholarly",
+   "lesson": "pg_plane"
+  },
+  {
+   "where": "beat 7",
+   "claim": "If the solid lines are on your side, stop and don't cross without permission.",
+   "verdict": "unclear",
+   "why": "Needing permission (an ATC clearance) to cross applies at towered airports. Beat 6 is about airports without a tower, where nobody gives permission; there the pilot stops at the line, checks for traffic, announces on the CTAF and crosses only when the runway is clear. As written, the rule doesn't fit non-towered airports.",
+   "fix": "If the solid lines are on your side, stop. At a towered airport, don't cross without a clearance; at one with no tower, make sure the runway is clear first.",
+   "fix_ja": "実線があなたの側にあったら、止まってね。管制塔のある空港では、許可なしでこえないで。管制塔のない空港では、まず滑走路があいているか確かめてね。",
+   "sources": [
+    "https://www.aopa.org/-/media/Files/AOPA/Home/Online-Education/Flash-Cards/RWcards_lo.pdf",
+    "https://www.aopa.org/training-and-safety/online-learning/safety-spotlights/collision-avoidance/maintaining-separation-on-the-ground",
+    "https://www.aopa.org/news-and-media/all-news/2013/october/flight-training-magazine/stop-look-listen"
+   ],
+   "id": "scholarly:pg_pattern:0",
+   "role": "scholarly",
+   "lesson": "pg_pattern"
+  },
+  {
+   "where": "quiz 3",
+   "claim": "Solid on your side: stop and wait for permission.",
+   "verdict": "unclear",
+   "why": "Same issue as beat 7: you wait for a clearance only at towered airports; at non-towered airports you stop and check the runway is clear yourself.",
+   "fix": "Solid on your side: stop, and cross only with a clearance (or, with no tower, when the runway is clear).",
+   "fix_ja": "",
+   "sources": [
+    "https://www.aopa.org/-/media/Files/AOPA/Home/Online-Education/Flash-Cards/RWcards_lo.pdf",
+    "https://www.aopa.org/training-and-safety/online-learning/safety-spotlights/collision-avoidance/maintaining-separation-on-the-ground"
+   ],
+   "id": "scholarly:pg_pattern:1",
+   "role": "scholarly",
+   "lesson": "pg_pattern"
+  }
+ ]
+}

@@ -1,0 +1,2096 @@
+{
+ "source": "x_*.json",
+ "lessons": [
+  {
+   "id": "x_bugs",
+   "ch": "",
+   "title": "Butterflies or moths? Insects or spiders?",
+   "icon": "leaf",
+   "blurb": "Count the legs, check the antennae, watch how it rests: with a few clues you can tell these little creatures apart.",
+   "blurb_ja": "足の数を数えて、触角をよく見て、どうやって止まるかを観察しよう。いくつかのヒントで、小さな生き物を見分けられるよ。",
+   "beats": [
+    {
+     "text": "Insects and spiders are both arthropods: animals with jointed legs and a hard outer skeleton. But they belong to different groups, and the quickest clue is counting the legs.",
+     "ja": "昆虫もクモも、節のある足とかたい外骨格を持つ節足動物なんだ。でも仲間はちがうよ。いちばん早い見分け方は、足の数を数えることなんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Insect",
+      "l1": [
+       "6 legs",
+       "3 body parts",
+       "antennae",
+       "often wings"
+      ],
+      "t2": "Spider",
+      "l2": [
+       "8 legs",
+       "2 body parts",
+       "no antennae",
+       "never wings"
+      ]
+     }
+    },
+    {
+     "text": "An insect has six legs and three body parts: head, thorax and abdomen. It has one pair of antennae for smelling and feeling, and most adult insects have wings.",
+     "ja": "昆虫には6本の足と、頭、胸、腹の3つの部分があるよ。においや感触を感じる触角が1対あって、大人の昆虫の多くははねを持っているんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Insect body plan",
+      "rows": [
+       [
+        "Head",
+        "eyes, mouth, 2 antennae",
+        "#ffd166"
+       ],
+       [
+        "Thorax",
+        "6 legs; wings attach here",
+        "#06d6a0"
+       ],
+       [
+        "Abdomen",
+        "digestion, breathing holes",
+        "#5cc8ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "A spider has eight legs and two body parts: a joined head-and-chest called the cephalothorax, and an abdomen. It has no antennae and no wings, and most spiders have eight eyes.",
+     "ja": "クモには8本の足と、頭と胸がくっついた頭胸部と、腹部の2つの部分があるよ。触角もはねもなくて、ほとんどのクモは目が8つあるんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "8",
+      "label": "legs on a spider (insects have 6)",
+      "sub": "and usually 8 eyes too",
+      "emo": "🕷️",
+      "col": "#b9a4ff"
+     }
+    },
+    {
+     "text": "Spiders make silk from spinnerets at the tip of the abdomen, for webs, egg sacs and safety lines. Some insects make silk too, like the silkworm caterpillar, which spins a cocoon.",
+     "ja": "クモは、お腹の先にある糸いぼから糸を出して、巣や卵のふくろ、命づなを作るよ。昆虫の中にも糸を出すものがいて、カイコの幼虫は糸をはいてまゆを作るんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Spider silk",
+        "e": "🕸️",
+        "facts": [
+         "from spinnerets",
+         "webs and safety lines"
+        ],
+        "c": "#eef3ff"
+       },
+       {
+        "name": "Silkworm",
+        "e": "🐛",
+        "jp": "蚕",
+        "ro": "kaiko",
+        "kana": "かいこ",
+        "facts": [
+         "a moth caterpillar",
+         "spins a silk cocoon"
+        ],
+        "c": "#ffd166"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Scientists have named about a million insect species, more than any other animal group. Spiders are fewer, but there are still around 50,000 named species, and many more await discovery.",
+     "ja": "科学者が名前をつけた昆虫は約100万種で、動物のどのグループよりも多いんだ。クモはそれより少ないけど、それでも約5万種いて、まだ見つかっていないものもたくさんいるよ。",
+     "visual": {
+      "type": "bars",
+      "title": "Named species (approx.)",
+      "rows": [
+       [
+        "Insects",
+        1000000,
+        "#06d6a0",
+        "~1,000,000"
+       ],
+       [
+        "Butterflies & moths",
+        160000,
+        "#ff9ecf",
+        "~160,000"
+       ],
+       [
+        "Spiders",
+        50000,
+        "#b9a4ff",
+        "~50,000"
+       ]
+      ],
+      "foot": "many more are still undiscovered"
+     }
+    },
+    {
+     "text": "Butterflies and moths are insects in one order, Lepidoptera, which is Greek for 'scale wings'. Their wings are covered in tiny overlapping scales, the dust that rubs off on your fingers.",
+     "ja": "チョウとガは、どちらも鱗翅目という昆虫のグループで、ギリシャ語で「うろこのはね」という意味なんだ。はねは小さなうろこでおおわれていて、指につく粉はそのうろこなんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "Scales",
+      "label": "Lepidoptera = 'scale wings'",
+      "sub": "the colourful 'dust' on their wings",
+      "emo": "🦋",
+      "col": "#ff9ecf"
+     }
+    },
+    {
+     "text": "To tell them apart, check the antennae first. Butterflies have thin antennae with a club at the tip. Moths' antennae are usually feathery or thread-like, with no club.",
+     "ja": "見分けるには、まず触角を見よう。チョウの触角は細くて、先がこん棒みたいにふくらんでいるよ。ガの触角は、たいてい羽毛みたいだったり糸みたいだったりして、先がふくらんでいないんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Butterfly",
+      "l1": [
+       "clubbed antennae",
+       "rests wings upright",
+       "flies by day",
+       "slim body"
+      ],
+      "t2": "Moth",
+      "l2": [
+       "feathery antennae",
+       "rests wings flat",
+       "mostly at night",
+       "often furry body"
+      ]
+     }
+    },
+    {
+     "text": "Watch how they rest: butterflies usually fold their wings upright, while moths often lay them flat. Most butterflies fly by day and most moths at night, and about nine in ten species are moths.",
+     "ja": "止まり方も見てみよう。チョウはたいていはねを背中の上にたたんで、ガは平らに広げることが多いよ。チョウの多くは昼に、ガの多くは夜に飛ぶんだ。そして、この仲間の約9割はガなんだよ。",
+     "visual": {
+      "type": "bars",
+      "title": "Lepidoptera species",
+      "rows": [
+       [
+        "Moths",
+        90,
+        "#b9a4ff",
+        "~90%"
+       ],
+       [
+        "Butterflies",
+        10,
+        "#ffd166",
+        "~10%"
+       ]
+      ],
+      "foot": "most of the family are moths"
+     }
+    },
+    {
+     "text": "Here are the Japanese words: chō for butterfly, ga for moth, kumo for spider and konchū for insect. In Japanese, just like in biology, a spider is not a konchū!",
+     "ja": "日本語では、チョウは「蝶」、ガは「蛾」、クモは「蜘蛛」、昆虫は「昆虫」だよ。生物学と同じで、日本語でもクモは昆虫じゃないんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "蝶",
+        "chō",
+        "butterfly",
+        "ちょう"
+       ],
+       [
+        "蛾",
+        "ga",
+        "moth",
+        "が"
+       ],
+       [
+        "蜘蛛",
+        "kumo",
+        "spider",
+        "くも"
+       ],
+       [
+        "昆虫",
+        "konchū",
+        "insect",
+        "こんちゅう"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Japan's national butterfly is the great purple emperor, ōmurasaki, chosen in 1957. And in Japanese folklore, a spider that comes into the house in the morning is said to bring good luck.",
+     "ja": "日本の国蝶はオオムラサキで、1957年に選ばれたんだ。それから日本の言い伝えでは、朝に家に来るクモは縁起がいいと言われているよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Ōmurasaki",
+        "e": "🦋",
+        "jp": "オオムラサキ",
+        "ro": "ōmurasaki",
+        "kana": "おおむらさき",
+        "facts": [
+         "great purple emperor",
+         "national butterfly",
+         "chosen in 1957"
+        ],
+        "c": "#b9a4ff"
+       }
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "How many legs does an insect have?",
+     [
+      "4",
+      "6",
+      "8",
+      "10"
+     ],
+     1,
+     "Spiders have 8."
+    ],
+    [
+     "Which of these does a spider NOT have?",
+     [
+      "Eight legs",
+      "Silk spinnerets",
+      "Antennae",
+      "Two body parts"
+     ],
+     2,
+     "Insects have antennae; spiders don't."
+    ],
+    [
+     "Lepidoptera means…",
+     [
+      "scale wings",
+      "night flyer",
+      "many legs",
+      "silk maker"
+     ],
+     0,
+     "Their wings are covered in tiny scales."
+    ],
+    [
+     "Clubbed antennae and wings folded upright usually mean…",
+     [
+      "a moth",
+      "a spider",
+      "a beetle",
+      "a butterfly"
+     ],
+     3,
+     "Moths usually have feathery antennae and rest wings flat."
+    ],
+    [
+     "What is 'kumo' (蜘蛛) in English?",
+     [
+      "butterfly",
+      "moth",
+      "spider",
+      "insect"
+     ],
+     2,
+     "Chō is butterfly, ga is moth, konchū is insect."
+    ]
+   ],
+   "_file": "x_animals.json"
+  },
+  {
+   "id": "x_jpwild",
+   "ch": "",
+   "title": "Japan's wild animals",
+   "icon": "compass",
+   "blurb": "From snow monkeys in hot springs to giant salamanders in mountain streams, Japan's islands are home to some remarkable wild animals.",
+   "blurb_ja": "温泉に入るスノーモンキーから、山の川にすむオオサンショウウオまで、日本の島々にはすごい野生動物がくらしているんだよ。",
+   "beats": [
+    {
+     "text": "Japan stretches from snowy Hokkaido to subtropical Okinawa, and about two thirds of it is forest. That variety of homes means lots of animals, including some found nowhere else.",
+     "ja": "日本は雪の北海道から亜熱帯の沖縄まで広がっていて、国の約3分の2が森なんだ。いろいろなすみかがあるから、ここにしかいない動物もふくめて、たくさんの動物がいるんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "2/3",
+      "label": "of Japan is covered in forest",
+      "sub": "from snowy north to subtropical south",
+      "emo": "🌲",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "The Japanese macaque lives farther north than any other monkey. At Jigokudani in Nagano, these snow monkeys famously soak in a hot spring through the winter.",
+     "ja": "ニホンザルは、ほかのどのサルよりも北にすんでいるんだ。長野の地獄谷では、このスノーモンキーたちが冬に温泉につかることで有名なんだよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Japanese macaque",
+        "e": "🐒",
+        "jp": "ニホンザル",
+        "ro": "nihonzaru",
+        "kana": "にほんざる",
+        "facts": [
+         "red face, thick fur",
+         "northernmost monkey",
+         "hot-spring bathers"
+        ],
+        "c": "#ff9ecf"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Sika deer live across Japan. In Nara Park, over a thousand roam freely, long treated as sacred messengers, and some have learned to bow for deer crackers.",
+     "ja": "ニホンジカは日本じゅうにいるよ。奈良公園では1000頭以上が自由に歩いていて、昔から神様の使いとして大切にされてきたんだ。しかせんべいをもらうためにおじぎをするシカもいるんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "1,000+",
+      "label": "sika deer roaming Nara Park",
+      "sub": "some bow for shika senbei crackers",
+      "emo": "🦌",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "The tanuki, or raccoon dog, is actually a member of the dog family. In folklore it's a cheerful shape-shifter, and round, smiling tanuki statues welcome you outside many shops and restaurants.",
+     "ja": "タヌキは英語でラクーンドッグというけど、じつはイヌの仲間なんだ。昔話では楽しく化ける動物で、まるくてにこにこしたタヌキの置物が、たくさんのお店の前でむかえてくれるよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Tanuki",
+        "e": "🦝",
+        "jp": "狸",
+        "ro": "tanuki",
+        "kana": "たぬき",
+        "facts": [
+         "raccoon dog",
+         "dog family",
+         "folklore shape-shifter"
+        ],
+        "c": "#ffd166"
+       }
+      ]
+     }
+    },
+    {
+     "text": "The red fox, kitsune, lives from Hokkaido to Kyushu. In Shinto belief, foxes are messengers of Inari, the god of rice, which is why fox statues guard Inari shrines.",
+     "ja": "アカギツネ、キツネは北海道から九州までくらしているよ。神道では、キツネは稲の神様、お稲荷さんの使いとされていて、だから稲荷神社にはキツネの像があるんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Red fox",
+        "e": "🦊",
+        "jp": "狐",
+        "ro": "kitsune",
+        "kana": "きつね",
+        "facts": [
+         "Inari's messenger",
+         "Ezo fox in Hokkaido"
+        ],
+        "c": "#ef476f"
+       }
+      ]
+     }
+    },
+    {
+     "text": "The Asian black bear, tsukinowaguma or 'moon-ring bear', has a pale crescent on its chest and lives on Honshu and Shikoku. Hokkaido has bigger brown bears. Hikers carry bells to avoid surprising them.",
+     "ja": "ツキノワグマは、胸に白い三日月もようがあって、本州と四国にすんでいるよ。北海道にはもっと大きなヒグマがいるんだ。山を歩く人は、クマをおどろかせないように鈴をつけるんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Black bear",
+      "l1": [
+       "Honshu and Shikoku",
+       "white chest crescent",
+       "eats mostly plants"
+      ],
+      "t2": "Brown bear",
+      "l2": [
+       "Hokkaido only",
+       "much larger",
+       "called higuma"
+      ]
+     }
+    },
+    {
+     "text": "The Japanese serow, kamoshika, is a shaggy goat-antelope found only in Japan. It climbs steep mountain slopes with ease and is protected as a Special Natural Monument.",
+     "ja": "ニホンカモシカは、日本にしかいない、毛のふさふさしたヤギやレイヨウの仲間なんだ。けわしい山の斜面も軽々とのぼって、特別天然記念物として守られているよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Japanese serow",
+        "e": "🐐",
+        "jp": "カモシカ",
+        "ro": "kamoshika",
+        "kana": "かもしか",
+        "facts": [
+         "goat-antelope",
+         "only in Japan",
+         "protected monument"
+        ],
+        "c": "#8d98b3"
+       }
+      ]
+     }
+    },
+    {
+     "text": "The Japanese giant salamander, ōsanshōuo, is one of the biggest amphibians on Earth, reaching about 1.5 metres. It lives in cool, clear rivers in western Japan and can live for decades.",
+     "ja": "オオサンショウウオは、世界最大級の両生類で、1.5メートルくらいまで大きくなるんだ。西日本の冷たくてきれいな川にすんでいて、何十年も生きるんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "1.5 m",
+      "label": "giant salamander: up to this long",
+      "sub": "one of the world's largest amphibians",
+      "emo": "🦎",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "The crested ibis, toki, has peachy-pink wings. Japan's last native toki died in 2003, but a breeding program using birds from China brought them back, and since 2008 they've been released on Sado Island.",
+     "ja": "トキは、ももいろがかったはねを持つ鳥だよ。日本生まれの最後のトキは2003年に死んでしまったけど、中国からきたトキで繁殖をして、2008年から佐渡島で野生にもどしているんだ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "1981",
+        "last 5 wild toki taken into care"
+       ],
+       [
+        "2003",
+        "Kin, the last native toki, dies"
+       ],
+       [
+        "2008",
+        "first releases on Sado Island"
+       ],
+       [
+        "Today",
+        "hundreds live wild on Sado"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Many of these animals are protected. Enjoy them from a distance and don't feed wild animals unless it's allowed. Fun fact: the crested ibis is so tied to Japan that its scientific name is Nipponia nippon.",
+     "ja": "この動物たちの多くは守られているよ。遠くから楽しんで、許されている場所以外では野生の動物にえさをあげないでね。それから、トキは日本と深くつながっていて、学名はニッポニア・ニッポンなんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "野生動物",
+        "yasei dōbutsu",
+        "wild animals",
+        "やせいどうぶつ"
+       ],
+       [
+        "天然記念物",
+        "tennen kinenbutsu",
+        "natural monument",
+        "てんねんきねんぶつ"
+       ],
+       [
+        "朱鷺",
+        "toki",
+        "crested ibis",
+        "とき"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "Where do snow monkeys famously bathe in a hot spring?",
+     [
+      "Nara Park",
+      "Jigokudani in Nagano",
+      "Sado Island",
+      "Mount Fuji"
+     ],
+     1,
+     "Japanese macaques are the northernmost monkeys."
+    ],
+    [
+     "The tanuki belongs to which family?",
+     [
+      "Cats",
+      "Bears",
+      "The dog family",
+      "Raccoons"
+     ],
+     2,
+     "It's called a raccoon dog, but it's a canid."
+    ],
+    [
+     "Foxes are messengers of which Shinto god?",
+     [
+      "Inari",
+      "Raijin",
+      "Ebisu",
+      "Hachiman"
+     ],
+     0,
+     "Inari, the god of rice."
+    ],
+    [
+     "Which bear lives in Hokkaido?",
+     [
+      "Asian black bear",
+      "Sun bear",
+      "Polar bear",
+      "Brown bear"
+     ],
+     3,
+     "Black bears live on Honshu and Shikoku."
+    ],
+    [
+     "Since 2008, crested ibis have been released on…",
+     [
+      "Hokkaido",
+      "Okinawa",
+      "Sado Island",
+      "Shikoku"
+     ],
+     2,
+     "Bred from birds that came from China."
+    ]
+   ],
+   "_file": "x_animals.json"
+  },
+  {
+   "id": "x_budget",
+   "ch": "",
+   "title": "Budgeting: where the money goes",
+   "icon": "coin",
+   "blurb": "A budget isn't about saying no to everything. It's a plan that tells your money where to go, so you stop wondering where it went.",
+   "blurb_ja": "予算は、なんでもがまんすることじゃないよ。お金の行き先を決める計画で、「どこに消えたの?」と悩まなくてすむようになるんだ。",
+   "beats": [
+    {
+     "text": "Step one is tracking. For one month, write down everything you spend, from rent to a can of juice. An app, your bank statements or a notebook all work. Most people are surprised by what they find.",
+     "ja": "最初のステップは記録すること。1か月のあいだ、家賃からジュース1本まで、使ったお金を全部書いてみよう。アプリでも、銀行の明細でも、ノートでもいいよ。たいていの人は、結果にびっくりするんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Track for one month",
+      "rows": [
+       [
+        "Collect",
+        "receipts, bank and card statements",
+        "#5cc8ff"
+       ],
+       [
+        "Sort",
+        "into categories",
+        "#ffd166"
+       ],
+       [
+        "Total",
+        "what each category costs a month",
+        "#06d6a0"
+       ],
+       [
+        "Spot leaks",
+        "small daily buys add up",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Small habits add up. A 500-yen drink every workday is about 10,000 yen a month and around 120,000 yen a year. That's fine if you love it, but it should be a choice.",
+     "ja": "小さな習慣はつもっていくよ。仕事の日に毎日500円の飲み物を買うと、1か月で約1万円、1年で約12万円になるんだ。それが大好きならいいけど、ちゃんと選んで使おうね。",
+     "visual": {
+      "type": "bars",
+      "title": "¥500 a workday adds up",
+      "rows": [
+       [
+        "One day",
+        500,
+        "#5cc8ff",
+        "¥500"
+       ],
+       [
+        "One month (20 days)",
+        10000,
+        "#ffd166",
+        "¥10,000"
+       ],
+       [
+        "One year",
+        120000,
+        "#ef476f",
+        "¥120,000"
+       ]
+      ],
+      "foot": "small habits, big totals"
+     }
+    },
+    {
+     "text": "A simple starting plan is the 50/30/20 rule, from the 2005 book All Your Worth by Elizabeth Warren and her daughter Amelia Warren Tyagi. It splits your take-home pay into three parts.",
+     "ja": "かんたんな最初の計画は、50・30・20のルールだよ。エリザベス・ウォーレンと娘のアメリア・ウォーレン・ティアギが書いた2005年の本「オール・ユア・ワース」から来ていて、手取りの収入を3つに分けるんだ。",
+     "visual": {
+      "type": "bars",
+      "title": "50/30/20 of take-home pay",
+      "rows": [
+       [
+        "Needs",
+        50,
+        "#5cc8ff",
+        "50%"
+       ],
+       [
+        "Wants",
+        30,
+        "#ff9ecf",
+        "30%"
+       ],
+       [
+        "Savings & debt",
+        20,
+        "#06d6a0",
+        "20%"
+       ]
+      ],
+      "foot": "from the book All Your Worth (2005)"
+     }
+    },
+    {
+     "text": "Needs are bills you must pay: rent, food, utilities, transport and minimum debt payments. Wants are extras like eating out, hobbies and trips. It's a guide, not a law: in pricey cities, needs often take more.",
+     "ja": "ニーズは、家賃、食費、光熱費、交通費、借金の最低返済みたいに、はらわなきゃいけないお金。ウォンツは外食や趣味や旅行みたいなおまけだよ。これはルールじゃなくて目安だから、物価の高い町ではニーズがもっと多くなることもあるんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Needs",
+      "l1": [
+       "rent",
+       "groceries",
+       "utilities, transport",
+       "minimum debt payments"
+      ],
+      "t2": "Wants",
+      "l2": [
+       "eating out",
+       "hobbies, games",
+       "travel",
+       "the newest phone"
+      ]
+     }
+    },
+    {
+     "text": "Pay yourself first. On payday, move your savings out automatically before you spend anything. Money you never see in your spending account is much easier not to spend.",
+     "ja": "まず自分にはらおう。給料日に、何かを使う前に、貯金の分を自動で移すんだ。ふだん使う口座に見えないお金は、使わずにすみやすいんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Payday order",
+      "rows": [
+       [
+        "1. Savings",
+        "automatic transfer on payday",
+        "#06d6a0"
+       ],
+       [
+        "2. Bills",
+        "rent, utilities, phone",
+        "#5cc8ff"
+       ],
+       [
+        "3. Spend the rest",
+        "guilt-free",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Build an emergency fund: savings for surprises like losing a job, a broken fridge or a medical bill. A common goal is three to six months of essential costs, kept somewhere safe and easy to reach.",
+     "ja": "緊急用の貯金を作ろう。仕事がなくなったり、冷蔵庫がこわれたり、病院代がかかったりしたときのためのお金だよ。よくある目標は、生活に必要なお金の3か月から6か月分で、安全ですぐ使える場所に置いておくんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "3-6",
+      "label": "months of essential costs",
+      "sub": "an emergency fund you can reach quickly",
+      "emo": "🛟",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "High-interest debt, like an unpaid credit card balance, grows fast, so paying it off is usually a top priority. Pay the highest rate first to save the most, or the smallest balance first for quick wins.",
+     "ja": "クレジットカードの残高みたいな金利の高い借金は、どんどんふえるから、返すのがたいてい最優先だよ。いちばん節約できるのは金利の高いものから返す方法、早く達成感がほしいなら残高の小さいものから返す方法だよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Avalanche",
+      "l1": [
+       "highest rate first",
+       "saves the most money"
+      ],
+      "t2": "Snowball",
+      "l2": [
+       "smallest debt first",
+       "quick wins, motivation"
+      ]
+     }
+    },
+    {
+     "text": "Japan has its own method: kakeibo, the household account book. Hani Motoko, often called Japan's first female journalist, published it in 1904, and a new edition still comes out every year.",
+     "ja": "日本には家計簿という方法があるよ。日本で最初の女性記者と言われる羽仁もと子が1904年に出したもので、今でも毎年新しい家計簿が出ているんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Kakeibo",
+        "e": "📒",
+        "jp": "家計簿",
+        "ro": "kakeibo",
+        "kana": "かけいぼ",
+        "facts": [
+         "household account book",
+         "Hani Motoko, 1904",
+         "written by hand"
+        ],
+        "c": "#ffd166"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Kakeibo asks four simple questions: How much money do you have? How much do you want to save? How much are you spending? How can you improve? Writing by hand helps you notice every purchase.",
+     "ja": "家計簿は4つのかんたんな質問をするよ。いくら持っている?いくら貯めたい?いくら使っている?どうすればもっとよくなる?手で書くと、ひとつひとつの買い物に気づけるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Kakeibo's four questions",
+      "rows": [
+       [
+        "1",
+        "How much do I have?",
+        "#5cc8ff"
+       ],
+       [
+        "2",
+        "How much will I save?",
+        "#06d6a0"
+       ],
+       [
+        "3",
+        "How much am I spending?",
+        "#ffd166"
+       ],
+       [
+        "4",
+        "How can I do better?",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "End each month with a short review. Compare your plan with what really happened, celebrate what went well, and adjust next month's numbers. A budget is a living plan, not a test you pass or fail.",
+     "ja": "毎月の終わりに、ちょっとふり返りをしよう。計画と実際をくらべて、うまくいったことを喜んで、来月の数字を調整するんだ。予算は合格か不合格かのテストじゃなくて、育てていく計画なんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "予算",
+        "yosan",
+        "budget",
+        "よさん"
+       ],
+       [
+        "貯金",
+        "chokin",
+        "savings",
+        "ちょきん"
+       ],
+       [
+        "節約",
+        "setsuyaku",
+        "saving money, thrift",
+        "せつやく"
+       ],
+       [
+        "手取り",
+        "tedori",
+        "take-home pay",
+        "てどり"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "In the 50/30/20 rule, the 30% is for…",
+     [
+      "needs",
+      "wants",
+      "savings",
+      "taxes"
+     ],
+     1,
+     "50% needs, 30% wants, 20% savings and debt."
+    ],
+    [
+     "'Pay yourself first' means…",
+     [
+      "move savings out before you spend",
+      "buy yourself a treat on payday",
+      "pay your rent late",
+      "spend first, save what's left"
+     ],
+     0,
+     "Automatic transfers make saving easy."
+    ],
+    [
+     "A common emergency fund goal is…",
+     [
+      "one week of pay",
+      "ten years of salary",
+      "3-6 months of essential costs",
+      "exactly ¥10,000"
+     ],
+     2,
+     "Kept safe and easy to reach."
+    ],
+    [
+     "Who created the kakeibo in 1904?",
+     [
+      "Nakaya Ukichirō",
+      "Elizabeth Warren",
+      "Guido van Rossum",
+      "Hani Motoko"
+     ],
+     3,
+     "Often called Japan's first female journalist."
+    ],
+    [
+     "A ¥500 drink every workday costs about how much a year?",
+     [
+      "¥12,000",
+      "¥50,000",
+      "¥120,000",
+      "¥1,000,000"
+     ],
+     2,
+     "About ¥10,000 a month."
+    ]
+   ],
+   "_file": "x_eco.json"
+  },
+  {
+   "id": "x_xmas",
+   "ch": "",
+   "title": "Christmas and New Year in Japan",
+   "icon": "star",
+   "blurb": "In Japan, Christmas is a fun night of fried chicken and cake, but New Year is the big family holiday. Let's walk through both.",
+   "blurb_ja": "日本ではクリスマスはフライドチキンとケーキの楽しい夜で、お正月が家族の大事な行事なんだ。両方いっしょに見ていこうね。",
+   "beats": [
+    {
+     "text": "Only around 1% of people in Japan are Christian, so Christmas isn't a public holiday here. Instead it's a cheerful season of lights, gifts and treats.",
+     "ja": "日本でキリスト教の人は約1%だけだから、クリスマスは祝日じゃないんだ。そのかわり、イルミネーションやプレゼント、おいしいものを楽しむ季節なんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "Dec 25",
+      "label": "a normal workday in Japan",
+      "sub": "lights, gifts and cake instead",
+      "emo": "🎄",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "In 1974, KFC Japan launched a 'Kentucky for Christmas' campaign. It caught on so well that many families now order their bucket of fried chicken weeks ahead.",
+     "ja": "1974年、日本ケンタッキー・フライド・チキンが「クリスマスにはケンタッキー」というキャンペーンを始めたんだ。これが大人気になって、今では何週間も前からチキンを予約する家族がたくさんいるんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "1974",
+      "label": "'Kentucky for Christmas' begins",
+      "sub": "families order chicken weeks ahead",
+      "emo": "🍗",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "The classic Christmas cake is a sponge with whipped cream and strawberries. Christmas Eve is seen as a romantic night for couples, a bit like Valentine's Day elsewhere.",
+     "ja": "定番のクリスマスケーキは、スポンジに生クリームといちごをのせたケーキだよ。クリスマスイブは恋人たちのロマンチックな夜で、ほかの国のバレンタインデーみたいな感じなんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "聖夜",
+        "seiya",
+        "holy night (Xmas Eve)",
+        "せいや"
+       ],
+       [
+        "苺",
+        "ichigo",
+        "strawberry",
+        "いちご"
+       ],
+       [
+        "恋人",
+        "koibito",
+        "sweetheart",
+        "こいびと"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "December 31st is ōmisoka. Families clean the house, then eat toshikoshi soba, 'year-crossing noodles'. Long noodles wish for a long life, and they bite through easily, cutting off the year's troubles.",
+     "ja": "12月31日は大晦日。家族で大掃除をして、年越しそばを食べるんだ。細く長いそばは長生きの願いで、切れやすいから1年の苦労を断ち切るという意味もあるんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "大晦日",
+        "ōmisoka",
+        "New Year's Eve",
+        "おおみそか"
+       ],
+       [
+        "年越しそば",
+        "toshikoshi soba",
+        "year-crossing noodles",
+        "としこしそば"
+       ],
+       [
+        "大掃除",
+        "ōsōji",
+        "big year-end clean",
+        "おおそうじ"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Near midnight, Buddhist temples strike their great bell 108 times: joya no kane. Each strike stands for one of 108 worldly desires in Buddhist teaching, cleared away for the new year.",
+     "ja": "真夜中が近づくと、お寺で大きな鐘を108回つくんだ。これが除夜の鐘。仏教の教えでは人には108の煩悩があって、1回ごとにそれをはらって新しい年をむかえるんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "108",
+      "label": "bell strikes on New Year's Eve",
+      "sub": "除夜の鐘: joya no kane",
+      "emo": "🔔",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "Homes put up New Year decorations: kadomatsu of pine and bamboo by the gate to welcome the year's god, a straw shimekazari on the door, and kagami mochi, two stacked rice cakes topped with a bitter orange.",
+     "ja": "家にはお正月の飾りをするよ。門には松と竹の門松を立てて年神様をむかえ、玄関にはわらのしめ飾り、そして丸いおもちを2段に重ねて、上にだいだいをのせた鏡餅をかざるんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Kadomatsu",
+        "e": "🎍",
+        "jp": "門松",
+        "ro": "kadomatsu",
+        "kana": "かどまつ",
+        "facts": [
+         "pine and bamboo",
+         "by the front gate"
+        ],
+        "c": "#06d6a0"
+       },
+       {
+        "name": "Shimekazari",
+        "e": "🪢",
+        "jp": "しめ飾り",
+        "ro": "shimekazari",
+        "kana": "しめかざり",
+        "facts": [
+         "sacred straw rope",
+         "hung on the door"
+        ],
+        "c": "#ffd166"
+       },
+       {
+        "name": "Kagami mochi",
+        "e": "🍡",
+        "jp": "鏡餅",
+        "ro": "kagami mochi",
+        "kana": "かがみもち",
+        "facts": [
+         "two round rice cakes",
+         "a daidai orange on top"
+        ],
+        "c": "#ff9ecf"
+       }
+      ]
+     }
+    },
+    {
+     "text": "On New Year's Day, families eat osechi, food packed in stacked lacquer boxes. Each dish carries a wish: black beans for good health, herring roe for many children, and curled shrimp for a long life.",
+     "ja": "元日には、重箱につめたおせち料理を食べるよ。ひとつひとつに願いがこめられていて、黒豆は健康、数の子は子孫繁栄、腰の曲がったえびは長生きを意味するんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Osechi: food with wishes",
+      "rows": [
+       [
+        "Kuromame (black beans)",
+        "health and hard work",
+        "#8d98b3"
+       ],
+       [
+        "Kazunoko (herring roe)",
+        "many children",
+        "#ffd166"
+       ],
+       [
+        "Ebi (shrimp)",
+        "long life, bent like an elder",
+        "#ef476f"
+       ],
+       [
+        "Datemaki (sweet omelette)",
+        "learning: rolled like a scroll",
+        "#ffd166"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Hatsumōde is the year's first visit to a shrine or temple. People pray for the year, buy a new charm and draw an omikuji fortune. Big shrines like Meiji Jingu in Tokyo welcome millions in the first days.",
+     "ja": "初詣は、新しい年に初めて神社やお寺にお参りすることだよ。1年のお願いをして、新しいお守りを買ったり、おみくじを引いたりするんだ。東京の明治神宮のような大きな神社には、三が日に何百万人も来るんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Hatsumōde, step by step",
+      "rows": [
+       [
+        "Wash hands and mouth",
+        "at the water basin",
+        "#5cc8ff"
+       ],
+       [
+        "Offer a coin and pray",
+        "shrines: 2 bows, 2 claps, 1 bow",
+        "#ffd166"
+       ],
+       [
+        "Buy an omamori",
+        "a lucky charm for the year",
+        "#06d6a0"
+       ],
+       [
+        "Draw an omikuji",
+        "your fortune on paper",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Children receive otoshidama, money gifts in little envelopes. People also send nengajō, New Year postcards. Post them by about December 25th and Japan Post delivers them right on January 1st.",
+     "ja": "子どもたちは、小さな袋に入ったお金、お年玉をもらうよ。それから年賀状というお正月のはがきも送るんだ。12月25日ごろまでに出すと、日本郵便が1月1日ぴったりに届けてくれるんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "お年玉",
+        "otoshidama",
+        "New Year money gift",
+        "おとしだま"
+       ],
+       [
+        "ぽち袋",
+        "pochibukuro",
+        "small gift envelope",
+        "ぽちぶくろ"
+       ],
+       [
+        "年賀状",
+        "nengajō",
+        "New Year postcard",
+        "ねんがじょう"
+       ],
+       [
+        "あけましておめでとう",
+        "akemashite omedetō",
+        "Happy New Year!",
+        "あけましておめでとう"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "Which campaign began in Japan in 1974?",
+     [
+      "Christmas cake week",
+      "'Kentucky for Christmas' by KFC",
+      "Santa at the post office",
+      "Christmas Eve fireworks"
+     ],
+     1,
+     "KFC Japan's campaign turned fried chicken into a Christmas habit."
+    ],
+    [
+     "How many times is the temple bell struck for joya no kane?",
+     [
+      "12",
+      "88",
+      "108",
+      "1,000"
+     ],
+     2,
+     "Once for each of the 108 worldly desires."
+    ],
+    [
+     "Why eat long toshikoshi soba on December 31st?",
+     [
+      "To wish for a long life and cut off the year's troubles",
+      "Because rice shops are closed",
+      "To celebrate the rice harvest",
+      "It's Santa's favourite food"
+     ],
+     0,
+     "Long noodles mean long life; they break easily, cutting off hardships."
+    ],
+    [
+     "What is hatsumōde?",
+     [
+      "Sending New Year postcards",
+      "The first shrine or temple visit of the year",
+      "The big year-end clean",
+      "A New Year cake"
+     ],
+     1,
+     "Pray, buy a charm, draw a fortune."
+    ],
+    [
+     "Kagami mochi is…",
+     [
+      "a pine and bamboo gate decoration",
+      "a straw rope on the door",
+      "a rolled sweet omelette",
+      "two stacked rice cakes topped with a bitter orange"
+     ],
+     3,
+     "Kadomatsu and shimekazari are the other decorations."
+    ]
+   ],
+   "_file": "x_life.json"
+  },
+  {
+   "id": "x_fest",
+   "ch": "",
+   "title": "Japan's festivals through the year",
+   "icon": "torii",
+   "blurb": "From throwing beans at demons in February to moon-viewing in autumn, Japan celebrates the seasons all year long.",
+   "blurb_ja": "2月に鬼に豆をまくことから秋のお月見まで、日本は1年じゅう季節をお祝いするんだよ。",
+   "beats": [
+    {
+     "text": "Here's the festival year at a glance. Many festivals follow the seasons, and lots of them come from old Chinese calendars and Buddhist customs.",
+     "ja": "これが1年のお祭りカレンダーだよ。多くは季節と結びついていて、昔の中国の暦や仏教の習わしから来たものもたくさんあるんだ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "Feb 3",
+        "Setsubun: beans vs. demons"
+       ],
+       [
+        "Mar 3",
+        "Hinamatsuri: Girls' Day dolls"
+       ],
+       [
+        "Mar-Apr",
+        "Hanami: cherry blossom picnics"
+       ],
+       [
+        "May 5",
+        "Children's Day: carp streamers"
+       ],
+       [
+        "Jul 7",
+        "Tanabata: wishes on paper"
+       ],
+       [
+        "Aug",
+        "Obon: ancestors come home"
+       ],
+       [
+        "Nov 15",
+        "Shichi-Go-San: ages 3, 5, 7"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Setsubun, around February 3rd, is the eve of spring in the old calendar. People throw roasted soybeans shouting 'Demons out! Luck in!', eat a bean for each year of their age, and eat an ehōmaki sushi roll facing the year's lucky direction.",
+     "ja": "節分は2月3日ごろで、昔の暦で春の始まりの前の日なんだ。「鬼は外!福は内!」と言いながら炒った大豆をまいて、年の数だけ豆を食べて、その年の縁起のいい方角を向いて恵方巻きを食べるんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "節分",
+        "setsubun",
+        "eve of spring",
+        "せつぶん"
+       ],
+       [
+        "鬼は外",
+        "oni wa soto",
+        "demons out!",
+        "おにはそと"
+       ],
+       [
+        "福は内",
+        "fuku wa uchi",
+        "good luck in!",
+        "ふくはうち"
+       ],
+       [
+        "恵方巻き",
+        "ehōmaki",
+        "lucky-direction roll",
+        "えほうまき"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "On March 3rd, Hinamatsuri or Girls' Day, families with daughters display hina dolls of an emperor, an empress and their court on red-carpeted steps, wishing the girls health and happiness.",
+     "ja": "3月3日はひな祭り、女の子の日だよ。女の子のいる家では、赤いもうせんをしいた段にお内裏様とお雛様、そのおともの人形をかざって、元気で幸せに育つように願うんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Hinamatsuri",
+        "e": "🎎",
+        "jp": "雛祭り",
+        "ro": "hinamatsuri",
+        "kana": "ひなまつり",
+        "facts": [
+         "March 3",
+         "dolls on red steps",
+         "peach blossom festival"
+        ],
+        "c": "#ff9ecf"
+       }
+      ]
+     }
+    },
+    {
+     "text": "From late March to early April, cherry blossoms open across Japan, mostly from south to north. Friends and coworkers hold hanami picnics under the trees, and the news tracks the 'cherry blossom front'.",
+     "ja": "3月の終わりから4月の初めにかけて、桜が日本じゅうで、だいたい南から北へ咲いていくよ。友だちや会社の仲間と桜の下でお花見をして、ニュースでは桜前線を伝えるんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "~1 week",
+      "label": "full bloom lasts about a week",
+      "sub": "the sakura front moves from south to north",
+      "emo": "🌸",
+      "col": "#ff9ecf"
+     }
+    },
+    {
+     "text": "May 5th is Children's Day. Families fly koinobori, carp-shaped streamers, because a legend says a carp that swims up a waterfall becomes a dragon. It's a wish for children to grow up strong.",
+     "ja": "5月5日はこどもの日。鯉のぼりをあげるのは、滝をのぼった鯉は竜になるという伝説があるからなんだ。子どもが強くたくましく育つようにという願いがこめられているよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "こどもの日",
+        "kodomo no hi",
+        "Children's Day",
+        "こどものひ"
+       ],
+       [
+        "鯉のぼり",
+        "koinobori",
+        "carp streamers",
+        "こいのぼり"
+       ],
+       [
+        "兜",
+        "kabuto",
+        "samurai helmet",
+        "かぶと"
+       ],
+       [
+        "柏餅",
+        "kashiwa mochi",
+        "oak-leaf rice cake",
+        "かしわもち"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Tanabata, on July 7th, comes from a Chinese legend: the star lovers Orihime and Hikoboshi, the stars Vega and Altair, may cross the Milky Way to meet once a year. People tie wishes on paper strips to bamboo.",
+     "ja": "7月7日の七夕は、中国の伝説から来ているよ。織姫と彦星、つまりベガとアルタイルが、1年に1度だけ天の川をわたって会えるんだ。みんなは短冊に願いごとを書いて、笹にむすぶんだよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Orihime",
+        "e": "⭐",
+        "jp": "織姫",
+        "ro": "Orihime",
+        "kana": "おりひめ",
+        "facts": [
+         "the weaver princess",
+         "star: Vega"
+        ],
+        "c": "#ff9ecf"
+       },
+       {
+        "name": "Hikoboshi",
+        "e": "🌟",
+        "jp": "彦星",
+        "ro": "Hikoboshi",
+        "kana": "ひこぼし",
+        "facts": [
+         "the cowherd",
+         "star: Altair"
+        ],
+        "c": "#5cc8ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Some places follow the old calendar instead. Sendai's famous Tanabata festival is held on August 6th to 8th, with huge, colourful paper streamers filling the shopping arcades.",
+     "ja": "古い暦に合わせる場所もあるよ。仙台の有名な七夕まつりは8月6日から8日に開かれて、大きくてカラフルな吹き流しが商店街をうめつくすんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "Aug 6-8",
+      "label": "Sendai Tanabata Festival",
+      "sub": "giant paper streamers fill the arcades",
+      "emo": "🎋",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "Obon, usually around August 13th to 16th (July in some areas), is when ancestors' spirits are said to return home. Families visit graves, light welcome fires, dance bon odori, then send the spirits off with fires or lanterns.",
+     "ja": "お盆はふつう8月13日から16日ごろで、地域によっては7月なんだ。ご先祖様の魂が家に帰ってくると言われていて、お墓参りをしたり、迎え火をたいたり、盆踊りをおどったりして、最後は送り火や灯籠で見送るんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Obon traditions",
+      "rows": [
+       [
+        "Mukaebi",
+        "welcome fire to guide spirits home",
+        "#ffd166"
+       ],
+       [
+        "Ohakamairi",
+        "clean and visit family graves",
+        "#06d6a0"
+       ],
+       [
+        "Bon odori",
+        "circle dances in summer yukata",
+        "#ff9ecf"
+       ],
+       [
+        "Okuribi",
+        "send-off fires and floating lanterns",
+        "#5cc8ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Tsukimi is moon-viewing on jūgoya, the night of the harvest moon, which falls between mid-September and early October. People set out round white dumplings and pampas grass to give thanks for the harvest.",
+     "ja": "お月見は、十五夜の満月をながめる行事だよ。9月の中ごろから10月の初めのどこかにあって、まるい白いお団子とススキをかざって、収穫に感謝するんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "月見",
+        "tsukimi",
+        "moon-viewing",
+        "つきみ"
+       ],
+       [
+        "十五夜",
+        "jūgoya",
+        "harvest moon night",
+        "じゅうごや"
+       ],
+       [
+        "月見団子",
+        "tsukimi dango",
+        "moon-viewing dumplings",
+        "つきみだんご"
+       ],
+       [
+        "ススキ",
+        "susuki",
+        "pampas grass",
+        "すすき"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Around November 15th comes Shichi-Go-San, 'seven-five-three'. Girls aged 3 and 7 and boys aged 5, and in many areas 3, dress up and visit a shrine, then get long chitose-ame, 'thousand-year candy', for a long life.",
+     "ja": "11月15日ごろは七五三。3歳と7歳の女の子、5歳の男の子、地域によっては3歳の男の子も、着物を着て神社にお参りするんだ。長生きを願って、長い千歳飴をもらうんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "7-5-3",
+      "label": "Shichi-Go-San, around Nov 15",
+      "sub": "chitose-ame: 'thousand-year candy'",
+      "emo": "👘",
+      "col": "#b9a4ff"
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What do people shout while throwing beans at Setsubun?",
+     [
+      "'Demons out! Luck in!'",
+      "'Happy spring!'",
+      "'Long live the harvest!'",
+      "'Carp up the waterfall!'"
+     ],
+     0,
+     "Oni wa soto! Fuku wa uchi!"
+    ],
+    [
+     "Why are carp streamers flown on Children's Day?",
+     [
+      "Carp are the national fish",
+      "A legend says a carp that climbs a waterfall becomes a dragon",
+      "Carp bring rain for rice",
+      "Carp are eaten that day"
+     ],
+     1,
+     "It's a wish for children to grow strong."
+    ],
+    [
+     "When is Sendai's famous Tanabata festival?",
+     [
+      "July 7",
+      "March 3",
+      "August 6-8",
+      "November 15"
+     ],
+     2,
+     "Sendai follows the old calendar timing."
+    ],
+    [
+     "During Obon, people believe…",
+     [
+      "the cherry blossoms arrive",
+      "demons must be chased out",
+      "the year's god visits",
+      "the ancestors' spirits return home"
+     ],
+     3,
+     "Families welcome them with fires and send them off again."
+    ],
+    [
+     "At Shichi-Go-San, children receive…",
+     [
+      "kagami mochi",
+      "chitose-ame, long 'thousand-year candy'",
+      "tanzaku paper strips",
+      "koinobori"
+     ],
+     1,
+     "Long candy for a long life."
+    ]
+   ],
+   "_file": "x_life.json"
+  },
+  {
+   "id": "x_marathon",
+   "ch": "",
+   "title": "Marathon training, step by step",
+   "icon": "gauge",
+   "blurb": "42.195 kilometres is a long way, but with a patient plan of easy running, long runs and rest, many healthy people can get there.",
+   "blurb_ja": "42.195キロはとても長いけど、ゆっくり走る練習と長い距離走、それに休みをとる計画があれば、健康な人の多くがゴールできるんだよ。",
+   "beats": [
+    {
+     "text": "A marathon is exactly 42.195 km, or 26.2 miles. The name comes from a Greek legend of a messenger who ran from Marathon to Athens with news of a victory.",
+     "ja": "マラソンはちょうど42.195キロ、マイルで言うと26.2マイルだよ。名前は、マラトンからアテネまで勝利の知らせを伝えに走った使者のギリシャの伝説から来ているんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "42.195",
+      "label": "kilometres in a marathon",
+      "sub": "that's 26.2 miles",
+      "emo": "🏃",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "Why such an odd number? At the 1908 London Olympics, the course ran from Windsor Castle to the royal box in the stadium. That distance became the official standard in 1921.",
+     "ja": "どうしてこんな半端な数なのかな?1908年のロンドンオリンピックで、コースがウィンザー城からスタジアムのロイヤルボックスまでだったんだ。その距離が1921年に正式な基準になったんだよ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "1896",
+        "first modern Olympic marathon"
+       ],
+       [
+        "1908",
+        "London: 42.195 km from Windsor"
+       ],
+       [
+        "1921",
+        "42.195 km made the standard"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "First, if you have heart, joint or any other health concerns, see a doctor before you start. Then build a base: a few months of regular, easy running until 30 minutes or more feels comfortable.",
+     "ja": "まず、心臓や関節など健康に心配があるなら、始める前にお医者さんに相談してね。それから基礎づくり。何か月か、ゆっくり走るのを続けて、30分以上らくに走れるようにするんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Before the plan",
+      "rows": [
+       [
+        "Health check",
+        "see a doctor if you have concerns",
+        "#ef476f"
+       ],
+       [
+        "Base building",
+        "easy runs 3-4 times a week",
+        "#5cc8ff"
+       ],
+       [
+        "Good shoes",
+        "fitted at a running shop",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Most marathon plans last 16 to 20 weeks. Each week mixes a few easy runs, one longer run, perhaps one faster session, and at least one full rest day.",
+     "ja": "マラソンの練習計画は、ふつう16週から20週くらい。1週間の中に、ゆっくりのランを何回か、長い距離のランを1回、速く走る練習を1回くらい入れて、少なくとも1日は完全に休むんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "A typical week",
+      "rows": [
+       [
+        "Rest day",
+        "recovery is training too",
+        "#8d98b3"
+       ],
+       [
+        "Easy runs",
+        "relaxed, chatty pace",
+        "#06d6a0"
+       ],
+       [
+        "Faster session",
+        "tempo or intervals (optional)",
+        "#ffd166"
+       ],
+       [
+        "Long run",
+        "the key run of the week",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Most of your running should be easy: slow enough to chat in full sentences. It feels too slow at first, but easy running builds your heart, lungs and legs with less risk of injury.",
+     "ja": "ほとんどのランは、ゆっくりでいいんだ。ちゃんと文章で話せるくらいのペースだよ。最初はおそすぎると感じるけど、ゆっくり走ると、ケガのリスクを少なくしながら心臓と肺と脚をきたえられるんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Easy pace",
+      "l1": [
+       "can talk in sentences",
+       "most of your runs",
+       "builds endurance"
+      ],
+      "t2": "Too hard",
+      "l2": [
+       "can't speak",
+       "heavy legs next day",
+       "more injury risk"
+      ]
+     }
+    },
+    {
+     "text": "Build up slowly. A popular rule of thumb is to raise your weekly distance by no more than about 10%, and many plans add an easier 'cutback' week every three or four weeks.",
+     "ja": "距離は少しずつふやそう。よく言われる目安は、1週間の距離を約10%までしかふやさないこと。多くの計画では、3、4週間に1回、軽めの週を入れるんだよ。",
+     "visual": {
+      "type": "bars",
+      "title": "Weekly distance, built gently",
+      "rows": [
+       [
+        "Week 1",
+        20,
+        "#5cc8ff",
+        "20 km"
+       ],
+       [
+        "Week 2",
+        22,
+        "#5cc8ff",
+        "22 km"
+       ],
+       [
+        "Week 3",
+        24,
+        "#5cc8ff",
+        "24 km"
+       ],
+       [
+        "Week 4 (cutback)",
+        18,
+        "#06d6a0",
+        "18 km"
+       ],
+       [
+        "Week 5",
+        26,
+        "#5cc8ff",
+        "26 km"
+       ]
+      ],
+      "foot": "about 10% more a week, then an easier week"
+     }
+    },
+    {
+     "text": "The long run is the heart of the plan. It grows week by week, usually peaking at about 30 to 32 km around three weeks before race day. You don't need to run the full distance in training.",
+     "ja": "長い距離走は計画の中心だよ。週ごとに少しずつのばして、だいたいレースの3週間前に30キロから32キロでピークにするんだ。練習でフルの距離を走る必要はないんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "30-32",
+      "label": "km: a typical longest training run",
+      "sub": "about 3 weeks before race day",
+      "emo": "📈",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "Then you taper. For the last two to three weeks, cut your distance while keeping a little speed. Your body repairs itself and stores energy, so you start the race fresh, not tired.",
+     "ja": "そのあとはテーパー。最後の2、3週間は、少しスピードを残しながら距離をへらすんだ。体が回復してエネルギーをためるから、つかれていない元気な状態でスタートできるんだよ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "-3 wks",
+        "last big long run"
+       ],
+       [
+        "-2 wks",
+        "cut distance, keep some speed"
+       ],
+       [
+        "Race wk",
+        "short easy runs, lots of sleep"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Fuel matters. In races over about 90 minutes, most runners take carbohydrates on the way, like gels, sports drinks or sweets. Practise this on long runs, and never try new food or shoes on race day.",
+     "ja": "エネルギー補給も大事だよ。90分以上走るレースでは、ほとんどのランナーが途中でジェルやスポーツドリンク、お菓子で炭水化物をとるんだ。長い距離走で練習しておいて、レース当日は新しい食べ物やシューズをためさないでね。",
+     "visual": {
+      "type": "steps",
+      "title": "Fuel and water",
+      "rows": [
+       [
+        "Before",
+        "a familiar, carb-rich breakfast",
+        "#ffd166"
+       ],
+       [
+        "During",
+        "gels or sports drink, practised",
+        "#06d6a0"
+       ],
+       [
+        "Drink to thirst",
+        "don't overdo water either",
+        "#5cc8ff"
+       ],
+       [
+        "Race day rule",
+        "nothing new!",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Know the warning signs. Normal soreness fades in a day or two. Sharp pain, pain that gets worse as you run, swelling, limping, or pain in one spot on a bone mean stop and see a doctor.",
+     "ja": "ケガのサインも知っておこう。ふつうの筋肉痛は1、2日で消えるよ。でも、するどい痛み、走るほど悪くなる痛み、はれ、足を引きずる、骨の1か所が痛いときは、走るのをやめてお医者さんにみてもらってね。",
+     "visual": {
+      "type": "vs",
+      "t1": "Usually OK",
+      "l1": [
+       "mild, all-over ache",
+       "fades in 1-2 days",
+       "eases as you warm up"
+      ],
+      "t2": "See a doctor",
+      "l2": [
+       "sharp or growing pain",
+       "swelling or limping",
+       "one sore spot on bone"
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "Why is a marathon 42.195 km?",
+     [
+      "It's 100 laps of a track",
+      "The 1908 London Olympic course set it",
+      "A Greek messenger measured it",
+      "It equals exactly 30 miles"
+     ],
+     1,
+     "Windsor Castle to the royal box, made standard in 1921."
+    ],
+    [
+     "Most of your training runs should be…",
+     [
+      "as fast as possible",
+      "on a treadmill only",
+      "easy enough to chat in sentences",
+      "longer than 30 km"
+     ],
+     2,
+     "Easy running builds fitness with less injury risk."
+    ],
+    [
+     "A common rule of thumb for raising weekly distance is…",
+     [
+      "double it each week",
+      "no more than about 10%",
+      "50% more every week",
+      "never change it"
+     ],
+     1,
+     "Build slowly, with easier cutback weeks."
+    ],
+    [
+     "What is a taper?",
+     [
+      "Cutting distance in the last 2-3 weeks",
+      "Running the full 42 km in training",
+      "A kind of energy gel",
+      "A warm-up stretch"
+     ],
+     0,
+     "You start the race fresh, not tired."
+    ],
+    [
+     "Which is a sign to stop and see a doctor?",
+     [
+      "Mild soreness that fades in a day",
+      "Feeling hungry after a run",
+      "Tired legs at the end of a long run",
+      "Sharp pain in one spot on a bone"
+     ],
+     3,
+     "Sharp, growing or bony pain, swelling and limping are warnings."
+    ]
+   ],
+   "_file": "x_life.json"
+  },
+  {
+   "id": "x_firstaid",
+   "ch": "",
+   "title": "First aid basics at home",
+   "icon": "steth",
+   "blurb": "A few simple first-aid steps can make a real difference while help is on the way. This is for learning only, so take a real course too.",
+   "blurb_ja": "かんたんな応急手当を知っていると、助けが来るまでのあいだに大きなちがいが生まれるよ。これは学ぶためのものだから、本物の講習も受けてね。",
+   "beats": [
+    {
+     "text": "In an emergency, check that it's safe for you, then call for help fast. In Japan dial 119 for an ambulance or fire, and 110 for police. In the US it's 911, in the UK 999 or 112, and across the EU 112.",
+     "ja": "緊急のときは、まず自分が安全か確かめて、すぐに助けを呼ぼう。日本では救急車と消防は119番、警察は110番。アメリカは911、イギリスは999か112、EUでは112だよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Emergency numbers",
+      "rows": [
+       [
+        "Japan",
+        "119 ambulance & fire, 110 police",
+        "#ef476f"
+       ],
+       [
+        "United States",
+        "911",
+        "#5cc8ff"
+       ],
+       [
+        "United Kingdom",
+        "999 or 112",
+        "#b9a4ff"
+       ],
+       [
+        "European Union",
+        "112",
+        "#ffd166"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Call at once if someone is unresponsive, isn't breathing normally, has chest pain, severe bleeding or a serious burn, can't breathe or speak, or shows stroke signs like a drooping face or a weak arm.",
+     "ja": "意識がない、ふつうに息をしていない、胸が痛い、ひどい出血や大きなやけど、息ができず話せない、顔がゆがむ・腕に力が入らないといった脳卒中のサインがあるときは、すぐに通報してね。",
+     "visual": {
+      "type": "steps",
+      "title": "Call for help right away if…",
+      "rows": [
+       [
+        "Unresponsive",
+        "won't wake or answer",
+        "#ef476f"
+       ],
+       [
+        "Breathing trouble",
+        "not breathing normally, choking",
+        "#ef476f"
+       ],
+       [
+        "Chest pain",
+        "or sudden collapse",
+        "#ef476f"
+       ],
+       [
+        "Heavy bleeding",
+        "that won't stop",
+        "#ef476f"
+       ],
+       [
+        "Stroke signs",
+        "face droop, weak arm, slurred speech",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "For a small cut, rinse it under clean running water, press gently to stop the bleeding, then cover it with a clean plaster. See a doctor if it's deep, gaping, dirty, or from an animal bite.",
+     "ja": "小さな切り傷は、きれいな流水で洗って、やさしくおさえて血を止めて、清潔なばんそうこうをはろう。深い、ぱっくり開いている、汚れている、動物にかまれた傷なら、お医者さんにみてもらってね。",
+     "visual": {
+      "type": "steps",
+      "title": "Small cuts",
+      "rows": [
+       [
+        "Rinse",
+        "clean running water",
+        "#5cc8ff"
+       ],
+       [
+        "Press",
+        "gentle pressure with a clean cloth",
+        "#ffd166"
+       ],
+       [
+        "Cover",
+        "a clean plaster or dressing",
+        "#06d6a0"
+       ],
+       [
+        "Get help if",
+        "deep, gaping, dirty or a bite",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "For heavy bleeding, call for help and press firmly on the wound with a clean cloth. Keep pressing. If blood soaks through, add more cloth on top rather than lifting the first layer.",
+     "ja": "ひどい出血のときは、助けを呼んで、清潔な布で傷口を強くおさえ続けよう。血がしみてきても最初の布ははがさずに、上から布を重ねるんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "PRESS",
+      "label": "firm, steady pressure on the wound",
+      "sub": "soaked through? add more cloth on top",
+      "emo": "🩹",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "Cool a burn under cool running water for 20 minutes, even if it stops hurting sooner. Remove nearby rings, then cover it loosely with cling film. No ice, butter or toothpaste, and see a doctor for large, deep or facial burns.",
+     "ja": "やけどは、痛みが早く引いても、冷たい流水で20分冷やそう。近くの指輪ははずして、ラップでふんわりおおってね。氷やバター、歯みがき粉はだめ。大きい、深い、顔のやけどはお医者さんにみてもらおう。",
+     "visual": {
+      "type": "stat",
+      "big": "20 min",
+      "label": "cool running water on a burn",
+      "sub": "not ice, butter or toothpaste",
+      "emo": "💧",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "If an adult is choking but can cough, encourage them to keep coughing. If they can't cough, speak or breathe, give up to 5 firm back blows between the shoulder blades, then up to 5 abdominal thrusts, and call for help.",
+     "ja": "大人がのどをつまらせても、せきができるなら、せきを続けるように声をかけよう。せきも話すことも息もできないなら、肩甲骨のあいだを強く5回までたたいて、それからお腹を5回まで突き上げて、助けを呼ぶんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Choking adult",
+      "rows": [
+       [
+        "Can cough?",
+        "encourage them to keep coughing",
+        "#06d6a0"
+       ],
+       [
+        "Can't cough or speak",
+        "up to 5 back blows",
+        "#ffd166"
+       ],
+       [
+        "Still stuck",
+        "up to 5 abdominal thrusts",
+        "#ef476f"
+       ],
+       [
+        "Call for help",
+        "repeat; see a doctor afterwards",
+        "#5cc8ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "If someone is unresponsive and not breathing normally, call emergency services and start CPR: push hard and fast in the centre of the chest, about 5 to 6 cm deep, 100 to 120 times a minute.",
+     "ja": "意識がなくて、ふつうの息をしていない人がいたら、通報して心肺蘇生、CPRを始めよう。胸のまん中を、約5から6センチの深さで、1分間に100から120回、強く速くおすんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "100-120",
+      "label": "chest compressions per minute",
+      "sub": "about 5-6 cm deep, centre of the chest",
+      "emo": "❤️",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "Ask someone to fetch an AED. It talks you through each step and only gives a shock if the heart rhythm needs one. In Japan you'll find them in stations, schools and many public buildings.",
+     "ja": "まわりの人にAEDを持ってきてもらおう。AEDは音声でやり方を教えてくれて、電気ショックが必要なときだけ流すんだ。日本では駅や学校、たくさんの公共の建物にあるよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "救急車",
+        "kyūkyūsha",
+        "ambulance",
+        "きゅうきゅうしゃ"
+       ],
+       [
+        "助けて!",
+        "tasukete!",
+        "Help!",
+        "たすけて"
+       ],
+       [
+        "心臓マッサージ",
+        "shinzō massāji",
+        "chest compressions",
+        "しんぞうまっさーじ"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "For a sprained ankle, many guides use RICE: Rest, Ice wrapped in a cloth for up to 20 minutes at a time, Compression with a bandage, and Elevation above your heart. Get it checked if you can't put weight on it.",
+     "ja": "足首のねんざには、よくライスという方法が使われるよ。安静、布でつつんだ氷で1回20分まで冷やす、包帯で圧迫、心臓より高く上げる。体重をかけられないなら、みてもらってね。",
+     "visual": {
+      "type": "steps",
+      "title": "RICE for sprains",
+      "rows": [
+       [
+        "Rest",
+        "stop and protect it",
+        "#5cc8ff"
+       ],
+       [
+        "Ice",
+        "wrapped, up to 20 min at a time",
+        "#eef3ff"
+       ],
+       [
+        "Compression",
+        "a bandage, not too tight",
+        "#ffd166"
+       ],
+       [
+        "Elevation",
+        "raise it above your heart",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Babies under one need different choking and CPR steps, and advice varies a little by country. This lesson is only an introduction, so take a hands-on course, like those run by the Red Cross or your local fire department.",
+     "ja": "1歳未満の赤ちゃんは、のどづまりや心肺蘇生のやり方がちがうし、国によっても少しずつちがうんだ。このレッスンは入門だけだから、赤十字や地元の消防署の講習で、実際に体を動かして学んでね。",
+     "visual": {
+      "type": "stat",
+      "big": "3 hours",
+      "label": "a basic life-support class, Japan",
+      "sub": "run by local fire departments",
+      "emo": "🎓",
+      "col": "#06d6a0"
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "In Japan, which number do you call for an ambulance?",
+     [
+      "110",
+      "119",
+      "911",
+      "999"
+     ],
+     1,
+     "119 is ambulance and fire; 110 is police."
+    ],
+    [
+     "How long should you cool a burn under running water?",
+     [
+      "1 minute",
+      "5 minutes",
+      "20 minutes",
+      "2 hours"
+     ],
+     2,
+     "Even if it stops hurting sooner."
+    ],
+    [
+     "Heavy bleeding soaks through the cloth. You should…",
+     [
+      "lift it off to look",
+      "wash it with soap",
+      "put ice on it",
+      "add more cloth on top and keep pressing"
+     ],
+     3,
+     "Don't lift the first layer."
+    ],
+    [
+     "CPR chest compressions should be about…",
+     [
+      "100-120 a minute, 5-6 cm deep",
+      "20 a minute, 1 cm deep",
+      "300 a minute, very gently",
+      "on the stomach, slowly"
+     ],
+     0,
+     "Hard and fast in the centre of the chest."
+    ],
+    [
+     "An AED…",
+     [
+      "must be used by a doctor",
+      "is only found in hospitals",
+      "talks you through it and only shocks if needed",
+      "is for sprained ankles"
+     ],
+     2,
+     "Anyone can use one; it gives voice instructions."
+    ]
+   ],
+   "_file": "x_life.json"
+  }
+ ]
+}

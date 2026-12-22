@@ -1,0 +1,2289 @@
+{
+ "source": "politics.json",
+ "lessons": [
+  {
+   "id": "po_usa",
+   "ch": "Systems around the world",
+   "title": "The United States",
+   "icon": "flag",
+   "blurb": "The US is a federal presidential republic. Let's meet Congress, the President and the Supreme Court, and see how the Electoral College works.",
+   "blurb_ja": "アメリカは連邦制の大統領制共和国なんだ。連邦議会、大統領、最高裁判所を見て、選挙人団のしくみも学ぼう。",
+   "beats": [
+    {
+     "text": "The US Constitution was written in 1787 and took effect in 1789. It is often called the oldest written national constitution still in use, and its first three articles set up the three branches.",
+     "ja": "アメリカ合衆国憲法は1787年に書かれて、1789年に発効したんだ。今も使われている成文の国の憲法としてはいちばん古いとよく言われていて、最初の3つの条で3つの部門を定めているよ。",
+     "visual": {
+      "type": "stat",
+      "big": "1789",
+      "label": "US Constitution takes effect",
+      "sub": "written in Philadelphia in 1787",
+      "emo": "📜",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "Congress, the legislature, has two chambers. The House of Representatives has 435 members, shared out by population and elected every two years. The Senate has 100 members, two per state, serving six-year terms.",
+     "ja": "立法府である連邦議会には2つの院があるんだ。下院は435人で、人口に応じて州に割り振られて、2年ごとに選挙があるよ。上院は100人で、各州2人ずつ、任期は6年なんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "House",
+      "l1": [
+       "435 members",
+       "Seats by population",
+       "2-year terms"
+      ],
+      "t2": "Senate",
+      "l2": [
+       "100 members",
+       "2 per state",
+       "6-year terms"
+      ]
+     }
+    },
+    {
+     "text": "About one-third of the Senate is elected every two years. Bills must pass both chambers. The Senate also approves treaties by a two-thirds vote and confirms many of the President's appointments.",
+     "ja": "上院は2年ごとに約3分の1ずつ選ばれるんだ。法案は両方の院を通らなきゃいけないよ。上院は3分の2の賛成で条約を承認したり、大統領が任命する多くの人を承認したりもするんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "大統領",
+        "daitōryō",
+        "president",
+        "だいとうりょう"
+       ],
+       [
+        "上院",
+        "jōin",
+        "upper house, Senate",
+        "じょういん"
+       ],
+       [
+        "下院",
+        "kain",
+        "lower house",
+        "かいん"
+       ],
+       [
+        "連邦",
+        "renpō",
+        "federation",
+        "れんぽう"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "The President is both head of state and head of government, and commands the armed forces. Presidents serve four-year terms and, since the 22nd Amendment of 1951, can be elected no more than twice.",
+     "ja": "大統領は国家元首でもあり、政府のトップでもあって、軍の最高司令官でもあるんだ。任期は4年で、1951年の修正第22条から、選挙で選ばれるのは2回までになったよ。",
+     "visual": {
+      "type": "stat",
+      "big": "4 years",
+      "label": "per presidential term",
+      "sub": "elected at most twice (22nd Amendment)",
+      "emo": "🦅",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "Unlike a prime minister, the President is not a member of Congress and is elected separately. Cabinet secretaries cannot sit in Congress either, which keeps the branches strictly apart.",
+     "ja": "総理大臣とちがって、大統領は議会の議員じゃなくて、別に選挙で選ばれるんだ。長官たちも議会の議員にはなれないから、部門がはっきり分かれているんだよ。"
+    },
+    {
+     "text": "The Supreme Court has nine justices, nominated by the President and confirmed by the Senate. They serve for life, or until they retire, and can strike down laws that conflict with the Constitution.",
+     "ja": "最高裁判所には9人の判事がいて、大統領が指名して上院が承認するんだ。終身、つまり引退するまで務めて、憲法に反する法律を無効にできるんだよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Congress",
+        "e": "🏛️",
+        "facts": [
+         "Makes laws",
+         "House + Senate"
+        ],
+        "c": "#5cc8ff"
+       },
+       {
+        "name": "President",
+        "e": "🦅",
+        "facts": [
+         "Runs the executive",
+         "Can veto bills"
+        ],
+        "c": "#ffd166"
+       },
+       {
+        "name": "Supreme Court",
+        "e": "⚖️",
+        "facts": [
+         "9 justices",
+         "Serve for life"
+        ],
+        "c": "#06d6a0"
+       }
+      ]
+     }
+    },
+    {
+     "text": "The US is federal: power is shared between the national government and 50 states. Each state has its own constitution, governor, legislature and courts, and powers not given to the national government stay with the states or the people.",
+     "ja": "アメリカは連邦制で、権力が国の政府と50の州で分け合われているんだ。それぞれの州に憲法、知事、議会、裁判所があって、国に与えられていない権限は州や人々に残されているんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "50",
+      "label": "states, each with its own gov't",
+      "sub": "plus the federal capital, Washington, D.C.",
+      "emo": "🗺️",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "Americans elect the President indirectly through the Electoral College. Each state gets as many electors as it has members of Congress, and Washington, D.C., gets three, for 538 in total. Winning takes 270.",
+     "ja": "アメリカ人は「選挙人団」を通じて、間接的に大統領を選ぶんだ。各州には連邦議会の議員の数と同じだけの選挙人がいて、首都ワシントンD.C.には3人、合わせて538人だよ。勝つには270人が必要なんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "270",
+      "label": "electoral votes needed to win",
+      "sub": "out of 538",
+      "emo": "🗳️",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "In 48 states, whoever wins the most votes takes all that state's electors; Maine and Nebraska split theirs. So a candidate can win the national popular vote yet lose, which has happened a few times.",
+     "ja": "48の州では、その州でいちばん多く票を取った人が選挙人を全部もらうんだ。メーン州とネブラスカ州は分けているよ。だから、全国の得票数で勝っても負けることがあって、歴史上何回か起きているんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "How a president is chosen",
+      "rows": [
+       [
+        "Primaries",
+        "parties pick candidates",
+        "#b9a4ff"
+       ],
+       [
+        "Election Day",
+        "November, every 4 years",
+        "#5cc8ff"
+       ],
+       [
+        "Electors",
+        "each state's result counts",
+        "#ffd166"
+       ],
+       [
+        "270 votes",
+        "a majority wins",
+        "#06d6a0"
+       ],
+       [
+        "Inauguration",
+        "20 January",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Supporters say the system protects smaller states and the federal balance; critics say every vote should count equally nationwide. Changing it would take a constitutional amendment, which is hard to pass.",
+     "ja": "支持する人は、この制度は小さな州や連邦のバランスを守ると言っていて、批判する人は、全国でどの票も同じ重さで数えるべきだと言っているよ。変えるには憲法の修正が必要で、それはとても難しいんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Supporters say",
+      "l1": [
+       "Protects small states",
+       "Keeps federal balance"
+      ],
+      "t2": "Critics say",
+      "l2": [
+       "Votes should be equal",
+       "Popular vote can lose"
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "How many members are in the US Senate?",
+     [
+      "50",
+      "100",
+      "435",
+      "538"
+     ],
+     1,
+     "The Senate has 100 members, two per state."
+    ],
+    [
+     "How long is a US President's term?",
+     [
+      "2 years",
+      "6 years",
+      "4 years",
+      "Life"
+     ],
+     2,
+     "Presidents serve four-year terms and can be elected at most twice."
+    ],
+    [
+     "How many justices sit on the US Supreme Court?",
+     [
+      "Nine",
+      "Five",
+      "Fifteen",
+      "Twelve"
+     ],
+     0,
+     "The US Supreme Court has nine justices."
+    ],
+    [
+     "How many electoral votes does a candidate need to win?",
+     [
+      "538",
+      "435",
+      "100",
+      "270"
+     ],
+     3,
+     "There are 538 electors, so 270 is a majority."
+    ],
+    [
+     "What does federalism mean in the US?",
+     [
+      "Power shared between national and state governments",
+      "One party rules all states",
+      "States have no powers",
+      "The President picks governors"
+     ],
+     0,
+     "Power is shared between the national government and 50 states."
+    ]
+   ]
+  },
+  {
+   "id": "po_uk",
+   "ch": "Systems around the world",
+   "title": "The United Kingdom",
+   "icon": "chat",
+   "blurb": "The UK has one of the world's oldest parliaments and no single written constitution. Let's see how its system works.",
+   "blurb_ja": "イギリスには世界でもとても古い議会があって、ひとつにまとまった憲法の文書がないんだ。そのしくみを見てみよう。",
+   "beats": [
+    {
+     "text": "The United Kingdom is a constitutional monarchy and a parliamentary democracy. Its Parliament at Westminster in London is often called the \"Mother of Parliaments\" because many countries copied its model.",
+     "ja": "イギリスは立憲君主制で、議院内閣制の民主主義国なんだ。ロンドンのウェストミンスターにある議会は、たくさんの国がそのしくみをまねたから「議会の母」とよく呼ばれているよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Westminster",
+        "e": "🕰️",
+        "facts": [
+         "UK Parliament, London",
+         "A model for many"
+        ],
+        "c": "#b9a4ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Parliament has three parts: the House of Commons, the House of Lords and the monarch. A bill becomes law only when both houses pass it and it receives Royal Assent.",
+     "ja": "議会は3つの部分からなっているんだ。庶民院(下院)、貴族院(上院)、そして君主だよ。法案は両院で可決されて、国王の裁可を受けてはじめて法律になるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Parts of Parliament",
+      "rows": [
+       [
+        "House of Commons",
+        "650 elected MPs",
+        "#06d6a0"
+       ],
+       [
+        "House of Lords",
+        "appointed, not elected",
+        "#ef476f"
+       ],
+       [
+        "The monarch",
+        "gives Royal Assent",
+        "#ffd166"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "The House of Commons has 650 Members of Parliament, each elected by one constituency using first-past-the-post. A general election must be held at least every five years.",
+     "ja": "庶民院には650人の国会議員がいて、それぞれ1つの選挙区から小選挙区制で選ばれるんだ。総選挙は少なくとも5年に1回は行わなきゃいけないよ。",
+     "visual": {
+      "type": "stat",
+      "big": "650",
+      "label": "MPs in the House of Commons",
+      "sub": "one for each constituency",
+      "emo": "🟩",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "The House of Lords is not elected. Most members are appointed for life, plus 26 Church of England bishops; since 2026, no one sits there by inherited title. The Lords review bills and suggest changes.",
+     "ja": "貴族院は選挙で選ばれないんだ。ほとんどのメンバーは一代限りで任命された人で、ほかにイングランド国教会の主教が26人いるよ。2026年からは、受け継いだ爵位で議席を持つ人はいなくなったんだ。貴族院は法案を見直して修正を提案するんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Commons",
+      "l1": [
+       "650 elected MPs",
+       "Forms the government",
+       "Has the final say"
+      ],
+      "t2": "Lords",
+      "l2": [
+       "Appointed, not elected",
+       "Reviews bills",
+       "Can delay, not block"
+      ]
+     }
+    },
+    {
+     "text": "The Commons has the final word. Under the Parliament Acts of 1911 and 1949, the Lords can delay most bills for about a year but cannot block them, and can only briefly delay money bills.",
+     "ja": "最後に決めるのは庶民院なんだ。1911年と1949年の議会法で、貴族院はほとんどの法案をだいたい1年遅らせることはできても止めることはできず、お金に関する法案はほんの少ししか遅らせられないんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "~1 year",
+      "label": "the most the Lords can delay",
+      "sub": "Parliament Acts of 1911 and 1949",
+      "emo": "⏳",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "The Prime Minister is not elected separately. The monarch appoints whoever can command the confidence of the Commons, normally the leader of the largest party. The PM and Cabinet ministers sit in Parliament.",
+     "ja": "首相は別に選挙で選ばれるわけじゃないんだ。君主が、庶民院の信任を得られる人、ふつうは最大政党のリーダーを任命するんだよ。首相と大臣たちは議会の議員なんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Forming a government",
+      "rows": [
+       [
+        "General election",
+        "650 MPs elected",
+        "#06d6a0"
+       ],
+       [
+        "Confidence",
+        "who can win Commons votes?",
+        "#5cc8ff"
+       ],
+       [
+        "Monarch appoints",
+        "the Prime Minister",
+        "#ffd166"
+       ],
+       [
+        "PM picks Cabinet",
+        "ministers from Parliament",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "The monarch is head of state but stays politically neutral. By convention, Royal Assent is always given; the last refusal was by Queen Anne in 1708. The monarch also opens Parliament with a speech written by the government.",
+     "ja": "君主は国家元首だけど、政治的には中立を守っているんだ。慣習として国王の裁可はいつも与えられていて、最後に拒否したのは1708年のアン女王なんだよ。君主は政府が書いた演説で議会の開会も行うんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "1708",
+      "label": "last time Royal Assent was refused",
+      "sub": "by Queen Anne, on a Scottish Militia Bill",
+      "emo": "👑",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "The UK has no single constitutional document. Its constitution is made of Acts of Parliament, court rulings, conventions (unwritten rules everyone follows) and historic texts like Magna Carta.",
+     "ja": "イギリスにはひとつにまとまった憲法の文書がないんだ。憲法は、議会の法律、裁判所の判決、慣習(みんなが守る書かれていないルール)、マグナ・カルタみたいな歴史的な文書でできているよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Where the UK rules live",
+      "rows": [
+       [
+        "Acts of Parliament",
+        "e.g. Bill of Rights 1689",
+        "#5cc8ff"
+       ],
+       [
+        "Court rulings",
+        "common law",
+        "#06d6a0"
+       ],
+       [
+        "Conventions",
+        "unwritten rules",
+        "#ffd166"
+       ],
+       [
+        "Historic texts",
+        "e.g. Magna Carta 1215",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "A key idea is parliamentary sovereignty: Parliament can make or change any law, and no Parliament can bind a future one. Supporters value this flexibility; critics worry that rights rest on ordinary laws.",
+     "ja": "大事な考え方が「議会主権」なんだ。議会はどんな法律でも作ったり変えたりできて、今の議会が将来の議会をしばることはできないんだよ。支持する人はその柔軟さを評価していて、批判する人は権利がふつうの法律に頼っていることを心配しているんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "議会主権",
+        "gikai shuken",
+        "Parliament is supreme",
+        "ぎかいしゅけん"
+       ],
+       [
+        "庶民院",
+        "shominin",
+        "House of Commons",
+        "しょみんいん"
+       ],
+       [
+        "貴族院",
+        "kizokuin",
+        "House of Lords",
+        "きぞくいん"
+       ],
+       [
+        "首相",
+        "shushō",
+        "prime minister",
+        "しゅしょう"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Since 1999, Scotland, Wales and Northern Ireland have had their own elected parliaments or assemblies with powers over areas like health and education, while the UK Parliament handles matters such as defence.",
+     "ja": "1999年から、スコットランド、ウェールズ、北アイルランドには、それぞれ選挙で選ばれた議会があって、医療や教育みたいな分野の権限を持っているんだ。国防みたいなことはイギリス全体の議会が担当しているよ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "1215",
+        "Magna Carta"
+       ],
+       [
+        "1689",
+        "Bill of Rights"
+       ],
+       [
+        "1708",
+        "Last refusal of Royal Assent"
+       ],
+       [
+        "1911",
+        "Parliament Act limits the Lords"
+       ],
+       [
+        "1999",
+        "Devolved parliaments open"
+       ],
+       [
+        "2026",
+        "Hereditary seats end"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "How many MPs sit in the House of Commons?",
+     [
+      "435",
+      "465",
+      "650",
+      "100"
+     ],
+     2,
+     "The House of Commons has 650 MPs, one per constituency."
+    ],
+    [
+     "What must a bill receive from the monarch to become law?",
+     [
+      "A veto",
+      "Royal Assent",
+      "A referendum",
+      "A court ruling"
+     ],
+     1,
+     "A bill becomes law when both houses pass it and it receives Royal Assent."
+    ],
+    [
+     "Whom does the monarch appoint as Prime Minister?",
+     [
+      "Whoever can command the confidence of the Commons",
+      "The winner of a separate national vote",
+      "The oldest MP",
+      "Whoever the Lords choose"
+     ],
+     0,
+     "The PM is whoever can command the confidence of the Commons, normally the largest party's leader."
+    ],
+    [
+     "When was Royal Assent last refused?",
+     [
+      "1215",
+      "1911",
+      "1999",
+      "1708"
+     ],
+     3,
+     "Queen Anne was the last monarch to refuse Royal Assent, in 1708."
+    ],
+    [
+     "What is parliamentary sovereignty?",
+     [
+      "Courts can cancel any law",
+      "Parliament can make or change any law",
+      "The monarch rules alone",
+      "Regions control defence"
+     ],
+     1,
+     "Parliament can make or change any law, and cannot bind a future Parliament."
+    ]
+   ]
+  },
+  {
+   "id": "po_parlpres",
+   "ch": "Systems around the world",
+   "title": "Parliamentary vs presidential",
+   "icon": "gauge",
+   "blurb": "Democracies mostly come in two big designs. Let's compare parliamentary and presidential systems, and the mix in between.",
+   "blurb_ja": "民主主義のしくみは、おもに2つの大きな形に分かれるんだ。議院内閣制と大統領制、そしてその間の形を比べてみよう。",
+   "beats": [
+    {
+     "text": "In a parliamentary system, like Japan, the UK, Germany or India, voters elect the legislature, and the head of government, usually called the prime minister, comes from it and needs its support.",
+     "ja": "議院内閣制では、日本やイギリスやドイツやインドみたいに、有権者が議会を選んで、政府のトップ、ふつう首相って呼ばれる人は議会から出てきて、議会の支持が必要なんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Parliamentary system",
+      "rows": [
+       [
+        "Voters elect",
+        "the legislature",
+        "#06d6a0"
+       ],
+       [
+        "Legislature backs",
+        "a prime minister",
+        "#5cc8ff"
+       ],
+       [
+        "PM forms",
+        "a cabinet of members",
+        "#ffd166"
+       ],
+       [
+        "Lose support",
+        "resign or new election",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "In a presidential system, like the US, Brazil or Mexico, voters elect the president separately from the legislature, for a fixed term. The president leads the government and is usually also head of state.",
+     "ja": "大統領制では、アメリカやブラジルやメキシコみたいに、有権者が議会とは別に、決まった任期で大統領を選ぶんだ。大統領は政府を率いて、ふつうは国家元首でもあるんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Presidential system",
+      "rows": [
+       [
+        "Voters elect",
+        "the legislature",
+        "#06d6a0"
+       ],
+       [
+        "Voters also elect",
+        "the president",
+        "#ffd166"
+       ],
+       [
+        "Fixed terms",
+        "both serve set periods",
+        "#5cc8ff"
+       ],
+       [
+        "Kept apart",
+        "neither easily removes the other",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Parliamentary systems often split two jobs. The head of state, a monarch or a mostly ceremonial president, represents the nation, while the prime minister runs the government.",
+     "ja": "議院内閣制では、2つの仕事が分かれていることが多いんだ。君主や儀礼的な大統領みたいな国家元首が国を代表して、首相が政府を動かすんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Head of state",
+      "l1": [
+       "Represents the nation",
+       "Mostly ceremonial",
+       "Ex: UK monarch"
+      ],
+      "t2": "Head of gov't",
+      "l2": [
+       "Runs the government",
+       "Leads the cabinet",
+       "Ex: prime minister"
+      ]
+     }
+    },
+    {
+     "text": "A key difference is how leaders can be removed. A prime minister can fall after losing a confidence vote. A president normally serves the full term and can only be removed through impeachment for serious wrongdoing.",
+     "ja": "大きな違いは、リーダーをどうやめさせられるかなんだ。首相は信任の投票に負けると退くことがあるよ。大統領はふつう任期を全うして、重大な不正があったときの弾劾でしかやめさせられないんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Parliamentary",
+      "l1": [
+       "PM from legislature",
+       "Can fall any time",
+       "Powers joined"
+      ],
+      "t2": "Presidential",
+      "l2": [
+       "Separately elected",
+       "Fixed term",
+       "Powers separate"
+      ]
+     }
+    },
+    {
+     "text": "Supporters of parliamentary systems say they are flexible: an unpopular government can be replaced quickly, and the government can usually pass its plans because it has a majority in the legislature.",
+     "ja": "議院内閣制を支持する人は、柔軟だって言うんだ。人気のない政府はすぐに交代できるし、政府は議会で多数を持っているから、ふつうは計画を通しやすいんだよ。"
+    },
+    {
+     "text": "Supporters of presidential systems say voters choose their leader directly, fixed terms bring stability, and a separate legislature keeps a strong check on the president.",
+     "ja": "大統領制を支持する人は、有権者がリーダーを直接選べて、決まった任期が安定をもたらして、別の議会が大統領をしっかりチェックできるって言うよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Parliamentary +",
+      "l1": [
+       "Flexible",
+       "Quick change of leader",
+       "Easier to pass plans"
+      ],
+      "t2": "Presidential +",
+      "l2": [
+       "Leader chosen directly",
+       "Fixed-term stability",
+       "Strong separate checks"
+      ]
+     }
+    },
+    {
+     "text": "Each has risks too. Critics say parliamentary governments with big majorities face few checks, while presidential systems can stall in gridlock when the president and legislature are controlled by rival parties.",
+     "ja": "どちらにもリスクがあるんだ。批判する人は、議院内閣制で大きな多数を持つ政府はチェックが少ないと言うし、大統領制では大統領と議会が対立する政党に握られると、何も決まらない「膠着状態」になりやすいと言うよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "議院内閣制",
+        "giin naikakusei",
+        "parliamentary system",
+        "ぎいんないかくせい"
+       ],
+       [
+        "大統領制",
+        "daitōryōsei",
+        "presidential system",
+        "だいとうりょうせい"
+       ],
+       [
+        "不信任",
+        "fushinnin",
+        "no confidence",
+        "ふしんにん"
+       ],
+       [
+        "弾劾",
+        "dangai",
+        "impeachment",
+        "だんがい"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Some countries mix the two. In France's semi-presidential system, a directly elected president shares power with a prime minister who needs the support of the National Assembly.",
+     "ja": "2つを混ぜた国もあるんだ。フランスの半大統領制では、直接選ばれた大統領が、国民議会の支持が必要な首相と権力を分け合っているんだよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "France",
+        "e": "🗼",
+        "facts": [
+         "Elected president",
+         "PM needs Assembly"
+        ],
+        "c": "#5cc8ff"
+       },
+       {
+        "name": "Japan's towns",
+        "e": "🏯",
+        "facts": [
+         "Elected governor",
+         "Elected assembly"
+        ],
+        "c": "#ff9ecf"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Japan itself uses both ideas: a parliamentary system nationally, but directly elected governors and mayors locally, which works more like a presidential system.",
+     "ja": "日本も両方の考えを使っているんだ。国では議院内閣制だけど、地方では知事や市町村長を直接選んでいて、こっちは大統領制に近いはたらき方をしているよ。"
+    },
+    {
+     "text": "Neither design is simply better. How well a system works also depends on a country's history, party system, courts, media and how much citizens take part.",
+     "ja": "どちらのしくみがただ単に優れているわけじゃないんだ。うまくいくかどうかは、その国の歴史、政党のあり方、裁判所、メディア、そして市民がどれくらい参加するかにもよるんだよ。"
+    }
+   ],
+   "quiz": [
+    [
+     "In a parliamentary system, the prime minister...",
+     [
+      "is elected separately for a fixed term",
+      "comes from and needs the support of the legislature",
+      "is always a monarch",
+      "can never be removed"
+     ],
+     1,
+     "The PM comes from the legislature and needs its support."
+    ],
+    [
+     "Which country has a presidential system?",
+     [
+      "Japan",
+      "United Kingdom",
+      "India",
+      "Brazil"
+     ],
+     3,
+     "Brazil, like the US and Mexico, elects its president separately."
+    ],
+    [
+     "How is a president usually removed before the term ends?",
+     [
+      "By losing a confidence vote",
+      "By the head of state",
+      "Through impeachment",
+      "By a newspaper poll"
+     ],
+     2,
+     "Presidents can normally only be removed through impeachment for serious wrongdoing."
+    ],
+    [
+     "What system does France use?",
+     [
+      "Semi-presidential",
+      "Absolute monarchy",
+      "Direct democracy",
+      "Theocracy"
+     ],
+     0,
+     "France mixes an elected president with a prime minister who needs the Assembly's support."
+    ],
+    [
+     "What problem can presidential systems face?",
+     [
+      "No elections ever",
+      "Too many monarchs",
+      "Gridlock between rival branches",
+      "No legislature at all"
+     ],
+     2,
+     "When rival parties control the presidency and legislature, they can stall in gridlock."
+    ]
+   ]
+  },
+  {
+   "id": "po_voting",
+   "ch": "Elections",
+   "title": "Voting systems",
+   "icon": "ballot",
+   "blurb": "The same votes can produce different results depending on the rules. Let's compare the main ways countries turn votes into seats.",
+   "blurb_ja": "同じ票でも、ルールによって結果が変わることがあるんだ。票を議席に変えるおもなやり方を比べてみよう。",
+   "beats": [
+    {
+     "text": "An electoral system is the set of rules that turns votes into seats or winners. The choice matters: the same votes counted under different systems can produce quite different parliaments.",
+     "ja": "選挙制度は、票を議席や当選者に変えるルールのことなんだ。この選び方が大事で、同じ票でも違う制度で数えると、かなり違う議会になることがあるんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Main voting systems",
+      "rows": [
+       [
+        "First-past-the-post",
+        "most votes in a district wins",
+        "#5cc8ff"
+       ],
+       [
+        "Proportional (PR)",
+        "seats match vote shares",
+        "#ff9ecf"
+       ],
+       [
+        "Mixed",
+        "some of each",
+        "#ffd166"
+       ],
+       [
+        "Ranked choice",
+        "voters rank candidates",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "In first-past-the-post, the country is divided into districts and the candidate with the most votes in each wins, even without a majority. The UK House of Commons, the US Congress, Canada and India use it.",
+     "ja": "小選挙区制では、国をいくつもの選挙区に分けて、それぞれでいちばん多く票を取った候補者が、過半数がなくても当選するんだ。イギリスの庶民院、アメリカ議会、カナダ、インドが使っているよ。",
+     "visual": {
+      "type": "bars",
+      "title": "FPTP: one district",
+      "rows": [
+       [
+        "Candidate A",
+        40,
+        "#5cc8ff",
+        "40% wins"
+       ],
+       [
+        "Candidate B",
+        35,
+        "#ff9ecf",
+        "35%"
+       ],
+       [
+        "Candidate C",
+        25,
+        "#ffd166",
+        "25%"
+       ]
+      ],
+      "foot": "A wins the seat though 60% voted otherwise"
+     }
+    },
+    {
+     "text": "Supporters say first-past-the-post is simple, links each area to one representative and often produces clear single-party governments. Critics say many votes are \"wasted\" and seat totals can differ greatly from vote shares.",
+     "ja": "支持する人は、小選挙区制はわかりやすくて、地域ごとに1人の代表がいて、1つの政党によるはっきりした政府ができやすいと言うんだ。批判する人は、「死票」が多くて、議席の数が得票の割合と大きくずれることがあると言うよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "FPTP pros",
+      "l1": [
+       "Simple to count",
+       "One local rep",
+       "Clear majorities"
+      ],
+      "t2": "FPTP cons",
+      "l2": [
+       "Many wasted votes",
+       "Seats ≠ vote share",
+       "Favors big parties"
+      ]
+     }
+    },
+    {
+     "text": "Political scientists note that first-past-the-post tends to favor two large parties, an observation called Duverger's law, after the French scholar Maurice Duverger.",
+     "ja": "政治学者たちは、小選挙区制は2つの大きな政党に有利になりやすいと指摘していて、これはフランスの学者モーリス・デュヴェルジェの名前をとって「デュヴェルジェの法則」と呼ばれているんだ。"
+    },
+    {
+     "text": "In proportional representation, parties win seats in proportion to their share of the vote: about 30% of votes means about 30% of seats. The Netherlands and many European countries use party-list PR.",
+     "ja": "比例代表制では、政党は得票の割合に応じて議席を得るんだ。だいたい30%の票なら、だいたい30%の議席だよ。オランダやヨーロッパの多くの国が、政党の名簿を使う比例代表制を使っているんだ。",
+     "visual": {
+      "type": "bars",
+      "title": "PR: votes become seats",
+      "rows": [
+       [
+        "Party A",
+        40,
+        "#5cc8ff",
+        "40% → 40%"
+       ],
+       [
+        "Party B",
+        35,
+        "#ff9ecf",
+        "35% → 35%"
+       ],
+       [
+        "Party C",
+        25,
+        "#ffd166",
+        "25% → 25%"
+       ]
+      ],
+      "foot": "seat shares closely follow vote shares"
+     }
+    },
+    {
+     "text": "Supporters say PR is fairer to smaller parties and reflects voters' views closely. Critics say it often leads to coalition bargaining and weaker local links. Many countries set a minimum vote share, such as 5% in Germany.",
+     "ja": "支持する人は、比例代表制は小さな政党にも公平で、有権者の考えをよく反映すると言うんだ。批判する人は、連立の駆け引きが増えて、地域とのつながりが弱くなると言うよ。ドイツの5%みたいに、議席を得るための最低得票率を決めている国も多いんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "PR pros",
+      "l1": [
+       "Seats match votes",
+       "Room for small parties",
+       "Fewer wasted votes"
+      ],
+      "t2": "PR cons",
+      "l2": [
+       "Coalition bargaining",
+       "Weaker local links",
+       "Many small parties"
+      ]
+     }
+    },
+    {
+     "text": "Mixed systems combine both. In Japan's House of Representatives, voters get two ballots: 289 members are elected in single-seat districts and 176 by proportional representation in 11 regional blocks.",
+     "ja": "混合制は両方を組み合わせたものだよ。日本の衆議院では、有権者は2枚の投票用紙をもらうんだ。289人が小選挙区で、176人が11のブロックの比例代表で選ばれるんだよ。",
+     "visual": {
+      "type": "bars",
+      "title": "Japan's lower house: 465",
+      "rows": [
+       [
+        "Single-seat districts",
+        289,
+        "#5cc8ff",
+        "289"
+       ],
+       [
+        "PR (11 blocks)",
+        176,
+        "#ff9ecf",
+        "176"
+       ]
+      ],
+      "foot": "two ballots: one for a person, one for a party"
+     }
+    },
+    {
+     "text": "Japan's version is called parallel voting: the two parts are counted separately, unlike Germany's system, where list seats top up district results so totals match vote shares.",
+     "ja": "日本のやり方は「並立制」と呼ばれていて、2つの部分は別々に数えられるんだ。ドイツのしくみでは、名簿の議席で選挙区の結果を補って、全体が得票の割合に合うようにしているから、そこが違うんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "小選挙区制",
+        "shōsenkyoku-sei",
+        "single-seat districts",
+        "しょうせんきょくせい"
+       ],
+       [
+        "比例代表制",
+        "hirei daihyō-sei",
+        "proportional rep.",
+        "ひれいだいひょうせい"
+       ],
+       [
+        "並立制",
+        "heiritsu-sei",
+        "parallel system",
+        "へいりつせい"
+       ],
+       [
+        "死票",
+        "shihyō",
+        "wasted vote",
+        "しひょう"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "In ranked-choice voting, voters number candidates in order of preference. If no one has a majority, the last-place candidate is dropped and those ballots move to their next choice, until someone passes 50%.",
+     "ja": "優先順位付き投票では、有権者が候補者に好きな順番で番号をつけるんだ。誰も過半数を取らなかったら、最下位の候補者を外して、その票を次の希望に回して、誰かが50%を超えるまでくり返すんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Ranked-choice count",
+      "rows": [
+       [
+        "Rank",
+        "1, 2, 3 on the ballot",
+        "#5cc8ff"
+       ],
+       [
+        "Count first choices",
+        "anyone over 50%?",
+        "#ffd166"
+       ],
+       [
+        "Drop last place",
+        "move those votes on",
+        "#ef476f"
+       ],
+       [
+        "Repeat",
+        "until someone has a majority",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Australia has used preferential voting for its House of Representatives since 1918, and the US state of Maine uses ranked choice too. France's presidential election instead has two rounds, with a run-off if no one wins a majority.",
+     "ja": "オーストラリアは1918年から下院で優先順位付き投票を使っていて、アメリカのメーン州も使っているんだ。フランスの大統領選挙は代わりに2回投票で、誰も過半数を取らなければ決選投票をするんだよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Australia",
+        "e": "🦘",
+        "facts": [
+         "Preferential voting",
+         "Since 1918"
+        ],
+        "c": "#ffd166"
+       },
+       {
+        "name": "France",
+        "e": "🗼",
+        "facts": [
+         "Two-round voting",
+         "Run-off if needed"
+        ],
+        "c": "#5cc8ff"
+       }
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "Under first-past-the-post, who wins a district?",
+     [
+      "The candidate with the most votes",
+      "Whoever gets 50% in a run-off",
+      "The top name on a party list",
+      "The oldest candidate"
+     ],
+     0,
+     "The candidate with the most votes wins, even without a majority."
+    ],
+    [
+     "In proportional representation, seats are given...",
+     [
+      "to the biggest party only",
+      "by lottery",
+      "in proportion to vote share",
+      "by the head of state"
+     ],
+     2,
+     "Parties win seats in proportion to their share of the vote."
+    ],
+    [
+     "How many members of Japan's House of Representatives come from single-seat districts?",
+     [
+      "176",
+      "289",
+      "248",
+      "465"
+     ],
+     1,
+     "289 come from single-seat districts and 176 from proportional representation."
+    ],
+    [
+     "What happens in ranked-choice voting if no one has a majority?",
+     [
+      "The election is cancelled",
+      "The oldest candidate wins",
+      "Courts decide",
+      "The last-place candidate is dropped and votes move on"
+     ],
+     3,
+     "Last place is dropped and those ballots go to their next choice until someone passes 50%."
+    ],
+    [
+     "What is Duverger's law about?",
+     [
+      "Voting age must be 18",
+      "FPTP tends to favor two big parties",
+      "Kings must sign laws",
+      "PR bans small parties"
+     ],
+     1,
+     "Duverger's law notes that first-past-the-post tends to favor two large parties."
+    ]
+   ]
+  },
+  {
+   "id": "po_ballot",
+   "ch": "Elections",
+   "title": "Voting, parties and coalitions",
+   "icon": "check",
+   "blurb": "Who can vote, how votes stay secret, and how parties team up to govern. Let's look at elections in practice.",
+   "blurb_ja": "誰が投票できるのか、票の秘密がどう守られるのか、政党がどうやって組んで政治をするのか。選挙の実際を見てみよう。",
+   "beats": [
+    {
+     "text": "The right to vote, called suffrage, widened over time. New Zealand became the first self-governing country to give women the vote, in 1893. In Japan, women first voted in the general election of April 1946.",
+     "ja": "投票する権利、つまり「選挙権」は時代とともに広がってきたんだ。1893年、ニュージーランドは自治をしている国として初めて女性に選挙権を与えたよ。日本では、1946年4月の総選挙で女性が初めて投票したんだ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "1856",
+        "Secret ballot in Australia"
+       ],
+       [
+        "1893",
+        "New Zealand: women vote"
+       ],
+       [
+        "1925",
+        "Japan: all men 25+ can vote"
+       ],
+       [
+        "1946",
+        "Japan: women vote"
+       ],
+       [
+        "2016",
+        "Japan: voting age 18"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Japan lowered its voting age from 20 to 18 in 2016; the first national election under the new rule was the House of Councillors election that July. Many other countries also use 18.",
+     "ja": "日本は2016年に選挙権の年齢を20歳から18歳に引き下げたんだ。新しいルールでの最初の国政選挙は、その年の7月の参議院選挙だったよ。18歳にしている国はほかにもたくさんあるんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "18",
+      "label": "voting age in Japan since 2016",
+      "sub": "lowered from 20",
+      "emo": "🎂",
+      "col": "#ff9ecf"
+     }
+    },
+    {
+     "text": "In Japan, registration is automatic: citizens aged 18 or over who have lived in a municipality for three months are added to the voter list and mailed an admission card. In the US, citizens usually must register themselves.",
+     "ja": "日本では選挙人名簿への登録は自動なんだ。18歳以上で、市区町村に3か月以上住んでいる国民は名簿にのって、投票所入場券が郵送されてくるよ。アメリカでは、ふつう自分で有権者登録をしなきゃいけないんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Japan",
+      "l1": [
+       "Automatic registration",
+       "18+, 3 months resident",
+       "Card sent by mail"
+      ],
+      "t2": "United States",
+      "l2": [
+       "Usually self-register",
+       "Rules vary by state"
+      ]
+     }
+    },
+    {
+     "text": "Voting is secret, so no one can pressure or punish you for your choice. The modern secret ballot was pioneered in Australia in 1856, and it is sometimes still called the \"Australian ballot\".",
+     "ja": "投票は秘密なんだ。だから、誰もあなたの選んだ人のことで圧力をかけたり罰したりできないよ。今の秘密投票は1856年にオーストラリアで始まって、今でも「オーストラリア式投票」と呼ばれることがあるんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "選挙権",
+        "senkyoken",
+        "the right to vote",
+        "せんきょけん"
+       ],
+       [
+        "秘密投票",
+        "himitsu tōhyō",
+        "secret ballot",
+        "ひみつとうひょう"
+       ],
+       [
+        "期日前投票",
+        "kijitsuzen tōhyō",
+        "early voting",
+        "きじつぜんとうひょう"
+       ],
+       [
+        "投票所",
+        "tōhyōjo",
+        "polling station",
+        "とうひょうじょ"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "In Japan, voters usually write the candidate's or party's name by hand on the ballot. Elections are usually held on Sundays, and if you're busy you can vote early at an early-voting station.",
+     "ja": "日本では、ふつう投票用紙に候補者や政党の名前を手で書くんだ。選挙はたいてい日曜日に行われて、忙しい人は期日前投票所で前もって投票できるよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Voting day in Japan",
+      "rows": [
+       [
+        "Bring your card",
+        "the admission card by mail",
+        "#ffd166"
+       ],
+       [
+        "Get a ballot",
+        "at the reception desk",
+        "#5cc8ff"
+       ],
+       [
+        "Write a name",
+        "by hand, in a booth",
+        "#06d6a0"
+       ],
+       [
+        "Drop it in",
+        "the ballot box",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Turnout means the share of eligible voters who actually vote. A few countries make voting compulsory: Australia has required it in federal elections since 1924, with small fines for not voting.",
+     "ja": "投票率は、投票できる人のうち実際に投票した人の割合のことだよ。投票を義務にしている国もあって、オーストラリアでは1924年から連邦選挙での投票が義務で、投票しないと少しの罰金があるんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "1924",
+      "label": "Australia makes voting compulsory",
+      "sub": "for federal elections, with small fines",
+      "emo": "🦘",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "A political party is a group of people with shared ideas who run candidates for office. Parties write platforms, often called manifestos, saying what they would do if elected.",
+     "ja": "政党は、考えが近い人たちが集まって、選挙に候補者を出すグループなんだ。政党は、当選したら何をするかを書いた公約、よく「マニフェスト」と呼ばれるものを作るよ。",
+     "visual": {
+      "type": "steps",
+      "title": "What parties do",
+      "rows": [
+       [
+        "Gather people",
+        "with shared views",
+        "#b9a4ff"
+       ],
+       [
+        "Pick candidates",
+        "who run in elections",
+        "#5cc8ff"
+       ],
+       [
+        "Write platforms",
+        "promises, manifestos",
+        "#ffd166"
+       ],
+       [
+        "Govern or oppose",
+        "run or scrutinize gov't",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Parties that form the government are called ruling parties; the others form the opposition. The opposition questions the government, points out problems and offers alternatives, an important part of democracy.",
+     "ja": "政府を作る政党を「与党」、それ以外を「野党」と呼ぶんだ。野党は政府に質問して、問題を指摘して、別の案を出すんだよ。これも民主主義の大切な役割なんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "政党",
+        "seitō",
+        "political party",
+        "せいとう"
+       ],
+       [
+        "与党",
+        "yotō",
+        "ruling party",
+        "よとう"
+       ],
+       [
+        "野党",
+        "yatō",
+        "opposition party",
+        "やとう"
+       ],
+       [
+        "連立",
+        "renritsu",
+        "coalition",
+        "れんりつ"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Some countries have two main parties, others have many. Under proportional representation, it is common for no single party to win a majority of seats.",
+     "ja": "2つの大きな政党がある国もあれば、たくさんの政党がある国もあるんだ。比例代表制では、1つの政党だけで過半数の議席を取れないことがよくあるよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Two-party",
+      "l1": [
+       "Two big parties",
+       "Often with FPTP",
+       "Single-party gov'ts"
+      ],
+      "t2": "Multi-party",
+      "l2": [
+       "Many parties",
+       "Often with PR",
+       "Coalitions common"
+      ]
+     }
+    },
+    {
+     "text": "When no party has a majority, parties may form a coalition, agreeing on a shared program and dividing the ministries. Or a minority government may rule with support from others on key votes.",
+     "ja": "どの政党も過半数を持っていないとき、政党同士が「連立」を組んで、共通の政策に合意して大臣のポストを分け合うことがあるんだ。あるいは、少数派の政府が、大事な採決でほかの政党の協力を得ながら政治をすることもあるよ。",
+     "visual": {
+      "type": "bars",
+      "title": "Example: 100 seats",
+      "rows": [
+       [
+        "Party A",
+        40,
+        "#5cc8ff",
+        "40"
+       ],
+       [
+        "Party B",
+        15,
+        "#ffd166",
+        "15"
+       ],
+       [
+        "A + B coalition",
+        55,
+        "#06d6a0",
+        "55 ✓"
+       ],
+       [
+        "Majority needed",
+        51,
+        "#8d98b3",
+        "51"
+       ]
+      ],
+      "foot": "a made-up example: together A and B can govern"
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "When did Japan lower its voting age to 18?",
+     [
+      "1946",
+      "2016",
+      "1925",
+      "2000"
+     ],
+     1,
+     "Japan lowered the voting age from 20 to 18 in 2016."
+    ],
+    [
+     "Which country first gave women the vote, in 1893?",
+     [
+      "Japan",
+      "United Kingdom",
+      "New Zealand",
+      "Australia"
+     ],
+     2,
+     "New Zealand was the first self-governing country to give women the vote, in 1893."
+    ],
+    [
+     "Why is voting secret?",
+     [
+      "So no one can pressure or punish you for your choice",
+      "To make counting faster",
+      "So only parties know the results",
+      "Because ballots get lost"
+     ],
+     0,
+     "A secret ballot protects voters from pressure or punishment."
+    ],
+    [
+     "What is a coalition?",
+     [
+      "A court ruling",
+      "Parties agreeing to govern together",
+      "A kind of tax",
+      "A single-party government"
+     ],
+     1,
+     "In a coalition, parties agree on a shared program and divide the ministries."
+    ],
+    [
+     "What does the opposition do?",
+     [
+      "Runs the Supreme Court",
+      "Appoints the Emperor",
+      "Counts the votes",
+      "Questions the government and offers alternatives"
+     ],
+     3,
+     "The opposition questions the government, points out problems and offers alternatives."
+    ]
+   ]
+  },
+  {
+   "id": "po_un",
+   "ch": "The world",
+   "title": "The United Nations",
+   "icon": "globe",
+   "blurb": "After World War II, countries built the United Nations to keep the peace. Let's see how it is organized and what it does.",
+   "blurb_ja": "第二次世界大戦のあと、国々は平和を守るために国際連合を作ったんだ。どんなしくみで、何をしているのかを見てみよう。",
+   "beats": [
+    {
+     "text": "The UN Charter was signed in San Francisco in June 1945 and came into force on 24 October 1945, now celebrated as UN Day. It replaced the League of Nations, which had failed to prevent World War II.",
+     "ja": "国連憲章は1945年6月にサンフランシスコで署名されて、1945年10月24日に発効したんだ。この日は今「国連デー」として祝われているよ。国連は、第二次世界大戦を防げなかった国際連盟に代わるものだったんだ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "1920",
+        "League of Nations begins"
+       ],
+       [
+        "1945",
+        "UN Charter signed, in force"
+       ],
+       [
+        "1948",
+        "Human rights declaration"
+       ],
+       [
+        "1956",
+        "Japan joins as 80th member"
+       ],
+       [
+        "2011",
+        "South Sudan: 193rd member"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Its main goals are to keep international peace and security, develop friendly relations among nations, promote human rights and help solve economic, social and humanitarian problems.",
+     "ja": "国連のおもな目的は、国際の平和と安全を守ること、国と国の友好関係を育てること、人権を広めること、そして経済や社会や人道の問題を解決する手助けをすることなんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "UN goals",
+      "rows": [
+       [
+        "Peace and security",
+        "prevent and end wars",
+        "#5cc8ff"
+       ],
+       [
+        "Friendly relations",
+        "nations working together",
+        "#06d6a0"
+       ],
+       [
+        "Human rights",
+        "dignity for every person",
+        "#ff9ecf"
+       ],
+       [
+        "Development and aid",
+        "food, health, disasters",
+        "#ffd166"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "The UN started with 51 member countries and now has 193. Its headquarters is in New York. Japan joined on 18 December 1956 as the 80th member.",
+     "ja": "国連は51か国で始まって、今は193か国が加盟しているんだ。本部はニューヨークにあるよ。日本は1956年12月18日に80番目の加盟国になったんだ。",
+     "visual": {
+      "type": "bars",
+      "title": "UN member states",
+      "rows": [
+       [
+        "1945",
+        51,
+        "#8ecae6",
+        "51"
+       ],
+       [
+        "1956 (Japan joins)",
+        80,
+        "#ff9ecf",
+        "80"
+       ],
+       [
+        "Today",
+        193,
+        "#5cc8ff",
+        "193"
+       ]
+      ],
+      "foot": "headquarters: New York"
+     }
+    },
+    {
+     "text": "In the General Assembly, every member has one vote, whether large or small. It debates world issues and passes resolutions, but most of them are recommendations, not binding law.",
+     "ja": "総会では、大きな国も小さな国も、どの加盟国も1票を持っているんだ。世界の問題を話し合って決議を採択するけど、そのほとんどは勧告で、法的な拘束力はないんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "1 vote",
+      "label": "per country, General Assembly",
+      "sub": "193 members, large or small",
+      "emo": "🌐",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "The Security Council has 15 members and the main responsibility for peace. Its decisions can be binding on all members, and it can approve sanctions or peacekeeping missions.",
+     "ja": "安全保障理事会は15か国で構成されていて、平和を守るおもな責任を持っているんだ。安保理の決定は全加盟国をしばることができて、制裁や平和維持活動を承認できるんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "国際連合",
+        "kokusai rengō",
+        "United Nations",
+        "こくさいれんごう"
+       ],
+       [
+        "総会",
+        "sōkai",
+        "General Assembly",
+        "そうかい"
+       ],
+       [
+        "安全保障理事会",
+        "anzen hoshō rijikai",
+        "Security Council",
+        "あんぜんほしょうりじかい"
+       ],
+       [
+        "拒否権",
+        "kyohiken",
+        "veto power",
+        "きょひけん"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Five are permanent members: China, France, Russia, the United Kingdom and the United States. The other ten are elected for two-year terms. Each permanent member can veto substantive decisions.",
+     "ja": "そのうち5か国は常任理事国で、中国、フランス、ロシア、イギリス、アメリカなんだ。残りの10か国は2年の任期で選ばれるよ。常任理事国はそれぞれ、重要な決定に「拒否権」を使えるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Security Council (15)",
+      "rows": [
+       [
+        "China",
+        "permanent, veto",
+        "#ef476f"
+       ],
+       [
+        "France",
+        "permanent, veto",
+        "#5cc8ff"
+       ],
+       [
+        "Russia",
+        "permanent, veto",
+        "#ffd166"
+       ],
+       [
+        "United Kingdom",
+        "permanent, veto",
+        "#b9a4ff"
+       ],
+       [
+        "United States",
+        "permanent, veto",
+        "#06d6a0"
+       ],
+       [
+        "10 elected members",
+        "2-year terms, no veto",
+        "#8d98b3"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Supporters say the veto keeps the major powers inside the UN and forces compromise; critics say a single veto can block action. Ideas for reforming the Council are debated, but changing the Charter is difficult.",
+     "ja": "支持する人は、拒否権があるから大国が国連にとどまって、妥協が生まれると言うんだ。批判する人は、1か国の拒否権で行動が止まってしまうと言うよ。安保理を改革する案は議論されているけど、憲章を変えるのは難しいんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Veto: for",
+      "l1": [
+       "Keeps big powers in",
+       "Forces compromise"
+      ],
+      "t2": "Veto: against",
+      "l2": [
+       "One can block action",
+       "Only 5 hold it"
+      ]
+     }
+    },
+    {
+     "text": "Other main bodies include the Secretariat, led by the Secretary-General; the International Court of Justice in The Hague, which settles disputes between countries; and the Economic and Social Council.",
+     "ja": "ほかのおもな機関には、事務総長が率いる事務局、国と国との争いを解決するオランダ・ハーグの国際司法裁判所、そして経済社会理事会があるよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Secretariat",
+        "e": "🗂️",
+        "facts": [
+         "Led by Sec.-General",
+         "Runs daily work"
+        ],
+        "c": "#5cc8ff"
+       },
+       {
+        "name": "Int'l Court (ICJ)",
+        "e": "⚖️",
+        "facts": [
+         "In The Hague",
+         "Disputes of states"
+        ],
+        "c": "#ffd166"
+       },
+       {
+        "name": "ECOSOC",
+        "e": "🤝",
+        "facts": [
+         "Economic, social",
+         "Links agencies"
+        ],
+        "c": "#06d6a0"
+       }
+      ]
+     }
+    },
+    {
+     "text": "The UN family includes many agencies: the World Health Organization fights disease, UNICEF helps children, UNESCO protects heritage and education, and the World Food Programme delivers food aid.",
+     "ja": "国連のなかまには、たくさんの機関があるんだ。世界保健機関、WHOは病気と戦って、ユニセフは子どもを助けて、ユネスコは文化遺産や教育を守って、世界食糧計画、WFPは食料を届けているよ。"
+    },
+    {
+     "text": "Japan takes part in many ways: it has been elected to the Security Council more often than most countries, is one of the UN's largest funders, and hosts the United Nations University in Tokyo.",
+     "ja": "日本もいろいろな形で参加しているんだ。安保理の非常任理事国に選ばれた回数はほとんどの国より多くて、国連に最もお金を出している国のひとつで、東京には国連大学もあるんだよ。"
+    }
+   ],
+   "quiz": [
+    [
+     "When did the UN Charter come into force?",
+     [
+      "24 October 1945",
+      "1 January 1950",
+      "18 December 1956",
+      "11 November 1918"
+     ],
+     0,
+     "It came into force on 24 October 1945, now UN Day."
+    ],
+    [
+     "How many member states does the UN have?",
+     [
+      "51",
+      "80",
+      "193",
+      "200"
+     ],
+     2,
+     "The UN started with 51 members and now has 193."
+    ],
+    [
+     "Which is NOT a permanent member of the Security Council?",
+     [
+      "France",
+      "China",
+      "Russia",
+      "Japan"
+     ],
+     3,
+     "The five permanent members are China, France, Russia, the UK and the US."
+    ],
+    [
+     "In the General Assembly, each country has...",
+     [
+      "votes by population",
+      "one vote",
+      "no vote",
+      "votes by money given"
+     ],
+     1,
+     "Every member has one vote, whether large or small."
+    ],
+    [
+     "Where is the International Court of Justice?",
+     [
+      "The Hague",
+      "New York",
+      "Geneva",
+      "Tokyo"
+     ],
+     0,
+     "The ICJ, which settles disputes between countries, sits in The Hague."
+    ]
+   ]
+  },
+  {
+   "id": "po_global",
+   "ch": "The world",
+   "title": "Regional groups and diplomacy",
+   "icon": "plane",
+   "blurb": "Countries also cooperate in smaller groups and through diplomats and treaties. Let's look at the EU, the G7, ASEAN and how agreements are made.",
+   "blurb_ja": "国々は、小さなグループや外交官や条約を通じても協力しているんだ。EU、G7、アセアン、そして約束がどうやって結ばれるのかを見てみよう。",
+   "beats": [
+    {
+     "text": "The European Union grew from the European Coal and Steel Community, agreed in 1951 by six countries to tie their industries together after World War II. The EU itself was created in 1993 by the Maastricht Treaty.",
+     "ja": "ヨーロッパ連合、EUは、第二次世界大戦のあと、6か国が産業を結びつけるために1951年に合意した「ヨーロッパ石炭鉄鋼共同体」から育ったんだ。EUそのものは、1993年にマーストリヒト条約で作られたんだよ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "1951",
+        "6 nations form coal & steel group"
+       ],
+       [
+        "1957",
+        "Treaty of Rome"
+       ],
+       [
+        "1993",
+        "Maastricht Treaty creates the EU"
+       ],
+       [
+        "1999",
+        "The euro is launched"
+       ],
+       [
+        "2002",
+        "Euro coins and notes"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Today the EU has 27 member countries. They share a single market where goods, services, money and people move freely, and many of them use a common currency, the euro.",
+     "ja": "今、EUには27の加盟国があるんだ。物やサービス、お金、人が自由に行き来できるひとつの市場を共有していて、多くの国が共通の通貨ユーロを使っているよ。",
+     "visual": {
+      "type": "stat",
+      "big": "27",
+      "label": "member countries of the EU",
+      "sub": "many share the euro currency",
+      "emo": "🇪🇺",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "The European Parliament is directly elected by EU citizens every five years. The European Commission proposes laws, and the Council of the EU, made up of national ministers, decides on them together with Parliament.",
+     "ja": "欧州議会はEUの市民が5年ごとに直接選ぶんだ。欧州委員会が法律を提案して、各国の大臣でできているEU理事会が、欧州議会と一緒にそれを決めるんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "How the EU decides",
+      "rows": [
+       [
+        "Commission",
+        "proposes laws",
+        "#ffd166"
+       ],
+       [
+        "Parliament",
+        "elected; amends and votes",
+        "#5cc8ff"
+       ],
+       [
+        "Council of the EU",
+        "national ministers vote",
+        "#06d6a0"
+       ],
+       [
+        "Court of Justice",
+        "interprets EU law",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "The G7 is an informal group of seven large advanced economies: Canada, France, Germany, Italy, Japan, the United Kingdom and the United States, with the EU also taking part.",
+     "ja": "G7は、7つの大きな先進国の非公式なグループなんだ。カナダ、フランス、ドイツ、イタリア、日本、イギリス、アメリカで、EUも参加しているよ。",
+     "visual": {
+      "type": "stat",
+      "big": "G7",
+      "label": "leaders meet at a yearly summit",
+      "sub": "Japan hosted in Hiroshima in 2023",
+      "emo": "🤝",
+      "col": "#ff9ecf"
+     }
+    },
+    {
+     "text": "G7 leaders have met each year since a first summit in France in 1975, and members take turns hosting; Japan hosted in Hiroshima in 2023. The larger G20 adds major economies such as China, India and Brazil.",
+     "ja": "G7のリーダーたちは、1975年にフランスで開かれた最初のサミットから毎年集まっていて、議長国は持ち回りなんだ。日本は2023年に広島で開いたよ。もっと大きなG20には、中国やインドやブラジルみたいな大きな経済の国も加わっているんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "G7",
+      "l1": [
+       "7 countries + EU",
+       "Since 1975",
+       "Advanced economies"
+      ],
+      "t2": "G20",
+      "l2": [
+       "Bigger group",
+       "Leaders since 2008",
+       "Adds big emerging ones"
+      ]
+     }
+    },
+    {
+     "text": "ASEAN, the Association of Southeast Asian Nations, was founded in Bangkok in 1967 by five countries. Timor-Leste became its 11th member in 2025. It values consensus and focuses on trade, stability and cooperation.",
+     "ja": "アセアン、つまり東南アジア諸国連合は、1967年にバンコクで5か国によって作られたんだ。2025年に東ティモールが11番目の加盟国になったよ。全員の合意を大切にしていて、貿易や安定や協力に力を入れているんだ。",
+     "visual": {
+      "type": "bars",
+      "title": "ASEAN members",
+      "rows": [
+       [
+        "1967 founders",
+        5,
+        "#ffd166",
+        "5"
+       ],
+       [
+        "1999",
+        10,
+        "#06d6a0",
+        "10"
+       ],
+       [
+        "2025",
+        11,
+        "#5cc8ff",
+        "11"
+       ]
+      ],
+      "foot": "founded by 5; Timor-Leste joined as 11th"
+     }
+    },
+    {
+     "text": "Diplomacy is how countries talk and negotiate instead of fighting. Countries send ambassadors to embassies abroad, and the 1961 Vienna Convention protects diplomats so they can do their work safely.",
+     "ja": "外交は、国と国が戦う代わりに話し合って交渉するやり方なんだ。国は外国の大使館に大使を送っていて、1961年のウィーン条約は、外交官が安全に仕事ができるように守っているんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "外交",
+        "gaikō",
+        "diplomacy",
+        "がいこう"
+       ],
+       [
+        "大使館",
+        "taishikan",
+        "embassy",
+        "たいしかん"
+       ],
+       [
+        "条約",
+        "jōyaku",
+        "treaty",
+        "じょうやく"
+       ],
+       [
+        "批准",
+        "hijun",
+        "ratification",
+        "ひじゅん"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "A treaty is a written agreement between countries. It is usually negotiated, then signed, then ratified, meaning formally approved at home. In Japan, the Cabinet concludes treaties, which need the Diet's approval.",
+     "ja": "条約は国と国との間の書かれた約束なんだ。ふつうは交渉して、署名して、それから批准、つまり国内で正式に承認されるんだよ。日本では、内閣が条約を結んで、国会の承認が必要なんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Making a treaty",
+      "rows": [
+       [
+        "Negotiate",
+        "diplomats agree on a text",
+        "#5cc8ff"
+       ],
+       [
+        "Sign",
+        "leaders or envoys sign",
+        "#ffd166"
+       ],
+       [
+        "Ratify",
+        "approved at home (the Diet)",
+        "#06d6a0"
+       ],
+       [
+        "In force",
+        "binding on the members",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Some treaties succeed spectacularly. The 1987 Montreal Protocol, which phases out chemicals that damage the ozone layer, became the first UN treaty ratified by every member state, and the ozone layer is slowly recovering.",
+     "ja": "大成功した条約もあるんだ。オゾン層を壊す化学物質を減らしていく1987年のモントリオール議定書は、国連の全加盟国が批准した初めての条約になって、オゾン層はゆっくり回復しているんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "1987",
+      "label": "Montreal Protocol (ozone)",
+      "sub": "first UN treaty ratified by every member state",
+      "emo": "🌍",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "International bodies have limits: there is no world government above countries, so they depend on members choosing to cooperate. Still, regular talks make it easier to solve shared problems peacefully.",
+     "ja": "国際的な機関には限界もあるんだ。国の上に立つ世界政府はないから、加盟国が協力しようと決めることに頼っているんだよ。それでも、ふだんから話し合っていれば、共通の問題を平和的に解決しやすくなるんだ。"
+    }
+   ],
+   "quiz": [
+    [
+     "How many member countries does the EU have?",
+     [
+      "15",
+      "27",
+      "28",
+      "50"
+     ],
+     1,
+     "Today the EU has 27 member countries."
+    ],
+    [
+     "Which country is in the G7?",
+     [
+      "China",
+      "India",
+      "Japan",
+      "Brazil"
+     ],
+     2,
+     "The G7 is Canada, France, Germany, Italy, Japan, the UK and the US."
+    ],
+    [
+     "When was ASEAN founded?",
+     [
+      "1967",
+      "1945",
+      "1993",
+      "2025"
+     ],
+     0,
+     "Five countries founded ASEAN in Bangkok in 1967; Timor-Leste joined in 2025."
+    ],
+    [
+     "What does it mean to ratify a treaty?",
+     [
+      "To tear it up",
+      "To translate it",
+      "To formally approve it at home",
+      "To sign it in secret"
+     ],
+     2,
+     "Ratifying means formally approving a signed treaty at home."
+    ],
+    [
+     "Which treaty protects the ozone layer?",
+     [
+      "Maastricht Treaty",
+      "Vienna Convention",
+      "Treaty of Rome",
+      "Montreal Protocol"
+     ],
+     3,
+     "The 1987 Montreal Protocol phases out ozone-damaging chemicals."
+    ]
+   ]
+  },
+  {
+   "id": "po_media",
+   "ch": "The world",
+   "title": "Media literacy",
+   "icon": "search",
+   "blurb": "To think clearly about politics, you need good information. Let's practice checking sources, spotting misinformation and reading polls.",
+   "blurb_ja": "政治についてはっきり考えるには、良い情報が必要なんだ。情報源の確かめ方、まちがった情報の見分け方、世論調査の読み方を練習しよう。",
+   "beats": [
+    {
+     "text": "Democracy works best when people are well informed. But news, social media and videos mix facts, opinions, mistakes and sometimes deliberate falsehoods, so it helps to read with care.",
+     "ja": "民主主義は、みんながよく情報を知っているときにいちばんうまくいくんだ。でもニュースやSNSや動画には、事実、意見、まちがい、ときにはわざとのウソが混ざっているから、注意して読むことが役に立つよ。"
+    },
+    {
+     "text": "Misinformation is false or misleading content shared by mistake. Disinformation is false content spread on purpose to deceive. Both can spread fast, because surprising or angry posts get shared more.",
+     "ja": "「誤情報」は、まちがいで広められた、うそや誤解をまねく情報のことだよ。「偽情報」は、だますためにわざと広められたうその情報なんだ。おどろくような投稿や怒りをさそう投稿はたくさんシェアされるから、どちらもすぐ広がっちゃうんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Misinformation",
+      "l1": [
+       "False or misleading",
+       "Shared by mistake"
+      ],
+      "t2": "Disinformation",
+      "l2": [
+       "False on purpose",
+       "Meant to deceive"
+      ]
+     }
+    },
+    {
+     "text": "Learn to tell fact from opinion. A fact can be checked, like a date or a vote count. An opinion is a judgment, like \"this policy is great\". Good reporting makes clear which is which.",
+     "ja": "事実と意見を見分けられるようになろう。事実は、日付や得票数みたいに確かめられるもの。意見は「この政策はすばらしい」みたいな判断のことなんだ。良い報道は、どっちがどっちかをはっきりさせているよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Fact",
+      "l1": [
+       "Can be checked",
+       "\"Turnout was 55%\""
+      ],
+      "t2": "Opinion",
+      "l2": [
+       "A judgment",
+       "\"This plan is great\""
+      ]
+     }
+    },
+    {
+     "text": "Before trusting a claim, ask: Who made this? What is their evidence? When was it published? Do other reliable sources report it? Official sites, encyclopedias and established news outlets are good places to check.",
+     "ja": "主張を信じる前に聞いてみよう。誰が作ったの? 証拠は何? いつ発表されたの? ほかの信頼できる情報源も伝えている? 公式サイトや百科事典、実績のあるニュース機関で確かめるのがいいよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Check a source",
+      "rows": [
+       [
+        "Who?",
+        "author or organization",
+        "#5cc8ff"
+       ],
+       [
+        "Evidence?",
+        "data, documents, quotes",
+        "#06d6a0"
+       ],
+       [
+        "When?",
+        "old news can mislead",
+        "#ffd166"
+       ],
+       [
+        "Others?",
+        "do reliable sources agree?",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Professional fact-checkers use lateral reading: instead of staying on one page, they open new tabs to see what others say about the source. Also check that a photo or quote is real and in context.",
+     "ja": "プロのファクトチェッカーは「横読み」をするんだ。1つのページにとどまらないで、新しいタブを開いて、その情報源についてほかの人がどう言っているかを調べるんだよ。写真や引用が本物で、文脈どおりかどうかも確かめよう。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "情報源",
+        "jōhōgen",
+        "source of information",
+        "じょうほうげん"
+       ],
+       [
+        "偽情報",
+        "nise jōhō",
+        "disinformation",
+        "にせじょうほう"
+       ],
+       [
+        "事実",
+        "jijitsu",
+        "fact",
+        "じじつ"
+       ],
+       [
+        "意見",
+        "iken",
+        "opinion",
+        "いけん"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Watch for warning signs: headlines that make you very angry or scared, no named source, edited or AI-made images, and claims that \"they don't want you to know this\". Pause before sharing.",
+     "ja": "危険なサインに気をつけよう。すごく怒らせたり怖がらせたりする見出し、名前のない情報源、加工された画像やAIで作られた画像、「これは知られたくない情報だ」みたいな主張だよ。シェアする前に、ひと呼吸おこう。",
+     "visual": {
+      "type": "steps",
+      "title": "Red flags",
+      "rows": [
+       [
+        "Strong emotion",
+        "angry or scary headline",
+        "#ef476f"
+       ],
+       [
+        "No source",
+        "who says so?",
+        "#ffd166"
+       ],
+       [
+        "Odd images",
+        "edited or AI-made",
+        "#b9a4ff"
+       ],
+       [
+        "\"Secret truth\"",
+        "\"they hide this\" claims",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Everyone has biases, including us. Confirmation bias is our habit of believing things that fit what we already think. Reading reliable sources from different viewpoints helps balance it.",
+     "ja": "誰にでもかたよりがあるんだ、わたしたちにもね。「確証バイアス」は、もともと思っていることに合う情報を信じやすいくせのことだよ。いろんな立場の信頼できる情報源を読むと、バランスがとりやすくなるんだ。"
+    },
+    {
+     "text": "Opinion polls ask a sample of people, not everyone. A well-designed random sample of about 1,000 people usually has a margin of error of about plus or minus 3 percentage points.",
+     "ja": "世論調査は、全員じゃなくて一部の人に聞くんだ。うまく設計された約1000人の無作為のサンプルなら、誤差はだいたいプラスマイナス3ポイントくらいなんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "±3",
+      "label": "points: typical margin of error",
+      "sub": "for a random sample of about 1,000 people",
+      "emo": "📊",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "So if a poll shows one option at 48% and another at 46%, the real order could easily be reversed. That result is \"within the margin of error\", meaning too close to call.",
+     "ja": "だから、世論調査である選択肢が48%、もう一つが46%だったら、本当の順番は逆かもしれないんだ。これは「誤差の範囲内」、つまり接戦で、どっちとも言えないってことなんだよ。",
+     "visual": {
+      "type": "bars",
+      "title": "Poll example (±3)",
+      "rows": [
+       [
+        "Option A",
+        48,
+        "#5cc8ff",
+        "48% ±3"
+       ],
+       [
+        "Option B",
+        46,
+        "#ff9ecf",
+        "46% ±3"
+       ]
+      ],
+      "foot": "the ranges overlap: too close to call"
+     }
+    },
+    {
+     "text": "Also check who ran the poll, how many people were asked, how they were chosen and the exact question wording. Online polls where anyone can click are not scientific samples.",
+     "ja": "誰が調査したのか、何人に聞いたのか、どうやって選んだのか、質問の言葉がどうだったのかも確かめよう。誰でもクリックできるネットの投票は、科学的なサンプルじゃないんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Reading a poll",
+      "rows": [
+       [
+        "Who ran it?",
+        "a known, open pollster?",
+        "#5cc8ff"
+       ],
+       [
+        "Sample size",
+        "how many were asked",
+        "#ffd166"
+       ],
+       [
+        "How chosen",
+        "random, or self-selected?",
+        "#06d6a0"
+       ],
+       [
+        "Question wording",
+        "words can tilt answers",
+        "#ff9ecf"
+       ],
+       [
+        "Margin of error",
+        "is the gap bigger than it?",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What is disinformation?",
+     [
+      "A true report",
+      "False content spread on purpose to deceive",
+      "An honest mistake",
+      "An opinion column"
+     ],
+     1,
+     "Disinformation is spread on purpose; misinformation is shared by mistake."
+    ],
+    [
+     "Which statement is an opinion?",
+     [
+      "The election was held on a Sunday",
+      "Turnout was 55%",
+      "This policy is great",
+      "The Diet has two houses"
+     ],
+     2,
+     "An opinion is a judgment; facts can be checked."
+    ],
+    [
+     "What is lateral reading?",
+     [
+      "Checking what other sources say about a source",
+      "Reading only the headlines",
+      "Reading very fast",
+      "Reading one page very carefully"
+     ],
+     0,
+     "Fact-checkers open new tabs to see what others say about a source."
+    ],
+    [
+     "A random poll of about 1,000 people usually has a margin of error of about...",
+     [
+      "±30 points",
+      "±0.1 points",
+      "±50 points",
+      "±3 points"
+     ],
+     3,
+     "A well-designed random sample of about 1,000 has a margin of error of about ±3 points."
+    ],
+    [
+     "What is confirmation bias?",
+     [
+      "Checking every fact twice",
+      "Believing things that fit what we already think",
+      "Liking all views equally",
+      "Never trusting any poll"
+     ],
+     1,
+     "Confirmation bias is our habit of believing what fits our existing views."
+    ]
+   ]
+  }
+ ]
+}

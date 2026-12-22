@@ -1,0 +1,2342 @@
+{
+ "source": "vet.json",
+ "lessons": [
+  {
+   "id": "vt_what",
+   "ch": "Becoming a vet",
+   "title": "What a vet does",
+   "icon": "paw",
+   "blurb": "Vets are doctors for animals, but their work reaches far beyond pet clinics, from dairy farms and zoos to the food on your plate.",
+   "blurb_ja": "獣医さんは動物のお医者さん。でもお仕事はペットの病院だけじゃなくて、牧場や動物園、それにあなたの食卓の食べ物にまで広がっているんだよ。",
+   "beats": [
+    {
+     "text": "A veterinarian, or vet for short, is a doctor who diagnoses, treats and prevents disease in animals. One vet may care for many species, each with a different body.",
+     "ja": "獣医師、短く言うと獣医さんは、動物の病気を見つけて、治して、防ぐお医者さんだよ。1人の獣医さんがたくさんの種類の動物をみることもあって、どの動物も体のつくりが違うんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "1 vet",
+      "label": "many species, many bodies",
+      "sub": "dogs, cats, cows, horses, birds and more",
+      "emo": "🐾",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "Vets work in many fields. In many countries the biggest group cares for companion animals like dogs and cats, but others look after farm animals, horses, exotic pets, zoo animals and wildlife.",
+     "ja": "獣医さんの仕事の分野はいろいろ。多くの国でいちばん多いのは、犬や猫みたいな伴侶動物をみる獣医さん。でも、家畜や馬、エキゾチックペット、動物園の動物、野生動物をみる獣医さんもいるんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Kinds of vet work",
+      "rows": [
+       [
+        "Companion animals",
+        "dogs, cats, rabbits, other pets",
+        "#5cc8ff"
+       ],
+       [
+        "Farm animals",
+        "cattle, pigs, sheep, poultry",
+        "#06d6a0"
+       ],
+       [
+        "Horses",
+        "equine vets, often on the road",
+        "#ffd166"
+       ],
+       [
+        "Exotics, zoo, wildlife",
+        "reptiles, birds, rare species",
+        "#b9a4ff"
+       ],
+       [
+        "Public health",
+        "food safety, disease control",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Farm or large animal vets visit farms to care for cattle, pigs, sheep and poultry. They often look after a whole herd, planning vaccines, feeding and hygiene so animals stay healthy and food stays safe.",
+     "ja": "家畜をみる獣医さんは、農場に出かけて、牛や豚、羊、ニワトリの世話をするの。群れ全体をみて、ワクチンやエサ、衛生の計画を立てて、動物の健康と食べ物の安全を守るんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Pet vet",
+      "l1": [
+       "one animal at a time",
+       "owner brings the pet",
+       "clinic or hospital"
+      ],
+      "t2": "Farm vet",
+      "l2": [
+       "whole herd health",
+       "vet visits the farm",
+       "food safety matters"
+      ]
+     }
+    },
+    {
+     "text": "Exotic animal vets treat pets like rabbits, birds and reptiles. Zoo and wildlife vets care for animals that can't be handled safely, so they may use darts to sedate them from a distance.",
+     "ja": "エキゾチックアニマルの獣医さんは、ウサギや鳥、爬虫類みたいなペットを治療するの。動物園や野生動物の獣医さんは、安全にさわれない動物をみるから、離れたところから麻酔の矢を使って眠らせることもあるんだよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Exotic pets",
+        "e": "🦎",
+        "facts": [
+         "rabbits, birds",
+         "reptiles, ferrets"
+        ],
+        "c": "#b9a4ff"
+       },
+       {
+        "name": "Zoo animals",
+        "e": "🦒",
+        "facts": [
+         "big, rare species",
+         "sedated from afar"
+        ],
+        "c": "#ffd166"
+       },
+       {
+        "name": "Wildlife",
+        "e": "🦊",
+        "facts": [
+         "rescue and release",
+         "watch wild diseases"
+        ],
+        "c": "#06d6a0"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Many vets protect people too. They inspect meat, check imported animals at borders, and watch for diseases like bird flu. In Japan, meat inspectors at slaughterhouses are vets working for local governments.",
+     "ja": "人を守る獣医さんもたくさんいるよ。お肉の検査をしたり、国境で輸入される動物を調べたり、鳥インフルエンザみたいな病気を見張ったりするの。日本では、と畜場でお肉を検査する人は、自治体で働く獣医さんなんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Vets protecting people",
+      "rows": [
+       [
+        "Meat inspection",
+        "checking animals and meat at slaughter",
+        "#ff9ecf"
+       ],
+       [
+        "Border checks",
+        "quarantine for imported animals",
+        "#5cc8ff"
+       ],
+       [
+        "Disease watch",
+        "bird flu, rabies, swine fevers",
+        "#ffd166"
+       ],
+       [
+        "Research",
+        "new medicines and vaccines",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "This matters because the US CDC says more than 6 in 10 known infectious diseases in people can spread from animals. The idea called One Health links the health of people, animals and nature.",
+     "ja": "これが大事なのは、アメリカのCDCによると、人の感染症として知られているものの10個に6個以上が、動物からうつりうるから。人と動物と自然の健康はつながっている、という考え方を「ワンヘルス」って言うんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "6 in 10+",
+      "label": "human diseases spread from animals",
+      "sub": "of known infections in people (US CDC)",
+      "emo": "🌍",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "Formal vet training began in 1761, when Claude Bourgelat opened the first veterinary school in Lyon, France. Early schools focused on horses, which were vital for farming, transport and armies.",
+     "ja": "獣医の学校の始まりは1761年。クロード・ブルジュラがフランスのリヨンに、世界で初めての獣医学校を開いたの。昔の学校は馬が中心だった。農業にも、ものを運ぶのにも、軍隊にも、馬はとても大切だったからね。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "1761",
+        "First vet school opens in Lyon"
+       ],
+       [
+        "1791",
+        "Royal Veterinary College, London"
+       ],
+       [
+        "Then",
+        "Horses were the main patients"
+       ],
+       [
+        "Today",
+        "Clinics, farms, labs, zoos"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "A day at a small animal clinic often starts with planned surgeries in the morning, like spays or dental cleanings, then appointments: vaccines, check-ups, sick pets, and phone calls about test results.",
+     "ja": "犬や猫の病院の1日は、朝に避妊手術や歯のクリーニングみたいな予定の手術から始まることが多いの。それから診察だよ。ワクチン、健康診断、具合の悪い子、それに検査結果の電話もあるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "A day at a pet clinic",
+      "rows": [
+       [
+        "Morning",
+        "admit pets for surgery",
+        "#ffd166"
+       ],
+       [
+        "Late morning",
+        "operations, dental cleans",
+        "#ff9ecf"
+       ],
+       [
+        "Afternoon",
+        "appointments and check-ups",
+        "#5cc8ff"
+       ],
+       [
+        "Evening",
+        "results calls, pets go home",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Days rarely go to plan. An emergency can arrive at any time, and vets also talk with worried owners, explain costs, and sometimes give sad news. Kindness and clear talking are part of the job.",
+     "ja": "1日が予定どおりに進むことはあまりないの。急患はいつでも来るし、心配する飼い主さんと話したり、費用を説明したり、ときには悲しい知らせを伝えたりもする。やさしさと分かりやすく話す力も、お仕事の一部なんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Science skills",
+      "l1": [
+       "anatomy, medicine",
+       "surgery",
+       "problem solving"
+      ],
+      "t2": "People skills",
+      "l2": [
+       "calm in emergencies",
+       "clear explaining",
+       "kindness"
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "When did the first veterinary school open, in Lyon, France?",
+     [
+      "1761",
+      "1861",
+      "1661",
+      "1961"
+     ],
+     0,
+     "Claude Bourgelat opened it in Lyon in 1761."
+    ],
+    [
+     "What is the One Health idea?",
+     [
+      "Each pet should see only one vet",
+      "Vets should treat only one species",
+      "The health of people, animals and nature is linked",
+      "Pets need one check-up in their life"
+     ],
+     2,
+     "One Health links people, animals and the environment."
+    ],
+    [
+     "Who inspects meat at slaughterhouses in Japan?",
+     [
+      "Supermarket staff",
+      "Vets working for local governments",
+      "The farmers themselves",
+      "Police officers"
+     ],
+     1,
+     "Japan's meat inspectors are vets employed by local governments."
+    ],
+    [
+     "Why might a zoo vet use a dart?",
+     [
+      "To mark the animal's fur",
+      "To feed the animal",
+      "To take its temperature",
+      "To sedate an animal safely from a distance"
+     ],
+     3,
+     "Animals that can't be handled safely are sedated from afar."
+    ],
+    [
+     "According to the US CDC, how many known infectious diseases in people can spread from animals?",
+     [
+      "About 1 in 10",
+      "About 3 in 10",
+      "More than 6 in 10",
+      "None of them"
+     ],
+     2,
+     "More than 6 in 10 can spread from animals."
+    ]
+   ]
+  },
+  {
+   "id": "vt_path",
+   "ch": "Becoming a vet",
+   "title": "The road to becoming a vet",
+   "icon": "book",
+   "blurb": "Becoming a vet takes years of science, practice and an exam, and the route looks different in the US, the UK and Japan.",
+   "blurb_ja": "獣医さんになるには、何年もの勉強と実習、それに試験が必要。道のりは、アメリカ、イギリス、日本でそれぞれ違うんだよ。",
+   "beats": [
+    {
+     "text": "Vet school is long and hard because vets must learn many species: anatomy, physiology, medicines, surgery and disease for dogs, cats, cows, horses, birds and more.",
+     "ja": "獣医の学校は長くて大変。犬、猫、牛、馬、鳥など、たくさんの動物について、解剖学、生理学、薬、手術、病気を学ばなきゃいけないからね。",
+     "visual": {
+      "type": "steps",
+      "title": "What vet students learn",
+      "rows": [
+       [
+        "Anatomy",
+        "body structure of many species",
+        "#5cc8ff"
+       ],
+       [
+        "Physiology",
+        "how bodies work",
+        "#06d6a0"
+       ],
+       [
+        "Pharmacology",
+        "medicines and their effects",
+        "#ffd166"
+       ],
+       [
+        "Surgery",
+        "operating safely",
+        "#ff9ecf"
+       ],
+       [
+        "Clinical training",
+        "real patients, teaching hospital",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "In the US, students usually finish a college degree full of science first, then spend 4 years in vet school to earn a DVM, a Doctor of Veterinary Medicine degree.",
+     "ja": "アメリカでは、ふつうはまず大学で理科をたくさん勉強して卒業して、それから獣医の学校で4年間学んで、DVMっていう獣医師の学位をとるんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "4 yrs",
+      "label": "of vet school after college (US)",
+      "sub": "earning a DVM degree",
+      "emo": "🎓",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "Then US graduates pass a licensing exam called the NAVLE and get a license from the state where they want to work. Some go on to internships and residencies to become specialists.",
+     "ja": "そのあとアメリカでは、北アメリカの獣医師免許試験に合格して、働きたい州の免許をとるの。さらにインターンや研修を続けて、専門医になる人もいるよ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "Step 1",
+        "College degree, heavy on science"
+       ],
+       [
+        "Step 2",
+        "4 years of vet school: DVM"
+       ],
+       [
+        "Step 3",
+        "Pass the NAVLE licensing exam"
+       ],
+       [
+        "Step 4",
+        "Get a state license"
+       ],
+       [
+        "Option",
+        "Residency to become a specialist"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "In the UK, most students go straight from school into a vet degree of about 5 years, or 6 at some universities. Graduates must join the register of the RCVS, the Royal College of Veterinary Surgeons.",
+     "ja": "イギリスでは、多くの学生が高校からそのまま獣医の学部に入って、だいたい5年、大学によっては6年学ぶの。卒業したら、RCVS、王立獣医外科医師会の名簿に登録しないといけないんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "The UK route",
+      "rows": [
+       [
+        "School exams",
+        "strong science grades",
+        "#5cc8ff"
+       ],
+       [
+        "Vet degree",
+        "about 5 years, 6 at some",
+        "#06d6a0"
+       ],
+       [
+        "Join the RCVS register",
+        "now legally able to practise",
+        "#ffd166"
+       ],
+       [
+        "Keep learning",
+        "yearly CPD to stay registered",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "In the UK, vets are officially called veterinary surgeons, even if they rarely operate. Only people on the RCVS register can legally practise, and they must keep learning every year to stay on it.",
+     "ja": "イギリスでは、獣医さんは正式には「ベテリナリー・サージャン」、つまり獣医外科医って呼ばれるの。あまり手術をしなくてもそう呼ぶんだよ。RCVSの名簿にのっている人だけが法律上診療できて、名簿に残るには毎年学び続けないといけないんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "MRCVS",
+      "label": "Member of the RCVS",
+      "sub": "the letters after a UK vet's name",
+      "emo": "📜",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "In Japan, vets study a 6-year veterinary course at university. There are 17 universities with this course, and graduates must pass the national veterinary exam, held once a year.",
+     "ja": "日本では、大学の6年制の獣医学課程で学ぶの。この課程がある大学は全国に17校。卒業したら、年に1回の獣医師国家試験に合格しないといけないんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "6 years",
+      "label": "veterinary course in Japan",
+      "sub": "at one of 17 universities",
+      "emo": "🏫",
+      "col": "#ff9ecf"
+     }
+    },
+    {
+     "text": "Japan's vet exam is run by the Ministry of Agriculture, Forestry and Fisheries, because vets are central to farming and food safety. Passing it earns the national vet license.",
+     "ja": "日本の獣医師国家試験をおこなっているのは農林水産省。獣医さんは、農業と食の安全にとって大切だからなんだ。合格すると、国の獣医師免許がもらえるんだよ。",
+     "visual": {
+      "type": "bars",
+      "title": "Typical years of study",
+      "rows": [
+       [
+        "US: college + DVM",
+        8,
+        "#5cc8ff",
+        "about 8"
+       ],
+       [
+        "UK: vet degree",
+        5,
+        "#ff9ecf",
+        "5-6"
+       ],
+       [
+        "Japan: vet course",
+        6,
+        "#06d6a0",
+        "6"
+       ]
+      ],
+      "foot": "the US route usually needs a college degree first"
+     }
+    },
+    {
+     "text": "A vet never works alone. Vet nurses, called veterinary technicians in the US, give medicines, take blood, monitor anaesthesia, take X-rays and nurse patients. Receptionists keep everything running.",
+     "ja": "獣医さんはひとりで働くわけじゃないよ。動物看護師さん、アメリカでは獣医テクニシャンって呼ぶ人たちが、薬をあげたり、採血したり、麻酔を見守ったり、レントゲンを撮ったり、看病したりするの。受付の人たちが全体をまわしてくれるんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Vet",
+        "e": "🩺",
+        "facts": [
+         "diagnoses, prescribes",
+         "does surgery"
+        ],
+        "c": "#5cc8ff"
+       },
+       {
+        "name": "Vet nurse / tech",
+        "e": "💉",
+        "facts": [
+         "bloods, X-rays",
+         "watches anaesthesia"
+        ],
+        "c": "#ff9ecf"
+       },
+       {
+        "name": "Receptionist",
+        "e": "📞",
+        "facts": [
+         "bookings, bills",
+         "first calm voice"
+        ],
+        "c": "#ffd166"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Vet nurses train too. UK registered veterinary nurses join the RCVS register, and in Japan, animal nursing became a national license in 2022, with the first national exam held in February 2023.",
+     "ja": "動物看護師さんも勉強して資格をとるの。イギリスの登録動物看護師はRCVSの名簿にのるし、日本では2022年に愛玩動物看護師が国家資格になって、2023年2月に初めての国家試験があったんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "獣医師",
+        "jūishi",
+        "veterinarian",
+        "じゅういし"
+       ],
+       [
+        "愛玩動物看護師",
+        "aigan dōbutsu kangoshi",
+        "vet nurse (Japan)",
+        "あいがんどうぶつかんごし"
+       ],
+       [
+        "国家試験",
+        "kokka shiken",
+        "national exam",
+        "こっかしけん"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "How long is vet school in the US, after college?",
+     [
+      "2 years",
+      "4 years",
+      "6 years",
+      "8 years"
+     ],
+     1,
+     "US students spend 4 years in vet school to earn a DVM."
+    ],
+    [
+     "Which body keeps the register of vets in the UK?",
+     [
+      "The NHS",
+      "The WHO",
+      "The Royal Navy",
+      "The RCVS"
+     ],
+     3,
+     "UK vets must join the Royal College of Veterinary Surgeons register."
+    ],
+    [
+     "How long is the veterinary course at a Japanese university?",
+     [
+      "4 years",
+      "5 years",
+      "6 years",
+      "3 years"
+     ],
+     2,
+     "Japan's veterinary course is 6 years."
+    ],
+    [
+     "Which Japanese ministry runs the national vet exam?",
+     [
+      "Agriculture, Forestry and Fisheries",
+      "Health, Labour and Welfare",
+      "Environment",
+      "Foreign Affairs"
+     ],
+     0,
+     "Vets are central to farming and food safety."
+    ],
+    [
+     "When was Japan's first national exam for animal nurses held?",
+     [
+      "1950",
+      "2010",
+      "February 2023",
+      "2001"
+     ],
+     2,
+     "Animal nursing became a national license in 2022; the first exam was in February 2023."
+    ]
+   ]
+  },
+  {
+   "id": "vt_body",
+   "ch": "Animal bodies",
+   "title": "Dog and cat bodies",
+   "icon": "lungs",
+   "blurb": "Dogs and cats share our basic body plan, but their teeth, guts, senses and even normal temperature are different, and vets must know what normal looks like.",
+   "blurb_ja": "犬や猫の体の基本は人と同じ。でも、歯やおなか、感覚、それに平熱までちがうの。獣医さんは、「ふつう」がどんなものかを知っていないといけないんだよ。",
+   "beats": [
+    {
+     "text": "Adult dogs have 42 teeth and adult cats have 30, compared with 32 for an adult human. Puppies have 28 baby teeth and kittens 26, replaced by adult teeth by about 6 months.",
+     "ja": "大人の犬の歯は42本、大人の猫は30本。大人の人は32本だね。子犬の乳歯は28本、子猫は26本で、だいたい生後6か月までに大人の歯に生えかわるんだよ。",
+     "visual": {
+      "type": "bars",
+      "title": "Adult teeth",
+      "rows": [
+       [
+        "Dog",
+        42,
+        "#5cc8ff",
+        "42"
+       ],
+       [
+        "Human",
+        32,
+        "#ffd166",
+        "32"
+       ],
+       [
+        "Cat",
+        30,
+        "#ff9ecf",
+        "30"
+       ]
+      ],
+      "foot": "puppies have 28 baby teeth, kittens 26"
+     }
+    },
+    {
+     "text": "Cats are obligate carnivores, so they must eat meat. They need nutrients like taurine from animal tissue, and too little taurine can cause heart disease and blindness. Cats can't even taste sweetness.",
+     "ja": "猫は「完全肉食動物」だから、お肉を食べないといけないの。タウリンみたいに動物の体からとる栄養が必要で、タウリンが足りないと心臓病や失明の原因になるんだ。猫は甘い味を感じることさえできないんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Cat",
+      "l1": [
+       "strict meat eater",
+       "needs taurine in food",
+       "can't taste sweet"
+      ],
+      "t2": "Dog",
+      "l2": [
+       "mostly meat eater",
+       "handles mixed diets",
+       "can taste sweet"
+      ]
+     }
+    },
+    {
+     "text": "Dogs and cats have short, simple guts, typical of meat eaters. A cow is the opposite: its stomach has four parts, and the biggest, the rumen, is a fermenting tank full of microbes that break down grass.",
+     "ja": "犬や猫のおなかは、短くてシンプル。お肉を食べる動物らしいつくりなの。牛はその反対で、胃が4つに分かれていて、いちばん大きいルーメンは、微生物がいっぱいの発酵タンク。そこで草を分解するんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "A cow's four-part stomach",
+      "rows": [
+       [
+        "Rumen",
+        "fermenting vat full of microbes",
+        "#06d6a0"
+       ],
+       [
+        "Reticulum",
+        "traps bits, sends cud back up",
+        "#ffd166"
+       ],
+       [
+        "Omasum",
+        "absorbs water",
+        "#5cc8ff"
+       ],
+       [
+        "Abomasum",
+        "the 'true' stomach, like ours",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "A dog's nose is amazing. Dogs have up to around 300 million scent receptors, compared with about 5 or 6 million in people, which is why dogs can sniff out drugs, lost people and even some illnesses.",
+     "ja": "犬の鼻はすごいよ。においを感じる受容体が、最大でおよそ3億個もあって、人は500万から600万個くらい。だから犬は、麻薬や行方不明の人、それにいくつかの病気までかぎ分けられるんだ。",
+     "visual": {
+      "type": "bars",
+      "title": "Scent receptors (millions)",
+      "rows": [
+       [
+        "Dog",
+        300,
+        "#5cc8ff",
+        "~300 M"
+       ],
+       [
+        "Human",
+        6,
+        "#ffd166",
+        "~5-6 M"
+       ]
+      ],
+      "foot": "popular estimates; exact counts vary"
+     }
+    },
+    {
+     "text": "Dogs and cats hear much higher sounds than we do, so a 'silent' dog whistle is loud to them. They also see well in dim light thanks to a mirror layer behind the eye, the tapetum, which makes eyes glow.",
+     "ja": "犬や猫は、人よりずっと高い音が聞こえるの。だから人には聞こえない犬笛も、犬にはちゃんと聞こえる。うす暗いところでもよく見えるよ。目の奥にタペタムっていう鏡みたいな層があって、それで目が光るんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Hearing",
+        "e": "👂",
+        "facts": [
+         "higher pitches than us",
+         "dog whistles work"
+        ],
+        "c": "#b9a4ff"
+       },
+       {
+        "name": "Night vision",
+        "e": "👁️",
+        "facts": [
+         "tapetum mirror layer",
+         "eyes glow at night"
+        ],
+        "c": "#06d6a0"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Dogs and cats can't sweat all over like we do. Their sweat glands are mainly in their paw pads, and they cool down by panting, so hot cars and hot days are dangerous.",
+     "ja": "犬や猫は、人みたいに全身で汗をかけないの。汗腺は主に肉球にあって、体を冷やすのはハアハアするパンティング。だから、暑い車の中や暑い日は、とても危ないんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Human",
+      "l1": [
+       "sweats all over",
+       "cools by sweating"
+      ],
+      "t2": "Dog or cat",
+      "l2": [
+       "sweats on paw pads",
+       "cools by panting",
+       "heatstroke risk"
+      ]
+     }
+    },
+    {
+     "text": "Their normal body temperature is higher than ours. For dogs and cats, normal is roughly 38 to 39 °C, about 101 to 102.5 °F, while people are around 37 °C. Vets usually measure it with a rectal thermometer.",
+     "ja": "犬や猫の平熱は、人より高いの。だいたい38度から39度、華氏だと101度から102.5度くらいで、人は37度くらいだね。獣医さんは、ふつうはおしりに体温計を入れて測るんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "38-39°C",
+      "label": "normal temperature, dogs and cats",
+      "sub": "about 101-102.5 °F; people are about 37 °C",
+      "emo": "🌡️",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "Smaller bodies have faster hearts. A resting dog's heart beats roughly 60 to 140 times a minute, slower in big dogs, and a cat's roughly 120 to 200. Stress at the clinic pushes these numbers up.",
+     "ja": "小さい体ほど、心臓は速く打つの。休んでいる犬の心拍は1分におよそ60から140回で、大きい犬ほどゆっくり。猫はおよそ120から200回だよ。病院で緊張すると、この数字は上がるんだ。",
+     "visual": {
+      "type": "bars",
+      "title": "Resting heart rate (per min)",
+      "rows": [
+       [
+        "Dog",
+        100,
+        "#5cc8ff",
+        "~60-140"
+       ],
+       [
+        "Cat",
+        160,
+        "#ff9ecf",
+        "~120-200"
+       ],
+       [
+        "Adult human",
+        80,
+        "#ffd166",
+        "~60-100"
+       ]
+      ],
+      "foot": "rough ranges; sources and sizes vary"
+     }
+    },
+    {
+     "text": "At rest, dogs and cats often breathe roughly 15 to 30 times a minute. Fast or hard breathing while a pet is asleep is a good reason to call your vet.",
+     "ja": "休んでいるとき、犬や猫の呼吸は、だいたい1分に15回から30回くらい。寝ているのに呼吸が速かったり苦しそうだったりしたら、獣医さんに連絡したほうがいいよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Breathing at rest",
+      "rows": [
+       [
+        "Count chest rises",
+        "for 30 sec, then double",
+        "#5cc8ff"
+       ],
+       [
+        "Relaxed rate",
+        "roughly 15-30 per minute",
+        "#06d6a0"
+       ],
+       [
+        "Fast while asleep",
+        "call your vet",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Vets also look at the gums. Healthy gums are usually pink and moist, and when pressed, the colour returns within about 2 seconds. Pale, blue, grey or bright red gums need a vet urgently.",
+     "ja": "獣医さんは歯ぐきも見るの。健康な歯ぐきは、たいていピンク色でしっとり。押して離すと、だいたい2秒以内に色が戻るよ。白っぽい、青い、灰色、真っ赤な歯ぐきは、すぐに獣医さんにみせないとだめなんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Healthy gums",
+      "l1": [
+       "pink and moist",
+       "colour back < 2 sec"
+      ],
+      "t2": "See a vet now",
+      "l2": [
+       "pale or white",
+       "blue or grey",
+       "bright red"
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "How many teeth does an adult dog have?",
+     [
+      "32",
+      "42",
+      "30",
+      "28"
+     ],
+     1,
+     "Adult dogs have 42 teeth; cats have 30."
+    ],
+    [
+     "Why must cats eat meat?",
+     [
+      "They need nutrients like taurine from animal tissue",
+      "Their teeth are too small for plants",
+      "Plants make them sweat",
+      "They have four stomachs"
+     ],
+     0,
+     "Cats are obligate carnivores and need taurine."
+    ],
+    [
+     "Roughly what is the normal body temperature of a dog or cat?",
+     [
+      "35-36 °C",
+      "Exactly 37 °C",
+      "41-42 °C",
+      "38-39 °C"
+     ],
+     3,
+     "Normal is roughly 38 to 39 °C, higher than ours."
+    ],
+    [
+     "How do dogs mainly cool down?",
+     [
+      "Sweating all over",
+      "Panting",
+      "Shivering",
+      "Rolling in mud"
+     ],
+     1,
+     "Dogs sweat mainly from paw pads and cool by panting."
+    ],
+    [
+     "When you press healthy gums, the colour should return within about...",
+     [
+      "30 seconds",
+      "2 minutes",
+      "2 seconds",
+      "It never returns"
+     ],
+     2,
+     "About 2 seconds is normal."
+    ]
+   ]
+  },
+  {
+   "id": "vt_words",
+   "ch": "Animal bodies",
+   "title": "Speaking vet: key words",
+   "icon": "chat",
+   "blurb": "Vets have their own words for species, surgeries and shared diseases. Learn them and vet reports suddenly make sense.",
+   "blurb_ja": "獣医さんには、動物の種類や手術、人と動物に共通の病気を表す専門の言葉があるの。覚えると、獣医さんの説明がぐっと分かりやすくなるよ。",
+   "beats": [
+    {
+     "text": "Vets use Latin-based words for each species. Canine means dog, from the Latin canis, and feline means cat, from felis. You'll hear phrases like canine parvovirus or feline diabetes.",
+     "ja": "獣医さんは、動物ごとにラテン語から来た言葉を使うの。「ケイナイン」は犬のことで、ラテン語のカニスから。「フィーライン」は猫で、フェリスから来ているよ。「犬パルボウイルス」とか「猫の糖尿病」みたいに使うんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Canine",
+        "e": "🐕",
+        "facts": [
+         "means dog",
+         "Latin: canis"
+        ],
+        "c": "#5cc8ff"
+       },
+       {
+        "name": "Feline",
+        "e": "🐈",
+        "facts": [
+         "means cat",
+         "Latin: felis"
+        ],
+        "c": "#ff9ecf"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Farm species have words too: bovine for cattle, equine for horses, ovine for sheep, caprine for goats and porcine for pigs. Avian means birds.",
+     "ja": "家畜にも言葉があるよ。牛は「ボヴァイン」、馬は「エクワイン」、羊は「オヴァイン」、ヤギは「カプライン」、豚は「ポーサイン」。鳥は「エイヴィアン」だよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Species words",
+      "rows": [
+       [
+        "Bovine",
+        "cattle (Latin bos)",
+        "#06d6a0"
+       ],
+       [
+        "Equine",
+        "horses (equus)",
+        "#ffd166"
+       ],
+       [
+        "Ovine",
+        "sheep (ovis)",
+        "#eef3ff"
+       ],
+       [
+        "Caprine",
+        "goats (capra)",
+        "#b9a4ff"
+       ],
+       [
+        "Porcine",
+        "pigs (porcus)",
+        "#ff9ecf"
+       ],
+       [
+        "Avian",
+        "birds (avis)",
+        "#5cc8ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Some words describe groups. Companion animals are pets. Livestock, or production animals, are kept for food or fibre. Exotics are less common pets, such as reptiles, birds, rabbits and small mammals.",
+     "ja": "グループを表す言葉もあるよ。伴侶動物はペットのこと。家畜、つまり生産動物は、食べ物や毛をとるために飼う動物。エキゾチックは、爬虫類、鳥、ウサギ、小さな哺乳類みたいな、ちょっと珍しいペットのことなんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "伴侶動物",
+        "hanryo dōbutsu",
+        "companion animal",
+        "はんりょどうぶつ"
+       ],
+       [
+        "家畜",
+        "kachiku",
+        "livestock",
+        "かちく"
+       ],
+       [
+        "爬虫類",
+        "hachūrui",
+        "reptiles",
+        "はちゅうるい"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Spay means removing a female's reproductive organs. The classic operation is an ovariohysterectomy, shortened to OHE, which removes the ovaries and uterus. Some vets remove only the ovaries, called an ovariectomy.",
+     "ja": "「スペイ」は、メスの生殖器をとる手術のこと。昔からある方法は卵巣子宮摘出術、略してOHEで、卵巣と子宮をとるの。卵巣だけをとる獣医さんもいて、それは卵巣摘出術って言うんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Spay operations",
+      "rows": [
+       [
+        "OHE",
+        "removes ovaries and uterus",
+        "#ff9ecf"
+       ],
+       [
+        "Ovariectomy",
+        "removes the ovaries only",
+        "#b9a4ff"
+       ],
+       [
+        "Result",
+        "no heat cycles, no pregnancy",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Castration removes a male's testicles. Neuter is the everyday word for it, though some people use neuter for both sexes. In Japan, castration is kyosei, and spaying is hinin shujutsu.",
+     "ja": "キャストレーションは、オスの精巣をとる手術。ふだんは「ニューター」って言うけど、オスにもメスにも使う人がいるよ。日本語では、オスの手術は「去勢」、メスは「避妊手術」って言うんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "去勢",
+        "kyosei",
+        "castration (male)",
+        "きょせい"
+       ],
+       [
+        "避妊手術",
+        "hinin shujutsu",
+        "spay surgery (female)",
+        "ひにんしゅじゅつ"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "A zoonosis is a disease that can pass between animals and people, such as rabies, ringworm, salmonella or toxoplasmosis. The plural is zoonoses.",
+     "ja": "ズーノーシス、日本語で人獣共通感染症は、動物と人のあいだでうつる病気のこと。狂犬病、皮膚糸状菌症、サルモネラ症、トキソプラズマ症などがあるよ。複数形はズーノーシーズって言うんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Rabies",
+        "e": "🦇",
+        "facts": [
+         "virus, brain",
+         "spread by bites"
+        ],
+        "c": "#ef476f"
+       },
+       {
+        "name": "Ringworm",
+        "e": "🍄",
+        "facts": [
+         "a fungus, not a worm",
+         "itchy round patches"
+        ],
+        "c": "#ffd166"
+       },
+       {
+        "name": "Toxoplasmosis",
+        "e": "🐈",
+        "facts": [
+         "parasite",
+         "cat poop, raw meat"
+        ],
+        "c": "#b9a4ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Other useful words: acute means sudden, chronic means long-lasting, prognosis is the likely outcome, and a differential diagnosis is a list of possible causes the vet works through.",
+     "ja": "ほかにも便利な言葉があるよ。「急性」は急に起きること、「慢性」は長く続くこと。「予後」はこの先どうなりそうかの見通し。「鑑別診断」は、獣医さんが一つずつ確かめていく、考えられる原因のリストなんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Acute",
+      "l1": [
+       "sudden start",
+       "e.g. a bee sting"
+      ],
+      "t2": "Chronic",
+      "l2": [
+       "long-lasting",
+       "e.g. kidney disease"
+      ]
+     }
+    },
+    {
+     "text": "On vet records you may see shorthand. BAR means bright, alert and responsive, a happy sign. TPR means temperature, pulse and respiration, and BCS is body condition score.",
+     "ja": "カルテには略語も出てくるよ。BARは「元気で、しっかりしていて、反応がいい」っていう意味で、うれしいサイン。TPRは体温、脈拍、呼吸。BCSはボディ・コンディション・スコア、体型の点数なんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Record shorthand",
+      "rows": [
+       [
+        "BAR",
+        "bright, alert, responsive",
+        "#06d6a0"
+       ],
+       [
+        "TPR",
+        "temperature, pulse, respiration",
+        "#5cc8ff"
+       ],
+       [
+        "BCS",
+        "body condition score",
+        "#ffd166"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Body condition score rates fat from thin to obese, often on a 9-point scale where 4 or 5 is ideal. At the ideal, you can feel the ribs easily and see a waist from above.",
+     "ja": "ボディ・コンディション・スコアは、やせから肥満までを点数にしたもの。よく使う9段階だと、4か5が理想なの。理想の体型なら、ろっ骨が簡単にさわれて、上から見ると腰のくびれがあるんだよ。",
+     "visual": {
+      "type": "bars",
+      "title": "Body condition score (1-9)",
+      "rows": [
+       [
+        "1-3",
+        30,
+        "#5cc8ff",
+        "too thin"
+       ],
+       [
+        "4-5",
+        50,
+        "#06d6a0",
+        "ideal"
+       ],
+       [
+        "6-7",
+        70,
+        "#ffd166",
+        "overweight"
+       ],
+       [
+        "8-9",
+        90,
+        "#ef476f",
+        "obese"
+       ]
+      ],
+      "foot": "ideal: ribs easy to feel, waist seen from above"
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What does 'bovine' mean?",
+     [
+      "Horse",
+      "Cattle",
+      "Sheep",
+      "Pig"
+     ],
+     1,
+     "Bovine means cattle."
+    ],
+    [
+     "What does an OHE remove?",
+     [
+      "Only the testicles",
+      "Only the teeth",
+      "The ovaries and uterus",
+      "The spleen"
+     ],
+     2,
+     "Ovariohysterectomy removes the ovaries and uterus."
+    ],
+    [
+     "What is a zoonosis?",
+     [
+      "A disease found only in zoos",
+      "A kind of vaccine",
+      "A bone disease in horses",
+      "A disease that can pass between animals and people"
+     ],
+     3,
+     "Rabies and ringworm are examples."
+    ],
+    [
+     "On a 9-point body condition score, what is ideal?",
+     [
+      "1 or 2",
+      "4 or 5",
+      "8 or 9",
+      "Exactly 7"
+     ],
+     1,
+     "4 or 5 is ideal on the 9-point scale."
+    ],
+    [
+     "What does 'chronic' mean?",
+     [
+      "Long-lasting",
+      "Sudden",
+      "Painless",
+      "Contagious"
+     ],
+     0,
+     "Chronic means long-lasting; acute means sudden."
+    ]
+   ]
+  },
+  {
+   "id": "vt_vacc",
+   "ch": "Prevention",
+   "title": "Vaccines and rabies",
+   "icon": "check",
+   "blurb": "Vaccines train the immune system before a disease arrives. Learn which shots every dog and cat needs, which depend on lifestyle, and why rabies is special.",
+   "blurb_ja": "ワクチンは、病気が来る前に免疫をきたえておくもの。どの犬や猫にも必要なワクチン、暮らし方しだいのワクチン、そして狂犬病がなぜ特別なのかを学ぼうね。",
+   "beats": [
+    {
+     "text": "A vaccine shows the immune system a harmless version or piece of a germ, so the body learns to fight it. Later, if the real germ arrives, the body responds fast.",
+     "ja": "ワクチンは、病原体の害のない形やかけらを、免疫に見せるもの。そうすると体が戦い方を覚えて、あとで本物が来たときに、すばやく反撃できるんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "How a vaccine works",
+      "rows": [
+       [
+        "Vaccine given",
+        "harmless germ or germ part",
+        "#5cc8ff"
+       ],
+       [
+        "Immune system learns",
+        "antibodies and memory cells",
+        "#b9a4ff"
+       ],
+       [
+        "Real germ arrives",
+        "fast, strong defence",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Puppies and kittens get some protection from their mother's milk, but it fades and can block vaccines. That's why they get a series of shots every few weeks until about 16 weeks old or later, then boosters.",
+     "ja": "子犬や子猫は、お母さんのお乳から少し守ってもらえるの。でもそれはだんだん消えるし、ワクチンのじゃまもしちゃう。だから生後16週くらいか、それよりあとまで、数週間ごとに何回か注射して、そのあと追加接種をするんだよ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "6-8 wk",
+        "First puppy or kitten shots"
+       ],
+       [
+        "+2-4 wk",
+        "Repeat shots"
+       ],
+       [
+        "16 wk+",
+        "Last shot of the first series"
+       ],
+       [
+        "Later",
+        "Boosters, as your vet advises"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Vets split vaccines into two groups. Core vaccines are recommended for every dog or cat, everywhere. Non-core vaccines depend on where the animal lives and its lifestyle.",
+     "ja": "獣医さんは、ワクチンを2つのグループに分けるの。コアワクチンは、どこに住むどの犬や猫にもすすめられるもの。ノンコアワクチンは、住んでいる場所や暮らし方しだいで決めるんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Core",
+      "l1": [
+       "every pet",
+       "serious, widespread",
+       "e.g. parvovirus"
+      ],
+      "t2": "Non-core",
+      "l2": [
+       "depends on lifestyle",
+       "depends on region",
+       "e.g. kennel cough"
+      ]
+     }
+    },
+    {
+     "text": "For dogs, the core vaccines protect against canine distemper, canine adenovirus, which causes infectious hepatitis, and canine parvovirus. Where rabies is present, the rabies vaccine is core too.",
+     "ja": "犬のコアワクチンは、ジステンパー、犬伝染性肝炎を起こすアデノウイルス、それにパルボウイルスを防ぐもの。狂犬病がある地域では、狂犬病ワクチンもコアなんだよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Distemper",
+        "e": "🤧",
+        "facts": [
+         "fever, cough",
+         "can harm nerves"
+        ],
+        "c": "#ffd166"
+       },
+       {
+        "name": "Adenovirus",
+        "e": "🫀",
+        "facts": [
+         "infectious hepatitis",
+         "liver damage"
+        ],
+        "c": "#b9a4ff"
+       },
+       {
+        "name": "Parvovirus",
+        "e": "🦠",
+        "facts": [
+         "vomiting, diarrhoea",
+         "puppies at risk"
+        ],
+        "c": "#ef476f"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Non-core dog vaccines include leptospirosis, a bacterial disease spread in rat urine and water that can also infect people, plus kennel cough, and Lyme disease where ticks carry it.",
+     "ja": "犬のノンコアワクチンには、レプトスピラ症があるよ。ネズミのおしっこや水からうつる細菌の病気で、人にもうつるの。ほかにケンネルコフ、それにマダニが運ぶ地域ではライム病のワクチンもあるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Non-core dog vaccines",
+      "rows": [
+       [
+        "Leptospirosis",
+        "bacteria in rat urine, water",
+        "#ffd166"
+       ],
+       [
+        "Kennel cough",
+        "infectious cough where dogs mix",
+        "#5cc8ff"
+       ],
+       [
+        "Lyme disease",
+        "spread by ticks in some regions",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "For cats, core vaccines protect against feline panleukopenia, a deadly parvovirus, plus feline herpesvirus and calicivirus, the main causes of cat flu. Rabies is core where it exists.",
+     "ja": "猫のコアワクチンは、猫汎白血球減少症、つまり命にかかわる猫のパルボウイルスと、猫ヘルペスウイルス、カリシウイルスを防ぐもの。この2つは、猫かぜのおもな原因なんだ。狂犬病がある地域では、狂犬病もコアだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Cat vaccines",
+      "rows": [
+       [
+        "Panleukopenia",
+        "feline parvovirus, often deadly",
+        "#ef476f"
+       ],
+       [
+        "Herpesvirus",
+        "cat flu, eye problems",
+        "#ffd166"
+       ],
+       [
+        "Calicivirus",
+        "cat flu, mouth ulcers",
+        "#5cc8ff"
+       ],
+       [
+        "FeLV (non-core)",
+        "often advised for kittens, outdoor cats",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Rabies is a virus that attacks the brain, and once symptoms appear it is almost always fatal. The WHO says dogs cause up to 99% of human rabies cases, so vaccinating dogs protects people.",
+     "ja": "狂犬病は、脳をおかすウイルスの病気。症状が出てしまうと、ほぼ必ず死んでしまうの。WHOによると、人の狂犬病の最大99%は犬からうつっているから、犬にワクチンをすると人も守れるんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "99%",
+      "label": "up to 99% of human cases: dogs",
+      "sub": "WHO estimate; rabies is almost always fatal",
+      "emo": "🐕",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "Japan has had no rabies in its own animals since 1957, helped by the Rabies Prevention Act of 1950. Owners must register dogs over 91 days old and vaccinate them against rabies every year.",
+     "ja": "日本では、1957年から国内の動物で狂犬病が出ていないの。1950年にできた狂犬病予防法のおかげもあるよ。生後91日以上の犬の飼い主は、犬を登録して、毎年狂犬病のワクチンを受けさせないといけないんだ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "1950",
+        "Rabies Prevention Act passed"
+       ],
+       [
+        "1956",
+        "Last human case caught in Japan"
+       ],
+       [
+        "1957",
+        "Last animal case: a cat"
+       ],
+       [
+        "Today",
+        "Yearly rabies shots for dogs"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "The usual time for the yearly shot is April to June. Each dog gets a registration tag, the kansatsu, and a tag for this year's shot, the chūsha-zumi-hyō, to wear on its collar.",
+     "ja": "毎年の注射は、ふつう4月から6月のあいだ。犬には登録の「鑑札」と、その年の注射を受けた印の「注射済票」が渡されて、首輪につけておくんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "狂犬病",
+        "kyōkenbyō",
+        "rabies",
+        "きょうけんびょう"
+       ],
+       [
+        "鑑札",
+        "kansatsu",
+        "dog registration tag",
+        "かんさつ"
+       ],
+       [
+        "注射済票",
+        "chūsha-zumi-hyō",
+        "rabies shot tag",
+        "ちゅうしゃずみひょう"
+       ],
+       [
+        "予防接種",
+        "yobō sesshu",
+        "vaccination",
+        "よぼうせっしゅ"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Most pets have no problem after a vaccine, or are just a little sleepy or sore. Rarely, an allergic reaction causes swelling or vomiting, which needs a vet at once. Your vet tailors the schedule to your pet.",
+     "ja": "ほとんどのペットは、ワクチンのあと何ともないか、少し眠そうだったり、注射のところが痛かったりするくらい。まれにアレルギー反応で顔がはれたり吐いたりすることがあって、そのときはすぐ獣医さんへ。スケジュールは、獣医さんがその子に合わせて決めてくれるよ。"
+    }
+   ],
+   "quiz": [
+    [
+     "What are core vaccines?",
+     [
+      "Vaccines recommended for every dog or cat",
+      "Vaccines only for farm animals",
+      "Vaccines given only once in life",
+      "Vaccines for pet owners"
+     ],
+     0,
+     "Core vaccines are for every dog or cat, everywhere."
+    ],
+    [
+     "Why do puppies and kittens need a series of shots?",
+     [
+      "Each shot is a different colour",
+      "Mother's antibodies fade and can block early vaccines",
+      "Young animals forget faster",
+      "One shot would be too big"
+     ],
+     1,
+     "Maternal protection can block early shots, so they're repeated."
+    ],
+    [
+     "Which of these is a core vaccine for dogs?",
+     [
+      "Lyme disease",
+      "Kennel cough",
+      "Canine parvovirus",
+      "Leptospirosis"
+     ],
+     2,
+     "Distemper, adenovirus and parvovirus are core for dogs."
+    ],
+    [
+     "Feline herpesvirus and calicivirus are the main causes of what?",
+     [
+      "Kidney disease",
+      "Cat flu",
+      "Hyperthyroidism",
+      "Fleas"
+     ],
+     1,
+     "They are the main causes of cat flu."
+    ],
+    [
+     "In Japan, dogs over 91 days old must get which vaccine every year by law?",
+     [
+      "Parvovirus",
+      "Distemper",
+      "Leptospirosis",
+      "Rabies"
+     ],
+     3,
+     "The Rabies Prevention Act requires a yearly rabies shot."
+    ]
+   ]
+  },
+  {
+   "id": "vt_paras",
+   "ch": "Prevention",
+   "title": "Fleas, ticks and worms",
+   "icon": "search",
+   "blurb": "Parasites live on or in an animal and feed from it. Meet fleas, ticks, heartworm and gut worms, and how vets prevent and treat them.",
+   "blurb_ja": "寄生虫は、動物の体の上や中にすんで、栄養をとる生き物。ノミ、マダニ、フィラリア、おなかの虫について、獣医さんがどう防いで、どう治すのかを見ていこう。",
+   "beats": [
+    {
+     "text": "Parasites come in two kinds. External parasites, like fleas, ticks, lice and ear mites, live on the outside. Internal parasites, like heartworm and gut worms, live inside the body.",
+     "ja": "寄生虫は2種類に分けられるの。外部寄生虫は、ノミやマダニ、シラミ、耳ダニみたいに体の外にすむもの。内部寄生虫は、フィラリアやおなかの虫みたいに体の中にすむものだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "External",
+      "l1": [
+       "fleas",
+       "ticks",
+       "lice, ear mites"
+      ],
+      "t2": "Internal",
+      "l2": [
+       "heartworm",
+       "roundworms",
+       "tapeworms"
+      ]
+     }
+    },
+    {
+     "text": "Fleas are tiny jumping insects that drink blood. Most of a flea problem isn't on the pet but in the home, as eggs and larvae in carpets and bedding, so every pet in the house needs treating.",
+     "ja": "ノミは、血を吸う小さなジャンプする虫。ノミのトラブルのほとんどは、実はペットの体じゃなくて家の中にあるの。じゅうたんや寝床に卵や幼虫がいるから、家のペット全部を治療しないといけないんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Flea life cycle",
+      "rows": [
+       [
+        "Egg",
+        "falls off into the home",
+        "#eef3ff"
+       ],
+       [
+        "Larva",
+        "hides in carpets, bedding",
+        "#ffd166"
+       ],
+       [
+        "Pupa",
+        "cocoon, can wait for months",
+        "#b9a4ff"
+       ],
+       [
+        "Adult",
+        "jumps on, bites, lays eggs",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Fleas cause itching, and pets allergic to flea saliva can scratch for days after one bite. Pets that swallow fleas can get tapeworm, and heavy infestations can cause anaemia in young animals.",
+     "ja": "ノミはかゆみを起こすし、ノミのだ液にアレルギーがある子だと、1回かまれただけで何日もかゆがるの。ノミを飲みこむと条虫がうつることがあるし、たくさんつくと、子どもの動物は貧血になることもあるんだよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Flea allergy",
+        "e": "🐾",
+        "facts": [
+         "itchy skin, scabs",
+         "from flea saliva"
+        ],
+        "c": "#ff9ecf"
+       },
+       {
+        "name": "Tapeworm",
+        "e": "🪱",
+        "facts": [
+         "pet swallows a flea",
+         "rice-like bits"
+        ],
+        "c": "#ffd166"
+       },
+       {
+        "name": "Anaemia",
+        "e": "🩸",
+        "facts": [
+         "blood loss",
+         "risk for the young"
+        ],
+        "c": "#ef476f"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Ticks are relatives of spiders that latch on and feed for days. They can pass on diseases such as Lyme disease and babesiosis, and in Japan, SFTS, a serious tick-borne virus that can also infect people.",
+     "ja": "マダニはクモの仲間で、皮ふにくっついて何日も血を吸うの。ライム病やバベシア症みたいな病気をうつすことがあって、日本ではSFTS、重症熱性血小板減少症候群っていう、人にもうつる重いウイルスの病気もあるんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "マダニ",
+        "madani",
+        "tick",
+        "まだに"
+       ],
+       [
+        "ノミ",
+        "nomi",
+        "flea",
+        "のみ"
+       ],
+       [
+        "寄生虫",
+        "kiseichū",
+        "parasite",
+        "きせいちゅう"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Heartworm is spread by mosquitoes. Larvae grow inside the dog into worms up to about 30 cm long, living in the heart and lung blood vessels. In Japan, people call it firaria.",
+     "ja": "フィラリアは、蚊がうつす寄生虫。幼虫が犬の体の中で育って、30センチくらいまでの長い虫になって、心臓や肺の血管にすむの。英語ではハートワームって言うけど、日本ではフィラリアって呼ぶんだよ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "Bite",
+        "Infected mosquito bites a dog"
+       ],
+       [
+        "Weeks",
+        "Larvae travel through the body"
+       ],
+       [
+        "~6 mo",
+        "Adult worms in heart and lungs"
+       ],
+       [
+        "Years",
+        "Heart and lung damage builds"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Prevention is simple: a monthly tablet, chew or spot-on, or a long-lasting injection from the vet. Curing adult worms is much harder: dogs need a course of injections and weeks of strict rest.",
+     "ja": "予防はかんたん。月に1回の錠剤やおやつタイプ、背中にたらす薬、または長くきく注射を獣医さんでしてもらうの。大人の虫を治すのはずっと大変で、犬は何回かの注射と、何週間もの安静が必要なんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Prevention",
+      "l1": [
+       "monthly or injection",
+       "simple and cheap"
+      ],
+      "t2": "Treatment",
+      "l2": [
+       "series of injections",
+       "weeks of strict rest",
+       "risky and costly"
+      ]
+     }
+    },
+    {
+     "text": "Common gut worms are roundworms, hookworms, whipworms and tapeworms. Many puppies are born with roundworms, and kittens can catch them through milk, so vets deworm young animals several times.",
+     "ja": "おなかの虫でよくいるのは、回虫、鉤虫、鞭虫、条虫。子犬はお母さんのおなかの中で回虫をもらって生まれることが多いし、子猫はお乳からもらうこともあるの。だから獣医さんは、子どもの時期に何回か虫下しをするんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Common gut worms",
+      "rows": [
+       [
+        "Roundworms",
+        "spaghetti-like, common in the young",
+        "#ffd166"
+       ],
+       [
+        "Hookworms",
+        "bite the gut wall, suck blood",
+        "#ef476f"
+       ],
+       [
+        "Whipworms",
+        "mainly dogs, in the large gut",
+        "#b9a4ff"
+       ],
+       [
+        "Tapeworms",
+        "flat, segments like rice",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Some worms can infect people, especially children who play in soil where dogs or cats have pooped. Picking up poop quickly, washing hands and regular deworming protect the whole family.",
+     "ja": "人にうつる虫もいるよ。とくに、犬や猫がうんちをした土で遊ぶ子どもは注意。うんちをすぐ片づけること、手を洗うこと、定期的な虫下しが、家族みんなを守るんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Protect the family",
+      "rows": [
+       [
+        "Pick up poop",
+        "worm eggs build up in soil",
+        "#06d6a0"
+       ],
+       [
+        "Wash hands",
+        "after soil, sandpits, pets",
+        "#5cc8ff"
+       ],
+       [
+        "Regular deworming",
+        "as your vet advises",
+        "#ffd166"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Vets find gut worms by checking a poop sample under the microscope, and heartworm with a blood test. Treatment is usually a dewormer or parasite product from the vet, chosen for the species and weight.",
+     "ja": "獣医さんは、うんちを顕微鏡で調べておなかの虫を見つけて、フィラリアは血液検査で調べるの。治療はふつう、獣医さんが動物の種類と体重に合わせて選ぶ、虫下しや寄生虫のお薬だよ。",
+     "visual": {
+      "type": "stat",
+      "big": "1 sample",
+      "label": "poop check finds worm eggs",
+      "sub": "heartworm is found with a blood test",
+      "emo": "🔬",
+      "col": "#b9a4ff"
+     }
+    },
+    {
+     "text": "One warning: never put a dog flea product on a cat unless your vet says it's safe. Some dog products contain permethrin, which can cause tremors and seizures in cats and can kill them.",
+     "ja": "1つ注意ね。獣医さんが大丈夫と言わないかぎり、犬用のノミ薬を猫に使っちゃだめ。犬用の中にはペルメトリンが入っているものがあって、猫だとふるえやけいれんが起きて、死んでしまうこともあるんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "No!",
+      "label": "dog flea products on cats",
+      "sub": "permethrin can cause seizures in cats",
+      "emo": "🐈",
+      "col": "#ef476f"
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "Where is most of a flea problem found?",
+     [
+      "On the owner",
+      "In the home, as eggs and larvae",
+      "In the pet's stomach",
+      "Only on the tail"
+     ],
+     1,
+     "Eggs and larvae hide in carpets and bedding."
+    ],
+    [
+     "How is heartworm spread?",
+     [
+      "By fleas",
+      "By eating grass",
+      "By mosquitoes",
+      "By sneezing"
+     ],
+     2,
+     "Mosquitoes carry heartworm larvae."
+    ],
+    [
+     "What can a pet get by swallowing a flea?",
+     [
+      "Tapeworm",
+      "Heartworm",
+      "Rabies",
+      "Ear mites"
+     ],
+     0,
+     "Fleas carry tapeworm."
+    ],
+    [
+     "Why should you never use some dog flea products on cats?",
+     [
+      "They smell bad to cats",
+      "They wash off cat fur",
+      "They cost too much",
+      "Some contain permethrin, which is toxic to cats"
+     ],
+     3,
+     "Permethrin can cause tremors, seizures and death in cats."
+    ],
+    [
+     "Which serious tick-borne virus in Japan can also infect people?",
+     [
+      "Parvovirus",
+      "SFTS",
+      "Distemper",
+      "Calicivirus"
+     ],
+     1,
+     "SFTS is spread by ticks and can infect people."
+    ]
+   ]
+  },
+  {
+   "id": "vt_food",
+   "ch": "Prevention",
+   "title": "Food and poisons",
+   "icon": "pot",
+   "blurb": "Good food keeps pets healthy, but some human foods and plants are dangerous. Learn the big ones and what a vet does after a poisoning.",
+   "blurb_ja": "いいごはんはペットの健康を守るけど、人の食べ物や植物には危ないものもあるの。代表的なものと、中毒のときに獣医さんが何をするのかを学ぼう。",
+   "beats": [
+    {
+     "text": "Most pets do best on a complete, balanced food made for their species and life stage: young, adult or senior. Dog food isn't right for cats, which have stricter needs.",
+     "ja": "ほとんどのペットにいちばんいいのは、その動物の種類と年齢、つまり子ども、大人、シニアに合わせた、栄養のそろったごはん。ドッグフードは猫には合わないよ。猫のほうが必要な栄養がきびしいからね。",
+     "visual": {
+      "type": "vs",
+      "t1": "Cat food",
+      "l1": [
+       "high protein",
+       "added taurine",
+       "made for cats"
+      ],
+      "t2": "Dog food",
+      "l2": [
+       "more flexible mix",
+       "may lack cat needs"
+      ]
+     }
+    },
+    {
+     "text": "Obesity is one of the most common problems vets see. It raises the risk of arthritis and diabetes, and in a lifelong study, Labradors kept lean lived a median of about 1.8 years longer.",
+     "ja": "肥満は、獣医さんがよく見る問題のひとつ。関節炎や糖尿病のリスクが上がるの。一生を追いかけた研究では、やせた体型を保ったラブラドールは、寿命の中央値が約1.8年長かったんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "+1.8 yr",
+      "label": "longer median life, lean Labradors",
+      "sub": "lifelong study; fed 25% less than pair-mates",
+      "emo": "🐕",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "Weight loss is planned with the vet: measured meals, fewer treats, more play and regular weigh-ins. Cats must never be starved to lose weight, because sudden fasting can trigger a dangerous liver disease.",
+     "ja": "ダイエットは獣医さんと計画するの。ごはんを量って、おやつを減らして、たくさん遊んで、定期的に体重をはかる。猫を絶食させてやせさせるのは絶対だめ。急に食べないと、危ない肝臓の病気になることがあるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "A vet weight plan",
+      "rows": [
+       [
+        "Weigh and score",
+        "weight plus body condition",
+        "#5cc8ff"
+       ],
+       [
+        "Measure meals",
+        "weigh food, count treats",
+        "#ffd166"
+       ],
+       [
+        "Move more",
+        "walks, play, puzzle feeders",
+        "#06d6a0"
+       ],
+       [
+        "Check in",
+        "regular weigh-ins",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Chocolate contains theobromine, which dogs break down very slowly. It can cause vomiting, a racing heart, tremors and seizures. Dark and baking chocolate are the most dangerous.",
+     "ja": "チョコレートにはテオブロミンが入っていて、犬はこれをとてもゆっくりしか分解できないの。吐いたり、心臓がドキドキしたり、ふるえやけいれんが起きたりするよ。ダークチョコや製菓用チョコが、いちばん危ないんだ。",
+     "visual": {
+      "type": "bars",
+      "title": "Chocolate: how risky?",
+      "rows": [
+       [
+        "Baking chocolate",
+        95,
+        "#ef476f",
+        "highest"
+       ],
+       [
+        "Dark chocolate",
+        70,
+        "#ff9ecf",
+        "high"
+       ],
+       [
+        "Milk chocolate",
+        30,
+        "#ffd166",
+        "lower"
+       ],
+       [
+        "White chocolate",
+        5,
+        "#8d98b3",
+        "very low"
+       ]
+      ],
+      "foot": "relative theobromine risk, not exact amounts"
+     }
+    },
+    {
+     "text": "Grapes and raisins can cause sudden kidney failure in dogs, and no safe amount is known. Onions, garlic, leeks and chives damage red blood cells in dogs and cats, even cooked or powdered.",
+     "ja": "ぶどうやレーズンは、犬に急な腎不全を起こすことがあって、安全な量は分かっていないの。玉ねぎ、にんにく、長ねぎ、チャイブみたいなネギの仲間は、犬や猫の赤血球をこわしちゃう。加熱しても、粉末でもだめなんだよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Grapes, raisins",
+        "e": "🍇",
+        "jp": "ぶどう",
+        "ro": "budō",
+        "kana": "ぶどう",
+        "facts": [
+         "kidney failure",
+         "no safe amount"
+        ],
+        "c": "#b9a4ff"
+       },
+       {
+        "name": "Onion family",
+        "e": "🧅",
+        "jp": "玉ねぎ",
+        "ro": "tamanegi",
+        "kana": "たまねぎ",
+        "facts": [
+         "harms red blood cells",
+         "cooked ones too"
+        ],
+        "c": "#ffd166"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Xylitol, a sweetener in some sugar-free gum, sweets and peanut butters, makes a dog's body release a flood of insulin. Blood sugar can crash within an hour, and larger amounts can damage the liver.",
+     "ja": "キシリトールは、シュガーレスガムやお菓子、一部のピーナッツバターに入っている甘味料。犬が食べると、体からインスリンがどっと出て、1時間もしないうちに血糖が急に下がることがあるの。たくさん食べると、肝臓もいためるんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "Xylitol",
+      "label": "a sweetener that's toxic to dogs",
+      "sub": "blood sugar can crash within an hour",
+      "emo": "🍬",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "For cats, lilies are a top danger. True lilies and daylilies can cause kidney failure, and even licking pollen off their fur or drinking vase water can be enough. Keep these flowers away from cats.",
+     "ja": "猫にとって、ユリはとても危険。ユリの仲間やデイリリーは腎不全を起こすことがあって、毛についた花粉をなめたり、花瓶の水を飲んだりするだけでも危ないの。この花は猫から遠ざけてね。",
+     "visual": {
+      "type": "vs",
+      "t1": "Dogs: avoid",
+      "l1": [
+       "chocolate",
+       "grapes, raisins",
+       "xylitol",
+       "onion family"
+      ],
+      "t2": "Cats: avoid",
+      "l2": [
+       "lilies, even pollen",
+       "onion family",
+       "dog flea products"
+      ]
+     }
+    },
+    {
+     "text": "If a pet eats something toxic, call a vet or an animal poison line straight away, even if the pet seems fine. Don't make a pet vomit at home unless a vet tells you to.",
+     "ja": "ペットが毒になるものを食べたら、元気そうでも、すぐに獣医さんか動物の中毒相談窓口に電話してね。獣医さんに言われないかぎり、家で無理に吐かせちゃだめだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "If your pet eats a poison",
+      "rows": [
+       [
+        "Stay calm",
+        "note what, how much, when",
+        "#5cc8ff"
+       ],
+       [
+        "Call a vet now",
+        "even if the pet seems fine",
+        "#ef476f"
+       ],
+       [
+        "Bring the packet",
+        "the label helps the vet",
+        "#ffd166"
+       ],
+       [
+        "No home vomiting",
+        "unless the vet says so",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "At the clinic, treatment depends on the poison and the timing. Vets may make the pet vomit safely, give activated charcoal to soak up some toxins, run a drip of fluids, or give an antidote if one exists.",
+     "ja": "病院での治療は、毒の種類と時間しだい。獣医さんは、安全に吐かせたり、毒を吸着する活性炭を飲ませたり、点滴をしたり、解毒剤があればそれを使ったりするんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Usual vet treatment",
+      "rows": [
+       [
+        "Induce vomiting",
+        "only by the vet, if early",
+        "#ffd166"
+       ],
+       [
+        "Activated charcoal",
+        "soaks up some toxins",
+        "#8d98b3"
+       ],
+       [
+        "IV fluids",
+        "support kidneys, flush out",
+        "#5cc8ff"
+       ],
+       [
+        "Antidote",
+        "exists for some poisons",
+        "#06d6a0"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "Which substance in chocolate is toxic to dogs?",
+     [
+      "Taurine",
+      "Theobromine",
+      "Xylitol",
+      "Vitamin C"
+     ],
+     1,
+     "Dogs break down theobromine very slowly."
+    ],
+    [
+     "Which sweetener can make a dog's blood sugar crash?",
+     [
+      "Sucrose",
+      "Honey",
+      "Xylitol",
+      "Glucose"
+     ],
+     2,
+     "Xylitol triggers a flood of insulin in dogs."
+    ],
+    [
+     "Which flowers are especially dangerous for cats?",
+     [
+      "Sunflowers",
+      "Roses",
+      "Orchids",
+      "Lilies"
+     ],
+     3,
+     "Even lily pollen or vase water can cause kidney failure in cats."
+    ],
+    [
+     "What can grapes and raisins cause in dogs?",
+     [
+      "Kidney failure",
+      "Hair loss",
+      "Better eyesight",
+      "Ear infections"
+     ],
+     0,
+     "No safe amount is known."
+    ],
+    [
+     "Why must cats never be starved to lose weight?",
+     [
+      "They forget their name",
+      "It can trigger a dangerous liver disease",
+      "Their teeth fall out",
+      "They grow faster"
+     ],
+     1,
+     "Sudden fasting can cause a serious liver disease in cats."
+    ]
+   ]
+  },
+  {
+   "id": "vt_spay",
+   "ch": "Prevention",
+   "title": "Spaying, neutering and teeth",
+   "icon": "scalpel",
+   "blurb": "Two big prevention topics: whether and when to spay or neuter, and how to keep teeth healthy, where many pets quietly suffer.",
+   "blurb_ja": "予防の大きな2つのテーマ。避妊・去勢手術をするか、いつするか。そして、多くのペットがこっそり苦しんでいる、歯の健康をどう守るかだよ。",
+   "beats": [
+    {
+     "text": "Spaying and neutering stop animals from breeding. They prevent unwanted litters, which matters because shelters around the world take in huge numbers of homeless pets.",
+     "ja": "避妊・去勢手術をすると、子どもができなくなるの。望まれない子犬や子猫が生まれるのを防げるから大切なんだ。世界中の保護施設には、家のないペットがすごくたくさん来ているからね。",
+     "visual": {
+      "type": "steps",
+      "title": "Why spay or neuter?",
+      "rows": [
+       [
+        "No unwanted litters",
+        "fewer homeless pets",
+        "#06d6a0"
+       ],
+       [
+        "Health benefits",
+        "some cancers and infections",
+        "#5cc8ff"
+       ],
+       [
+        "Behaviour",
+        "less roaming and spraying",
+        "#ffd166"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Spaying a female prevents pyometra, a life-threatening womb infection in older unspayed females. Done young, it also greatly lowers the risk of mammary tumours, and it ends heat cycles.",
+     "ja": "メスの避妊手術をすると、子宮蓄膿症を防げるの。避妊していない年上のメスに多い、命にかかわる子宮の感染症だよ。若いうちに手術すると、乳腺腫瘍のリスクも大きく下がるし、発情もなくなるんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Pyometra",
+        "e": "⚠️",
+        "jp": "子宮蓄膿症",
+        "ro": "shikyū chikunōshō",
+        "kana": "しきゅうちくのうしょう",
+        "facts": [
+         "pus-filled womb",
+         "usually surgery"
+        ],
+        "c": "#ef476f"
+       },
+       {
+        "name": "Mammary tumours",
+        "e": "🎗️",
+        "jp": "乳腺腫瘍",
+        "ro": "nyūsen shuyō",
+        "kana": "にゅうせんしゅよう",
+        "facts": [
+         "breast tumours",
+         "spaying young helps"
+        ],
+        "c": "#ff9ecf"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Signs of pyometra include drinking a lot, tiredness, a swollen belly and sometimes discharge, often weeks after a heat. It's an emergency, usually treated with surgery to remove the infected womb.",
+     "ja": "子宮蓄膿症のサインは、水をたくさん飲む、元気がない、おなかがふくらむ、ときにはおりものが出ること。発情の数週間後に多いの。緊急の病気で、ふつうは感染した子宮をとる手術で治すんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Pyometra warning signs",
+      "rows": [
+       [
+        "Drinking lots",
+        "and peeing more",
+        "#5cc8ff"
+       ],
+       [
+        "Tired, off food",
+        "may vomit",
+        "#ffd166"
+       ],
+       [
+        "Swollen belly",
+        "or vaginal discharge",
+        "#ff9ecf"
+       ],
+       [
+        "See a vet now",
+        "usually needs surgery",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Neutering a male prevents testicular cancer and can reduce roaming, marking and fighting. In cats, it greatly reduces smelly urine spraying and the fights that spread FIV, the feline immunodeficiency virus.",
+     "ja": "オスの去勢手術をすると、精巣のがんを防げるし、うろつきやマーキング、けんかが減ることもあるの。猫では、においの強いおしっこのスプレーや、FIV、いわゆる猫エイズをうつすけんかが、ぐっと減るんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Male dog",
+      "l1": [
+       "no testicular cancer",
+       "less roaming"
+      ],
+      "t2": "Male cat",
+      "l2": [
+       "less spraying",
+       "fewer fights",
+       "less FIV spread"
+      ]
+     }
+    },
+    {
+     "text": "When to operate is debated. Cats are often done by about 5 months, before they can breed. For some large dog breeds, early neutering is linked to more joint problems, so waiting may help. Ask your vet.",
+     "ja": "いつ手術するかは、意見が分かれているの。猫は、子どもを作れるようになる前、生後5か月ごろまでにすることが多いよ。大型犬の一部の犬種では、早い手術で関節の病気が増えるという研究があるから、待ったほうがいい場合もあるの。獣医さんに相談しよう。",
+     "visual": {
+      "type": "vs",
+      "t1": "Cats",
+      "l1": [
+       "often by ~5 months",
+       "before they can breed"
+      ],
+      "t2": "Dogs",
+      "l2": [
+       "depends on breed",
+       "big breeds: maybe wait",
+       "ask your vet"
+      ]
+     }
+    },
+    {
+     "text": "Both operations are done under general anaesthesia. Most pets go home the same day, wear a cone or body suit so they don't lick the wound, and need about 10 to 14 days of calm rest.",
+     "ja": "どちらの手術も全身麻酔でするの。ほとんどの子はその日のうちに家に帰れて、傷をなめないようにエリザベスカラーや術後服を着て、10日から14日くらい静かに過ごすんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "10-14",
+      "label": "days of calm rest after surgery",
+      "sub": "a cone or body suit stops licking",
+      "emo": "🩹",
+      "col": "#b9a4ff"
+     }
+    },
+    {
+     "text": "Dental disease is one of the most common problems in adult dogs and cats. Plaque hardens into tartar, and bacteria under the gumline cause periodontal disease, which loosens teeth and hurts.",
+     "ja": "歯の病気は、大人の犬や猫にとてもよくある問題のひとつ。歯垢がかたまって歯石になって、歯ぐきの下の細菌が歯周病を起こすの。歯がぐらぐらして、痛いんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "How gum disease builds",
+      "rows": [
+       [
+        "Plaque",
+        "soft film of bacteria",
+        "#ffd166"
+       ],
+       [
+        "Tartar",
+        "hard, brown deposit",
+        "#8d98b3"
+       ],
+       [
+        "Gingivitis",
+        "red, sore gums",
+        "#ff9ecf"
+       ],
+       [
+        "Periodontitis",
+        "bone loss, loose teeth",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Pets rarely stop eating because of tooth pain, so problems stay hidden. Watch for bad breath, drooling, chewing on one side, pawing at the mouth or red gums, and let your vet check.",
+     "ja": "ペットは歯が痛くても、なかなか食べるのをやめないから、問題がかくれちゃうの。口のにおい、よだれ、片側だけでかむ、口を前足でさわる、赤い歯ぐき。こんなサインがあったら、獣医さんにみてもらおう。"
+    },
+    {
+     "text": "A proper dental cleaning is done under general anaesthesia, so the vet can clean below the gumline, take dental X-rays and pull painful teeth. At home, daily brushing with pet toothpaste, never human toothpaste, is the gold standard.",
+     "ja": "ちゃんとした歯のクリーニングは、全身麻酔でするの。そうすれば獣医さんが歯ぐきの下まできれいにして、歯のレントゲンを撮って、痛い歯を抜けるからね。家では、ペット用の歯みがき粉で毎日歯をみがくのがいちばん。人用の歯みがき粉は使わないでね。",
+     "visual": {
+      "type": "vs",
+      "t1": "At the vet",
+      "l1": [
+       "under anaesthesia",
+       "clean below gumline",
+       "dental X-rays",
+       "remove bad teeth"
+      ],
+      "t2": "At home",
+      "l2": [
+       "daily brushing",
+       "pet toothpaste only",
+       "vet-approved chews"
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What is pyometra?",
+     [
+      "A kind of tooth decay",
+      "A skin allergy",
+      "A life-threatening womb infection",
+      "A heart murmur"
+     ],
+     2,
+     "Pyometra is a womb infection, usually treated with surgery."
+    ],
+    [
+     "Spaying a female young greatly lowers the risk of what?",
+     [
+      "Mammary tumours",
+      "Fleas",
+      "Cataracts",
+      "Ear mites"
+     ],
+     0,
+     "Early spaying greatly lowers mammary tumour risk."
+    ],
+    [
+     "Neutering male cats greatly reduces what?",
+     [
+      "The need for vaccines",
+      "Urine spraying and fights",
+      "Their sense of smell",
+      "Hairballs"
+     ],
+     1,
+     "Fewer fights also means less FIV spread."
+    ],
+    [
+     "Why is a full dental cleaning done under general anaesthesia?",
+     [
+      "So the pet forgets the visit",
+      "Because toothpaste is toxic",
+      "It's the only way to weigh the pet",
+      "So the vet can clean below the gumline and take X-rays"
+     ],
+     3,
+     "Below-the-gumline cleaning and X-rays need a still, pain-free patient."
+    ],
+    [
+     "Which toothpaste should you use on a pet?",
+     [
+      "Human toothpaste",
+      "Pet toothpaste",
+      "Baking soda",
+      "Lemon juice"
+     ],
+     1,
+     "Use pet toothpaste, never human toothpaste."
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,4675 @@
+{
+ "section": {
+  "id": "merchant",
+  "key": "mer",
+  "title": "Merchant",
+  "tag": "Merchant",
+  "icon": "coin",
+  "blurb": "How merchants shaped history, from shell money and the Silk Road to Edo's rice traders, and how to run a shop, sell well and trade honestly today."
+ },
+ "group": "Callings",
+ "append_to": null,
+ "lessons": [
+  {
+   "id": "mc_money",
+   "ch": "Merchants in history",
+   "title": "From barter to money",
+   "icon": "coin",
+   "blurb": "Before coins and cards, people swapped goods. Let's see how trade grew from barter to shells, coins and the world's first paper money.",
+   "blurb_ja": "コインやカードができる前、人は物と物を交換していたんだ。物々交換から貝、コイン、そして世界初の紙のお金まで、商いがどう育ったか見ていこうね。",
+   "beats": [
+    {
+     "text": "Long ago, people traded by barter: swapping one thing directly for another, like a basket of fish for a clay pot.",
+     "ja": "ずっと昔、人は物々交換で取引していたんだ。たとえば魚ひとかごと土の壺みたいに、物と物を直接取りかえるんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "物々交換",
+        "butsubutsu kōkan",
+        "barter",
+        "ぶつぶつこうかん"
+       ],
+       [
+        "商人",
+        "shōnin",
+        "merchant",
+        "しょうにん"
+       ],
+       [
+        "商売",
+        "shōbai",
+        "business, trade",
+        "しょうばい"
+       ],
+       [
+        "お金",
+        "okane",
+        "money",
+        "おかね"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Barter has a big problem. The fisher must find someone who has a pot and wants fish at the same time. Economists call this the double coincidence of wants.",
+     "ja": "でも物々交換には大きな問題があるの。漁師さんは、壺を持っていて、しかもちょうど魚がほしい人を見つけなきゃいけない。経済学ではこれを「欲求の二重の一致」って呼ぶんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Barter",
+      "l1": [
+       "Needs a perfect match",
+       "Hard to split a cow",
+       "Fish go bad"
+      ],
+      "t2": "Money",
+      "l2": [
+       "Everyone accepts it",
+       "Easy to divide",
+       "Keeps its value"
+      ]
+     }
+    },
+    {
+     "text": "So people began using things everyone wanted as money. Cowrie shells were used in ancient China, India and much of Africa, because they were pretty, tough and hard to fake.",
+     "ja": "そこで人は、みんながほしがる物をお金として使い始めたんだ。タカラガイの貝殻は、古代の中国やインド、アフリカの広い地域で使われたよ。きれいで丈夫で、にせ物を作りにくかったからなんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "Cowries",
+      "label": "small shells used as money",
+      "sub": "ancient China, India and much of Africa",
+      "emo": "🐚",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "Shells left a mark on Japanese too. Look at the kanji for buy, wealth and goods: each one has the shell character 貝 inside it.",
+     "ja": "貝は日本語にも跡を残しているよ。「買う」「財」「貨」の漢字を見てみて。どれにも「貝」が入っているんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "貝",
+        "kai",
+        "shell",
+        "かい"
+       ],
+       [
+        "買う",
+        "kau",
+        "to buy",
+        "かう"
+       ],
+       [
+        "財",
+        "zai",
+        "wealth, treasure",
+        "ざい"
+       ],
+       [
+        "貨",
+        "ka",
+        "goods, money",
+        "か"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "The first coins appeared about 2,600 years ago in Lydia, in what is now Turkey. They were lumps of electrum, a natural mix of gold and silver, stamped with a lion's head.",
+     "ja": "最初のコインは約2600年前、今のトルコにあったリディアで生まれたんだ。金と銀が自然にまざったエレクトラムのかたまりに、ライオンの頭の刻印が押されていたんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "2,600",
+      "label": "years since the first coins",
+      "sub": "Lydia, in today's Turkey",
+      "emo": "🪙",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "Coins made trade easier: the stamp promised the weight and purity, so merchants no longer had to weigh metal at every sale. In Japan, the Wadō Kaichin coin was made in 708.",
+     "ja": "コインのおかげで取引はぐっと楽になったよ。刻印が重さと質を保証してくれるから、商人は売るたびに金属をはからなくてよくなったんだ。日本では708年に和同開珎が作られたよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "和同開珎",
+        "Wadō Kaichin",
+        "early Japanese coin, 708",
+        "わどうかいちん"
+       ],
+       [
+        "硬貨",
+        "kōka",
+        "coin",
+        "こうか"
+       ],
+       [
+        "紙幣",
+        "shihei",
+        "paper money",
+        "しへい"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "China invented paper money. Sichuan merchants first wrote paper notes because iron coins were so heavy, and in 1024 the Song government began issuing official notes called jiaozi.",
+     "ja": "紙のお金を発明したのは中国なんだ。四川の商人は、鉄のお金がとても重かったので紙の手形を書き始めたの。そして1024年、宋の政府が交子と呼ばれる公式のお札を発行し始めたんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "1024",
+      "label": "Song China issues jiaozi notes",
+      "sub": "the first government paper money",
+      "emo": "💴",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "Paper money only works if people trust it. When the Song government printed too many notes, prices shot up. This is inflation, and it still happens today.",
+     "ja": "紙のお金は、みんなが信用していないと使えないんだ。宋の政府がお札を刷りすぎたら、物の値段がどんどん上がっちゃった。これがインフレで、今でも起きることなんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "How inflation happens",
+      "rows": [
+       [
+        "Too many notes",
+        "the government prints more",
+        "#ef476f"
+       ],
+       [
+        "Same goods",
+        "nothing new to buy",
+        "#ffd166"
+       ],
+       [
+        "Prices rise",
+        "each note buys less",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Good money does three jobs: it is a medium of exchange to swap with, a unit of account to compare prices, and a store of value to save for later.",
+     "ja": "いいお金には3つの役目があるよ。交換に使う「交換手段」、値段をくらべる「価値の尺度」、そしてあとのために貯めておく「価値の保存」なんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Three jobs of money",
+      "rows": [
+       [
+        "Medium of exchange",
+        "swap it for anything",
+        "#5cc8ff"
+       ],
+       [
+        "Unit of account",
+        "compare prices easily",
+        "#ffd166"
+       ],
+       [
+        "Store of value",
+        "save it for later",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Today most money is just numbers in bank computers, moved by cards and phones. But the idea is the same as a cowrie shell: something we all agree to accept.",
+     "ja": "今ではお金のほとんどは、銀行のコンピューターの中の数字で、カードやスマホで動いているよ。でも考え方はタカラガイと同じ。みんなが受け取ると約束しているものなんだ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "Ancient",
+        "barter, then cowrie shells"
+       ],
+       [
+        "600 BC",
+        "about then: first coins in Lydia"
+       ],
+       [
+        "708",
+        "Wadō Kaichin coin in Japan"
+       ],
+       [
+        "1024",
+        "Song China's jiaozi notes"
+       ],
+       [
+        "Today",
+        "cards, phones and bank data"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What is the big problem with barter?",
+     [
+      "You must find someone who has what you want and wants what you have",
+      "Shells break too easily",
+      "Coins are too heavy",
+      "Governments print too much of it"
+     ],
+     0,
+     "Barter needs a 'double coincidence of wants'."
+    ],
+    [
+     "Which character, found inside 買 and 財, comes from shell money?",
+     [
+      "金",
+      "貝",
+      "米",
+      "糸"
+     ],
+     1,
+     "貝 means shell: cowries were early money."
+    ],
+    [
+     "Where were the first coins made, about 2,600 years ago?",
+     [
+      "Song China",
+      "Venice",
+      "Lydia, in today's Turkey",
+      "Edo Japan"
+     ],
+     2,
+     "Lydia made electrum coins stamped with a lion's head."
+    ],
+    [
+     "What were the Song government's official paper notes called?",
+     [
+      "Cowries",
+      "Electrum",
+      "Wadō Kaichin",
+      "Jiaozi"
+     ],
+     3,
+     "Song China began issuing jiaozi in 1024."
+    ],
+    [
+     "What happened when the Song government printed too many notes?",
+     [
+      "Shells became worthless",
+      "Coins got lighter",
+      "Barter disappeared",
+      "Prices shot up: inflation"
+     ],
+     3,
+     "More notes for the same goods means each note buys less."
+    ]
+   ]
+  },
+  {
+   "id": "mc_silk",
+   "ch": "Merchants in history",
+   "title": "The Silk Road",
+   "icon": "globe",
+   "blurb": "The Silk Road was not one road but a web of routes linking China to the Mediterranean, and merchants carried far more than silk along it.",
+   "blurb_ja": "シルクロードは1本の道じゃなくて、中国と地中海を結ぶたくさんのルートの網なんだ。商人たちはシルクよりずっと多くのものを運んだんだよ。",
+   "beats": [
+    {
+     "text": "The Silk Road was a web of land and sea routes linking China with Central Asia, India, Persia and the Mediterranean, used for well over a thousand years.",
+     "ja": "シルクロードは、中国と中央アジア、インド、ペルシャ、地中海を結ぶ陸と海のルートの網で、1000年以上も使われていたんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "6,400",
+      "label": "km from China to the Mediterranean",
+      "sub": "about 4,000 miles over deserts and mountains",
+      "emo": "🐫",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "The name is quite new. A German geographer, Ferdinand von Richthofen, called it the Silk Road in 1877. The traders themselves never used that name.",
+     "ja": "この名前は意外と新しいんだよ。ドイツの地理学者フェルディナント・フォン・リヒトホーフェンが1877年にシルクロードと名づけたの。当時の商人たちはその名前を使っていなかったんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "絹",
+        "kinu",
+        "silk",
+        "きぬ"
+       ],
+       [
+        "隊商",
+        "taishō",
+        "caravan",
+        "たいしょう"
+       ],
+       [
+        "交易",
+        "kōeki",
+        "trade",
+        "こうえき"
+       ],
+       [
+        "絹の道",
+        "kinu no michi",
+        "the Silk Road",
+        "きぬのみち"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Trade grew in China's Han dynasty. In the 2nd century BCE, the envoy Zhang Qian travelled west and came back with news of rich lands and fine horses.",
+     "ja": "交易が大きく育ったのは中国の漢の時代。紀元前2世紀、使者の張騫が西へ旅をして、豊かな国々や立派な馬の知らせを持ち帰ったんだ。"
+    },
+    {
+     "text": "Few merchants travelled the whole way. Goods passed hand to hand, city to city, and each trader added a little to the price. This is called relay trade.",
+     "ja": "全部の道のりを旅する商人はほとんどいなかったよ。品物は手から手へ、町から町へと渡されて、そのたびに少しずつ値段が上がっていったんだ。これを中継貿易っていうの。",
+     "visual": {
+      "type": "steps",
+      "title": "Relay trade, west from China",
+      "rows": [
+       [
+        "Chang'an (Xi'an)",
+        "silk leaves China",
+        "#ffd166"
+       ],
+       [
+        "Dunhuang",
+        "oasis on the desert's edge",
+        "#ff9ecf"
+       ],
+       [
+        "Samarkand",
+        "Sogdian merchants trade",
+        "#06d6a0"
+       ],
+       [
+        "Persia",
+        "goods change hands again",
+        "#b9a4ff"
+       ],
+       [
+        "Mediterranean",
+        "silk sold at a high price",
+        "#5cc8ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Oasis cities like Dunhuang and Samarkand grew rich. Merchants from Sogdiana, the land around Samarkand, were the great middlemen of the routes and spoke many languages.",
+     "ja": "敦煌やサマルカンドみたいなオアシスの町は豊かになったよ。サマルカンドのあたりのソグド人の商人は、いくつもの言葉を話す、シルクロードの名仲介人だったんだ。"
+    },
+    {
+     "text": "Camel caravans stopped at caravanserais, roadside inns with a courtyard for the animals and rooms for the traders, often about a day's journey apart.",
+     "ja": "ラクダの隊商は、キャラバンサライという道ばたの宿に泊まったんだ。動物のための中庭と商人の部屋があって、だいたい1日で行ける間隔で建っていることが多かったんだよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Caravanserai",
+        "e": "🏯",
+        "facts": [
+         "Roadside inn",
+         "Courtyard for camels",
+         "Rooms for traders"
+        ],
+        "c": "#ffd166"
+       },
+       {
+        "name": "Caravan",
+        "e": "🐫",
+        "jp": "隊商",
+        "ro": "taishō",
+        "kana": "たいしょう",
+        "facts": [
+         "Camels in a line",
+         "Safety in numbers"
+        ],
+        "c": "#ff9ecf"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Silk, porcelain and lacquer went west, and slowly so did the secret of paper-making. Horses, glass, gold, silver, wool and spices came east.",
+     "ja": "シルク、陶磁器、漆器は西へ運ばれて、紙の作り方もゆっくり西へ伝わったんだ。馬、ガラス、金、銀、羊毛、スパイスは東へ運ばれたよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Going west",
+      "l1": [
+       "Silk",
+       "Porcelain",
+       "Lacquer",
+       "Paper-making"
+      ],
+      "t2": "Going east",
+      "l2": [
+       "Horses",
+       "Glass",
+       "Gold and silver",
+       "Wool and spices"
+      ]
+     }
+    },
+    {
+     "text": "Ideas travelled too. Buddhism spread from India into China along these routes, and later reached Japan. Music, foods, art and inventions moved the same way.",
+     "ja": "考え方も旅をしたよ。仏教はこのルートを通ってインドから中国へ広がり、やがて日本にも届いたんだ。音楽や食べ物、美術、発明も同じように伝わったの。",
+     "visual": {
+      "type": "steps",
+      "title": "Buddhism's long journey",
+      "rows": [
+       [
+        "India",
+        "where Buddhism began",
+        "#ffd166"
+       ],
+       [
+        "Central Asia",
+        "carried by travellers",
+        "#ff9ecf"
+       ],
+       [
+        "China",
+        "temples and translations",
+        "#ef476f"
+       ],
+       [
+        "Korea, then Japan",
+        "arrives in Japan in the 500s",
+        "#5cc8ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Japan sat at the far eastern end. The Shōsōin storehouse in Nara holds 8th-century treasures from Tang China, Persia and beyond, like a Persian-style glass bowl and a five-stringed lute.",
+     "ja": "日本はシルクロードの東の終点だったんだ。奈良の正倉院には、唐やペルシャ、さらにその先から来た8世紀の宝物があるよ。ペルシャ風のガラスの碗や五絃の琵琶なんかがあるんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "正倉院",
+        "Shōsōin",
+        "Nara's treasure house",
+        "しょうそういん"
+       ],
+       [
+        "琵琶",
+        "biwa",
+        "lute",
+        "びわ"
+       ],
+       [
+        "瑠璃",
+        "ruri",
+        "old word for glass",
+        "るり"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Sea routes later carried more and more goods, since ships could hold far more than camels. Together, land and sea routes tied the old world together.",
+     "ja": "のちに海のルートがどんどん多くの品物を運ぶようになったよ。船はラクダよりずっとたくさん積めるからね。陸と海のルートがいっしょになって、昔の世界をつないでいたんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Land route",
+      "l1": [
+       "Camels and horses",
+       "Small loads",
+       "Deserts, mountains"
+      ],
+      "t2": "Sea route",
+      "l2": [
+       "Big ships",
+       "Huge loads",
+       "Monsoon winds"
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "Who named the Silk Road, and when?",
+     [
+      "Marco Polo, in 1298",
+      "Ferdinand von Richthofen, in 1877",
+      "Zhang Qian, in the 2nd century BCE",
+      "The Song government, in 1024"
+     ],
+     1,
+     "The traders never used the name; a German geographer coined it in 1877."
+    ],
+    [
+     "What is relay trade?",
+     [
+      "One merchant carries goods the whole way",
+      "Trading only by sea",
+      "Swapping goods without money",
+      "Goods pass from trader to trader, city to city"
+     ],
+     3,
+     "Each trader carried goods part of the way and added to the price."
+    ],
+    [
+     "What was a caravanserai?",
+     [
+      "A breed of camel",
+      "A silk factory",
+      "A kind of coin",
+      "A roadside inn for caravans"
+     ],
+     3,
+     "It had a courtyard for animals and rooms for traders."
+    ],
+    [
+     "Which religion spread from India into China along these routes?",
+     [
+      "Christianity",
+      "Shinto",
+      "Buddhism",
+      "Judaism"
+     ],
+     2,
+     "Buddhism travelled the routes and later reached Japan."
+    ],
+    [
+     "Which storehouse in Nara holds treasures that came along the Silk Road?",
+     [
+      "Dōjima",
+      "Dejima",
+      "Shōsōin",
+      "Nihonbashi"
+     ],
+     2,
+     "The Shōsōin holds 8th-century treasures from Tang China, Persia and beyond."
+    ]
+   ]
+  },
+  {
+   "id": "mc_cities",
+   "ch": "Merchants in history",
+   "title": "Venice, Genoa and the Hansa",
+   "icon": "flag",
+   "blurb": "In medieval Europe, trading cities grew rich and powerful. Venice and Genoa ruled Mediterranean trade, while the Hanseatic League ruled the northern seas.",
+   "blurb_ja": "中世ヨーロッパでは、交易の町がお金持ちで強くなったんだ。ヴェネツィアとジェノヴァは地中海の交易を、ハンザ同盟は北の海の交易を仕切っていたんだよ。",
+   "beats": [
+    {
+     "text": "Venice and Genoa were maritime republics: city-states run largely by merchant families rather than kings. Their wealth came from ships and trade.",
+     "ja": "ヴェネツィアとジェノヴァは海洋共和国だったんだ。王さまじゃなくて、おもに商人の家が動かす都市国家なんだよ。富は船と交易から生まれたの。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Venice",
+        "e": "🛶",
+        "facts": [
+         "City on a lagoon",
+         "Rialto market",
+         "Marco Polo's home"
+        ],
+        "c": "#5cc8ff"
+       },
+       {
+        "name": "Genoa",
+        "e": "⚓",
+        "facts": [
+         "Port in NW Italy",
+         "Bankers to kings",
+         "Columbus's birthplace"
+        ],
+        "c": "#ff9ecf"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Their ships bought spices, silk and cotton from Arab and Byzantine traders in ports like Alexandria and Constantinople, then sold them across Europe at a big markup.",
+     "ja": "彼らの船は、アレクサンドリアやコンスタンティノープルの港で、アラブやビザンツの商人からスパイスやシルク、綿を買って、ヨーロッパ中に大きく値上げして売ったんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "A Venetian trade run",
+      "rows": [
+       [
+        "Alexandria",
+        "buy pepper and silk",
+        "#ffd166"
+       ],
+       [
+        "Ship to Venice",
+        "galleys cross the sea",
+        "#5cc8ff"
+       ],
+       [
+        "Rialto market",
+        "sell to German traders",
+        "#06d6a0"
+       ],
+       [
+        "Across Europe",
+        "sold for many times more",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "The two cities were fierce rivals and fought several wars at sea. The Venetian merchant Marco Polo was captured by the Genoese and told his famous travel story in a Genoa prison.",
+     "ja": "2つの町はすごいライバルで、海で何度も戦争をしたんだ。ヴェネツィアの商人マルコ・ポーロはジェノヴァにつかまって、ジェノヴァの牢屋で有名な旅の話を語ったんだよ。"
+    },
+    {
+     "text": "Italian merchants invented many tools of business. The word bank comes from the Italian banco, the bench where money changers sat in the market.",
+     "ja": "イタリアの商人は、商売の道具をたくさん生み出したよ。「バンク」という言葉は、市場で両替商が座っていた長いすを意味するイタリア語のバンコから来ているんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "銀行",
+        "ginkō",
+        "bank",
+        "ぎんこう"
+       ],
+       [
+        "両替",
+        "ryōgae",
+        "money changing",
+        "りょうがえ"
+       ],
+       [
+        "為替",
+        "kawase",
+        "exchange rate; bill",
+        "かわせ"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "They used bills of exchange, paper promises to pay in another city, so traders didn't have to carry chests of coins past robbers and pirates.",
+     "ja": "彼らは為替手形も使ったんだ。別の町でお金を払うという紙の約束だよ。これで商人は、盗賊や海賊のいる道を、コインの箱をかかえて運ばなくてよくなったの。",
+     "visual": {
+      "type": "steps",
+      "title": "A bill of exchange",
+      "rows": [
+       [
+        "In Florence",
+        "pay coins to a banker",
+        "#5cc8ff"
+       ],
+       [
+        "Get a paper bill",
+        "a promise to pay",
+        "#ffd166"
+       ],
+       [
+        "Travel safely",
+        "no chest of coins",
+        "#06d6a0"
+       ],
+       [
+        "In Bruges",
+        "partner bank pays out",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "In 1494, the friar Luca Pacioli published a book describing double-entry bookkeeping as Venetian merchants used it. Accountants still use the method today.",
+     "ja": "1494年、修道士のルカ・パチョーリが、ヴェネツィアの商人が使っていた複式簿記を説明する本を出したんだ。会計士は今でもこの方法を使っているんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "1494",
+      "label": "Pacioli explains double-entry",
+      "sub": "the 'Venetian method' of bookkeeping",
+      "emo": "📒",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "Up north, the Hanseatic League was an alliance of merchant groups and trading towns around the North Sea and Baltic Sea, strongest from the 1200s to the 1400s, and led by Lübeck.",
+     "ja": "北のほうでは、ハンザ同盟が北海とバルト海のまわりの商人団と交易都市の同盟だったんだ。1200年代から1400年代にいちばん強くて、リューベックがリーダーだったよ。",
+     "visual": {
+      "type": "stat",
+      "big": "~200",
+      "label": "towns in the Hansa at its height",
+      "sub": "led by Lübeck, on the Baltic Sea",
+      "emo": "⛵",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "At its height nearly 200 towns belonged. The Hansa ran big trading posts called Kontors in London, Bruges, Bergen and Novgorod.",
+     "ja": "いちばん盛んなころは200近い町が加わっていたんだ。ハンザはロンドン、ブルッヘ、ベルゲン、ノヴゴロドにコントールと呼ばれる大きな商館を置いていたんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "The four great Kontors",
+      "rows": [
+       [
+        "London",
+        "the Steelyard: cloth, wool",
+        "#5cc8ff"
+       ],
+       [
+        "Bruges",
+        "Flemish cloth, banking",
+        "#ffd166"
+       ],
+       [
+        "Bergen",
+        "dried cod from Norway",
+        "#06d6a0"
+       ],
+       [
+        "Novgorod",
+        "furs and wax from Russia",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Northern trade was mostly in everyday goods, not luxuries: salted herring, dried cod, grain, timber, furs, wax and salt. They sailed in sturdy, round-bellied ships called cogs.",
+     "ja": "北の交易はぜいたく品じゃなくて、毎日使う物が中心だったよ。塩漬けのニシン、干したタラ、穀物、木材、毛皮、ろう、塩なんかだね。コグ船という、がっしりした丸い船で運んだんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Venice & Genoa",
+      "l1": [
+       "Mediterranean Sea",
+       "Spices and silk",
+       "Galleys and banks",
+       "City republics"
+      ],
+      "t2": "Hanseatic League",
+      "l2": [
+       "North Sea, Baltic",
+       "Fish, grain, timber",
+       "Cogs and Kontors",
+       "League of towns"
+      ]
+     }
+    },
+    {
+     "text": "The League faded as nations grew stronger and trade moved to the Atlantic; its last general meeting was in 1669. But Hamburg and Bremen still call themselves Hanseatic cities, and Lufthansa borrows the name.",
+     "ja": "国の力が強くなって交易が大西洋へ移ると、同盟は弱まって、最後の総会は1669年だったんだ。でもハンブルクやブレーメンは今でもハンザ都市を名乗っているし、ルフトハンザもこの名前を借りているんだよ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "1200s",
+        "Hansa towns band together"
+       ],
+       [
+        "1298",
+        "Marco Polo in a Genoa prison"
+       ],
+       [
+        "1494",
+        "Pacioli's bookkeeping book"
+       ],
+       [
+        "1498",
+        "sea route to India opens"
+       ],
+       [
+        "1669",
+        "last Hanseatic general meeting"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What does the Italian word banco, the origin of 'bank', mean?",
+     [
+      "A ship",
+      "A bench",
+      "A coin",
+      "A tax"
+     ],
+     1,
+     "Money changers sat at benches in the market."
+    ],
+    [
+     "What did a bill of exchange let merchants do?",
+     [
+      "Avoid all taxes",
+      "Sail faster",
+      "Pay in another city without carrying coins",
+      "Swap goods without money"
+     ],
+     2,
+     "A paper promise to pay was safer than a chest of coins."
+    ],
+    [
+     "Who published a book on double-entry bookkeeping in 1494?",
+     [
+      "Marco Polo",
+      "Christopher Columbus",
+      "Zhang Qian",
+      "Luca Pacioli"
+     ],
+     3,
+     "Pacioli described the Venetian method."
+    ],
+    [
+     "Which city led the Hanseatic League?",
+     [
+      "Lübeck",
+      "Venice",
+      "Genoa",
+      "Constantinople"
+     ],
+     0,
+     "Lübeck, on the Baltic, was the Hansa's leading town."
+    ],
+    [
+     "What did the Hansa mostly trade?",
+     [
+      "Mostly silk and porcelain",
+      "Everyday goods like fish, grain and timber",
+      "Only gold and silver",
+      "Tea and paper"
+     ],
+     1,
+     "Northern trade was in herring, cod, grain, timber, furs, wax and salt."
+    ]
+   ]
+  },
+  {
+   "id": "mc_spice",
+   "ch": "Merchants in history",
+   "title": "Spices and the East India Companies",
+   "icon": "compass",
+   "blurb": "Pepper, cloves and nutmeg were once worth a fortune. The race to buy them changed maps, created giant companies and caused great harm too.",
+   "blurb_ja": "コショウやクローブ、ナツメグは、かつてものすごく高価だったんだ。それを買うための競争が地図を変え、巨大な会社を生み、大きな苦しみも生んだんだよ。",
+   "beats": [
+    {
+     "text": "Spices grew in only a few places. Pepper came from southwest India, cinnamon from Sri Lanka, and cloves and nutmeg from the small Maluku Islands in today's Indonesia.",
+     "ja": "スパイスは限られた場所でしか育たなかったんだ。コショウはインドの南西部、シナモンはスリランカ、クローブとナツメグは今のインドネシアにある小さなマルク諸島から来ていたよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Pepper",
+        "e": "🌿",
+        "jp": "胡椒",
+        "ro": "koshō",
+        "kana": "こしょう",
+        "facts": [
+         "Southwest India",
+         "Called 'black gold'"
+        ],
+        "c": "#8ecae6"
+       },
+       {
+        "name": "Cinnamon",
+        "e": "🪵",
+        "facts": [
+         "Sri Lanka",
+         "Made from tree bark"
+        ],
+        "c": "#ffd166"
+       },
+       {
+        "name": "Nutmeg",
+        "e": "🌰",
+        "facts": [
+         "Banda Islands",
+         "Worth a fortune"
+        ],
+        "c": "#ff9ecf"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Europeans used spices for flavour, medicine and perfume. Because spices passed through so many traders, a handful of nutmeg in Europe could cost many times its price on the islands.",
+     "ja": "ヨーロッパの人はスパイスを味つけや薬や香水に使ったんだ。たくさんの商人の手を通るから、ヨーロッパでのナツメグひとにぎりは、島での値段の何倍にもなったんだよ。",
+     "visual": {
+      "type": "bars",
+      "title": "Price grows along the way",
+      "rows": [
+       [
+        "Banda Islands",
+        1,
+        "#06d6a0",
+        "×1"
+       ],
+       [
+        "Indian Ocean ports",
+        6,
+        "#ffd166",
+        "more"
+       ],
+       [
+        "Alexandria",
+        15,
+        "#ff9ecf",
+        "much more"
+       ],
+       [
+        "Venice, then Europe",
+        40,
+        "#ef476f",
+        "many times"
+       ]
+      ],
+      "foot": "an illustration, not exact prices"
+     }
+    },
+    {
+     "text": "European powers wanted to skip the middlemen. In 1498, the Portuguese sailor Vasco da Gama reached India by sailing around the southern tip of Africa.",
+     "ja": "ヨーロッパの国々は、間に入る商人を飛ばしたかったんだ。1498年、ポルトガルの船乗りヴァスコ・ダ・ガマが、アフリカの南の先を回ってインドに着いたんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "1498",
+      "label": "Vasco da Gama reaches India",
+      "sub": "by sailing around Africa",
+      "emo": "⛵",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "Then came the trading companies. England's East India Company got its royal charter in 1600, and the Dutch East India Company, the VOC, was founded in 1602.",
+     "ja": "それから交易会社の時代が来たんだ。イギリス東インド会社は1600年に国王の特許状をもらって、オランダ東インド会社、つまりVOCは1602年にできたんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "香辛料",
+        "kōshinryō",
+        "spices",
+        "こうしんりょう"
+       ],
+       [
+        "東インド会社",
+        "Higashi Indo gaisha",
+        "East India Company",
+        "ひがしいんどがいしゃ"
+       ],
+       [
+        "株",
+        "kabu",
+        "share, stock",
+        "かぶ"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "The VOC raised money by selling shares to the public, and those shares were traded in Amsterdam. It is often called the first modern company with publicly traded shares.",
+     "ja": "VOCは一般の人に株を売ってお金を集めて、その株はアムステルダムで売り買いされたんだ。株を公開して取引した最初の近代的な会社って、よく言われるんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "How a share company works",
+      "rows": [
+       [
+        "Investors buy shares",
+        "money to build ships",
+        "#5cc8ff"
+       ],
+       [
+        "Ships sail to Asia",
+        "buy spices, cloth, tea",
+        "#ffd166"
+       ],
+       [
+        "Goods sold in Europe",
+        "profit comes in",
+        "#06d6a0"
+       ],
+       [
+        "Dividends paid",
+        "investors share the profit",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "These companies were more than shops. They had their own soldiers and ships, made treaties and fought wars, and came to rule large lands.",
+     "ja": "この会社たちはただのお店じゃなかったよ。自分の兵士や船を持って、条約を結んだり戦争をしたりして、広い土地を支配するようにもなったんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "A normal shop",
+      "l1": [
+       "Buys and sells",
+       "Pays its taxes",
+       "Follows the law"
+      ],
+      "t2": "East India Co.",
+      "l2": [
+       "Had an army",
+       "Made treaties",
+       "Fought wars",
+       "Ruled colonies"
+      ]
+     }
+    },
+    {
+     "text": "That power caused great suffering. In 1621 the VOC conquered the Banda Islands to control nutmeg, and most of the islanders were killed, enslaved or driven away.",
+     "ja": "その力は大きな苦しみを生んだんだ。1621年、VOCはナツメグを独占するためにバンダ諸島を征服して、島の人のほとんどが殺されたり、奴隷にされたり、追い出されたりしたの。"
+    },
+    {
+     "text": "In Japan, the Dutch were the only Europeans allowed to trade during the closed-country era. From 1641 VOC merchants lived on Dejima, a small fan-shaped island in Nagasaki.",
+     "ja": "日本では、鎖国の時代に貿易を許されたヨーロッパの人はオランダ人だけだったんだ。1641年からVOCの商人は、長崎の小さな扇形の島、出島で暮らしたんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "出島",
+        "Dejima",
+        "Dutch trading island",
+        "でじま"
+       ],
+       [
+        "鎖国",
+        "sakoku",
+        "closed country",
+        "さこく"
+       ],
+       [
+        "蘭学",
+        "rangaku",
+        "Dutch learning",
+        "らんがく"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Through Dejima came books on medicine and science, studied as Rangaku, or Dutch learning, along with sugar, cloth and other goods.",
+     "ja": "出島を通って、医学や科学の本が入ってきたんだ。それを学ぶことを蘭学っていうよ。砂糖や布なんかの品物もいっしょに来たんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Into Japan",
+      "l1": [
+       "Medical books",
+       "Science books",
+       "Sugar",
+       "Cloth"
+      ],
+      "t2": "Out of Japan",
+      "l2": [
+       "Copper",
+       "Silver (early on)",
+       "Porcelain",
+       "Lacquerware"
+      ]
+     }
+    },
+    {
+     "text": "As spices became common and governments took control, the companies faded: the VOC was dissolved in 1799 and the English company in 1874. Pepper is cheap now, but the race for it shaped the modern world.",
+     "ja": "スパイスが手に入りやすくなって、政府が支配を引き継ぐと、会社は消えていったんだ。VOCは1799年、イギリスの会社は1874年に解散したよ。今はコショウは安いけど、それを求めた競争が近代の世界を形づくったんだね。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "1498",
+        "Vasco da Gama reaches India"
+       ],
+       [
+        "1600",
+        "English East India Company"
+       ],
+       [
+        "1602",
+        "Dutch VOC founded"
+       ],
+       [
+        "1641",
+        "Dutch move to Dejima, Nagasaki"
+       ],
+       [
+        "1799",
+        "VOC dissolved"
+       ],
+       [
+        "1874",
+        "English company dissolved"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "Where did nutmeg and cloves come from?",
+     [
+      "Venice",
+      "Southern Japan",
+      "The Maluku Islands in Indonesia",
+      "Northern Germany"
+     ],
+     2,
+     "They grew on the small Maluku Islands, nutmeg on the Banda Islands."
+    ],
+    [
+     "Who reached India by sea around Africa in 1498?",
+     [
+      "Marco Polo",
+      "Vasco da Gama",
+      "Luca Pacioli",
+      "Zhang Qian"
+     ],
+     1,
+     "The Portuguese sailor Vasco da Gama."
+    ],
+    [
+     "How did the VOC raise money?",
+     [
+      "By selling shares to the public",
+      "By printing jiaozi notes",
+      "Only from the Dutch king",
+      "By barter"
+     ],
+     0,
+     "Its shares were traded in Amsterdam."
+    ],
+    [
+     "Where did Dutch merchants live in Japan from 1641?",
+     [
+      "Dōjima",
+      "Nihonbashi",
+      "Shōsōin",
+      "Dejima"
+     ],
+     3,
+     "Dejima was a small fan-shaped island in Nagasaki."
+    ],
+    [
+     "What was Rangaku?",
+     [
+      "Dutch learning from books on science and medicine",
+      "A Dutch spice blend",
+      "A kind of trading ship",
+      "A tax on imports"
+     ],
+     0,
+     "Books came in through Dejima and were studied as Dutch learning."
+    ]
+   ]
+  },
+  {
+   "id": "mc_edo",
+   "ch": "Japan's merchants",
+   "title": "Merchants of Edo Japan",
+   "icon": "torii",
+   "blurb": "In the Edo period, merchants were officially low in status, but they grew rich, made Osaka the nation's kitchen and ran one of the world's first futures markets.",
+   "blurb_ja": "江戸時代、商人は身分としては低いとされていたけど、お金持ちになって、大坂を「天下の台所」にして、世界でも早い先物市場を動かしていたんだ。",
+   "beats": [
+    {
+     "text": "In the Edo period, from 1603 to 1868, the people who lived and worked in towns were called chōnin: mostly merchants and craftspeople.",
+     "ja": "1603年から1868年までの江戸時代、町に住んで働く人たちは町人と呼ばれたんだ。おもに商人と職人のことだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "町人",
+        "chōnin",
+        "townspeople",
+        "ちょうにん"
+       ],
+       [
+        "江戸時代",
+        "Edo jidai",
+        "Edo period",
+        "えどじだい"
+       ],
+       [
+        "武士",
+        "bushi",
+        "samurai, warrior",
+        "ぶし"
+       ],
+       [
+        "職人",
+        "shokunin",
+        "craftsperson",
+        "しょくにん"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "A Confucian idea placed merchants last, after warriors, farmers and craftspeople, because they made nothing themselves. Yet many merchants became richer than the samurai who looked down on them.",
+     "ja": "儒教の考え方では、商人は武士、農民、職人のあとの最後に置かれていたんだ。自分では何も作らないからってね。でも多くの商人は、彼らを見下す武士よりお金持ちになったんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Shi-nō-kō-shō, in theory",
+      "rows": [
+       [
+        "Shi: samurai",
+        "warriors and officials",
+        "#ef476f"
+       ],
+       [
+        "Nō: farmers",
+        "grew the rice",
+        "#06d6a0"
+       ],
+       [
+        "Kō: craftspeople",
+        "made things",
+        "#ffd166"
+       ],
+       [
+        "Shō: merchants",
+        "last in theory, rich in fact",
+        "#5cc8ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Samurai were paid in rice, but they needed money to live. Merchants turned rice into cash and lent money, so many samurai ended up deep in debt to them.",
+     "ja": "武士はお米で給料をもらっていたけど、暮らすにはお金が必要だったんだ。商人がお米をお金に換えたりお金を貸したりしたから、多くの武士が商人に大きな借金をかかえることになったんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Rice into money",
+      "rows": [
+       [
+        "Samurai",
+        "paid a stipend in rice",
+        "#ef476f"
+       ],
+       [
+        "Rice broker",
+        "sells the rice for cash",
+        "#ffd166"
+       ],
+       [
+        "Moneylender",
+        "lends against future rice",
+        "#5cc8ff"
+       ],
+       [
+        "Result",
+        "many samurai in debt",
+        "#8d98b3"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Osaka was called tenka no daidokoro, the nation's kitchen. Domains across Japan shipped their tax rice to warehouses there, called kurayashiki, to be sold.",
+     "ja": "大坂は「天下の台所」って呼ばれていたんだ。日本中の藩が、年貢のお米を蔵屋敷という大坂の倉庫に送って、そこで売ったんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "天下の台所",
+        "tenka no daidokoro",
+        "the nation's kitchen",
+        "てんかのだいどころ"
+       ],
+       [
+        "蔵屋敷",
+        "kurayashiki",
+        "domain rice warehouse",
+        "くらやしき"
+       ],
+       [
+        "年貢",
+        "nengu",
+        "tax paid in rice",
+        "ねんぐ"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Rice, sake, cotton, oil and much more flowed through Osaka's canals and port to the rest of Japan, especially to the huge city of Edo.",
+     "ja": "お米、お酒、綿、油など、たくさんの品物が大坂の運河や港を通って日本中へ、とくに大都市の江戸へと流れていったんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "The flow of goods",
+      "rows": [
+       [
+        "Domains",
+        "send tax rice by ship",
+        "#06d6a0"
+       ],
+       [
+        "Osaka warehouses",
+        "rice stored and sold",
+        "#ffd166"
+       ],
+       [
+        "Merchants",
+        "trade, lend, ship onward",
+        "#5cc8ff"
+       ],
+       [
+        "Edo and beyond",
+        "goods reach shoppers",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "At Dōjima in Osaka, merchants traded rice vouchers instead of moving heavy bags. In 1730 the shogunate officially approved the Dōjima Rice Exchange.",
+     "ja": "大坂の堂島では、商人は重い米俵を運ぶかわりに、米切手を売り買いしていたんだ。1730年、幕府が堂島米会所を公式に認めたんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "1730",
+      "label": "Dōjima Rice Exchange approved",
+      "sub": "rice trading had moved to Dōjima in 1697",
+      "emo": "🌾",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "Traders there could agree a price today for rice settled later. That is a futures contract, and Dōjima is often called the world's first organised futures market.",
+     "ja": "そこでは、今日決めた値段で、あとから決済するお米の取引ができたんだ。これが先物取引で、堂島は世界で最初の組織的な先物市場ってよく言われるんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Spot trade",
+      "l1": [
+       "Pay now",
+       "Get rice now",
+       "Today's price"
+      ],
+      "t2": "Futures trade",
+      "l2": [
+       "Agree a price now",
+       "Settle later",
+       "Less price risk"
+      ]
+     }
+    },
+    {
+     "text": "Merchants kept careful records in big account books called daifukuchō and calculated fast on the soroban abacus. A shop's noren curtain showed its name and its good reputation.",
+     "ja": "商人は大福帳という大きな帳簿にきちんと記録をつけて、そろばんですばやく計算したんだ。お店ののれんは、その店の名前と信用のしるしだったんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "大福帳",
+        "daifukuchō",
+        "merchant's account book",
+        "だいふくちょう"
+       ],
+       [
+        "算盤",
+        "soroban",
+        "abacus",
+        "そろばん"
+       ],
+       [
+        "暖簾",
+        "noren",
+        "shop curtain, reputation",
+        "のれん"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Rich merchants paid for new culture: kabuki, bunraku puppet plays and ukiyo-e prints. In 1688 Ihara Saikaku wrote a popular book about how merchants made, and lost, their fortunes.",
+     "ja": "お金持ちの商人は新しい文化を支えたよ。歌舞伎、文楽の人形芝居、浮世絵なんかだね。1688年には井原西鶴が、商人がどうやって財産を作って、そして失ったかを書いた人気の本を出したんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Kabuki",
+        "e": "🎭",
+        "jp": "歌舞伎",
+        "ro": "kabuki",
+        "kana": "かぶき",
+        "facts": [
+         "Lively stage plays",
+         "Loved by townspeople"
+        ],
+        "c": "#ff9ecf"
+       },
+       {
+        "name": "Ukiyo-e",
+        "e": "🖼️",
+        "jp": "浮世絵",
+        "ro": "ukiyo-e",
+        "kana": "うきよえ",
+        "facts": [
+         "Woodblock prints",
+         "Cheap enough to buy"
+        ],
+        "c": "#5cc8ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "So while the rules called them lowly, Edo's merchants built the money, markets and shops that modern Japanese business grew from.",
+     "ja": "だから、決まりのうえでは身分が低いとされていても、江戸の商人は、今の日本のビジネスのもとになるお金や市場やお店を築いたんだね。"
+    }
+   ],
+   "quiz": [
+    [
+     "What were Edo-period townspeople, mostly merchants and craftspeople, called?",
+     [
+      "Chōnin",
+      "Samurai",
+      "Daimyō",
+      "Rangaku"
+     ],
+     0,
+     "Chōnin means townspeople."
+    ],
+    [
+     "Why was Osaka called 'the nation's kitchen'?",
+     [
+      "It had the most restaurants",
+      "Domains shipped their tax rice there to be sold",
+      "The shogun lived there",
+      "It grew all of Japan's rice"
+     ],
+     1,
+     "Rice warehouses called kurayashiki filled the city."
+    ],
+    [
+     "In what year did the shogunate officially approve the Dōjima Rice Exchange?",
+     [
+      "1603",
+      "1688",
+      "1730",
+      "1868"
+     ],
+     2,
+     "Trading had moved to Dōjima in 1697 and was approved in 1730."
+    ],
+    [
+     "What is a futures contract?",
+     [
+      "Paying with shells",
+      "A loan to a samurai",
+      "A shop's noren curtain",
+      "Agreeing a price now for a deal settled later"
+     ],
+     3,
+     "Dōjima is often called the first organised futures market."
+    ],
+    [
+     "What was a daifukuchō?",
+     [
+      "A rice warehouse",
+      "A kabuki play",
+      "A merchant's big account book",
+      "A coin"
+     ],
+     2,
+     "Merchants kept careful records in it."
+    ]
+   ]
+  },
+  {
+   "id": "mc_omi",
+   "ch": "Japan's merchants",
+   "title": "Ōmi merchants and Echigoya",
+   "icon": "star",
+   "blurb": "Two kinds of Edo-era merchant still inspire Japanese business: the travelling Ōmi merchants with their 'good three ways' idea, and Mitsui's Echigoya with fixed prices and cash sales.",
+   "blurb_ja": "江戸時代の2つの商人が、今も日本のビジネスに影響をあたえているよ。「三方よし」で知られる旅する近江商人と、決まった値段と現金売りを始めた三井の越後屋だね。",
+   "beats": [
+    {
+     "text": "Ōmi was the old name for today's Shiga Prefecture, around Lake Biwa. Its merchants were famous for walking all over Japan to trade.",
+     "ja": "近江は、琵琶湖のまわりにある今の滋賀県の昔の名前なんだ。近江の商人は、日本中を歩いて商売したことで有名だったんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "Shiga",
+      "label": "today's name for old Ōmi",
+      "sub": "the land around Lake Biwa",
+      "emo": "🗾",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "They carried goods on a shoulder pole called a tenbinbō. They sold Ōmi goods like hemp cloth far away, then bought local goods there to sell elsewhere, so they never walked empty-handed.",
+     "ja": "彼らは天秤棒という肩にかつぐ棒で品物を運んだんだ。麻の布みたいな近江の品を遠くで売って、そこの品を買って別の場所で売ったから、手ぶらで歩くことはなかったんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "近江商人",
+        "Ōmi shōnin",
+        "Ōmi merchants",
+        "おうみしょうにん"
+       ],
+       [
+        "天秤棒",
+        "tenbinbō",
+        "shoulder pole",
+        "てんびんぼう"
+       ],
+       [
+        "行商",
+        "gyōshō",
+        "peddling, door to door",
+        "ぎょうしょう"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Their best-known idea is sanpō yoshi: good for the seller, good for the buyer, and good for society. A deal is only truly good if all three sides win.",
+     "ja": "いちばん有名な考え方が「三方よし」だよ。売り手よし、買い手よし、世間よし。3つのみんなが得をしてこそ、本当にいい取引なんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Sanpō yoshi: good 3 ways",
+      "rows": [
+       [
+        "Urite yoshi",
+        "good for the seller",
+        "#5cc8ff"
+       ],
+       [
+        "Kaite yoshi",
+        "good for the buyer",
+        "#ff9ecf"
+       ],
+       [
+        "Seken yoshi",
+        "good for society",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "The idea appears in Ōmi merchant family rules from the 1700s, though the short slogan sanpō yoshi itself was coined much later, in the 20th century.",
+     "ja": "この考え方は、1700年代の近江商人の家訓に出てくるんだ。でも「三方よし」っていう短い言葉そのものができたのは、ずっとあとの20世紀なんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "三方よし",
+        "sanpō yoshi",
+        "good for all three sides",
+        "さんぽうよし"
+       ],
+       [
+        "家訓",
+        "kakun",
+        "family rules",
+        "かくん"
+       ],
+       [
+        "世間",
+        "seken",
+        "society, the public",
+        "せけん"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Why care about society? A trader far from home had to earn local people's trust. Ōmi merchants were known for giving back where they traded, such as helping build bridges or aiding people in hard times.",
+     "ja": "どうして世間のことまで考えたの?ふるさとから遠い場所で商売する人は、地元の人の信頼を得なきゃいけなかったからなんだ。近江商人は、橋づくりを手伝ったり、困ったときに人を助けたりして、商売した土地にお返しをしたことで知られているよ。"
+    },
+    {
+     "text": "Some big modern companies, including the trading houses Itochu and Marubeni, trace their roots to an Ōmi merchant, Itō Chūbei, who started out in 1858.",
+     "ja": "いくつかの大きな今の会社、たとえば商社の伊藤忠や丸紅は、1858年に商いを始めた近江商人の伊藤忠兵衛にルーツがあるんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "1858",
+      "label": "Itō Chūbei starts trading",
+      "sub": "roots of Itochu and Marubeni",
+      "emo": "🏢",
+      "col": "#b9a4ff"
+     }
+    },
+    {
+     "text": "Now to Edo. In 1673, Mitsui Takatoshi opened a kimono-cloth shop called Echigoya. In those days, sellers usually visited rich customers at home and collected payment only once or twice a year.",
+     "ja": "今度は江戸の話。1673年、三井高利が越後屋という呉服店を開いたんだ。そのころの呉服屋は、お金持ちのお客さんの家を訪ねて、代金は年に1、2回まとめて集めるのがふつうだったんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "1673",
+      "label": "Echigoya opens in Edo",
+      "sub": "it grew into Mitsukoshi and the Mitsui group",
+      "emo": "👘",
+      "col": "#ff9ecf"
+     }
+    },
+    {
+     "text": "Waiting so long for money was risky, so prices were padded and haggled over. Echigoya's slogan was genkin kakene nashi: cash only, no padded prices.",
+     "ja": "代金を長く待つのはリスクがあるから、値段は高めにつけられて、値切りの交渉もしたんだ。越後屋の合言葉は「現金掛け値なし」。現金払いで、上乗せなしの値段っていう意味だよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "The old way",
+      "l1": [
+       "Visit rich homes",
+       "Pay later, on credit",
+       "Padded prices",
+       "Haggling"
+      ],
+      "t2": "Echigoya's way",
+      "l2": [
+       "Customers come in",
+       "Cash on the spot",
+       "One fair price",
+       "Cloth cut to size"
+      ]
+     }
+    },
+    {
+     "text": "Echigoya also sold cloth cut to just the length you needed. With fast sales and no unpaid bills, it could charge less, and crowds came. It grew into the Mitsukoshi department store.",
+     "ja": "越後屋は、ほしい長さだけ布を切って売ることもしたんだ。どんどん売れて、払ってもらえない代金もないから、値段を安くできて、たくさんのお客さんが来たんだよ。そして三越デパートに育っていったの。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "現金掛け値なし",
+        "genkin kakene nashi",
+        "cash, no padded prices",
+        "げんきんかけねなし"
+       ],
+       [
+        "越後屋",
+        "Echigoya",
+        "Mitsui's kimono shop",
+        "えちごや"
+       ],
+       [
+        "呉服",
+        "gofuku",
+        "kimono cloth",
+        "ごふく"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Both stories teach the same lesson: trust is a merchant's biggest treasure. Fair prices and fair deals bring customers back for generations.",
+     "ja": "どちらの話も同じことを教えてくれるよ。信用こそ商人のいちばんの宝物なんだ。公正な値段と公正な取引が、何代にもわたってお客さんを呼び戻すんだね。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "信用",
+        "shin'yō",
+        "trust, credit",
+        "しんよう"
+       ],
+       [
+        "老舗",
+        "shinise",
+        "long-established shop",
+        "しにせ"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "Which prefecture was old Ōmi?",
+     [
+      "Osaka",
+      "Nagasaki",
+      "Shiga",
+      "Tokyo"
+     ],
+     2,
+     "Ōmi is today's Shiga, around Lake Biwa."
+    ],
+    [
+     "What are the three sides in sanpō yoshi?",
+     [
+      "Seller, buyer and society",
+      "Samurai, farmer and merchant",
+      "Gold, silver and copper",
+      "Past, present and future"
+     ],
+     0,
+     "Urite yoshi, kaite yoshi, seken yoshi."
+    ],
+    [
+     "What did Echigoya's slogan 'genkin kakene nashi' mean?",
+     [
+      "Free delivery to homes",
+      "Cash sales at fair, fixed prices",
+      "Paying once a year",
+      "Haggling over every sale"
+     ],
+     1,
+     "Cash only, no padded prices."
+    ],
+    [
+     "Which department store grew out of Echigoya?",
+     [
+      "Takashimaya",
+      "Daimaru",
+      "Isetan",
+      "Mitsukoshi"
+     ],
+     3,
+     "Mitsui's Echigoya became Mitsukoshi."
+    ],
+    [
+     "Which trading houses trace their roots to the Ōmi merchant Itō Chūbei?",
+     [
+      "Mitsui and Mitsubishi",
+      "Sony and Honda",
+      "Toyota and Nissan",
+      "Itochu and Marubeni"
+     ],
+     3,
+     "Itō Chūbei started trading in 1858."
+    ]
+   ]
+  },
+  {
+   "id": "mc_shop",
+   "ch": "Running a shop",
+   "title": "What to sell, and to whom",
+   "icon": "search",
+   "blurb": "Every shop starts with two questions: what will you sell, and who will buy it? Let's plan a small shop step by step.",
+   "blurb_ja": "どのお店も、2つの質問から始まるよ。何を売るの?だれが買うの?小さなお店を一歩ずつ計画してみようね。",
+   "beats": [
+    {
+     "text": "A good product solves a problem or brings joy. Start by asking: what do people around me want, but can't easily find?",
+     "ja": "いい商品は、困りごとを解決するか、喜びをくれるものなんだ。まずは考えてみて。まわりの人がほしいのに、なかなか見つからないものは何だろう?",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "商品",
+        "shōhin",
+        "product, goods",
+        "しょうひん"
+       ],
+       [
+        "顧客",
+        "kokyaku",
+        "customer",
+        "こきゃく"
+       ],
+       [
+        "市場",
+        "shijō",
+        "market",
+        "しじょう"
+       ],
+       [
+        "需要",
+        "juyō",
+        "demand",
+        "じゅよう"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Mix what you love with what people need. Loving tea is a great start, but you also need enough customers willing to pay for your tea.",
+     "ja": "好きなことと、人が必要としていることを組み合わせよう。お茶が大好きっていうのはいいスタートだけど、あなたのお茶にお金を払ってくれるお客さんが十分いることも必要なんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Passion",
+      "l1": [
+       "You love it",
+       "You know it well",
+       "You won't give up"
+      ],
+      "t2": "Demand",
+      "l2": [
+       "People need it",
+       "They will pay",
+       "Enough of them"
+      ]
+     }
+    },
+    {
+     "text": "Picture your target customer: their age, where they live, what they do and what they worry about. Some shops even give this imaginary customer a name. This is called a persona.",
+     "ja": "ターゲットのお客さんを想像してみよう。年齢、住んでいる場所、していること、なやんでいること。この想像のお客さんに名前までつけるお店もあるよ。これをペルソナっていうんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Persona: Yuki",
+        "e": "👩",
+        "facts": [
+         "34, works in Tokyo",
+         "Busy weekday mornings",
+         "Loves good tea"
+        ],
+        "c": "#ff9ecf"
+       }
+      ]
+     }
+    },
+    {
+     "text": "A niche is a small, specific market. 'Tea' is huge and crowded, but 'organic green tea gifts for busy office workers' is a niche where a small shop can shine.",
+     "ja": "ニッチっていうのは、小さくてはっきりした市場のこと。「お茶」は大きくてライバルだらけだけど、「忙しい会社員向けの有機緑茶ギフト」なら、小さなお店でも輝けるんだ。",
+     "visual": {
+      "type": "bars",
+      "title": "Narrowing to a niche",
+      "rows": [
+       [
+        "Tea",
+        100,
+        "#8d98b3",
+        "huge"
+       ],
+       [
+        "Green tea",
+        50,
+        "#5cc8ff",
+        "big"
+       ],
+       [
+        "Organic green tea",
+        20,
+        "#ffd166",
+        "smaller"
+       ],
+       [
+        "Gifts for office workers",
+        8,
+        "#06d6a0",
+        "your niche"
+       ]
+      ],
+      "foot": "smaller market, fewer rivals, clearer customers"
+     }
+    },
+    {
+     "text": "Check the competition. Visit rival shops, read their reviews and note their prices. Look for what customers complain about: that's your chance.",
+     "ja": "ライバルを調べよう。ほかのお店に行って、レビューを読んで、値段をメモするの。お客さんが不満に思っていることを探してみて。そこがあなたのチャンスなんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Study your rivals",
+      "rows": [
+       [
+        "Visit",
+        "see the shop as a customer",
+        "#5cc8ff"
+       ],
+       [
+        "Read reviews",
+        "what do people praise?",
+        "#06d6a0"
+       ],
+       [
+        "Note prices",
+        "cheap, middle or premium?",
+        "#ffd166"
+       ],
+       [
+        "Find gaps",
+        "what do people complain about?",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Your unique selling point, or USP, is the one reason to buy from you instead of others: better quality, a special story, faster service or a lower price.",
+     "ja": "USP、つまり独自の売りは、ほかじゃなくてあなたから買うたった1つの理由なんだ。品質がいい、特別なストーリーがある、サービスが速い、値段が安い、なんかだね。",
+     "visual": {
+      "type": "stat",
+      "big": "USP",
+      "label": "unique selling point",
+      "sub": "the one reason to choose you",
+      "emo": "⭐",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "Marketers plan with the 4 Ps, an idea E. Jerome McCarthy set out in 1960: Product, Price, Place and Promotion.",
+     "ja": "マーケティングでは4つのPで計画するよ。1960年にジェローム・マッカーシーがまとめた考え方で、製品、価格、流通、販売促進のことなんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "The 4 Ps",
+      "rows": [
+       [
+        "Product",
+        "what you sell",
+        "#5cc8ff"
+       ],
+       [
+        "Price",
+        "what it costs the buyer",
+        "#ffd166"
+       ],
+       [
+        "Place",
+        "where and how they buy",
+        "#06d6a0"
+       ],
+       [
+        "Promotion",
+        "how they hear about it",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Place matters a lot. A street shop needs foot traffic, people walking past its door. An online shop needs people to find it through search and social media.",
+     "ja": "場所はとても大事だよ。路面店には、前を歩く人の数、つまり人通りが必要なんだ。ネットショップなら、検索やSNSで見つけてもらうことが必要だよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Street shop",
+      "l1": [
+       "Foot traffic",
+       "Rent to pay",
+       "Touch and try"
+      ],
+      "t2": "Online shop",
+      "l2": [
+       "Search and SNS",
+       "Platform fees",
+       "Photos must sell"
+      ]
+     }
+    },
+    {
+     "text": "Test before you bet big. Sell at a weekend market, a pop-up stall or a simple online page, and see what people actually buy.",
+     "ja": "大きく賭ける前に試してみよう。週末のマーケットや期間限定のお店、かんたんなネットのページで売ってみて、実際に何が売れるか見てみるんだ。"
+    },
+    {
+     "text": "Listen and adjust. If customers keep asking for something you don't sell, that might be your next product.",
+     "ja": "お客さんの声を聞いて、調整しよう。売っていない物をお客さんが何度もたずねてくるなら、それが次の商品かもしれないよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Test, learn, repeat",
+      "rows": [
+       [
+        "Try",
+        "a small stall or web page",
+        "#5cc8ff"
+       ],
+       [
+        "Watch",
+        "what actually sells",
+        "#ffd166"
+       ],
+       [
+        "Ask",
+        "what do buyers want next?",
+        "#ff9ecf"
+       ],
+       [
+        "Adjust",
+        "then try again",
+        "#06d6a0"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What is a persona in business?",
+     [
+      "A shop's logo",
+      "A kind of tax",
+      "A rival shop",
+      "An imaginary customer standing for your target buyers"
+     ],
+     3,
+     "Some shops even give their persona a name."
+    ],
+    [
+     "What is a niche?",
+     [
+      "A small, specific market",
+      "The biggest market",
+      "A shop's back room",
+      "A price discount"
+     ],
+     0,
+     "A niche lets a small shop stand out."
+    ],
+    [
+     "What are the 4 Ps?",
+     [
+      "Profit, People, Paper, Pens",
+      "Product, Price, Place, Promotion",
+      "Plan, Pay, Pack, Post",
+      "Price, Profit, Pay, Pass"
+     ],
+     1,
+     "E. Jerome McCarthy set them out in 1960."
+    ],
+    [
+     "What is a USP?",
+     [
+      "A shipping company",
+      "A tax form",
+      "The one reason to buy from you, not others",
+      "An old coin"
+     ],
+     2,
+     "Unique selling point."
+    ],
+    [
+     "What is a cheap way to test a shop idea?",
+     [
+      "Sell at a weekend market or pop-up stall",
+      "Sign a 10-year lease at once",
+      "Buy 10,000 items first",
+      "Copy a rival's logo"
+     ],
+     0,
+     "Test small and see what people actually buy."
+    ]
+   ]
+  },
+  {
+   "id": "mc_margin",
+   "ch": "Running a shop",
+   "title": "Costs, margin and price",
+   "icon": "gauge",
+   "blurb": "To stay open, a shop must earn more than it spends. Let's work out costs, markup and margin with a real example, then look at ways to set prices.",
+   "blurb_ja": "お店を続けるには、使うより多くかせがなきゃいけないよ。実際の例で、コストとマークアップとマージンを計算して、値段のつけ方も見ていこうね。",
+   "beats": [
+    {
+     "text": "Costs come in two kinds. Variable costs rise with each sale, like the goods and packaging. Fixed costs stay the same each month, like rent, wages and internet.",
+     "ja": "コストには2種類あるよ。変動費は、商品や包装みたいに、売るたびに増えるもの。固定費は、家賃、給料、ネット代みたいに、毎月同じだけかかるものなんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Variable costs",
+      "l1": [
+       "Goods you buy",
+       "Packaging",
+       "Card fees",
+       "Shipping"
+      ],
+      "t2": "Fixed costs",
+      "l2": [
+       "Rent",
+       "Wages",
+       "Insurance",
+       "Internet"
+      ]
+     }
+    },
+    {
+     "text": "Let's run a small shop selling mugs. You buy each mug from a maker for ¥600 and sell it for ¥1,000. Your gross profit is ¥400 per mug.",
+     "ja": "マグカップを売る小さなお店をやってみよう。作り手から1個600円で仕入れて、1000円で売るよ。1個あたりの粗利は400円だね。",
+     "visual": {
+      "type": "steps",
+      "title": "One mug",
+      "rows": [
+       [
+        "Selling price",
+        "¥1,000",
+        "#5cc8ff"
+       ],
+       [
+        "Cost to buy",
+        "¥600",
+        "#ef476f"
+       ],
+       [
+        "Gross profit",
+        "¥400",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Markup compares profit with cost: 400 ÷ 600 = about 67%. Margin compares profit with the selling price: 400 ÷ 1,000 = 40%. Same mug, two different percentages!",
+     "ja": "マークアップは、利益を仕入れ値とくらべるよ。400÷600で、約67%。マージン、つまり粗利率は、利益を売値とくらべるの。400÷1000で40%。同じマグなのに、パーセントが2つあるんだね!",
+     "visual": {
+      "type": "bars",
+      "title": "One ¥1,000 mug",
+      "rows": [
+       [
+        "Markup (on cost)",
+        67,
+        "#ffd166",
+        "67%"
+       ],
+       [
+        "Margin (on price)",
+        40,
+        "#06d6a0",
+        "40%"
+       ]
+      ],
+      "foot": "¥400 profit ÷ ¥600 cost, or ÷ ¥1,000 price"
+     }
+    },
+    {
+     "text": "Mixing them up is a classic mistake. If you want a 40% margin but add only 40% to cost, you sell at ¥840 and your margin is just under 29%.",
+     "ja": "この2つをまちがえるのは、よくある失敗なんだ。40%のマージンがほしいのに、仕入れ値に40%だけ足すと、売値は840円で、マージンは29%弱にしかならないんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "The classic mistake",
+      "rows": [
+       [
+        "Cost",
+        "¥600",
+        "#ef476f"
+       ],
+       [
+        "Add 40% to cost",
+        "sell at ¥840",
+        "#ffd166"
+       ],
+       [
+        "Profit",
+        "¥240",
+        "#5cc8ff"
+       ],
+       [
+        "Real margin",
+        "240 ÷ 840 = just under 29%",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Now fixed costs. Say rent and other bills come to ¥200,000 a month. Each mug leaves ¥400 to cover them, so you must sell 500 mugs a month just to break even.",
+     "ja": "次は固定費。家賃やほかの支払いが月20万円だとするね。マグ1個で400円ずつ返せるから、とんとんにするだけで月に500個売らなきゃいけないんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "500",
+      "label": "mugs a month to break even",
+      "sub": "¥200,000 fixed costs ÷ ¥400 per mug",
+      "emo": "☕",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "Every mug after the 500th is real profit. Sell 700 and you make 200 × ¥400 = ¥80,000 before tax. Sell only 400 and you lose ¥40,000.",
+     "ja": "500個をこえたら、そこからが本当の利益だよ。700個売れば、200×400円で、税金の前に8万円の利益。400個しか売れなかったら、4万円の赤字なんだ。",
+     "visual": {
+      "type": "bars",
+      "title": "Monthly profit or loss",
+      "rows": [
+       [
+        "Sell 400 mugs",
+        40,
+        "#ef476f",
+        "−¥40,000"
+       ],
+       [
+        "Sell 500 mugs",
+        1,
+        "#8d98b3",
+        "¥0"
+       ],
+       [
+        "Sell 700 mugs",
+        80,
+        "#06d6a0",
+        "+¥80,000"
+       ]
+      ],
+      "foot": "red is a loss; 500 mugs is the break-even point"
+     }
+    },
+    {
+     "text": "How to set the price? Cost-plus pricing adds a set markup to cost. Competitor pricing looks at what others charge. Value pricing asks what the item is worth to the customer.",
+     "ja": "値段はどう決める?コストプラス法は、仕入れ値に決まった上乗せを足すやり方。競合基準は、ほかのお店の値段を見るやり方。価値基準は、お客さんにとってどれだけの価値があるかで考えるやり方だよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Ways to set a price",
+      "rows": [
+       [
+        "Cost-plus",
+        "cost + a set markup",
+        "#5cc8ff"
+       ],
+       [
+        "Competitor-based",
+        "match or beat rivals",
+        "#ffd166"
+       ],
+       [
+        "Value-based",
+        "what it's worth to buyers",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Psychological pricing uses prices like ¥980 or $9.99, which feel cheaper than ¥1,000 or $10. Bundles, like 3 mugs for ¥2,700, help people buy more.",
+     "ja": "心理的価格は、980円や9.99ドルみたいな値段のこと。1000円や10ドルより安く感じるんだ。「3個で2700円」みたいなセット販売は、たくさん買ってもらうのに役立つよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "原価",
+        "genka",
+        "cost price",
+        "げんか"
+       ],
+       [
+        "売値",
+        "urine",
+        "selling price",
+        "うりね"
+       ],
+       [
+        "粗利",
+        "arari",
+        "gross profit",
+        "あらり"
+       ],
+       [
+        "損益分岐点",
+        "son'eki bunkiten",
+        "break-even point",
+        "そんえきぶんきてん"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Launch strategies differ. Penetration pricing starts low to win customers fast. Skimming starts high for eager early buyers, then lowers the price later.",
+     "ja": "売り出しの作戦もいろいろだよ。浸透価格は、安く始めて早くお客さんを集めるやり方。スキミングは、早くほしい人向けに高く始めて、あとから値下げするやり方なんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Penetration",
+      "l1": [
+       "Start low",
+       "Win customers fast",
+       "Thin profit at first"
+      ],
+      "t2": "Skimming",
+      "l2": [
+       "Start high",
+       "Early fans pay more",
+       "Lower price later"
+      ]
+     }
+    },
+    {
+     "text": "In Japan, prices shown to shoppers must include consumption tax, a rule since April 2021. So check whether your ¥1,000 mug means ¥1,000 with tax or before tax!",
+     "ja": "日本では、2021年4月から、お客さんに見せる値段は消費税こみで表示するルールなんだ。だから、そのマグの1000円が税こみか税ぬきか、ちゃんと確かめてね!",
+     "visual": {
+      "type": "stat",
+      "big": "税込",
+      "label": "prices shown must include tax",
+      "sub": "in Japan, since April 2021",
+      "emo": "🏷️",
+      "col": "#ff9ecf"
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "You buy a mug for ¥600 and sell it for ¥1,000. What is your margin?",
+     [
+      "40%",
+      "67%",
+      "60%",
+      "100%"
+     ],
+     0,
+     "Margin = profit ÷ selling price = 400 ÷ 1,000."
+    ],
+    [
+     "Same mug: what is the markup on cost?",
+     [
+      "40%",
+      "About 67%",
+      "25%",
+      "60%"
+     ],
+     1,
+     "Markup = profit ÷ cost = 400 ÷ 600."
+    ],
+    [
+     "Fixed costs are ¥200,000 a month and each mug earns ¥400. How many mugs to break even?",
+     [
+      "200",
+      "400",
+      "500",
+      "1,000"
+     ],
+     2,
+     "200,000 ÷ 400 = 500 mugs."
+    ],
+    [
+     "Which is an example of a fixed cost?",
+     [
+      "The mugs you buy",
+      "Packaging for each order",
+      "Card fees per sale",
+      "Monthly rent"
+     ],
+     3,
+     "Rent stays the same however many mugs you sell."
+    ],
+    [
+     "What is skimming?",
+     [
+      "Starting with a very low price to win customers",
+      "Starting high for eager buyers, then lowering it",
+      "Adding tax to every price",
+      "Copying a rival's price"
+     ],
+     1,
+     "Penetration starts low; skimming starts high."
+    ]
+   ]
+  },
+  {
+   "id": "mc_stock",
+   "ch": "Running a shop",
+   "title": "Stock and inventory",
+   "icon": "layers",
+   "blurb": "Too much stock eats your cash, and too little loses sales. Learn how shops count, store and reorder their goods.",
+   "blurb_ja": "在庫が多すぎるとお金が眠っちゃうし、少なすぎると売り逃しちゃう。お店が品物を数えて、しまって、また注文するやり方を学ぼうね。",
+   "beats": [
+    {
+     "text": "Stock, or inventory, is all the goods a shop holds to sell. It is money sitting on a shelf until a customer buys it.",
+     "ja": "在庫っていうのは、お店が売るために持っている品物ぜんぶのことだよ。お客さんが買うまでは、棚の上でじっとしているお金なんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "在庫",
+        "zaiko",
+        "stock, inventory",
+        "ざいこ"
+       ],
+       [
+        "仕入れ",
+        "shiire",
+        "buying stock",
+        "しいれ"
+       ],
+       [
+        "品切れ",
+        "shinagire",
+        "sold out",
+        "しなぎれ"
+       ],
+       [
+        "棚卸し",
+        "tanaoroshi",
+        "stocktaking",
+        "たなおろし"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Too much stock ties up cash, takes up space, and can spoil or go out of fashion. Too little means empty shelves, lost sales and unhappy customers.",
+     "ja": "在庫が多すぎると、お金がしばられて、場所もとるし、悪くなったり流行おくれになったりするんだ。少なすぎると、棚がからっぽで、売り逃しも出て、お客さんもがっかりしちゃうよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Too much",
+      "l1": [
+       "Cash tied up",
+       "Takes space",
+       "Spoils or dates",
+       "Big discounts later"
+      ],
+      "t2": "Too little",
+      "l2": [
+       "Empty shelves",
+       "Lost sales",
+       "Customers go elsewhere"
+      ]
+     }
+    },
+    {
+     "text": "FIFO means first in, first out: sell the oldest stock first. It matters most for food, medicine and anything with a use-by date.",
+     "ja": "「先入れ先出し」は、古い在庫から先に売ることなんだ。英語ではファイフォっていうよ。食べ物や薬、期限のある物ではとくに大事なんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "FIFO",
+      "label": "first in, first out",
+      "sub": "sell the oldest stock first",
+      "emo": "🥛",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "Supermarkets do this by putting new milk at the back and older milk at the front. Shoppers who reach to the back are fighting FIFO!",
+     "ja": "スーパーでは、新しい牛乳を奥に、古い牛乳を手前に並べているんだ。奥に手をのばすお客さんは、先入れ先出しと戦っているんだね!",
+     "visual": {
+      "type": "steps",
+      "title": "FIFO on a shelf",
+      "rows": [
+       [
+        "Front: oldest",
+        "sell these first",
+        "#ffd166"
+       ],
+       [
+        "Middle",
+        "next in line",
+        "#5cc8ff"
+       ],
+       [
+        "Back: newest",
+        "restock goes here",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "A reorder point tells you when to order more. Multiply daily sales by the days a delivery takes, then add some safety stock for surprises.",
+     "ja": "発注点は、いつ追加で注文するかを教えてくれるよ。1日に売れる数に、届くまでの日数をかけて、もしものための安全在庫を足すんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Reorder point",
+      "rows": [
+       [
+        "Daily sales",
+        "10 mugs a day",
+        "#5cc8ff"
+       ],
+       [
+        "Lead time",
+        "delivery takes 5 days",
+        "#ffd166"
+       ],
+       [
+        "Safety stock",
+        "20 extra mugs",
+        "#ff9ecf"
+       ],
+       [
+        "Reorder point",
+        "10 × 5 + 20 = 70 mugs",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Example: you sell 10 mugs a day, delivery takes 5 days, and you keep 20 spare. Order more when you're down to 70 mugs, and you shouldn't run out.",
+     "ja": "たとえば、マグが1日10個売れて、届くまで5日かかって、予備を20個持っておくとするね。残りが70個になったら注文すれば、品切れしないはずだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "70",
+      "label": "mugs left: time to reorder",
+      "sub": "10 a day × 5 days + 20 safety stock",
+      "emo": "📦",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "Count your stock regularly. In Japan this is tanaoroshi, and many shops do a full count at least once a year for their accounts. Gaps can reveal theft, damage or mistakes.",
+     "ja": "在庫は定期的に数えよう。日本ではこれを棚卸しっていって、多くのお店は決算のために少なくとも年に1回、全部数えるんだ。数が合わないと、盗難や破損やミスが見つかることもあるよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Stocktaking",
+      "rows": [
+       [
+        "Count",
+        "every item on the shelves",
+        "#5cc8ff"
+       ],
+       [
+        "Compare",
+        "with what records say",
+        "#ffd166"
+       ],
+       [
+        "Find gaps",
+        "theft, damage or mistakes",
+        "#ef476f"
+       ],
+       [
+        "Fix",
+        "update records, act",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Not all items are equal. Often a small share of products brings most of your sales. Keep these best-sellers well stocked, and rethink the slow movers.",
+     "ja": "品物はみんな同じじゃないよ。少しの商品が売上のほとんどを生むことがよくあるんだ。売れ筋はしっかり在庫を持って、売れにくい物は見直そう。",
+     "visual": {
+      "type": "bars",
+      "title": "Sales by product (example)",
+      "rows": [
+       [
+        "Mug A",
+        45,
+        "#06d6a0",
+        "45%"
+       ],
+       [
+        "Mug B",
+        25,
+        "#5cc8ff",
+        "25%"
+       ],
+       [
+        "Teapot",
+        15,
+        "#ffd166",
+        "15%"
+       ],
+       [
+        "20 other items",
+        15,
+        "#8d98b3",
+        "15%"
+       ]
+      ],
+      "foot": "a few best-sellers bring most of the sales"
+     }
+    },
+    {
+     "text": "Point-of-sale (POS) systems record every sale at the till, so you can see what sells, when and where. Japan's convenience stores are famous for using this data to stock just what each store needs.",
+     "ja": "ポスシステムは、レジで売れたものを1つずつ記録するから、何がいつどこで売れたかわかるんだ。日本のコンビニは、このデータを使って、それぞれのお店に必要な物だけをそろえることで有名なんだよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "POS till",
+        "e": "🧾",
+        "jp": "レジ",
+        "ro": "reji",
+        "kana": "れじ",
+        "facts": [
+         "Records every sale",
+         "What, when, where"
+        ],
+        "c": "#5cc8ff"
+       },
+       {
+        "name": "Convenience store",
+        "e": "🏪",
+        "jp": "コンビニ",
+        "ro": "konbini",
+        "kana": "こんびに",
+        "facts": [
+         "Small shelves",
+         "Restocked often",
+         "Data-driven orders"
+        ],
+        "c": "#06d6a0"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Toyota made just-in-time famous: get parts exactly when needed instead of piling them up. Shops borrow the idea, but keep some buffer, because deliveries can be late.",
+     "ja": "トヨタは「ジャスト・イン・タイム」を有名にしたんだ。部品を山のように積まずに、必要なときに必要な分だけそろえる考え方だよ。お店もこの考えを借りるけど、配達が遅れることもあるから、少しは余裕を持っておくんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Just-in-time",
+      "l1": [
+       "Little stock",
+       "Less cash tied up",
+       "Needs reliable supply"
+      ],
+      "t2": "Big buffer",
+      "l2": [
+       "Lots of stock",
+       "Safe from delays",
+       "Costs more to hold"
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What does FIFO mean?",
+     [
+      "Fast items, fewer orders",
+      "Free items for online orders",
+      "First in, first out: sell the oldest stock first",
+      "Final invoice, final offer"
+     ],
+     2,
+     "Supermarkets put older milk at the front."
+    ],
+    [
+     "You sell 10 a day, delivery takes 5 days, and safety stock is 20. What is the reorder point?",
+     [
+      "50",
+      "70",
+      "25",
+      "100"
+     ],
+     1,
+     "10 × 5 + 20 = 70."
+    ],
+    [
+     "What is tanaoroshi?",
+     [
+      "Stocktaking: counting all your stock",
+      "A shop curtain",
+      "A sales tax",
+      "A price tag"
+     ],
+     0,
+     "Many shops do a full count at least once a year."
+    ],
+    [
+     "Which is a problem with too much stock?",
+     [
+      "Shelves are empty",
+      "You lose sales",
+      "Customers find nothing to buy",
+      "Cash gets tied up and goods may spoil"
+     ],
+     3,
+     "The other three come from too little stock."
+    ],
+    [
+     "What does a POS system do?",
+     [
+      "Delivers parcels",
+      "Counts cash in the bank",
+      "Prints money",
+      "Records every sale at the till"
+     ],
+     3,
+     "It shows what sells, when and where."
+    ]
+   ]
+  },
+  {
+   "id": "mc_books",
+   "ch": "Running a shop",
+   "title": "Bookkeeping, receipts and taxes",
+   "icon": "doc",
+   "blurb": "Good records keep a shop alive. Learn income, expenses, profit and cash flow, plus receipts, invoices and the basics of tax.",
+   "blurb_ja": "きちんとした記録がお店を守るんだ。収入、経費、利益、キャッシュフロー、それにレシートや請求書、税金の基本を学ぼうね。",
+   "beats": [
+    {
+     "text": "Bookkeeping means recording all the money that comes in and goes out. Money in from sales is income, or revenue. Money spent to run the shop is expenses.",
+     "ja": "簿記っていうのは、入ってくるお金と出ていくお金を全部記録することだよ。売上から入るお金が収入、お店を動かすために使うお金が経費なんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "簿記",
+        "boki",
+        "bookkeeping",
+        "ぼき"
+       ],
+       [
+        "売上",
+        "uriage",
+        "sales, revenue",
+        "うりあげ"
+       ],
+       [
+        "経費",
+        "keihi",
+        "expenses",
+        "けいひ"
+       ],
+       [
+        "利益",
+        "rieki",
+        "profit",
+        "りえき"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Profit is income minus expenses. A profit and loss statement, or P&L, shows this for a period such as a month or a year.",
+     "ja": "利益は、収入から経費を引いたものだよ。損益計算書、英語でP&Lは、これを1か月や1年みたいな期間ごとに見せてくれるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Mug shop: one month's P&L",
+      "rows": [
+       [
+        "Sales",
+        "700 mugs × ¥1,000 = ¥700,000",
+        "#5cc8ff"
+       ],
+       [
+        "Cost of mugs",
+        "700 × ¥600 = ¥420,000",
+        "#ef476f"
+       ],
+       [
+        "Fixed costs",
+        "rent, wages, bills: ¥200,000",
+        "#ffd166"
+       ],
+       [
+        "Profit before tax",
+        "¥80,000",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Cash flow is different: it's about when money actually moves. A shop can show a profit on paper and still run out of cash if customers pay late while bills are due now.",
+     "ja": "キャッシュフローはちょっとちがって、お金が実際にいつ動くかの話なんだ。帳簿の上では黒字でも、お客さんの支払いが遅くて、請求はすぐ来るなら、お金が足りなくなることがあるんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Profit",
+      "l1": [
+       "Income − expenses",
+       "Shown on the P&L",
+       "Can be on paper"
+      ],
+      "t2": "Cash flow",
+      "l2": [
+       "Cash in − cash out",
+       "When money moves",
+       "Pays today's bills"
+      ]
+     }
+    },
+    {
+     "text": "This is why some businesses fail even while growing. In Japanese it's called kuroji tōsan, going bust in the black. Watch your bank balance and plan for slow months.",
+     "ja": "だから、成長しているのにつぶれちゃう会社もあるんだ。日本語では黒字倒産っていうよ。銀行の残高をよく見て、売れにくい月にそなえて計画しようね。",
+     "visual": {
+      "type": "stat",
+      "big": "黒字倒産",
+      "label": "'profitable' but out of cash",
+      "sub": "kuroji tōsan: going bust while in the black",
+      "emo": "⚠️",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "Double-entry bookkeeping, the Venetian method, records each transaction twice, as a debit and a credit, so the books always balance and mistakes are easier to spot.",
+     "ja": "複式簿記、つまりヴェネツィア式は、1つの取引を借方と貸方の2か所に記録するんだ。だから帳簿はいつもつり合って、まちがいも見つけやすいんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Sell a mug for ¥1,000 cash",
+      "rows": [
+       [
+        "Debit: Cash",
+        "+¥1,000 (cash goes up)",
+        "#06d6a0"
+       ],
+       [
+        "Credit: Sales",
+        "+¥1,000 (sales go up)",
+        "#5cc8ff"
+       ],
+       [
+        "Both sides",
+        "always equal",
+        "#ffd166"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Keep a receipt for everything you buy, and give one for everything you sell. A receipt proves a payment happened. An invoice is a bill asking a customer to pay.",
+     "ja": "買った物のレシートは全部とっておいて、売った物にはレシートを渡そう。レシートや領収書は支払いがあった証拠で、請求書はお客さんに支払いをお願いする書類なんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "領収書",
+        "ryōshūsho",
+        "receipt",
+        "りょうしゅうしょ"
+       ],
+       [
+        "請求書",
+        "seikyūsho",
+        "invoice, bill",
+        "せいきゅうしょ"
+       ],
+       [
+        "消費税",
+        "shōhizei",
+        "consumption tax",
+        "しょうひぜい"
+       ],
+       [
+        "確定申告",
+        "kakutei shinkoku",
+        "annual tax return",
+        "かくていしんこく"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "A good invoice shows the seller, the buyer, what was sold, the amounts, the tax, the date and when to pay. In Japan, since October 2023, buyers need a qualified invoice with a registration number to claim tax credits.",
+     "ja": "いい請求書には、売る人、買う人、売った物、金額、税金、日付、支払い期限が書いてあるよ。日本では2023年10月から、税金の控除を受けるのに、登録番号つきの適格請求書が必要になったんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "What an invoice shows",
+      "rows": [
+       [
+        "Who",
+        "seller and buyer",
+        "#5cc8ff"
+       ],
+       [
+        "What",
+        "items and amounts",
+        "#ffd166"
+       ],
+       [
+        "Tax",
+        "rate and tax amount",
+        "#ff9ecf"
+       ],
+       [
+        "When",
+        "date and payment due",
+        "#06d6a0"
+       ],
+       [
+        "Japan",
+        "registration number (T...)",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Japan's consumption tax is 10%, with a reduced 8% rate for food and non-alcoholic drinks bought to take home, and for newspaper subscriptions. Eating in at a restaurant is 10%.",
+     "ja": "日本の消費税は10%で、持ち帰りで買う食べ物やお酒以外の飲み物、それに定期購読の新聞は軽減税率の8%なんだ。お店の中で食べるときは10%だよ。",
+     "visual": {
+      "type": "bars",
+      "title": "Japan's consumption tax",
+      "rows": [
+       [
+        "Standard rate",
+        10,
+        "#5cc8ff",
+        "10%"
+       ],
+       [
+        "Groceries, takeout",
+        8,
+        "#06d6a0",
+        "8%"
+       ],
+       [
+        "Eating in",
+        10,
+        "#ffd166",
+        "10%"
+       ],
+       [
+        "Alcohol",
+        10,
+        "#ff9ecf",
+        "10%"
+       ]
+      ],
+      "foot": "8% also for newspaper subscriptions (2+ a week)"
+     }
+    },
+    {
+     "text": "Elsewhere, the UK's standard VAT rate is 20%, while the US has no national sales tax; states and cities set their own. A shop also pays tax on its profits, so set money aside through the year.",
+     "ja": "ほかの国では、イギリスの付加価値税、VATの標準税率は20%で、アメリカには国の売上税がなくて、州や市がそれぞれ決めているんだ。お店は利益にも税金がかかるから、1年を通してお金をとっておこうね。",
+     "visual": {
+      "type": "vs",
+      "t1": "Sales taxes",
+      "l1": [
+       "Japan: 10% / 8%",
+       "UK VAT: 20%",
+       "US: set by states"
+      ],
+      "t2": "Profit taxes",
+      "l2": [
+       "On what you earn",
+       "Paid once a year",
+       "Save for it monthly"
+      ]
+     }
+    },
+    {
+     "text": "In Japan, sole traders file a tax return, kakutei shinkoku, usually from mid-February to mid-March. Tax rules change and have many details, so check with the tax office or an accountant.",
+     "ja": "日本では、個人事業主はふつう2月の半ばから3月の半ばに、確定申告をするんだ。税金のルールは変わるし細かいことも多いから、税務署や税理士さんに確認しようね。",
+     "visual": {
+      "type": "stat",
+      "big": "Feb–Mar",
+      "label": "tax return season in Japan",
+      "sub": "kakutei shinkoku, for the year before",
+      "emo": "🧾",
+      "col": "#b9a4ff"
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What is profit?",
+     [
+      "All the money that comes in",
+      "Money in the bank",
+      "Income minus expenses",
+      "Sales tax"
+     ],
+     2,
+     "Profit = income − expenses."
+    ],
+    [
+     "Can a profitable shop run out of cash?",
+     [
+      "No, never",
+      "Yes, if customers pay later than bills are due",
+      "Only if it sells nothing",
+      "Only in Japan"
+     ],
+     1,
+     "In Japanese this is kuroji tōsan."
+    ],
+    [
+     "What is an invoice?",
+     [
+      "Proof that you were paid",
+      "A tax rate",
+      "A bill asking a customer to pay",
+      "A shop sign"
+     ],
+     2,
+     "A receipt proves payment; an invoice asks for it."
+    ],
+    [
+     "What is Japan's reduced consumption tax rate on groceries?",
+     [
+      "5%",
+      "8%",
+      "10%",
+      "20%"
+     ],
+     1,
+     "Food and non-alcoholic drinks to take home are 8%."
+    ],
+    [
+     "How does double-entry bookkeeping record each transaction?",
+     [
+      "Once, in pencil",
+      "Only at the end of the year",
+      "Only for cash sales",
+      "Twice, as a debit and a credit"
+     ],
+     3,
+     "So the books always balance."
+    ]
+   ]
+  },
+  {
+   "id": "mc_deal",
+   "ch": "Buying and selling",
+   "title": "The art of negotiation",
+   "icon": "chat",
+   "blurb": "Merchants negotiate every day, with suppliers, landlords and customers. Learn BATNA, anchoring and how to find deals where both sides win.",
+   "blurb_ja": "商人は毎日交渉しているよ。仕入れ先とも、大家さんとも、お客さんともね。バトナやアンカリング、両方が得をする取引の見つけ方を学ぼう。",
+   "beats": [
+    {
+     "text": "Negotiation is talking to reach an agreement when both sides want something. Good merchants prepare before they talk: they know their numbers and their limits.",
+     "ja": "交渉っていうのは、どちらにもほしいものがあるときに、話し合って合意することなんだ。いい商人は話す前に準備するよ。自分の数字と限界をわかっているんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "交渉",
+        "kōshō",
+        "negotiation",
+        "こうしょう"
+       ],
+       [
+        "値切る",
+        "negiru",
+        "to haggle",
+        "ねぎる"
+       ],
+       [
+        "落とし所",
+        "otoshidokoro",
+        "a middle ground",
+        "おとしどころ"
+       ],
+       [
+        "根回し",
+        "nemawashi",
+        "groundwork before talks",
+        "ねまわし"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Your BATNA is your Best Alternative To a Negotiated Agreement: what you'll do if this deal fails. The idea comes from the 1981 book Getting to Yes, by Roger Fisher and William Ury.",
+     "ja": "バトナは、「交渉が成立しなかったときの最善の代案」のことだよ。この取引がだめだったら、どうするかってこと。1981年にロジャー・フィッシャーとウィリアム・ユーリーが書いた本『ハーバード流交渉術』から来た考え方なんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "BATNA",
+      "label": "your best plan B",
+      "sub": "from Getting to Yes (1981)",
+      "emo": "🤝",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "A strong BATNA gives you power. If another maker will sell you mugs for ¥620, you can calmly say no to anyone asking ¥700.",
+     "ja": "いいバトナがあると強くなれるよ。ほかの作り手が620円でマグを売ってくれるなら、700円って言う相手には落ち着いて断れるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Know your numbers",
+      "rows": [
+       [
+        "Your BATNA",
+        "another maker: ¥620",
+        "#5cc8ff"
+       ],
+       [
+        "Walk-away price",
+        "won't pay above ¥620",
+        "#ef476f"
+       ],
+       [
+        "Target price",
+        "hope for ¥560",
+        "#06d6a0"
+       ],
+       [
+        "Opening offer",
+        "start at ¥520",
+        "#ffd166"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Your walk-away point is the worst deal you'll accept. Where both sides' limits overlap is the ZOPA, the zone of possible agreement. If there's no overlap, there's no deal.",
+     "ja": "あなたの「ここまで」っていう線が、受け入れられるいちばん悪い条件だよ。両方の限界が重なる範囲をゾーパ、合意できる範囲っていうんだ。重ならなければ、取引は成立しないの。",
+     "visual": {
+      "type": "steps",
+      "title": "ZOPA: where deals happen",
+      "rows": [
+       [
+        "Seller's minimum",
+        "¥580",
+        "#ff9ecf"
+       ],
+       [
+        "Buyer's maximum",
+        "¥620",
+        "#5cc8ff"
+       ],
+       [
+        "ZOPA",
+        "any price from ¥580 to ¥620",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Anchoring: the first number said tends to pull the final deal towards it. A sensible first offer with a reason can help you. If they anchor first, don't let their number frame your thinking.",
+     "ja": "アンカリングっていうのは、最初に出た数字に最後の取引が引っぱられやすいってこと。理由をつけたほどよい最初の提案は、あなたの助けになるよ。相手が先に言ったら、その数字にしばられないようにね。",
+     "visual": {
+      "type": "bars",
+      "title": "Anchoring in action",
+      "rows": [
+       [
+        "Seller opens at",
+        90,
+        "#ef476f",
+        "¥900"
+       ],
+       [
+        "Deal often lands",
+        75,
+        "#ffd166",
+        "¥750"
+       ],
+       [
+        "Seller opens at",
+        70,
+        "#5cc8ff",
+        "¥700"
+       ],
+       [
+        "Deal often lands",
+        62,
+        "#06d6a0",
+        "¥620"
+       ]
+      ],
+      "foot": "an illustration: the first number pulls the result"
+     }
+    },
+    {
+     "text": "Focus on interests, not positions. Two sisters fight over one orange and cut it in half. But one wanted the juice and the other the peel for baking: each could have had all she wanted.",
+     "ja": "立場じゃなくて、本当の目的に注目しよう。2人の姉妹が1つのオレンジを取り合って、半分に切ったんだ。でも1人はジュースが、もう1人はお菓子に使う皮がほしかった。ちゃんと話せば、2人とも全部手に入ったんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Positions",
+      "l1": [
+       "'I want the orange'",
+       "Split it in half",
+       "Both get half"
+      ],
+      "t2": "Interests",
+      "l2": [
+       "Juice vs peel",
+       "Each gets it all",
+       "Both win"
+      ]
+     }
+    },
+    {
+     "text": "This is win-win: deals where both sides gain, just like sanpō yoshi. Trade things that cost you little but matter to them, such as paying sooner for a lower price.",
+     "ja": "これがウィンウィン、両方が得をする取引だよ。三方よしと同じだね。早く支払うかわりに値段を下げてもらうみたいに、自分には負担が小さくて、相手には大事なものを交換するんだ。"
+    },
+    {
+     "text": "Use 'if... then' when you give something: 'If you can deliver by Friday, then I'll order 200.' Never give a concession for free.",
+     "ja": "何かをゆずるときは「もし〜なら」を使おう。「金曜日までに届けてくれるなら、200個注文します」みたいにね。ゆずるときは、ただではゆずらないんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Trade, don't give",
+      "rows": [
+       [
+        "If you deliver Friday",
+        "then I order 200",
+        "#06d6a0"
+       ],
+       [
+        "If I pay upfront",
+        "then 5% off?",
+        "#5cc8ff"
+       ],
+       [
+        "If I sign for a year",
+        "then a lower price?",
+        "#ffd166"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Listen more than you talk, ask open questions, and stay polite. Silence is fine; people often fill it with useful information.",
+     "ja": "話すより聞くことを多くして、自由に答えられる質問をして、ていねいでいよう。だまっている時間があっても大丈夫。相手が役に立つ情報で埋めてくれることも多いんだよ。"
+    },
+    {
+     "text": "Bargaining customs vary. In many bazaars haggling is expected, but most Japanese shops have fixed prices, though flea markets and some electronics stores leave room to ask.",
+     "ja": "値切りの習慣は場所によってちがうよ。多くのバザールでは値切るのが当たり前だけど、日本のほとんどのお店は値段が決まっているんだ。でもフリーマーケットや一部の家電店では、たずねてみる余地があるよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Haggle away",
+      "l1": [
+       "Bazaars and souks",
+       "Flea markets",
+       "Big business deals"
+      ],
+      "t2": "Fixed price",
+      "l2": [
+       "Supermarkets",
+       "Most Japanese shops",
+       "Convenience stores"
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What does BATNA stand for?",
+     [
+      "Best Alternative To a Negotiated Agreement",
+      "Buy At The Next Auction",
+      "Best And True Net Amount",
+      "Bargain And Take No Answer"
+     ],
+     0,
+     "It's your best plan B if the deal fails."
+    ],
+    [
+     "What is anchoring?",
+     [
+      "Refusing to ever move",
+      "Always splitting the difference",
+      "The first number said pulls the final deal toward it",
+      "Paying in installments"
+     ],
+     2,
+     "So make a sensible first offer, or don't let theirs frame you."
+    ],
+    [
+     "What is the lesson of the orange story?",
+     [
+      "Always cut things in half",
+      "Look for each side's real interests",
+      "The first to ask should win",
+      "Never share fruit"
+     ],
+     1,
+     "One wanted juice, the other peel: both could have won."
+    ],
+    [
+     "What is the ZOPA?",
+     [
+      "A Japanese tax",
+      "A type of contract",
+      "The opening offer",
+      "The range where both sides' limits overlap"
+     ],
+     3,
+     "Zone of possible agreement."
+    ],
+    [
+     "Which book introduced the idea of BATNA?",
+     [
+      "The Wealth of Nations",
+      "The Travels of Marco Polo",
+      "The Japanese Family Storehouse",
+      "Getting to Yes"
+     ],
+     3,
+     "Roger Fisher and William Ury, 1981."
+    ]
+   ]
+  },
+  {
+   "id": "mc_service",
+   "ch": "Buying and selling",
+   "title": "Customer service and omotenashi",
+   "icon": "heart",
+   "blurb": "Happy customers come back and bring friends. Learn the basics of great service, how to handle complaints, and the Japanese spirit of omotenashi.",
+   "blurb_ja": "うれしくなったお客さんは、また来てくれて、友だちも連れてきてくれるよ。いいサービスの基本、クレームの受け方、そして日本のおもてなしの心を学ぼうね。",
+   "beats": [
+    {
+     "text": "Keeping a customer usually costs far less than finding a new one. Regulars also spend more and recommend you, so good service is not a cost: it's an investment.",
+     "ja": "今のお客さんを大事にするほうが、新しいお客さんを見つけるより、ずっとお金がかからないことが多いんだ。常連さんはたくさん買ってくれて、紹介もしてくれる。だからいいサービスはコストじゃなくて投資なんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "New customer",
+      "l1": [
+       "Ads to find them",
+       "Trust from zero",
+       "May buy once"
+      ],
+      "t2": "Regular",
+      "l2": [
+       "Already trusts you",
+       "Buys again",
+       "Tells friends"
+      ]
+     }
+    },
+    {
+     "text": "Omotenashi is Japanese hospitality: caring for guests wholeheartedly, noticing what they need before they ask, and expecting nothing in return.",
+     "ja": "おもてなしは日本のホスピタリティだよ。心をこめてお客さんを大切にして、頼まれる前に必要なことに気づいて、見返りを求めないことなんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "おもてなし",
+        "omotenashi",
+        "wholehearted hospitality",
+        "おもてなし"
+       ],
+       [
+        "いらっしゃいませ",
+        "irasshaimase",
+        "welcome (in a shop)",
+        "いらっしゃいませ"
+       ],
+       [
+        "常連",
+        "jōren",
+        "regular customer",
+        "じょうれん"
+       ],
+       [
+        "気配り",
+        "kikubari",
+        "attentiveness",
+        "きくばり"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "You see it in small things: staff calling out 'irasshaimase!', a little tray for your money, careful gift wrapping, and umbrella bags on rainy days.",
+     "ja": "小さなことに表れるよ。お店の人の「いらっしゃいませ!」、お金をのせる小さなトレイ、ていねいなギフト包装、雨の日のかさ袋なんかだね。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Cash tray",
+        "e": "🪙",
+        "jp": "カルトン",
+        "ro": "karuton",
+        "kana": "かるとん",
+        "facts": [
+         "Place money, not hand",
+         "Both can count it"
+        ],
+        "c": "#ffd166"
+       },
+       {
+        "name": "Gift wrapping",
+        "e": "🎁",
+        "jp": "包装",
+        "ro": "hōsō",
+        "kana": "ほうそう",
+        "facts": [
+         "Neat, careful folds",
+         "Even for small gifts"
+        ],
+        "c": "#ff9ecf"
+       }
+      ]
+     }
+    },
+    {
+     "text": "The basics work anywhere: greet people warmly, smile, know your products well, and listen to what the customer really needs before you suggest anything.",
+     "ja": "基本はどこでも同じだよ。あたたかくあいさつして、笑顔で、商品をよく知って、何かすすめる前に、お客さんが本当に必要なものを聞くんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Service basics",
+      "rows": [
+       [
+        "Greet",
+        "warm hello, eye contact",
+        "#5cc8ff"
+       ],
+       [
+        "Listen",
+        "what do they really need?",
+        "#ffd166"
+       ],
+       [
+        "Help",
+        "know your products well",
+        "#06d6a0"
+       ],
+       [
+        "Thank",
+        "invite them back",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Complaints are gifts: they show you what to fix. Many unhappy customers never complain; they just quietly leave. The one who speaks up is giving you a chance.",
+     "ja": "クレームは贈り物なんだ。何を直せばいいか教えてくれるからね。不満なお客さんの多くは何も言わずに静かに去っていくの。声をあげてくれる人は、チャンスをくれているんだよ。"
+    },
+    {
+     "text": "To handle a complaint: listen fully without interrupting, apologise sincerely, fix the problem quickly, and follow up to check they're happy.",
+     "ja": "クレームへの対応はこう。さえぎらずに最後まで聞いて、心から謝って、すばやく解決して、満足してもらえたか、あとで確認するんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Handling a complaint",
+      "rows": [
+       [
+        "1 Listen",
+        "don't interrupt",
+        "#5cc8ff"
+       ],
+       [
+        "2 Apologise",
+        "sincerely, no excuses",
+        "#ffd166"
+       ],
+       [
+        "3 Fix",
+        "quickly and fairly",
+        "#06d6a0"
+       ],
+       [
+        "4 Follow up",
+        "check they're happy",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Handled well, a problem can make a customer more loyal than if nothing had gone wrong. People remember how you treated them when things went badly.",
+     "ja": "うまく対応できれば、何も起きなかったときより、もっとファンになってくれることもあるんだ。人は、困ったときにどう扱われたかをよく覚えているんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Weak service",
+      "l1": [
+       "Excuses",
+       "Blames the customer",
+       "Slow reply"
+      ],
+      "t2": "Strong service",
+      "l2": [
+       "Sincere apology",
+       "Fast fix",
+       "Follow-up call"
+      ]
+     }
+    },
+    {
+     "text": "Remember your regulars: their names, what they like, how they've been. Point cards and thank-you notes help, but real attention matters most.",
+     "ja": "常連さんのことを覚えておこう。名前や好きなもの、最近の様子なんかをね。ポイントカードやお礼のカードも役に立つけど、いちばん大事なのは本当に気にかけることなんだ。"
+    },
+    {
+     "text": "Good service also means honesty. If a cheaper item suits them better, say so. A customer who trusts you will come back for years.",
+     "ja": "いいサービスは正直であることでもあるよ。もっと安い物のほうが合っているなら、そう伝えよう。信頼してくれたお客さんは、何年も通ってくれるんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "Trust",
+      "label": "the reason regulars return",
+      "sub": "recommend what truly suits them",
+      "emo": "💛",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "Staff need care too. People serve best when they feel respected, and nobody should accept abuse. Japan calls it kasuhara, customer harassment, and Tokyo's rule against it began in April 2025.",
+     "ja": "働く人も大切にされる必要があるよ。人は、尊重されていると感じるときにいちばんいいサービスができるし、ひどい扱いをがまんする必要はだれにもないんだ。日本ではこれをカスハラっていって、東京ではそれを防ぐ条例が2025年4月に始まったんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "カスハラ",
+      "label": "customer harassment",
+      "sub": "Tokyo's rule against it began April 2025",
+      "emo": "🛑",
+      "col": "#ef476f"
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What is omotenashi?",
+     [
+      "A discount card",
+      "A gift-wrapping paper",
+      "Wholehearted hospitality, expecting nothing back",
+      "A kind of tax"
+     ],
+     2,
+     "It means noticing needs before guests ask."
+    ],
+    [
+     "What should come first when handling a complaint?",
+     [
+      "Listen fully without interrupting",
+      "Explain why the customer is wrong",
+      "Offer a refund before they speak",
+      "Ask them to leave"
+     ],
+     0,
+     "Listen, apologise, fix, follow up."
+    ],
+    [
+     "Why are complaints called 'gifts'?",
+     [
+      "They come wrapped",
+      "They show you what to fix",
+      "They earn tax refunds",
+      "They are always wrong"
+     ],
+     1,
+     "Many unhappy customers just leave without a word."
+    ],
+    [
+     "What goes on the little tray at a Japanese till?",
+     [
+      "Umbrellas",
+      "Gift cards only",
+      "Shopping bags",
+      "Money"
+     ],
+     3,
+     "Money is placed on the tray, not handed over."
+    ],
+    [
+     "What is kasuhara?",
+     [
+      "Customer harassment",
+      "A shop greeting",
+      "A loyalty card",
+      "A cash register"
+     ],
+     0,
+     "Tokyo's rule against it began in April 2025."
+    ]
+   ]
+  },
+  {
+   "id": "mc_online",
+   "ch": "Buying and selling",
+   "title": "Marketing and selling online",
+   "icon": "phone",
+   "blurb": "Customers need to hear about you before they can buy. Learn word of mouth and social media, then how to sell online with good photos, smooth shipping and honest reviews.",
+   "blurb_ja": "お客さんは、まずあなたのお店を知らないと買えないよね。口コミやSNS、それにいい写真とスムーズな配送と正直なレビューでネット販売するコツを学ぼう。",
+   "beats": [
+    {
+     "text": "Word of mouth, kuchikomi in Japanese, is the oldest and strongest marketing. People trust a friend's tip more than any advert.",
+     "ja": "口コミは、いちばん古くていちばん強いマーケティングなんだ。人は、どんな広告より友だちのおすすめを信じるからね。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "口コミ",
+        "kuchikomi",
+        "word of mouth",
+        "くちこみ"
+       ],
+       [
+        "宣伝",
+        "senden",
+        "advertising",
+        "せんでん"
+       ],
+       [
+        "送料",
+        "sōryō",
+        "shipping fee",
+        "そうりょう"
+       ],
+       [
+        "評価",
+        "hyōka",
+        "rating, review",
+        "ひょうか"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Social media lets a tiny shop reach the world. Show how things are made, share customer stories, and post regularly. In Japan, LINE and Instagram are big for small shops.",
+     "ja": "SNSを使えば、小さなお店でも世界に届くよ。作っているところを見せたり、お客さんの話をシェアしたり、定期的に投稿しよう。日本では、小さなお店にとってラインやインスタグラムが大きな存在なんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Posts that work",
+      "rows": [
+       [
+        "Behind the scenes",
+        "how things are made",
+        "#5cc8ff"
+       ],
+       [
+        "Customer stories",
+        "real people, real use",
+        "#ff9ecf"
+       ],
+       [
+        "New arrivals",
+        "what just came in",
+        "#ffd166"
+       ],
+       [
+        "Post regularly",
+        "small and steady wins",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "To sell online, you can join a marketplace or build your own shop. A marketplace has millions of shoppers but takes a fee on each sale and sets the rules.",
+     "ja": "ネットで売るなら、モールに出店するか、自分のお店を作るかだよ。モールには何百万人ものお客さんがいるけど、売るたびに手数料がかかって、ルールも向こうが決めるんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Marketplace",
+      "l1": [
+       "Amazon, Rakuten, Etsy",
+       "Lots of shoppers",
+       "Fees on each sale",
+       "Strict rules, rivals"
+      ],
+      "t2": "Own shop",
+      "l2": [
+       "Shopify, BASE, STORES",
+       "You control the look",
+       "Lower fees",
+       "You find the visitors"
+      ]
+     }
+    },
+    {
+     "text": "Your own shop, built with tools like Shopify or BASE, gives you control but you must bring the visitors. Many sellers do both: a marketplace to be found, their own shop for loyal fans.",
+     "ja": "ショッピファイやベイスみたいな道具で作る自分のお店は、自由に決められるけど、お客さんは自分で呼ばなきゃいけないよ。両方やる人も多いんだ。見つけてもらうためにモール、ファンのために自分のお店ってね。"
+    },
+    {
+     "text": "Photos sell. Use natural light, a plain background and several angles, and include something that shows the size, like a hand holding the mug.",
+     "ja": "写真が売ってくれるんだ。自然の光で、シンプルな背景で、いろんな角度から撮って、マグを持つ手みたいに大きさがわかるものも入れよう。",
+     "visual": {
+      "type": "steps",
+      "title": "Product photo checklist",
+      "rows": [
+       [
+        "Natural light",
+        "near a window, no harsh flash",
+        "#ffd166"
+       ],
+       [
+        "Plain background",
+        "white or simple",
+        "#eef3ff"
+       ],
+       [
+        "Many angles",
+        "front, side, top, detail",
+        "#5cc8ff"
+       ],
+       [
+        "Show size",
+        "a hand or a ruler",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Write clear descriptions: size, material, care and who it's for. Answer the questions a shopper would ask if they could hold it in their hands.",
+     "ja": "説明文ははっきり書こう。サイズ、素材、お手入れ、だれ向けか。手に取れたらお客さんがたずねそうな質問に、先に答えておくんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Tea mug, 350 ml",
+        "e": "☕",
+        "facts": [
+         "Size: 9 cm tall",
+         "Stoneware, handmade",
+         "Dishwasher safe",
+         "Gift box included"
+        ],
+        "c": "#8ecae6"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Shipping can make or break a sale. Show costs early, pack items safely, send a tracking number and post quickly. Surprise fees at checkout make many shoppers give up.",
+     "ja": "配送で売れるかどうかが決まることもあるよ。送料は早めに見せて、しっかり梱包して、追跡番号を送って、すぐ発送しよう。レジで急に料金が増えると、多くのお客さんが買うのをやめちゃうんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Smooth shipping",
+      "rows": [
+       [
+        "Show costs early",
+        "no surprises at checkout",
+        "#ef476f"
+       ],
+       [
+        "Pack safely",
+        "bubble wrap, a sturdy box",
+        "#ffd166"
+       ],
+       [
+        "Send tracking",
+        "buyers relax",
+        "#5cc8ff"
+       ],
+       [
+        "Post quickly",
+        "within a day or two",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Reviews build trust. Ask happy buyers to leave one, and reply politely to bad reviews; future shoppers read your replies too.",
+     "ja": "レビューは信頼をつくるよ。満足したお客さんにレビューをお願いして、悪いレビューにもていねいに返事しよう。これからのお客さんも、あなたの返事を読んでいるんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "★4.8",
+      "label": "an average built on honest reviews",
+      "sub": "reply politely to every bad one",
+      "emo": "⭐",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "Never fake reviews or hide paid ads. Japan banned stealth marketing in October 2023, and the US Federal Trade Commission banned fake reviews in 2024.",
+     "ja": "レビューをでっちあげたり、お金をもらった広告をかくしたりするのは絶対にだめ。日本は2023年10月にステルスマーケティングを禁止したし、アメリカの連邦取引委員会も2024年にニセのレビューを禁止したんだ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "2023",
+        "Japan bans stealth marketing"
+       ],
+       [
+        "2024",
+        "US FTC bans fake reviews"
+       ],
+       [
+        "Always",
+        "label ads as ads"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "In Japan, online shops must also give buyers the seller's name, address and contact details, under the Act on Specified Commercial Transactions, so buyers know who they're dealing with.",
+     "ja": "日本では、特定商取引法によって、ネットショップは売る人の名前、住所、連絡先をお客さんに示さなきゃいけないんだ。お客さんが、だれと取引しているかわかるようにね。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "特定商取引法",
+        "tokutei shōtorihiki hō",
+        "online-sales rules law",
+        "とくていしょうとりひきほう"
+       ],
+       [
+        "通販",
+        "tsūhan",
+        "mail order, online sales",
+        "つうはん"
+       ],
+       [
+        "ネットショップ",
+        "netto shoppu",
+        "online shop",
+        "ねっとしょっぷ"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What is kuchikomi?",
+     [
+      "A shipping company",
+      "A kind of photo",
+      "Word of mouth",
+      "A shop curtain"
+     ],
+     2,
+     "People trust a friend's tip more than any advert."
+    ],
+    [
+     "What is a downside of selling on a big marketplace?",
+     [
+      "Fees on each sale and rules you don't control",
+      "No shoppers at all",
+      "You can't post photos",
+      "It's illegal"
+     ],
+     0,
+     "Your own shop gives control but you must bring visitors."
+    ],
+    [
+     "Which helps a product photo most?",
+     [
+      "A dark room with flash",
+      "A single blurry angle",
+      "Lots of clutter behind it",
+      "Natural light, a plain background and something for scale"
+     ],
+     3,
+     "Show the item clearly from several angles."
+    ],
+    [
+     "What often makes online shoppers give up at checkout?",
+     [
+      "Tracking numbers",
+      "Surprise extra fees",
+      "Clear photos",
+      "Polite replies"
+     ],
+     1,
+     "Show shipping costs early."
+    ],
+    [
+     "When did Japan ban stealth marketing?",
+     [
+      "October 2023",
+      "April 2021",
+      "1730",
+      "2019"
+     ],
+     0,
+     "Hidden paid ads became illegal in Japan in October 2023."
+    ]
+   ]
+  },
+  {
+   "id": "mc_trade",
+   "ch": "Trade today",
+   "title": "How world trade works",
+   "icon": "plane",
+   "blurb": "Your phone, your bananas and your T-shirt probably crossed oceans. Learn imports, exports, tariffs and why countries trade at all.",
+   "blurb_ja": "あなたのスマホもバナナもTシャツも、たぶん海をこえてきたんだ。輸入、輸出、関税、そしてどうして国どうしが貿易するのかを学ぼう。",
+   "beats": [
+    {
+     "text": "Exports are goods and services a country sells abroad. Imports are what it buys from abroad. The difference between them is the trade balance.",
+     "ja": "輸出は、国が外国に売る物やサービス。輸入は、外国から買うもの。その差が貿易収支なんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "輸出",
+        "yushutsu",
+        "export",
+        "ゆしゅつ"
+       ],
+       [
+        "輸入",
+        "yunyū",
+        "import",
+        "ゆにゅう"
+       ],
+       [
+        "関税",
+        "kanzei",
+        "tariff",
+        "かんぜい"
+       ],
+       [
+        "貿易",
+        "bōeki",
+        "trade",
+        "ぼうえき"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Japan exports a lot of cars, machinery and electronic parts, and imports a lot of oil, gas, coal and food, since it has few natural resources of its own.",
+     "ja": "日本は、自動車や機械、電子部品をたくさん輸出して、石油、ガス、石炭、食べ物をたくさん輸入しているよ。自分の国の天然資源が少ないからなんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Japan exports",
+      "l1": [
+       "Cars",
+       "Machinery",
+       "Electronic parts",
+       "Steel"
+      ],
+      "t2": "Japan imports",
+      "l2": [
+       "Oil and gas",
+       "Coal",
+       "Food",
+       "Medicines"
+      ]
+     }
+    },
+    {
+     "text": "Japan produces only about 38% of the food energy it eats, measured in calories, so trade really does keep dinner on the table.",
+     "ja": "日本は、食べ物のカロリーで見ると、自分の国で作っているのは約38%だけなんだ。だから貿易が本当に毎日のごはんを支えているんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "38%",
+      "label": "Japan's food self-sufficiency",
+      "sub": "calorie basis, recent years",
+      "emo": "🍚",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "Why trade at all? David Ricardo explained comparative advantage in 1817: even if one country is better at making everything, both gain by focusing on what each does relatively best.",
+     "ja": "そもそもどうして貿易するの?1817年にデヴィッド・リカードが比較優位を説明したんだ。ある国がなんでも上手に作れても、それぞれが比べて得意なことに集中すれば、両方が得をするんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "1817",
+      "label": "Ricardo: comparative advantage",
+      "sub": "each side does what it does relatively best",
+      "emo": "📘",
+      "col": "#b9a4ff"
+     }
+    },
+    {
+     "text": "His example: England and Portugal could both make cloth and wine. Portugal was better at both, but if England made cloth and Portugal made wine and they traded, there was more of both.",
+     "ja": "リカードの例はこう。イギリスもポルトガルも布とワインを作れたの。ポルトガルはどちらも上手だったけど、イギリスが布を、ポルトガルがワインを作って交換したら、両方ともたくさん手に入ったんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Ricardo's example",
+      "rows": [
+       [
+        "Portugal",
+        "better at both wine and cloth",
+        "#ff9ecf"
+       ],
+       [
+        "England",
+        "relatively better at cloth",
+        "#5cc8ff"
+       ],
+       [
+        "Specialise",
+        "Portugal: wine, England: cloth",
+        "#ffd166"
+       ],
+       [
+        "Trade",
+        "more of both for everyone",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "A tariff is a tax on imports. It raises the price of foreign goods, which can protect local makers, but it makes things cost more for shoppers and for businesses that use those goods.",
+     "ja": "関税は輸入品にかかる税金だよ。外国の品物の値段が上がるから、国内の作り手を守れることもあるけど、お客さんや、それを使う会社にとっては高くなるんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Tariffs can",
+      "l1": [
+       "Protect local makers",
+       "Raise money",
+       "Be a bargaining chip"
+      ],
+      "t2": "Tariffs also",
+      "l2": [
+       "Raise prices",
+       "Hurt importers",
+       "Invite retaliation"
+      ]
+     }
+    },
+    {
+     "text": "Other barriers include quotas, which cap how much can be imported, and rules on safety and labels. Customs officers check goods and collect duties at the border.",
+     "ja": "ほかの壁には、輸入できる量に上限をつける輸入割当や、安全や表示のルールがあるよ。税関の職員が国境で品物をチェックして、関税を集めるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Through customs",
+      "rows": [
+       [
+        "Declare",
+        "what it is, how much, its value",
+        "#5cc8ff"
+       ],
+       [
+        "Check",
+        "safety rules and labels",
+        "#ffd166"
+       ],
+       [
+        "Pay duty",
+        "the tariff, if any",
+        "#ef476f"
+       ],
+       [
+        "Released",
+        "goods enter the country",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "The World Trade Organization, founded in 1995, sets shared trade rules for more than 160 members. Many countries also sign free trade agreements to cut tariffs between them.",
+     "ja": "1995年にできた世界貿易機関、WTOは、160以上の加盟国・地域のために共通の貿易ルールを決めているよ。関税を下げるために、自由貿易協定を結ぶ国も多いんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "160+",
+      "label": "WTO members",
+      "sub": "shared trade rules since 1995",
+      "emo": "🌐",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "Most trade by volume travels by sea, packed in standard steel shipping containers. They came into wide use after 1956, when Malcom McLean shipped containers from New Jersey to Texas.",
+     "ja": "量で見ると、貿易のほとんどは海を通って、規格のそろった鉄の輸送コンテナで運ばれるよ。1956年、マルコム・マクリーンがニュージャージーからテキサスへコンテナを運んでから、広く使われるようになったんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "80%+",
+      "label": "of trade by volume goes by sea",
+      "sub": "packed in standard shipping containers",
+      "emo": "🚢",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "Exchange rates matter too. A weak yen makes Japanese exports cheaper abroad, but makes imports like fuel and food more expensive at home.",
+     "ja": "為替レートも大事だよ。円安になると、日本の輸出品は外国で安くなるけど、燃料や食べ物みたいな輸入品は国内で高くなるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "A weaker yen",
+      "rows": [
+       [
+        "Exports",
+        "cheaper abroad, sell more",
+        "#06d6a0"
+       ],
+       [
+        "Imports",
+        "fuel and food cost more",
+        "#ef476f"
+       ],
+       [
+        "Tourists",
+        "Japan feels cheaper to visit",
+        "#ffd166"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What is a tariff?",
+     [
+      "A shipping container",
+      "A tax on imported goods",
+      "A kind of free trade deal",
+      "An export"
+     ],
+     1,
+     "It raises the price of foreign goods."
+    ],
+    [
+     "Who explained comparative advantage in 1817?",
+     [
+      "David Ricardo",
+      "Malcom McLean",
+      "Luca Pacioli",
+      "Marco Polo"
+     ],
+     0,
+     "His example used English cloth and Portuguese wine."
+    ],
+    [
+     "In Ricardo's example, what did England specialise in?",
+     [
+      "Wine",
+      "Spices",
+      "Cloth",
+      "Rice"
+     ],
+     2,
+     "Portugal made wine, England made cloth, and they traded."
+    ],
+    [
+     "When was the World Trade Organization founded?",
+     [
+      "1817",
+      "1956",
+      "2023",
+      "1995"
+     ],
+     3,
+     "It now has more than 160 members."
+    ],
+    [
+     "What does a weaker yen do to Japan's imports?",
+     [
+      "Makes them cheaper",
+      "Stops them",
+      "Makes them more expensive",
+      "Nothing"
+     ],
+     2,
+     "Fuel and food bought abroad cost more yen."
+    ]
+   ]
+  },
+  {
+   "id": "mc_bazaar",
+   "ch": "Trade today",
+   "title": "Markets of the world",
+   "icon": "pot",
+   "blurb": "From Tokyo's fish auctions to Istanbul's Grand Bazaar and Taiwan's night markets, let's visit some of the world's great markets.",
+   "blurb_ja": "東京の魚のせりから、イスタンブールのグランドバザール、台湾の夜市まで、世界のすてきな市場をめぐってみよう。",
+   "beats": [
+    {
+     "text": "Markets are where merchants and shoppers meet face to face. Many towns grew up around one, and they are still the best place to feel a city's daily life.",
+     "ja": "市場は、商人とお客さんが顔を合わせる場所だよ。多くの町は市場のまわりに育ったし、今でもその町の毎日の暮らしを感じるのにいちばんの場所なんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "競り",
+        "seri",
+        "auction",
+        "せり"
+       ],
+       [
+        "朝市",
+        "asaichi",
+        "morning market",
+        "あさいち"
+       ],
+       [
+        "夜市",
+        "yoichi",
+        "night market",
+        "よいち"
+       ],
+       [
+        "屋台",
+        "yatai",
+        "food stall",
+        "やたい"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Tokyo's famous fish market moved from Tsukiji to Toyosu in October 2018. Before dawn, buyers check each tuna's quality closely and bid for it at auction.",
+     "ja": "東京の有名な魚市場は、2018年10月に築地から豊洲へ引っこしたんだ。夜明け前、買い手たちはマグロを1匹ずつじっくり確かめて、せりで値段をつけるんだよ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "1935",
+        "Tsukiji market opens"
+       ],
+       [
+        "2018",
+        "market moves to Toyosu (Oct)"
+       ],
+       [
+        "Today",
+        "dawn tuna auctions at Toyosu"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "At the New Year's first auction in 2019, a single bluefin tuna sold for ¥333.6 million. Prices like that are part business, part publicity for the buyer's sushi chain.",
+     "ja": "2019年の新年の初競りでは、クロマグロ1匹が3億3360万円で売れたんだ。こういう値段は、商売でもあり、買ったすしチェーンの宣伝でもあるんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "¥333.6M",
+      "label": "for one bluefin tuna",
+      "sub": "the first auction of 2019, at Toyosu",
+      "emo": "🐟",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "Tsukiji's outer market is still open for food lovers, and Kyoto's Nishiki Market, nicknamed Kyoto's kitchen, packs over 100 shops into one long, narrow street.",
+     "ja": "築地の場外市場は今も食べ物好きのために営業しているし、「京都の台所」と呼ばれる京都の錦市場には、細長い1本の通りに100以上のお店が並んでいるんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Tsukiji outer mkt",
+        "e": "🍣",
+        "jp": "築地場外市場",
+        "ro": "Tsukiji jōgai shijō",
+        "kana": "つきじじょうがいしじょう",
+        "facts": [
+         "Still open",
+         "Sushi and snacks"
+        ],
+        "c": "#5cc8ff"
+       },
+       {
+        "name": "Nishiki Market",
+        "e": "🍢",
+        "jp": "錦市場",
+        "ro": "Nishiki ichiba",
+        "kana": "にしきいちば",
+        "facts": [
+         "Kyoto's kitchen",
+         "100+ shops, one street"
+        ],
+        "c": "#ffd166"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Istanbul's Grand Bazaar is one of the oldest and largest covered markets in the world. Building began in 1455, soon after the Ottomans took the city.",
+     "ja": "イスタンブールのグランドバザールは、世界でいちばん古くて大きい屋根つき市場の1つなんだ。オスマン帝国がこの町を手に入れてまもない1455年に建設が始まったんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "1455",
+      "label": "Grand Bazaar building begins",
+      "sub": "Istanbul, under Sultan Mehmed II",
+      "emo": "🕌",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "Inside are around 4,000 shops selling carpets, lamps, gold, spices and leather. Bargaining over a glass of tea is part of the fun, and first prices leave room to talk.",
+     "ja": "中には約4000のお店があって、じゅうたんやランプ、金、スパイス、革製品を売っているよ。お茶を飲みながら値段の交渉をするのも楽しみの1つで、最初の値段には話し合う余地があるんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "4,000",
+      "label": "shops in the Grand Bazaar",
+      "sub": "about 61 covered streets (counts vary)",
+      "emo": "🪔",
+      "col": "#ff9ecf"
+     }
+    },
+    {
+     "text": "Across Asia, night markets light up after dark. Taiwan's are famous, like Shilin Night Market in Taipei, with stalls of street food, games and cheap fashion.",
+     "ja": "アジアのあちこちで、夜になると夜市がにぎわうよ。台湾の夜市は有名で、台北の士林夜市には、屋台の食べ物やゲーム、安い服のお店が並んでいるんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Shilin Night Mkt",
+        "e": "🏮",
+        "jp": "士林夜市",
+        "ro": "Shirin yoichi",
+        "kana": "しりんよいち",
+        "facts": [
+         "Taipei, Taiwan",
+         "Street food at night"
+        ],
+        "c": "#ff9ecf"
+       },
+       {
+        "name": "Toyosu Market",
+        "e": "🐟",
+        "jp": "豊洲市場",
+        "ro": "Toyosu shijō",
+        "kana": "とよすしじょう",
+        "facts": [
+         "Tokyo, since 2018",
+         "Dawn tuna auctions"
+        ],
+        "c": "#5cc8ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "In Marrakech, Morocco, winding souks surround Jemaa el-Fnaa square, where storytellers, musicians and food stalls gather each evening. UNESCO lists the square's culture as intangible heritage.",
+     "ja": "モロッコのマラケシュでは、ジャマ・エル・フナ広場のまわりに入り組んだスークがあって、毎晩、語り部や音楽家や食べ物の屋台が集まるんだ。ユネスコはこの広場の文化を無形文化遺産にしているよ。"
+    },
+    {
+     "text": "In Thailand, floating markets sell fruit and noodles straight from boats, and in winter, German towns hold Christmas markets with crafts, sweets and hot spiced wine.",
+     "ja": "タイでは、水上マーケットでボートの上から果物や麺を売っているし、冬のドイツの町では、手作りの品やお菓子、温かいスパイスワインが並ぶクリスマスマーケットが開かれるよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Floating market",
+      "l1": [
+       "Thailand",
+       "Sold from boats",
+       "Fruit and noodles"
+      ],
+      "t2": "Christmas market",
+      "l2": [
+       "Germany",
+       "Wooden stalls",
+       "Crafts, hot wine"
+      ]
+     }
+    },
+    {
+     "text": "Market manners differ. Haggle where it's expected, like bazaars and souks, but not in a Japanese supermarket. Ask before taking photos, and carry small change.",
+     "ja": "市場のマナーは場所でちがうよ。バザールやスークみたいに値切るのが当たり前の場所では値切ってもいいけど、日本のスーパーではしないでね。写真をとる前には聞いて、小銭を持っていこう。",
+     "visual": {
+      "type": "steps",
+      "title": "Market manners",
+      "rows": [
+       [
+        "Haggle where expected",
+        "bazaars and souks, yes",
+        "#ffd166"
+       ],
+       [
+        "Fixed prices",
+        "Japanese shops: no haggling",
+        "#5cc8ff"
+       ],
+       [
+        "Ask first",
+        "before taking photos",
+        "#ff9ecf"
+       ],
+       [
+        "Small change",
+        "makes paying easy",
+        "#06d6a0"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "When did Tokyo's fish market move from Tsukiji to Toyosu?",
+     [
+      "1935",
+      "2018",
+      "2001",
+      "2023"
+     ],
+     1,
+     "It moved in October 2018."
+    ],
+    [
+     "When did building of Istanbul's Grand Bazaar begin?",
+     [
+      "1730",
+      "1868",
+      "1455",
+      "1995"
+     ],
+     2,
+     "Soon after the Ottomans took the city."
+    ],
+    [
+     "About how many shops are in the Grand Bazaar?",
+     [
+      "About 40",
+      "About 400",
+      "About 4,000",
+      "About 40,000"
+     ],
+     2,
+     "Around 4,000, on about 61 covered streets."
+    ],
+    [
+     "Which famous night market is in Taipei?",
+     [
+      "Nishiki",
+      "Toyosu",
+      "Jemaa el-Fnaa",
+      "Shilin"
+     ],
+     3,
+     "Shilin Night Market is known for street food."
+    ],
+    [
+     "Which market is nicknamed Kyoto's kitchen?",
+     [
+      "Nishiki Market",
+      "Toyosu Market",
+      "The Grand Bazaar",
+      "Shilin Night Market"
+     ],
+     0,
+     "Over 100 shops on one long, narrow street."
+    ]
+   ]
+  },
+  {
+   "id": "mc_honest",
+   "ch": "Trade today",
+   "title": "Being an honest merchant",
+   "icon": "check",
+   "blurb": "Trust is a merchant's greatest asset. Learn the scams that target shops, how contracts protect you, and the rights your customers have.",
+   "blurb_ja": "信用は商人のいちばんの財産だよ。お店をねらう詐欺、契約が守ってくれること、そしてお客さんが持っている権利について学ぼうね。",
+   "beats": [
+    {
+     "text": "Honest trade is older than coins. Ancient markets had officials who checked weights and measures, because one cheating scale damages trust for everyone.",
+     "ja": "正直な取引は、コインより古い話なんだ。昔の市場には、はかりやものさしを調べる役人がいたんだよ。ズルをするはかりが1つあるだけで、みんなの信用がそこなわれちゃうからね。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "正直",
+        "shōjiki",
+        "honesty",
+        "しょうじき"
+       ],
+       [
+        "秤",
+        "hakari",
+        "scales",
+        "はかり"
+       ],
+       [
+        "商いは牛のよだれ",
+        "akinai wa ushi no yodare",
+        "trade: slow and steady",
+        "あきないはうしのよだれ"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Watch for scams that target sellers. A classic: a buyer 'accidentally' overpays with a cheque or transfer, then asks you to send back the difference. The first payment later bounces.",
+     "ja": "売る人をねらう詐欺に気をつけよう。よくあるのは、お客さんが「まちがえて」小切手や振込で多く払って、差額を返してほしいと言ってくるもの。最初の支払いは、あとで無効になっちゃうんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "The trick",
+      "l1": [
+       "Buyer overpays",
+       "'Please refund extra'",
+       "You send money"
+      ],
+      "t2": "What happens",
+      "l2": [
+       "Payment bounces",
+       "Your refund is gone",
+       "Goods may be gone too"
+      ]
+     }
+    },
+    {
+     "text": "Other tricks: fake invoices for things you never ordered, phishing emails pretending to be your bank or marketplace, and messages saying a supplier's bank account has 'changed'.",
+     "ja": "ほかの手口には、注文していない物のニセの請求書、銀行やネットモールのふりをしたフィッシングメール、「仕入れ先の口座が変わりました」っていうメッセージなんかがあるよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Scams aimed at shops",
+      "rows": [
+       [
+        "Overpayment",
+        "'refund the extra' trick",
+        "#ef476f"
+       ],
+       [
+        "Fake invoices",
+        "bills for things never ordered",
+        "#ffd166"
+       ],
+       [
+        "Phishing",
+        "fake emails from 'your bank'",
+        "#ff9ecf"
+       ],
+       [
+        "Changed bank details",
+        "'please pay our new account'",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Simple defences work: wait for payments to fully clear, call a supplier on a number you already know before changing their bank details, and never click login links in surprise emails.",
+     "ja": "かんたんな対策がきくよ。支払いがちゃんと確定するまで待つ、振込先を変える前に、前から知っている番号で仕入れ先に電話する、そして突然のメールのログインリンクは絶対にクリックしない、だね。",
+     "visual": {
+      "type": "steps",
+      "title": "Simple defences",
+      "rows": [
+       [
+        "Wait",
+        "until payments truly clear",
+        "#06d6a0"
+       ],
+       [
+        "Call back",
+        "on a number you already know",
+        "#5cc8ff"
+       ],
+       [
+        "Don't click",
+        "login links in surprise emails",
+        "#ffd166"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Don't become the cheat either. Selling fakes is illegal, and so are misleading ads. Japan's Act against Unjustifiable Premiums and Misleading Representations bans ads that make goods look better or cheaper than they are.",
+     "ja": "自分がズルをする側にもならないでね。ニセ物を売るのは違法だし、まぎらわしい広告もだめ。日本の景品表示法は、品物を実際より良く見せたり、安く見せたりする広告を禁止しているんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "景品表示法",
+        "keihin hyōji hō",
+        "misleading-ads law",
+        "けいひんひょうじほう"
+       ],
+       [
+        "詐欺",
+        "sagi",
+        "scam, fraud",
+        "さぎ"
+       ],
+       [
+        "偽物",
+        "nisemono",
+        "fake, counterfeit",
+        "にせもの"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Contracts set out who does what: the parties, the goods, the price, delivery dates, payment terms, and what happens if something goes wrong. Put important deals in writing.",
+     "ja": "契約は、だれが何をするかを決めるものだよ。当事者、品物、値段、納期、支払い条件、そして何か問題が起きたときどうするか。大事な取引は書面にしようね。",
+     "visual": {
+      "type": "steps",
+      "title": "A clear contract says",
+      "rows": [
+       [
+        "Who",
+        "the buyer and the seller",
+        "#5cc8ff"
+       ],
+       [
+        "What",
+        "goods, amount, quality",
+        "#ffd166"
+       ],
+       [
+        "Price & payment",
+        "how much, by when",
+        "#06d6a0"
+       ],
+       [
+        "Delivery",
+        "where and by what date",
+        "#ff9ecf"
+       ],
+       [
+        "If it goes wrong",
+        "returns, refunds, disputes",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "In Japan, as in many countries, a spoken agreement can be a valid contract, but it is hard to prove. Read carefully before you sign or stamp your hanko, and ask about anything unclear.",
+     "ja": "日本でも多くの国と同じで、口約束でも契約になることがあるけど、証明するのはむずかしいんだ。サインしたりハンコを押したりする前によく読んで、わからないところは聞こうね。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "契約",
+        "keiyaku",
+        "contract",
+        "けいやく"
+       ],
+       [
+        "口約束",
+        "kuchiyakusoku",
+        "verbal promise",
+        "くちやくそく"
+       ],
+       [
+        "判子",
+        "hanko",
+        "personal seal",
+        "はんこ"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Customers have rights too. In Japan, door-to-door and phone sales come with an 8-day cooling-off period, when buyers can cancel without giving a reason.",
+     "ja": "お客さんにも権利があるよ。日本では、訪問販売や電話勧誘販売には8日間のクーリング・オフ期間があって、理由を言わずに契約を取り消せるんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "8 days",
+      "label": "cooling-off for door-to-door sales",
+      "sub": "in Japan; phone sales too",
+      "emo": "📞",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "Cooling-off does not cover online shopping in Japan. Instead, each shop's return policy applies; if a shop shows none, buyers can usually return goods within 8 days, paying the postage.",
+     "ja": "日本では、ネットショッピングにはクーリング・オフがないんだ。そのかわり、お店ごとの返品ルールが使われるよ。ルールが書いていなければ、ふつうは送料を自分で払って、8日以内なら返品できるんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Door-to-door",
+      "l1": [
+       "Seller comes to you",
+       "8-day cooling-off",
+       "Cancel, no reason"
+      ],
+      "t2": "Online shop",
+      "l2": [
+       "You choose to buy",
+       "No cooling-off",
+       "Shop's return policy"
+      ]
+     }
+    },
+    {
+     "text": "In Japan, a consumer with a problem can call 188, the consumer hotline. For merchants, the best protection is simple: be the shop you'd want to buy from. As the Ōmi merchants knew, trust is the real profit.",
+     "ja": "日本では、困ったお客さんは消費者ホットラインの188に電話できるよ。商人にとっていちばんの守りはシンプル。自分が買いたいと思えるお店でいること。近江商人が知っていたように、信用こそ本当のもうけなんだね。",
+     "visual": {
+      "type": "stat",
+      "big": "188",
+      "label": "Japan's consumer hotline",
+      "sub": "connects you to a local consumer center",
+      "emo": "☎️",
+      "col": "#5cc8ff"
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "A buyer overpays and asks you to refund the difference. What is likely happening?",
+     [
+      "A generous tip",
+      "A tax refund",
+      "A cooling-off claim",
+      "An overpayment scam"
+     ],
+     3,
+     "The first payment later bounces, and your refund is gone."
+    ],
+    [
+     "How long is Japan's cooling-off period for door-to-door sales?",
+     [
+      "3 days",
+      "8 days",
+      "30 days",
+      "1 year"
+     ],
+     1,
+     "Buyers can cancel within 8 days without a reason."
+    ],
+    [
+     "Does cooling-off cover online shopping in Japan?",
+     [
+      "No, the shop's return policy applies instead",
+      "Yes, 8 days for everything",
+      "Yes, 30 days",
+      "Only for food"
+     ],
+     0,
+     "If no policy is shown, returns within 8 days at the buyer's cost."
+    ],
+    [
+     "What is Japan's consumer hotline number?",
+     [
+      "110",
+      "119",
+      "188",
+      "117"
+     ],
+     2,
+     "188 connects you to a local consumer center."
+    ],
+    [
+     "What should you do before changing a supplier's bank details?",
+     [
+      "Click the link in the email",
+      "Call them on a number you already know",
+      "Pay at once to be polite",
+      "Reply with your password"
+     ],
+     1,
+     "Fake 'changed bank details' messages are a common scam."
+    ]
+   ]
+  }
+ ]
+}

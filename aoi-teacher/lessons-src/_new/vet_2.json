@@ -1,0 +1,2214 @@
+{
+ "source": "vet.json",
+ "lessons": [
+  {
+   "id": "vt_dogs",
+   "ch": "Common conditions",
+   "title": "Common problems in dogs",
+   "icon": "bone",
+   "blurb": "From itchy ears to a twisted stomach, here are problems vets see in dogs all the time, and how they are usually treated.",
+   "blurb_ja": "かゆい耳から、ねじれた胃まで。獣医さんがいつも見ている犬の病気と、ふつうどう治療するのかを見ていこう。",
+   "beats": [
+    {
+     "text": "Ear infections are very common, especially in floppy-eared or allergic dogs: head shaking, scratching, smell and discharge. The vet checks a swab under the microscope, then usually cleans the ear and prescribes medicated ear drops.",
+     "ja": "耳の感染症、外耳炎はとてもよくある病気。とくに垂れ耳の犬やアレルギーのある犬に多いの。頭をふる、耳をかく、におい、耳だれがサインだよ。獣医さんは、綿棒でとったものを顕微鏡で見て、ふつうは耳そうじをして、薬の点耳薬を出すんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Ear infection",
+      "rows": [
+       [
+        "Signs",
+        "head shaking, scratching, smell",
+        "#ffd166"
+       ],
+       [
+        "Vet check",
+        "otoscope and a swab test",
+        "#5cc8ff"
+       ],
+       [
+        "Usual treatment",
+        "ear cleaning and ear drops",
+        "#06d6a0"
+       ],
+       [
+        "Fix the cause",
+        "often an allergy",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Itchy skin is one of the top reasons dogs visit vets. Common causes are flea allergy, environmental allergies to things like pollen and dust mites, called atopic dermatitis, and food allergy.",
+     "ja": "かゆい皮ふは、犬が病院に来るいちばん多い理由のひとつ。よくある原因は、ノミアレルギー、花粉やダニみたいな環境のアレルギー、これはアトピー性皮膚炎って言うの。それから食物アレルギーだよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Flea allergy",
+        "e": "🐾",
+        "facts": [
+         "one bite, days of itch",
+         "tail and back"
+        ],
+        "c": "#ff9ecf"
+       },
+       {
+        "name": "Atopic dermatitis",
+        "e": "🌼",
+        "facts": [
+         "pollen, dust mites",
+         "paws, face, belly"
+        ],
+        "c": "#ffd166"
+       },
+       {
+        "name": "Food allergy",
+        "e": "🍗",
+        "facts": [
+         "often a protein",
+         "found by diet trial"
+        ],
+        "c": "#5cc8ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Allergies are usually managed, not cured. Vets use strict flea control, anti-itch tablets or injections, medicated shampoos, antibiotics for infected skin, and for food allergy, a strict diet trial of 8 weeks or more.",
+     "ja": "アレルギーは、治すというより、うまく付き合っていく病気。獣医さんは、ノミ対策をきっちりして、かゆみ止めの飲み薬や注射、薬用シャンプー、皮ふが感染していれば抗生物質を使うの。食物アレルギーには、8週間以上のきびしい食事試験をするんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Cause",
+      "l1": [
+       "fleas",
+       "pollen, dust mites",
+       "food"
+      ],
+      "t2": "Usual approach",
+      "l2": [
+       "strict flea control",
+       "anti-itch medicine",
+       "8+ week diet trial"
+      ]
+     }
+    },
+    {
+     "text": "Arthritis, or osteoarthritis, is joint wear and inflammation, very common in older and overweight dogs. Signs include stiffness after rest, slowness on stairs, and less interest in walks.",
+     "ja": "関節炎、変形性関節症は、関節がすりへって炎症が起きる病気。年をとった犬や太った犬にとても多いの。サインは、休んだあとのこわばり、階段がゆっくりになる、お散歩に行きたがらない、などだよ。"
+    },
+    {
+     "text": "There's no cure, but a lot helps: weight loss, gentle regular exercise, anti-inflammatory pain medicine from the vet, physiotherapy, and in some countries, monthly pain-targeting injections. Never give human painkillers.",
+     "ja": "治すことはできないけど、できることはたくさん。体重を減らす、無理のない運動を毎日する、獣医さんが出す炎症をおさえる痛み止め、リハビリ、それに国によっては痛みを狙う月1回の注射もあるの。人用の痛み止めは絶対にあげないでね。",
+     "visual": {
+      "type": "steps",
+      "title": "Arthritis plan",
+      "rows": [
+       [
+        "Lose weight",
+        "less load on the joints",
+        "#06d6a0"
+       ],
+       [
+        "Gentle exercise",
+        "short, regular walks",
+        "#5cc8ff"
+       ],
+       [
+        "Vet pain medicine",
+        "anti-inflammatories",
+        "#ffd166"
+       ],
+       [
+        "Physiotherapy",
+        "exercises, hydrotherapy",
+        "#b9a4ff"
+       ],
+       [
+        "No human pills",
+        "ibuprofen can poison dogs",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Canine parvovirus causes severe vomiting and bloody diarrhoea, mostly in unvaccinated puppies. There's no simple pill: vets give intensive hospital care in isolation, with a drip, anti-sickness medicine and nutrition. Vaccines prevent it.",
+     "ja": "犬パルボウイルス感染症は、ひどい嘔吐と血の混じった下痢を起こす病気で、ワクチンをしていない子犬に多いの。かんたんに治る飲み薬はなくて、獣医さんは隔離して入院させて、点滴や吐き気止め、栄養で集中治療をするんだ。ワクチンで防げるよ。",
+     "visual": {
+      "type": "stat",
+      "big": "Parvo",
+      "label": "deadly gut virus of puppies",
+      "sub": "prevented by core vaccines",
+      "emo": "🦠",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "Bloat, or GDV, is when the stomach fills with gas and twists. It mostly hits large, deep-chested dogs like Great Danes. Signs are a swollen belly, retching with nothing coming up and restlessness. It's an emergency.",
+     "ja": "胃拡張・胃捻転症候群、GDVは、胃にガスがたまってねじれてしまう病気。グレート・デーンみたいな、大きくて胸の深い犬に多いの。サインは、おなかがふくらむ、吐こうとしても何も出ない、落ち着きがないこと。すぐに病院へ行くべき緊急事態だよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Who's at risk",
+        "e": "🐕",
+        "facts": [
+         "large, deep chest",
+         "e.g. Great Dane"
+        ],
+        "c": "#ffd166"
+       },
+       {
+        "name": "Warning signs",
+        "e": "🚨",
+        "facts": [
+         "swollen belly",
+         "retching, nothing up"
+        ],
+        "c": "#ef476f"
+       }
+      ]
+     }
+    },
+    {
+     "text": "The vet stabilises the dog and releases the gas, then does emergency surgery to untwist the stomach and stitch it to the body wall, a gastropexy, so it can't twist again. At-risk breeds can have this done preventively.",
+     "ja": "獣医さんは、まず犬の状態を安定させてガスを抜いて、それから緊急手術で胃のねじれを戻して、胃をおなかの壁にぬいつけるの。これを胃固定術って言って、もうねじれないようにするんだよ。なりやすい犬種は、予防のためにこの手術をすることもあるんだ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "Minutes",
+        "Notice swelling and retching"
+       ],
+       [
+        "Fast",
+        "Go to an emergency vet"
+       ],
+       [
+        "Clinic",
+        "Stabilise, release gas, X-ray"
+       ],
+       [
+        "Surgery",
+        "Untwist and gastropexy"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Diabetes means the body can't control blood sugar. In dogs it's usually because the pancreas stops making enough insulin. Signs are drinking and peeing a lot, hunger with weight loss, and sometimes cloudy eyes from cataracts.",
+     "ja": "糖尿病は、血糖を調整できなくなる病気。犬ではふつう、すい臓がインスリンを十分に作れなくなるのが原因なの。サインは、水をたくさん飲んでおしっこが多い、よく食べるのにやせる、ときには白内障で目が白くにごることもあるよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Diabetes signs",
+      "rows": [
+       [
+        "Drinks a lot",
+        "water bowl empties fast",
+        "#5cc8ff"
+       ],
+       [
+        "Pees a lot",
+        "accidents indoors",
+        "#ffd166"
+       ],
+       [
+        "Hungry but thinner",
+        "weight loss",
+        "#ff9ecf"
+       ],
+       [
+        "Cloudy eyes",
+        "cataracts",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Diabetic dogs usually need insulin injections, typically with meals, plus a steady diet and regular blood sugar checks. Owners learn to give the shots, and many dogs live happily for years.",
+     "ja": "糖尿病の犬は、ふつうインスリン注射が必要。たいていはごはんといっしょに打って、決まった食事と、定期的な血糖のチェックをするの。飼い主さんが注射のやり方を習って、何年も元気に暮らす子もたくさんいるよ。",
+     "visual": {
+      "type": "stat",
+      "big": "Insulin",
+      "label": "usual treatment for diabetic dogs",
+      "sub": "plus steady meals and regular checks",
+      "emo": "💉",
+      "col": "#5cc8ff"
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What is the usual vet treatment for a dog's ear infection?",
+     [
+      "Removing the ear flap",
+      "Ear cleaning and medicated ear drops",
+      "A rabies shot",
+      "Waiting a month"
+     ],
+     1,
+     "Plus finding the cause, often an allergy."
+    ],
+    [
+     "What is GDV?",
+     [
+      "A skin allergy",
+      "An ear infection",
+      "A stomach that fills with gas and twists",
+      "A kind of worm"
+     ],
+     2,
+     "GDV is an emergency needing surgery."
+    ],
+    [
+     "Which dogs are most at risk of GDV?",
+     [
+      "Large, deep-chested dogs",
+      "Tiny toy breeds",
+      "Only puppies",
+      "Only hairless dogs"
+     ],
+     0,
+     "Great Danes are a classic example."
+    ],
+    [
+     "Why should you never give a dog human painkillers like ibuprofen?",
+     [
+      "They taste bad",
+      "They only work at night",
+      "They cause fleas",
+      "They can poison dogs"
+     ],
+     3,
+     "Vets prescribe pet-safe pain medicines instead."
+    ],
+    [
+     "What do diabetic dogs usually need?",
+     [
+      "Antibiotic ear drops",
+      "A gastropexy",
+      "Insulin injections",
+      "Flea shampoo"
+     ],
+     2,
+     "Insulin plus a steady diet and regular checks."
+    ]
+   ]
+  },
+  {
+   "id": "vt_cats",
+   "ch": "Common conditions",
+   "title": "Common problems in cats",
+   "icon": "heart",
+   "blurb": "Cats are experts at hiding illness. Learn the conditions vets see most in cats, from ageing kidneys to a blocked bladder that is a true emergency.",
+   "blurb_ja": "猫は具合の悪さをかくす名人。年をとった腎臓の病気から、本当の緊急事態のおしっこづまりまで、獣医さんがよく見る猫の病気を学ぼう。",
+   "beats": [
+    {
+     "text": "Cats hide pain and illness well, a habit from being both hunter and prey. So small changes matter: eating less, hiding more, grooming less, or using the litter tray differently.",
+     "ja": "猫は痛みや病気をかくすのが上手。狩りをする側でも、狙われる側でもあったころのなごりなの。だから小さな変化が大事。食べる量が減る、よくかくれる、毛づくろいが減る、トイレの使い方が変わる、とかね。",
+     "visual": {
+      "type": "steps",
+      "title": "Quiet signs in cats",
+      "rows": [
+       [
+        "Eating less",
+        "or suddenly picky",
+        "#ffd166"
+       ],
+       [
+        "Hiding more",
+        "under beds, in closets",
+        "#b9a4ff"
+       ],
+       [
+        "Grooming less",
+        "messy, greasy coat",
+        "#8d98b3"
+       ],
+       [
+        "Litter changes",
+        "more, less, or outside",
+        "#5cc8ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Chronic kidney disease is one of the most common illnesses in older cats. The kidneys slowly lose function, so cats drink and pee more, lose weight and appetite, and may vomit.",
+     "ja": "慢性腎臓病は、年をとった猫にとても多い病気のひとつ。腎臓のはたらきが少しずつ落ちて、水をたくさん飲んでおしっこが増えたり、やせたり、食欲がなくなったり、吐いたりするの。",
+     "visual": {
+      "type": "stat",
+      "big": "CKD",
+      "label": "chronic kidney disease",
+      "sub": "one of the most common illnesses of old cats",
+      "emo": "🐈",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "Lost kidney tissue doesn't grow back, but treatment can slow the disease and keep cats comfortable for months or years: a kidney diet, fluids, and medicines for blood pressure, nausea and appetite.",
+     "ja": "なくなった腎臓の組織は元に戻らないけど、治療で進行をゆっくりにして、何か月も何年も快適に過ごさせてあげられるの。腎臓用の療法食、点滴、それに血圧や吐き気、食欲のお薬を使うんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Can't do",
+      "l1": [
+       "regrow lost tissue",
+       "reverse the damage"
+      ],
+      "t2": "Can do",
+      "l2": [
+       "kidney diet",
+       "fluids",
+       "blood pressure meds",
+       "anti-nausea meds"
+      ]
+     }
+    },
+    {
+     "text": "Hyperthyroidism is common in older cats. Usually a benign growth on the thyroid gland makes too much hormone, so the cat is hungry but thin, restless, and may have a racing heart.",
+     "ja": "甲状腺機能亢進症は、年をとった猫によくある病気。たいていは甲状腺の良性のできものがホルモンを作りすぎて、よく食べるのにやせて、落ち着きがなく、心臓がドキドキすることもあるの。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Hyperthyroidism",
+        "e": "🦋",
+        "jp": "甲状腺機能亢進症",
+        "ro": "kōjōsen kinō kōshinshō",
+        "kana": "こうじょうせんきのうこうしんしょう",
+        "facts": [
+         "hungry but thin",
+         "restless, fast heart"
+        ],
+        "c": "#ff9ecf"
+       }
+      ]
+     }
+    },
+    {
+     "text": "There are several treatments: daily medicine to block the hormone, a special iodine-restricted diet, surgery to remove the gland, or radioactive iodine therapy, which often cures it with a single treatment.",
+     "ja": "治療にはいくつか方法があるの。ホルモンをおさえる毎日のお薬、ヨウ素を減らした特別な療法食、甲状腺をとる手術、それから放射性ヨウ素治療。放射性ヨウ素は、1回の治療で治ることが多いんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Hyperthyroid treatments",
+      "rows": [
+       [
+        "Daily medicine",
+        "blocks hormone making",
+        "#5cc8ff"
+       ],
+       [
+        "Iodine-limited diet",
+        "that food and nothing else",
+        "#ffd166"
+       ],
+       [
+        "Surgery",
+        "removes the gland",
+        "#ff9ecf"
+       ],
+       [
+        "Radioactive iodine",
+        "often a one-time cure",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "A male cat straining in the litter tray with little or no urine may have a blocked urethra. Owners sometimes mistake it for constipation. It's an emergency: toxins build up, and it can kill within days.",
+     "ja": "オス猫がトイレでいきんでいるのに、おしっこが少ししか出ない、または全然出ないときは、尿道がつまっているかもしれないの。便秘とまちがえる飼い主さんもいるよ。これは緊急事態。毒素が体にたまって、数日で死んでしまうこともあるんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "Blocked!",
+      "label": "male cat straining, little urine",
+      "sub": "emergency: see a vet right away",
+      "emo": "🚨",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "Male cats have a long, narrow urethra that crystals, mucus or stones can plug. The vet sedates the cat and passes a thin tube, a urinary catheter, to clear the block, then the cat stays in hospital on fluids.",
+     "ja": "オス猫の尿道は細くて長いから、結晶や粘液、結石がつまりやすいの。獣医さんは猫に鎮静をかけて、尿道カテーテルっていう細い管を入れてつまりをとって、そのあと猫は入院して点滴を受けるんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Female cat",
+      "l1": [
+       "short, wide urethra",
+       "blockage is rare"
+      ],
+      "t2": "Male cat",
+      "l2": [
+       "long, narrow urethra",
+       "can plug up",
+       "emergency risk"
+      ]
+     }
+    },
+    {
+     "text": "Afterward, vets often suggest a urinary diet, more water through wet food, and less stress, since stress plays a big part in cat bladder problems. Cats that keep blocking may need surgery.",
+     "ja": "そのあと獣医さんは、尿路用の療法食や、ウェットフードで水分を増やすこと、ストレスを減らすことをすすめることが多いの。猫の膀胱のトラブルには、ストレスが大きくかかわっているからね。何度もつまる子は、手術が必要になることもあるよ。"
+    },
+    {
+     "text": "Cats get gum disease and tooth resorption, where a tooth slowly dissolves from the inside, often below the gumline. It's painful and very common, and the usual treatment is removing the affected teeth under anaesthesia.",
+     "ja": "猫は歯周病や、歯の吸収病巣にもなるの。歯の吸収病巣は、歯が中から少しずつとけていく病気で、歯ぐきの下で起きることが多いよ。痛くて、とても多い病気で、ふつうは麻酔をかけて、その歯を抜いて治療するんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "歯周病",
+        "shishūbyō",
+        "gum disease",
+        "ししゅうびょう"
+       ],
+       [
+        "歯石",
+        "shiseki",
+        "tartar",
+        "しせき"
+       ],
+       [
+        "抜歯",
+        "basshi",
+        "tooth extraction",
+        "ばっし"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Cat diabetes is often like type 2 diabetes in people and linked to obesity. It's usually treated with insulin and a high-protein, low-carb diet, and with good early control, some cats go into remission.",
+     "ja": "猫の糖尿病は、人の2型糖尿病に似ていることが多くて、肥満と関係があるの。ふつうはインスリンと、高タンパク・低炭水化物の食事で治療するよ。早めにしっかり管理すると、寛解して、治療がいらなくなる猫もいるんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Dog diabetes",
+      "l1": [
+       "like type 1",
+       "insulin for life",
+       "cataracts common"
+      ],
+      "t2": "Cat diabetes",
+      "l2": [
+       "like type 2",
+       "linked to obesity",
+       "remission possible"
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "Which is a classic sign of chronic kidney disease in cats?",
+     [
+      "Drinking and peeing more",
+      "Growing longer claws",
+      "Sneezing only in spring",
+      "A shinier coat"
+     ],
+     0,
+     "Failing kidneys can't concentrate urine, so cats drink and pee more."
+    ],
+    [
+     "Which hyperthyroid treatment often cures it with a single treatment?",
+     [
+      "Daily medicine",
+      "Radioactive iodine",
+      "Iodine-limited diet",
+      "Extra exercise"
+     ],
+     1,
+     "Radioactive iodine often cures it in one go."
+    ],
+    [
+     "A male cat is straining with little or no urine. What does he need?",
+     [
+      "A laxative at home",
+      "A week of waiting",
+      "A vet right away, it's an emergency",
+      "More dry food"
+     ],
+     2,
+     "A blocked urethra can kill within days."
+    ],
+    [
+     "What is tooth resorption?",
+     [
+      "A tooth growing too long",
+      "A gum allergy to fish",
+      "Extra baby teeth",
+      "A tooth slowly dissolving from the inside"
+     ],
+     3,
+     "It's painful and usually treated by removing the tooth."
+    ],
+    [
+     "Cat diabetes is most like which human disease?",
+     [
+      "Type 1 diabetes",
+      "Type 2 diabetes",
+      "Anaemia",
+      "Asthma"
+     ],
+     1,
+     "It's often linked to obesity, and some cats go into remission."
+    ]
+   ]
+  },
+  {
+   "id": "vt_small",
+   "ch": "Common conditions",
+   "title": "Rabbits, guinea pigs and birds",
+   "icon": "leaf",
+   "blurb": "Small pets have bodies built very differently from dogs and cats. Their teeth, guts and instincts bring special problems, and many need a vet who knows exotics.",
+   "blurb_ja": "小さなペットの体は、犬や猫とはずいぶん違うつくり。歯やおなか、本能のせいで特別な問題があって、エキゾチックアニマルにくわしい獣医さんが必要な子も多いんだよ。",
+   "beats": [
+    {
+     "text": "A rabbit's teeth never stop growing, front and back. Chewing lots of hay and grass wears them down. Without enough, teeth overgrow and form sharp spikes that cut the tongue and cheeks.",
+     "ja": "ウサギの歯は、前歯も奥歯も、一生のびつづけるの。牧草や草をたくさんかむことで、すりへっていくんだよ。足りないと歯がのびすぎて、とがったトゲになって、舌やほっぺを傷つけちゃうの。",
+     "visual": {
+      "type": "stat",
+      "big": "Forever",
+      "label": "rabbit teeth keep growing",
+      "sub": "chewing hay wears them down",
+      "emo": "🐇",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "That's why hay should make up most of a rabbit's diet, with fresh leafy greens and only a little pellet food. UK welfare charities suggest a pile of hay at least as big as the rabbit, every day.",
+     "ja": "だからウサギの食事は、ほとんどを牧草にして、新鮮な葉もの野菜と、ペレットは少しだけにするの。イギリスの動物福祉団体は、毎日、ウサギの体と同じくらいの量の牧草をすすめているよ。",
+     "visual": {
+      "type": "bars",
+      "title": "A healthy rabbit diet",
+      "rows": [
+       [
+        "Hay and grass",
+        85,
+        "#06d6a0",
+        "most"
+       ],
+       [
+        "Leafy greens",
+        10,
+        "#5cc8ff",
+        "some"
+       ],
+       [
+        "Pellets",
+        5,
+        "#ffd166",
+        "a little"
+       ]
+      ],
+      "foot": "sugary treats like fruit only rarely"
+     }
+    },
+    {
+     "text": "Dental disease is one of the most common rabbit problems. Signs are drooling, dropping food and weight loss. Vets trim or file overgrown teeth, often under anaesthesia, and fix the diet, but some rabbits need repeat visits for life.",
+     "ja": "歯の病気は、ウサギにとても多い問題のひとつ。サインは、よだれ、食べ物をこぼす、やせてくること。獣医さんは、のびすぎた歯を切ったり削ったりして、多くは麻酔をかけてするの。食事も見直すけど、一生通い続けるウサギもいるんだよ。"
+    },
+    {
+     "text": "Gut stasis is when a rabbit's gut slows down or stops. Rabbits can't vomit and need food moving through all the time. A rabbit that stops eating or stops making droppings needs a vet the same day.",
+     "ja": "消化管うっ滞は、ウサギの腸の動きがおそくなったり、止まったりすること。ウサギは吐くことができなくて、食べ物がいつも流れていないといけないの。ごはんを食べない、うんちが出ないウサギは、その日のうちに獣医さんへ連れていってね。",
+     "visual": {
+      "type": "vs",
+      "t1": "Normal",
+      "l1": [
+       "eats all day",
+       "lots of round poops"
+      ],
+      "t2": "Gut stasis",
+      "l2": [
+       "stops eating",
+       "few or no poops",
+       "hunched and quiet"
+      ]
+     }
+    },
+    {
+     "text": "Vets usually treat gut stasis with pain relief, fluids, medicines to get the gut moving, and syringe feeding of a special recovery food. They also look for the cause, often dental pain, stress or a low-fibre diet.",
+     "ja": "獣医さんはふつう、痛み止め、点滴、腸を動かすお薬、それに特別な回復食をシリンジで食べさせて、消化管うっ滞を治療するの。原因も探すよ。多いのは、歯の痛み、ストレス、繊維の少ない食事なんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Usual stasis treatment",
+      "rows": [
+       [
+        "Pain relief",
+        "pain can stop the gut",
+        "#ff9ecf"
+       ],
+       [
+        "Fluids",
+        "rehydrate the gut",
+        "#5cc8ff"
+       ],
+       [
+        "Gut medicines",
+        "get things moving",
+        "#ffd166"
+       ],
+       [
+        "Assisted feeding",
+        "recovery food by syringe",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Guinea pigs, like humans, can't make their own vitamin C, so they need it every day from food. Without it they get scurvy: weakness, sore joints, a rough coat and bleeding gums.",
+     "ja": "モルモットは人と同じで、ビタミンCを自分の体で作れないの。だから毎日食べ物からとらないといけないんだ。足りないと壊血病になって、元気がなくなったり、関節が痛んだり、毛がぼさぼさになったり、歯ぐきから血が出たりするよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Guinea pig",
+        "e": "🐹",
+        "jp": "モルモット",
+        "ro": "morumotto",
+        "kana": "もるもっと",
+        "facts": [
+         "can't make vitamin C",
+         "needs it daily"
+        ],
+        "c": "#ffd166"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Good sources are fresh vegetables like bell peppers and leafy greens, plus guinea pig pellets with added vitamin C, which fades as pellets are stored. Vets treat scurvy with vitamin C supplements and a better diet.",
+     "ja": "パプリカや葉もの野菜みたいな新鮮な野菜と、ビタミンC入りのモルモット用ペレットがいいよ。ペレットのビタミンCは、保存しているうちにだんだん減っていくの。壊血病は、獣医さんがビタミンCのサプリと食事の見直しで治療するんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Vitamin C for guinea pigs",
+      "rows": [
+       [
+        "Bell peppers",
+        "rich in vitamin C",
+        "#ef476f"
+       ],
+       [
+        "Leafy greens",
+        "a daily variety",
+        "#06d6a0"
+       ],
+       [
+        "Fresh pellets",
+        "vitamin C fades in storage",
+        "#ffd166"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Pet birds are prey animals, so they hide illness until they're very sick. Warning signs include fluffed-up feathers, sleeping more, sitting on the cage floor, tail bobbing with each breath, and changed droppings.",
+     "ja": "ペットの鳥は狙われる側の動物だから、かなり具合が悪くなるまで病気をかくすの。危ないサインは、羽をふくらませている、よく寝ている、ケージの床にじっとしている、息をするたびに尾が上下する、ふんの様子が変わる、などだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Signs of a sick bird",
+      "rows": [
+       [
+        "Fluffed up",
+        "sleepy, eyes closed",
+        "#ffd166"
+       ],
+       [
+        "On the cage floor",
+        "too weak to perch",
+        "#ef476f"
+       ],
+       [
+        "Tail bobbing",
+        "working hard to breathe",
+        "#b9a4ff"
+       ],
+       [
+        "Droppings change",
+        "colour, amount, texture",
+        "#5cc8ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Avian vets suggest weighing birds often on a gram scale, because weight loss is an early clue. Another danger: fumes from overheated non-stick pans can kill birds within minutes, since their lungs are so efficient.",
+     "ja": "鳥の獣医さんは、グラム単位のはかりで体重をこまめに量ることをすすめているの。体重が減るのは、早めのサインだからね。もう1つ危ないのは、熱しすぎたフッ素樹脂加工のフライパンから出るガス。鳥の肺はとても効率がいいから、数分で死んでしまうこともあるんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "Grams",
+      "label": "weigh pet birds often",
+      "sub": "weight loss is an early warning",
+      "emo": "🦜",
+      "col": "#b9a4ff"
+     }
+    },
+    {
+     "text": "Because these animals are so different, look for a vet with exotic or avian experience. Some medicines that are safe for dogs and cats can be harmful to rabbits, guinea pigs or birds.",
+     "ja": "この子たちは体のつくりがとても違うから、エキゾチックアニマルや鳥にくわしい獣医さんを探そうね。犬や猫には安全な薬でも、ウサギやモルモット、鳥には害になるものがあるんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "エキゾチックアニマル",
+        "ekizochikku animaru",
+        "exotic pets",
+        "えきぞちっくあにまる"
+       ],
+       [
+        "ウサギ",
+        "usagi",
+        "rabbit",
+        "うさぎ"
+       ],
+       [
+        "インコ",
+        "inko",
+        "parakeet",
+        "いんこ"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "Which of a rabbit's teeth keep growing?",
+     [
+      "Only the front teeth",
+      "All of them, front and back, for life",
+      "None after age 1",
+      "Only the baby teeth"
+     ],
+     1,
+     "All rabbit teeth grow throughout life."
+    ],
+    [
+     "What should make up most of a rabbit's diet?",
+     [
+      "Fruit",
+      "Pellets",
+      "Hay",
+      "Carrots"
+     ],
+     2,
+     "Hay wears teeth down and keeps the gut moving."
+    ],
+    [
+     "A rabbit stops eating and making droppings. What should you do?",
+     [
+      "Wait a few days",
+      "See a vet the same day",
+      "Offer chocolate",
+      "Make it vomit"
+     ],
+     1,
+     "Gut stasis is an emergency, and rabbits can't vomit."
+    ],
+    [
+     "Why do guinea pigs need vitamin C every day?",
+     [
+      "It cleans their teeth",
+      "It makes fur grow",
+      "It stops fleas",
+      "They can't make their own"
+     ],
+     3,
+     "Like humans, they can't make vitamin C."
+    ],
+    [
+     "Why can overheated non-stick pans be deadly to pet birds?",
+     [
+      "The fumes harm their very efficient lungs",
+      "The noise scares them",
+      "The heat melts feathers",
+      "The smell makes them hungry"
+     ],
+     0,
+     "Fumes can kill birds within minutes."
+    ]
+   ]
+  },
+  {
+   "id": "vt_farm",
+   "ch": "Common conditions",
+   "title": "Farm animal health",
+   "icon": "globe",
+   "blurb": "Farm vets keep whole herds healthy and protect the food supply. Meet three big topics: mastitis, lameness and foot-and-mouth disease.",
+   "blurb_ja": "家畜の獣医さんは、群れ全体の健康と、私たちの食べ物を守っているの。大きな3つのテーマ、乳房炎、跛行、口蹄疫を見ていこう。",
+   "beats": [
+    {
+     "text": "On farms, vets think about the herd as much as the single animal. They plan vaccines, parasite control, feeding and hygiene, because preventing disease is cheaper and kinder than treating it.",
+     "ja": "農場では、獣医さんは1頭だけじゃなくて、群れ全体のことを考えるの。ワクチン、寄生虫対策、エサ、衛生を計画するのは、病気を防ぐほうが、治すより安くて、動物にもやさしいからなんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Pet medicine",
+      "l1": [
+       "one patient",
+       "owner decides"
+      ],
+      "t2": "Herd health",
+      "l2": [
+       "whole herd",
+       "prevention first",
+       "food safety rules"
+      ]
+     }
+    },
+    {
+     "text": "Mastitis is inflammation of the udder, usually from a bacterial infection. It's one of the most common and costly diseases of dairy cows. Signs include clots in the milk and a hot, swollen, sore udder.",
+     "ja": "乳房炎は乳房の炎症で、たいていは細菌の感染で起きるの。乳牛でとても多くて、お金の損失も大きい病気のひとつ。サインは、牛乳のかたまりや、乳房が熱をもってはれて痛がることだよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Mastitis",
+        "e": "🐄",
+        "jp": "乳房炎",
+        "ro": "nyūbōen",
+        "kana": "にゅうぼうえん",
+        "facts": [
+         "udder inflammation",
+         "clots in the milk"
+        ],
+        "c": "#ff9ecf"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Some mastitis is hidden: the milk looks normal but contains extra white blood cells. Farmers spot it with a somatic cell count from milk testing, or a quick paddle test beside the cow.",
+     "ja": "見た目では分からない乳房炎もあるの。牛乳はふつうに見えるけど、白血球が多く入っているんだ。生乳検査の体細胞数や、牛のそばですぐできるパドルを使った検査で見つけるんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Clinical",
+      "l1": [
+       "visible clots",
+       "swollen udder",
+       "sick cow"
+      ],
+      "t2": "Subclinical",
+      "l2": [
+       "milk looks normal",
+       "high cell count",
+       "found by testing"
+      ]
+     }
+    },
+    {
+     "text": "Treatment is usually antibiotics from the vet, often put straight into the teat. Milk from a treated cow is thrown away for a set withdrawal period, so no medicine residue reaches the food supply.",
+     "ja": "治療は、ふつう獣医さんが出す抗生物質で、乳頭から直接入れることが多いの。治療した牛の牛乳は、決められた休薬期間のあいだは捨てるよ。食べ物に薬が残らないようにするためなんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Treating mastitis",
+      "rows": [
+       [
+        "Find the cow",
+        "signs or milk tests",
+        "#5cc8ff"
+       ],
+       [
+        "Vet treatment",
+        "often antibiotics in the teat",
+        "#ffd166"
+       ],
+       [
+        "Withdrawal period",
+        "milk is thrown away",
+        "#ef476f"
+       ],
+       [
+        "Back to the tank",
+        "only once residue-free",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Prevention matters most: clean, dry bedding, good milking hygiene, dipping teats in disinfectant after milking, and well-maintained milking machines.",
+     "ja": "いちばん大事なのは予防。清潔でかわいた寝床、衛生的な搾乳、搾乳のあとに乳頭を消毒液にひたすこと、それに搾乳機をきちんと手入れすることだよ。"
+    },
+    {
+     "text": "Lameness means pain when walking, and it's a major welfare problem in dairy cattle. Common causes are sole ulcers, white line disease and digital dermatitis, a painful infection of the skin near the hoof.",
+     "ja": "跛行は、歩くときに痛がって足を引きずること。乳牛の福祉にとって大きな問題なの。よくある原因は、蹄底潰瘍、白帯病、それに蹄のそばの皮ふが痛む感染症の趾皮膚炎だよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Common causes of lameness",
+      "rows": [
+       [
+        "Sole ulcer",
+        "sore wound on the sole",
+        "#ffd166"
+       ],
+       [
+        "White line disease",
+        "split where sole meets wall",
+        "#eef3ff"
+       ],
+       [
+        "Digital dermatitis",
+        "infected skin near the heel",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Vets and hoof trimmers treat it by trimming the hoof, gluing a block onto the healthy claw to rest the sore one, treating skin infections and giving pain relief. Footbaths and regular trimming help prevent it.",
+     "ja": "獣医さんや削蹄師は、蹄を削ったり、健康なほうの蹄にブロックを貼って痛いほうを休ませたり、皮ふの感染を治療したり、痛み止めをあげたりするの。足浴や定期的な削蹄が予防になるよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "跛行",
+        "hakō",
+        "lameness",
+        "はこう"
+       ],
+       [
+        "蹄",
+        "hizume",
+        "hoof",
+        "ひづめ"
+       ],
+       [
+        "削蹄",
+        "sakutei",
+        "hoof trimming",
+        "さくてい"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Foot-and-mouth disease, or FMD, is a highly contagious virus of cloven-hoofed animals: cattle, pigs, sheep, goats and deer. It causes fever and blisters in the mouth and on the feet, so animals drool and limp.",
+     "ja": "口蹄疫、FMDは、牛、豚、羊、ヤギ、シカみたいな、ひづめが2つに分かれた動物にうつる、とても感染力の強いウイルスの病気。熱が出て、口や足に水ぶくれができるから、よだれを流したり、足を引きずったりするの。",
+     "visual": {
+      "type": "stat",
+      "big": "FMD",
+      "label": "foot-and-mouth disease",
+      "sub": "cattle, pigs, sheep, goats, deer",
+      "emo": "🦠",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "FMD rarely affects people and is not the same as hand, foot and mouth disease in children. But it spreads fast on animals, people, vehicles and even the wind, and it devastates farming and exports.",
+     "ja": "口蹄疫は人にはほとんどうつらないし、子どもがかかる手足口病とは別の病気だよ。でも、動物や人、車、風にのってまで、あっという間に広がって、畜産や輸出に大きな打撃をあたえるんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "FMD",
+      "l1": [
+       "cloven-hoofed animals",
+       "rarely in people",
+       "must be reported"
+      ],
+      "t2": "HFMD (kids)",
+      "l2": [
+       "human children",
+       "different viruses",
+       "not from livestock"
+      ]
+     }
+    },
+    {
+     "text": "That's why FMD must be reported to the government at once. Officials stop animal movements and may cull infected herds. The UK culled over 6 million animals in 2001, and Japan about 290,000 in Miyazaki in 2010.",
+     "ja": "だから口蹄疫は、すぐに国に届け出なければいけないの。国や県は動物の移動を止めて、感染した群れを殺処分することもあるんだ。イギリスでは2001年に600万頭以上、日本では2010年に宮崎県で約29万頭が殺処分されたんだよ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "2001",
+        "UK outbreak: over 6 million culled"
+       ],
+       [
+        "2010",
+        "Japan, Miyazaki: about 290,000"
+       ],
+       [
+        "Today",
+        "Suspect FMD? Report it at once"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What is mastitis?",
+     [
+      "Inflammation of the udder",
+      "A hoof infection",
+      "A lung virus",
+      "A kind of worm"
+     ],
+     0,
+     "It's usually caused by bacteria."
+    ],
+    [
+     "Why is milk from a treated cow thrown away for a while?",
+     [
+      "Because it turns blue",
+      "Because cows dislike it",
+      "So no medicine residue reaches the food supply",
+      "To save money"
+     ],
+     2,
+     "This is the withdrawal period."
+    ],
+    [
+     "Which animals does foot-and-mouth disease affect?",
+     [
+      "Only cats and dogs",
+      "Only chickens",
+      "Only horses",
+      "Cloven-hoofed animals like cattle and pigs"
+     ],
+     3,
+     "Cattle, pigs, sheep, goats and deer."
+    ],
+    [
+     "Is FMD the same as hand, foot and mouth disease in children?",
+     [
+      "Yes, exactly the same",
+      "No, they are different diseases",
+      "Only in Japan",
+      "Only in winter"
+     ],
+     1,
+     "FMD rarely affects people; HFMD is a different human illness."
+    ],
+    [
+     "About how many animals were culled in Miyazaki's 2010 FMD outbreak?",
+     [
+      "About 2,900",
+      "About 29,000",
+      "About 290,000",
+      "About 29 million"
+     ],
+     2,
+     "About 290,000, including vaccinated animals."
+    ]
+   ]
+  },
+  {
+   "id": "vt_exam",
+   "ch": "At the vet",
+   "title": "Check-ups, tests and surgery",
+   "icon": "steth",
+   "blurb": "What actually happens when a pet sees the vet? Follow a check-up from nose to tail, then the tests, scans and surgery vets use to find and fix problems.",
+   "blurb_ja": "ペットが病院に行くと、実際に何が起きるのかな？鼻先からしっぽまでの診察、それから、獣医さんが問題を見つけて治すための検査や画像診断、手術を見ていこう。",
+   "beats": [
+    {
+     "text": "Every visit starts with the history: what's wrong, since when, and any changes in eating, drinking, peeing or pooping. Animals can't talk, so the owner's observations are a big part of the diagnosis.",
+     "ja": "診察はいつも問診から始まるの。どこが悪いのか、いつからか、食べる、飲む、おしっこ、うんちに変わったことはないか。動物は話せないから、飼い主さんの観察が、診断の大きな手がかりなんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Questions the vet asks",
+      "rows": [
+       [
+        "What, since when?",
+        "start and changes of signs",
+        "#5cc8ff"
+       ],
+       [
+        "Eating and drinking?",
+        "more, less or normal",
+        "#ffd166"
+       ],
+       [
+        "Pee and poop?",
+        "amount, colour, effort",
+        "#b9a4ff"
+       ],
+       [
+        "Anything new?",
+        "foods, plants, travel",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Then comes the physical exam, nose to tail: weight, temperature, eyes, ears, mouth and teeth, lymph nodes, heart and lungs through a stethoscope, then feeling the belly, skin, joints and coat.",
+     "ja": "それから、鼻先からしっぽまでの身体検査。体重、体温、目、耳、口と歯、リンパ節、聴診器で心臓と肺の音を聞いて、おなかや皮ふ、関節、毛並みをさわって調べるの。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Head",
+        "e": "👀",
+        "facts": [
+         "eyes, ears",
+         "mouth and teeth"
+        ],
+        "c": "#5cc8ff"
+       },
+       {
+        "name": "Chest",
+        "e": "🩺",
+        "facts": [
+         "heart sounds",
+         "lung sounds"
+        ],
+        "c": "#ff9ecf"
+       },
+       {
+        "name": "Body",
+        "e": "🐾",
+        "facts": [
+         "belly, lymph nodes",
+         "skin, joints, coat"
+        ],
+        "c": "#06d6a0"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Blood tests show what's hidden inside. A complete blood count checks red cells, white cells and platelets, looking for anaemia or infection. Biochemistry checks organs like the kidneys and liver, plus blood sugar.",
+     "ja": "血液検査は、体の中のかくれたことを教えてくれるの。全血球計算、CBCでは、赤血球、白血球、血小板を調べて、貧血や感染がないかを見るよ。生化学検査では、腎臓や肝臓みたいな臓器と、血糖を調べるんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Blood count",
+      "l1": [
+       "red cells: anaemia?",
+       "white cells: infection",
+       "platelets: clotting"
+      ],
+      "t2": "Biochemistry",
+      "l2": [
+       "kidney values",
+       "liver enzymes",
+       "blood sugar"
+      ]
+     }
+    },
+    {
+     "text": "Urine tests check for infection, crystals, sugar and how well the kidneys concentrate urine. Vets may also look at poop, skin scrapings, or a few cells taken from a lump, under the microscope.",
+     "ja": "尿検査では、感染、結晶、糖、それに腎臓がおしっこをどれだけ濃くできるかを調べるの。ほかにも、うんちや、皮ふをこすりとったもの、しこりから少しとった細胞を、顕微鏡で見ることもあるよ。",
+     "visual": {
+      "type": "stat",
+      "big": "Urine",
+      "label": "infection, crystals, sugar",
+      "sub": "and how well the kidneys concentrate",
+      "emo": "🧪",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "X-rays, also called radiographs, are best for bones, the chest, and swallowed objects like stones or toys. They're quick, but the pet must keep still, so some pets need sedation.",
+     "ja": "レントゲン、つまりエックス線検査は、骨や胸の中、それに石やおもちゃみたいに飲みこんだものを見るのが得意。すぐに撮れるけど、じっとしていないといけないから、鎮静が必要な子もいるの。",
+     "visual": {
+      "type": "stat",
+      "big": "X-ray",
+      "label": "bones, chest, swallowed toys",
+      "sub": "quick, but the pet must keep still",
+      "emo": "🦴",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "Ultrasound uses sound waves to show soft organs in real time: the heart beating, the bladder, liver, kidneys and pregnancies. The vet often shaves a little fur so the probe touches the skin.",
+     "ja": "超音波検査、エコーは、音の波で、やわらかい臓器のようすをリアルタイムで見せてくれるの。動く心臓、膀胱、肝臓、腎臓、それに妊娠も分かるよ。プローブが皮ふにふれるように、少し毛をそることが多いんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "X-ray",
+      "l1": [
+       "bones",
+       "chest, lungs",
+       "swallowed objects"
+      ],
+      "t2": "Ultrasound",
+      "l2": [
+       "soft organs",
+       "heart in motion",
+       "pregnancy"
+      ]
+     }
+    },
+    {
+     "text": "General anaesthesia keeps a pet unconscious and pain-free during surgery. Beforehand, the vet gives fasting instructions and often runs blood tests. The pet gets a drip line in a vein and a breathing tube for oxygen and anaesthetic gas.",
+     "ja": "全身麻酔は、手術のあいだペットを眠らせて、痛みを感じないようにするもの。前もって獣医さんが絶食の指示を出して、血液検査をすることも多いの。血管に点滴の管を入れて、気管には酸素と麻酔ガスを送るチューブを入れるんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Anaesthesia, step by step",
+      "rows": [
+       [
+        "Pre-checks",
+        "exam, often blood tests",
+        "#5cc8ff"
+       ],
+       [
+        "Premedication",
+        "calming and pain medicine",
+        "#b9a4ff"
+       ],
+       [
+        "Induction",
+        "an injection, pet falls asleep",
+        "#ffd166"
+       ],
+       [
+        "Maintenance",
+        "tube, oxygen and gas",
+        "#06d6a0"
+       ],
+       [
+        "Recovery",
+        "kept warm, watched closely",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "During anaesthesia, a nurse or technician watches heart rate, breathing, oxygen level, blood pressure and temperature non-stop. Modern anaesthesia is very safe for most healthy pets, though the risk is higher in sick or old animals.",
+     "ja": "麻酔中は、動物看護師さんが、心拍、呼吸、酸素の量、血圧、体温をずっと見守っているの。今の麻酔は、健康なペットならとても安全だけど、病気の子や年をとった子だと、リスクが上がるんだよ。"
+    },
+    {
+     "text": "Common surgeries include spays and neuters, removing lumps, dental extractions, fixing broken bones and removing swallowed objects. Afterward, pets go home with pain relief, a cone, and a check-up booked for the wound.",
+     "ja": "よくある手術は、避妊・去勢、しこりをとる手術、抜歯、骨折の手術、飲みこんだものをとり出す手術など。手術のあとは、痛み止めとエリザベスカラーをもらって家に帰って、傷を見せる再診の予約をするんだよ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "Day 0",
+        "Surgery, wake-up, often home"
+       ],
+       [
+        "Day 1-3",
+        "Rest, pain relief, cone on"
+       ],
+       [
+        "~Day 10",
+        "Wound check or stitches out"
+       ],
+       [
+        "Weeks",
+        "Back to normal activity"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What does a complete blood count look at?",
+     [
+      "Only blood sugar",
+      "Red cells, white cells and platelets",
+      "Bone density",
+      "Tooth enamel"
+     ],
+     1,
+     "It looks for anaemia or infection."
+    ],
+    [
+     "Which scan shows a beating heart and soft organs in real time?",
+     [
+      "X-ray",
+      "Thermometer",
+      "Otoscope",
+      "Ultrasound"
+     ],
+     3,
+     "Ultrasound uses sound waves."
+    ],
+    [
+     "Why does the owner's history matter so much?",
+     [
+      "Animals can't tell the vet what's wrong",
+      "It replaces the exam",
+      "It sets the price",
+      "It's only a legal form"
+     ],
+     0,
+     "The owner's observations are a big part of the diagnosis."
+    ],
+    [
+     "During anaesthesia, who watches heart rate, breathing and oxygen?",
+     [
+      "Nobody, the pet is asleep",
+      "The receptionist, once an hour",
+      "A nurse or technician, non-stop",
+      "The owner, by phone"
+     ],
+     2,
+     "Monitoring is continuous."
+    ],
+    [
+     "X-rays are especially good at showing what?",
+     [
+      "Bones and swallowed objects",
+      "The pet's mood",
+      "Blood sugar",
+      "Hearing"
+     ],
+     0,
+     "Bones, the chest and swallowed objects show well."
+    ]
+   ]
+  },
+  {
+   "id": "vt_urgent",
+   "ch": "At the vet",
+   "title": "Pain and emergencies",
+   "icon": "warn",
+   "blurb": "Animals can't say 'it hurts', and some problems can't wait until tomorrow. Learn the quiet signs of pain and the red flags that mean see a vet now.",
+   "blurb_ja": "動物は「痛い」って言えないし、明日まで待てない問題もあるの。痛みの静かなサインと、すぐに獣医さんに行くべき危険信号を学ぼう。",
+   "beats": [
+    {
+     "text": "Animals often hide pain, so vets look for changes in behaviour. A dog in pain may limp, pant at rest, be restless, guard a body part, lick one spot, or snap when touched.",
+     "ja": "動物は痛みをかくすことが多いから、獣医さんは行動の変化を見るの。痛い犬は、足を引きずる、休んでいるのにハアハアする、落ち着かない、体の一部をかばう、同じところをなめる、さわるとかみつこうとする、なんてことがあるよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Pain signs in dogs",
+      "rows": [
+       [
+        "Limping",
+        "or not using a leg",
+        "#ffd166"
+       ],
+       [
+        "Panting at rest",
+        "when not hot or excited",
+        "#5cc8ff"
+       ],
+       [
+        "Restless or hiding",
+        "can't settle",
+        "#b9a4ff"
+       ],
+       [
+        "Licking one spot",
+        "or guarding it",
+        "#ff9ecf"
+       ],
+       [
+        "Snapping",
+        "when touched",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Cats in pain tend to hide, sit hunched and still, stop grooming, eat less, or stop using the litter tray. Their faces change too: squinted eyes, flattened ears and a tense muzzle.",
+     "ja": "痛い猫は、かくれたり、背中を丸めてじっとしたり、毛づくろいをやめたり、食べる量が減ったり、トイレを使わなくなったりするの。顔も変わるよ。目を細めて、耳をふせて、口のまわりがこわばるんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Relaxed cat",
+      "l1": [
+       "eyes open",
+       "ears up and forward",
+       "soft muzzle"
+      ],
+      "t2": "Cat in pain",
+      "l2": [
+       "squinted eyes",
+       "ears flattened",
+       "tense muzzle",
+       "head held low"
+      ]
+     }
+    },
+    {
+     "text": "Vets use pain scales to score this. The Feline Grimace Scale, developed in Canada, rates a cat's ears, eyes, muzzle, whiskers and head position. Scores help decide when more pain relief is needed.",
+     "ja": "獣医さんは、痛みのスケールを使って点数をつけるの。カナダで作られた「猫のしかめ顔スケール」では、耳、目、口まわり、ひげ、頭の位置を評価するよ。点数で、痛み止めを追加するかどうかを決めるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Feline Grimace Scale",
+      "rows": [
+       [
+        "Ears",
+        "flattened, turned out",
+        "#ff9ecf"
+       ],
+       [
+        "Eyes",
+        "squinting",
+        "#ffd166"
+       ],
+       [
+        "Muzzle",
+        "tense",
+        "#5cc8ff"
+       ],
+       [
+        "Whiskers",
+        "straight, pushed forward",
+        "#b9a4ff"
+       ],
+       [
+        "Head",
+        "held below the shoulders",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Vets treat pain with medicines made for animals: anti-inflammatories, stronger opioids in hospital, local anaesthetics and more. Human painkillers like ibuprofen, and paracetamol for cats, can be deadly, so never give them.",
+     "ja": "獣医さんは、動物用の薬で痛みを治療するの。炎症をおさえる薬、病院で使う強いオピオイド、局所麻酔などがあるよ。人用の痛み止め、たとえばイブプロフェンや、猫にとってのアセトアミノフェンは命にかかわるから、絶対にあげないでね。",
+     "visual": {
+      "type": "stat",
+      "big": "Never",
+      "label": "human painkillers for pets",
+      "sub": "paracetamol can kill cats",
+      "emo": "💊",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "Some signs mean go to a vet now, day or night: trouble breathing, collapse, a long seizure or several in a row, pale or blue gums, heavy bleeding, or being hit by a car, even if the pet seems fine.",
+     "ja": "昼でも夜でも、すぐに病院へ行くべきサインがあるの。息が苦しそう、倒れた、長く続くけいれんや何回も続くけいれん、白っぽいか青い歯ぐき、ひどい出血。それから車にはねられたときは、元気そうに見えてもすぐ行ってね。",
+     "visual": {
+      "type": "steps",
+      "title": "Go to a vet now",
+      "rows": [
+       [
+        "Breathing trouble",
+        "cats breathing with open mouth",
+        "#ef476f"
+       ],
+       [
+        "Collapse or seizures",
+        "long or repeated fits",
+        "#ef476f"
+       ],
+       [
+        "Pale or blue gums",
+        "shock or low oxygen",
+        "#ef476f"
+       ],
+       [
+        "Hit by a car",
+        "injuries can hide",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Also urgent: a swollen, hard belly with retching, a male cat straining to pee, eating a poison, heatstroke, repeated vomiting or bloody diarrhoea, and a rabbit that stops eating or pooping.",
+     "ja": "ほかにも急ぐべきなのは、おなかがパンパンにふくれて吐こうとしているとき、オス猫がおしっこでいきんでいるとき、毒を食べたとき、熱中症、何度も吐く、血の混じった下痢、それにウサギが食べない、うんちが出ないときだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Dogs",
+      "l1": [
+       "swollen belly, retches",
+       "ate a poison",
+       "heatstroke"
+      ],
+      "t2": "Cats and rabbits",
+      "l2": [
+       "male cat can't pee",
+       "lily exposure",
+       "rabbit not eating"
+      ]
+     }
+    },
+    {
+     "text": "Heatstroke is a killer, especially for flat-faced breeds and pets left in cars. Signs are heavy panting, drooling, weakness and collapse. Get the pet out of the heat and call a vet straight away.",
+     "ja": "熱中症は命にかかわるよ。とくに鼻の短い犬種や、車の中に残されたペットは危ないの。サインは、激しいハアハア、よだれ、ふらつき、倒れること。暑い場所から出して、すぐに獣医さんに連絡してね。",
+     "visual": {
+      "type": "stat",
+      "big": "Hot car",
+      "label": "never leave a pet in a parked car",
+      "sub": "flat-faced breeds are at extra risk",
+      "emo": "🥵",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "In an emergency, call ahead if you can, so the team can get ready. Bring any packaging if a poison was eaten, keep the pet calm and warm, and move injured animals carefully, since hurt animals may bite.",
+     "ja": "緊急のときは、できれば先に電話してね。病院のチームが準備できるから。毒を食べたなら、そのパッケージを持っていって、ペットを落ち着かせて温かくしてあげて。けがをした動物は痛くてかむことがあるから、そっと運んでね。",
+     "visual": {
+      "type": "steps",
+      "title": "On the way to the vet",
+      "rows": [
+       [
+        "Call ahead",
+        "the team can prepare",
+        "#5cc8ff"
+       ],
+       [
+        "Bring packaging",
+        "for poisons, labels help",
+        "#ffd166"
+       ],
+       [
+        "Keep calm and warm",
+        "quiet, gentle voice",
+        "#06d6a0"
+       ],
+       [
+        "Handle carefully",
+        "hurt pets may bite",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "At an emergency clinic, patients are seen in order of urgency, not arrival, which is called triage. A pet that can't breathe goes ahead of one that is limping. Waiting is hard, but it saves lives.",
+     "ja": "救急の動物病院では、来た順番じゃなくて、緊急度の順にみるの。これをトリアージって言うよ。息ができない子は、足を引きずっている子より先になるんだ。待つのはつらいけど、それで命が救われているんだよ。",
+     "visual": {
+      "type": "bars",
+      "title": "Triage: who goes first?",
+      "rows": [
+       [
+        "Can't breathe",
+        100,
+        "#ef476f",
+        "now"
+       ],
+       [
+        "Heavy bleeding",
+        90,
+        "#ef476f",
+        "now"
+       ],
+       [
+        "Vomiting, stable",
+        50,
+        "#ffd166",
+        "soon"
+       ],
+       [
+        "Limping, stable",
+        30,
+        "#06d6a0",
+        "can wait"
+       ]
+      ],
+      "foot": "most urgent first, not first come"
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "Which is a common sign of pain in cats?",
+     [
+      "Playing more than usual",
+      "Hiding and sitting hunched",
+      "Eating extra treats",
+      "Jumping onto high shelves"
+     ],
+     1,
+     "Cats in pain hide, hunch and groom less."
+    ],
+    [
+     "Why should you never give a pet human painkillers?",
+     [
+      "They work too slowly",
+      "Pets can't swallow pills",
+      "They can be deadly, like paracetamol for cats",
+      "They are only for children"
+     ],
+     2,
+     "Vets use medicines made for animals."
+    ],
+    [
+     "What does the Feline Grimace Scale score?",
+     [
+      "A cat's weight",
+      "A cat's age",
+      "A cat's face, for signs of pain",
+      "A cat's litter size"
+     ],
+     2,
+     "Ears, eyes, muzzle, whiskers and head position."
+    ],
+    [
+     "Which of these needs a vet right away?",
+     [
+      "A male cat straining to pee",
+      "A dog yawning",
+      "A cat sleeping in the sun",
+      "A rabbit eating hay"
+     ],
+     0,
+     "A blocked male cat is an emergency."
+    ],
+    [
+     "What is triage?",
+     [
+      "A kind of X-ray",
+      "A pain scale for dogs",
+      "A vaccine schedule",
+      "Seeing patients by urgency, not arrival order"
+     ],
+     3,
+     "The most urgent patients are seen first."
+    ]
+   ]
+  },
+  {
+   "id": "vt_bye",
+   "ch": "At the vet",
+   "title": "Saying goodbye: end-of-life care",
+   "icon": "moon",
+   "blurb": "Every loved animal's life ends one day. Vets help families through that time with comfort care, honest talk, and, when suffering can't be eased, a gentle goodbye.",
+   "blurb_ja": "大好きな動物の命も、いつかは終わりがくるの。獣医さんは、痛みをやわらげるケアと正直な話し合い、そして苦しみを取りのぞけないときには、やさしいお別れで、家族を支えてくれるんだよ。",
+   "beats": [
+    {
+     "text": "As pets age or face serious illness, the goal of care can shift from curing to comfort. This is palliative or hospice care: controlling pain, nausea and breathing trouble so each day is as good as possible.",
+     "ja": "ペットが年をとったり、重い病気になったりすると、治療の目標が「治すこと」から「楽にすること」に変わることがあるの。これを緩和ケア、ホスピスケアって言うよ。痛みや吐き気、息苦しさをおさえて、毎日をできるだけいい日にするんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Curative care",
+      "l1": [
+       "aims to cure",
+       "tests, surgery"
+      ],
+      "t2": "Palliative care",
+      "l2": [
+       "aims for comfort",
+       "pain control",
+       "more good days"
+      ]
+     }
+    },
+    {
+     "text": "Vets help families judge quality of life with simple questions. Is the pet eating? Can it move and keep clean? Does it still enjoy favourite things? Are there more bad days than good ones?",
+     "ja": "獣医さんは、かんたんな質問で、生活の質を家族といっしょに考えてくれるの。食べている？動けて、体を清潔にできている？好きなことをまだ楽しめている？いい日より悪い日のほうが多くなっていない？",
+     "visual": {
+      "type": "steps",
+      "title": "Quality-of-life questions",
+      "rows": [
+       [
+        "Eating and drinking?",
+        "appetite, water",
+        "#ffd166"
+       ],
+       [
+        "Moving and clean?",
+        "can get up, toilet",
+        "#5cc8ff"
+       ],
+       [
+        "Still enjoying life?",
+        "favourite things",
+        "#06d6a0"
+       ],
+       [
+        "Good vs bad days?",
+        "keep a simple diary",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Some families mark each day on a calendar as good or bad. When bad days start to outnumber good ones, it's a sign to have an honest talk with the vet.",
+     "ja": "毎日をカレンダーに「いい日」「悪い日」って記録する家族もいるの。悪い日がいい日より多くなってきたら、獣医さんと正直に話し合うサインなんだよ。",
+     "visual": {
+      "type": "bars",
+      "title": "A simple day diary",
+      "rows": [
+       [
+        "Good days",
+        40,
+        "#06d6a0",
+        "fewer"
+       ],
+       [
+        "Bad days",
+        60,
+        "#ef476f",
+        "more"
+       ]
+      ],
+      "foot": "when bad days outnumber good, talk to your vet"
+     }
+    },
+    {
+     "text": "Euthanasia means a gentle, painless death, from Greek words for 'good death'. When suffering can't be relieved, vets may offer it as a final act of care, so the animal doesn't suffer at the end.",
+     "ja": "安楽死は、おだやかで痛みのない死のこと。ギリシャ語の「よい死」っていう言葉から来ているの。苦しみをやわらげられないとき、獣医さんは、最後まで苦しまないようにするための最後のケアとして、それを提案することがあるんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "安楽死",
+        "anrakushi",
+        "euthanasia",
+        "あんらくし"
+       ],
+       [
+        "緩和ケア",
+        "kanwa kea",
+        "palliative care",
+        "かんわけあ"
+       ],
+       [
+        "お別れ",
+        "owakare",
+        "farewell",
+        "おわかれ"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Usually the vet first gives a sedative so the pet becomes calm and sleepy. Then an injection of anaesthetic medicine sends the pet into a deep sleep, and the heart stops peacefully. The pet doesn't feel pain.",
+     "ja": "ふつうは、まず獣医さんが鎮静剤をうって、ペットを落ち着かせて眠たくさせるの。それから麻酔の薬を注射すると、深い眠りに入って、心臓がおだやかに止まるんだよ。ペットは痛みを感じないの。"
+    },
+    {
+     "text": "Owners can usually stay and hold their pet. Afterward, the eyes may stay open, and there may be a twitch or a movement like a last breath. These are normal reflexes, not pain or awareness.",
+     "ja": "飼い主さんは、たいていそばにいて、ペットをだっこしていられるの。そのあと目が開いたままだったり、ぴくっとしたり、最後の息のような動きがあったりするけど、それはふつうの反射で、痛みや意識があるわけじゃないんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "Reflex",
+      "label": "a twitch or a last breath",
+      "sub": "normal after death; not pain",
+      "emo": "🕊️",
+      "col": "#b9a4ff"
+     }
+    },
+    {
+     "text": "Families can choose a quiet room, a home visit in some places, and what happens afterward, such as cremation or burial where allowed. Many clinics offer a paw print or a lock of fur as a keepsake.",
+     "ja": "家族は、静かな部屋を選んだり、地域によっては家に来てもらったりできるの。そのあとのこと、たとえば火葬や、許されている場所での埋葬も選べるよ。肉球のスタンプや毛を記念にくれる病院も多いんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Choices families can make",
+      "rows": [
+       [
+        "Where",
+        "clinic room or home visit",
+        "#b9a4ff"
+       ],
+       [
+        "Who is there",
+        "family can stay",
+        "#ff9ecf"
+       ],
+       [
+        "Afterward",
+        "cremation or burial",
+        "#5cc8ff"
+       ],
+       [
+        "Keepsake",
+        "paw print, lock of fur",
+        "#ffd166"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Grief for a pet is real grief, and it's okay to cry. Children do best with honest, simple words rather than 'put to sleep', which can confuse them. Many countries have pet loss support lines.",
+     "ja": "ペットを失った悲しみは、本物の悲しみ。泣いてもいいんだよ。子どもには「眠らせた」より、正直でかんたんな言葉で話したほうがいいの。「眠る」と混乱しちゃうことがあるからね。ペットロスの相談窓口がある国もたくさんあるよ。",
+     "visual": {
+      "type": "stat",
+      "big": "Okay",
+      "label": "to grieve for a pet",
+      "sub": "honest, simple words help children",
+      "emo": "💙",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "Vets and nurses feel these losses too. Helping an animal leave without suffering is one of the hardest parts of the job, and many vets see it as one of the most important.",
+     "ja": "獣医さんや看護師さんも、この別れはつらいの。動物が苦しまずに旅立てるように手伝うのは、お仕事でいちばんつらいことのひとつ。でも、いちばん大切なことのひとつだと考える獣医さんも多いんだよ。"
+    }
+   ],
+   "quiz": [
+    [
+     "What is the goal of palliative care?",
+     [
+      "Comfort and the best possible days",
+      "Curing at any cost",
+      "Faster growth",
+      "Weight gain"
+     ],
+     0,
+     "Palliative care controls pain and other symptoms."
+    ],
+    [
+     "Where does the word 'euthanasia' come from?",
+     [
+      "Latin for 'long sleep'",
+      "Japanese for 'farewell'",
+      "Greek words for 'good death'",
+      "French for 'final visit'"
+     ],
+     2,
+     "It means a gentle, painless death."
+    ],
+    [
+     "What does the vet usually give first?",
+     [
+      "A vaccine",
+      "A sedative to calm the pet",
+      "A bath",
+      "A meal"
+     ],
+     1,
+     "The pet becomes calm and sleepy first."
+    ],
+    [
+     "A twitch or breath-like movement after death is...",
+     [
+      "A sign the pet is in pain",
+      "A sign it didn't work",
+      "Rare and dangerous",
+      "A normal reflex, not pain"
+     ],
+     3,
+     "These are normal reflexes."
+    ],
+    [
+     "When is it a sign to talk honestly with the vet?",
+     [
+      "When bad days outnumber good ones",
+      "On every birthday",
+      "When the pet sleeps in",
+      "When the coat is shiny"
+     ],
+     0,
+     "A simple day diary can help families see this."
+    ]
+   ]
+  },
+  {
+   "id": "vt_jp",
+   "ch": "At the vet",
+   "title": "Japanese at the animal hospital",
+   "icon": "lang",
+   "blurb": "Taking a pet to a vet in Japan? Learn the key words you'll see and hear at an animal hospital, from the front desk to the exam table.",
+   "blurb_ja": "日本でペットを病院に連れていくなら？受付から診察台まで、動物病院で見たり聞いたりする大事な言葉を覚えよう。",
+   "beats": [
+    {
+     "text": "In Japan, a vet clinic is usually called a dōbutsu byōin, an animal hospital, even when it's small. A vet is a jūi, or more formally jūishi, and people often say jūi-san.",
+     "ja": "日本では、獣医さんの診療所は、小さくても「動物病院」って呼ぶことが多いの。獣医さんは「獣医」、ていねいに言うと「獣医師」。みんなよく「獣医さん」って言うよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "動物病院",
+        "dōbutsu byōin",
+        "animal hospital",
+        "どうぶつびょういん"
+       ],
+       [
+        "獣医",
+        "jūi",
+        "vet",
+        "じゅうい"
+       ],
+       [
+        "獣医さん",
+        "jūi-san",
+        "vet (friendly)",
+        "じゅういさん"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "At reception, you might hear uketsuke, reception, and shinsatsuken, a patient card. You'll fill in a monshinhyō, a questionnaire about your pet's symptoms.",
+     "ja": "受付では、「受付」や「診察券」っていう言葉を聞くかも。ペットの症状についての質問用紙、「問診票」も書くんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "受付",
+        "uketsuke",
+        "reception",
+        "うけつけ"
+       ],
+       [
+        "診察券",
+        "shinsatsuken",
+        "patient card",
+        "しんさつけん"
+       ],
+       [
+        "問診票",
+        "monshinhyō",
+        "symptom questionnaire",
+        "もんしんひょう"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "For prevention, learn yobō sesshu, vaccination, and wakuchin, vaccine. Firaria is heartworm, a word nearly every dog owner in Japan knows, because prevention is usually given through the mosquito season.",
+     "ja": "予防のための言葉は、「予防接種」と「ワクチン」。「フィラリア」は英語でハートワーム。日本で犬を飼っている人なら、ほとんどみんな知っている言葉だよ。蚊の季節のあいだ、ふつう予防薬をあげるからね。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "予防接種",
+        "yobō sesshu",
+        "vaccination",
+        "よぼうせっしゅ"
+       ],
+       [
+        "ワクチン",
+        "wakuchin",
+        "vaccine",
+        "わくちん"
+       ],
+       [
+        "フィラリア",
+        "firaria",
+        "heartworm",
+        "ふぃらりあ"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "In the exam room, shinsatsu is the examination, taijū is weight and taion is temperature. If tests are needed, you'll hear ketsueki kensa, blood test, and rentogen, X-ray.",
+     "ja": "診察室では、「診察」、それに「体重」と「体温」。検査が必要なら、「血液検査」や「レントゲン」っていう言葉を聞くよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "診察",
+        "shinsatsu",
+        "examination",
+        "しんさつ"
+       ],
+       [
+        "体重",
+        "taijū",
+        "weight",
+        "たいじゅう"
+       ],
+       [
+        "血液検査",
+        "ketsueki kensa",
+        "blood test",
+        "けつえきけんさ"
+       ],
+       [
+        "レントゲン",
+        "rentogen",
+        "X-ray",
+        "れんとげん"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "To describe symptoms, try shokuyoku ga nai, no appetite, haku, to vomit, geri, diarrhoea, and genki ga nai, low energy. Adding kinō kara means since yesterday.",
+     "ja": "症状を伝えるなら、「食欲がない」、「吐く」、「下痢」、それに「元気がない」。「昨日から」ってつければ、いつからかも伝えられるよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "食欲がない",
+        "shokuyoku ga nai",
+        "no appetite",
+        "しょくよくがない"
+       ],
+       [
+        "吐く",
+        "haku",
+        "to vomit",
+        "はく"
+       ],
+       [
+        "下痢",
+        "geri",
+        "diarrhoea",
+        "げり"
+       ],
+       [
+        "元気がない",
+        "genki ga nai",
+        "low energy, listless",
+        "げんきがない"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Surgery words: shujutsu is surgery and masui is anaesthesia. Kyosei is castration and hinin shujutsu is spay surgery. Nyūin means staying in hospital.",
+     "ja": "手術の言葉は、「手術」と「麻酔」。オスの手術は「去勢」、メスは「避妊手術」。「入院」は、病院に泊まって治療することだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "手術",
+        "shujutsu",
+        "surgery",
+        "しゅじゅつ"
+       ],
+       [
+        "麻酔",
+        "masui",
+        "anaesthesia",
+        "ますい"
+       ],
+       [
+        "入院",
+        "nyūin",
+        "hospital stay",
+        "にゅういん"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "When you leave, you may get kusuri, medicine, as jōzai, tablets, or tenganyaku, eye drops. Ask 'Ichinichi nankai desu ka?' to check how many times a day to give it.",
+     "ja": "帰るときには、「薬」をもらうかも。「錠剤」や「点眼薬」とかね。「1日何回ですか？」って聞けば、1日に何回あげるのか確かめられるよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "薬",
+        "kusuri",
+        "medicine",
+        "くすり"
+       ],
+       [
+        "錠剤",
+        "jōzai",
+        "tablet",
+        "じょうざい"
+       ],
+       [
+        "点眼薬",
+        "tenganyaku",
+        "eye drops",
+        "てんがんやく"
+       ],
+       [
+        "1日何回ですか",
+        "ichinichi nankai desu ka",
+        "how many times a day?",
+        "いちにちなんかいですか"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "In an emergency, search for a yakan kyūkyū dōbutsu byōin, a night emergency animal hospital. On the phone, say 'Kyūkan desu', which means 'It's an emergency.'",
+     "ja": "緊急のときは、「夜間救急動物病院」を探してね。電話では「急患です」って言えば、緊急だって伝わるよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Night emergency",
+        "e": "🚑",
+        "jp": "夜間救急",
+        "ro": "yakan kyūkyū",
+        "kana": "やかんきゅうきゅう",
+        "facts": [
+         "night emergency care",
+         "call before going"
+        ],
+        "c": "#ef476f"
+       },
+       {
+        "name": "It's an emergency",
+        "e": "📞",
+        "jp": "急患です",
+        "ro": "kyūkan desu",
+        "kana": "きゅうかんです",
+        "facts": [
+         "say it on the phone",
+         "urgent patient"
+        ],
+        "c": "#ffd166"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Vet care in Japan isn't covered by public health insurance, and each clinic sets its own prices, so many owners buy petto hoken, pet insurance. A kenkō shindan, health check-up, is often done once a year.",
+     "ja": "日本では、動物の医療は公的な健康保険の対象じゃなくて、料金は病院ごとに決めているの。だから「ペット保険」に入る飼い主さんも多いよ。「健康診断」は、1年に1回受けることが多いんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "ペット保険",
+        "petto hoken",
+        "pet insurance",
+        "ぺっとほけん"
+       ],
+       [
+        "健康診断",
+        "kenkō shindan",
+        "health check-up",
+        "けんこうしんだん"
+       ],
+       [
+        "自由診療",
+        "jiyū shinryō",
+        "fees set by each clinic",
+        "じゆうしんりょう"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What is a 'dōbutsu byōin'?",
+     [
+      "A pet shop",
+      "An animal hospital",
+      "A zoo",
+      "A farm"
+     ],
+     1,
+     "Vet clinics in Japan are usually called animal hospitals."
+    ],
+    [
+     "What does 'yobō sesshu' mean?",
+     [
+      "Vaccination",
+      "Surgery",
+      "Blood test",
+      "Reception"
+     ],
+     0,
+     "Yobō sesshu means vaccination."
+    ],
+    [
+     "Which word do Japanese dog owners use for heartworm?",
+     [
+      "Masui",
+      "Geri",
+      "Kusuri",
+      "Firaria"
+     ],
+     3,
+     "Heartworm is called firaria in Japan."
+    ],
+    [
+     "What does 'genki ga nai' describe?",
+     [
+      "No appetite",
+      "Diarrhoea",
+      "Low energy",
+      "An emergency"
+     ],
+     2,
+     "Genki ga nai means low energy or listless."
+    ],
+    [
+     "Why do many owners in Japan buy pet insurance?",
+     [
+      "Public health insurance doesn't cover vet care",
+      "It's required by law",
+      "It includes free food",
+      "Vets refuse uninsured pets"
+     ],
+     0,
+     "Vet care isn't covered by public insurance, and clinics set their own prices."
+    ]
+   ]
+  }
+ ]
+}

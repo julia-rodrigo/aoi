@@ -1,0 +1,1430 @@
+{
+ "source": "medterms.json",
+ "lessons": [
+  {
+   "id": "md_tests",
+   "ch": "At the clinic",
+   "title": "Tests and scans",
+   "icon": "search",
+   "blurb": "Blood tests, X-rays, CT, MRI, ultrasound, ECG and endoscopy: what each one is and what it's good at.",
+   "blurb_ja": "血液検査、X線、CT、MRI、超音波、心電図、内視鏡。それぞれどんな検査で、何が得意なのかを学ぼう。",
+   "beats": [
+    {
+     "text": "Doctors use tests to see what they can't see from the outside. Some take samples, some make pictures, and some record the body's electrical signals.",
+     "ja": "お医者さんは、外からは見えないものを見るために検査を使うよ。サンプルをとるもの、画像を作るもの、体の電気の信号を記録するものがあるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Three kinds of test",
+      "rows": [
+       [
+        "samples",
+        "blood, urine, tissue",
+        "#ef476f"
+       ],
+       [
+        "imaging",
+        "X-ray, CT, MRI, ultrasound",
+        "#5cc8ff"
+       ],
+       [
+        "electrical",
+        "ECG for the heart",
+        "#ffd166"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "A blood test takes a small sample, usually from a vein in the arm. A complete blood count, or CBC, counts red cells, white cells and platelets.",
+     "ja": "血液検査は、ふつう腕の静脈から少しだけ血をとるよ。全血球計算、CBCは、赤血球、白血球、血小板を数えるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Blood tests",
+      "rows": [
+       [
+        "CBC",
+        "red cells, white cells, platelets",
+        "#ef476f"
+       ],
+       [
+        "glucose",
+        "blood sugar",
+        "#ffd166"
+       ],
+       [
+        "cholesterol",
+        "fats in the blood",
+        "#5cc8ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "An X-ray uses a small dose of radiation to make a picture. Dense things like bone look white, so X-rays are great for fractures and for checking the chest.",
+     "ja": "X線、レントゲンは少しの放射線で画像を作るよ。骨みたいに密度が高いものは白く写るから、骨折や胸のチェックにぴったりなんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "X-ray",
+      "label": "bone shows up white",
+      "sub": "great for fractures and the chest",
+      "emo": "🩻",
+      "col": "#eef3ff"
+     }
+    },
+    {
+     "text": "A CT scan, computed tomography, takes many X-rays from different angles and builds slices of the body. It is fast, which helps in emergencies, but uses more radiation than a plain X-ray.",
+     "ja": "CTスキャン、コンピューター断層撮影は、いろいろな角度からたくさんのX線を撮って、体の輪切りの画像を作るよ。速いから緊急の時に役立つけど、ふつうのX線より放射線が多いんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "CT: computed tomography",
+      "rows": [
+       [
+        "many X-rays",
+        "from all around",
+        "#5cc8ff"
+       ],
+       [
+        "a computer",
+        "builds slices",
+        "#b9a4ff"
+       ],
+       [
+        "fast",
+        "useful in emergencies",
+        "#06d6a0"
+       ],
+       [
+        "more radiation",
+        "than a plain X-ray",
+        "#ffd166"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "MRI uses a strong magnet and radio waves, not X-rays. It shows soft tissues like the brain and ligaments in fine detail. You'll be asked about any metal implants first.",
+     "ja": "MRIはX線じゃなくて、強い磁石と電波を使うよ。脳やじん帯みたいなやわらかい組織をくわしく写せるんだ。体に金属の埋め込みがないか、最初に聞かれるよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "CT",
+      "l1": [
+       "uses X-rays",
+       "very fast",
+       "bleeding, bones"
+      ],
+      "t2": "MRI",
+      "l2": [
+       "magnet, radio waves",
+       "slower and noisy",
+       "soft tissue detail"
+      ]
+     }
+    },
+    {
+     "text": "Ultrasound uses high-pitched sound waves and their echoes, with no radiation. It is used in pregnancy, for belly organs, and for the heart, where it is called an echocardiogram.",
+     "ja": "超音波検査は、高い音の波とそのこだまを使って、放射線はなしだよ。妊娠中や、おなかの臓器、それに心臓にも使われて、心臓の時はエコーカーディオグラムって呼ばれるんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "echo",
+      "label": "ultrasound: sound, no radiation",
+      "sub": "pregnancy, belly organs, the heart",
+      "emo": "🔊",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "An ECG, or electrocardiogram, records the heart's electrical activity through sticky pads on the skin. It is also called an EKG, from the German spelling.",
+     "ja": "ECG、心電図は、皮膚にはったシールから心臓の電気の活動を記録するよ。ドイツ語のつづりから、EKGとも呼ばれるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "electro + cardio + gram",
+      "rows": [
+       [
+        "electr/o",
+        "electric",
+        "#ffd166"
+       ],
+       [
+        "cardi/o",
+        "heart",
+        "#ef476f"
+       ],
+       [
+        "-gram",
+        "a record",
+        "#5cc8ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Endoscopy puts a thin, flexible tube with a camera inside the body, often through the mouth to see the stomach. Doctors can take a tiny tissue sample, called a biopsy.",
+     "ja": "内視鏡検査は、カメラのついた細くてやわらかい管を体の中に入れる検査だよ。よく口から入れて胃を見るんだ。バイオプシー、生検っていう小さな組織のサンプルをとることもできるよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "endoscopy",
+      "l1": [
+       "camera on a tube",
+       "look inside"
+      ],
+      "t2": "biopsy",
+      "l2": [
+       "tiny tissue sample",
+       "checked in a lab"
+      ]
+     }
+    },
+    {
+     "text": "Japan has by far the most CT and MRI scanners per person of any OECD country, so scans are easy to get there.",
+     "ja": "日本は、OECDの国の中で人口あたりのCTとMRIの数が飛びぬけて多いんだ。だから日本ではスキャンを受けやすいんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "#1",
+      "label": "Japan: CT and MRI per person",
+      "sub": "highest among OECD countries",
+      "emo": "🇯🇵",
+      "col": "#ff9ecf"
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "Which scan uses a strong magnet and no X-rays?",
+     [
+      "CT",
+      "X-ray",
+      "MRI",
+      "mammogram"
+     ],
+     2,
+     "MRI uses a magnet and radio waves."
+    ],
+    [
+     "What does an ECG record?",
+     [
+      "the heart's electrical activity",
+      "brain waves",
+      "lung volume",
+      "blood sugar"
+     ],
+     0,
+     "Electro, cardio, gram: a record of the heart's electricity."
+    ],
+    [
+     "Which imaging test uses sound waves?",
+     [
+      "CT",
+      "ultrasound",
+      "X-ray",
+      "MRI"
+     ],
+     1,
+     "Ultrasound uses sound echoes, with no radiation."
+    ],
+    [
+     "A CBC counts…",
+     [
+      "bones",
+      "heartbeats",
+      "breaths",
+      "red cells, white cells and platelets"
+     ],
+     3,
+     "CBC: complete blood count."
+    ],
+    [
+     "A biopsy is…",
+     [
+      "a blood pressure reading",
+      "a kind of X-ray",
+      "a tiny tissue sample",
+      "a heart rhythm"
+     ],
+     2,
+     "A small piece of tissue taken for testing."
+    ]
+   ]
+  },
+  {
+   "id": "md_describe",
+   "ch": "At the clinic",
+   "title": "Describing illness",
+   "icon": "chat",
+   "blurb": "Acute or chronic, benign or malignant, sign or symptom: the word pairs doctors use to describe an illness precisely.",
+   "blurb_ja": "急性か慢性か、良性か悪性か、徴候か症状か。お医者さんが病気を正確に説明するために使う言葉のペアだよ。",
+   "beats": [
+    {
+     "text": "Acute means it starts suddenly or lasts a short time, like a cold or a broken arm. Chronic means it lasts a long time, often three months or more, like diabetes.",
+     "ja": "アキュートは急に始まるか、短い間だけ続くことで、かぜや腕の骨折がそうだよ。クロニックは長く続くこと、よく3か月以上のことで、糖尿病がそうなんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Acute",
+      "l1": [
+       "sudden or short",
+       "a cold",
+       "a broken arm"
+      ],
+      "t2": "Chronic",
+      "l2": [
+       "long-lasting",
+       "often 3+ months",
+       "diabetes, asthma"
+      ]
+     }
+    },
+    {
+     "text": "Acute doesn't mean severe, and chronic doesn't mean mild. A chronic illness can be mild and well controlled, and an acute one can be life-threatening.",
+     "ja": "アキュートは「重い」、クロニックは「軽い」っていう意味じゃないよ。慢性の病気でも軽くてよくコントロールできることがあるし、急性の病気が命にかかわることもあるんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "≠",
+      "label": "acute is not 'severe'",
+      "sub": "it's about time, not seriousness",
+      "emo": "⏱️",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "A benign tumor stays in one place and doesn't invade other tissues. A malignant tumor is cancer: it can invade nearby tissue and spread.",
+     "ja": "ビナイン、良性の腫瘍は1か所にとどまって、ほかの組織に入りこまないよ。マリグナント、悪性の腫瘍はがんで、まわりの組織に入りこんで広がることがあるんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Benign",
+      "l1": [
+       "stays in place",
+       "does not spread",
+       "not cancer"
+      ],
+      "t2": "Malignant",
+      "l2": [
+       "invades tissue",
+       "can spread",
+       "cancer"
+      ]
+     }
+    },
+    {
+     "text": "When cancer spreads to a new part of the body, that is metastasis. Oncology, from onc/o, mass, is the study and treatment of cancer.",
+     "ja": "がんが体の新しい場所に広がることを、メタスタシス、転移って言うよ。オンコロジー、腫瘍学は、「かたまり」っていう意味のオンコから来ていて、がんを研究して治療する分野なんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Cancer words",
+      "rows": [
+       [
+        "malignant",
+        "cancerous",
+        "#ef476f"
+       ],
+       [
+        "metastasis",
+        "spread to a new place",
+        "#ff9ecf"
+       ],
+       [
+        "oncology",
+        "study and care of cancer",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "A symptom is something you feel and report, like pain or nausea. A sign is something others can observe or measure, like a fever reading or a rash.",
+     "ja": "シンプトム、症状は自分で感じて伝えるもの、たとえば痛みや吐き気だよ。サイン、徴候はほかの人が見たり測ったりできるもの、たとえば体温計の数字や発疹なんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Symptom",
+      "l1": [
+       "you feel it",
+       "pain, nausea",
+       "tiredness"
+      ],
+      "t2": "Sign",
+      "l2": [
+       "others see or measure",
+       "fever reading, rash",
+       "high blood pressure"
+      ]
+     }
+    },
+    {
+     "text": "A syndrome is a group of signs and symptoms that tend to occur together. Diagnosis is identifying the illness; prognosis is its likely course and outcome.",
+     "ja": "シンドローム、症候群は、一緒に起きやすい徴候と症状のグループだよ。ダイアグノーシス、診断は病気をつきとめること、プログノーシス、予後はその病気がどう進んでどうなりそうかなんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Know, then predict",
+      "rows": [
+       [
+        "syndrome",
+        "a group that occurs together",
+        "#b9a4ff"
+       ],
+       [
+        "diagnosis",
+        "what it is",
+        "#5cc8ff"
+       ],
+       [
+        "prognosis",
+        "how it will likely go",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Etiology means the cause of a disease. Idiopathic means the cause is unknown, and congenital means present from birth.",
+     "ja": "エティオロジー、病因は病気の原因のことだよ。イディオパシックは原因がわからない、コンジェニタルは生まれつきっていう意味なんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Cause words",
+      "rows": [
+       [
+        "etiology",
+        "the cause",
+        "#ffd166"
+       ],
+       [
+        "idiopathic",
+        "cause unknown",
+        "#8d98b3"
+       ],
+       [
+        "congenital",
+        "present from birth",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Remission means signs and symptoms have eased or gone. Relapse means they have come back, and an exacerbation, or flare-up, is a sudden worsening.",
+     "ja": "レミッション、寛解は徴候や症状が軽くなったり消えたりすること。リラプス、再発はそれが戻ってくること、エグザサベーション、増悪は急に悪くなることなんだ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "onset",
+        "the illness begins"
+       ],
+       [
+        "flare",
+        "exacerbation: suddenly worse"
+       ],
+       [
+        "better",
+        "remission: eased or gone"
+       ],
+       [
+        "back",
+        "relapse: it returns"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Morbidity means illness in a population, and mortality means death. Incidence counts new cases over a period; prevalence counts everyone who has it at one time.",
+     "ja": "モービディティは集団の中の病気、モータリティは死亡のことだよ。インシデンスはある期間の新しい患者さんの数、プレバレンスはある時点で病気を持っている人全員の数なんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Incidence",
+      "l1": [
+       "new cases",
+       "over a period"
+      ],
+      "t2": "Prevalence",
+      "l2": [
+       "all current cases",
+       "at one point in time"
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "A chronic condition…",
+     [
+      "is always severe",
+      "lasts a long time",
+      "starts suddenly and ends quickly",
+      "is always mild"
+     ],
+     1,
+     "Chronic is about time: often 3 months or more."
+    ],
+    [
+     "A malignant tumor…",
+     [
+      "never grows",
+      "is always harmless",
+      "is cancer and can spread",
+      "is a bruise"
+     ],
+     2,
+     "Malignant means cancerous."
+    ],
+    [
+     "Which is a sign rather than a symptom?",
+     [
+      "a measured fever of 38.5°C",
+      "a headache you describe",
+      "feeling tired",
+      "nausea"
+     ],
+     0,
+     "A sign can be observed or measured by others."
+    ],
+    [
+     "Prognosis means…",
+     [
+      "the cause",
+      "the name of the illness",
+      "a test",
+      "the likely course and outcome"
+     ],
+     3,
+     "Diagnosis names it; prognosis predicts how it goes."
+    ],
+    [
+     "Idiopathic means…",
+     [
+      "present from birth",
+      "the cause is unknown",
+      "spreading",
+      "getting better"
+     ],
+     1,
+     "Idiopathic: no known cause."
+    ]
+   ]
+  },
+  {
+   "id": "md_treat",
+   "ch": "At the clinic",
+   "title": "Common conditions, usual treatments",
+   "icon": "check",
+   "blurb": "The words for kinds of treatment, and how some everyday conditions are usually treated, the way a textbook would describe it.",
+   "blurb_ja": "治療の種類を表す言葉と、よくある病気がふつうどう治療されるかを、教科書みたいに学ぼう。",
+   "beats": [
+    {
+     "text": "Treatment words first. Conservative treatment avoids surgery, like rest or physical therapy. Curative treatment aims to cure; palliative care eases symptoms and improves comfort; prophylaxis means prevention.",
+     "ja": "まず治療の言葉。コンサーバティブ、保存的治療は手術をしない治療で、安静や理学療法などだよ。キュラティブは治すことを目指す治療、パリアティブ・ケアは症状をやわらげて楽にするケア、プロフィラクシスは予防のことなんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Kinds of treatment",
+      "rows": [
+       [
+        "conservative",
+        "no surgery: rest, therapy",
+        "#5cc8ff"
+       ],
+       [
+        "surgical",
+        "an operation",
+        "#ef476f"
+       ],
+       [
+        "curative",
+        "aims to cure",
+        "#06d6a0"
+       ],
+       [
+        "palliative",
+        "eases symptoms, comfort",
+        "#b9a4ff"
+       ],
+       [
+        "prophylaxis",
+        "prevention",
+        "#ffd166"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Antibiotics treat infections caused by bacteria, not viruses. That's why a cold, which is viral, doesn't get antibiotics. Antivirals treat some viral infections.",
+     "ja": "抗生物質は細菌による感染症を治すもので、ウイルスには効かないよ。だからウイルスが原因のかぜには抗生物質を使わないんだ。抗ウイルス薬は一部のウイルス感染症に使われるよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Bacteria",
+      "l1": [
+       "strep throat, UTIs",
+       "antibiotics work"
+      ],
+      "t2": "Viruses",
+      "l2": [
+       "colds, flu",
+       "antibiotics don't work"
+      ]
+     }
+    },
+    {
+     "text": "A common cold is usually treated with rest, fluids, and medicines that ease symptoms. Influenza is treated the same way, and doctors sometimes add antiviral medicine; a yearly vaccine helps prevent it.",
+     "ja": "かぜはふつう、休養、水分、症状をやわらげるお薬で治療するよ。インフルエンザも同じだけど、お医者さんが抗ウイルス薬を加えることもあるんだ。毎年のワクチンで予防の助けになるよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Common cold",
+      "l1": [
+       "viral",
+       "rest, fluids",
+       "symptom relief"
+      ],
+      "t2": "Influenza",
+      "l2": [
+       "viral",
+       "rest, fluids",
+       "sometimes antivirals",
+       "yearly vaccine"
+      ]
+     }
+    },
+    {
+     "text": "A urinary tract infection, or UTI, often affects the bladder; cystitis means bladder inflammation. Bacterial UTIs are usually treated with antibiotics, along with plenty of fluids.",
+     "ja": "尿路感染症、UTIは、膀胱に起きることが多いよ。シスタイティスは膀胱炎のことなんだ。細菌によるUTIは、ふつう抗生物質と、たっぷりの水分で治療するよ。",
+     "visual": {
+      "type": "steps",
+      "title": "cyst + itis",
+      "rows": [
+       [
+        "cyst/o",
+        "bladder",
+        "#5cc8ff"
+       ],
+       [
+        "-itis",
+        "inflammation",
+        "#ff9ecf"
+       ],
+       [
+        "usual treatment",
+        "antibiotics, fluids",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Diabetes means high blood sugar. Type 1 is treated with insulin, because the body makes little or none. Type 2 is treated with healthy eating, exercise and medicines, and sometimes insulin.",
+     "ja": "糖尿病は血糖値が高くなる病気だよ。1型は体がインスリンをほとんど作れないから、インスリンで治療するんだ。2型は健康的な食事、運動、お薬で治療して、インスリンを使うこともあるよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Type 1",
+      "l1": [
+       "little or no insulin",
+       "treated with insulin"
+      ],
+      "t2": "Type 2",
+      "l2": [
+       "insulin works poorly",
+       "diet and exercise",
+       "medicines, or insulin"
+      ]
+     }
+    },
+    {
+     "text": "Allergies are usually managed by avoiding the trigger and taking antihistamines. Anaphylaxis, a severe whole-body reaction, is an emergency treated with an epinephrine, or adrenaline, injection.",
+     "ja": "アレルギーはふつう、原因をさけることと抗ヒスタミン薬で管理するよ。アナフィラキシーは全身に出る重い反応で緊急事態だから、エピネフリン、つまりアドレナリンの注射で治療するんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Allergy",
+      "l1": [
+       "avoid the trigger",
+       "antihistamines"
+      ],
+      "t2": "Anaphylaxis",
+      "l2": [
+       "an emergency",
+       "epinephrine injection"
+      ]
+     }
+    },
+    {
+     "text": "Cancer is often treated with a mix of methods: surgery to remove a tumor, chemotherapy medicines, radiation therapy, and newer options like immunotherapy, which helps the immune system fight it.",
+     "ja": "がんはよく、いくつかの方法を組み合わせて治療するよ。腫瘍を取る手術、抗がん剤の化学療法、放射線療法、それに免疫の力でがんと戦うのを助ける、免疫療法みたいな新しい方法もあるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Cancer treatments",
+      "rows": [
+       [
+        "surgery",
+        "remove the tumor",
+        "#ef476f"
+       ],
+       [
+        "chemotherapy",
+        "cancer-fighting medicines",
+        "#ffd166"
+       ],
+       [
+        "radiation therapy",
+        "targeted radiation",
+        "#b9a4ff"
+       ],
+       [
+        "immunotherapy",
+        "helps the immune system",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Depression and anxiety are commonly treated with psychotherapy, or talk therapy, medicines, or both, along with support like sleep, exercise and connection with others.",
+     "ja": "うつ病や不安障害は、よくサイコセラピー、つまりカウンセリングのような対話の治療、お薬、またはその両方で治療するよ。睡眠や運動、人とのつながりみたいな支えも大事なんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Mental health care",
+      "rows": [
+       [
+        "psychotherapy",
+        "talk therapy",
+        "#b9a4ff"
+       ],
+       [
+        "medicines",
+        "prescribed by a doctor",
+        "#5cc8ff"
+       ],
+       [
+        "support",
+        "sleep, exercise, people",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Rehabilitation helps people recover function after illness or injury. Physical therapy rebuilds movement and strength, and occupational therapy helps with daily tasks like dressing and cooking.",
+     "ja": "リハビリテーションは、病気やけがの後に体の働きを取り戻す手助けをするよ。理学療法は動きと力を取り戻して、作業療法は着がえや料理みたいな毎日のことを手伝うんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Physical therapy",
+      "l1": [
+       "movement",
+       "strength",
+       "balance"
+      ],
+      "t2": "Occupational",
+      "l2": [
+       "daily tasks",
+       "dressing, cooking",
+       "work and home"
+      ]
+     }
+    },
+    {
+     "text": "These are general textbook patterns, not advice. Real treatment is chosen by a doctor for each person, so if you're unwell, see a doctor.",
+     "ja": "これは教科書に書いてある一般的なパターンで、アドバイスじゃないよ。実際の治療はお医者さんが一人ひとりに合わせて決めるから、具合が悪い時はお医者さんに診てもらってね。",
+     "visual": {
+      "type": "stat",
+      "big": "👩‍⚕️",
+      "label": "treatment is chosen per person",
+      "sub": "this lesson is for learning only",
+      "emo": "📚",
+      "col": "#5cc8ff"
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "Why doesn't a common cold get antibiotics?",
+     [
+      "it is caused by a virus",
+      "it is too mild to notice",
+      "antibiotics are only for children",
+      "colds are caused by bacteria"
+     ],
+     0,
+     "Antibiotics treat bacteria, not viruses."
+    ],
+    [
+     "Palliative care mainly aims to…",
+     [
+      "prevent an illness",
+      "ease symptoms and improve comfort",
+      "remove a tumor",
+      "count cases"
+     ],
+     1,
+     "Palliative care focuses on comfort and symptom relief."
+    ],
+    [
+     "How is type 1 diabetes treated?",
+     [
+      "with antibiotics",
+      "with a cast",
+      "with antihistamines",
+      "with insulin"
+     ],
+     3,
+     "The body makes little or no insulin, so insulin is given."
+    ],
+    [
+     "What is anaphylaxis treated with?",
+     [
+      "an antibiotic",
+      "rest only",
+      "an epinephrine injection",
+      "a cast"
+     ],
+     2,
+     "Anaphylaxis is an emergency treated with epinephrine."
+    ],
+    [
+     "Which is NOT a usual cancer treatment?",
+     [
+      "surgery",
+      "chemotherapy",
+      "radiation therapy",
+      "a splint"
+     ],
+     3,
+     "A splint holds a fracture still; it doesn't treat cancer."
+    ]
+   ]
+  },
+  {
+   "id": "md_pharm",
+   "ch": "At the clinic",
+   "title": "Pharmacy words",
+   "icon": "dial",
+   "blurb": "Generic or brand, dose or dosage, side effect or contraindication: the words on every medicine label and at every pharmacy counter.",
+   "blurb_ja": "ジェネリックかブランドか、用量か用法か、副作用か禁忌か。お薬のラベルや薬局のカウンターで出てくる言葉だよ。",
+   "beats": [
+    {
+     "text": "Every medicine has a generic name, the name of the drug itself, and often one or more brand names chosen by the companies that sell it.",
+     "ja": "どのお薬にも、薬そのものの名前である一般名があって、売っている会社がつけたブランド名が1つ以上あることも多いよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Generic name",
+      "l1": [
+       "the drug itself",
+       "ibuprofen",
+       "acetaminophen"
+      ],
+      "t2": "Brand name",
+      "l2": [
+       "a company's name",
+       "Advil, Motrin",
+       "Tylenol"
+      ]
+     }
+    },
+    {
+     "text": "Generic names can differ by country too. Acetaminophen in the US and Japan is called paracetamol in the UK and much of the world: the same drug.",
+     "ja": "一般名も国によってちがうことがあるよ。アメリカと日本のアセトアミノフェンは、イギリスや世界の多くの国ではパラセタモールって呼ばれているけど、同じお薬なんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "US and Japan",
+      "l1": [
+       "acetaminophen",
+       "アセトアミノフェン"
+      ],
+      "t2": "UK and others",
+      "l2": [
+       "paracetamol",
+       "the same drug"
+      ]
+     }
+    },
+    {
+     "text": "A generic medicine has the same active ingredient as the brand-name one and must meet the regulator's standards. It usually costs less. In Japan it's called a jenerikku.",
+     "ja": "ジェネリック医薬品は、ブランドのお薬と同じ有効成分で、国の基準を満たさないといけないよ。ふつうは安いんだ。日本ではジェネリックって呼ばれているよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "ジェネリック医薬品",
+        "jenerikku iyakuhin",
+        "generic medicine",
+        "じぇねりっくいやくひん"
+       ],
+       [
+        "先発医薬品",
+        "senpatsu iyakuhin",
+        "original brand medicine",
+        "せんぱついやくひん"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "The dose is the amount taken at one time; the dosage is the whole plan: how much, how often and for how long. Your doctor or pharmacist sets these.",
+     "ja": "ドーズ、用量は1回に飲む量で、ドーセージ、用法用量は、どれだけ、どのくらいの頻度で、どのくらいの期間っていう全体の計画のことだよ。お医者さんや薬剤師さんが決めるんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Dose",
+      "l1": [
+       "amount at one time"
+      ],
+      "t2": "Dosage",
+      "l2": [
+       "how much",
+       "how often",
+       "how long"
+      ]
+     }
+    },
+    {
+     "text": "Route means how a medicine enters the body: by mouth, on the skin, inhaled, or injected. Forms include tablets, capsules, liquids, creams and patches.",
+     "ja": "ルートは、お薬が体に入る道すじのことだよ。口から、皮膚から、吸い込む、注射する。形には錠剤、カプセル、液体、クリーム、貼り薬などがあるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Routes",
+      "rows": [
+       [
+        "oral (PO)",
+        "by mouth: tablets, liquids",
+        "#5cc8ff"
+       ],
+       [
+        "topical",
+        "on the skin: creams, patches",
+        "#ffd166"
+       ],
+       [
+        "inhaled",
+        "into the lungs: inhalers",
+        "#06d6a0"
+       ],
+       [
+        "injected",
+        "IV, into muscle, under skin",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "A side effect is an extra effect beyond the intended one, like drowsiness. A harmful or unexpected reaction is called an adverse reaction or adverse event.",
+     "ja": "サイドエフェクト、副作用は、ねらった効果以外の作用で、たとえば眠くなることだよ。有害な、または予想外の反応は、アドヴァース・リアクション、有害反応って呼ばれるんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Side effect",
+      "l1": [
+       "an extra effect",
+       "e.g. drowsiness"
+      ],
+      "t2": "Adverse reaction",
+      "l2": [
+       "harmful or unexpected",
+       "reported and checked"
+      ]
+     }
+    },
+    {
+     "text": "An indication is a reason to use a treatment. A contraindication is a reason not to use it, like an allergy or a condition that makes it unsafe.",
+     "ja": "インディケーション、適応はその治療を使う理由だよ。コントラインディケーション、禁忌は使わない理由で、アレルギーや、使うと危ない病気などなんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Indication",
+      "l1": [
+       "a reason to use it"
+      ],
+      "t2": "Contraindication",
+      "l2": [
+       "a reason not to",
+       "e.g. an allergy"
+      ]
+     }
+    },
+    {
+     "text": "An interaction is when a medicine, food or drink changes how another medicine works. Grapefruit juice is famous for interacting with some medicines, so labels warn about it.",
+     "ja": "インタラクション、相互作用は、お薬や食べ物や飲み物が、ほかのお薬の効き方を変えることだよ。グレープフルーツジュースは一部のお薬と相互作用することで有名だから、ラベルで注意されているんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "🍊",
+      "label": "grapefruit juice",
+      "sub": "interacts with some medicines",
+      "emo": "⚠️",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "Over-the-counter, or OTC, medicines can be bought without a prescription. In Japan, you take a shohōsen, a prescription, to a yakkyoku, a pharmacy.",
+     "ja": "OTC医薬品は、処方箋なしで買えるお薬だよ。日本では、処方箋を薬局に持っていくんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "処方箋",
+        "shohōsen",
+        "prescription",
+        "しょほうせん"
+       ],
+       [
+        "薬局",
+        "yakkyoku",
+        "pharmacy",
+        "やっきょく"
+       ],
+       [
+        "市販薬",
+        "shihan'yaku",
+        "OTC medicine",
+        "しはんやく"
+       ],
+       [
+        "薬剤師",
+        "yakuzaishi",
+        "pharmacist",
+        "やくざいし"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Many people in Japan carry an okusuri techō, a medication notebook. Pharmacies add a record of each medicine, so any doctor can see what you take.",
+     "ja": "日本では、多くの人がお薬手帳を持っているよ。薬局がお薬ごとに記録を貼ってくれるから、どのお医者さんでも何を飲んでいるかわかるんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "お薬手帳",
+        "okusuri techō",
+        "medication notebook",
+        "おくすりてちょう"
+       ],
+       [
+        "副作用",
+        "fukusayō",
+        "side effect",
+        "ふくさよう"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "A contraindication is…",
+     [
+      "a reason to use a treatment",
+      "a type of tablet",
+      "a reason not to use a treatment",
+      "a side effect"
+     ],
+     2,
+     "Contra- means against."
+    ],
+    [
+     "Paracetamol is the same drug as…",
+     [
+      "ibuprofen",
+      "aspirin",
+      "morphine",
+      "acetaminophen"
+     ],
+     3,
+     "Same drug, different generic name by country."
+    ],
+    [
+     "The dosage is…",
+     [
+      "the full plan: how much, how often, how long",
+      "the brand name",
+      "the price",
+      "the pharmacy"
+     ],
+     0,
+     "Dose is one amount; dosage is the whole plan."
+    ],
+    [
+     "OTC medicines…",
+     [
+      "need a hospital stay",
+      "can be bought without a prescription",
+      "are only for children",
+      "are always stronger"
+     ],
+     1,
+     "Over the counter means no prescription needed."
+    ],
+    [
+     "In Japan, an okusuri techō is…",
+     [
+      "an insurance card",
+      "a pharmacy",
+      "a waiting room",
+      "a medication notebook"
+     ],
+     3,
+     "It records every medicine you've been given."
+    ]
+   ]
+  },
+  {
+   "id": "md_japan",
+   "ch": "Japanese at the clinic",
+   "title": "Japanese at the clinic",
+   "icon": "lang",
+   "blurb": "From the front desk to the pharmacy: the Japanese words and phrases you'd really use at a clinic or hospital in Japan.",
+   "blurb_ja": "受付から薬局まで。日本のクリニックや病院で本当に使う日本語の言葉とフレーズを学ぼう。",
+   "beats": [
+    {
+     "text": "Getting sick in Japan is less scary when you know a few key words. Start with these four: hospital, doctor, nurse and medicine.",
+     "ja": "日本で具合が悪くなっても、大事な言葉を少し知っていれば安心だよ。まずはこの4つ。病院、医者、看護師、薬だよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "病院",
+        "byōin",
+        "hospital",
+        "びょういん"
+       ],
+       [
+        "医者",
+        "isha",
+        "doctor",
+        "いしゃ"
+       ],
+       [
+        "看護師",
+        "kangoshi",
+        "nurse",
+        "かんごし"
+       ],
+       [
+        "薬",
+        "kusuri",
+        "medicine",
+        "くすり"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Small local clinics are called kurinikku or iin, and big hospitals are byōin. For a cold or fever, people usually start at a naika, an internal medicine clinic.",
+     "ja": "地域の小さな診療所はクリニックや医院、大きな病院は病院って呼ぶよ。かぜや熱の時は、ふつうまず内科に行くんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "クリニック",
+        "kurinikku",
+        "clinic",
+        "くりにっく"
+       ],
+       [
+        "医院",
+        "iin",
+        "small clinic",
+        "いいん"
+       ],
+       [
+        "内科",
+        "naika",
+        "internal medicine",
+        "ないか"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Other departments: geka is surgery, shōnika is pediatrics, hifuka is dermatology, and shika is dentistry. The kanji 科 means department.",
+     "ja": "ほかの科だよ。外科、小児科、皮膚科、歯科。「科」っていう漢字は、診療科のことなんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "外科",
+        "geka",
+        "surgery",
+        "げか"
+       ],
+       [
+        "小児科",
+        "shōnika",
+        "pediatrics",
+        "しょうにか"
+       ],
+       [
+        "皮膚科",
+        "hifuka",
+        "dermatology",
+        "ひふか"
+       ],
+       [
+        "歯科",
+        "shika",
+        "dentistry",
+        "しか"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "At the uketsuke, reception, you show your hokenshō, insurance card, which is now usually your My Number Card. Then you fill in a monshinhyō, a questionnaire, and wait for your shinsatsu, the exam.",
+     "ja": "受付で保険証を見せるよ。今はふつうマイナンバーカードが保険証になっているんだ。それから問診票を書いて、診察を待つよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "受付",
+        "uketsuke",
+        "reception",
+        "うけつけ"
+       ],
+       [
+        "保険証",
+        "hokenshō",
+        "insurance card",
+        "ほけんしょう"
+       ],
+       [
+        "問診票",
+        "monshinhyō",
+        "medical questionnaire",
+        "もんしんひょう"
+       ],
+       [
+        "診察",
+        "shinsatsu",
+        "examination",
+        "しんさつ"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Symptom words: netsu is fever, zutsū is headache, fukutsū is stomachache, and seki is cough. Notice the kanji 痛, pain, in both headache and stomachache.",
+     "ja": "症状の言葉だよ。熱、頭痛、腹痛、咳。頭痛と腹痛のどちらにも、「痛い」の「痛」っていう漢字が入っているね。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "熱",
+        "netsu",
+        "fever",
+        "ねつ"
+       ],
+       [
+        "頭痛",
+        "zutsū",
+        "headache",
+        "ずつう"
+       ],
+       [
+        "腹痛",
+        "fukutsū",
+        "stomachache",
+        "ふくつう"
+       ],
+       [
+        "咳",
+        "seki",
+        "cough",
+        "せき"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Handy sentences: netsu ga arimasu, I have a fever; atama ga itai desu, my head hurts; and kibun ga warui desu, I feel unwell.",
+     "ja": "便利な文だよ。「熱があります」、「頭が痛いです」、それに「気分が悪いです」。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "熱があります",
+        "netsu ga arimasu",
+        "I have a fever",
+        "ねつがあります"
+       ],
+       [
+        "頭が痛いです",
+        "atama ga itai desu",
+        "my head hurts",
+        "あたまがいたいです"
+       ],
+       [
+        "気分が悪いです",
+        "kibun ga warui desu",
+        "I feel unwell",
+        "きぶんがわるいです"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "More useful words: hakike is nausea, memai is dizziness, geri is diarrhea, and arerugī is allergy. Always tell staff about any allergy you have.",
+     "ja": "もっと便利な言葉だよ。吐き気、めまい、下痢、アレルギー。アレルギーがあったら、必ずスタッフに伝えてね。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "吐き気",
+        "hakike",
+        "nausea",
+        "はきけ"
+       ],
+       [
+        "めまい",
+        "memai",
+        "dizziness",
+        "めまい"
+       ],
+       [
+        "下痢",
+        "geri",
+        "diarrhea",
+        "げり"
+       ],
+       [
+        "アレルギー",
+        "arerugī",
+        "allergy",
+        "あれるぎー"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Japanese medical words are built like English ones! The kanji 炎, en, works like -itis: ien is gastritis, kan'en is hepatitis, and kansetsuen is arthritis.",
+     "ja": "日本語の医学用語も英語と同じように組み立てられているよ。「炎」はアイティスみたいな働きをするんだ。胃炎はガストライティス、肝炎はヘパタイティス、関節炎はアースライティスだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "胃炎",
+        "ien",
+        "gastritis",
+        "いえん"
+       ],
+       [
+        "肝炎",
+        "kan'en",
+        "hepatitis",
+        "かんえん"
+       ],
+       [
+        "関節炎",
+        "kansetsuen",
+        "arthritis",
+        "かんせつえん"
+       ],
+       [
+        "腫瘍",
+        "shuyō",
+        "tumor (-oma)",
+        "しゅよう"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "After the exam, you pay at the kaikei, the cashier. With public insurance, most working-age adults pay 30 percent of the cost. Then you take your prescription to a pharmacy.",
+     "ja": "診察のあとは、会計でお金を払うよ。公的な保険があれば、働く年代の大人のほとんどは費用の3割を払うんだ。それから処方箋を薬局に持っていくよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "会計",
+        "kaikei",
+        "cashier, paying",
+        "かいけい"
+       ],
+       [
+        "3割負担",
+        "sanwari futan",
+        "you pay 30%",
+        "さんわりふたん"
+       ],
+       [
+        "処方箋",
+        "shohōsen",
+        "prescription",
+        "しょほうせん"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "In an emergency, call 119 for an ambulance, a kyūkyūsha, and say kyūkyū desu, it's a medical emergency. In many areas, #7119 gives advice on whether you need one.",
+     "ja": "緊急の時は119番に電話して救急車を呼ぶよ。「救急です」って言うんだ。多くの地域では、#7119で救急車が必要かどうか相談できるよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "救急車",
+        "kyūkyūsha",
+        "ambulance",
+        "きゅうきゅうしゃ"
+       ],
+       [
+        "救急です",
+        "kyūkyū desu",
+        "it's a medical emergency",
+        "きゅうきゅうです"
+       ],
+       [
+        "119番",
+        "hyaku-jū-kyū ban",
+        "emergency number",
+        "ひゃくじゅうきゅうばん"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What does 頭痛 (zutsū) mean?",
+     [
+      "fever",
+      "headache",
+      "cough",
+      "stomachache"
+     ],
+     1,
+     "頭 head + 痛 pain."
+    ],
+    [
+     "Which department do people usually visit first for a cold or fever?",
+     [
+      "内科 naika",
+      "外科 geka",
+      "歯科 shika",
+      "皮膚科 hifuka"
+     ],
+     0,
+     "内科 is internal medicine."
+    ],
+    [
+     "What number do you call for an ambulance in Japan?",
+     [
+      "110",
+      "911",
+      "119",
+      "999"
+     ],
+     2,
+     "119 is for ambulance and fire in Japan."
+    ],
+    [
+     "The kanji 炎 (en) in 胃炎 works like which English suffix?",
+     [
+      "-ectomy",
+      "-algia",
+      "-logy",
+      "-itis"
+     ],
+     3,
+     "炎 means inflammation, like -itis."
+    ],
+    [
+     "What is a 問診票 (monshinhyō)?",
+     [
+      "a prescription",
+      "a questionnaire you fill in",
+      "an insurance card",
+      "a receipt"
+     ],
+     1,
+     "You fill it in before your exam."
+    ]
+   ]
+  }
+ ]
+}

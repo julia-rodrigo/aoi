@@ -1,0 +1,148 @@
+{
+ "file": "ex_ppl_1",
+ "role": "scholarly",
+ "flags": [
+  {
+   "where": "beat 2",
+   "claim": "You also need to read, speak and understand English.",
+   "verdict": "unclear",
+   "why": "For the private pilot certificate the listed requirement is to read, speak, write and understand English (the student pilot certificate omits 'write'). The beat leaves out writing.",
+   "fix": "In the US, you can fly solo at sixteen and get your private pilot certificate at seventeen. You also need to read, speak, write and understand English.",
+   "fix_ja": "アメリカでは、16歳で一人で飛べて、17歳で自家用操縦士の資格がとれるの。英語を読んで、書いて、話して、理解できることも必要だよ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pilot_certification_in_the_United_States"
+   ],
+   "id": "reference:pg_road:0",
+   "role": "reference",
+   "lesson": "pg_road"
+  },
+  {
+   "where": "beat 9",
+   "claim": "often fifteen to twenty-five thousand dollars in the US",
+   "verdict": "unclear",
+   "why": "Reference works give no cost figure, so it cannot be confirmed there. Industry surveys found in search results put the typical US total at about $15,000 to $20,000, with higher costs in some places.",
+   "fix": "It costs a lot, often around fifteen to twenty thousand dollars or more in the US. Flying two or three times a week saves money, because you forget less between lessons.",
+   "fix_ja": "費用はかなりかかって、アメリカでは1万5千から2万ドル以上のことが多いの。週に2、3回飛ぶと節約になるよ。レッスンの間に忘れることが少ないからね。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pilot_certification_in_the_United_States"
+   ],
+   "id": "reference:pg_road:1",
+   "role": "reference",
+   "lesson": "pg_road"
+  },
+  {
+   "where": "beat 8",
+   "claim": "two screens that show the same information, plus a moving map",
+   "verdict": "unclear",
+   "why": "A trainer glass cockpit such as the Garmin G1000 has two different displays: a primary flight display showing the flight instruments and a multi-function display showing the moving map and engine data. The wording can be read as both screens showing the same thing.",
+   "fix": "Many trainers now have glass cockpits: one screen shows the same flight instruments, and a second shows a moving map and engine gauges. The ideas are exactly the same.",
+   "fix_ja": "今は、グラスコックピットの練習機も多いの。1つの画面に同じ計器の情報が出て、もう1つの画面には動く地図とエンジン計器が出るんだよ。考え方はまったく同じだよ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Garmin_G1000",
+    "https://ja.wikipedia.org/wiki/グラスコックピット"
+   ],
+   "id": "reference:pg_plane:0",
+   "role": "reference",
+   "lesson": "pg_plane"
+  },
+  {
+   "where": "ja 3",
+   "claim": "運用規程",
+   "verdict": "unclear",
+   "why": "The 'O' in ARROW is the airplane's operating handbook or limitations (the AFM/POH). In Japanese this document is called 飛行規程. 運用規程 is not the usual term and does not clearly mean the airplane's handbook.",
+   "fix": "First, the documents on board. Pilots remember ARROW: Airworthiness certificate, Registration, Radio licence for flights abroad, Operating handbook, and Weight and balance.",
+   "fix_ja": "まず、機内の書類。パイロットはARROWっておぼえるの。耐空証明、登録証明、海外に飛ぶときの無線局免許、飛行規程（飛行機の取扱書）、それから重量と重心の資料。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aircraft_flight_manual"
+   ],
+   "id": "reference:pg_preflight:0",
+   "role": "reference",
+   "lesson": "pg_preflight"
+  },
+  {
+   "where": "beat 2",
+   "claim": "Runway two-seven points about two hundred and seventy degrees, due west.",
+   "verdict": "unclear",
+   "why": "Runway numbers use magnetic headings, which differ from true north by the local magnetic declination, so runway 27 points to magnetic west, not necessarily due (true) west.",
+   "fix": "Runway numbers are the magnetic direction divided by ten. Runway two-seven points about two hundred and seventy degrees magnetic, roughly west. The other end is runway nine.",
+   "fix_ja": "滑走路の番号は、磁方位を10で割ったものなの。滑走路27は、磁方位でだいたい270度、ほぼ西を向いているよ。反対のはしは、滑走路9。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Runway",
+    "https://ja.wikipedia.org/wiki/滑走路"
+   ],
+   "id": "reference:pg_pattern:0",
+   "role": "reference",
+   "lesson": "pg_pattern"
+  },
+  {
+   "where": "beat 4",
+   "claim": "with five legs: departure or upwind, crosswind, downwind, base, and final",
+   "verdict": "unclear",
+   "why": "Encyclopedia sources (citing the FAA AIM) treat the departure leg and the upwind leg as different legs: departure is the climb-out along the runway centreline, while upwind is a path parallel to the runway, offset on the side opposite downwind.",
+   "fix": "The traffic pattern is a rectangle around the runway, with five main legs: departure, crosswind, downwind, base, and final. An upwind leg runs beside the runway.",
+   "fix_ja": "場周経路は、滑走路のまわりの四角形で、おもな区間は5つ。出発、横風、風下、ベース、それからファイナル。滑走路の横をとぶ風上区間もあるよ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Airfield_traffic_pattern"
+   ],
+   "id": "reference:pg_pattern:1",
+   "role": "reference",
+   "lesson": "pg_pattern"
+  },
+  {
+   "where": "beat 6",
+   "claim": "with one leg over fifty miles",
+   "verdict": "unclear",
+   "why": "14 CFR 61.109(a)(5)(ii) requires one segment with a straight-line distance of MORE THAN 50 nautical miles between takeoff and landing points. The English drops 'nautical' (50 statute miles would not be enough), and the Japanese '50海里以上' says 'at least 50', while the rule says 'more than 50'.",
+   "fix": "Your ten solo hours include a long solo cross-country: at least a hundred and fifty nautical miles, landing at three airports, with one leg of more than fifty nautical miles.",
+   "fix_ja": "一人での10時間には、長いソロのクロスカントリーが入っているの。全部で150海里以上、3つの空港に着陸して、一つの区間は50海里をこえるよ。",
+   "sources": [
+    "https://www.law.cornell.edu/cfr/text/14/61.109"
+   ],
+   "id": "official:pg_road:0",
+   "role": "official",
+   "lesson": "pg_road"
+  },
+  {
+   "where": "beat 9",
+   "claim": "often fifteen to twenty-five thousand dollars in the US",
+   "verdict": "unclear",
+   "why": "The FAA does not publish cost figures. AOPA's student cost page gives about $6,000 to $20,000 or more and says there is no industry-wide data, so the $15,000 to $25,000 range cannot be confirmed and its top end goes beyond AOPA's estimate.",
+   "fix": "It costs a lot, often well over ten thousand dollars in the US. Flying two or three times a week saves money, because you forget less between lessons.",
+   "fix_ja": "費用はかなりかかって、アメリカでは1万ドルをかなりこえることが多いの。週に2、3回飛ぶと節約になるよ。レッスンの間に忘れることが少ないからね。",
+   "sources": [
+    "https://aopa.org/training-and-safety/students/pilot-license-cost"
+   ],
+   "id": "official:pg_road:1",
+   "role": "official",
+   "lesson": "pg_road"
+  },
+  {
+   "where": "beat 8",
+   "claim": "two screens that show the same information, plus a moving map",
+   "verdict": "unclear",
+   "why": "PHAK ch. 8 says the six-pack is combined on ONE screen, the primary flight display (PFD). The second screen, the multi-function display (MFD), shows the moving map and engine data such as the tachometer, and takes over the flight instruments only if the other screen fails. The two screens do not normally show the same information.",
+   "fix": "Many trainers now have glass cockpits: one screen shows all six instruments, and a second shows a moving map and the engine gauges. The ideas are exactly the same.",
+   "fix_ja": "今は、グラスコックピットの練習機も多いの。1つの画面に6つの計器が全部出て、もう1つの画面には動く地図とエンジン計器が出るんだよ。考え方はまったく同じだよ。",
+   "sources": [
+    "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/phak/10_phak_ch8.pdf"
+   ],
+   "id": "official:pg_plane:0",
+   "role": "official",
+   "lesson": "pg_plane"
+  },
+  {
+   "where": "beat 3",
+   "claim": "Operating handbook",
+   "verdict": "unclear",
+   "why": "The Airplane Flying Handbook (ch. 2) lists the O item as 'operating limitations', which may be in the FAA-approved AFM/POH, placards or instrument markings (14 CFR 91.9). 'Operating handbook' only partly covers this. The Japanese '運用規程' is a different term (an operator's operations manual), not the flight manual.",
+   "fix": "First, the documents on board. Pilots remember ARROW: Airworthiness certificate, Registration, Radio licence for flights abroad, Operating limitations (the flight manual and placards), and Weight and balance.",
+   "fix_ja": "まず、機内の書類。パイロットはARROWっておぼえるの。耐空証明、登録証明、海外に飛ぶときの無線局免許、運用限界（飛行規程やプラカード）、それから重量と重心の資料。",
+   "sources": [
+    "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/03_afh_ch2.pdf"
+   ],
+   "id": "official:pg_preflight:0",
+   "role": "official",
+   "lesson": "pg_preflight"
+  }
+ ]
+}

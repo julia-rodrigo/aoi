@@ -1,0 +1,154 @@
+{
+ "file": "ex_antarctica_2",
+ "role": "reference",
+ "lessons": {
+  "an_treaty": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Antarctic_Treaty_System",
+    "https://en.wikipedia.org/wiki/Protocol_on_Environmental_Protection_to_the_Antarctic_Treaty",
+    "https://en.wikipedia.org/wiki/Territorial_claims_in_Antarctica",
+    "https://en.wikipedia.org/wiki/Tourism_in_Antarctica",
+    "https://ja.wikipedia.org/wiki/%E5%8D%97%E6%A5%B5%E6%9D%A1%E7%B4%84",
+    "https://www.ats.aq/e/peaceful.html",
+    "https://www.ats.aq/e/antarctictreaty.html"
+   ],
+   "flags": [
+    {
+     "where": "beat 4",
+     "claim": "any country in the treaty can inspect any station, any time, to check the rules are kept.",
+     "verdict": "wrong",
+     "why": "Under Article VII only the Consultative (decision-making) Parties - 29 of the 58 treaty countries - have the right to designate observers who may inspect any station at any time; other member countries cannot.",
+     "fix": "Scientists share what they learn, and the treaty's main decision-making countries can send inspectors to any station, any time, to check the rules are kept.",
+     "fix_ja": "科学者たちは、わかったことを分け合うの。それに、条約で中心になって決めている国々は、いつでもどの基地にでも査察の人を送って、ルールが守られているか調べられるんだよ。",
+     "sources": [
+      "https://www.ats.aq/e/peaceful.html",
+      "https://en.wikipedia.org/wiki/Antarctic_Treaty_System"
+     ]
+    }
+   ]
+  },
+  "an_stations": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Antarctica",
+    "https://en.wikipedia.org/wiki/Research_stations_in_Antarctica",
+    "https://en.wikipedia.org/wiki/McMurdo_Station",
+    "https://en.wikipedia.org/wiki/Amundsen%E2%80%93Scott_South_Pole_Station",
+    "https://en.wikipedia.org/wiki/Halley_Research_Station",
+    "https://en.wikipedia.org/wiki/Rothera_Research_Station",
+    "https://en.wikipedia.org/wiki/Concordia_Station",
+    "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%AF%E3%83%9E%E3%83%BC%E3%83%89%E5%9F%BA%E5%9C%B0",
+    "https://www.usap.gov/usapgov/travelAndDeployment/documents/USAP-Participant-Guide-2024.pdf"
+   ],
+   "flags": [
+    {
+     "where": "beat 2",
+     "claim": "There are about seventy permanent research stations, run by around thirty countries. Many more camps open just for the summer.",
+     "verdict": "unclear",
+     "why": "Wikipedia gives 'over 70 permanent and seasonal research stations', i.e. the ~70 figure includes summer-only stations, not just year-round ones; it also lists only about 30 summer field camps, so 'many more' is not supported.",
+     "fix": "There are about seventy research stations, counting summer-only ones, run by around thirty countries. Small field camps also pop up each summer.",
+     "fix_ja": "研究基地は、夏だけの基地もふくめて約70あって、だいたい30の国が運営しているの。夏には小さな野外キャンプもできるよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Antarctica",
+      "https://en.wikipedia.org/wiki/Research_stations_in_Antarctica"
+     ]
+    }
+   ]
+  },
+  "an_science": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ozone_depletion",
+    "https://en.wikipedia.org/wiki/Halley_Research_Station",
+    "https://en.wikipedia.org/wiki/Montreal_Protocol",
+    "https://en.wikipedia.org/wiki/Ice_core",
+    "https://en.wikipedia.org/wiki/IceCube_Neutrino_Observatory",
+    "https://en.wikipedia.org/wiki/Meteorite",
+    "https://ja.wikipedia.org/wiki/%E5%8D%97%E6%A5%B5%E9%9A%95%E7%9F%B3"
+   ],
+   "flags": [
+    {
+     "where": "beat 3",
+     "claim": "British scientists at Halley published the discovery of the ozone hole in 1985.",
+     "verdict": "unclear",
+     "why": "Sources say the discovery was published in Nature in 1985 by British Antarctic Survey scientists (Farman, Gardiner, Shanklin) using measurements made at Halley; they do not say the authors were at Halley.",
+     "fix": "Using measurements from Halley, British Antarctic Survey scientists published the discovery of the ozone hole in 1985. The ozone layer protects us from the sun's ultraviolet light.",
+     "fix_ja": "1985年、イギリス南極観測局の科学者たちが、ハリー基地での観測をもとに、オゾンホールの発見を発表したの。オゾン層は、太陽の紫外線から私たちを守ってくれているんだよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Ozone_depletion",
+      "https://en.wikipedia.org/wiki/Halley_Research_Station"
+     ]
+    },
+    {
+     "where": "quiz 1",
+     "claim": "Where was the ozone hole discovery published from in 1985? / Halley Station, by British scientists",
+     "verdict": "unclear",
+     "why": "The paper was published in Nature by British Antarctic Survey scientists using Halley's measurements; 'published from Halley Station' is not supported.",
+     "fix": "Q: Which station's measurements revealed the ozone hole in 1985? A: Halley Station, run by Britain. Explanation: British Antarctic Survey scientists used Halley's measurements to publish the discovery in 1985.",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Halley_Research_Station",
+      "https://en.wikipedia.org/wiki/Ozone_depletion"
+     ]
+    },
+    {
+     "where": "beat 6",
+     "claim": "Thousands of sensors buried deep in the ice catch flashes from tiny particles called neutrinos.",
+     "verdict": "unclear",
+     "why": "Neutrinos themselves give off no light; IceCube's sensors detect Cherenkov light from charged particles created when a neutrino interacts in the ice.",
+     "fix": "Thousands of sensors buried deep in the ice catch faint flashes of light made when tiny particles called neutrinos hit the ice.",
+     "fix_ja": "南極点にあるアイスキューブは、1立方キロメートルの氷を検出器として使っているの。氷の深くにうめた何千ものセンサーが、ニュートリノっていう小さな粒が氷にぶつかったときに出る、かすかな光をつかまえるんだよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/IceCube_Neutrino_Observatory"
+     ]
+    }
+   ]
+  },
+  "an_living": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Midwinter_Day",
+    "https://en.wikipedia.org/wiki/Amundsen%E2%80%93Scott_South_Pole_Station",
+    "https://en.wikipedia.org/wiki/McMurdo_Station",
+    "https://en.wikipedia.org/wiki/Antarctica",
+    "https://en.wikipedia.org/wiki/Halley_Research_Station",
+    "https://www.usap.gov/usapgov/travelAndDeployment/documents/USAP-Participant-Guide-2024.pdf",
+    "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%AF%E3%83%9E%E3%83%BC%E3%83%89%E5%9F%BA%E5%9C%B0"
+   ],
+   "flags": [
+    {
+     "where": "beat 8",
+     "claim": "Midwinter's Day, on the twenty-first of June",
+     "verdict": "unclear",
+     "why": "Midwinter Day is held on the southern winter solstice, which falls on June 20 or 21 depending on the year (e.g. June 20 in 2028), so it is not always the 21st.",
+     "fix": "The biggest party is Midwinter's Day, on the winter solstice around the twenty-first of June, when the long night is halfway over. Stations send each other greetings across the continent.",
+     "fix_ja": "いちばん大きなパーティーは、6月21日ごろの冬至の日のミッドウィンター。長い夜がちょうど半分終わる日なの。基地どうしで、大陸をこえてあいさつを送り合うんだよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Midwinter_Day",
+      "https://en.wikipedia.org/wiki/Antarctica"
+     ]
+    }
+   ]
+  },
+  "an_safe": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Frostbite",
+    "https://en.wikipedia.org/wiki/Hypothermia",
+    "https://en.wikipedia.org/wiki/Whiteout_(weather)",
+    "https://en.wikipedia.org/wiki/Crevasse",
+    "https://en.wikipedia.org/wiki/Photokeratitis",
+    "https://medlineplus.gov/ency/article/000057.htm",
+    "https://medlineplus.gov/ency/article/000038.htm",
+    "https://www.usap.gov/usapgov/travelAndDeployment/documents/USAP-Participant-Guide-2024.pdf"
+   ],
+   "flags": []
+  },
+  "an_mind": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Polar_T3_syndrome",
+    "https://en.wikipedia.org/wiki/Vitamin_D",
+    "https://en.wikipedia.org/wiki/Amundsen%E2%80%93Scott_South_Pole_Station",
+    "https://medlineplus.gov/ency/article/002405.htm",
+    "https://www.usap.gov/usapgov/travelAndDeployment/documents/USAP-Participant-Guide-2024.pdf"
+   ],
+   "flags": []
+  }
+ }
+}

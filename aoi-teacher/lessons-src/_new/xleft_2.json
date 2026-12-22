@@ -1,0 +1,1967 @@
+{
+ "source": "x_*.json",
+ "lessons": [
+  {
+   "id": "x_house",
+   "ch": "",
+   "title": "Housework that works",
+   "icon": "check",
+   "blurb": "A tidy home is mostly small habits: a simple routine, cleaning in the right order, reading laundry labels, and sorting rubbish the right way.",
+   "blurb_ja": "きれいな家は、だいたい小さな習慣でできているんだ。かんたんな手順、正しい順番のそうじ、洗濯表示の読み方、そしてゴミの正しい分け方だよ。",
+   "beats": [
+    {
+     "text": "Little and often beats one giant clean. Split jobs into daily, weekly and monthly tasks, so nothing piles up and no single day feels huge.",
+     "ja": "少しずつこまめにやる方が、1回の大そうじよりいいんだ。仕事を毎日、毎週、毎月に分けると、たまらないし、1日の負担も大きくならないよ。",
+     "visual": {
+      "type": "steps",
+      "title": "A simple routine",
+      "rows": [
+       [
+        "Daily (10-15 min)",
+        "dishes, wipe counters, quick tidy",
+        "#06d6a0"
+       ],
+       [
+        "Weekly",
+        "vacuum, bathroom, change sheets",
+        "#5cc8ff"
+       ],
+       [
+        "Monthly",
+        "fridge, windows, behind furniture",
+        "#b9a4ff"
+       ],
+       [
+        "Yearly",
+        "a big clean, like Japan's ōsōji",
+        "#ffd166"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Clean from top to bottom: dust high shelves and lights first, then surfaces, and do the floor last. Dust falls down, so you never have to clean the same spot twice.",
+     "ja": "そうじは上から下へ。まず高い棚や照明のほこりをとって、次に台の上、床は最後だよ。ほこりは下に落ちるから、同じところを2回そうじしなくてすむんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Top to bottom",
+      "rows": [
+       [
+        "1. High",
+        "lights, shelves, tops of doors",
+        "#b9a4ff"
+       ],
+       [
+        "2. Middle",
+        "tables, counters, windowsills",
+        "#5cc8ff"
+       ],
+       [
+        "3. Floor",
+        "vacuum, then mop",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Also go from dry to wet: dust and vacuum before you use any water or spray. Wet dust turns into sticky mud, and a mop just pushes loose crumbs around.",
+     "ja": "それから乾いたそうじから濡れたそうじへ。水やスプレーを使う前に、ほこりをとって掃除機をかけよう。ほこりが濡れるとべたべたの泥になるし、モップではゴミを広げるだけなんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Dry first",
+      "l1": [
+       "dust",
+       "sweep or vacuum",
+       "pick up crumbs"
+      ],
+      "t2": "Then wet",
+      "l2": [
+       "wipe with spray",
+       "mop the floor",
+       "rinse the sink"
+      ]
+     }
+    },
+    {
+     "text": "Give cleaners time to work: spray, wait a few minutes, then wipe. And never mix chlorine bleach with acidic cleaners or ammonia. In Japan, 'mazeru na kiken' on a bottle warns that mixing makes toxic gas.",
+     "ja": "洗剤には働く時間をあげよう。スプレーして数分待ってからふくんだ。それから、塩素系の漂白剤を酸性の洗剤やアンモニアとぜったいにまぜないでね。日本の「混ぜるな危険」という表示は、まぜると有毒なガスが出るという意味だよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "混ぜるな危険",
+        "mazeru na kiken",
+        "Danger: don't mix!",
+        "まぜるなきけん"
+       ],
+       [
+        "塩素系",
+        "enso-kei",
+        "chlorine type (bleach)",
+        "えんそけい"
+       ],
+       [
+        "酸性",
+        "sansei",
+        "acidic",
+        "さんせい"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Laundry labels use five basic shapes: a tub for washing, a triangle for bleach, a square for drying, an iron for ironing, and a circle for professional cleaning. A cross through any shape means 'don't'.",
+     "ja": "洗濯表示には5つの基本の形があるよ。洗濯おけは洗濯、三角は漂白、四角は乾燥、アイロンはアイロンがけ、丸はクリーニング。どれでも×がついていたら「しないで」という意味なんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Five care symbols",
+      "rows": [
+       [
+        "Tub",
+        "washing (number = max °C)",
+        "#5cc8ff"
+       ],
+       [
+        "Triangle",
+        "bleach",
+        "#ffd166"
+       ],
+       [
+        "Square",
+        "drying",
+        "#06d6a0"
+       ],
+       [
+        "Iron",
+        "ironing (dots = heat)",
+        "#ff9ecf"
+       ],
+       [
+        "Circle",
+        "professional cleaning",
+        "#b9a4ff"
+       ],
+       [
+        "Cross (X)",
+        "don't do it",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Inside the tub, a number shows the maximum water temperature, and dots on the iron show how hot it may be. Japan switched to these international symbols in December 2016, so older clothes may show different marks.",
+     "ja": "洗濯おけの中の数字は水の温度の上限で、アイロンの点の数は温度の高さを表すよ。日本は2016年12月にこの国際的な表示に変わったから、古い服には前のマークがついていることもあるんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "2016",
+      "label": "Japan adopts international symbols",
+      "sub": "older clothes may show the old JIS marks",
+      "emo": "🏷️",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "Sort laundry by colour and fabric, empty the pockets and close zips. Wash dark or new coloured clothes separately at first, because their dye can run onto lighter things.",
+     "ja": "洗濯物は色と素材で分けて、ポケットを空にして、ファスナーをしめよう。色の濃い服や新しい色物は、色が落ちてほかの服につくことがあるから、最初は分けて洗ってね。",
+     "visual": {
+      "type": "steps",
+      "title": "Before the wash",
+      "rows": [
+       [
+        "Sort",
+        "whites, darks, delicates",
+        "#eef3ff"
+       ],
+       [
+        "Check pockets",
+        "tissues make a mess!",
+        "#ffd166"
+       ],
+       [
+        "Zip up",
+        "so the teeth don't snag",
+        "#5cc8ff"
+       ],
+       [
+        "New colours alone",
+        "dye can run",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "In Japan, rubbish is sorted carefully and collected on set days. Typical groups are burnable, non-burnable, recyclables like cans, bottles and PET bottles, and oversized items, which you book and pay for.",
+     "ja": "日本ではゴミをきちんと分けて、決まった曜日に出すんだ。よくある分け方は、燃えるゴミ、燃えないゴミ、缶やびんやペットボトルなどの資源ゴミ、そして予約してお金をはらう粗大ゴミだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "燃えるゴミ",
+        "moeru gomi",
+        "burnable rubbish",
+        "もえるごみ"
+       ],
+       [
+        "燃えないゴミ",
+        "moenai gomi",
+        "non-burnable rubbish",
+        "もえないごみ"
+       ],
+       [
+        "資源ゴミ",
+        "shigen gomi",
+        "recyclables",
+        "しげんごみ"
+       ],
+       [
+        "粗大ゴミ",
+        "sodai gomi",
+        "oversized items",
+        "そだいごみ"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Rules differ from town to town, so get your local guide or app. Rinse containers, peel labels off PET bottles, and put rubbish out on the morning of collection, often by 8 a.m., not the night before.",
+     "ja": "ルールは市や町によってちがうから、地元のガイドやアプリを手に入れよう。容器はすすいで、ペットボトルのラベルははがして、ゴミは前の晩じゃなく、収集日の朝、多くは8時までに出してね。",
+     "visual": {
+      "type": "steps",
+      "title": "Good garbage manners",
+      "rows": [
+       [
+        "Read your town's guide",
+        "rules vary by town",
+        "#5cc8ff"
+       ],
+       [
+        "Rinse and peel",
+        "clean cans, PET labels off",
+        "#06d6a0"
+       ],
+       [
+        "Right day, right time",
+        "often by 8 a.m.",
+        "#ffd166"
+       ],
+       [
+        "Use the right bag",
+        "some towns need official bags",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Less stuff means less to clean. Declutter one small area at a time, sorting things into keep, donate or sell, recycle, and throw away. Then try 'one in, one out' to keep it that way.",
+     "ja": "物が少ないと、そうじも楽になるよ。小さな場所を1つずつ片づけて、残す、ゆずる・売る、リサイクル、捨てる、に分けよう。そのあとは「1つ買ったら1つ手放す」で、きれいを保てるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Declutter one drawer",
+      "rows": [
+       [
+        "Keep",
+        "you use it or love it",
+        "#06d6a0"
+       ],
+       [
+        "Donate / sell",
+        "good, but not for you",
+        "#5cc8ff"
+       ],
+       [
+        "Recycle",
+        "by your town's rules",
+        "#ffd166"
+       ],
+       [
+        "Throw away",
+        "broken or worn out",
+        "#8d98b3"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "Which order should you clean a room in?",
+     [
+      "Floor first, then shelves",
+      "Top to bottom, dry to wet",
+      "Wet to dry",
+      "Any order is the same"
+     ],
+     1,
+     "Dust falls down, and wet dust turns to mud."
+    ],
+    [
+     "On a laundry label, a triangle is about…",
+     [
+      "drying",
+      "ironing",
+      "bleach",
+      "washing"
+     ],
+     2,
+     "Tub = wash, square = dry, circle = professional cleaning."
+    ],
+    [
+     "What does a cross through a care symbol mean?",
+     [
+      "Don't do it",
+      "Do it twice",
+      "Do it by hand",
+      "Use hot water"
+     ],
+     0,
+     "Any symbol with an X means 'don't'."
+    ],
+    [
+     "'Mazeru na kiken' on a cleaner bottle warns you…",
+     [
+      "it's for floors only",
+      "to wear gloves",
+      "not to mix it with other cleaners",
+      "it has a strong smell"
+     ],
+     2,
+     "Mixing bleach with acids can make toxic gas."
+    ],
+    [
+     "In Japan, when do you usually put rubbish out?",
+     [
+      "Any night you like",
+      "Only on Sundays",
+      "Whenever the bin is full",
+      "On the morning of its collection day"
+     ],
+     3,
+     "Often by 8 a.m.; rules vary by town."
+    ]
+   ],
+   "_file": "x_life.json"
+  },
+  {
+   "id": "x_elements",
+   "ch": "",
+   "title": "Elements and the periodic table",
+   "icon": "molecule",
+   "blurb": "Everything around you is built from just 118 known elements. The periodic table arranges them so neatly that it can even predict new ones.",
+   "blurb_ja": "まわりにあるものはすべて、わかっている118の元素からできているんだ。周期表はそれをとてもきれいに並べていて、新しい元素まで予想できるんだよ。",
+   "beats": [
+    {
+     "text": "An element is a pure substance made of just one kind of atom. Gold, oxygen and carbon are all elements. Scientists know 118 of them, from hydrogen to oganesson.",
+     "ja": "元素は、1種類の原子だけでできた物質だよ。金や酸素や炭素も元素なんだ。科学者が知っている元素は、水素からオガネソンまで118種類あるよ。",
+     "visual": {
+      "type": "stat",
+      "big": "118",
+      "label": "known elements",
+      "sub": "about 90 occur naturally on Earth",
+      "emo": "⚛️",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "Each element's atomic number is the number of protons in its atoms. Hydrogen has 1, carbon 6, oxygen 8 and gold 79. Change the number of protons and you change the element.",
+     "ja": "それぞれの元素の原子番号は、原子の中の陽子の数なんだ。水素は1、炭素は6、酸素は8、金は79。陽子の数が変わると、ちがう元素になるんだよ。",
+     "visual": {
+      "type": "bars",
+      "title": "Protons = atomic number",
+      "rows": [
+       [
+        "Hydrogen (H)",
+        1,
+        "#5cc8ff",
+        "1"
+       ],
+       [
+        "Carbon (C)",
+        6,
+        "#8d98b3",
+        "6"
+       ],
+       [
+        "Oxygen (O)",
+        8,
+        "#06d6a0",
+        "8"
+       ],
+       [
+        "Iron (Fe)",
+        26,
+        "#ef476f",
+        "26"
+       ],
+       [
+        "Gold (Au)",
+        79,
+        "#ffd166",
+        "79"
+       ]
+      ],
+      "foot": "the table is ordered by this number"
+     }
+    },
+    {
+     "text": "In 1869 the Russian chemist Dmitri Mendeleev arranged the known elements in a table by their properties. Boldly, he left gaps for elements nobody had found yet.",
+     "ja": "1869年、ロシアの化学者メンデレーエフが、知られていた元素を性質ごとに表に並べたんだ。そして大胆にも、まだ見つかっていない元素のために空きを残したんだよ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "1869",
+        "Mendeleev's periodic table"
+       ],
+       [
+        "1875",
+        "gallium found (eka-aluminium)"
+       ],
+       [
+        "1879",
+        "scandium found (eka-boron)"
+       ],
+       [
+        "1886",
+        "germanium found (eka-silicon)"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "He even predicted their weights and properties. When gallium, scandium and germanium were discovered over the next few years, they matched his predictions remarkably well, and the table became famous.",
+     "ja": "メンデレーエフは、その元素の重さや性質まで予想したんだ。そのあと何年かのうちにガリウム、スカンジウム、ゲルマニウムが見つかると、予想とびっくりするほど合っていて、周期表は有名になったんだよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Gallium",
+        "e": "🥄",
+        "facts": [
+         "his 'eka-aluminium'",
+         "found in 1875",
+         "melts in your hand"
+        ],
+        "c": "#8ecae6"
+       },
+       {
+        "name": "Germanium",
+        "e": "🔮",
+        "facts": [
+         "his 'eka-silicon'",
+         "found in 1886",
+         "close to his guesses"
+        ],
+        "c": "#b9a4ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Rows are called periods, and there are seven. Columns are called groups, and there are 18. Elements in the same group behave alike, because their outer electrons are arranged in similar ways.",
+     "ja": "横の列は周期といって、7つあるよ。たての列は族といって、18あるんだ。同じ族の元素は、いちばん外側の電子の並び方が似ているから、性質も似ているんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Periods",
+      "l1": [
+       "rows, left to right",
+       "7 of them",
+       "a new shell each row"
+      ],
+      "t2": "Groups",
+      "l2": [
+       "columns, top to bottom",
+       "18 of them",
+       "similar behaviour"
+      ]
+     }
+    },
+    {
+     "text": "Group 1, the alkali metals like sodium and potassium, are soft and react fiercely with water. Group 17, the halogens like chlorine, are reactive too. Group 18, the noble gases like helium and neon, barely react at all.",
+     "ja": "1族のアルカリ金属、たとえばナトリウムやカリウムはやわらかくて、水とはげしく反応するよ。17族のハロゲン、たとえば塩素も反応しやすいんだ。18族の貴ガス、ヘリウムやネオンは、ほとんど反応しないんだよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Alkali metals",
+        "e": "🔥",
+        "jp": "アルカリ金属",
+        "ro": "arukari kinzoku",
+        "kana": "あるかりきんぞく",
+        "facts": [
+         "Group 1",
+         "Li, Na, K…",
+         "fizz in water"
+        ],
+        "c": "#ef476f"
+       },
+       {
+        "name": "Halogens",
+        "e": "🧪",
+        "jp": "ハロゲン",
+        "ro": "harogen",
+        "kana": "はろげん",
+        "facts": [
+         "Group 17",
+         "F, Cl, Br, I…",
+         "'salt-makers'"
+        ],
+        "c": "#06d6a0"
+       },
+       {
+        "name": "Noble gases",
+        "e": "💡",
+        "jp": "貴ガス",
+        "ro": "ki gasu",
+        "kana": "きがす",
+        "facts": [
+         "Group 18",
+         "He, Ne, Ar…",
+         "hardly react"
+        ],
+        "c": "#b9a4ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Most elements are metals: shiny, and good at carrying heat and electricity. Nonmetals like oxygen and sulfur sit on the right. In between are metalloids, like silicon, which is perfect for computer chips.",
+     "ja": "ほとんどの元素は金属で、ぴかぴかしていて、熱や電気をよく通すよ。酸素や硫黄みたいな非金属は右側にあるんだ。そのあいだにあるのが半金属で、ケイ素はコンピューターのチップにぴったりなんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Three kinds of element",
+      "rows": [
+       [
+        "Metals",
+        "shiny, carry heat and electricity",
+        "#ffd166"
+       ],
+       [
+        "Metalloids",
+        "in between: silicon, boron",
+        "#b9a4ff"
+       ],
+       [
+        "Nonmetals",
+        "oxygen, carbon, sulfur…",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Each element has a one- or two-letter symbol. Some come from Latin names, which is why gold is Au from aurum, iron is Fe from ferrum, and sodium is Na from natrium.",
+     "ja": "どの元素にも、1文字か2文字の記号があるよ。ラテン語の名前から来ているものもあって、だから金はアウルムからAu、鉄はフェルムからFe、ナトリウムはナトリウムからNaなんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Symbols from Latin",
+      "rows": [
+       [
+        "Au: gold",
+        "aurum",
+        "#ffd166"
+       ],
+       [
+        "Fe: iron",
+        "ferrum",
+        "#8d98b3"
+       ],
+       [
+        "Na: sodium",
+        "natrium",
+        "#5cc8ff"
+       ],
+       [
+        "Ag: silver",
+        "argentum",
+        "#eef3ff"
+       ],
+       [
+        "Pb: lead",
+        "plumbum",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Element 113 was made at RIKEN in Japan by a team led by Kosuke Morita. In 2016 it was named nihonium, symbol Nh, after Nihon, Japan. It was the first element discovered in Asia.",
+     "ja": "113番の元素は、日本の理化学研究所で、森田浩介さんのチームが作ったんだ。2016年に、日本にちなんでニホニウム、記号はNhと名づけられたよ。アジアで初めて見つかった元素なんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Nihonium",
+        "e": "🗾",
+        "jp": "ニホニウム",
+        "ro": "nihoniumu",
+        "kana": "にほにうむ",
+        "facts": [
+         "element 113, symbol Nh",
+         "made at RIKEN",
+         "named in 2016"
+        ],
+        "c": "#ef476f"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Nihonium was made by smashing zinc atoms into bismuth. Each atom falls apart in a tiny fraction of a second, which is why it took years to spot just three of them.",
+     "ja": "ニホニウムは、亜鉛の原子をビスマスにぶつけて作ったんだ。ほんの一瞬で壊れてしまうから、たった3個の原子を確認するのに何年もかかったんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "3",
+      "label": "nihonium atoms seen, 2004-2012",
+      "sub": "zinc smashed into bismuth",
+      "emo": "💥",
+      "col": "#ffd166"
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "An element's atomic number is the number of…",
+     [
+      "neutrons",
+      "protons",
+      "molecules",
+      "isotopes"
+     ],
+     1,
+     "Change the protons and you change the element."
+    ],
+    [
+     "Why was Mendeleev's 1869 table so impressive?",
+     [
+      "It already had 118 elements",
+      "It listed only metals",
+      "He left gaps and predicted missing elements",
+      "It was sorted alphabetically"
+     ],
+     2,
+     "Gallium, scandium and germanium filled his gaps."
+    ],
+    [
+     "Which group are the noble gases?",
+     [
+      "Group 1",
+      "Group 2",
+      "Group 17",
+      "Group 18"
+     ],
+     3,
+     "Helium, neon and argon barely react."
+    ],
+    [
+     "Gold's symbol Au comes from…",
+     [
+      "Latin 'aurum'",
+      "'Australia'",
+      "the sound of a bell",
+      "Greek 'auros'"
+     ],
+     0,
+     "Iron's Fe is from 'ferrum'."
+    ],
+    [
+     "Nihonium, element 113, was made at…",
+     [
+      "CERN",
+      "RIKEN in Japan",
+      "NASA",
+      "Oxford University"
+     ],
+     1,
+     "Named in 2016 after Nihon."
+    ]
+   ],
+   "_file": "x_science.json"
+  },
+  {
+   "id": "x_crystals",
+   "ch": "",
+   "title": "How crystals form",
+   "icon": "star",
+   "blurb": "Salt, snowflakes and diamonds are all crystals: atoms lined up in a pattern that repeats over and over.",
+   "blurb_ja": "塩も雪の結晶もダイヤモンドも、みんな結晶なんだ。原子がきちんと並んで、同じ模様を何度もくり返しているんだよ。",
+   "beats": [
+    {
+     "text": "A crystal is a solid whose atoms or molecules are packed in a neat, repeating pattern, like tiles on a floor. That inner order gives crystals their flat faces and sharp edges.",
+     "ja": "結晶は、原子や分子が床のタイルみたいに、きちんと同じ模様をくり返して並んだ固体だよ。中のきれいな並び方のおかげで、平らな面ととがった角ができるんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Crystal",
+      "l1": [
+       "ordered pattern",
+       "flat faces",
+       "salt, quartz, ice"
+      ],
+      "t2": "Not a crystal",
+      "l2": [
+       "jumbled atoms",
+       "no set shape",
+       "window glass"
+      ]
+     }
+    },
+    {
+     "text": "Look at table salt under a magnifying glass and you'll see tiny cubes. Sodium and chloride ions stack in a cube-shaped pattern, so the crystals grow as cubes too.",
+     "ja": "食塩を虫めがねで見ると、小さな立方体が見えるよ。ナトリウムと塩化物のイオンが立方体の形に積み重なっているから、結晶も立方体に育つんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "Cubes",
+      "label": "the shape of salt crystals",
+      "sub": "sodium and chloride stacked in a grid",
+      "emo": "🧂",
+      "col": "#eef3ff"
+     }
+    },
+    {
+     "text": "Crystals form in three main ways: when a melt cools, like lava; when a solution dries or cools, like salty water; or straight from a vapour, like frost and snowflakes.",
+     "ja": "結晶ができる方法はおもに3つ。溶岩みたいにとけたものが冷えるとき、塩水みたいな溶液がかわいたり冷えたりするとき、そして霜や雪みたいに水蒸気から直接できるときだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Where crystals come from",
+      "rows": [
+       [
+        "From a melt",
+        "lava cools: granite, basalt",
+        "#ef476f"
+       ],
+       [
+        "From a solution",
+        "salty or sugary water dries",
+        "#5cc8ff"
+       ],
+       [
+        "From a vapour",
+        "water vapour turns to frost, snow",
+        "#eef3ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Speed matters. Slow cooling gives atoms time to find their places, so big crystals grow. Fast cooling makes tiny crystals, and very fast cooling makes glass with no crystals at all, like obsidian.",
+     "ja": "速さが大事なんだ。ゆっくり冷えると、原子が自分の場所を見つける時間があるから、大きな結晶が育つよ。速く冷えると小さな結晶になって、ものすごく速いと黒曜石みたいに結晶のないガラスになるんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Slow cooling",
+      "l1": [
+       "big crystals",
+       "granite, deep down"
+      ],
+      "t2": "Fast cooling",
+      "l2": [
+       "tiny crystals: basalt",
+       "instant: obsidian"
+      ]
+     }
+    },
+    {
+     "text": "Snowflakes have six sides because water molecules link up in a hexagonal pattern when they freeze. Each arm grows in the same air, so the six arms usually look alike.",
+     "ja": "雪の結晶が六角形なのは、水の分子がこおるときに六角形の形につながるからなんだ。6本の枝は同じ空気の中で育つから、たいてい同じような形になるんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "6",
+      "label": "sides on every snow crystal",
+      "sub": "water molecules freeze in a hexagon",
+      "emo": "❄️",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "Japanese physicist Nakaya Ukichirō studied snow at Hokkaido University. In 1936 he grew the world's first artificial snow crystals in a lab, and famously wrote that snow is a letter sent from heaven.",
+     "ja": "日本の物理学者、中谷宇吉郎は、北海道大学で雪を研究したんだ。1936年に世界で初めて実験室で人工の雪の結晶を作って、「雪は天から送られた手紙である」という有名な言葉を残したよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Nakaya Ukichirō",
+        "e": "❄️",
+        "jp": "中谷宇吉郎",
+        "ro": "Nakaya Ukichirō",
+        "kana": "なかやうきちろう",
+        "facts": [
+         "1900-1962",
+         "Hokkaido University",
+         "first lab snow, 1936"
+        ],
+        "c": "#8ecae6"
+       }
+      ]
+     }
+    },
+    {
+     "text": "He showed that temperature and humidity decide a snowflake's shape: plates, needles, columns or star-like branches. So a snowflake's shape tells you about the clouds it fell through.",
+     "ja": "中谷は、気温と湿度で雪の形が決まることを明らかにしたんだ。板、針、柱、星みたいな枝。だから、雪の形を見ると、通ってきた雲の様子がわかるんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Nakaya diagram (simplified)",
+      "rows": [
+       [
+        "Around -2°C",
+        "thin plates",
+        "#5cc8ff"
+       ],
+       [
+        "Around -5°C",
+        "needles and columns",
+        "#b9a4ff"
+       ],
+       [
+        "Around -15°C, moist",
+        "star-shaped branches",
+        "#eef3ff"
+       ],
+       [
+        "Colder still",
+        "plates and columns again",
+        "#8d98b3"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Many gems are crystals. Diamond is pure carbon squeezed deep underground. Ruby and sapphire are both corundum, a form of aluminium oxide: a little chromium makes ruby red, while iron and titanium make sapphire blue.",
+     "ja": "宝石の多くは結晶なんだ。ダイヤモンドは、地下深くでぎゅっと押しかためられた純粋な炭素。ルビーとサファイアはどちらもコランダムという酸化アルミニウムで、クロムが少し入ると赤いルビー、鉄とチタンが入ると青いサファイアになるんだよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Diamond",
+        "e": "💎",
+        "jp": "ダイヤモンド",
+        "ro": "daiyamondo",
+        "kana": "だいやもんど",
+        "facts": [
+         "pure carbon",
+         "hardest natural stone"
+        ],
+        "c": "#eef3ff"
+       },
+       {
+        "name": "Ruby",
+        "e": "❤️",
+        "jp": "ルビー",
+        "ro": "rubī",
+        "kana": "るびー",
+        "facts": [
+         "corundum",
+         "red from chromium"
+        ],
+        "c": "#ef476f"
+       },
+       {
+        "name": "Sapphire",
+        "e": "💙",
+        "jp": "サファイア",
+        "ro": "safaia",
+        "kana": "さふぁいあ",
+        "facts": [
+         "corundum too",
+         "blue: iron + titanium"
+        ],
+        "c": "#5cc8ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Grow your own! With an adult's help, stir salt into hot water until no more will dissolve. Hang a string in it, leave the jar somewhere still, and watch crystals grow over several days.",
+     "ja": "自分でも育ててみよう!大人に手伝ってもらって、お湯に塩を、もうとけなくなるまでまぜるんだ。そこにひもをたらして、動かない場所にびんを置いておくと、何日かで結晶が育つよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Grow salt crystals",
+      "rows": [
+       [
+        "Dissolve",
+        "salt in hot water until no more will",
+        "#ef476f"
+       ],
+       [
+        "Hang a string",
+        "from a pencil across a jar",
+        "#ffd166"
+       ],
+       [
+        "Wait",
+        "a still spot, several days",
+        "#5cc8ff"
+       ],
+       [
+        "Look closely",
+        "tiny cubes!",
+        "#06d6a0"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What makes something a crystal?",
+     [
+      "It's shiny",
+      "Its atoms repeat in a neat pattern",
+      "It's expensive",
+      "It's see-through"
+     ],
+     1,
+     "Like tiles on a floor."
+    ],
+    [
+     "What does slow cooling do?",
+     [
+      "Grows bigger crystals",
+      "Makes glass",
+      "Stops crystals forming",
+      "Turns crystals into cubes"
+     ],
+     0,
+     "Atoms have time to find their places."
+    ],
+    [
+     "Why do snowflakes have six sides?",
+     [
+      "Clouds are six-sided",
+      "Wind cuts them",
+      "They break into six",
+      "Water molecules freeze in a hexagonal pattern"
+     ],
+     3,
+     "Ice's structure is hexagonal."
+    ],
+    [
+     "Who made the first artificial snow crystals in 1936?",
+     [
+      "Dmitri Mendeleev",
+      "Kosuke Morita",
+      "Nakaya Ukichirō",
+      "Isaac Newton"
+     ],
+     2,
+     "At Hokkaido University."
+    ],
+    [
+     "What makes a ruby red?",
+     [
+      "Iron",
+      "A little chromium",
+      "Carbon",
+      "Copper"
+     ],
+     1,
+     "Ruby and sapphire are both corundum."
+    ]
+   ],
+   "_file": "x_science.json"
+  },
+  {
+   "id": "x_rocks",
+   "ch": "",
+   "title": "Rocks and the rock cycle",
+   "icon": "layers",
+   "blurb": "Every rock tells a story of fire, water or pressure, and over millions of years each kind can turn into the others.",
+   "blurb_ja": "どの岩にも、火や水や圧力の物語があるんだ。何百万年もかけて、岩はほかの種類にも変わっていくんだよ。",
+   "beats": [
+    {
+     "text": "Geologists sort rocks into three families by how they formed: igneous, from fire; sedimentary, from layers; and metamorphic, changed by heat and pressure.",
+     "ja": "地質学者は岩を、できかたで3つの仲間に分けるよ。火からできる火成岩、層からできる堆積岩、そして熱と圧力で変わった変成岩だよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Igneous",
+        "e": "🌋",
+        "jp": "火成岩",
+        "ro": "kaseigan",
+        "kana": "かせいがん",
+        "facts": [
+         "from cooled magma",
+         "granite, basalt"
+        ],
+        "c": "#ef476f"
+       },
+       {
+        "name": "Sedimentary",
+        "e": "🏜️",
+        "jp": "堆積岩",
+        "ro": "taisekigan",
+        "kana": "たいせきがん",
+        "facts": [
+         "from layers of bits",
+         "sandstone, limestone"
+        ],
+        "c": "#ffd166"
+       },
+       {
+        "name": "Metamorphic",
+        "e": "🪨",
+        "jp": "変成岩",
+        "ro": "henseigan",
+        "kana": "へんせいがん",
+        "facts": [
+         "changed by heat",
+         "marble, slate"
+        ],
+        "c": "#b9a4ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Igneous rock forms when molten rock cools. Underground, magma cools slowly into coarse-grained granite. At the surface, lava cools fast into fine-grained basalt, glassy obsidian or frothy pumice.",
+     "ja": "火成岩は、とけた岩が冷えてできるよ。地下ではマグマがゆっくり冷えて、つぶの大きい花こう岩になるんだ。地表では溶岩が速く冷えて、つぶの細かい玄武岩や、ガラスみたいな黒曜石、あわだらけの軽石になるんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Cooled deep",
+      "l1": [
+       "slow cooling",
+       "big crystals",
+       "granite"
+      ],
+      "t2": "Cooled on top",
+      "l2": [
+       "fast cooling",
+       "tiny crystals",
+       "basalt, pumice"
+      ]
+     }
+    },
+    {
+     "text": "Japan has 111 active volcanoes, so igneous rock is everywhere. Mount Fuji is built mostly of basalt lava, and granite is a favourite stone for buildings and gravestones.",
+     "ja": "日本には活火山が111もあるから、火成岩はどこにでもあるんだ。富士山はほとんど玄武岩の溶岩でできていて、花こう岩は建物やお墓に人気の石なんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "111",
+      "label": "active volcanoes in Japan",
+      "sub": "counted by the Japan Meteorological Agency",
+      "emo": "🌋",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "Sedimentary rock starts as bits of other rock, sand, mud or shells. Rivers carry them away, they settle in layers, and over time they are pressed and cemented into stone.",
+     "ja": "堆積岩は、ほかの岩のかけらや砂、泥、貝がらから始まるよ。川に運ばれて層になってたまり、長い時間をかけて押しかためられて石になるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Making sedimentary rock",
+      "rows": [
+       [
+        "Weathering",
+        "rock breaks into bits",
+        "#8d98b3"
+       ],
+       [
+        "Erosion",
+        "water and wind carry them",
+        "#5cc8ff"
+       ],
+       [
+        "Deposition",
+        "bits settle in layers",
+        "#ffd166"
+       ],
+       [
+        "Compaction",
+        "pressed and glued into stone",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Sandstone is made of sand, shale of mud, and limestone often of shells and coral. Most fossils are found in sedimentary rocks, and their layers are like the pages of Earth's history.",
+     "ja": "砂岩は砂から、頁岩は泥から、石灰岩は多くの場合貝がらやサンゴからできているよ。化石のほとんどは堆積岩から見つかって、その層は地球の歴史のページみたいなんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Sedimentary rocks",
+      "rows": [
+       [
+        "Sandstone",
+        "cemented sand grains",
+        "#ffd166"
+       ],
+       [
+        "Shale",
+        "pressed mud, splits in sheets",
+        "#8d98b3"
+       ],
+       [
+        "Limestone",
+        "shells and coral",
+        "#eef3ff"
+       ],
+       [
+        "Conglomerate",
+        "rounded pebbles glued together",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Metamorphic rock is rock changed by heat and pressure deep underground, without melting. Limestone becomes marble, shale becomes slate, sandstone becomes quartzite, and granite can become striped gneiss.",
+     "ja": "変成岩は、地下深くで熱と圧力によって、とけずに変わった岩だよ。石灰岩は大理石に、頁岩は粘板岩に、砂岩は珪岩に、花こう岩はしま模様の片麻岩になることがあるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Before → after",
+      "rows": [
+       [
+        "Limestone → marble",
+        "statues and floors",
+        "#eef3ff"
+       ],
+       [
+        "Shale → slate",
+        "roof tiles",
+        "#8d98b3"
+       ],
+       [
+        "Sandstone → quartzite",
+        "very hard",
+        "#ffd166"
+       ],
+       [
+        "Granite → gneiss",
+        "striped bands",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "These families are linked in the rock cycle. Any rock can be worn down into sediment, squeezed into metamorphic rock, or melted into magma, and then start again as something new.",
+     "ja": "この3つの仲間は、岩石サイクルでつながっているんだ。どの岩も、けずられて堆積物になったり、押されて変成岩になったり、とけてマグマになったりして、また新しい岩として始まるんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "The rock cycle",
+      "rows": [
+       [
+        "Magma cools",
+        "→ igneous rock",
+        "#ef476f"
+       ],
+       [
+        "Worn down, layered",
+        "→ sedimentary rock",
+        "#ffd166"
+       ],
+       [
+        "Heat and pressure",
+        "→ metamorphic rock",
+        "#b9a4ff"
+       ],
+       [
+        "Melting",
+        "→ magma again",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "The cycle is driven by Earth's inner heat, which moves plates and melts rock, and by the Sun, which powers the wind, rain and rivers that wear rock away. One loop can take millions of years.",
+     "ja": "このサイクルを動かしているのは、プレートを動かして岩をとかす地球の内部の熱と、岩をけずる風や雨や川を生む太陽なんだ。1回まわるのに何百万年もかかることがあるんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Earth's heat",
+      "l1": [
+       "moves plates",
+       "melts rock",
+       "builds mountains"
+      ],
+      "t2": "The Sun",
+      "l2": [
+       "wind and rain",
+       "rivers and ice",
+       "wears rock down"
+      ]
+     }
+    },
+    {
+     "text": "In the 1700s, Scottish geologist James Hutton saw this endless recycling of rock and realised Earth must be very old. Today we know it formed about 4.5 billion years ago.",
+     "ja": "1700年代、スコットランドの地質学者ハットンは、岩がずっと生まれ変わり続けているのを見て、地球はとても古いにちがいないと気づいたんだ。今では、地球は約45億年前にできたとわかっているよ。",
+     "visual": {
+      "type": "stat",
+      "big": "4.5 bn",
+      "label": "years: the age of the Earth",
+      "sub": "Hutton saw that it must be ancient",
+      "emo": "🌍",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "Next time you find a pebble, look closely. Big speckled crystals hint at igneous rock, sandy layers or fossils hint at sedimentary, and stripes or a sparkly sheen hint at metamorphic.",
+     "ja": "今度小石を見つけたら、よく見てみてね。つぶつぶの結晶があれば火成岩、砂っぽい層や化石があれば堆積岩、しま模様やきらきらしたつやがあれば変成岩かもしれないよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Rock detective",
+      "rows": [
+       [
+        "Speckled crystals?",
+        "probably igneous",
+        "#ef476f"
+       ],
+       [
+        "Layers, grains, fossils?",
+        "probably sedimentary",
+        "#ffd166"
+       ],
+       [
+        "Stripes or sheen?",
+        "probably metamorphic",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "Igneous rock forms when…",
+     [
+      "molten rock cools",
+      "shells pile up",
+      "rock is squeezed without melting",
+      "rivers carve canyons"
+     ],
+     0,
+     "Magma underground or lava on the surface."
+    ],
+    [
+     "Where are most fossils found?",
+     [
+      "In igneous rock",
+      "In sedimentary rock",
+      "In magma",
+      "In obsidian"
+     ],
+     1,
+     "Layers of sediment bury and keep them."
+    ],
+    [
+     "Limestone changed by heat and pressure becomes…",
+     [
+      "granite",
+      "basalt",
+      "marble",
+      "sandstone"
+     ],
+     2,
+     "Shale becomes slate; sandstone becomes quartzite."
+    ],
+    [
+     "Lava that cools fast on the surface forms…",
+     [
+      "coarse granite",
+      "marble",
+      "gneiss",
+      "fine-grained basalt"
+     ],
+     3,
+     "Fast cooling means tiny crystals."
+    ],
+    [
+     "What does the rock cycle show?",
+     [
+      "Rocks never change",
+      "Any rock can become another kind over time",
+      "Only volcanoes make rock",
+      "Rocks are alive"
+     ],
+     1,
+     "Driven by Earth's heat and the Sun."
+    ]
+   ],
+   "_file": "x_science.json"
+  },
+  {
+   "id": "x_python",
+   "ch": "",
+   "title": "Python: your first program",
+   "icon": "code",
+   "blurb": "Python reads almost like English, which makes it a great first language. Let's write real code together, one line at a time.",
+   "blurb_ja": "パイソンはほとんど英語みたいに読めるから、最初の言語にぴったりなんだ。1行ずつ、いっしょに本物のコードを書いてみよう。",
+   "beats": [
+    {
+     "text": "Python was created by Dutch programmer Guido van Rossum and first released in 1991. He named it after the comedy show Monty Python's Flying Circus, not the snake!",
+     "ja": "パイソンは、オランダのプログラマー、グイド・ヴァンロッサムが作って、1991年に初めて公開されたんだ。名前はヘビじゃなくて、コメディ番組「空飛ぶモンティ・パイソン」から来ているんだよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Python",
+        "e": "🐍",
+        "jp": "パイソン",
+        "ro": "paison",
+        "kana": "ぱいそん",
+        "facts": [
+         "by Guido van Rossum",
+         "first released 1991",
+         "named for Monty Python"
+        ],
+        "c": "#ffd166"
+       }
+      ]
+     }
+    },
+    {
+     "text": "To start, install Python 3 from python.org; many Macs and Linux computers already have it. Save your code in a file ending in .py, then run it from a terminal.",
+     "ja": "まず、パイソン・ドット・オーグからパイソン3をインストールしよう。マックやリナックスのパソコンには、もう入っていることも多いよ。コードを「ドット・パイ」で終わるファイルに保存して、ターミナルから実行するんだ。",
+     "visual": {
+      "type": "term",
+      "title": "Terminal",
+      "lines": [
+       [
+        "$",
+        "python3 --version"
+       ],
+       [
+        "o",
+        "Python 3.12.3"
+       ],
+       [
+        "$",
+        "python3 hello.py"
+       ],
+       [
+        "ok",
+        "Hello, world!"
+       ],
+       [
+        "dim",
+        "# on Windows, type py instead of python3"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Your first program is just one line. print shows text on the screen. Put the text in quotes, inside the brackets, and run it.",
+     "ja": "最初のプログラムはたった1行。プリントは画面に文字を表示する命令だよ。文字を引用符でかこんで、かっこの中に入れて実行してね。",
+     "visual": {
+      "type": "term",
+      "title": "hello.py",
+      "lines": [
+       [
+        "dim",
+        "# my first program"
+       ],
+       [
+        "o",
+        "print(\"Hello, world!\")"
+       ],
+       [
+        "dim",
+        "# output:"
+       ],
+       [
+        "ok",
+        "Hello, world!"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "A variable is a named box that holds a value. Write the name, an equals sign, then the value. Text goes in quotes, but numbers don't.",
+     "ja": "変数は、値を入れておく名前つきの箱だよ。名前を書いて、イコールを書いて、それから値。文字は引用符でかこむけど、数字はかこまないんだ。",
+     "visual": {
+      "type": "term",
+      "title": "variables.py",
+      "lines": [
+       [
+        "o",
+        "name = \"Aoi\""
+       ],
+       [
+        "o",
+        "cats = 2"
+       ],
+       [
+        "o",
+        "print(name, \"has\", cats, \"cats\")"
+       ],
+       [
+        "ok",
+        "Aoi has 2 cats"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Python can do maths with + - * and /, and input() lets the user type something. input always gives you text, so wrap it in int() when you need a whole number.",
+     "ja": "パイソンは、プラス、マイナス、かける、わるで計算ができるし、インプットで、使う人に何か入力してもらえるよ。インプットでもらうのはいつも文字だから、整数がほしいときはイントでつつむんだ。",
+     "visual": {
+      "type": "term",
+      "title": "age.py",
+      "lines": [
+       [
+        "o",
+        "age = int(input(\"Your age? \"))"
+       ],
+       [
+        "o",
+        "print(\"Next year:\", age + 1)"
+       ],
+       [
+        "dim",
+        "# you type 20"
+       ],
+       [
+        "ok",
+        "Next year: 21"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "if lets your program make choices. End the line with a colon, then indent the next lines, usually by four spaces. In Python, indentation isn't just style: it shows which lines belong to the if.",
+     "ja": "イフを使うと、プログラムが選べるようになるよ。行の最後にコロンをつけて、次の行は字下げするんだ。ふつうはスペース4つ。パイソンでは字下げはただの見た目じゃなくて、どの行がイフの中なのかを表すんだよ。",
+     "visual": {
+      "type": "term",
+      "title": "weather.py",
+      "lines": [
+       [
+        "o",
+        "temp = 30"
+       ],
+       [
+        "o",
+        "if temp > 25:"
+       ],
+       [
+        "o",
+        "    print(\"It's hot! Drink water.\")"
+       ],
+       [
+        "o",
+        "else:"
+       ],
+       [
+        "o",
+        "    print(\"Nice weather.\")"
+       ],
+       [
+        "ok",
+        "It's hot! Drink water."
+       ]
+      ]
+     }
+    },
+    {
+     "text": "A for loop repeats code. range(3) counts 0, 1, 2: it starts at zero and stops before 3. Change the number to repeat as many times as you like.",
+     "ja": "フォーループはコードをくり返すよ。レンジ3は、0、1、2と数えるんだ。0から始まって、3の手前で止まるんだよ。数字を変えれば、好きな回数だけくり返せるんだ。",
+     "visual": {
+      "type": "term",
+      "title": "loop.py",
+      "lines": [
+       [
+        "o",
+        "for i in range(3):"
+       ],
+       [
+        "o",
+        "    print(\"Round\", i)"
+       ],
+       [
+        "ok",
+        "Round 0"
+       ],
+       [
+        "ok",
+        "Round 1"
+       ],
+       [
+        "ok",
+        "Round 2"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "A function is a reusable recipe. Define it with def, give it a name and inputs, and use return to send back a result. Then call it as often as you like.",
+     "ja": "関数は、何度も使えるレシピみたいなものだよ。デフで定義して、名前と入力をつけて、リターンで結果を返すんだ。そうすれば何回でも呼び出せるよ。",
+     "visual": {
+      "type": "term",
+      "title": "greet.py",
+      "lines": [
+       [
+        "o",
+        "def greet(name):"
+       ],
+       [
+        "o",
+        "    return \"Hi, \" + name + \"!\""
+       ],
+       [
+        "o",
+        "print(greet(\"Aoi\"))"
+       ],
+       [
+        "o",
+        "print(greet(\"Ken\"))"
+       ],
+       [
+        "ok",
+        "Hi, Aoi!"
+       ],
+       [
+        "ok",
+        "Hi, Ken!"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Put it all together! This tiny guessing game uses variables, input, if and a for loop. The random module picks a secret number, and break stops the loop when you win.",
+     "ja": "全部組み合わせてみよう!この小さな数当てゲームは、変数、インプット、イフ、フォーループを使っているよ。ランダムというモジュールが秘密の数字を選んで、当たったらブレイクでループを止めるんだ。",
+     "visual": {
+      "type": "term",
+      "title": "guess.py",
+      "lines": [
+       [
+        "o",
+        "import random"
+       ],
+       [
+        "o",
+        "secret = random.randint(1, 10)"
+       ],
+       [
+        "o",
+        "for turn in range(3):"
+       ],
+       [
+        "o",
+        "    guess = int(input(\"Guess 1-10: \"))"
+       ],
+       [
+        "o",
+        "    if guess == secret:"
+       ],
+       [
+        "o",
+        "        print(\"You got it!\")"
+       ],
+       [
+        "o",
+        "        break"
+       ],
+       [
+        "o",
+        "    print(\"Nope!\")"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Mistakes are normal: read the error message, because it usually names the line. Python is used for websites, data science, AI and automation, so these basics can take you a long way.",
+     "ja": "まちがいは当たり前だよ。エラーメッセージを読んでみてね、たいていどの行かを教えてくれるんだ。パイソンはウェブサイト、データ分析、AI、自動化に使われているから、この基本だけでもずっと先まで行けるよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Where Python goes next",
+      "rows": [
+       [
+        "Automation",
+        "rename 1,000 files in seconds",
+        "#06d6a0"
+       ],
+       [
+        "Data science",
+        "charts and analysis",
+        "#5cc8ff"
+       ],
+       [
+        "AI",
+        "machine learning libraries",
+        "#b9a4ff"
+       ],
+       [
+        "Web",
+        "sites and servers",
+        "#ffd166"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "Python is named after…",
+     [
+      "a snake",
+      "Monty Python's Flying Circus",
+      "a Greek god",
+      "a programming award"
+     ],
+     1,
+     "Guido van Rossum was a fan of the comedy show."
+    ],
+    [
+     "What does print(\"Hi\") do?",
+     [
+      "Sends it to a printer",
+      "Saves a file called Hi",
+      "Shows Hi on the screen",
+      "Makes a variable called Hi"
+     ],
+     2,
+     "print displays text."
+    ],
+    [
+     "What numbers does range(3) give?",
+     [
+      "0, 1, 2",
+      "1, 2, 3",
+      "0, 1, 2, 3",
+      "3, 2, 1"
+     ],
+     0,
+     "It starts at 0 and stops before 3."
+    ],
+    [
+     "In Python, indentation…",
+     [
+      "is only for looks",
+      "is not allowed",
+      "must be exactly one space",
+      "shows which lines belong to an if or loop"
+     ],
+     3,
+     "Usually four spaces after a colon."
+    ],
+    [
+     "Which word defines a function?",
+     [
+      "func",
+      "def",
+      "fn",
+      "make"
+     ],
+     1,
+     "def greet(name): …"
+    ]
+   ],
+   "_file": "x_tech.json"
+  },
+  {
+   "id": "x_game",
+   "ch": "",
+   "title": "Make a game: how games work",
+   "icon": "gear",
+   "blurb": "Every video game, from tiny puzzles to huge adventures, runs on the same few ideas. Learn them, then try a free engine like Godot.",
+   "blurb_ja": "小さなパズルから大きな冒険まで、どのゲームも同じいくつかのアイデアで動いているんだ。それを学んで、ゴドーみたいな無料のエンジンをためしてみよう。",
+   "beats": [
+    {
+     "text": "At the heart of every game is the game loop. Over and over, it reads your input, updates the world, and draws a new picture on the screen.",
+     "ja": "どのゲームにも、真ん中にゲームループがあるんだ。入力を読んで、世界を更新して、画面に新しい絵をかく。これをずっとくり返しているんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "The game loop",
+      "rows": [
+       [
+        "1. Input",
+        "keys, mouse, touch, controller",
+        "#5cc8ff"
+       ],
+       [
+        "2. Update",
+        "move things, check hits, add score",
+        "#ffd166"
+       ],
+       [
+        "3. Draw",
+        "paint the new frame",
+        "#06d6a0"
+       ],
+       [
+        "Repeat",
+        "often 60 times a second",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Each pass draws one frame. At 60 frames per second, the game has only about 16.7 milliseconds to do everything, which is why game programmers care so much about speed.",
+     "ja": "1回まわるごとに、1枚のフレームをかくよ。1秒に60フレームなら、全部をたった約16.7ミリ秒でやらないといけないんだ。だからゲームプログラマーは速さをとても大事にするんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "16.7 ms",
+      "label": "per frame at 60 frames per second",
+      "sub": "input, update and draw all in that time",
+      "emo": "⏱️",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "Computers run at different speeds, so games multiply movement by delta time, the seconds since the last frame. That way a character moves at the same speed on a fast or a slow machine.",
+     "ja": "パソコンによって速さがちがうから、ゲームでは動きにデルタタイム、つまり前のフレームからの秒数をかけるんだ。そうすれば、速いパソコンでもおそいパソコンでも、キャラクターは同じ速さで動くよ。",
+     "visual": {
+      "type": "term",
+      "title": "movement",
+      "lines": [
+       [
+        "dim",
+        "# speed is in pixels per second"
+       ],
+       [
+        "o",
+        "x += speed * delta"
+       ],
+       [
+        "dim",
+        "# 200 px/s × 0.0167 s ≈ 3.3 px a frame"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "A sprite is a 2D picture that moves around the screen: your hero, a coin, an enemy. Animation is just swapping sprite images quickly, like a flip book.",
+     "ja": "スプライトは、画面の中を動く2Dの絵のことだよ。主人公、コイン、敵とかね。アニメーションは、パラパラまんがみたいにスプライトの絵をすばやく入れかえているだけなんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "What a sprite has",
+      "rows": [
+       [
+        "Image",
+        "a small 2D picture",
+        "#ff9ecf"
+       ],
+       [
+        "Position",
+        "x and y on the screen",
+        "#5cc8ff"
+       ],
+       [
+        "Frames",
+        "swap images to animate",
+        "#ffd166"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Input is how the player talks to the game. Good games map actions, like 'jump', to keys or buttons, so players can use a keyboard, a controller or a touch screen.",
+     "ja": "入力は、プレイヤーがゲームに話しかける方法だよ。いいゲームは、「ジャンプ」みたいな動作をキーやボタンに結びつけるから、キーボードでもコントローラーでもタッチでも遊べるんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Action",
+      "l1": [
+       "jump",
+       "move left",
+       "pause"
+      ],
+      "t2": "Inputs",
+      "l2": [
+       "Space / A button",
+       "Left arrow / stick",
+       "Esc / Start"
+      ]
+     }
+    },
+    {
+     "text": "Collision checks ask: are two things touching? The simplest way wraps each object in an invisible box and checks whether the boxes overlap. Hit a coin, gain a point; hit a spike, lose a life.",
+     "ja": "当たり判定は、「2つのものがふれているかな?」を調べることだよ。いちばんかんたんなのは、それぞれを見えない箱でかこんで、箱が重なっているか確かめる方法なんだ。コインに当たったら1点、トゲに当たったらライフが1つへるんだよ。",
+     "visual": {
+      "type": "term",
+      "title": "collision check",
+      "lines": [
+       [
+        "dim",
+        "# do boxes a and b overlap?"
+       ],
+       [
+        "o",
+        "a.x < b.x + b.w and a.x + a.w > b.x"
+       ],
+       [
+        "o",
+        "and a.y < b.y + b.h and a.y + a.h > b.y"
+       ],
+       [
+        "ok",
+        "True: coin collected!"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "A game engine handles the loop, drawing, sound and physics for you. Godot is free and open source under the MIT licence, first released publicly in 2014 by Juan Linietsky and Ariel Manzur.",
+     "ja": "ゲームエンジンは、ループや描画、音、物理を代わりにやってくれるよ。ゴドーは無料のオープンソースで、MITライセンスなんだ。2014年に、フアン・リニエツキーとアリエル・マンズールが一般に公開したんだよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Godot",
+        "e": "🤖",
+        "jp": "ゴドー",
+        "ro": "godō",
+        "kana": "ごどー",
+        "facts": [
+         "free and open source",
+         "MIT licence",
+         "2D and 3D games"
+        ],
+        "c": "#5cc8ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "In Godot, everything is a node: a sprite, a sound, a camera. Nodes combine into scenes. You give them behaviour with GDScript, a Python-like language built into Godot.",
+     "ja": "ゴドーでは、スプライトも音もカメラも、ぜんぶノードなんだ。ノードを組み合わせてシーンを作るよ。動きはGDスクリプトでつけるんだ。パイソンに似た、ゴドーに入っている言語だよ。",
+     "visual": {
+      "type": "steps",
+      "title": "A Godot scene",
+      "rows": [
+       [
+        "Player (CharacterBody2D)",
+        "the root node",
+        "#5cc8ff"
+       ],
+       [
+        "Sprite2D",
+        "the picture",
+        "#ff9ecf"
+       ],
+       [
+        "CollisionShape2D",
+        "the hit box",
+        "#ffd166"
+       ],
+       [
+        "Script",
+        "player.gd: the behaviour",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Here's a tiny GDScript. The _process function runs every frame and receives delta. While the right arrow is held, the sprite moves right at 200 pixels per second.",
+     "ja": "これは小さなGDスクリプトだよ。プロセス関数は毎フレーム動いて、デルタを受け取るんだ。右矢印キーをおしているあいだ、スプライトは1秒に200ピクセルの速さで右に動くんだよ。",
+     "visual": {
+      "type": "term",
+      "title": "player.gd",
+      "lines": [
+       [
+        "o",
+        "extends Sprite2D"
+       ],
+       [
+        "o",
+        "var speed = 200"
+       ],
+       [
+        "o",
+        "func _process(delta):"
+       ],
+       [
+        "o",
+        "    if Input.is_action_pressed(\"ui_right\"):"
+       ],
+       [
+        "o",
+        "        position.x += speed * delta"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Start small: a Pong or catch-the-coin game teaches loops, input and collisions. Godot's official docs include a free, step-by-step first 2D game. Finish one tiny game before dreaming big!",
+     "ja": "小さく始めよう。ポンやコイン集めのゲームで、ループと入力と当たり判定が学べるよ。ゴドーの公式ドキュメントには、無料で順番に作れる最初の2Dゲームがあるんだ。大きな夢の前に、まず小さなゲームを1つ完成させてね!",
+     "visual": {
+      "type": "steps",
+      "title": "Your first games",
+      "rows": [
+       [
+        "Pong",
+        "two paddles, one ball",
+        "#5cc8ff"
+       ],
+       [
+        "Catch the coins",
+        "move, collide, score",
+        "#ffd166"
+       ],
+       [
+        "Godot's 2D tutorial",
+        "free in the official docs",
+        "#06d6a0"
+       ],
+       [
+        "Then add",
+        "sound, menus, levels",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "The game loop repeats which steps?",
+     [
+      "Input, update, draw",
+      "Save, load, quit",
+      "Buy, play, win",
+      "Draw, delete, sleep"
+     ],
+     0,
+     "Often 60 times a second."
+    ],
+    [
+     "At 60 frames per second, each frame has about…",
+     [
+      "1 second",
+      "16.7 milliseconds",
+      "100 milliseconds",
+      "1 minute"
+     ],
+     1,
+     "1000 ms ÷ 60 ≈ 16.7 ms."
+    ],
+    [
+     "Why multiply movement by delta time?",
+     [
+      "To use less memory",
+      "To make colours brighter",
+      "So speed is the same on fast and slow computers",
+      "To add sound"
+     ],
+     2,
+     "Delta is the time since the last frame."
+    ],
+    [
+     "What is a sprite?",
+     [
+      "A sound effect",
+      "A save file",
+      "A type of controller",
+      "A 2D picture that moves in a game"
+     ],
+     3,
+     "Swap sprite images to animate."
+    ],
+    [
+     "GDScript is…",
+     [
+      "Godot's Python-like scripting language",
+      "a paid add-on",
+      "a graphics card",
+      "a game console"
+     ],
+     0,
+     "Godot itself is free and open source."
+    ]
+   ],
+   "_file": "x_tech.json"
+  }
+ ]
+}

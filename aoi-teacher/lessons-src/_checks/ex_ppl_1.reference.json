@@ -1,0 +1,146 @@
+{
+ "file": "ex_ppl_1",
+ "role": "reference",
+ "lessons": {
+  "pg_road": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pilot_certification_in_the_United_States",
+    "https://en.wikipedia.org/wiki/Student_pilot_certificate",
+    "https://en.wikipedia.org/wiki/Private_pilot_licence",
+    "https://ja.wikipedia.org/wiki/自家用操縦士",
+    "https://www.merriam-webster.com/dictionary/checkride"
+   ],
+   "flags": [
+    {
+     "where": "beat 2",
+     "claim": "You also need to read, speak and understand English.",
+     "verdict": "unclear",
+     "why": "For the private pilot certificate the listed requirement is to read, speak, write and understand English (the student pilot certificate omits 'write'). The beat leaves out writing.",
+     "fix": "In the US, you can fly solo at sixteen and get your private pilot certificate at seventeen. You also need to read, speak, write and understand English.",
+     "fix_ja": "アメリカでは、16歳で一人で飛べて、17歳で自家用操縦士の資格がとれるの。英語を読んで、書いて、話して、理解できることも必要だよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Pilot_certification_in_the_United_States"
+     ]
+    },
+    {
+     "where": "beat 9",
+     "claim": "often fifteen to twenty-five thousand dollars in the US",
+     "verdict": "unclear",
+     "why": "Reference works give no cost figure, so it cannot be confirmed there. Industry surveys found in search results put the typical US total at about $15,000 to $20,000, with higher costs in some places.",
+     "fix": "It costs a lot, often around fifteen to twenty thousand dollars or more in the US. Flying two or three times a week saves money, because you forget less between lessons.",
+     "fix_ja": "費用はかなりかかって、アメリカでは1万5千から2万ドル以上のことが多いの。週に2、3回飛ぶと節約になるよ。レッスンの間に忘れることが少ないからね。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Pilot_certification_in_the_United_States"
+     ]
+    }
+   ]
+  },
+  "pg_plane": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cessna_172",
+    "https://en.wikipedia.org/wiki/Flight_instruments",
+    "https://en.wikipedia.org/wiki/Aircraft_engine_controls",
+    "https://en.wikipedia.org/wiki/Garmin_G1000",
+    "https://en.wikipedia.org/wiki/Glass_cockpit",
+    "https://ja.wikipedia.org/wiki/グラスコックピット",
+    "https://www.merriam-webster.com/dictionary/aileron",
+    "https://www.merriam-webster.com/dictionary/yoke"
+   ],
+   "flags": [
+    {
+     "where": "beat 8",
+     "claim": "two screens that show the same information, plus a moving map",
+     "verdict": "unclear",
+     "why": "A trainer glass cockpit such as the Garmin G1000 has two different displays: a primary flight display showing the flight instruments and a multi-function display showing the moving map and engine data. The wording can be read as both screens showing the same thing.",
+     "fix": "Many trainers now have glass cockpits: one screen shows the same flight instruments, and a second shows a moving map and engine gauges. The ideas are exactly the same.",
+     "fix_ja": "今は、グラスコックピットの練習機も多いの。1つの画面に同じ計器の情報が出て、もう1つの画面には動く地図とエンジン計器が出るんだよ。考え方はまったく同じだよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Garmin_G1000",
+      "https://ja.wikipedia.org/wiki/グラスコックピット"
+     ]
+    }
+   ]
+  },
+  "pg_preflight": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/IMSAFE",
+    "https://en.wikipedia.org/wiki/Avgas",
+    "https://en.wikipedia.org/wiki/Pitot_tube",
+    "https://en.wikipedia.org/wiki/Aircraft_flight_manual",
+    "https://ja.wikipedia.org/wiki/耐空証明",
+    "https://www.merriam-webster.com/dictionary/pitot%20tube"
+   ],
+   "flags": [
+    {
+     "where": "ja 3",
+     "claim": "運用規程",
+     "verdict": "unclear",
+     "why": "The 'O' in ARROW is the airplane's operating handbook or limitations (the AFM/POH). In Japanese this document is called 飛行規程. 運用規程 is not the usual term and does not clearly mean the airplane's handbook.",
+     "fix": "First, the documents on board. Pilots remember ARROW: Airworthiness certificate, Registration, Radio licence for flights abroad, Operating handbook, and Weight and balance.",
+     "fix_ja": "まず、機内の書類。パイロットはARROWっておぼえるの。耐空証明、登録証明、海外に飛ぶときの無線局免許、飛行規程（飛行機の取扱書）、それから重量と重心の資料。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Aircraft_flight_manual"
+     ]
+    }
+   ]
+  },
+  "pg_basics": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Turn_coordinator",
+    "https://en.wikipedia.org/wiki/Coordinated_flight",
+    "https://en.wikipedia.org/wiki/Trim_tab",
+    "https://en.wikipedia.org/wiki/Aileron",
+    "https://ja.wikipedia.org/wiki/補助翼",
+    "https://www.merriam-webster.com/dictionary/aileron"
+   ],
+   "flags": []
+  },
+  "pg_pattern": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Airfield_traffic_pattern",
+    "https://en.wikipedia.org/wiki/Runway",
+    "https://en.wikipedia.org/wiki/Taxiway",
+    "https://en.wikipedia.org/wiki/Windsock",
+    "https://ja.wikipedia.org/wiki/滑走路",
+    "https://ja.wikipedia.org/wiki/場周経路",
+    "https://www.merriam-webster.com/dictionary/windsock"
+   ],
+   "flags": [
+    {
+     "where": "beat 2",
+     "claim": "Runway two-seven points about two hundred and seventy degrees, due west.",
+     "verdict": "unclear",
+     "why": "Runway numbers use magnetic headings, which differ from true north by the local magnetic declination, so runway 27 points to magnetic west, not necessarily due (true) west.",
+     "fix": "Runway numbers are the magnetic direction divided by ten. Runway two-seven points about two hundred and seventy degrees magnetic, roughly west. The other end is runway nine.",
+     "fix_ja": "滑走路の番号は、磁方位を10で割ったものなの。滑走路27は、磁方位でだいたい270度、ほぼ西を向いているよ。反対のはしは、滑走路9。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Runway",
+      "https://ja.wikipedia.org/wiki/滑走路"
+     ]
+    },
+    {
+     "where": "beat 4",
+     "claim": "with five legs: departure or upwind, crosswind, downwind, base, and final",
+     "verdict": "unclear",
+     "why": "Encyclopedia sources (citing the FAA AIM) treat the departure leg and the upwind leg as different legs: departure is the climb-out along the runway centreline, while upwind is a path parallel to the runway, offset on the side opposite downwind.",
+     "fix": "The traffic pattern is a rectangle around the runway, with five main legs: departure, crosswind, downwind, base, and final. An upwind leg runs beside the runway.",
+     "fix_ja": "場周経路は、滑走路のまわりの四角形で、おもな区間は5つ。出発、横風、風下、ベース、それからファイナル。滑走路の横をとぶ風上区間もあるよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Airfield_traffic_pattern"
+     ]
+    }
+   ]
+  },
+  "pg_radio": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/NATO_phonetic_alphabet",
+    "https://en.wikipedia.org/wiki/Automatic_terminal_information_service",
+    "https://en.wikipedia.org/wiki/Common_traffic_advisory_frequency",
+    "https://en.wikipedia.org/wiki/Radiotelephony_procedure",
+    "https://ja.wikipedia.org/wiki/NATOフォネティックコード",
+    "https://www.merriam-webster.com/dictionary/phonetic%20alphabet"
+   ],
+   "flags": []
+  }
+ }
+}

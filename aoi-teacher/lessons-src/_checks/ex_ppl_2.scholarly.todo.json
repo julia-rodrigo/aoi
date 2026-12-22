@@ -1,0 +1,80 @@
+{
+ "file": "ex_ppl_2",
+ "role": "scholarly",
+ "flags": [
+  {
+   "where": "ja 7",
+   "claim": "スピンには二つのことが必要なの。失速と、横すべり。",
+   "verdict": "unclear",
+   "why": "The English says 'a stall and yaw'. 横すべり means sideslip, not yaw; the Japanese term for yaw is ヨー (偏揺れ). Reference sources describe a spin as a stall combined with yaw.",
+   "fix": "A spin needs two things: a stall and yaw. Keep the ball centred with the rudder, especially when slow and turning, like the turn from base to final.",
+   "fix_ja": "スピンには二つのことが必要なの。失速と、ヨー（機首が左右にふれること）。とくに遅くて旋回しているとき、ベースからファイナルへの旋回みたいなときは、ラダーでボールを真ん中にたもってね。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Spin_(aerodynamics)",
+    "https://ja.wikipedia.org/wiki/%E3%83%A8%E3%83%BC%E3%82%A4%E3%83%B3%E3%82%B0"
+   ],
+   "id": "reference:pg_stalls:0",
+   "role": "reference",
+   "lesson": "pg_stalls"
+  },
+  {
+   "where": "beat 3",
+   "claim": "in most controlled airspace below ten thousand feet, three miles of visibility and staying clear of clouds.",
+   "verdict": "wrong",
+   "why": "In US Class C, D and E airspace below 10,000 ft MSL the VFR minimums are 3 statute miles visibility AND 500 ft below, 1,000 ft above and 2,000 ft horizontally from clouds. 'Clear of clouds' is the Class B minimum only.",
+   "fix": "To fly VFR you need to see well: in most controlled airspace below ten thousand feet, three miles of visibility, and staying 500 feet below, 1,000 feet above and 2,000 feet sideways from clouds.",
+   "fix_ja": "有視界飛行には、よく見えることが必要なの。10000フィートより下のほとんどの管制空域では、視程3マイルと、雲の下500フィート、上1000フィート、横2000フィート離れていること。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Visual_meteorological_conditions"
+   ],
+   "id": "reference:pg_wx:0",
+   "role": "reference",
+   "lesson": "pg_wx"
+  },
+  {
+   "where": "beat 7",
+   "claim": "train a bit more, and retake only what's left.",
+   "verdict": "unclear",
+   "why": "On a retest the evaluator re-tests the failed and uncompleted tasks, but also has discretion to re-test tasks already passed, so 'only' is not quite right.",
+   "fix": "If a task isn't passed, you'll get a notice of disapproval, train a bit more, and retake the tasks you didn't pass or finish.",
+   "fix_ja": "課目が合格しなかったら、不合格通知をもらって、少し訓練して、合格しなかった課目と、まだ終わっていない課目をもう一度受けるんだよ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Checkride"
+   ],
+   "id": "reference:pg_checkride:0",
+   "role": "reference",
+   "lesson": "pg_checkride"
+  },
+  {
+   "where": "beat 3",
+   "claim": "in most controlled airspace below ten thousand feet, three miles of visibility and staying clear of clouds.",
+   "verdict": "wrong",
+   "why": "14 CFR 91.155 / AIM 3-1-4 table: 'clear of clouds' is the Class B rule only. In Class C, D and E airspace below 10,000 ft MSL (most controlled airspace) the minimums are 3 statute miles visibility and 500 ft below, 1,000 ft above and 2,000 ft horizontally from clouds. PHAK Ch. 15 shows the same table.",
+   "fix": "To fly VFR you need to see well: in most controlled airspace below ten thousand feet, three miles of visibility, and staying 500 feet below, 1,000 feet above and 2,000 feet sideways from clouds.",
+   "fix_ja": "有視界飛行には、よく見えることが必要なの。10000フィートより下のほとんどの管制空域では、視程3マイルと、雲の下に500フィート、上に1000フィート、横に2000フィート離れていること。",
+   "sources": [
+    "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_1.html",
+    "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf",
+    "https://www.govinfo.gov/content/pkg/CFR-2011-title14-vol2/pdf/CFR-2011-title14-vol2-sec91-155.pdf"
+   ],
+   "id": "official:pg_wx:0",
+   "role": "official",
+   "lesson": "pg_wx"
+  },
+  {
+   "where": "beat 7",
+   "claim": "If a task isn't passed, you'll get a notice of disapproval, train a bit more, and retake only what's left.",
+   "verdict": "unclear",
+   "why": "ACS Appendix 1 and 14 CFR 61.43: failing a task fails the test; the Notice of Disapproval lists failed and untested Areas of Operation, and credit for passed areas only holds if the rest is passed within 60 days (61.43(f)). A retest also needs additional training and an instructor endorsement (61.49). 'Retake only what's left' is true only inside that window.",
+   "fix": "If a task isn't passed, you'll get a notice of disapproval. Train a bit more, get your instructor's sign-off, and if you retest within 60 days you only redo what's left.",
+   "fix_ja": "課目が合格しなかったら、不合格通知をもらうの。少し訓練して、教官のサインをもらって、60日以内にもう一度受ければ、残りの部分だけでいいんだよ。",
+   "sources": [
+    "https://www.faa.gov/training_testing/testing/acs/private_airplane_acs_6.pdf",
+    "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-A/section-61.43"
+   ],
+   "id": "official:pg_checkride:0",
+   "role": "official",
+   "lesson": "pg_checkride"
+  }
+ ]
+}

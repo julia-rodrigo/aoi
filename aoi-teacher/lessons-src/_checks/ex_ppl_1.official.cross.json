@@ -1,0 +1,99 @@
+{
+ "file": "ex_ppl_1",
+ "role": "official",
+ "answers": [
+  {
+   "id": "reference:pg_road:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "14 CFR 61.103(c) says a private pilot applicant must 'be able to read, speak, write, and understand the English language'. The beat leaves out 'write', and the fix adds it in both languages.",
+   "sources": [
+    "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-E/section-61.103"
+   ]
+  },
+  {
+   "id": "reference:pg_road:1",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "AOPA's cost page says private pilot training 'may cost $6,000 to $20,000 or more' and lists airplane rental at $5,000-$15,000 and instruction at $1,000-$5,000. It does not support $25,000 as a typical upper figure, but it does support 'around fifteen to twenty thousand or more'. AOPA also says to fly often to keep costs down, which backs up the rest of the beat.",
+   "sources": [
+    "https://www.aopa.org/training-and-safety/students/pilot-license-cost"
+   ]
+  },
+  {
+   "id": "reference:pg_plane:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "The FAA Pilot's Handbook (ch. 8) says the primary flight display (PFD) shows the traditional six-pack on one screen. The multi-function display (MFD) is a separate screen that shows the map and engine data, and the tachometer is normally on the MFD. So the two screens do not show the same information. The fix is right, though the scholarly checker's wording ('the same flight information as the six-pack') is a little clearer.",
+   "sources": [
+    "https://www.faa.gov/sites/faa.gov/files/10_phak_ch8.pdf"
+   ]
+  },
+  {
+   "id": "reference:pg_preflight:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "In Japanese official usage, the airplane's flight manual (AFM/POH) is called 飛行規程. MLIT's airworthiness inspection circular, for example, covers drawing up '飛行規程等の書類'. 運用規程 is not the term for the airplane's handbook; Japanese law calls an operator's manual 運航規程. For the English 'O', 14 CFR 91.9 requires the approved flight manual / operating limitations to be on board, so the English beat is fine. The new ja wording '飛行規程（飛行機の取扱書）' is correct.",
+   "sources": [
+    "https://www.mlit.go.jp/notice/noticedata/pdf/20190717/1-001.pdf",
+    "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-91/subpart-A/section-91.9",
+    "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/01319520715231.htm"
+   ]
+  },
+  {
+   "id": "reference:pg_pattern:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "AIM 2-3-3 says the runway number is 'the whole number nearest one-tenth the magnetic azimuth of the centerline of the runway, measured clockwise from the magnetic north'. So runway 27 points to about 270 degrees magnetic, which can differ from due (true) west. The 'due west' in the beat and '真西' in the ja are too strong, and the fix's 'roughly west' / 'ほぼ西' is correct.",
+   "sources": [
+    "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_3.html"
+   ]
+  },
+  {
+   "id": "reference:pg_pattern:1",
+   "vote": "disagree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "The current FAA AIM (4-3-2) defines the upwind leg as 'a flight path that begins after departure and continues straight ahead along the extended runway centerline' and calls it 'an extension of departure'. That matches the beat's 'departure or upwind'. Only AC 90-66C defines upwind as a path parallel to the runway, separate from departure, so the FAA's own documents disagree. The fix's 'An upwind leg runs beside the runway' goes against the AIM, so it should not replace the original. If any change is wanted, keep it neutral, e.g. 'departure (upwind), crosswind, downwind, base, and final'.",
+   "sources": [
+    "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_3.html",
+    "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_90-66C.pdf"
+   ]
+  },
+  {
+   "id": "scholarly:pg_plane:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "The FAA Pilot's Handbook (ch. 8) says the PFD puts the traditional six-pack on one screen and the MFD is a separate display that carries the map and engine data, with the tachometer normally on the MFD. The two screens are not duplicates. The fix and fix_ja describe this correctly.",
+   "sources": [
+    "https://www.faa.gov/sites/faa.gov/files/10_phak_ch8.pdf"
+   ]
+  },
+  {
+   "id": "scholarly:pg_pattern:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "AIM 2-3-5 says that at airports with an operating control tower, pilots must not cross the runway holding position marking without ATC clearance. At airports without an operating tower, pilots 'must ensure adequate separation from other aircraft, vehicles, and pedestrians prior to crossing'. The beat only gives the towered-airport rule, and the fix gives both.",
+   "sources": [
+    "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_3.html"
+   ]
+  },
+  {
+   "id": "scholarly:pg_pattern:1",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "Same AIM 2-3-5 rule as beat 7: you need ATC clearance to cross at a towered airport, and at a non-towered airport you must make sure there is adequate separation before crossing. The fix is right.",
+   "sources": [
+    "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_3.html"
+   ]
+  }
+ ]
+}

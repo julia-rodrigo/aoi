@@ -1,0 +1,108 @@
+{
+ "file": "surgeon_1",
+ "role": "reference",
+ "flags": [
+  {
+   "where": "visual 3",
+   "claim": "\"name\": \"Cardiothoracic\", \"jp\": \"心臓血管外科\", \"ro\": \"shinzō kekkan geka\", \"kana\": \"しんぞうけっかんげか\"",
+   "verdict": "unclear",
+   "why": "The card is about cardiothoracic surgery (heart AND lungs, per the beat and RCS England, which describes cardiothoracic as heart, lungs, oesophagus and chest). 心臓血管外科 means heart and blood-vessel surgery and does not cover the lungs (lung surgery is 呼吸器外科 in Japan). The beat's own ja uses 心臓胸部外科, so the card label does not match.",
+   "fix": "Card label: jp 心臓胸部外科, ro shinzō kyōbu geka, kana しんぞうきょうぶげか (heart and chest surgery)",
+   "fix_ja": "",
+   "sources": [
+    "https://www.rcseng.ac.uk/careers-in-surgery/careers-support/what-is-surgery-like-as-a-career/surgical-specialties/"
+   ],
+   "id": "official:sg_specialties:0",
+   "role": "official",
+   "lesson": "sg_specialties"
+  },
+  {
+   "where": "beat 6",
+   "claim": "Trainees practise knots and stitches for years, on models and simulators, before doing them on real patients.",
+   "verdict": "unclear",
+   "why": "Official training descriptions (RCS England) show trainees learn on models and courses but also operate on real patients from early on, under supervision, during paid foundation and core training; they do not wait years before stitching real patients. The skill keeps developing for years, but not only on models.",
+   "fix": "Trainees practise knots and stitches on models and simulators, then on real patients under close supervision, and keep improving for years.",
+   "fix_ja": "研修医は、模型やシミュレーターで結び目や縫い方を練習して、それから指導医のそばで本物の患者さんにも行うんだ。何年もかけて腕をみがき続けるんだよ。",
+   "sources": [
+    "https://www.rcseng.ac.uk/careers-in-surgery/careers-support/what-is-surgery-like-as-a-career/entry-requirements-and-training/"
+   ],
+   "id": "official:sg_day:0",
+   "role": "official",
+   "lesson": "sg_day"
+  },
+  {
+   "where": "quiz 2",
+   "claim": "Knots and stitches are practised for years before real patients.",
+   "verdict": "unclear",
+   "why": "Same issue as beat 6: practice on models comes first, but supervised work on real patients starts early and skill-building continues for years alongside it.",
+   "fix": "Knots and stitches are practised on models first, and skills keep growing for years.",
+   "fix_ja": "",
+   "sources": [
+    "https://www.rcseng.ac.uk/careers-in-surgery/careers-support/what-is-surgery-like-as-a-career/entry-requirements-and-training/"
+   ],
+   "id": "official:sg_day:1",
+   "role": "official",
+   "lesson": "sg_day"
+  },
+  {
+   "where": "beat 8",
+   "claim": "Electrocautery uses electric current to cut tissue and seal small bleeding vessels at the same time. In the UK it's often called diathermy.",
+   "verdict": "unclear",
+   "why": "NIH StatPearls and PMC reviews say the cut-and-seal tool is strictly electrosurgery (high-frequency current passed through tissue); true electrocautery is a heated wire that burns tissue, and the two terms are often wrongly used interchangeably. The UK 'diathermy' refers to electrosurgery. The idea is right, but the name is loose.",
+   "fix": "Electrosurgery, often loosely called electrocautery, uses high-frequency electric current to cut tissue and seal small bleeding vessels at the same time. In the UK it's often called diathermy.",
+   "fix_ja": "電気メス（電気手術器）は、高周波の電気で組織を切りながら、同時に小さな出血している血管をふさぐんだ。イギリスではよくダイアサーミーって呼ばれるよ。",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK482380/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4579996/"
+   ],
+   "id": "official:sg_tools:0",
+   "role": "official",
+   "lesson": "sg_tools"
+  },
+  {
+   "where": "visual 3",
+   "claim": "\"name\": \"Cardiothoracic\", \"jp\": \"心臓血管外科\", \"ro\": \"shinzō kekkan geka\"",
+   "verdict": "unclear",
+   "why": "心臓血管外科 means cardiovascular surgery (heart and blood vessels). In Japan lung surgery is a separate subspecialty, 呼吸器外科, so this label does not match the card's 'Heart and lungs' fact or beat 3's ja, which uses 心臓胸部外科.",
+   "fix": "Cardiothoracic: jp 心臓胸部外科, ro shinzō kyōbu geka, kana しんぞうきょうぶげか",
+   "fix_ja": "心臓胸部外科（しんぞうきょうぶげか）",
+   "sources": [
+    "https://www.mh.nagasaki-u.ac.jp/kaihatu/latter/speciality/surgery/download/surgery_specialist_program2023.pdf",
+    "https://www.rcseng.ac.uk/careers-in-surgery/careers-support/what-is-surgery-like-as-a-career/surgical-specialties/"
+   ],
+   "id": "scholarly:sg_specialties:0",
+   "role": "scholarly",
+   "lesson": "sg_specialties"
+  },
+  {
+   "where": "visual 8",
+   "claim": "Gown front, chest down",
+   "verdict": "unclear",
+   "why": "Operating-room aseptic-technique guidance treats only the gown front from chest to the level of the sterile field (table height) as sterile, not everything below the chest. 'Chest down' could suggest the gown is sterile all the way to the floor.",
+   "fix": "Gown front, chest to table",
+   "fix_ja": "",
+   "sources": [
+    "https://opentextbc.ca/clinicalskills/chapter/entering-the-operating-room/",
+    "https://chicago.medicine.uic.edu/medical-education/wp-content/uploads/sites/8/2023/11/Surgical-Hand-and-Antisepsis-Hand-Scrub-OR-IC-1.03.pdf"
+   ],
+   "id": "scholarly:sg_team:0",
+   "role": "scholarly",
+   "lesson": "sg_team"
+  },
+  {
+   "where": "beat 8",
+   "claim": "Electrocautery uses electric current to cut tissue and seal small bleeding vessels at the same time.",
+   "verdict": "unclear",
+   "why": "Strictly, electrocautery means using current to heat a metal tip that then burns tissue. Passing current through tissue to cut and seal is electrosurgery, although surgeons often call it electrocautery or 'cautery' loosely. Review articles say this mix-up is the most common terminology error.",
+   "fix": "Electrosurgery, often just called electrocautery, uses electric current to cut tissue and seal small bleeding vessels at the same time. In the UK it's often called diathermy.",
+   "fix_ja": "",
+   "sources": [
+    "https://dermnetnz.org/topics/electrosurgery",
+    "https://www.ncbi.nlm.nih.gov/books/NBK482380/"
+   ],
+   "id": "scholarly:sg_tools:0",
+   "role": "scholarly",
+   "lesson": "sg_tools"
+  }
+ ]
+}

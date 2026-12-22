@@ -1,0 +1,62 @@
+{
+ "file": "ex_ppl_2",
+ "role": "scholarly",
+ "answers": [
+  {
+   "id": "reference:pg_stalls:0",
+   "vote": "agree",
+   "fix": "A spin needs two things: a stall and yaw. Keep the ball centred with the rudder, especially when slow and turning, like the turn from base to final.",
+   "fix_ja": "スピンには二つのことが必要なの。失速と、ヨー（機首が左右にふれること）。とくに遅くて旋回しているとき、ベースからファイナルへの旋回みたいなときは、ラダーでボールを真ん中にたもってね。",
+   "why": "The English is correct: the FAA Airplane Flying Handbook (Ch. 5) says 'An airplane needs to be stalled and yawed in order to enter a spin'. The same chapter also mentions 'a sideslip or yaw acting on the airplane', so 横すべり is not dangerously wrong. Still, the English says yaw, and yaw (ヨー/偏揺れ) and sideslip (横すべり) are different things. Changing the Japanese to ヨー makes it match the English. The proposed fix_ja is good.",
+   "sources": [
+    "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/06_afh_ch5.pdf"
+   ]
+  },
+  {
+   "id": "reference:pg_wx:0",
+   "vote": "agree",
+   "fix": "To fly VFR you need to see well: in most controlled airspace below ten thousand feet, three miles of visibility, and staying 500 feet below, 1,000 feet above and 2,000 feet sideways from clouds.",
+   "fix_ja": "有視界飛行には、よく見えることが必要なの。10000フィートより下のほとんどの管制空域では、視程3マイルと、雲の下に500フィート、上に1000フィート、横に2000フィート離れていること。",
+   "why": "In the 14 CFR 91.155(a) table and AIM Table 3-1-1, 'clear of clouds' is the rule only for Class B. Class C and D, and Class E below 10,000 ft MSL, need 3 statute miles of visibility and 500 ft below, 1,000 ft above and 2,000 ft horizontally from clouds.",
+   "sources": [
+    "https://www.ecfr.gov/current/title-14/section-91.155",
+    "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_1.html"
+   ]
+  },
+  {
+   "id": "reference:pg_checkride:0",
+   "vote": "fix-wrong",
+   "fix": "If a task isn't passed, you'll get a notice of disapproval. Train a bit more, get your instructor's sign-off, and if you retest within 60 days you only redo what's left.",
+   "fix_ja": "課目が合格しなかったら、不合格通知をもらうの。少し訓練して、教官のサインをもらって、60日以内にもう一度受ければ、残りの部分だけでいいんだよ。",
+   "why": "The original claim does need a fix, but this flag's reason is not supported. The current Private Pilot ACS (FAA-S-ACS-6C) Appendix 1 and 14 CFR 61.43(f) give credit for Areas of Operation already passed. I found no rule that lets the examiner re-test passed areas. The real missing points are these: the credit lasts only if the rest of the test is passed within 60 days (61.43(f)(1)), and a retest needs extra training and an instructor endorsement (61.49(a)). The proposed fix ('retake the tasks you didn't pass or finish') leaves out the 60-day limit. Credit also counts by Area of Operation, not by single task.",
+   "sources": [
+    "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-A/section-61.43",
+    "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-A/section-61.49",
+    "https://www.faa.gov/training_testing/testing/acs/private_airplane_acs_6.pdf"
+   ]
+  },
+  {
+   "id": "official:pg_wx:0",
+   "vote": "agree",
+   "fix": "To fly VFR you need to see well: in most controlled airspace below ten thousand feet, three miles of visibility, and staying 500 feet below, 1,000 feet above and 2,000 feet sideways from clouds.",
+   "fix_ja": "有視界飛行には、よく見えることが必要なの。10000フィートより下のほとんどの管制空域では、視程3マイルと、雲の下に500フィート、上に1000フィート、横に2000フィート離れていること。",
+   "why": "I checked the current 14 CFR 91.155(a) table on eCFR and AIM Table 3-1-1. Class B is the only one that is 3 SM and clear of clouds. Class C, Class D and Class E below 10,000 ft MSL are 3 SM with 500 below, 1,000 above and 2,000 horizontal.",
+   "sources": [
+    "https://www.ecfr.gov/current/title-14/section-91.155",
+    "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_1.html"
+   ]
+  },
+  {
+   "id": "official:pg_checkride:0",
+   "vote": "agree",
+   "fix": "If a task isn't passed, you'll get a notice of disapproval. Train a bit more, get your instructor's sign-off, and if you retest within 60 days you only redo what's left.",
+   "fix_ja": "課目が合格しなかったら、不合格通知をもらうの。少し訓練して、教官のサインをもらって、60日以内にもう一度受ければ、残りの部分だけでいいんだよ。",
+   "why": "Under 14 CFR 61.43(c), failing any Area of Operation fails the test. Under 61.43(f), credit for passed areas holds only if the rest is passed within 60 days. Under 61.49(a), a retest needs extra training and an instructor endorsement. ACS-6C Appendix 1 says the Notice of Disapproval lists the failed and untested areas. The fix matches all of these.",
+   "sources": [
+    "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-A/section-61.43",
+    "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-A/section-61.49",
+    "https://www.faa.gov/training_testing/testing/acs/private_airplane_acs_6.pdf"
+   ]
+  }
+ ]
+}

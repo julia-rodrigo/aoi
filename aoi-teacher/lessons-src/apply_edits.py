@@ -15,6 +15,7 @@ NAR = os.path.join(APP, 'narration'); LP = os.path.join(NAR, 'lines_en.json')
 lines = json.load(open(LP, encoding='utf-8'))
 ja_new, drop, n, miss = {}, set(), 0, []
 ja_all = {}
+override = {}
 for t in glob.glob(os.path.join(NAR, 'ja', '*.tsv')):
     for r in open(t, encoding='utf-8').read().splitlines():
         if '\t' in r: ja_all.setdefault(r.split('\t', 1)[0], r.split('\t', 1)[1])
@@ -25,7 +26,10 @@ def forms(t):
 for f in sorted(glob.glob(os.path.join(HERE, '_checks', '*.edits.json'))):
     for e in json.load(open(f, encoding='utf-8'))['edits']:
         old, new = e['old'], e['new']
-        if old == new: continue
+        if old == new:  # Japanese-only fix: the English is right, only Aoi's line changes
+            if e.get('ja'):  # rewrite the row where it lives, so line collectors that read it still find it
+                override[narr_key(old)] = e['ja'].replace('\t', ' ').replace('\n', ' '); n += 1
+            continue
         done = False
         for o, nw in zip(forms(old), forms(new)):
             if o in s:
@@ -48,7 +52,8 @@ for t in glob.glob(os.path.join(NAR, 'ja', '*.tsv')):
     if t.endswith('51_factfix.tsv'): continue
     rows = open(t, encoding='utf-8').read().splitlines(True)
     keep = [r for r in rows if r.split('\t', 1)[0] not in drop]
-    if len(keep) != len(rows): open(t, 'w', encoding='utf-8').write(''.join(keep))
+    keep = ['%s\t%s\n' % (r.split('\t', 1)[0], override[r.split('\t', 1)[0]]) if r.split('\t', 1)[0] in override else r for r in keep]
+    if keep != rows: open(t, 'w', encoding='utf-8').write(''.join(keep))
 open(os.path.join(NAR, 'ja', '51_factfix.tsv'), 'w', encoding='utf-8').write(''.join('%s\t%s\n' % kv for kv in sorted(ja_new.items())))
-print('apply_edits: %d edits applied, %d spoken lines re-voiced, %d not found' % (n, len(ja_new), len(miss)))
+print('apply_edits: %d edits applied, %d spoken lines re-voiced, %d not found' % (n, len(ja_new) + len(override), len(miss)))
 for m in miss: print('  NOT FOUND', *m)

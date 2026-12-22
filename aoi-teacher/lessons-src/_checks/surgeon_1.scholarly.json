@@ -1,0 +1,117 @@
+{
+ "file": "surgeon_1",
+ "role": "scholarly",
+ "lessons": {
+  "sg_what": {
+   "sources": [
+    "https://hms.harvard.edu/news/access-denied",
+    "https://researchportalplus.anu.edu.au/en/publications/global-surgery-2030-evidence-and-solutions-for-achieving-health-w-2/",
+    "https://www.rcseng.ac.uk/patient-care/having-surgery/types-of-surgery/",
+    "https://www.rcseng.ac.uk/careers-in-surgery/careers-support/what-is-surgery-like-as-a-career/the-life-of-a-surgeon/"
+   ],
+   "flags": []
+  },
+  "sg_specialties": {
+   "sources": [
+    "https://www.rcseng.ac.uk/careers-in-surgery/careers-support/what-is-surgery-like-as-a-career/surgical-specialties/",
+    "https://www.mh.nagasaki-u.ac.jp/kaihatu/latter/speciality/surgery/download/surgery_specialist_program2023.pdf",
+    "https://bapras.org.uk/professionals/training-and-education/careers-in-plastic-surgery/the-training-pathway",
+    "https://www.mhlw.go.jp/file/05-Shingikai-10801000-Iseikyoku-Soumuka/0000167574.pdf"
+   ],
+   "flags": [
+    {
+     "where": "visual 3",
+     "claim": "\"name\": \"Cardiothoracic\", \"jp\": \"心臓血管外科\", \"ro\": \"shinzō kekkan geka\"",
+     "verdict": "unclear",
+     "why": "心臓血管外科 means cardiovascular surgery (heart and blood vessels). In Japan lung surgery is a separate subspecialty, 呼吸器外科, so this label does not match the card's 'Heart and lungs' fact or beat 3's ja, which uses 心臓胸部外科.",
+     "fix": "Cardiothoracic: jp 心臓胸部外科, ro shinzō kyōbu geka, kana しんぞうきょうぶげか",
+     "fix_ja": "心臓胸部外科（しんぞうきょうぶげか）",
+     "sources": [
+      "https://www.mh.nagasaki-u.ac.jp/kaihatu/latter/speciality/surgery/download/surgery_specialist_program2023.pdf",
+      "https://www.rcseng.ac.uk/careers-in-surgery/careers-support/what-is-surgery-like-as-a-career/surgical-specialties/"
+     ]
+    }
+   ]
+  },
+  "sg_day": {
+   "sources": [
+    "https://www.rcseng.ac.uk/careers-in-surgery/careers-support/what-is-surgery-like-as-a-career/the-life-of-a-surgeon/",
+    "https://www.rcsed.ac.uk/notss",
+    "https://www.abdn.ac.uk/psychology/news/8202/",
+    "https://www.rcseng.ac.uk/patient-care/surgical-staff-and-regulation/whos-who-in-the-surgical-team/"
+   ],
+   "flags": []
+  },
+  "sg_us": {
+   "sources": [
+    "https://www.absurgery.org/get-certified/certification-process/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1570570",
+    "https://medical.rossu.edu/about/blog/specialties/general-surgery",
+    "https://www.absurgery.org/resources/news/abs-endorses-acgme-work-hour-revisions/"
+   ],
+   "flags": []
+  },
+  "sg_uk": {
+   "sources": [
+    "https://www.rcseng.ac.uk/careers-in-surgery/careers-support/what-is-surgery-like-as-a-career/entry-requirements-and-training/",
+    "https://www.rcseng.ac.uk/patient-care/surgical-staff-and-regulation/qualifications-of-a-surgeon/",
+    "https://rcpsg.ac.uk/college/join/cst/career-journey",
+    "https://www.iscp.ac.uk/static/public/syllabus/syllabus_core_2017.pdf"
+   ],
+   "flags": []
+  },
+  "sg_japan": {
+   "sources": [
+    "https://www.igaku-shoin.co.jp/nwsppr/n2004dir/n2566dir/n2566_02.pdf",
+    "https://plaza.umin.ac.jp/jsme/book/pdf/wpmej-2006-219.pdf",
+    "https://www.mh.nagasaki-u.ac.jp/kaihatu/latter/speciality/surgery/download/surgery_specialist_program2023.pdf",
+    "https://www.mhlw.go.jp/content/10803000/000528521.pdf"
+   ],
+   "flags": []
+  },
+  "sg_team": {
+   "sources": [
+    "https://chicago.medicine.uic.edu/medical-education/wp-content/uploads/sites/8/2023/11/Surgical-Hand-and-Antisepsis-Hand-Scrub-OR-IC-1.03.pdf",
+    "https://opentextbc.ca/clinicalskills/chapter/entering-the-operating-room/",
+    "https://www.utoledo.edu/policies/utmc/nursing/guidelines/operating-room/pdfs/operating-room-attire-guidelines.pdf",
+    "https://www.rcseng.ac.uk/patient-care/surgical-staff-and-regulation/whos-who-in-the-surgical-team/"
+   ],
+   "flags": [
+    {
+     "where": "visual 8",
+     "claim": "Gown front, chest down",
+     "verdict": "unclear",
+     "why": "Operating-room aseptic-technique guidance treats only the gown front from chest to the level of the sterile field (table height) as sterile, not everything below the chest. 'Chest down' could suggest the gown is sterile all the way to the floor.",
+     "fix": "Gown front, chest to table",
+     "fix_ja": "",
+     "sources": [
+      "https://opentextbc.ca/clinicalskills/chapter/entering-the-operating-room/",
+      "https://chicago.medicine.uic.edu/medical-education/wp-content/uploads/sites/8/2023/11/Surgical-Hand-and-Antisepsis-Hand-Scrub-OR-IC-1.03.pdf"
+     ]
+    }
+   ]
+  },
+  "sg_tools": {
+   "sources": [
+    "https://www.amboss.com/us/knowledge/atlas-of-surgical-instruments-and-equipment",
+    "https://covm.uobaghdad.edu.iq/wp-content/uploads/sites/25/uploads/departments/Surgery and Obstetrics/Surgical Instrumentation8888.pdf",
+    "https://kotobank.jp/word/%E3%83%A1%E3%82%B9",
+    "https://dermnetnz.org/topics/electrosurgery"
+   ],
+   "flags": [
+    {
+     "where": "beat 8",
+     "claim": "Electrocautery uses electric current to cut tissue and seal small bleeding vessels at the same time.",
+     "verdict": "unclear",
+     "why": "Strictly, electrocautery means using current to heat a metal tip that then burns tissue. Passing current through tissue to cut and seal is electrosurgery, although surgeons often call it electrocautery or 'cautery' loosely. Review articles say this mix-up is the most common terminology error.",
+     "fix": "Electrosurgery, often just called electrocautery, uses electric current to cut tissue and seal small bleeding vessels at the same time. In the UK it's often called diathermy.",
+     "fix_ja": "",
+     "sources": [
+      "https://dermnetnz.org/topics/electrosurgery",
+      "https://www.ncbi.nlm.nih.gov/books/NBK482380/"
+     ]
+    }
+   ]
+  }
+ }
+}

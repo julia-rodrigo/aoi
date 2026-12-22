@@ -1,0 +1,96 @@
+{
+ "file": "surgeon_1",
+ "role": "official",
+ "flags": [
+  {
+   "where": "visual 3",
+   "claim": "\"name\": \"Cardiothoracic\", \"jp\": \"心臓血管外科\", \"ro\": \"shinzō kekkan geka\", \"kana\": \"しんぞうけっかんげか\"",
+   "verdict": "wrong",
+   "why": "心臓血管外科 means cardiovascular surgery (heart and blood vessels), not heart-and-lung surgery. Japanese Wikipedia gives 胸部外科学 (kyōbu geka) as the term for thoracic/cardiothoracic surgery (heart, lungs, oesophagus). So the card's Japanese label does not match 'Cardiothoracic / Heart and lungs'. It also differs from the beat's own ja text, which says 心臓胸部外科医. Using 胸部外科 in the ja text too would keep them consistent.",
+   "fix": "Card Japanese label: 胸部外科 (kyōbu geka, きょうぶげか), meaning chest (cardiothoracic) surgery",
+   "fix_ja": "",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/胸部外科学",
+    "https://ja.wikipedia.org/wiki/心臓血管外科学"
+   ],
+   "id": "reference:sg_specialties:0",
+   "role": "reference",
+   "lesson": "sg_specialties"
+  },
+  {
+   "where": "visual 8",
+   "claim": "Gown front, chest down",
+   "verdict": "unclear",
+   "why": "Sterile-technique guidance (AORN) says only the front of the gown from chest down to the level of the sterile field (table/waist height) counts as sterile, plus the sleeves from about 5 cm above the elbow to the cuff. 'Chest down' sounds as if the whole gown front down to the floor is sterile, and the same visual lists 'Below the table' as not sterile. I could not reach a reference-work page for this. The wording comes from search-result text quoting AORN guidance, so I marked it unclear rather than wrong.",
+   "fix": "Gown front, chest to table height",
+   "fix_ja": "",
+   "sources": [
+    "https://www.infectioncontroltoday.com/view/aorns-recommended-practices-maintaining-sterile-field-review-and-public-comment-through",
+    "https://webstore.ansi.org/preview-pages/AORN/preview_II-03_SterileField_2012.pdf"
+   ],
+   "id": "reference:sg_team:0",
+   "role": "reference",
+   "lesson": "sg_team"
+  },
+  {
+   "where": "beat 8",
+   "claim": "Electrocautery uses electric current to cut tissue and seal small bleeding vessels at the same time. In the UK it's often called diathermy.",
+   "verdict": "unclear",
+   "why": "Wikipedia's Diathermy and Electrosurgery articles say that the tool that cuts and seals with high-frequency current is properly called electrosurgery, or surgical diathermy. 'Electrocautery' is only 'occasionally' used for it, and strictly means burning with a wire heated by direct current. Calling it electrocautery is common in everyday use, so this is a naming issue rather than a clear error.",
+   "fix": "Electrosurgery, often called electrocautery, uses electric current to cut tissue and seal small bleeding vessels at the same time. In the UK it's often called diathermy.",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Diathermy",
+    "https://en.wikipedia.org/wiki/Electrosurgery"
+   ],
+   "id": "reference:sg_tools:0",
+   "role": "reference",
+   "lesson": "sg_tools"
+  },
+  {
+   "where": "visual 3",
+   "claim": "\"name\": \"Cardiothoracic\", \"jp\": \"心臓血管外科\", \"ro\": \"shinzō kekkan geka\"",
+   "verdict": "unclear",
+   "why": "心臓血管外科 means cardiovascular surgery (heart and blood vessels). In Japan lung surgery is a separate subspecialty, 呼吸器外科, so this label does not match the card's 'Heart and lungs' fact or beat 3's ja, which uses 心臓胸部外科.",
+   "fix": "Cardiothoracic: jp 心臓胸部外科, ro shinzō kyōbu geka, kana しんぞうきょうぶげか",
+   "fix_ja": "心臓胸部外科（しんぞうきょうぶげか）",
+   "sources": [
+    "https://www.mh.nagasaki-u.ac.jp/kaihatu/latter/speciality/surgery/download/surgery_specialist_program2023.pdf",
+    "https://www.rcseng.ac.uk/careers-in-surgery/careers-support/what-is-surgery-like-as-a-career/surgical-specialties/"
+   ],
+   "id": "scholarly:sg_specialties:0",
+   "role": "scholarly",
+   "lesson": "sg_specialties"
+  },
+  {
+   "where": "visual 8",
+   "claim": "Gown front, chest down",
+   "verdict": "unclear",
+   "why": "Operating-room aseptic-technique guidance treats only the gown front from chest to the level of the sterile field (table height) as sterile, not everything below the chest. 'Chest down' could suggest the gown is sterile all the way to the floor.",
+   "fix": "Gown front, chest to table",
+   "fix_ja": "",
+   "sources": [
+    "https://opentextbc.ca/clinicalskills/chapter/entering-the-operating-room/",
+    "https://chicago.medicine.uic.edu/medical-education/wp-content/uploads/sites/8/2023/11/Surgical-Hand-and-Antisepsis-Hand-Scrub-OR-IC-1.03.pdf"
+   ],
+   "id": "scholarly:sg_team:0",
+   "role": "scholarly",
+   "lesson": "sg_team"
+  },
+  {
+   "where": "beat 8",
+   "claim": "Electrocautery uses electric current to cut tissue and seal small bleeding vessels at the same time.",
+   "verdict": "unclear",
+   "why": "Strictly, electrocautery means using current to heat a metal tip that then burns tissue. Passing current through tissue to cut and seal is electrosurgery, although surgeons often call it electrocautery or 'cautery' loosely. Review articles say this mix-up is the most common terminology error.",
+   "fix": "Electrosurgery, often just called electrocautery, uses electric current to cut tissue and seal small bleeding vessels at the same time. In the UK it's often called diathermy.",
+   "fix_ja": "",
+   "sources": [
+    "https://dermnetnz.org/topics/electrosurgery",
+    "https://www.ncbi.nlm.nih.gov/books/NBK482380/"
+   ],
+   "id": "scholarly:sg_tools:0",
+   "role": "scholarly",
+   "lesson": "sg_tools"
+  }
+ ]
+}

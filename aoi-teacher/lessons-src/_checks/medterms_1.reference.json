@@ -1,0 +1,91 @@
+{
+ "file": "medterms_1",
+ "role": "reference",
+ "lessons": {
+  "md_build": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Medical_terminology",
+    "https://en.wikipedia.org/wiki/List_of_medical_roots_and_affixes",
+    "https://medlineplus.gov/appendixa.html",
+    "https://www.merriam-webster.com/dictionary/appendix",
+    "https://en.wikipedia.org/wiki/Plural_of_virus"
+   ],
+   "flags": [
+    {
+     "where": "beat 10",
+     "claim": "People say viruses, never viri",
+     "verdict": "unclear",
+     "why": "Wikipedia's 'Plural of virus' says the standard English plural is viruses, but 'viri' is attested (in 19th-century sources and in computer slang), so 'never' overstates it. The point that viri is not correct is supported.",
+     "fix": "Some words also take plain English plurals. The correct plural of virus is viruses, not viri, and both appendixes and appendices are correct.",
+     "fix_ja": "普通の英語の複数形を使う言葉もあるよ。ウイルスの正しい複数形はヴァイラシーズで、ヴァイライじゃないんだ。アペンディクスはアペンディクシーズでもアペンディシーズでも正解だよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Plural_of_virus",
+      "https://www.merriam-webster.com/dictionary/appendix"
+     ]
+    }
+   ]
+  },
+  "md_prefix": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_medical_roots_and_affixes",
+    "https://medlineplus.gov/appendixa.html",
+    "https://en.wikipedia.org/wiki/Tachycardia",
+    "https://en.wikipedia.org/wiki/Bradycardia",
+    "https://www.merriam-webster.com/dictionary/anemia"
+   ],
+   "flags": [
+    {
+     "where": "ja 5",
+     "claim": "イントラヴィーナス、つまり点滴は静脈の中に入るんだ",
+     "verdict": "unclear",
+     "why": "The Japanese equates 'intravenous' with 'drip' (点滴). The English says an intravenous drip goes into a vein; intra- + venous means 'within a vein', and is not itself the word for a drip.",
+     "fix": "Inter- means between and intra- means within. Intercostal muscles sit between the ribs, and an intravenous drip goes into a vein. Sub- means under.",
+     "fix_ja": "インターは「間」、イントラは「中」っていう意味だよ。インターコスタル筋は肋骨の間にあって、イントラヴィーナス、つまり静脈内の点滴は静脈の中に入るんだ。サブは「下」だよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/List_of_medical_roots_and_affixes",
+      "https://medlineplus.gov/appendixa.html"
+     ]
+    }
+   ]
+  },
+  "md_suffix": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_medical_roots_and_affixes",
+    "https://medlineplus.gov/appendixa.html",
+    "https://www.merriam-webster.com/dictionary/stoma",
+    "https://www.merriam-webster.com/dictionary/cardiomegaly",
+    "https://en.wikipedia.org/wiki/Cardiomegaly"
+   ],
+   "flags": []
+  },
+  "md_roots": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_medical_roots_and_affixes",
+    "https://en.wikipedia.org/wiki/Medical_terminology",
+    "https://medlineplus.gov/appendixa.html"
+   ],
+   "flags": []
+  },
+  "md_direct": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Anatomical_terms_of_location",
+    "https://en.wikipedia.org/wiki/Anatomical_plane",
+    "https://www.merriam-webster.com/dictionary/supine",
+    "https://medlineplus.gov/appendixa.html"
+   ],
+   "flags": []
+  },
+  "md_heart": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Heart",
+    "https://medlineplus.gov/heartattack.html",
+    "https://medlineplus.gov/atrialfibrillation.html",
+    "https://medlineplus.gov/ency/article/007473.htm",
+    "https://medlineplus.gov/highbloodpressure.html",
+    "https://medlineplus.gov/ency/article/003647.htm",
+    "https://www.merriam-webster.com/medical/embolus"
+   ],
+   "flags": []
+  }
+ }
+}

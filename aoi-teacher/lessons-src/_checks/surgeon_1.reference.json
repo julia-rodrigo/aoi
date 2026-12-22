@@ -1,0 +1,145 @@
+{
+ "file": "surgeon_1",
+ "role": "reference",
+ "lessons": {
+  "sg_what": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Surgery",
+    "https://en.wikipedia.org/wiki/Surgeon",
+    "https://www.merriam-webster.com/dictionary/surgery",
+    "https://www.merriam-webster.com/dictionary/elective",
+    "https://www.who.int/news-room/fact-sheets/detail/patient-safety"
+   ],
+   "flags": []
+  },
+  "sg_specialties": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cardiothoracic_surgery",
+    "https://en.wikipedia.org/wiki/Plastic_surgery",
+    "https://en.wikipedia.org/wiki/Neurosurgery",
+    "https://ja.wikipedia.org/wiki/胸部外科学",
+    "https://ja.wikipedia.org/wiki/心臓血管外科学",
+    "https://www.merriam-webster.com/dictionary/plastic%20surgery"
+   ],
+   "flags": [
+    {
+     "where": "visual 3",
+     "claim": "\"name\": \"Cardiothoracic\", \"jp\": \"心臓血管外科\", \"ro\": \"shinzō kekkan geka\", \"kana\": \"しんぞうけっかんげか\"",
+     "verdict": "wrong",
+     "why": "心臓血管外科 means cardiovascular surgery (heart and blood vessels), not heart-and-lung surgery. Japanese Wikipedia gives 胸部外科学 (kyōbu geka) as the term for thoracic/cardiothoracic surgery (heart, lungs, oesophagus). So the card's Japanese label does not match 'Cardiothoracic / Heart and lungs'. It also differs from the beat's own ja text, which says 心臓胸部外科医. Using 胸部外科 in the ja text too would keep them consistent.",
+     "fix": "Card Japanese label: 胸部外科 (kyōbu geka, きょうぶげか), meaning chest (cardiothoracic) surgery",
+     "fix_ja": "",
+     "sources": [
+      "https://ja.wikipedia.org/wiki/胸部外科学",
+      "https://ja.wikipedia.org/wiki/心臓血管外科学"
+     ]
+    }
+   ]
+  },
+  "sg_day": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Surgeon",
+    "https://en.wikipedia.org/wiki/Residency_(medicine)",
+    "https://en.wikipedia.org/wiki/WHO_Surgical_Safety_Checklist",
+    "https://www.merriam-webster.com/dictionary/on%20call",
+    "https://ja.wikipedia.org/wiki/研修医"
+   ],
+   "flags": []
+  },
+  "sg_us": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Medical_education_in_the_United_States",
+    "https://en.wikipedia.org/wiki/Residency_(medicine)",
+    "https://en.wikipedia.org/wiki/National_Resident_Matching_Program",
+    "https://en.wikipedia.org/wiki/American_Board_of_Surgery",
+    "https://en.wikipedia.org/wiki/Medical_College_Admission_Test",
+    "https://en.wikipedia.org/wiki/Medical_school",
+    "https://www.merriam-webster.com/dictionary/residency",
+    "https://ja.wikipedia.org/wiki/レジデント"
+   ],
+   "flags": []
+  },
+  "sg_uk": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Medical_education_in_the_United_Kingdom",
+    "https://en.wikipedia.org/wiki/UK_Foundation_Programme",
+    "https://en.wikipedia.org/wiki/Membership_of_the_Royal_College_of_Surgeons",
+    "https://en.wikipedia.org/wiki/Fellowship_of_the_Royal_Colleges_of_Surgeons",
+    "https://en.wikipedia.org/wiki/Specialty_registrar",
+    "https://en.wikipedia.org/wiki/Consultant_(medicine)",
+    "https://en.wikipedia.org/wiki/Mr.",
+    "https://ja.wikipedia.org/wiki/外科医",
+    "https://www.merriam-webster.com/dictionary/consultant"
+   ],
+   "flags": []
+  },
+  "sg_japan": {
+   "sources": [
+    "https://ja.wikipedia.org/wiki/医師国家試験",
+    "https://ja.wikipedia.org/wiki/臨床研修",
+    "https://ja.wikipedia.org/wiki/研修医",
+    "https://ja.wikipedia.org/wiki/日本専門医機構",
+    "https://en.wikipedia.org/wiki/Medical_school",
+    "https://kotobank.jp/word/%E5%8C%BB%E5%B8%AB%E5%9B%BD%E5%AE%B6%E8%A9%A6%E9%A8%93"
+   ],
+   "flags": []
+  },
+  "sg_team": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hand_washing",
+    "https://en.wikipedia.org/wiki/Asepsis",
+    "https://en.wikipedia.org/wiki/Operating_theater",
+    "https://en.wikipedia.org/wiki/Scrub_nurse",
+    "https://en.wikipedia.org/wiki/Circulating_nurse",
+    "https://en.wikipedia.org/wiki/Anesthesiology",
+    "https://www.merriam-webster.com/dictionary/anaesthetist",
+    "https://ja.wikipedia.org/wiki/手術室"
+   ],
+   "flags": [
+    {
+     "where": "visual 8",
+     "claim": "Gown front, chest down",
+     "verdict": "unclear",
+     "why": "Sterile-technique guidance (AORN) says only the front of the gown from chest down to the level of the sterile field (table/waist height) counts as sterile, plus the sleeves from about 5 cm above the elbow to the cuff. 'Chest down' sounds as if the whole gown front down to the floor is sterile, and the same visual lists 'Below the table' as not sterile. I could not reach a reference-work page for this. The wording comes from search-result text quoting AORN guidance, so I marked it unclear rather than wrong.",
+     "fix": "Gown front, chest to table height",
+     "fix_ja": "",
+     "sources": [
+      "https://www.infectioncontroltoday.com/view/aorns-recommended-practices-maintaining-sterile-field-review-and-public-comment-through",
+      "https://webstore.ansi.org/preview-pages/AORN/preview_II-03_SterileField_2012.pdf"
+     ]
+    }
+   ]
+  },
+  "sg_tools": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Scalpel",
+    "https://en.wikipedia.org/wiki/Hemostat",
+    "https://en.wikipedia.org/wiki/Needle_holder",
+    "https://en.wikipedia.org/wiki/Forceps",
+    "https://en.wikipedia.org/wiki/Retractor_(medical)",
+    "https://en.wikipedia.org/wiki/Electrosurgery",
+    "https://en.wikipedia.org/wiki/Diathermy",
+    "https://en.wikipedia.org/wiki/Retained_surgical_instruments",
+    "https://ja.wikipedia.org/wiki/メス_(刃物)",
+    "https://ja.wikipedia.org/wiki/電気メス",
+    "https://www.merriam-webster.com/dictionary/hemostat",
+    "https://www.merriam-webster.com/dictionary/retractor",
+    "https://www.merriam-webster.com/dictionary/diathermy"
+   ],
+   "flags": [
+    {
+     "where": "beat 8",
+     "claim": "Electrocautery uses electric current to cut tissue and seal small bleeding vessels at the same time. In the UK it's often called diathermy.",
+     "verdict": "unclear",
+     "why": "Wikipedia's Diathermy and Electrosurgery articles say that the tool that cuts and seals with high-frequency current is properly called electrosurgery, or surgical diathermy. 'Electrocautery' is only 'occasionally' used for it, and strictly means burning with a wire heated by direct current. Calling it electrocautery is common in everyday use, so this is a naming issue rather than a clear error.",
+     "fix": "Electrosurgery, often called electrocautery, uses electric current to cut tissue and seal small bleeding vessels at the same time. In the UK it's often called diathermy.",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Diathermy",
+      "https://en.wikipedia.org/wiki/Electrosurgery"
+     ]
+    }
+   ]
+  }
+ }
+}

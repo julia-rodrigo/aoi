@@ -1,0 +1,50 @@
+{
+ "file": "medterms_1",
+ "role": "official",
+ "flags": [
+  {
+   "where": "beat 10",
+   "claim": "People say viruses, never viri",
+   "verdict": "unclear",
+   "why": "Wikipedia's 'Plural of virus' says the standard English plural is viruses, but 'viri' is attested (in 19th-century sources and in computer slang), so 'never' overstates it. The point that viri is not correct is supported.",
+   "fix": "Some words also take plain English plurals. The correct plural of virus is viruses, not viri, and both appendixes and appendices are correct.",
+   "fix_ja": "普通の英語の複数形を使う言葉もあるよ。ウイルスの正しい複数形はヴァイラシーズで、ヴァイライじゃないんだ。アペンディクスはアペンディクシーズでもアペンディシーズでも正解だよ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Plural_of_virus",
+    "https://www.merriam-webster.com/dictionary/appendix"
+   ],
+   "id": "reference:md_build:0",
+   "role": "reference",
+   "lesson": "md_build"
+  },
+  {
+   "where": "ja 5",
+   "claim": "イントラヴィーナス、つまり点滴は静脈の中に入るんだ",
+   "verdict": "unclear",
+   "why": "The Japanese equates 'intravenous' with 'drip' (点滴). The English says an intravenous drip goes into a vein; intra- + venous means 'within a vein', and is not itself the word for a drip.",
+   "fix": "Inter- means between and intra- means within. Intercostal muscles sit between the ribs, and an intravenous drip goes into a vein. Sub- means under.",
+   "fix_ja": "インターは「間」、イントラは「中」っていう意味だよ。インターコスタル筋は肋骨の間にあって、イントラヴィーナス、つまり静脈内の点滴は静脈の中に入るんだ。サブは「下」だよ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_medical_roots_and_affixes",
+    "https://medlineplus.gov/appendixa.html"
+   ],
+   "id": "reference:md_prefix:0",
+   "role": "reference",
+   "lesson": "md_prefix"
+  },
+  {
+   "where": "beat 9",
+   "claim": "An arrhythmia is an irregular heartbeat.",
+   "verdict": "unclear",
+   "why": "The MSD Manual defines arrhythmias as heartbeats that are irregular, too fast, too slow, or conducted along an abnormal pathway. So 'irregular' is only one kind. A regular but too-fast rhythm (tachycardia) or too-slow rhythm (bradycardia) is also an arrhythmia.",
+   "fix": "An arrhythmia is an abnormal heart rhythm: the heart may beat too fast, too slow, or irregularly.",
+   "fix_ja": "アリズミアは不整脈のことで、心臓が速すぎたり、遅すぎたり、不規則に打ったりするんだ。",
+   "sources": [
+    "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/abnormal-heart-rhythms/overview-of-abnormal-heart-rhythms"
+   ],
+   "id": "scholarly:md_heart:0",
+   "role": "scholarly",
+   "lesson": "md_heart"
+  }
+ ]
+}

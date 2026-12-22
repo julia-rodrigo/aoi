@@ -1,0 +1,29 @@
+{
+ "file": "medterms_1",
+ "role": "reference",
+ "answers": [
+  {
+   "id": "official:md_prefix:0",
+   "vote": "agree",
+   "fix": "Inter- means between and intra- means within. Intercostal muscles sit between the ribs, and an intravenous drip goes into a vein. Sub- means under.",
+   "fix_ja": "インターは「間」、イントラは「中」っていう意味だよ。インターコスタル筋は肋骨の間にあって、イントラヴィーナス、つまり静脈内の点滴は静脈の中に入るんだ。サブは「下」だよ。",
+   "why": "Merriam-Webster (general and medical) defines intravenous as 'situated within, performed within, occurring within, or administered by entering a vein'. It is an adjective meaning within a vein, not a word for the drip itself. The current Japanese equates intravenous with 点滴, which does not match the English (an intravenous drip). Japanese Wikipedia also treats 点滴静脈注射 as only one kind of 静脈内注射 (intravenous therapy). The proposed fix_ja restores the meaning. It is a little repetitive but accurate.",
+   "sources": [
+    "https://www.merriam-webster.com/dictionary/intravenous",
+    "https://ja.wikipedia.org/wiki/%E7%82%B9%E6%BB%B4%E9%9D%99%E8%84%88%E6%B3%A8%E5%B0%84"
+   ]
+  },
+  {
+   "id": "scholarly:md_heart:0",
+   "vote": "agree",
+   "fix": "An arrhythmia is an abnormal heart rhythm: the heart may beat too fast, too slow, or irregularly.",
+   "fix_ja": "アリズミアは不整脈のことで、心臓が速すぎたり、遅すぎたり、不規則に打ったりするんだ。",
+   "why": "English Wikipedia says arrhythmias are 'irregularities in the heartbeat, which may be too fast or too slow' and names tachycardia (over 100/min at rest) and bradycardia (under 60/min) as examples. Merriam-Webster gives 'an alteration in rhythm of the heartbeat either in time or force'. Japanese Wikipedia defines 不整脈 as a state where the heart rate or rhythm is not steady. So 'an irregular heartbeat' is too narrow, because it leaves out the too-fast and too-slow types. The fix matches the reference sources.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Arrhythmia",
+    "https://www.merriam-webster.com/dictionary/arrhythmia",
+    "https://ja.wikipedia.org/wiki/%E4%B8%8D%E6%95%B4%E8%84%88"
+   ]
+  }
+ ]
+}

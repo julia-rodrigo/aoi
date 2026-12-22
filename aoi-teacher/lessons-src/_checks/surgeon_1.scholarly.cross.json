@@ -1,0 +1,82 @@
+{
+ "file": "surgeon_1",
+ "role": "scholarly",
+ "answers": [
+  {
+   "id": "reference:sg_specialties:0",
+   "vote": "agree",
+   "fix": "Card Japanese label: 胸部外科 (kyōbu geka, きょうぶげか), meaning chest (cardiothoracic) surgery",
+   "fix_ja": "",
+   "why": "Japanese Wikipedia (citing the Japanese Association for Thoracic Surgery) says cardiothoracic surgery is called 胸部心臓外科学 or simply 胸部外科学, and that 胸部外科 is made up of 心臓血管外科, 呼吸器外科 and 食道外科. So 心臓血管外科 covers only heart and blood vessels, not the lungs, and does not match 'Cardiothoracic / Heart and lungs'. 胸部外科 is correct. 心臓胸部外科, the term used in the beat's ja, also appears in J-STAGE literature as a translation of cardiothoracic, so using it on the card (see official:sg_specialties:0) would be equally correct and keeps the card and beat consistent.",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/%E8%83%B8%E9%83%A8%E5%A4%96%E7%A7%91%E5%AD%A6",
+    "https://www.jstage.jst.go.jp/result/global/-char/ja?globalSearchKey=%22%E5%BF%83%E8%87%93%E8%83%B8%E9%83%A8%E5%A4%96%E7%A7%91%22"
+   ]
+  },
+  {
+   "id": "reference:sg_team:0",
+   "vote": "agree",
+   "fix": "Gown front, chest to table height",
+   "fix_ja": "",
+   "why": "The OpenStax Fundamentals of Nursing textbook says any sterile object held below the waist counts as nonsterile, even a sterile-gloved hand. AORN guidance says the gown front is sterile only from the chest down to the level of the sterile field. 'Chest down' suggests the whole front down to the floor, which also clashes with 'Below the table' in the same visual's Not sterile list.",
+   "sources": [
+    "https://openstax.org/books/fundamentals-nursing/pages/10-3-sterile-technique",
+    "https://www.infectioncontroltoday.com/view/aorns-recommended-practices-maintaining-sterile-field-review-and-public-comment-through"
+   ]
+  },
+  {
+   "id": "reference:sg_tools:0",
+   "vote": "agree",
+   "fix": "Electrosurgery, often called electrocautery, uses electric current to cut tissue and seal small bleeding vessels at the same time. In the UK it's often called diathermy.",
+   "fix_ja": "",
+   "why": "A Community Eye Health review on PMC says 'electrocautery' is often wrongly used for electrosurgery. Strictly, electrocautery uses direct current to heat a tip, while electrosurgery passes alternating (high-frequency) current through the patient's tissue to cut and coagulate. The idea in the beat is right; only the name is loose. The existing ja term 電気メス is the standard Japanese name for the electrosurgical unit and can stay. If the beat is changed, the card name and quiz 4 ('What is electrocautery often called in the UK?') should use the same wording.",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4579996/"
+   ]
+  },
+  {
+   "id": "official:sg_specialties:0",
+   "vote": "agree",
+   "fix": "Card label: jp 心臓胸部外科, ro shinzō kyōbu geka, kana しんぞうきょうぶげか (heart and chest surgery)",
+   "fix_ja": "",
+   "why": "心臓血管外科 is heart and blood-vessel surgery. In Japan, lung surgery is 呼吸器外科, and the umbrella term for cardiothoracic is 胸部外科 or 胸部心臓外科 (Japanese Wikipedia, citing the Japanese Association for Thoracic Surgery). 心臓胸部外科 is an attested translation of 'cardiothoracic': J-STAGE lists more than 200 items using it, for example 国際心臓胸部外科学会. It also matches the beat's ja, so it is a good fix. 胸部外科 would also be correct.",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/%E8%83%B8%E9%83%A8%E5%A4%96%E7%A7%91%E5%AD%A6",
+    "https://www.jstage.jst.go.jp/result/global/-char/ja?globalSearchKey=%22%E5%BF%83%E8%87%93%E8%83%B8%E9%83%A8%E5%A4%96%E7%A7%91%22"
+   ]
+  },
+  {
+   "id": "official:sg_day:0",
+   "vote": "agree",
+   "fix": "Trainees practise knots and stitches on models and simulators, then on real patients under close supervision, and keep improving for years.",
+   "fix_ja": "研修医は、模型やシミュレーターで結び目や縫い方を練習して、それから指導医のそばで本物の患者さんにも行うんだ。何年もかけて腕をみがき続けるんだよ。",
+   "why": "Medical-education studies on PMC show that medical students already suture real patients during their surgical clerkship, and their suturing scores improve over the rotation. Students also report that simulation training in the curriculum is limited. RCS England describes foundation and core training as paid clinical jobs in hospitals. Practice on models comes first, but supervised work on real patients starts early, not after years of model-only practice. The fix and its Japanese are accurate.",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9377554/",
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11379346/",
+    "https://www.rcseng.ac.uk/careers-in-surgery/careers-support/what-is-surgery-like-as-a-career/entry-requirements-and-training/"
+   ]
+  },
+  {
+   "id": "official:sg_day:1",
+   "vote": "agree",
+   "fix": "Knots and stitches are practised on models first, and skills keep growing for years.",
+   "fix_ja": "",
+   "why": "This has the same issue as official:sg_day:0: model practice comes first, but supervised suturing on real patients starts during medical school or early training, and the skill keeps building for years. The fixed explanation is correct. The editor should also soften the correct answer option 'Years of practice on models and simulators', for example to 'Lots of practice, starting on models and simulators', so the option and explanation agree.",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9377554/",
+    "https://www.rcseng.ac.uk/careers-in-surgery/careers-support/what-is-surgery-like-as-a-career/entry-requirements-and-training/"
+   ]
+  },
+  {
+   "id": "official:sg_tools:0",
+   "vote": "agree",
+   "fix": "Electrosurgery, often loosely called electrocautery, uses high-frequency electric current to cut tissue and seal small bleeding vessels at the same time. In the UK it's often called diathermy.",
+   "fix_ja": "電気メス（電気手術器）は、高周波の電気で組織を切りながら、同時に小さな出血している血管をふさぐんだ。イギリスではよくダイアサーミーって呼ばれるよ。",
+   "why": "The Community Eye Health review on PMC says 'electrocautery' is often incorrectly used for electrosurgery. Electrocautery uses direct current to heat an instrument; electrosurgery passes alternating current through the tissue. The fix and the Japanese (電気メス = electrosurgical unit, 高周波 = high-frequency) are accurate. Keep the card name and quiz 4 consistent with whichever wording is chosen.",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4579996/"
+   ]
+  }
+ ]
+}

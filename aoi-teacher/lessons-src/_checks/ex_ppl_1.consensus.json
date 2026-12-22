@@ -1,0 +1,410 @@
+{
+ "file": "ex_ppl_1",
+ "agreed": [
+  {
+   "id": "reference:pg_road:0",
+   "lesson": "pg_road",
+   "where": "beat 2",
+   "claim": "You also need to read, speak and understand English.",
+   "why": "For the private pilot certificate the listed requirement is to read, speak, write and understand English (the student pilot certificate omits 'write'). The beat leaves out writing.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "In the US, you can fly solo at sixteen and get your private pilot certificate at seventeen. You also need to read, speak, write and understand English.",
+     "fix_ja": "アメリカでは、16歳で一人で飛べて、17歳で自家用操縦士の資格がとれるの。英語を読んで、書いて、話して、理解できることも必要だよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "14 CFR 61.103(c) says a private pilot applicant must 'be able to read, speak, write, and understand the English language'. The beat leaves out 'write', and the fix adds it in both languages."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "14 CFR 61.103(c) requires a private pilot applicant to 'read, speak, write, and understand the English language', so the beat leaves out 'write' and the fix is right. A small note: the flag's reason is slightly off, because 61.83(c) also asks student pilots to read, speak, write and understand English."
+    }
+   ]
+  },
+  {
+   "id": "reference:pg_road:1",
+   "lesson": "pg_road",
+   "where": "beat 9",
+   "claim": "often fifteen to twenty-five thousand dollars in the US",
+   "why": "Reference works give no cost figure, so it cannot be confirmed there. Industry surveys found in search results put the typical US total at about $15,000 to $20,000, with higher costs in some places.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "It costs a lot, often around fifteen to twenty thousand dollars or more in the US. Flying two or three times a week saves money, because you forget less between lessons.",
+     "fix_ja": "費用はかなりかかって、アメリカでは1万5千から2万ドル以上のことが多いの。週に2、3回飛ぶと節約になるよ。レッスンの間に忘れることが少ないからね。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "It costs a lot, often well over ten thousand dollars in the US. Flying two or three times a week saves money, because you forget less between lessons.",
+     "fix_ja": "費用はかなりかかって、アメリカでは1万ドルをかなりこえることが多いの。週に2、3回飛ぶと節約になるよ。レッスンの間に忘れることが少ないからね。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Flying Magazine gives a typical US total of about $12,000 to $20,000 or more, and AVweb's report of a 500-school dataset gives a median of about $18,000 for around 72 hours. 'Around fifteen to twenty thousand dollars or more' matches these figures better than '15 to 25 thousand'."
+    }
+   ]
+  },
+  {
+   "id": "reference:pg_plane:0",
+   "lesson": "pg_plane",
+   "where": "beat 8",
+   "claim": "two screens that show the same information, plus a moving map",
+   "why": "A trainer glass cockpit such as the Garmin G1000 has two different displays: a primary flight display showing the flight instruments and a multi-function display showing the moving map and engine data. The wording can be read as both screens showing the same thing.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Many trainers now have glass cockpits: one screen shows the same flight instruments, and a second shows a moving map and engine gauges. The ideas are exactly the same.",
+     "fix_ja": "今は、グラスコックピットの練習機も多いの。1つの画面に同じ計器の情報が出て、もう1つの画面には動く地図とエンジン計器が出るんだよ。考え方はまったく同じだよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Many trainers now have glass cockpits: one screen shows all six instruments, and a second shows a moving map and the engine gauges. The ideas are exactly the same.",
+     "fix_ja": "今は、グラスコックピットの練習機も多いの。1つの画面に6つの計器が全部出て、もう1つの画面には動く地図とエンジン計器が出るんだよ。考え方はまったく同じだよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Many trainers now have glass cockpits: one screen shows the same flight information as the six-pack, and the other shows a moving map and engine data. The ideas are exactly the same.",
+     "fix_ja": "今は、グラスコックピットの練習機も多いの。1つの画面にはシックスパックと同じ飛行の情報、もう1つの画面には動く地図とエンジンの情報が出るんだよ。考え方はまったく同じだよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:pg_preflight:0",
+   "lesson": "pg_preflight",
+   "where": "ja 3",
+   "claim": "運用規程",
+   "why": "The 'O' in ARROW is the airplane's operating handbook or limitations (the AFM/POH). In Japanese this document is called 飛行規程. 運用規程 is not the usual term and does not clearly mean the airplane's handbook.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "First, the documents on board. Pilots remember ARROW: Airworthiness certificate, Registration, Radio licence for flights abroad, Operating handbook, and Weight and balance.",
+     "fix_ja": "まず、機内の書類。パイロットはARROWっておぼえるの。耐空証明、登録証明、海外に飛ぶときの無線局免許、飛行規程（飛行機の取扱書）、それから重量と重心の資料。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "In Japanese official usage, the airplane's flight manual (AFM/POH) is called 飛行規程. MLIT's airworthiness inspection circular, for example, covers drawing up '飛行規程等の書類'. 運用規程 is not the term for the airplane's handbook; Japanese law calls an operator's manual 運航規程. For the English 'O', 14 CFR 91.9 requires the approved flight manual / operating limitations to be on board, so the English beat is fine. The new ja wording '飛行規程（飛行機の取扱書）' is correct."
+    },
+    {
+     "role": "scholarly",
+     "vote": "fix-wrong",
+     "fix": "First, the documents on board. Pilots remember ARROW: Airworthiness certificate, Registration, Radio licence for flights abroad, Operating limitations (the flight manual and placards), and Weight and balance.",
+     "fix_ja": "まず、機内の書類。パイロットはARROWっておぼえるの。耐空証明、登録証明、海外に飛ぶときの無線局免許、運用限界（飛行規程やプラカード）、それから重量と重心の資料。",
+     "why": "The flag is right that 運用規程 is the wrong Japanese word. In Japan the airplane's flight manual is the 飛行規程, and its approved limits come in the 運用限界等指定書. But the FAA Airplane Flying Handbook says the O item is 'Operating limitations', which may be in the AFM/POH, placards or instrument markings (14 CFR 91.9). So the English should change too, and the Japanese should match it."
+    }
+   ]
+  },
+  {
+   "id": "reference:pg_pattern:0",
+   "lesson": "pg_pattern",
+   "where": "beat 2",
+   "claim": "Runway two-seven points about two hundred and seventy degrees, due west.",
+   "why": "Runway numbers use magnetic headings, which differ from true north by the local magnetic declination, so runway 27 points to magnetic west, not necessarily due (true) west.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Runway numbers are the magnetic direction divided by ten. Runway two-seven points about two hundred and seventy degrees magnetic, roughly west. The other end is runway nine.",
+     "fix_ja": "滑走路の番号は、磁方位を10で割ったものなの。滑走路27は、磁方位でだいたい270度、ほぼ西を向いているよ。反対のはしは、滑走路9。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "AIM 2-3-3 says the runway number is 'the whole number nearest one-tenth the magnetic azimuth of the centerline of the runway, measured clockwise from the magnetic north'. So runway 27 points to about 270 degrees magnetic, which can differ from due (true) west. The 'due west' in the beat and '真西' in the ja are too strong, and the fix's 'roughly west' / 'ほぼ西' is correct."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "PHAK ch. 14 says runway numbers refer to magnetic north (the magnetic azimuth of the centreline, measured clockwise from magnetic north). So runway 27 points to about 270 degrees magnetic. That is roughly west, not necessarily due (true) west, and the Japanese 真西 means true west. The fix is right."
+    }
+   ]
+  },
+  {
+   "id": "official:pg_road:0",
+   "lesson": "pg_road",
+   "where": "beat 6",
+   "claim": "with one leg over fifty miles",
+   "why": "14 CFR 61.109(a)(5)(ii) requires one segment with a straight-line distance of MORE THAN 50 nautical miles between takeoff and landing points. The English drops 'nautical' (50 statute miles would not be enough), and the Japanese '50海里以上' says 'at least 50', while the rule says 'more than 50'.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "14 CFR 61.109(a)(5)(ii) says one segment must be a straight-line distance of MORE THAN 50 nautical miles. 'Fifty miles' without 'nautical' is ambiguous, and the Japanese '50海里以上' (at least 50) does not match 'more than 50'. Wikipedia's 'Pilot certification in the United States' gives the same 150 NM, three-landing rule. The proposed English and Japanese fixes are right."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Your ten solo hours include a long solo cross-country: at least a hundred and fifty nautical miles, landing at three airports, with one leg of more than fifty nautical miles.",
+     "fix_ja": "一人での10時間には、長いソロのクロスカントリーが入っているの。全部で150海里以上、3つの空港に着陸して、一つの区間は50海里をこえるよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "14 CFR 61.109(a)(5)(ii) says 'one segment of the flight consisting of a straight-line distance of more than 50 nautical miles between the takeoff and landing locations'. The fix adds 'nautical' and 'more than', and the Japanese 50海里をこえる is right."
+    }
+   ]
+  },
+  {
+   "id": "official:pg_road:1",
+   "lesson": "pg_road",
+   "where": "beat 9",
+   "claim": "often fifteen to twenty-five thousand dollars in the US",
+   "why": "The FAA does not publish cost figures. AOPA's student cost page gives about $6,000 to $20,000 or more and says there is no industry-wide data, so the $15,000 to $25,000 range cannot be confirmed and its top end goes beyond AOPA's estimate.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "It costs a lot, often around fifteen to twenty thousand dollars or more in the US. Flying two or three times a week saves money, because you forget less between lessons.",
+     "fix_ja": "費用はかなりかかって、アメリカでは1万5千から2万ドル以上のことが多いの。週に2、3回飛ぶと節約になるよ。レッスンの間に忘れることが少ないからね。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "It costs a lot, often well over ten thousand dollars in the US. Flying two or three times a week saves money, because you forget less between lessons.",
+     "fix_ja": "費用はかなりかかって、アメリカでは1万ドルをかなりこえることが多いの。週に2、3回飛ぶと節約になるよ。レッスンの間に忘れることが少ないからね。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Flying Magazine (about $12,000 to $20,000 or more) and AVweb's report of a 500-school dataset (median about $18,000) both support 'well over ten thousand dollars'. The other checker's 'around fifteen to twenty thousand dollars or more' is also supported and more specific. Either wording is fine."
+    }
+   ]
+  },
+  {
+   "id": "official:pg_plane:0",
+   "lesson": "pg_plane",
+   "where": "beat 8",
+   "claim": "two screens that show the same information, plus a moving map",
+   "why": "PHAK ch. 8 says the six-pack is combined on ONE screen, the primary flight display (PFD). The second screen, the multi-function display (MFD), shows the moving map and engine data such as the tachometer, and takes over the flight instruments only if the other screen fails. The two screens do not normally show the same information.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Many trainers now have glass cockpits: one screen shows the same flight instruments, and a second shows a moving map and engine gauges. The ideas are exactly the same.",
+     "fix_ja": "今は、グラスコックピットの練習機も多いの。1つの画面に同じ計器の情報が出て、もう1つの画面には動く地図とエンジン計器が出るんだよ。考え方はまったく同じだよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Many trainers now have glass cockpits: one screen shows all six instruments, and a second shows a moving map and the engine gauges. The ideas are exactly the same.",
+     "fix_ja": "今は、グラスコックピットの練習機も多いの。1つの画面に6つの計器が全部出て、もう1つの画面には動く地図とエンジン計器が出るんだよ。考え方はまったく同じだよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Many trainers now have glass cockpits: one screen shows the same flight information as the six-pack, and the other shows a moving map and engine data. The ideas are exactly the same.",
+     "fix_ja": "今は、グラスコックピットの練習機も多いの。1つの画面にはシックスパックと同じ飛行の情報、もう1つの画面には動く地図とエンジンの情報が出るんだよ。考え方はまったく同じだよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:pg_preflight:0",
+   "lesson": "pg_preflight",
+   "where": "beat 3",
+   "claim": "Operating handbook",
+   "why": "The Airplane Flying Handbook (ch. 2) lists the O item as 'operating limitations', which may be in the FAA-approved AFM/POH, placards or instrument markings (14 CFR 91.9). 'Operating handbook' only partly covers this. The Japanese '運用規程' is a different term (an operator's operations manual), not the flight manual.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The FAA list (and 14 CFR 91.9) asks for 'operating limitations', which can be in the approved flight manual or POH, on placards, or in instrument markings. So 'Operating limitations (the flight manual and placards)' is more accurate than 'Operating handbook'. The Japanese '運用規程' is the bigger problem. It is not a standard term, and the closest real term, 運航規程, is an air operator's operations manual under Civil Aeronautics Act Art. 104, not the aircraft flight manual (飛行規程). The proposed ja '運用限界（飛行規程やプラカード）' is correct."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "First, the documents on board. Pilots remember ARROW: Airworthiness certificate, Registration, Radio licence for flights abroad, Operating limitations (the flight manual and placards), and Weight and balance.",
+     "fix_ja": "まず、機内の書類。パイロットはARROWっておぼえるの。耐空証明、登録証明、海外に飛ぶときの無線局免許、運用限界（飛行規程やプラカード）、それから重量と重心の資料。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "AFH ch. 2 lists 'Operating limitations, which may be in the form of an FAA-approved AFM/POH, placards, instrument markings, or any combination thereof (14 CFR 91.9)'. In Japan the flight manual is the 飛行規程 and its limits are approved in the 運用限界等指定書, so 運用限界（飛行規程やプラカード） is right, and 運用規程 is wrong."
+    }
+   ]
+  },
+  {
+   "id": "scholarly:pg_plane:0",
+   "lesson": "pg_plane",
+   "where": "beat 8",
+   "claim": "Many trainers now have glass cockpits: two screens that show the same information, plus a moving map.",
+   "why": "In a typical glass-cockpit trainer (e.g. Garmin G1000 in the Cessna 172) the two screens do different jobs: the primary flight display shows the six-pack information, and the multi-function display shows a moving map and engine instruments. The wording (and especially the Japanese, which says both screens show the same information) suggests the two screens are duplicates.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Many trainers now have glass cockpits: one screen shows the same flight instruments, and a second shows a moving map and engine gauges. The ideas are exactly the same.",
+     "fix_ja": "今は、グラスコックピットの練習機も多いの。1つの画面に同じ計器の情報が出て、もう1つの画面には動く地図とエンジン計器が出るんだよ。考え方はまったく同じだよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Many trainers now have glass cockpits: one screen shows all six instruments, and a second shows a moving map and the engine gauges. The ideas are exactly the same.",
+     "fix_ja": "今は、グラスコックピットの練習機も多いの。1つの画面に6つの計器が全部出て、もう1つの画面には動く地図とエンジン計器が出るんだよ。考え方はまったく同じだよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Many trainers now have glass cockpits: one screen shows the same flight information as the six-pack, and the other shows a moving map and engine data. The ideas are exactly the same.",
+     "fix_ja": "今は、グラスコックピットの練習機も多いの。1つの画面にはシックスパックと同じ飛行の情報、もう1つの画面には動く地図とエンジンの情報が出るんだよ。考え方はまったく同じだよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:pg_pattern:0",
+   "lesson": "pg_pattern",
+   "where": "beat 7",
+   "claim": "If the solid lines are on your side, stop and don't cross without permission.",
+   "why": "Needing permission (an ATC clearance) to cross applies at towered airports. Beat 6 is about airports without a tower, where nobody gives permission; there the pilot stops at the line, checks for traffic, announces on the CTAF and crosses only when the runway is clear. As written, the rule doesn't fit non-towered airports.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia's 'Taxiway' article confirms that the solid lines are on the holding side, but it puts the rule generically: never cross 'without permission'. The FAA AIM 2-3-5, which is the source behind these marking descriptions, is more precise. At an airport with an operating control tower you must not cross without an ATC clearance. At an airport without a tower you must make sure there is adequate separation from other aircraft before crossing. Beat 6 is about non-towered airports, so the fix is more accurate."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "AIM 2-3-5 says that at airports with an operating control tower, pilots must not cross the runway holding position marking without ATC clearance. At airports without an operating tower, pilots 'must ensure adequate separation from other aircraft, vehicles, and pedestrians prior to crossing'. The beat only gives the towered-airport rule, and the fix gives both."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "If the solid lines are on your side, stop. At a towered airport, don't cross without a clearance; at one with no tower, make sure the runway is clear first.",
+     "fix_ja": "実線があなたの側にあったら、止まってね。管制塔のある空港では、許可なしでこえないで。管制塔のない空港では、まず滑走路があいているか確かめてね。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:pg_pattern:1",
+   "lesson": "pg_pattern",
+   "where": "quiz 3",
+   "claim": "Solid on your side: stop and wait for permission.",
+   "why": "Same issue as beat 7: you wait for a clearance only at towered airports; at non-towered airports you stop and check the runway is clear yourself.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "This is the same point as scholarly:pg_pattern:0. AIM 2-3-5 says you need an ATC clearance only where a tower is operating; at non-towered airports the pilot must make sure the runway is clear before crossing. The proposed explanation is correct."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same AIM 2-3-5 rule as beat 7: you need ATC clearance to cross at a towered airport, and at a non-towered airport you must make sure there is adequate separation before crossing. The fix is right."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Solid on your side: stop, and cross only with a clearance (or, with no tower, when the runway is clear).",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "id": "reference:pg_pattern:1",
+   "lesson": "pg_pattern",
+   "where": "beat 4",
+   "claim": "with five legs: departure or upwind, crosswind, downwind, base, and final",
+   "why": "Encyclopedia sources (citing the FAA AIM) treat the departure leg and the upwind leg as different legs: departure is the climb-out along the runway centreline, while upwind is a path parallel to the runway, offset on the side opposite downwind.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "The traffic pattern is a rectangle around the runway, with five main legs: departure, crosswind, downwind, base, and final. An upwind leg runs beside the runway.",
+     "fix_ja": "場周経路は、滑走路のまわりの四角形で、おもな区間は5つ。出発、横風、風下、ベース、それからファイナル。滑走路の横をとぶ風上区間もあるよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The current FAA AIM (4-3-2) defines the upwind leg as 'a flight path that begins after departure and continues straight ahead along the extended runway centerline' and calls it 'an extension of departure'. That matches the beat's 'departure or upwind'. Only AC 90-66C defines upwind as a path parallel to the runway, separate from departure, so the FAA's own documents disagree. The fix's 'An upwind leg runs beside the runway' goes against the AIM, so it should not replace the original. If any change is wanted, keep it neutral, e.g. 'departure (upwind), crosswind, downwind, base, and final'."
+    },
+    {
+     "role": "scholarly",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The current FAA AIM 4-3-2 defines the upwind leg as 'a flight path that begins after departure and continues straight ahead along the extended runway centerline' and says it 'is an extension of departure'. It is no longer a parallel, offset path. So 'departure or upwind, crosswind, downwind, base, and final' fits the AIM. The flag relies on an older definition, and its fix ('An upwind leg runs beside the runway') would add an error."
+    }
+   ]
+  }
+ ]
+}

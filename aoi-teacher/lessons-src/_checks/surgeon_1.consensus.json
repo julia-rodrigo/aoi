@@ -1,0 +1,316 @@
+{
+ "file": "surgeon_1",
+ "agreed": [
+  {
+   "id": "reference:sg_specialties:0",
+   "lesson": "sg_specialties",
+   "where": "visual 3",
+   "claim": "\"name\": \"Cardiothoracic\", \"jp\": \"心臓血管外科\", \"ro\": \"shinzō kekkan geka\", \"kana\": \"しんぞうけっかんげか\"",
+   "why": "心臓血管外科 means cardiovascular surgery (heart and blood vessels), not heart-and-lung surgery. Japanese Wikipedia gives 胸部外科学 (kyōbu geka) as the term for thoracic/cardiothoracic surgery (heart, lungs, oesophagus). So the card's Japanese label does not match 'Cardiothoracic / Heart and lungs'. It also differs from the beat's own ja text, which says 心臓胸部外科医. Using 胸部外科 in the ja text too would keep them consistent.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Card Japanese label: 胸部外科 (kyōbu geka, きょうぶげか), meaning chest (cardiothoracic) surgery",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Card label: jp 心臓胸部外科, ro shinzō kyōbu geka, kana しんぞうきょうぶげか (heart and chest surgery)",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Cardiothoracic: jp 心臓胸部外科, ro shinzō kyōbu geka, kana しんぞうきょうぶげか",
+     "fix_ja": "心臓胸部外科（しんぞうきょうぶげか）",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:sg_team:0",
+   "lesson": "sg_team",
+   "where": "visual 8",
+   "claim": "Gown front, chest down",
+   "why": "Sterile-technique guidance (AORN) says only the front of the gown from chest down to the level of the sterile field (table/waist height) counts as sterile, plus the sleeves from about 5 cm above the elbow to the cuff. 'Chest down' sounds as if the whole gown front down to the floor is sterile, and the same visual lists 'Below the table' as not sterile. I could not reach a reference-work page for this. The wording comes from search-result text quoting AORN guidance, so I marked it unclear rather than wrong.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Gown front, chest to table height",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Gown front, chest to table height",
+     "fix_ja": "",
+     "why": "AORN (the US perioperative nurses' professional association) says the front of a sterile gown is sterile only from the chest down to the level of the sterile field, and the sleeves from 2 inches above the elbow to the cuff. 'Chest down' implies the whole front down to the floor is sterile, which also clashes with 'Below the table' in the same visual's not-sterile list."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Gown front, chest to table",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:sg_tools:0",
+   "lesson": "sg_tools",
+   "where": "beat 8",
+   "claim": "Electrocautery uses electric current to cut tissue and seal small bleeding vessels at the same time. In the UK it's often called diathermy.",
+   "why": "Wikipedia's Diathermy and Electrosurgery articles say that the tool that cuts and seals with high-frequency current is properly called electrosurgery, or surgical diathermy. 'Electrocautery' is only 'occasionally' used for it, and strictly means burning with a wire heated by direct current. Calling it electrocautery is common in everyday use, so this is a naming issue rather than a clear error.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Electrosurgery, often called electrocautery, uses electric current to cut tissue and seal small bleeding vessels at the same time. In the UK it's often called diathermy.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Electrosurgery, often loosely called electrocautery, uses high-frequency electric current to cut tissue and seal small bleeding vessels at the same time. In the UK it's often called diathermy.",
+     "fix_ja": "電気メス（電気手術器）は、高周波の電気で組織を切りながら、同時に小さな出血している血管をふさぐんだ。イギリスではよくダイアサーミーって呼ばれるよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Electrosurgery, often just called electrocautery, uses electric current to cut tissue and seal small bleeding vessels at the same time. In the UK it's often called diathermy.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:sg_specialties:0",
+   "lesson": "sg_specialties",
+   "where": "visual 3",
+   "claim": "\"name\": \"Cardiothoracic\", \"jp\": \"心臓血管外科\", \"ro\": \"shinzō kekkan geka\", \"kana\": \"しんぞうけっかんげか\"",
+   "why": "The card is about cardiothoracic surgery (heart AND lungs, per the beat and RCS England, which describes cardiothoracic as heart, lungs, oesophagus and chest). 心臓血管外科 means heart and blood-vessel surgery and does not cover the lungs (lung surgery is 呼吸器外科 in Japan). The beat's own ja uses 心臓胸部外科, so the card label does not match.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Card Japanese label: 胸部外科 (kyōbu geka, きょうぶげか), meaning chest (cardiothoracic) surgery",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Card label: jp 心臓胸部外科, ro shinzō kyōbu geka, kana しんぞうきょうぶげか (heart and chest surgery)",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Cardiothoracic: jp 心臓胸部外科, ro shinzō kyōbu geka, kana しんぞうきょうぶげか",
+     "fix_ja": "心臓胸部外科（しんぞうきょうぶげか）",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:sg_day:0",
+   "lesson": "sg_day",
+   "where": "beat 6",
+   "claim": "Trainees practise knots and stitches for years, on models and simulators, before doing them on real patients.",
+   "why": "Official training descriptions (RCS England) show trainees learn on models and courses but also operate on real patients from early on, under supervision, during paid foundation and core training; they do not wait years before stitching real patients. The skill keeps developing for years, but not only on models.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Trainees practise knots and stitches on models and simulators, then on real patients under close supervision, and keep improving for years.",
+     "fix_ja": "研修医は、模型やシミュレーターで結び目や縫い方を練習して、それから指導医のそばで本物の患者さんにも行うんだ。何年もかけて腕をみがき続けるんだよ。",
+     "why": "Reference sources describe surgical training as years of hands-on patient care under senior supervision (residency, or UK foundation, core and specialty training jobs). Simulation is used alongside this during medical school and residency. It is not a separate stage of years on models before any real patient. The fix and its ja are accurate."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Trainees practise knots and stitches on models and simulators, then on real patients under close supervision, and keep improving for years.",
+     "fix_ja": "研修医は、模型やシミュレーターで結び目や縫い方を練習して、それから指導医のそばで本物の患者さんにも行うんだ。何年もかけて腕をみがき続けるんだよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Trainees practise knots and stitches on models and simulators, then on real patients under close supervision, and keep improving for years.",
+     "fix_ja": "研修医は、模型やシミュレーターで結び目や縫い方を練習して、それから指導医のそばで本物の患者さんにも行うんだ。何年もかけて腕をみがき続けるんだよ。",
+     "why": "Medical-education studies on PMC show that medical students already suture real patients during their surgical clerkship, and their suturing scores improve over the rotation. Students also report that simulation training in the curriculum is limited. RCS England describes foundation and core training as paid clinical jobs in hospitals. Practice on models comes first, but supervised work on real patients starts early, not after years of model-only practice. The fix and its Japanese are accurate."
+    }
+   ]
+  },
+  {
+   "id": "official:sg_day:1",
+   "lesson": "sg_day",
+   "where": "quiz 2",
+   "claim": "Knots and stitches are practised for years before real patients.",
+   "why": "Same issue as beat 6: practice on models comes first, but supervised work on real patients starts early and skill-building continues for years alongside it.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Knots and stitches are practised on models first, and skills keep growing for years.",
+     "fix_ja": "",
+     "why": "Same reason as beat 6: simulation is used alongside supervised work on real patients during training, not for years before it. It would also help to change the correct answer option from 'Years of practice on models and simulators' to 'Lots of practice on models and simulators'."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Knots and stitches are practised on models first, and skills keep growing for years.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Knots and stitches are practised on models first, and skills keep growing for years.",
+     "fix_ja": "",
+     "why": "This has the same issue as official:sg_day:0: model practice comes first, but supervised suturing on real patients starts during medical school or early training, and the skill keeps building for years. The fixed explanation is correct. The editor should also soften the correct answer option 'Years of practice on models and simulators', for example to 'Lots of practice, starting on models and simulators', so the option and explanation agree."
+    }
+   ]
+  },
+  {
+   "id": "official:sg_tools:0",
+   "lesson": "sg_tools",
+   "where": "beat 8",
+   "claim": "Electrocautery uses electric current to cut tissue and seal small bleeding vessels at the same time. In the UK it's often called diathermy.",
+   "why": "NIH StatPearls and PMC reviews say the cut-and-seal tool is strictly electrosurgery (high-frequency current passed through tissue); true electrocautery is a heated wire that burns tissue, and the two terms are often wrongly used interchangeably. The UK 'diathermy' refers to electrosurgery. The idea is right, but the name is loose.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Electrosurgery, often called electrocautery, uses electric current to cut tissue and seal small bleeding vessels at the same time. In the UK it's often called diathermy.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Electrosurgery, often loosely called electrocautery, uses high-frequency electric current to cut tissue and seal small bleeding vessels at the same time. In the UK it's often called diathermy.",
+     "fix_ja": "電気メス（電気手術器）は、高周波の電気で組織を切りながら、同時に小さな出血している血管をふさぐんだ。イギリスではよくダイアサーミーって呼ばれるよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Electrosurgery, often just called electrocautery, uses electric current to cut tissue and seal small bleeding vessels at the same time. In the UK it's often called diathermy.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:sg_specialties:0",
+   "lesson": "sg_specialties",
+   "where": "visual 3",
+   "claim": "\"name\": \"Cardiothoracic\", \"jp\": \"心臓血管外科\", \"ro\": \"shinzō kekkan geka\"",
+   "why": "心臓血管外科 means cardiovascular surgery (heart and blood vessels). In Japan lung surgery is a separate subspecialty, 呼吸器外科, so this label does not match the card's 'Heart and lungs' fact or beat 3's ja, which uses 心臓胸部外科.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Card Japanese label: 胸部外科 (kyōbu geka, きょうぶげか), meaning chest (cardiothoracic) surgery",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Card label: jp 心臓胸部外科, ro shinzō kyōbu geka, kana しんぞうきょうぶげか (heart and chest surgery)",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Cardiothoracic: jp 心臓胸部外科, ro shinzō kyōbu geka, kana しんぞうきょうぶげか",
+     "fix_ja": "心臓胸部外科（しんぞうきょうぶげか）",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:sg_team:0",
+   "lesson": "sg_team",
+   "where": "visual 8",
+   "claim": "Gown front, chest down",
+   "why": "Operating-room aseptic-technique guidance treats only the gown front from chest to the level of the sterile field (table height) as sterile, not everything below the chest. 'Chest down' could suggest the gown is sterile all the way to the floor.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Gown front, chest to table height",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Gown front, chest to table",
+     "fix_ja": "",
+     "why": "Same AORN guidance: the gown front is sterile from the chest to the level of the sterile field (table height), not all the way down. The fix matches that and fits the card."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Gown front, chest to table",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:sg_tools:0",
+   "lesson": "sg_tools",
+   "where": "beat 8",
+   "claim": "Electrocautery uses electric current to cut tissue and seal small bleeding vessels at the same time.",
+   "why": "Strictly, electrocautery means using current to heat a metal tip that then burns tissue. Passing current through tissue to cut and seal is electrosurgery, although surgeons often call it electrocautery or 'cautery' loosely. Review articles say this mix-up is the most common terminology error.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Electrosurgery, often called electrocautery, uses electric current to cut tissue and seal small bleeding vessels at the same time. In the UK it's often called diathermy.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Electrosurgery, often loosely called electrocautery, uses high-frequency electric current to cut tissue and seal small bleeding vessels at the same time. In the UK it's often called diathermy.",
+     "fix_ja": "電気メス（電気手術器）は、高周波の電気で組織を切りながら、同時に小さな出血している血管をふさぐんだ。イギリスではよくダイアサーミーって呼ばれるよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Electrosurgery, often just called electrocautery, uses electric current to cut tissue and seal small bleeding vessels at the same time. In the UK it's often called diathermy.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": []
+}

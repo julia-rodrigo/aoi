@@ -1,0 +1,130 @@
+{
+ "file": "medterms_1",
+ "agreed": [
+  {
+   "id": "reference:md_build:0",
+   "lesson": "md_build",
+   "where": "beat 10",
+   "claim": "People say viruses, never viri",
+   "why": "Wikipedia's 'Plural of virus' says the standard English plural is viruses, but 'viri' is attested (in 19th-century sources and in computer slang), so 'never' overstates it. The point that viri is not correct is supported.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Some words also take plain English plurals. The correct plural of virus is viruses, not viri, and both appendixes and appendices are correct.",
+     "fix_ja": "普通の英語の複数形を使う言葉もあるよ。ウイルスの正しい複数形はヴァイラシーズで、ヴァイライじゃないんだ。アペンディクスはアペンディクシーズでもアペンディシーズでも正解だよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Merriam-Webster gives only 'viruses' as the plural of virus and lists both 'appendixes or appendices' for appendix. 'Never viri' overstates it as a claim about what people say; the fix says the same thing as a correctness rule, which the dictionary supports. The fix_ja matches the fixed English."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Merriam-Webster gives only 'viruses' as the plural. The Wikipedia article 'Plural of virus' says viruses is the English plural, but 'viri'/'virii' was well attested in computer slang, so 'never' overstates it. Saying viruses is the correct plural and viri is not is accurate. The fix_ja matches the fixed English."
+    }
+   ]
+  },
+  {
+   "id": "reference:md_prefix:0",
+   "lesson": "md_prefix",
+   "where": "ja 5",
+   "claim": "イントラヴィーナス、つまり点滴は静脈の中に入るんだ",
+   "why": "The Japanese equates 'intravenous' with 'drip' (点滴). The English says an intravenous drip goes into a vein; intra- + venous means 'within a vein', and is not itself the word for a drip.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Inter- means between and intra- means within. Intercostal muscles sit between the ribs, and an intravenous drip goes into a vein. Sub- means under.",
+     "fix_ja": "インターは「間」、イントラは「中」っていう意味だよ。インターコスタル筋は肋骨の間にあって、イントラヴィーナス、つまり静脈内の点滴は静脈の中に入るんだ。サブは「下」だよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Inter- means between and intra- means within. Intercostal muscles sit between the ribs, and an intravenous drip goes into a vein. Sub- means under.",
+     "fix_ja": "インターは「間」、イントラは「中」っていう意味だよ。インターコスタル筋は肋骨の間にあって、イントラヴィーナス、つまり静脈内の点滴は静脈の中に入るんだ。サブは「下」だよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Intravenous means 'in a vein' (MSD Manual: 'Intravenous (in a vein)'). It is not the word for a drip, so the Japanese 'イントラヴィーナス、つまり点滴' does not match the English. The fix_ja (静脈内の点滴) matches the English. English text is unchanged and correct."
+    }
+   ]
+  },
+  {
+   "id": "official:md_prefix:0",
+   "lesson": "md_prefix",
+   "where": "ja 5",
+   "claim": "イントラヴィーナス、つまり点滴は静脈の中に入るんだ",
+   "why": "The English says an intravenous drip goes into a vein. The Japanese makes intravenous mean the drip itself (点滴), but intravenous means 'within a vein' (静脈内の), as in intra/ven/ous, 'pertaining to within a vein'.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Inter- means between and intra- means within. Intercostal muscles sit between the ribs, and an intravenous drip goes into a vein. Sub- means under.",
+     "fix_ja": "インターは「間」、イントラは「中」っていう意味だよ。インターコスタル筋は肋骨の間にあって、イントラヴィーナス、つまり静脈内の点滴は静脈の中に入るんだ。サブは「下」だよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Inter- means between and intra- means within. Intercostal muscles sit between the ribs, and an intravenous drip goes into a vein. Sub- means under.",
+     "fix_ja": "インターは「間」、イントラは「中」っていう意味だよ。インターコスタル筋は肋骨の間にあって、イントラヴィーナス、つまり静脈内の点滴は静脈の中に入るんだ。サブは「下」だよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same issue as reference:md_prefix:0. Intravenous = 'in a vein' (MSD Manual), so equating it with 点滴 is a translation error. The fix_ja 'イントラヴィーナス、つまり静脈内の点滴は静脈の中に入るんだ' matches the English."
+    }
+   ]
+  },
+  {
+   "id": "scholarly:md_heart:0",
+   "lesson": "md_heart",
+   "where": "beat 9",
+   "claim": "An arrhythmia is an irregular heartbeat.",
+   "why": "The MSD Manual defines arrhythmias as heartbeats that are irregular, too fast, too slow, or conducted along an abnormal pathway. So 'irregular' is only one kind. A regular but too-fast rhythm (tachycardia) or too-slow rhythm (bradycardia) is also an arrhythmia.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "An arrhythmia is an abnormal heart rhythm: the heart may beat too fast, too slow, or irregularly.",
+     "fix_ja": "アリズミアは不整脈のことで、心臓が速すぎたり、遅すぎたり、不規則に打ったりするんだ。",
+     "why": "English Wikipedia says arrhythmias are 'irregularities in the heartbeat, which may be too fast or too slow' and names tachycardia (over 100/min at rest) and bradycardia (under 60/min) as examples. Merriam-Webster gives 'an alteration in rhythm of the heartbeat either in time or force'. Japanese Wikipedia defines 不整脈 as a state where the heart rate or rhythm is not steady. So 'an irregular heartbeat' is too narrow, because it leaves out the too-fast and too-slow types. The fix matches the reference sources."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "MedlinePlus: 'An arrhythmia is a problem with the rate or rhythm of your heartbeat. Your heart beats too quickly, too slowly, or with an irregular pattern.' NHLBI uses 'irregular heartbeat' as a plain-language name but defines it the same broader way, and NHS lists fast, slow and irregular heartbeats. So the original is a loose simplification, and the fix is more accurate. The fix_ja (不整脈, too fast/too slow/irregular) matches."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "An arrhythmia is an abnormal heart rhythm: the heart may beat too fast, too slow, or irregularly.",
+     "fix_ja": "アリズミアは不整脈のことで、心臓が速すぎたり、遅すぎたり、不規則に打ったりするんだ。",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": []
+}

@@ -1,0 +1,1839 @@
+{
+ "source": "policing.json",
+ "lessons": [
+  {
+   "id": "pl_detect",
+   "ch": "Investigations",
+   "title": "Detectives and interviews",
+   "icon": "chat",
+   "blurb": "How detectives build a case, why memory can mislead, and how police interview witnesses and suspects.",
+   "blurb_ja": "刑事がどうやって事件の証拠を積み上げるのか、記憶がなぜまちがうことがあるのか、目撃者や容疑者からどう話を聞くのかを見ていこう。",
+   "beats": [
+    {
+     "text": "Detectives are officers who specialise in investigating crimes rather than patrolling. In the UK many work in CID, the Criminal Investigation Department. In Japan, detectives are called keiji.",
+     "ja": "刑事は、パトロールじゃなくて犯罪の捜査を専門にする警察官だよ。イギリスでは多くがCID、つまり犯罪捜査部で働いているんだ。日本では「刑事」って呼ばれるよね。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "刑事",
+        "keiji",
+        "detective",
+        "けいじ"
+       ],
+       [
+        "捜査",
+        "sōsa",
+        "investigation",
+        "そうさ"
+       ],
+       [
+        "容疑者",
+        "yōgisha",
+        "suspect",
+        "ようぎしゃ"
+       ],
+       [
+        "目撃者",
+        "mokugekisha",
+        "witness",
+        "もくげきしゃ"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "A case usually starts with the basics: what happened, when, where and who might be involved. Detectives gather statements, camera footage, phone records and forensic results.",
+     "ja": "捜査はたいてい基本から始まるよ。何が起きたか、いつ、どこで、だれがかかわっていそうか。刑事は、証言や防犯カメラの映像、通話の記録、科学捜査の結果を集めるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Building a case",
+      "rows": [
+       [
+        "Report",
+        "a crime is reported",
+        "#ef476f"
+       ],
+       [
+        "Gather",
+        "statements, video, forensics",
+        "#5cc8ff"
+       ],
+       [
+        "Suspects",
+        "find people, rule people out",
+        "#ffd166"
+       ],
+       [
+        "Interview",
+        "witnesses and suspects",
+        "#06d6a0"
+       ],
+       [
+        "Hand over",
+        "the file goes to prosecutors",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Good detectives keep an open mind. A well-known danger is tunnel vision: deciding too early who did it, then overlooking evidence that points somewhere else.",
+     "ja": "いい刑事は、先入観を持たないんだ。よく知られた落とし穴が「トンネル・ビジョン」。だれが犯人かを早く決めすぎて、ほかを指す証拠を見落としちゃうことだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Open mind",
+      "l1": [
+       "Test every theory",
+       "Follow all evidence",
+       "Rule people out"
+      ],
+      "t2": "Tunnel vision",
+      "l2": [
+       "Decide too early",
+       "Ignore other clues",
+       "Risk wrong person"
+      ]
+     }
+    },
+    {
+     "text": "Witness memory is fragile. The cognitive interview, developed by psychologists in the 1980s, helps witnesses recall more by letting them talk freely and mentally return to the scene.",
+     "ja": "目撃者の記憶は、こわれやすいものなんだ。1980年代に心理学者がつくった「認知面接」では、目撃者に自由に話してもらって、頭の中で現場に戻ってもらうことで、もっと思い出しやすくするんだよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Cognitive method",
+        "e": "🧠",
+        "facts": [
+         "From the 1980s",
+         "Witness talks freely",
+         "Recall the scene"
+        ],
+        "c": "#b9a4ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Line-ups must be run carefully, because honest witnesses can pick the wrong person. Mistaken identification has played a part in many wrongful convictions later overturned by DNA evidence.",
+     "ja": "面通しは、慎重にやらなきゃいけないんだ。正直な目撃者でも、ちがう人を選んじゃうことがあるからね。人ちがいは、あとでDNAの証拠でくつがえされた多くのえん罪にかかわっていたんだよ。"
+    },
+    {
+     "text": "In England and Wales, officers are trained in the PEACE model for interviews, introduced in the early 1990s. It focuses on gathering information rather than pushing for a confession.",
+     "ja": "イングランドとウェールズの警察官は、1990年代のはじめに導入された「ピース・モデル」っていう取り調べの方法を学ぶよ。自白をせまるんじゃなくて、情報を集めることに重点を置いているんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "The PEACE model",
+      "rows": [
+       [
+        "Preparation",
+        "plan the interview",
+        "#5cc8ff"
+       ],
+       [
+        "Engage and explain",
+        "build rapport, set out rules",
+        "#06d6a0"
+       ],
+       [
+        "Account",
+        "listen, clarify, challenge",
+        "#ffd166"
+       ],
+       [
+        "Closure",
+        "summarise, next steps",
+        "#ff9ecf"
+       ],
+       [
+        "Evaluation",
+        "review what was learned",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Many US agencies have used more confrontational methods, such as the Reid technique. Critics say pressure can cause false confessions; supporters say it works when used properly. Some trainers have moved to information-gathering styles.",
+     "ja": "アメリカの多くの機関では、「リード・テクニック」みたいな、もっと強く問いつめる方法が使われてきたんだ。批判する人は、圧力がうその自白を生むって言うし、支持する人は、正しく使えば効果があるって言うよ。情報を集めるスタイルに切りかえた指導者もいるんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Info-gathering",
+      "l1": [
+       "Open questions",
+       "Listen, then check",
+       "e.g. PEACE"
+      ],
+      "t2": "Confrontational",
+      "l2": [
+       "Pressing questions",
+       "Aims for a confession",
+       "e.g. Reid technique"
+      ]
+     }
+    },
+    {
+     "text": "Recording interviews helps everyone check what happened. Suspect interviews at police stations in England and Wales are recorded, and Japan has required recording since 2019 for certain serious cases, such as lay judge trials.",
+     "ja": "取り調べを録音・録画すると、何があったかをみんなが確かめられるよね。イングランドとウェールズでは、警察署での容疑者の取り調べは記録されるんだ。日本でも2019年から、裁判員裁判の事件みたいな一部の重大事件で、録音・録画が義務になったよ。"
+    },
+    {
+     "text": "False confessions do happen, especially with young or vulnerable people under stress. That's why many systems require a lawyer, or in the UK an 'appropriate adult', to support some suspects.",
+     "ja": "うその自白は、実際に起きることがあるんだ。とくに、若い人や弱い立場の人がストレスを受けているときにね。だから多くの国では、弁護士や、イギリスなら「適切な大人」が、一部の容疑者につきそうことになっているんだよ。"
+    }
+   ],
+   "quiz": [
+    [
+     "In the UK, many detectives work in the...",
+     [
+      "CID",
+      "FBI",
+      "NPA",
+      "RCMP"
+     ],
+     0,
+     "CID is the Criminal Investigation Department."
+    ],
+    [
+     "What is the Japanese word for a detective?",
+     [
+      "Kōban",
+      "Keiji",
+      "Omawari-san",
+      "Shirobai"
+     ],
+     1,
+     "Keiji (刑事) are investigating officers."
+    ],
+    [
+     "What does the PEACE model focus on?",
+     [
+      "Getting a confession fast",
+      "Keeping suspects awake",
+      "Gathering information",
+      "Avoiding all questions"
+     ],
+     2,
+     "It was introduced in England and Wales in the early 1990s."
+    ],
+    [
+     "What is 'tunnel vision' in an investigation?",
+     [
+      "Using night-vision cameras",
+      "Searching tunnels",
+      "Interviewing in a small room",
+      "Deciding too early who did it and overlooking other evidence"
+     ],
+     3,
+     "Good detectives keep an open mind."
+    ],
+    [
+     "Since 2019, Japan has required interview recording in...",
+     [
+      "all traffic cases",
+      "certain serious cases, such as lay judge trials",
+      "no cases at all",
+      "only cases involving children"
+     ],
+     1,
+     "Recording helps everyone check what happened."
+    ]
+   ]
+  },
+  {
+   "id": "pl_court",
+   "ch": "Investigations",
+   "title": "From arrest to court",
+   "icon": "scales",
+   "blurb": "An arrest is not a conviction. Follow the steps from arrest to trial in the US, the UK and Japan.",
+   "blurb_ja": "逮捕されたからといって、有罪とはかぎらないんだ。アメリカ、イギリス、日本で、逮捕から裁判までの流れをたどってみよう。",
+   "beats": [
+    {
+     "text": "An arrest is not a conviction. Arrest means police hold someone they suspect of a crime. Whether that person is guilty is decided later, usually by a court.",
+     "ja": "逮捕は有罪とはちがうんだ。逮捕っていうのは、犯罪をしたと疑われる人の身柄を、警察がおさえること。有罪かどうかは、あとでふつう裁判所が決めるんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Arrest to verdict",
+      "rows": [
+       [
+        "Arrest",
+        "police hold a suspect",
+        "#ef476f"
+       ],
+       [
+        "Questioning",
+        "interviews, evidence",
+        "#ffd166"
+       ],
+       [
+        "Charge",
+        "prosecute or not?",
+        "#5cc8ff"
+       ],
+       [
+        "Trial",
+        "both sides give evidence",
+        "#b9a4ff"
+       ],
+       [
+        "Verdict",
+        "guilty or not guilty",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Many countries share key ideas: you are presumed innocent until proven guilty, you can have a lawyer, and police can only hold you for a limited time without charge. The details vary a lot.",
+     "ja": "多くの国に共通する大事な考えがあるよ。有罪が証明されるまでは無罪と推定されること、弁護士をつけられること、起訴されないまま拘束できる時間には限りがあること。細かいところは、国によってかなりちがうけどね。"
+    },
+    {
+     "text": "In the US, the 1966 Supreme Court case Miranda v. Arizona led to the Miranda warning. Before questioning a suspect in custody, police must say they have the right to remain silent and the right to a lawyer.",
+     "ja": "アメリカでは、1966年の最高裁判所の「ミランダ対アリゾナ州」事件から、ミランダ警告が生まれたんだ。身柄を拘束した容疑者を取り調べる前に、警察は、黙っている権利と弁護士をつける権利があることを伝えなきゃいけないんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "The Miranda warning",
+      "rows": [
+       [
+        "Right to silence",
+        "you may remain silent",
+        "#5cc8ff"
+       ],
+       [
+        "Use in court",
+        "what you say can be used",
+        "#ffd166"
+       ],
+       [
+        "Right to a lawyer",
+        "before and during questions",
+        "#06d6a0"
+       ],
+       [
+        "Free lawyer",
+        "one appointed if you can't pay",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "In England and Wales, the police caution says: 'You do not have to say anything. But it may harm your defence if you do not mention when questioned something which you later rely on in court. Anything you do say may be given in evidence.'",
+     "ja": "イングランドとウェールズの警察の「警告」は、こんな内容だよ。「何も話さなくてもかまいません。でも、取り調べで言わなかったことを、あとで法廷で主張すると、弁護に不利になることがあります。話したことはすべて、証拠として使われることがあります。」"
+    },
+    {
+     "text": "Under England and Wales's PACE law of 1984, a suspect can usually be held for 24 hours without charge. A senior officer can extend this to 36 hours, and a court up to 96 hours for serious crimes.",
+     "ja": "イングランドとウェールズの1984年の法律、PACEでは、容疑者を起訴せずに拘束できるのは、ふつう24時間なんだ。上級の警察官が36時間までのばせて、重大な犯罪なら裁判所が96時間までのばせるよ。",
+     "visual": {
+      "type": "bars",
+      "title": "Holding without charge (E&W)",
+      "rows": [
+       [
+        "Normal limit",
+        24,
+        "#5cc8ff",
+        "24 hours"
+       ],
+       [
+        "Senior officer extends",
+        36,
+        "#ffd166",
+        "36 hours"
+       ],
+       [
+        "Court maximum",
+        96,
+        "#ef476f",
+        "96 hours"
+       ]
+      ],
+      "foot": "Extensions only for more serious offences"
+     }
+    },
+    {
+     "text": "In Japan, after an arrest police have up to 48 hours to send the case to a prosecutor, who then has 24 hours to ask a judge for detention. A judge can allow 10 days, plus up to 10 more.",
+     "ja": "日本では、逮捕のあと警察は48時間以内に事件を検察官に送るんだ。検察官は24時間以内に、裁判官に勾留を請求するよ。裁判官は10日間の勾留を認めることができて、さらに最大10日のばせるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Japan: arrest to charge",
+      "rows": [
+       [
+        "Police custody",
+        "up to 48 hours",
+        "#ef476f"
+       ],
+       [
+        "Prosecutor",
+        "24 hours to seek detention",
+        "#ffd166"
+       ],
+       [
+        "Detention",
+        "10 days, if a judge agrees",
+        "#5cc8ff"
+       ],
+       [
+        "Extension",
+        "up to 10 more days",
+        "#b9a4ff"
+       ],
+       [
+        "Decision",
+        "charge or not: ~23 days max",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "So a suspect can be held for up to 23 days before prosecutors decide whether to charge them. Prosecutors often decide not to charge, for example in minor cases or when the evidence is weak.",
+     "ja": "つまり、容疑者は起訴されるかどうか決まるまで、最大23日間拘束されることがあるんだ。検察官は、軽い事件や証拠が弱いときなど、起訴しないと決めることも多いよ。",
+     "visual": {
+      "type": "stat",
+      "big": "23 days",
+      "label": "max hold before charge in Japan",
+      "sub": "48 h + 24 h + 10 days + 10 days",
+      "emo": "📅",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "Of cases that go to trial in Japan, over 99% end in a guilty verdict. Supporters say this shows prosecutors only bring strong cases; critics say long detention and pressure to confess play a part. Both views are debated.",
+     "ja": "日本で裁判になった事件の99%以上が、有罪の判決になるんだ。支持する人は、検察官が証拠のしっかりした事件だけを起訴しているからだって言うよ。批判する人は、長い拘束や自白へのプレッシャーも影響しているって言うんだ。どちらの見方も議論されているよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Supporters say",
+      "l1": [
+       "Strong cases only",
+       "Careful prosecutors",
+       "Weak cases dropped"
+      ],
+      "t2": "Critics say",
+      "l2": [
+       "Long detention",
+       "Pressure to confess",
+       "Hard for the defence"
+      ]
+     }
+    },
+    {
+     "text": "Since 2009, Japan has used lay judges, or saiban-in, for serious crimes: six citizens sit with three professional judges. The US and UK use juries of ordinary citizens for many serious trials.",
+     "ja": "日本では2009年から、重大な事件に裁判員制度を使っているよ。6人の市民が、3人のプロの裁判官といっしょに判断するんだ。アメリカやイギリスでは、多くの重大な裁判で、一般の市民からなる陪審員が使われているよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Lay judges",
+        "e": "⚖️",
+        "jp": "裁判員",
+        "ro": "saiban-in",
+        "kana": "さいばんいん",
+        "facts": [
+         "Since 2009",
+         "6 citizens + 3 judges"
+        ],
+        "c": "#b9a4ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "This is general education, not legal advice. Laws change and differ by country, so if you are ever in trouble, ask for a lawyer and get advice where you are.",
+     "ja": "これは一般的な勉強のための話で、法律の助言じゃないよ。法律は変わるし、国によってちがうから、もし困ったことになったら、弁護士を呼んで、その場所での助言を受けてね。"
+    }
+   ],
+   "quiz": [
+    [
+     "In which year was Miranda v. Arizona decided?",
+     [
+      "1829",
+      "1966",
+      "1984",
+      "2009"
+     ],
+     1,
+     "It led to the Miranda warning."
+    ],
+    [
+     "In Japan, how long can a suspect be held before prosecutors decide whether to charge?",
+     [
+      "Up to 23 days",
+      "Up to 2 hours",
+      "Up to 1 year",
+      "There is no limit"
+     ],
+     0,
+     "48 hours + 24 hours + 10 days + up to 10 more days."
+    ],
+    [
+     "Under PACE, the usual limit for holding a suspect without charge is...",
+     [
+      "1 hour",
+      "7 days",
+      "24 hours",
+      "30 days"
+     ],
+     2,
+     "It can be extended for more serious offences."
+    ],
+    [
+     "How is a saiban-in panel made up?",
+     [
+      "12 citizens",
+      "1 judge only",
+      "3 police officers",
+      "6 citizens and 3 professional judges"
+     ],
+     3,
+     "Japan has used lay judges since 2009."
+    ],
+    [
+     "What does an arrest mean?",
+     [
+      "The person is guilty",
+      "Police hold a suspect; guilt is decided later",
+      "The case is closed",
+      "The person must go to prison"
+     ],
+     1,
+     "An arrest is not a conviction."
+    ]
+   ]
+  },
+  {
+   "id": "pl_join",
+   "ch": "Becoming an officer",
+   "title": "Becoming a police officer",
+   "icon": "person",
+   "blurb": "What it takes to join the police in Japan, the UK and the US: exams, police school and fitness tests.",
+   "blurb_ja": "日本、イギリス、アメリカで警察官になるには何が必要？試験、警察学校、体力テストを見てみよう。",
+   "beats": [
+    {
+     "text": "Every country has its own rules, but most police forces look for good character, good health and fitness, and the ability to pass exams and interviews.",
+     "ja": "ルールは国ごとにちがうけど、ほとんどの警察が求めるのは、まじめな人柄、健康と体力、そして試験と面接に合格する力なんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Typical requirements",
+      "rows": [
+       [
+        "Age",
+        "minimum often between 18 and 21",
+        "#5cc8ff"
+       ],
+       [
+        "Background check",
+        "criminal record, references",
+        "#ffd166"
+       ],
+       [
+        "Education",
+        "varies by country and route",
+        "#06d6a0"
+       ],
+       [
+        "Health and fitness",
+        "medical and fitness tests",
+        "#ef476f"
+       ],
+       [
+        "Exams and interviews",
+        "written tests, assessments",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "In Japan, you join a prefectural police force by passing its recruitment exam, with written tests, an essay, interviews and physical tests. Forces hire both university and high school graduates.",
+     "ja": "日本では、都道府県警察の採用試験に合格すると警察官になれるよ。筆記試験、作文、面接、体力検査があるんだ。大学を出た人も、高校を出た人も採用されるよ。"
+    },
+    {
+     "text": "New officers then live and train at a police school: about 6 months for university graduates and about 10 months for high school graduates. They study law, judo or kendo, arrest techniques and firearms.",
+     "ja": "採用されたら、警察学校で寮生活をしながら訓練するんだ。大学卒は約6か月、高校卒は約10か月。法律や、柔道か剣道、逮捕術、拳銃のあつかいを学ぶよ。",
+     "visual": {
+      "type": "bars",
+      "title": "Japan: first police school",
+      "rows": [
+       [
+        "University graduates",
+        6,
+        "#5cc8ff",
+        "~6 months"
+       ],
+       [
+        "High school graduates",
+        10,
+        "#ff9ecf",
+        "~10 months"
+       ]
+      ],
+      "foot": "Exact length varies a little by prefecture"
+     }
+    },
+    {
+     "text": "After police school, most new officers in Japan start at a kōban, learning face to face with the community, before returning to school for more training.",
+     "ja": "警察学校を出たら、日本の新人警察官のほとんどは交番から始めて、地域の人とじかにふれ合いながら仕事を覚えるんだ。そのあと、また学校に戻って研修を受けるよ。"
+    },
+    {
+     "text": "In England and Wales there are several routes: a three-year degree apprenticeship, earning a degree while paid; a two-year programme for people who already have a degree; or a policing degree before joining. Some forces also offer a non-degree route.",
+     "ja": "イングランドとウェールズには、いくつかのルートがあるよ。お給料をもらいながら学位をとる3年間の学位見習い制度、すでに学位がある人向けの2年間のプログラム、入る前に警察の学位をとるルート。学位なしのルートがある警察もあるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Ways in: England and Wales",
+      "rows": [
+       [
+        "Degree apprenticeship",
+        "3 years, paid, earn a degree",
+        "#5cc8ff"
+       ],
+       [
+        "Degree holder entry",
+        "2 years, for graduates",
+        "#06d6a0"
+       ],
+       [
+        "Pre-join degree",
+        "study policing first",
+        "#ffd166"
+       ],
+       [
+        "Non-degree route",
+        "offered by some forces",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Fitness matters. In the UK, recruits must pass a job-related fitness test: a shuttle run, often called the bleep test, where they must reach level 5.4.",
+     "ja": "体力も大事だよ。イギリスでは、仕事に関係した体力テストに合格しなきゃいけないんだ。「ビープテスト」って呼ばれる往復走で、レベル5.4まで走れれば合格なんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "5.4",
+      "label": "UK bleep test level to pass",
+      "sub": "a shuttle run in time with beeps",
+      "emo": "🏃",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "In the US, recruits attend a police academy run by a state, a region or a large department. Basic training averages about 800 hours, roughly five months, covering law, firearms, driving, defensive tactics and first aid.",
+     "ja": "アメリカでは、州や地域、大きな警察署が運営する警察学校、ポリス・アカデミーに通うよ。基礎訓練は平均で約800時間、だいたい5か月。法律、銃、運転、護身術、応急手当を学ぶんだ。"
+    },
+    {
+     "text": "After the academy, new US officers usually work alongside an experienced field training officer for several months before patrolling on their own.",
+     "ja": "アカデミーを出たあと、アメリカの新人警察官はふつう、経験豊かな指導係の警察官といっしょに数か月働いてから、ひとりでパトロールに出るんだ。"
+    },
+    {
+     "text": "Police also need many civilian staff: call handlers, crime analysts, forensic scientists and IT experts. These jobs are another way to work in policing.",
+     "ja": "警察には、警察官じゃない職員もたくさん必要なんだ。通報を受ける人、犯罪の分析をする人、科学捜査の専門家、ITの専門家なんかだよ。こういう仕事も、警察で働くもう1つの道なんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Call handler",
+        "e": "🎧",
+        "facts": [
+         "Answers 999/110 calls",
+         "Sends help"
+        ],
+        "c": "#5cc8ff"
+       },
+       {
+        "name": "Crime analyst",
+        "e": "📊",
+        "facts": [
+         "Spots crime patterns",
+         "Maps hotspots"
+        ],
+        "c": "#ffd166"
+       },
+       {
+        "name": "Forensic scientist",
+        "e": "🧪",
+        "facts": [
+         "Lab work",
+         "Reports for court"
+        ],
+        "c": "#b9a4ff"
+       }
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "In Japan, about how long is police school for university graduates?",
+     [
+      "About 2 weeks",
+      "About 6 months",
+      "About 4 years",
+      "About 10 years"
+     ],
+     1,
+     "High school graduates train for about 10 months."
+    ],
+    [
+     "How long is the police degree apprenticeship in England and Wales?",
+     [
+      "3 years",
+      "6 months",
+      "10 years",
+      "1 week"
+     ],
+     0,
+     "Recruits earn a degree while being paid."
+    ],
+    [
+     "What level must UK recruits reach on the bleep test?",
+     [
+      "Level 1",
+      "Level 20",
+      "Level 5.4",
+      "Level 12"
+     ],
+     2,
+     "It's a shuttle run in time with beeps."
+    ],
+    [
+     "What usually happens after a US recruit finishes the academy?",
+     [
+      "They become police chief",
+      "They retire",
+      "They go to university",
+      "They work with a field training officer"
+     ],
+     3,
+     "For several months before patrolling alone."
+    ],
+    [
+     "Where do most new officers in Japan start after police school?",
+     [
+      "At the National Police Agency",
+      "At a kōban",
+      "Abroad",
+      "In a forensic lab"
+     ],
+     1,
+     "They learn face to face with the community."
+    ]
+   ]
+  },
+  {
+   "id": "pl_roles",
+   "ch": "Becoming an officer",
+   "title": "Specialist roles and wellbeing",
+   "icon": "paw",
+   "blurb": "Police dogs, horses, white motorbikes, cyber detectives and negotiators, plus the real stress of the job and how officers are supported.",
+   "blurb_ja": "警察犬、騎馬隊、白バイ、サイバー捜査官、交渉人。それに、この仕事の本当のストレスと、警察官をどう支えているかも見ていこう。",
+   "beats": [
+    {
+     "text": "After some years on patrol, many officers move into specialist units. Each one needs extra training and its own special skills.",
+     "ja": "何年かパトロールを経験したあと、多くの警察官は専門の部隊に移るんだ。どの部隊でも、追加の訓練と、その部隊ならではの技術が必要なんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Specialist units",
+      "rows": [
+       [
+        "Dog units",
+        "tracking, detection",
+        "#ffd166"
+       ],
+       [
+        "Mounted",
+        "horses for crowds",
+        "#ff9ecf"
+       ],
+       [
+        "Traffic",
+        "roads and crashes",
+        "#5cc8ff"
+       ],
+       [
+        "Cybercrime",
+        "crime online",
+        "#b9a4ff"
+       ],
+       [
+        "Negotiators",
+        "crisis talks",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Police dogs, or K-9 units, use their amazing noses to track people, find missing persons and sniff out drugs or explosives. A dog's sense of smell is far stronger than ours.",
+     "ja": "警察犬、ケーナインとも呼ばれるチームは、すごい鼻を使って、人のあとを追ったり、行方不明の人を見つけたり、麻薬や爆発物をかぎ当てたりするよ。犬のにおいの感覚は、人間よりずっとすぐれているんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Police dog",
+        "e": "🐕",
+        "jp": "警察犬",
+        "ro": "keisatsuken",
+        "kana": "けいさつけん",
+        "facts": [
+         "Tracks people",
+         "Sniffs out drugs"
+        ],
+        "c": "#ffd166"
+       }
+      ]
+     }
+    },
+    {
+     "text": "In Japan, some police dogs are owned and trained by the police, while others belong to private owners or trainers. These pass a test each year and are called in when needed.",
+     "ja": "日本では、警察が自分で飼って訓練している警察犬と、一般の飼い主や訓練士の犬がいるんだ。後のほうは毎年の審査に合格して、必要なときに出動するんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "直轄警察犬",
+        "chokkatsu keisatsuken",
+        "police-owned dog",
+        "ちょっかつけいさつけん"
+       ],
+       [
+        "嘱託警察犬",
+        "shokutaku keisatsuken",
+        "privately owned dog",
+        "しょくたくけいさつけん"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Mounted police ride horses. Sitting high up, officers can see over crowds and be seen from far away, which helps at big events. London's Met still has a mounted branch.",
+     "ja": "騎馬警察は、馬に乗る警察だよ。高いところにいるから、人ごみの向こうまで見えて、遠くからも見つけてもらえる。大きなイベントで役に立つんだ。ロンドンの首都警察には今も騎馬隊があるよ。"
+    },
+    {
+     "text": "Traffic officers enforce road laws, investigate serious crashes and escort VIP convoys. In Japan, traffic officers on white motorbikes are nicknamed shirobai, 'white bikes'.",
+     "ja": "交通の警察官は、道路のルールを取りしまって、大きな事故を調べて、要人の車列を護衛するよ。日本では、白いオートバイに乗る交通の警察官を「白バイ」って呼ぶよね。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Shirobai",
+        "e": "🏍️",
+        "jp": "白バイ",
+        "ro": "shirobai",
+        "kana": "しろばい",
+        "facts": [
+         "White police bikes",
+         "Traffic patrols"
+        ],
+        "c": "#eef3ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Cybercrime units tackle online fraud, hacking and ransomware. In 2022, Japan's National Police Agency set up a national cyber unit to investigate serious cyberattacks.",
+     "ja": "サイバー犯罪の部隊は、ネット詐欺やハッキング、ランサムウェアに立ち向かうよ。2022年には、日本の警察庁が、重大なサイバー攻撃を捜査する国の部隊をつくったんだ。"
+    },
+    {
+     "text": "Forensic scientists are often civilian experts rather than officers. In Japan, each prefectural police has a forensic science lab, nicknamed Kasōken, and there is a national research institute too.",
+     "ja": "科学捜査の専門家は、警察官じゃない職員であることが多いんだ。日本では、各都道府県警察に「科捜研」こと科学捜査研究所があって、国の研究所の科学警察研究所もあるよ。"
+    },
+    {
+     "text": "Crisis negotiators talk with people in hostage situations or who are threatening to harm themselves. Their main tools are patience and active listening, showing they understand in order to calm things down.",
+     "ja": "交渉人は、人質事件や、自分を傷つけようとしている人と話をするんだ。いちばんの道具は、根気と「積極的傾聴」。相手の気持ちをわかっていると伝えて、状況を落ち着かせるんだよ。"
+    },
+    {
+     "text": "Policing can be very stressful. Officers see accidents, violence and death, work night shifts and face danger. Studies find higher rates of PTSD among police than in the general population.",
+     "ja": "警察の仕事は、とてもストレスが大きいことがあるんだ。事故や暴力、死を目にするし、夜勤もあるし、危険にもさらされる。研究では、警察官は一般の人よりPTSDになる割合が高いってわかっているよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Sources of stress",
+      "rows": [
+       [
+        "Trauma",
+        "accidents, violence, death",
+        "#ef476f"
+       ],
+       [
+        "Shift work",
+        "nights, broken sleep",
+        "#b9a4ff"
+       ],
+       [
+        "Danger",
+        "threats and assaults",
+        "#ffd166"
+       ],
+       [
+        "Pressure",
+        "public scrutiny, paperwork",
+        "#8d98b3"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Many forces now offer counselling, peer support and regular trauma check-ins. The UK has a National Police Wellbeing Service, and talking openly about mental health is increasingly encouraged.",
+     "ja": "今では多くの警察が、カウンセリングや仲間どうしのサポート、定期的な心のチェックを用意しているよ。イギリスには「国家警察ウェルビーイング・サービス」があって、心の健康についてオープンに話すことが、どんどんすすめられているんだ。"
+    }
+   ],
+   "quiz": [
+    [
+     "Why are mounted police useful at big events?",
+     [
+      "Horses are faster than cars",
+      "Officers can see over crowds and be seen",
+      "Horses can smell drugs",
+      "They need no training"
+     ],
+     1,
+     "Sitting high up helps with crowds."
+    ],
+    [
+     "What are Japan's traffic motorbike officers nicknamed?",
+     [
+      "Shirobai",
+      "Kōban",
+      "Keiji",
+      "Kasōken"
+     ],
+     0,
+     "Shirobai means 'white bike'."
+    ],
+    [
+     "What is a crisis negotiator's main tool?",
+     [
+      "Loud orders",
+      "A police dog",
+      "Patience and active listening",
+      "A fast car"
+     ],
+     2,
+     "Showing understanding helps calm things down."
+    ],
+    [
+     "What is Kasōken?",
+     [
+      "A police dog breed",
+      "A martial art",
+      "A traffic law",
+      "A prefectural forensic science lab"
+     ],
+     3,
+     "Each prefectural police has one."
+    ],
+    [
+     "In which year did Japan's National Police Agency set up a national cyber unit?",
+     [
+      "1874",
+      "2022",
+      "1990",
+      "2009"
+     ],
+     1,
+     "It investigates serious cyberattacks."
+    ]
+   ]
+  },
+  {
+   "id": "pl_rights",
+   "ch": "Rights and safety",
+   "title": "If police stop you",
+   "icon": "check",
+   "blurb": "Stopped by the police? Here's general advice that helps almost anywhere, plus key differences in the US, the UK and Japan.",
+   "blurb_ja": "警察に呼び止められたら？どこでも役立つ一般的なアドバイスと、アメリカ、イギリス、日本のちがいを見てみよう。",
+   "beats": [
+    {
+     "text": "What should you do if police stop you? Laws differ by country, so this is general education, not legal advice. But a few tips help almost everywhere.",
+     "ja": "警察に呼び止められたらどうする？法律は国によってちがうから、これは一般的な勉強のための話で、法律の助言じゃないよ。でも、ほとんどどこでも役立つコツがあるんだ。"
+    },
+    {
+     "text": "Stay calm and polite. Keep your hands where officers can see them, don't run, and don't physically resist, even if you think the stop is unfair. You can complain or challenge it later.",
+     "ja": "落ち着いて、ていねいにね。手は警察官に見えるところに置いて、走らないこと。たとえ不公平だと思っても、体で抵抗しちゃだめだよ。苦情や異議申し立ては、あとからできるからね。",
+     "visual": {
+      "type": "steps",
+      "title": "If police stop you",
+      "rows": [
+       [
+        "Stay calm",
+        "hands visible, no sudden moves",
+        "#5cc8ff"
+       ],
+       [
+        "Be polite",
+        "don't argue or resist",
+        "#06d6a0"
+       ],
+       [
+        "Ask",
+        "why am I stopped? am I free to go?",
+        "#ffd166"
+       ],
+       [
+        "Know your rights",
+        "silence, a lawyer: varies",
+        "#b9a4ff"
+       ],
+       [
+        "Note details",
+        "names, numbers, time, place",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "You can usually ask why you've been stopped and whether you are free to go. If you are not being detained, you can generally leave calmly.",
+     "ja": "ふつうは、なぜ呼び止められたのか、行ってもいいのかを聞くことができるよ。拘束されていないなら、たいていは落ち着いてその場を離れていいんだ。"
+    },
+    {
+     "text": "In the US, you have the right to remain silent, but you should say out loud that you are using it. You can refuse consent to a search, though police may still search if the law allows. If arrested, ask for a lawyer.",
+     "ja": "アメリカでは黙っている権利があるけど、その権利を使うことを、声に出して伝えたほうがいいよ。捜索に同意しないこともできるけど、法律が認めていれば警察は捜索できるんだ。逮捕されたら、弁護士を求めてね。"
+    },
+    {
+     "text": "In the UK, an officer who stops and searches you must tell you their name and police station, what they're looking for and why, and that you can get a record of the search.",
+     "ja": "イギリスでは、呼び止めて持ち物を調べる警察官は、自分の名前と所属の警察署、何を探しているのか、その理由、そして検査の記録をもらえることを伝えなきゃいけないんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "UK search: officers must say",
+      "rows": [
+       [
+        "Name",
+        "and their police station",
+        "#5cc8ff"
+       ],
+       [
+        "Object",
+        "what they're looking for",
+        "#06d6a0"
+       ],
+       [
+        "Grounds",
+        "why they suspect you",
+        "#ffd166"
+       ],
+       [
+        "Record",
+        "that you can get a copy",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "In Japan, officers may stop you for questions, called shokumu shitsumon, and may ask to look in your bag. Under the law this is voluntary, but officers may keep politely asking.",
+     "ja": "日本では、警察官が「職務質問」で話しかけてきて、かばんの中を見せてほしいとたのむこともあるよ。法律上は任意なんだけど、断っても警察官がていねいに何度もお願いしてくることがあるんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "職務質問",
+        "shokumu shitsumon",
+        "police questioning",
+        "しょくむしつもん"
+       ],
+       [
+        "任意",
+        "nin'i",
+        "voluntary",
+        "にんい"
+       ],
+       [
+        "在留カード",
+        "zairyū kādo",
+        "residence card",
+        "ざいりゅうかーど"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Foreign residents in Japan must carry their residence card, and short-term visitors must carry their passport. You must show it if an officer asks.",
+     "ja": "日本に住む外国人は在留カードを、短期の旅行者はパスポートを、いつも持ち歩かなきゃいけないんだ。警察官に求められたら、見せる必要があるよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Carry your ID",
+        "e": "🪪",
+        "facts": [
+         "Residents: zairyū card",
+         "Visitors: passport"
+        ],
+        "c": "#5cc8ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "If arrested, you generally have the right to a lawyer. In Japan, you can ask for a duty lawyer, a tōban bengoshi, who will visit you once for free.",
+     "ja": "逮捕されたら、ふつうは弁護士をつける権利があるよ。日本では「当番弁護士」を呼ぶことができて、1回は無料で会いに来てくれるんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Duty lawyer",
+        "e": "💼",
+        "jp": "当番弁護士",
+        "ro": "tōban bengoshi",
+        "kana": "とうばんべんごし",
+        "facts": [
+         "Ask after arrest",
+         "First visit is free"
+        ],
+        "c": "#b9a4ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Afterwards, write down officers' names or badge numbers, the time and the place. If you think you were treated unfairly, you can complain to the police force or an independent body.",
+     "ja": "あとで、警察官の名前やバッジの番号、時間と場所をメモしておこう。不公平にあつかわれたと思ったら、その警察や独立した機関に苦情を出すことができるよ。"
+    }
+   ],
+   "quiz": [
+    [
+     "If you think a police stop is unfair, what's the wise thing to do?",
+     [
+      "Run away",
+      "Stay calm, don't resist, and challenge it later",
+      "Push the officer away",
+      "Shout at the officer"
+     ],
+     1,
+     "You can complain or challenge it afterwards."
+    ],
+    [
+     "In the US, how should you use your right to remain silent?",
+     [
+      "Say out loud that you are using it",
+      "Just walk away",
+      "Write it on paper only",
+      "You have no such right"
+     ],
+     0,
+     "Say it clearly, and ask for a lawyer if arrested."
+    ],
+    [
+     "In the UK, an officer who searches you must tell you...",
+     [
+      "their home address",
+      "their salary",
+      "their name, station, and what they're looking for and why",
+      "nothing at all"
+     ],
+     2,
+     "You can also get a record of the search."
+    ],
+    [
+     "What must short-term visitors to Japan carry?",
+     [
+      "A driving licence",
+      "A residence card",
+      "A student card",
+      "Their passport"
+     ],
+     3,
+     "Foreign residents carry their residence card instead."
+    ],
+    [
+     "In Japan, what is a tōban bengoshi?",
+     [
+      "A detective",
+      "A duty lawyer who visits once for free",
+      "A judge",
+      "A police dog"
+     ],
+     1,
+     "You can ask for one after an arrest."
+    ]
+   ]
+  },
+  {
+   "id": "pl_help",
+   "ch": "Rights and safety",
+   "title": "Calling for help",
+   "icon": "phone",
+   "blurb": "Emergency numbers differ around the world. Learn the key ones, and exactly what to say when you call.",
+   "blurb_ja": "緊急通報の番号は、世界でちがうんだ。大事な番号と、電話したときに何を言えばいいかを覚えよう。",
+   "beats": [
+    {
+     "text": "Knowing the emergency number can save a life, and it isn't the same everywhere. Some countries use one number for everything; others split police from fire and ambulance.",
+     "ja": "緊急通報の番号を知っていると、命を救えることがあるんだ。でも、どこでも同じじゃないよ。1つの番号で全部つながる国もあれば、警察と消防・救急で番号が分かれている国もあるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Emergency numbers",
+      "rows": [
+       [
+        "Japan",
+        "110 police, 119 fire/ambulance",
+        "#ef476f"
+       ],
+       [
+        "US and Canada",
+        "911 for everything",
+        "#5cc8ff"
+       ],
+       [
+        "UK",
+        "999 (112 also works)",
+        "#b9a4ff"
+       ],
+       [
+        "European Union",
+        "112 everywhere",
+        "#ffd166"
+       ],
+       [
+        "Australia",
+        "000",
+        "#06d6a0"
+       ],
+       [
+        "South Korea",
+        "112 police, 119 fire/ambulance",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Japan uses 110 for police, 119 for fire and ambulance, and 118 for emergencies at sea. People say 110 as hyaku-tō-ban, using tō, the native Japanese word for ten.",
+     "ja": "日本は、警察が110番、消防と救急が119番、海の事故は118番だよ。110番は「ひゃくとおばん」って読むんだ。「とお」は、10の和語の読み方なんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "110番",
+        "hyakutōban",
+        "police emergency",
+        "ひゃくとおばん"
+       ],
+       [
+        "119番",
+        "hyakujūkyūban",
+        "fire and ambulance",
+        "ひゃくじゅうきゅうばん"
+       ],
+       [
+        "118番",
+        "hyakujūhachiban",
+        "emergencies at sea",
+        "ひゃくじゅうはちばん"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "112 is the emergency number across the European Union, and in many other countries mobile phones will also connect 112 to local emergency services.",
+     "ja": "112番はEU全体の緊急通報番号で、ほかの多くの国でも、携帯電話から112番にかけると、その国の緊急サービスにつながるんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "112",
+      "label": "emergency number across the EU",
+      "sub": "also works on many mobiles elsewhere",
+      "emo": "🇪🇺",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "When you call, the operator will ask questions. In Japan, a 110 operator often starts by asking, 'Jiken desu ka, jiko desu ka?', meaning 'Is it an incident or an accident?'",
+     "ja": "電話すると、受付の人が質問してくるよ。日本の110番では、よく最初に「事件ですか、事故ですか？」って聞かれるんだ。"
+    },
+    {
+     "text": "Be ready to tell them where you are, what is happening, whether anyone is hurt or has a weapon, and what the people or vehicles look like and which way they went.",
+     "ja": "伝えることを準備しておこう。どこにいるか、何が起きているか、けが人や武器を持った人がいるか、それに人や車の特徴と、どっちへ行ったかだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "What to tell them",
+      "rows": [
+       [
+        "Where",
+        "address or landmarks",
+        "#ef476f"
+       ],
+       [
+        "What",
+        "what is happening now",
+        "#ffd166"
+       ],
+       [
+        "Who",
+        "anyone hurt? any weapons?",
+        "#5cc8ff"
+       ],
+       [
+        "Describe",
+        "people, cars, direction",
+        "#b9a4ff"
+       ],
+       [
+        "Stay on the line",
+        "answer and follow advice",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Location matters most. If you don't know the address, describe landmarks, shop names or station exits. In Japan, many utility poles have plates showing the local address.",
+     "ja": "いちばん大事なのは場所だよ。住所がわからなければ、目印やお店の名前、駅の出口を伝えよう。日本では、電柱に住所の書かれた札がついていることが多いんだ。"
+    },
+    {
+     "text": "Stay on the line until you're told you can hang up. Operators can give life-saving instructions while help is on the way.",
+     "ja": "切っていいと言われるまで、電話を切らないでね。助けが向かっているあいだに、受付の人が命を救うための指示をくれることがあるんだ。"
+    },
+    {
+     "text": "If you can't speak safely, there are options. In the UK, call 999 from a mobile and press 55 when prompted. In many US areas you can text 911, and Japan has a 110 app for people who find calling hard.",
+     "ja": "安全に話せないときにも方法があるよ。イギリスでは携帯から999番にかけて、案内が流れたら55を押すんだ。アメリカの多くの地域では911番にメッセージを送れるし、日本には電話がむずかしい人のための110番アプリがあるよ。"
+    },
+    {
+     "text": "For non-urgent matters, use a non-emergency number so emergency lines stay free: 101 in the UK, #9110 in Japan for police advice, and local non-emergency numbers in the US.",
+     "ja": "急ぎじゃないことは、緊急じゃない番号を使って、緊急の回線をあけておこう。イギリスは101番、日本の警察相談は＃9110、アメリカでは地域ごとの番号があるよ。",
+     "visual": {
+      "type": "stat",
+      "big": "#9110",
+      "label": "Japan's police advice line",
+      "sub": "for worries that aren't emergencies",
+      "emo": "📱",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "Never make prank calls. Fake emergency calls tie up lines that someone else may desperately need, and in many countries they are a crime.",
+     "ja": "いたずら電話は、ぜったいにだめだよ。うその緊急通報は、ほかの人が本当に必要としている回線をふさいじゃうし、多くの国では犯罪なんだ。"
+    }
+   ],
+   "quiz": [
+    [
+     "In Japan, what number do you call for an ambulance?",
+     [
+      "110",
+      "119",
+      "911",
+      "999"
+     ],
+     1,
+     "119 is for fire and ambulance; 110 is for police."
+    ],
+    [
+     "Which emergency number is used across the European Union?",
+     [
+      "112",
+      "000",
+      "911",
+      "110"
+     ],
+     0,
+     "It also works on many mobiles elsewhere."
+    ],
+    [
+     "What is the most important thing to tell an operator?",
+     [
+      "Your favourite colour",
+      "Your school grades",
+      "Where you are",
+      "The weather"
+     ],
+     2,
+     "Location matters most."
+    ],
+    [
+     "In the UK, if you can't speak on a 999 call from a mobile, you can...",
+     [
+      "hang up at once",
+      "dial 101 instead",
+      "shout louder",
+      "press 55 when prompted"
+     ],
+     3,
+     "This tells the operator you need help."
+    ],
+    [
+     "What is Japan's non-emergency police advice number?",
+     [
+      "118",
+      "999",
+      "#9110",
+      "000"
+     ],
+     2,
+     "It keeps 110 free for emergencies."
+    ]
+   ]
+  },
+  {
+   "id": "pl_account",
+   "ch": "Rights and safety",
+   "title": "Accountability and debates",
+   "icon": "ballot",
+   "blurb": "Police hold real power, so societies build ways to check it. Let's look fairly at body cameras, oversight bodies and the big debates.",
+   "blurb_ja": "警察は大きな力を持っているから、社会はそれをチェックするしくみをつくっているんだ。ボディカメラや監視機関、大きな議論を、公平に見てみよう。",
+   "beats": [
+    {
+     "text": "Police have strong powers, so societies build ways to check how they're used. This is called accountability, and how best to do it is a lively public debate.",
+     "ja": "警察は強い権限を持っているから、社会はそれがどう使われているかをチェックするしくみをつくっているんだ。これを「説明責任」っていって、いちばんいいやり方については、活発な議論があるよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Holding police to account",
+      "rows": [
+       [
+        "Courts",
+        "rule on police actions",
+        "#b9a4ff"
+       ],
+       [
+        "Oversight bodies",
+        "investigate complaints",
+        "#5cc8ff"
+       ],
+       [
+        "Elected officials",
+        "set budgets and priorities",
+        "#ffd166"
+       ],
+       [
+        "Media and public",
+        "scrutiny and feedback",
+        "#06d6a0"
+       ],
+       [
+        "Cameras",
+        "record what happened",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Community policing means officers working closely with local people to solve problems together. Japan's kōban and Britain's neighbourhood policing teams are well-known examples.",
+     "ja": "コミュニティ・ポリシングは、警察官が地域の人と近くで協力して、いっしょに問題を解決するやり方だよ。日本の交番や、イギリスの地域警察チームが、よく知られた例なんだ。"
+    },
+    {
+     "text": "Body-worn cameras record what officers see and hear, and are now common in the UK and US. Supporters say they protect both public and officers; research on how much they change behaviour has found mixed results.",
+     "ja": "ボディカメラは、警察官が見たり聞いたりしたことを記録するもので、イギリスやアメリカでは今では一般的なんだ。市民も警察官も守れるっていう人がいる一方で、行動がどれくらい変わるかについての研究結果は、まちまちなんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Supporters say",
+      "l1": [
+       "Clear record",
+       "Protects officers too",
+       "Evidence for court"
+      ],
+      "t2": "Questions raised",
+      "l2": [
+       "Privacy",
+       "When to switch on",
+       "Mixed study results"
+      ]
+     }
+    },
+    {
+     "text": "Independent bodies look into serious complaints. In England and Wales it's the Independent Office for Police Conduct, the IOPC. In Japan, public safety commissions oversee the police, and some US cities have civilian review boards.",
+     "ja": "重大な苦情は、独立した機関が調べるよ。イングランドとウェールズではIOPC、つまり独立警察行動監視局。日本では公安委員会が警察を管理していて、アメリカのいくつかの都市には市民の審査委員会があるんだ。"
+    },
+    {
+     "text": "Rules on use of force usually say it must be necessary and proportionate. Many countries now put more emphasis on de-escalation training: calming situations down before they turn violent.",
+     "ja": "力の使い方のルールは、ふつう「必要で、つり合っていること」を求めているよ。今では多くの国が、暴力になる前に状況を落ち着かせる「ディエスカレーション」の訓練に力を入れているんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "De-escalation",
+        "e": "🕊️",
+        "facts": [
+         "Slow things down",
+         "Talk, listen, wait"
+        ],
+        "c": "#06d6a0"
+       }
+      ]
+     }
+    },
+    {
+     "text": "In the US especially, people disagree about reform. Some argue for shifting money toward mental health and social services; others argue for more officers and resources. Many proposals sit in between.",
+     "ja": "とくにアメリカでは、改革について意見が分かれているよ。お金を心のケアや福祉サービスに回すべきだっていう人もいれば、警察官や予算をもっと増やすべきだっていう人もいる。その間にある提案もたくさんあるんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Some argue",
+      "l1": [
+       "More social services",
+       "Health workers respond",
+       "Smaller police role"
+      ],
+      "t2": "Others argue",
+      "l2": [
+       "More officers",
+       "More resources",
+       "Faster response"
+      ]
+     }
+    },
+    {
+     "text": "One area of wide interest is mental health crises. Some places send health workers with, or instead of, police. In England, the 'Right Care, Right Person' approach aims to get people the right service.",
+     "ja": "多くの人が注目しているのが、心の危機への対応なんだ。警察といっしょに、または警察のかわりに、医療の専門家を送る地域もあるよ。イングランドの「ライト・ケア、ライト・パーソン」は、その人に合ったサービスにつなぐことをめざしているんだ。"
+    },
+    {
+     "text": "Trust in police varies between communities and countries. In the UK, for example, stop and search is debated: some say it takes weapons off the streets, while others worry it is used unequally and harms trust.",
+     "ja": "警察への信頼は、地域や国によってちがうんだ。たとえばイギリスでは、呼び止めて持ち物を調べる「ストップ・アンド・サーチ」が議論になっているよ。武器を街からなくせるっていう人もいれば、不公平に使われて信頼をそこなうって心配する人もいるんだ。"
+    },
+    {
+     "text": "Debates about policing involve real trade-offs between safety, freedom, cost and fairness. Thoughtful people disagree, so it's worth hearing different views and looking at the evidence.",
+     "ja": "警察についての議論には、安全、自由、お金、公平さのあいだの、本当の選択がかかわっているんだ。よく考える人どうしでも意見が分かれるから、いろんな意見を聞いて、証拠を見ることが大切だよ。",
+     "visual": {
+      "type": "steps",
+      "title": "What debates weigh up",
+      "rows": [
+       [
+        "Safety",
+        "protecting people from harm",
+        "#ef476f"
+       ],
+       [
+        "Freedom",
+        "privacy and civil rights",
+        "#5cc8ff"
+       ],
+       [
+        "Cost",
+        "public money and staff",
+        "#ffd166"
+       ],
+       [
+        "Fairness",
+        "equal treatment for all",
+        "#06d6a0"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What is community policing?",
+     [
+      "Police working closely with local people to solve problems",
+      "Police living together in one building",
+      "Only using cameras",
+      "Letting citizens make all arrests"
+     ],
+     0,
+     "Kōban and neighbourhood teams are examples."
+    ],
+    [
+     "What has research found about body cameras' effect on behaviour?",
+     [
+      "They solve every problem",
+      "They have no uses at all",
+      "Mixed results",
+      "They are banned everywhere"
+     ],
+     2,
+     "Supporters and critics both point to evidence."
+    ],
+    [
+     "Which body looks into serious police complaints in England and Wales?",
+     [
+      "The FBI",
+      "The IOPC",
+      "Interpol",
+      "The RCMP"
+     ],
+     1,
+     "The Independent Office for Police Conduct."
+    ],
+    [
+     "What does 'de-escalation' mean?",
+     [
+      "Using more force sooner",
+      "Taking the stairs",
+      "Hiring more officers",
+      "Calming situations down before they turn violent"
+     ],
+     3,
+     "Many countries now train officers in it."
+    ],
+    [
+     "Use-of-force rules usually say force must be...",
+     [
+      "necessary and proportionate",
+      "as strong as possible",
+      "used first, questions later",
+      "never recorded"
+     ],
+     0,
+     "Force should match the situation."
+    ]
+   ]
+  },
+  {
+   "id": "pl_words",
+   "ch": "Rights and safety",
+   "title": "Japanese police words",
+   "icon": "lang",
+   "blurb": "Learn handy Japanese words for police, kōban, 110 and lost property, so you'll know what to say in Japan.",
+   "blurb_ja": "警察、交番、110番、落とし物。日本で役立つ警察の言葉を覚えて、いざというときに使えるようにしよう。",
+   "beats": [
+    {
+     "text": "Let's learn some Japanese police words! They're useful if you live in or visit Japan, and you'll hear them in the news and in dramas too.",
+     "ja": "警察の日本語を覚えよう！日本に住んだり旅行したりするときに役立つし、ニュースやドラマでもよく聞くよ。"
+    },
+    {
+     "text": "Keisatsu means police, and a police officer is a keisatsukan. People often say omawari-san, a friendly word that comes from officers going around on patrol.",
+     "ja": "「警察」はポリス、ポリス・オフィサーは「警察官」だよ。よく「お巡りさん」とも言うね。パトロールで町を回ることから来た、親しみをこめた呼び方なんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "警察",
+        "keisatsu",
+        "police",
+        "けいさつ"
+       ],
+       [
+        "警察官",
+        "keisatsukan",
+        "police officer",
+        "けいさつかん"
+       ],
+       [
+        "お巡りさん",
+        "omawari-san",
+        "officer (friendly)",
+        "おまわりさん"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "A kōban is a police box, a chūzaisho is a rural residential post, and a keisatsusho is a full police station that looks after the kōban in its area.",
+     "ja": "「交番」は街の小さな警察の拠点、「駐在所」はいなかの住みこみの拠点、「警察署」は、その地域の交番をまとめる大きな警察署だよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "交番",
+        "kōban",
+        "police box",
+        "こうばん"
+       ],
+       [
+        "駐在所",
+        "chūzaisho",
+        "rural police post",
+        "ちゅうざいしょ"
+       ],
+       [
+        "警察署",
+        "keisatsusho",
+        "police station",
+        "けいさつしょ"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "For emergencies, remember hyaku-tō-ban, 110, for police. Jiken means an incident or crime, and jiko means an accident: the first thing the operator asks about.",
+     "ja": "緊急のときは、警察の「110番」を覚えておこう。「事件」はインシデントや犯罪、「事故」はアクシデントのこと。受付の人が最初に聞いてくることだね。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "110番",
+        "hyakutōban",
+        "police emergency call",
+        "ひゃくとおばん"
+       ],
+       [
+        "事件",
+        "jiken",
+        "incident, crime",
+        "じけん"
+       ],
+       [
+        "事故",
+        "jiko",
+        "accident",
+        "じこ"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Otoshimono means something you've dropped or lost, and wasuremono is something you left behind, like an umbrella on a train. Many lost things are handed in at kōban.",
+     "ja": "「落とし物」は落としたりなくしたりした物、「忘れ物」は電車のかさみたいに、置き忘れた物のことだよ。なくした物の多くは、交番に届けられるんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "落とし物",
+        "otoshimono",
+        "lost or dropped item",
+        "おとしもの"
+       ],
+       [
+        "忘れ物",
+        "wasuremono",
+        "item left behind",
+        "わすれもの"
+       ],
+       [
+        "財布",
+        "saifu",
+        "wallet",
+        "さいふ"
+       ],
+       [
+        "拾う",
+        "hirou",
+        "to pick up, find",
+        "ひろう"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Useful phrases: 'Tasukete!' means 'Help!', and 'Dorobō!' means 'Thief!'. At a kōban, try 'Saifu o otoshimashita', which means 'I lost my wallet'.",
+     "ja": "便利なフレーズだよ。「助けて！」はヘルプ、「泥棒！」はシーフ。交番では「財布を落としました」って言ってみてね。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "助けて",
+        "tasukete",
+        "Help!",
+        "たすけて"
+       ],
+       [
+        "泥棒",
+        "dorobō",
+        "thief",
+        "どろぼう"
+       ],
+       [
+        "財布を落としました",
+        "saifu o otoshimashita",
+        "I lost my wallet",
+        "さいふをおとしました"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Asking the way is one of the most common reasons people visit a kōban. Say 'Michi o oshiete kudasai', 'Please tell me the way', and show the place on your phone.",
+     "ja": "道を聞くのは、交番に行くいちばんよくある理由の1つなんだ。「道を教えてください」って言って、スマホで行きたい場所を見せてみよう。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "道",
+        "michi",
+        "road, way",
+        "みち"
+       ],
+       [
+        "道を教えてください",
+        "michi o oshiete kudasai",
+        "Please tell me the way",
+        "みちをおしえてください"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "In news and dramas you'll hear keiji for a detective, taiho for an arrest, shirobai for the white traffic motorbikes and keisatsuken for a police dog.",
+     "ja": "ニュースやドラマでは、捜査をする警察官の「刑事」、アレストの「逮捕」、交通の白いオートバイの「白バイ」、それに「警察犬」なんて言葉もよく聞くよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "刑事",
+        "keiji",
+        "detective",
+        "けいじ"
+       ],
+       [
+        "逮捕",
+        "taiho",
+        "arrest",
+        "たいほ"
+       ],
+       [
+        "白バイ",
+        "shirobai",
+        "white police motorbike",
+        "しろばい"
+       ],
+       [
+        "警察犬",
+        "keisatsuken",
+        "police dog",
+        "けいさつけん"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Great job! Now you know how police work around the world, how cases are solved, and what to do if you need help. Stay safe, and be kind to your local omawari-san!",
+     "ja": "よくがんばったね！これで、世界の警察のしくみや、事件の解決のしかた、助けが必要なときにどうするかがわかったね。安全に気をつけて、地域のお巡りさんにもやさしくしてね！"
+    }
+   ],
+   "quiz": [
+    [
+     "What does 'omawari-san' mean?",
+     [
+      "A detective",
+      "A friendly word for a police officer",
+      "A police dog",
+      "A fire engine"
+     ],
+     1,
+     "It comes from officers going around on patrol."
+    ],
+    [
+     "What is an 'otoshimono'?",
+     [
+      "A lost or dropped item",
+      "A police station",
+      "A crime",
+      "A thief"
+     ],
+     0,
+     "Many lost things are handed in at kōban."
+    ],
+    [
+     "How do people say 110 in Japanese?",
+     [
+      "Hyaku-jū-kyū-ban",
+      "Ichi-ichi-zero",
+      "Hyaku-tō-ban",
+      "Hyaku-jū-hachi-ban"
+     ],
+     2,
+     "Tō is the native Japanese word for ten."
+    ],
+    [
+     "What does 'Saifu o otoshimashita' mean?",
+     [
+      "Help me!",
+      "Where is the station?",
+      "Thank you very much",
+      "I lost my wallet"
+     ],
+     3,
+     "Saifu means wallet."
+    ],
+    [
+     "What is a 'keisatsusho'?",
+     [
+      "A police box",
+      "A full police station",
+      "A police dog",
+      "A residence card"
+     ],
+     1,
+     "It looks after the kōban in its area."
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "file": "merchant_2",
+ "role": "reference",
+ "lessons": {
+  "mc_stock": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Reorder_point",
+    "https://en.wikipedia.org/wiki/Lean_manufacturing",
+    "https://en.wikipedia.org/wiki/Point_of_sale",
+    "https://ja.wikipedia.org/wiki/棚卸資産",
+    "https://ja.wikipedia.org/wiki/ジャストインタイム生産システム",
+    "https://ja.wikipedia.org/wiki/販売時点情報管理",
+    "https://www.merriam-webster.com/dictionary/inventory",
+    "https://www.merriam-webster.com/dictionary/just-in-time"
+   ],
+   "flags": []
+  },
+  "mc_books": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Double-entry_bookkeeping",
+    "https://en.wikipedia.org/wiki/Luca_Pacioli",
+    "https://en.wikipedia.org/wiki/Value-added_tax_in_the_United_Kingdom",
+    "https://en.wikipedia.org/wiki/Sales_taxes_in_the_United_States",
+    "https://ja.wikipedia.org/wiki/黒字倒産",
+    "https://ja.wikipedia.org/wiki/インボイス制度",
+    "https://ja.wikipedia.org/wiki/軽減税率",
+    "https://ja.wikipedia.org/wiki/確定申告",
+    "https://ja.wikipedia.org/wiki/消費税",
+    "https://ja.wikipedia.org/wiki/日本の消費税議論",
+    "https://www.merriam-webster.com/dictionary/double-entry",
+    "https://www.merriam-webster.com/dictionary/invoice"
+   ],
+   "flags": [
+    {
+     "where": "beat 8",
+     "claim": "Japan's consumption tax is 10%, with a reduced 8% rate for food and non-alcoholic drinks bought to take home, and for newspaper subscriptions. Eating in at a restaurant is 10%.",
+     "verdict": "unclear",
+     "why": "True today (December 2026), but a law passed on 14 December 2026 cuts the rate on food and non-alcoholic drinks (takeout included) to 1% for two years, from 1 April 2027 to 31 March 2029. Eating in and alcohol stay at 10%. Without a note the lesson goes out of date in April 2027.",
+     "fix": "Japan's consumption tax is 10%, with a reduced 8% rate for food and non-alcoholic drinks bought to take home, and for newspaper subscriptions. Eating in is 10%. From April 2027, food drops to 1% for two years.",
+     "fix_ja": "日本の消費税は10%で、持ち帰りで買う食べ物やお酒以外の飲み物、それに定期購読の新聞は軽減税率の8%なんだ。お店の中で食べるときは10%だよ。2027年4月からの2年間は、食べ物の税率が1%に下がるんだ。",
+     "sources": [
+      "https://ja.wikipedia.org/wiki/消費税",
+      "https://ja.wikipedia.org/wiki/日本の消費税議論",
+      "https://netshop.impress.co.jp/e/2026/12/22/17244",
+      "https://www.kanaloco.jp/news/economy/article-1304634.html"
+     ]
+    },
+    {
+     "where": "visual 8",
+     "claim": "Groceries, takeout: 8%",
+     "verdict": "unclear",
+     "why": "Correct until 31 March 2027. From 1 April 2027 to 31 March 2029 the rate on food and non-alcoholic drinks (takeout included) will be 1% under the law passed in December 2026.",
+     "fix": "Keep the bars but change the foot to: '8% also for newspapers (2+ a week). Food drops to 1% from April 2027 to March 2029.'",
+     "fix_ja": "",
+     "sources": [
+      "https://ja.wikipedia.org/wiki/消費税",
+      "https://ja.wikipedia.org/wiki/日本の消費税議論",
+      "https://netshop.impress.co.jp/e/2026/12/22/17244",
+      "https://www.kanaloco.jp/news/economy/article-1304634.html"
+     ]
+    },
+    {
+     "where": "quiz 4",
+     "claim": "What is Japan's reduced consumption tax rate on groceries? ... 8%",
+     "verdict": "unclear",
+     "why": "8% is right now, but from April 2027 groceries will be taxed at 1% for two years, so the answer will be wrong unless the question is dated.",
+     "fix": "Question: 'Until March 2027, what is Japan's reduced consumption tax rate on groceries?' Explanation: 'Food and non-alcoholic drinks to take home are 8%; a temporary 1% rate starts in April 2027.'",
+     "fix_ja": "",
+     "sources": [
+      "https://ja.wikipedia.org/wiki/消費税",
+      "https://ja.wikipedia.org/wiki/日本の消費税議論",
+      "https://netshop.impress.co.jp/e/2026/12/22/17244",
+      "https://www.kanaloco.jp/news/economy/article-1304634.html"
+     ]
+    }
+   ]
+  },
+  "mc_deal": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Getting_to_Yes",
+    "https://en.wikipedia.org/wiki/Best_alternative_to_a_negotiated_agreement",
+    "https://en.wikipedia.org/wiki/Zone_of_possible_agreement",
+    "https://en.wikipedia.org/wiki/Anchoring_effect",
+    "https://www.merriam-webster.com/dictionary/haggle"
+   ],
+   "flags": []
+  },
+  "mc_service": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Omotenashi",
+    "https://ja.wikipedia.org/wiki/カルトン",
+    "https://ja.wikipedia.org/wiki/カスタマーハラスメント",
+    "https://ja.wikipedia.org/wiki/おもてなし",
+    "https://www.merriam-webster.com/dictionary/hospitality"
+   ],
+   "flags": []
+  },
+  "mc_online": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/User_review",
+    "https://ja.wikipedia.org/wiki/ステルスマーケティング",
+    "https://ja.wikipedia.org/wiki/特定商取引に関する法律",
+    "https://ja.wikipedia.org/wiki/不当景品類及び不当表示防止法",
+    "https://www.merriam-webster.com/dictionary/word%20of%20mouth"
+   ],
+   "flags": []
+  },
+  "mc_trade": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Comparative_advantage",
+    "https://en.wikipedia.org/wiki/World_Trade_Organization",
+    "https://en.wikipedia.org/wiki/Malcom_McLean",
+    "https://en.wikipedia.org/wiki/Maritime_transport",
+    "https://en.wikipedia.org/wiki/Economy_of_Japan",
+    "https://ja.wikipedia.org/wiki/食料自給率",
+    "https://www.merriam-webster.com/dictionary/tariff",
+    "https://www.merriam-webster.com/dictionary/comparative%20advantage"
+   ],
+   "flags": []
+  },
+  "mc_bazaar": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Grand_Bazaar,_Istanbul",
+    "https://en.wikipedia.org/wiki/Toyosu_Market",
+    "https://en.wikipedia.org/wiki/Tsukiji_fish_market",
+    "https://en.wikipedia.org/wiki/Kiyoshi_Kimura",
+    "https://en.wikipedia.org/wiki/Nishiki_Market",
+    "https://en.wikipedia.org/wiki/Shilin_Night_Market",
+    "https://en.wikipedia.org/wiki/Jemaa_el-Fnaa",
+    "https://ja.wikipedia.org/wiki/錦市場",
+    "https://ja.wikipedia.org/wiki/士林夜市",
+    "https://www.japan-guide.com/e/e3021.html",
+    "https://www.japan-guide.com/e/e3931.html"
+   ],
+   "flags": []
+  },
+  "mc_honest": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Agoranomos",
+    "https://ja.wikipedia.org/wiki/クーリングオフ",
+    "https://ja.wikipedia.org/wiki/特定商取引に関する法律",
+    "https://ja.wikipedia.org/wiki/消費生活センター",
+    "https://ja.wikipedia.org/wiki/不当景品類及び不当表示防止法",
+    "https://www.merriam-webster.com/dictionary/cooling-off%20period"
+   ],
+   "flags": []
+  }
+ }
+}

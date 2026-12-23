@@ -1,0 +1,159 @@
+{
+ "file": "herbs_4",
+ "role": "reference",
+ "lessons": {
+  "mp_kenya": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Prunus_africana",
+    "https://en.wikipedia.org/wiki/Kenya_Medical_Research_Institute",
+    "https://en.wikipedia.org/wiki/Kakamega_Forest",
+    "https://en.wikipedia.org/wiki/Nairobi_Arboretum",
+    "https://en.wikipedia.org/wiki/Warburgia_ugandensis",
+    "https://medlineplus.gov/ency/article/000381.htm"
+   ],
+   "flags": []
+  },
+  "mp_ethiopia": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hagenia",
+    "https://en.wikipedia.org/wiki/Phytolacca_dodecandra",
+    "https://en.wikipedia.org/wiki/Aklilu_Lemma",
+    "https://www.who.int/news-room/fact-sheets/detail/schistosomiasis",
+    "https://www.who.int/news-room/fact-sheets/detail/taeniasis-cysticercosis",
+    "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E4%BD%8F%E8%A1%80%E5%90%B8%E8%99%AB",
+    "https://en.wikipedia.org/wiki/List_of_Ethiopian_scientists"
+   ],
+   "flags": []
+  },
+  "mp_peru": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cinchona",
+    "https://en.wikipedia.org/wiki/Quinine",
+    "https://en.wikipedia.org/wiki/Coat_of_arms_of_Peru",
+    "https://en.wikipedia.org/wiki/Cinchona_pubescens",
+    "https://images.kew.org/plants-fungi/foliage/temperate-house-655129.html",
+    "https://herbaria.plants.ox.ac.uk/bol/plants400/Profiles/CD/Cinchona"
+   ],
+   "flags": []
+  },
+  "mp_brazil": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tubocurarine_chloride",
+    "https://en.wikipedia.org/wiki/Harold_Griffith",
+    "https://en.wikipedia.org/wiki/Pilocarpine",
+    "https://en.wikipedia.org/wiki/Pilocarpus_microphyllus",
+    "https://en.wikipedia.org/wiki/Rio_de_Janeiro_Botanical_Garden",
+    "https://en.wikipedia.org/wiki/John_VI_of_Portugal",
+    "https://medlineplus.gov/glaucoma.html"
+   ],
+   "flags": [
+    {
+     "where": "beat 10",
+     "claim": "founded in 1808 by King John VI of Portugal",
+     "verdict": "unclear",
+     "why": "The garden was founded on 13 June 1808, but John VI was not yet king then: he ruled as Prince Regent and became King of Portugal only on 20 March 1816 (Wikipedia, John VI of Portugal). The garden article's wording 'King John VI' is anachronistic.",
+     "fix": "Visit the Rio de Janeiro Botanical Garden, founded in 1808 by Prince Regent John, later King John VI of Portugal, to see Brazilian plants.",
+     "fix_ja": "ブラジルの植物を見るなら、1808年に、のちのポルトガル王ジョアン6世（当時は摂政）が作ったリオデジャネイロ植物園に行ってみてね。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/John_VI_of_Portugal",
+      "https://en.wikipedia.org/wiki/Rio_de_Janeiro_Botanical_Garden"
+     ]
+    },
+    {
+     "where": "visual 10",
+     "claim": "founded by King John VI of Portugal",
+     "verdict": "unclear",
+     "why": "In 1808 John was Prince Regent; he became king in 1816.",
+     "fix": "founded by the future King John VI",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/John_VI_of_Portugal"
+     ]
+    },
+    {
+     "where": "quiz 5",
+     "claim": "King John VI of Portugal founded it in 1808.",
+     "verdict": "unclear",
+     "why": "In 1808 John was Prince Regent; he became king in 1816.",
+     "fix": "The future King John VI, then Prince Regent, founded it in 1808.",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/John_VI_of_Portugal"
+     ]
+    }
+   ]
+  },
+  "mp_mexico": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Libellus_de_Medicinalibus_Indorum_Herbis",
+    "https://en.wikipedia.org/wiki/Dioscorea_mexicana",
+    "https://en.wikipedia.org/wiki/Syntex",
+    "https://en.wikipedia.org/wiki/Norethisterone",
+    "https://en.wikipedia.org/wiki/Russell_Earl_Marker",
+    "https://medlineplus.gov/druginfo/natural/970.html"
+   ],
+   "flags": []
+  },
+  "mp_usa": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Paclitaxel",
+    "https://en.wikipedia.org/wiki/Taxus_brevifolia",
+    "https://en.wikipedia.org/wiki/Etoposide",
+    "https://en.wikipedia.org/wiki/Podophyllum_peltatum",
+    "https://en.wikipedia.org/wiki/Echinacea",
+    "https://en.wikipedia.org/wiki/United_States_Botanic_Garden"
+   ],
+   "flags": [
+    {
+     "where": "beat 4",
+     "claim": "until 1993 nearly all paclitaxel came from Pacific yew bark. French chemists then found a way to make it from the needles of European yew",
+     "verdict": "unclear",
+     "why": "The order is slightly off. Wikipedia (Paclitaxel) says bark supplied almost all paclitaxel from 1967 to 1993, but the French CNRS route from European yew needles (10-deacetylbaccatin III) came in the late 1980s (1988), before the switch. Production moved to the needle method around 1993, so 'then found' suggests the wrong date.",
+     "fix": "Harvesting the bark killed the trees, and until 1993 nearly all paclitaxel came from Pacific yew bark. After that it was made from European yew needles, using a method French chemists found in the 1980s, and later from plant cell culture.",
+     "fix_ja": "樹皮をはぐと木は枯れてしまって、1993年まではほとんどのパクリタキセルがタイヘイヨウイチイの樹皮から作られていたんだ。そのあとは、1980年代にフランスの化学者が見つけた方法で、ヨーロッパイチイの葉から作られるようになって、さらに植物の細胞を育てる方法も使われるようになったよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Paclitaxel"
+     ]
+    }
+   ]
+  },
+  "mp_canada": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jacques_Cartier",
+    "https://en.wikipedia.org/wiki/Annedda",
+    "https://en.wikipedia.org/wiki/Thuja_occidentalis",
+    "https://en.wikipedia.org/wiki/Taxus_canadensis",
+    "https://en.wikipedia.org/wiki/American_ginseng",
+    "https://en.wikipedia.org/wiki/Montreal_Botanical_Garden",
+    "https://en.wikipedia.org/wiki/Royal_Botanical_Gardens_(Ontario)",
+    "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E3%83%8B%E3%83%B3%E3%82%B8%E3%83%B3",
+    "https://medlineplus.gov/druginfo/natural/967.html",
+    "https://medlineplus.gov/ency/article/000355.htm"
+   ],
+   "flags": [
+    {
+     "where": "beat 7",
+     "claim": "In Japanese it is amerika ninjin or seiyōjin",
+     "verdict": "unclear",
+     "why": "Japanese Wikipedia (アメリカニンジン) says there is no fixed Japanese name and lists the crude-drug names 花旗参, 西洋人参 (seiyō ninjin) and 広東人参. It does not give 西洋参 / seiyōjin, which is mainly the Chinese name (xiyangshen). 'amerika ninjin' is confirmed.",
+     "fix": "In Japanese it is amerika ninjin, also called seiyō ninjin, and its roots have long been exported to China.",
+     "fix_ja": "日本語ではアメリカニンジンや西洋人参（せいようにんじん）と呼ばれて、根は昔から中国に輸出されてきたよ。",
+     "sources": [
+      "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E3%83%8B%E3%83%B3%E3%82%B8%E3%83%B3"
+     ]
+    },
+    {
+     "where": "visual 7",
+     "claim": "西洋参 / seiyōjin / せいようじん",
+     "verdict": "unclear",
+     "why": "Japanese Wikipedia gives 西洋人参 (and 花旗参, 広東人参), not 西洋参, as the Japanese crude-drug names.",
+     "fix": "jp 西洋人参, ro seiyō ninjin, kana せいようにんじん (or use アメリカニンジン / amerika ninjin)",
+     "fix_ja": "",
+     "sources": [
+      "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E3%83%8B%E3%83%B3%E3%82%B8%E3%83%B3"
+     ]
+    }
+   ]
+  }
+ }
+}

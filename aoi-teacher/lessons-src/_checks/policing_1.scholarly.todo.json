@@ -1,0 +1,133 @@
+{
+ "file": "policing_1",
+ "role": "scholarly",
+ "flags": [
+  {
+   "where": "beat 7",
+   "claim": "Most police areas in England and Wales have an elected Police and Crime Commissioner, who sets priorities and the budget. In London and some other areas, the mayor does this job.",
+   "verdict": "unclear",
+   "why": "True today, but it is about to change: in November 2025 the UK government announced that police and crime commissioners will be abolished when the current terms end in 2028, with oversight passing to elected mayors or to policing boards run by council leaders. (In 2026 the Home Secretary also announced plans to cut the number of forces in England and Wales, though there are still 43 for now.)",
+   "fix": "Most police areas in England and Wales have an elected Police and Crime Commissioner, who sets priorities and the budget; in London and some other areas, the mayor does this job. The government plans to scrap commissioners in 2028 and give the job to mayors or local council leaders.",
+   "fix_ja": "イングランドとウェールズの多くの地域には、選挙で選ばれる「警察・犯罪コミッショナー」がいて、優先事項や予算を決めているよ。ロンドンやほかのいくつかの地域では、市長がこの役目をしているんだ。でも政府は、2028年にコミッショナーを廃止して、この役目を市長や地元の議会のリーダーに任せる予定なんだ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Police_and_crime_commissioner",
+    "https://en.wikipedia.org/wiki/Law_enforcement_in_the_United_Kingdom"
+   ],
+   "id": "reference:pl_uk:0",
+   "role": "reference",
+   "lesson": "pl_uk"
+  },
+  {
+   "where": "ja 4",
+   "claim": "銃を持たない警察官も、手錠や警棒、催涙スプレー、それにテーザー銃を持っていることが多いよ。",
+   "verdict": "unclear",
+   "why": "Translation shift: the English says unarmed officers carry handcuffs, a baton and incapacitant spray, and often a Taser (only the Taser is 'often'). The Japanese makes 'often' apply to all the kit. The English itself is fine.",
+   "fix": "Unarmed officers still carry kit like handcuffs, a baton, incapacitant spray and often a Taser. Specially trained armed units are sent when there is a serious threat.",
+   "fix_ja": "銃を持たない警察官も、手錠や警棒、催涙スプレーを持っていて、テーザー銃を持っていることも多いよ。深刻な危険があるときは、特別な訓練を受けた銃器対応チームが出動するんだ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Law_enforcement_in_the_United_Kingdom"
+   ],
+   "id": "reference:pl_uk:1",
+   "role": "reference",
+   "lesson": "pl_uk"
+  },
+  {
+   "where": "beat 4",
+   "claim": "Under them were roughly 50 yoriki officials and 200 dōshin officers",
+   "verdict": "unclear",
+   "why": "The 50 yoriki (25 per office) is consistent across sources, but the dōshin count varies by period: an NDL reference answer citing Kōda Shigetomo gives 50 per office early on, while the Tokyo Metropolitan Archives gives about 240 dōshin in the 1740s, rising later. 'Roughly 200' is not clearly supported.",
+   "fix": "Under them were about 50 yoriki officials and a few hundred dōshin officers (about 240 in the 1740s), very few for a city of around a million people. Dōshin relied on okappiki, unofficial helpers who were often former criminals.",
+   "fix_ja": "その下には、与力が約50人、同心が数百人（1740年代で約240人）しかいなかったんだ。人口100万人くらいの町にしては、とても少ないよね。だから同心は「岡っ引き」っていう非公式の手伝いにたよっていて、元犯罪者のことも多かったんだよ。",
+   "sources": [
+    "https://www.soumu.metro.tokyo.lg.jp/01soumu-archives/07edo_tokyo/0703kaidoku/0703kaidoku_01/0703kaidoku_01_2",
+    "https://crd.ndl.go.jp/reference/entry/index.php?page=ref_view&id=1000295304"
+   ],
+   "id": "official:pl_history:0",
+   "role": "official",
+   "lesson": "pl_history"
+  },
+  {
+   "where": "visual 4",
+   "claim": "~250 / Edo: about 50 yoriki and 200 dōshin",
+   "verdict": "unclear",
+   "why": "Tokyo Metropolitan Archives gives 50 yoriki and about 240 dōshin (1740s), i.e. roughly 290 officials.",
+   "fix": "big: ~290; sub: Edo in the 1740s: 50 yoriki and about 240 dōshin",
+   "fix_ja": "",
+   "sources": [
+    "https://www.soumu.metro.tokyo.lg.jp/01soumu-archives/07edo_tokyo/0703kaidoku/0703kaidoku_01/0703kaidoku_01_2"
+   ],
+   "id": "official:pl_history:1",
+   "role": "official",
+   "lesson": "pl_history"
+  },
+  {
+   "where": "ja 4",
+   "claim": "軍の警察、たとえば憲兵や自衛隊の警務隊は、軍の中のルールを守らせる仕事だよ。",
+   "verdict": "unclear",
+   "why": "The Japanese adds examples (kenpei and the Self-Defense Forces' Keimutai) that are not in the English text, so the two versions do not say the same thing.",
+   "fix": "Military police enforce the rules within the armed forces. They police soldiers and military bases, rather than the general public.",
+   "fix_ja": "軍の警察は、軍の中のルールを守らせる仕事だよ。一般の人じゃなくて、兵士や基地を取りしまるんだ。",
+   "sources": [],
+   "id": "official:pl_kinds:0",
+   "role": "official",
+   "lesson": "pl_kinds"
+  },
+  {
+   "where": "visual 8",
+   "claim": "To finders ... ¥0.57 bn",
+   "verdict": "unclear",
+   "why": "Handed-in (about ¥4.49 bn), returned (about ¥3.23 bn) and Tokyo government (about ¥0.66 bn) match reports of the MPD's 2024 figures, but the amount passed to finders is reported as about ¥0.59 bn; ¥0.57 bn could not be confirmed (the MPD page itself was not reachable).",
+   "fix": "To finders: about ¥0.6 bn",
+   "fix_ja": "",
+   "sources": [
+    "https://www.keishicho.metro.tokyo.lg.jp/sodan/otoshimono/topix.html"
+   ],
+   "id": "official:pl_japan:0",
+   "role": "official",
+   "lesson": "pl_japan"
+  },
+  {
+   "where": "beat 7",
+   "claim": "Most police areas in England and Wales have an elected Police and Crime Commissioner, who sets priorities and the budget. In London and some other areas, the mayor does this job.",
+   "verdict": "unclear",
+   "why": "True today, but the Home Office announced on 13 November 2025 that PCCs will be abolished, with their roles taken over by mayors or elected council leaders at the end of the electoral cycle in 2028. The lesson should mention this upcoming change.",
+   "fix": "Most police areas in England and Wales have an elected Police and Crime Commissioner, who sets priorities and the budget. In London and some other areas, the mayor does this job. The government plans to hand all these roles to mayors and council leaders in 2028.",
+   "fix_ja": "イングランドとウェールズの多くの地域には、選挙で選ばれる「警察・犯罪コミッショナー」がいて、優先事項や予算を決めているよ。ロンドンやほかのいくつかの地域では、市長がこの役目をしているんだ。政府は2028年に、この役目をすべて市長や議会のリーダーに移す予定だよ。",
+   "sources": [
+    "https://www.gov.uk/government/news/police-and-crime-commissioners-to-be-scrapped"
+   ],
+   "id": "official:pl_uk:0",
+   "role": "official",
+   "lesson": "pl_uk"
+  },
+  {
+   "where": "beat 9",
+   "claim": "Altogether, US state and local agencies employ roughly 700,000 full-time sworn officers",
+   "verdict": "unclear",
+   "why": "The Bureau of Justice Statistics 2018 Census of State and Local Law Enforcement Agencies counted 17,541 agencies with about 788,000 full-time sworn officers. About 700,000 matches only general-purpose agencies (local police, sheriffs and state police), not all state and local agencies.",
+   "fix": "Altogether, US state and local agencies employ roughly 800,000 full-time sworn officers, meaning officers with full powers of arrest.",
+   "fix_ja": "全部合わせると、アメリカの州と地域の機関には、逮捕の権限を持つフルタイムの警察官が約80万人いるんだ。",
+   "sources": [
+    "https://bjs.ojp.gov/library/publications/census-state-and-local-law-enforcement-agencies-2018-statistical-tables",
+    "https://bjs.ojp.gov/frequently-asked-questions?page=2"
+   ],
+   "id": "official:pl_us:0",
+   "role": "official",
+   "lesson": "pl_us"
+  },
+  {
+   "where": "visual 9",
+   "claim": "USA, state and local ... ~700,000",
+   "verdict": "unclear",
+   "why": "BJS 2018 census: about 788,000 full-time sworn officers in state and local agencies.",
+   "fix": "USA, state and local: ~790,000 (bar value 79)",
+   "fix_ja": "",
+   "sources": [
+    "https://bjs.ojp.gov/library/publications/census-state-and-local-law-enforcement-agencies-2018-statistical-tables"
+   ],
+   "id": "official:pl_us:1",
+   "role": "official",
+   "lesson": "pl_us"
+  }
+ ]
+}

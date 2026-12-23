@@ -1,0 +1,167 @@
+{
+ "file": "herbs_3",
+ "role": "official",
+ "lessons": {
+  "mp_uk": {
+   "sources": [
+    "https://www.nhs.uk/medicines/digoxin/",
+    "https://www.nhs.uk/conditions/heart-failure/treatment/",
+    "https://en.wikipedia.org/wiki/Digitalis_purpurea",
+    "https://en.wikipedia.org/wiki/William_Withering",
+    "https://heirs.lib.uiowa.edu/record.php?id=1039"
+   ],
+   "flags": []
+  },
+  "mp_germany": {
+   "sources": [
+    "https://www.nhs.uk/conditions/insomnia/",
+    "https://medlineplus.gov/druginfo/natural/752.html",
+    "https://medlineplus.gov/druginfo/natural/794.html",
+    "https://en.wikipedia.org/wiki/German_Commission_E"
+   ],
+   "flags": []
+  },
+  "mp_france": {
+   "sources": [
+    "https://www.nhs.uk/medicines/codeine/",
+    "https://www.nhs.uk/medicines/co-codamol-for-adults/about-co-codamol-for-adults/",
+    "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/yakubuturanyou/other/R8taimakeshi_00001.html",
+    "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E9%83%BD%E8%96%AC%E7%94%A8%E6%A4%8D%E7%89%A9%E5%9C%92",
+    "https://en.wikipedia.org/wiki/Thymol"
+   ],
+   "flags": [
+    {
+     "where": "beat 8",
+     "claim": "so they are tightly controlled and given only on prescription",
+     "verdict": "wrong",
+     "why": "True for morphine, but not for all codeine. The NHS says codeine tablets on their own need a prescription, but the lowest strength of co-codamol (paracetamol with codeine) can be bought from pharmacies. Low-dose codeine is also in some over-the-counter cough medicines in Japan. So 'only on prescription' is too strong for opioids as a group.",
+     "fix": "Opioids can cause addiction and, in overdose, stop breathing, so they are tightly controlled. Strong ones like morphine are given only on prescription.",
+     "fix_ja": "オピオイドは依存を起こすことがあって、使いすぎると呼吸が止まることもあるんだ。だから厳しく管理されていて、モルヒネのような強いものは処方でしか出されないよ。",
+     "sources": [
+      "https://www.nhs.uk/medicines/co-codamol-for-adults/about-co-codamol-for-adults/",
+      "https://www.nhs.uk/medicines/codeine/"
+     ]
+    }
+   ]
+  },
+  "mp_egypt": {
+   "sources": [
+    "https://www.nhs.uk/medicines/aspirin-for-pain-relief/",
+    "https://medlineplus.gov/druginfo/natural/955.html",
+    "https://en.wikipedia.org/wiki/Ebers_Papyrus",
+    "https://royalsocietypublishing.org/doi/10.1098/rstl.1763.0033"
+   ],
+   "flags": [
+    {
+     "where": "visual 5",
+     "claim": "c.400BC Hippocrates: willow for fever",
+     "verdict": "unclear",
+     "why": "Often repeated, but the Hippocratic writings do not clearly mention willow for fever, and ancient writers used willow for other things. The first clear report of willow bark against fever is Edward Stone's 1763 letter to the Royal Society. This matches the correction already made in another lesson.",
+     "fix": "1763: Edward Stone, willow bark for fever",
+     "fix_ja": "",
+     "sources": [
+      "https://royalsocietypublishing.org/doi/10.1098/rstl.1763.0033",
+      "https://en.wikipedia.org/wiki/History_of_aspirin"
+     ]
+    }
+   ]
+  },
+  "mp_iran": {
+   "sources": [
+    "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/syokuchu/poison/higher_02.html",
+    "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/yuudoku/index.html",
+    "https://medlineplus.gov/druginfo/natural/901.html",
+    "https://en.wikipedia.org/wiki/Saffron"
+   ],
+   "flags": [
+    {
+     "where": "ja 4",
+     "claim": "日本語でもサフラン、昔の名前は番紅花なんだ。",
+     "verdict": "unclear",
+     "why": "The Japanese adds a fact that is not in the English (the old name 番紅花). The name itself is real, but the two versions should say the same thing; the simplest fix is to drop the extra phrase from the Japanese.",
+     "fix": "In Japanese it is safuran.",
+     "fix_ja": "サフランは、秋に咲くサフランの花のめしべの先、赤い柱頭を乾かしたものだよ。日本語でもサフランっていうんだ。1キログラム作るのに、全部手で摘んだ花が約15万個も必要なんだよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Saffron"
+     ]
+    }
+   ]
+  },
+  "mp_madagascar": {
+   "sources": [
+    "https://www.nhs.uk/conditions/acute-lymphoblastic-leukaemia/treatment/",
+    "https://www.nhs.uk/conditions/hodgkin-lymphoma/treatment/",
+    "https://en.wikipedia.org/wiki/Catharanthus_roseus"
+   ],
+   "flags": []
+  },
+  "mp_southafrica": {
+   "sources": [
+    "https://www.nhs.uk/conditions/bronchitis/",
+    "https://www.gov.za/sites/default/files/gcis_document/202611/55674gon8134.pdf",
+    "https://www.sanews.gov.za/south-africa/south-african-rooibos-makes-list-eus-protected-designations",
+    "https://www.bgci.org/files/Dunedin2013/Proceedings/Success%20Globally/Willis_Kirstenbosch.pdf",
+    "https://en.wikipedia.org/wiki/Pelargonium_sidoides",
+    "https://en.wikipedia.org/wiki/Hoodia_gordonii"
+   ],
+   "flags": [
+    {
+     "where": "beat 5",
+     "claim": "It is a fynbos shrub farmed only in the Cederberg region of the Western Cape.",
+     "verdict": "unclear",
+     "why": "The Cederberg is the heart of rooibos growing, but the official protected-origin area (South African Government Gazette notice, matching the EU PDO) covers listed municipalities in both the Western Cape and the Northern Cape (for example Hantam), within the winter-rainfall fynbos area. So 'only in the Cederberg' is too narrow.",
+     "fix": "It is a fynbos shrub grown only in a small part of South Africa, mainly the Cederberg region of the Western Cape and nearby areas.",
+     "fix_ja": "南アフリカのせまい地域、主に西ケープ州のセダーバーグ地方とその周りだけで育てられているフィンボスの低木なんだ。",
+     "sources": [
+      "https://www.gov.za/sites/default/files/gcis_document/202611/55674gon8134.pdf",
+      "https://www.sanews.gov.za/south-africa/south-african-rooibos-makes-list-eus-protected-designations"
+     ]
+    },
+    {
+     "where": "visual 5",
+     "claim": "farmed only in the Cederberg, Western Cape",
+     "verdict": "unclear",
+     "why": "Same as beat 5: the official growing area also includes nearby municipalities, some in the Northern Cape.",
+     "fix": "grown mainly around the Cederberg, Western Cape",
+     "fix_ja": "",
+     "sources": [
+      "https://www.gov.za/sites/default/files/gcis_document/202611/55674gon8134.pdf"
+     ]
+    },
+    {
+     "where": "quiz 1",
+     "claim": "It is grown only in the Cederberg region.",
+     "verdict": "unclear",
+     "why": "Same as beat 5. The answer 'Cederberg, Western Cape' is still the best choice; only the explanation is too narrow.",
+     "fix": "It is grown mainly in the Cederberg region and nearby areas.",
+     "fix_ja": "",
+     "sources": [
+      "https://www.gov.za/sites/default/files/gcis_document/202611/55674gon8134.pdf"
+     ]
+    },
+    {
+     "where": "beat 10",
+     "claim": "which includes an indigenous herb garden",
+     "verdict": "unclear",
+     "why": "Botanic-garden sources describe Kirstenbosch's Useful Plants Garden (opened 2003), which shows indigenous plants used in traditional medicine; I could not find an 'indigenous herb garden' by that name.",
+     "fix": "which has a Useful Plants Garden of indigenous plants used in traditional medicine.",
+     "fix_ja": "伝統的な薬に使われる在来の植物を集めた「有用植物園」もあるよ。",
+     "sources": [
+      "https://www.bgci.org/files/Dunedin2013/Proceedings/Success%20Globally/Willis_Kirstenbosch.pdf",
+      "https://www.sanbi.org/gardens/kirstenboch/history/history/"
+     ]
+    }
+   ]
+  },
+  "mp_ghana": {
+   "sources": [
+    "https://www.who.int/news-room/fact-sheets/detail/malaria",
+    "https://medlineplus.gov/druginfo/natural/794.html",
+    "https://en.wikipedia.org/wiki/Cryptolepis_sanguinolenta",
+    "https://en.wikipedia.org/wiki/Griffonia_simplicifolia",
+    "https://www.ajol.info/index.php/ajbr/article/view/202090"
+   ],
+   "flags": []
+  }
+ }
+}

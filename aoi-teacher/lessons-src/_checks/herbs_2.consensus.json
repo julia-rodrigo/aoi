@@ -1,0 +1,596 @@
+{
+ "file": "herbs_2",
+ "agreed": [
+  {
+   "id": "reference:mp_india:0",
+   "lesson": "mp_india",
+   "where": "beat 9",
+   "claim": "Reserpine is rarely used now because it can cause depression.",
+   "why": "Reserpine is indeed rarely used (MedlinePlus: no longer available in the US) and depression is a listed serious side effect, but Wikipedia notes a 2003 review found little evidence it actually causes depression, and a 2016 Cochrane review found it lowers blood pressure as well as other first-line drugs. Its decline is put down to side effects in general plus newer drugs, not depression alone.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Reserpine is rarely used now, partly because of side effects such as depression, and because newer drugs work well.",
+     "fix_ja": "レセルピンは、うつ状態などの副作用があることや、新しい薬がよく効くことから、今はあまり使われていないんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Reserpine is rarely used now, partly because of side effects such as depression, and because newer drugs work well.",
+     "fix_ja": "レセルピンは、うつ状態などの副作用があることや、新しい薬がよく効くことから、今はあまり使われていないんだ。",
+     "why": "MedlinePlus lists depression as a serious side effect and says reserpine is no longer available in the US. The MSD Manual lists reserpine among peripheral adrenergic blockers that are not available in the US, alongside newer drug classes. Depression is one side effect among several, so saying it is the only reason goes too far. The fix is supported. Visual 4 row 'rarely used: depression' should match, e.g. 'rarely used: side effects'."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "MedlinePlus says reserpine is no longer available in the US and lists depression as a serious side effect, but reviews cited on Wikipedia (2003 review; 2022 systematic review) found the link to depression inconsistent, and a 2016 Cochrane review found it lowers blood pressure about as well as other drugs. So 'because it can cause depression' is too strong as the only reason. The fix ('partly because of side effects such as depression, and because newer drugs work well') is supported."
+    }
+   ]
+  },
+  {
+   "id": "reference:mp_indonesia:0",
+   "lesson": "mp_indonesia",
+   "where": "visual 4",
+   "claim": "乾姜 / kankyō / dried ginger crude drug",
+   "why": "In Japanese kampo and the Japanese Pharmacopoeia, plain dried ginger root is 生姜 (shōkyō); 乾姜 (kankyō) is ginger that has been steamed and then dried, a different crude drug (ja.wikipedia ショウガ). The beat text ('dried ginger is a common kampo crude drug') is fine, but this label pairs it with the wrong word.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Use 生姜 / shōkyō / 'dried ginger crude drug' / しょうきょう, or keep 乾姜 / kankyō with the label 'steamed, dried ginger crude drug'.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "kankyō: steamed and dried ginger (crude drug)",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "乾姜 | kankyō | steamed, dried ginger (kampo)",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:mp_newzealand:0",
+   "lesson": "mp_newzealand",
+   "where": "beat 3",
+   "claim": "in forests of the North Island and the north of the South Island",
+   "why": "Wikipedia says kawakawa grows throughout the North Island and as far south as Ōkārito on the West Coast and Banks Peninsula on the east coast of the South Island, i.e. roughly the northern half of the South Island, not just its north.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Its main subspecies grows only in New Zealand, throughout the North Island and down to about the middle of the South Island.",
+     "fix_ja": "主な亜種はニュージーランドだけに生えていて、北島全体と、南島のまん中あたりまでの森で育つんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Its main subspecies grows only in New Zealand, throughout the North Island and down to about the middle of the South Island.",
+     "fix_ja": "主な亜種はニュージーランドだけに生えていて、北島全体と、南島のまん中あたりまでの森で育つんだ。",
+     "why": "The NZ Plant Conservation Network fact sheet for Piper excelsum subsp. excelsum gives its range as Te Paki south to about Ōkārito, North Canterbury and Banks Peninsula. Landcare Research (CHR) herbarium specimens from Ōkārito (marked as a possible southern limit) and from Banks Peninsula confirm this. That is about 43-44°S, roughly the middle of the South Island, not just its north."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia (Piper excelsum, citing the NZ flora literature) says kawakawa grows throughout the North Island and south to Ōkārito (43.2°S) and Banks Peninsula (43.5°S). That is about the middle of the South Island, not just its north. The fix and fix_ja are accurate."
+    }
+   ]
+  },
+  {
+   "id": "official:mp_thailand:0",
+   "lesson": "mp_thailand",
+   "where": "beat 2",
+   "claim": "In 2024 the health ministry added 18 more.",
+   "why": "Only press reports (July 2024) describe '18 herbs added' and the 2019-2023 value ranking; no Thai ministry or Thai FDA document could be reached to confirm it, and a Thai FDA notice from March 2024 reportedly mentions two herbs added that year, so the 18 may be the herbs ranked or promoted rather than newly added. The ranking itself (fa thalai chon first, turmeric second) is consistently reported.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Encyclopedias don't cover this. Press reports from July 2024 (Pattaya Mail headline 'Health Ministry adds 18 herbs'; The Nation) give the 2019-2023 value ranking (fa thalai chon 1st, turmeric 2nd) consistently, but it is not clear whether 18 herbs were newly added or just ranked or promoted. I could not confirm the number, so dropping it while keeping the ranking, as the fix does, is the safe choice."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Thailand puts herbal medicines on its National List of Essential Medicines. A 2024 health ministry review found fa thalai chon ranked first by value dispensed from 2019 to 2023, and turmeric second.",
+     "fix_ja": "タイは、ハーブの薬を国の必須医薬品リストに入れているんだ。2024年の保健省のまとめでは、2019年から2023年に出された量の金額で、ファータライチョンが1位、ウコンが2位だったよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The only sources for '18 herbs added in 2024' are July 2024 press reports (Nation Thailand, Pattaya Mail). Some of their wording ('of the 18 Thai herbal drugs included in the list, the top 10 dispensed...') suggests the 18 may be a ranked or promoted group, not newly added items. A March 2024 Thai FDA notice reportedly mentions only 2 herbs added. The ranking (fa thalai chon first, turmeric second, by value 2019-2023) is reported consistently. The fix keeps what can be supported."
+    }
+   ]
+  },
+  {
+   "id": "official:mp_thailand:1",
+   "lesson": "mp_thailand",
+   "where": "visual 1",
+   "claim": "18 herbs added to medicine list",
+   "why": "Same as beat 2: the '18 herbs added in 2024' figure rests on press reports only and could not be confirmed from Thai ministry sources.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same as beat 2: the '18 herbs added' figure cannot be confirmed. The ranking of top herbal medicines by the ministry is well reported, so 'Ministry ranks top herbal medicines' is safe."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Ministry ranks top herbal medicines",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "2008 | Wat Pho inscriptions: UNESCO Asia-Pacific list",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:mp_indonesia:0",
+   "lesson": "mp_indonesia",
+   "where": "visual 4",
+   "claim": "乾姜 / kankyō / dried ginger crude drug",
+   "why": "In Japanese kampo (Japanese Pharmacopoeia usage), plain dried ginger rhizome is 生姜 (shōkyō); 乾姜 (kankyō) is ginger that has been peeled/steamed and then dried ('Processed Ginger'). Calling kankyō simply 'dried ginger' blurs the two crude drugs.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Use 生姜 / shōkyō / 'dried ginger crude drug' / しょうきょう, or keep 乾姜 / kankyō with the label 'steamed, dried ginger crude drug'.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "kankyō: steamed and dried ginger (crude drug)",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "乾姜 | kankyō | steamed, dried ginger (kampo)",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:mp_philippines:0",
+   "lesson": "mp_philippines",
+   "where": "beat 7",
+   "claim": "Its approved use is only to help relieve symptoms.",
+   "why": "Philippine government sources show sambong tablets are registered with the Philippine FDA as an herbal medicine for anti-urolithiasis (kidney stones) and as a diuretic, and the Philippine National Formulary lists sambong for fluid retention and, since a January 2022 DOH decision, for kidney stones. The evidence behind this (four studies, high risk of bias) is weak, but the approved use is not limited to symptom relief.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "English Wikipedia (Blumea balsamifera) still repeats the old line 'No Approved Therapeutic Claims... only legitimate claim is that it relieves symptoms', but the Philippine HTA advisory and the DOH decision of 14 January 2022 show sambong tablets registered with the Philippine FDA and listed in the Philippine National Formulary as a diuretic and for kidney stones (anti-urolithiasis). So 'approved use is only to help relieve symptoms' is out of date. The fix is accurate."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Philippine sambong tablets are registered as a water pill and to help with kidney stones, but the studies behind them are small. It does not cure kidney disease or kidney infections.",
+     "fix_ja": "フィリピンのサンボンの錠剤は、利尿薬として、また腎臓の結石を助ける薬として登録されているけど、裏づけの研究は小さいものなんだ。腎臓病や腎臓の感染症を治すものじゃないよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "DOST HTA documents say the DOH lists sambong 500 mg tablets in the Philippine National Formulary as a diuretic and anti-urolithiasis (kidney stone) medicine. A 250 mg tablet was added on 14 January 2022 and held an FDA product registration. So the approved use is not 'only symptom relief'. One caveat: some retail sambong products are sold as supplements with 'no approved therapeutic claims'. Starting the fix with 'Some Philippine sambong tablets' would be more exact, but the fix as written is acceptable."
+    }
+   ]
+  },
+  {
+   "id": "official:mp_philippines:1",
+   "lesson": "mp_philippines",
+   "where": "visual 7",
+   "claim": "Allowed claim / symptom relief only",
+   "why": "Sambong tablets are registered and listed in the Philippine National Formulary as a diuretic and anti-urolithiasis (kidney stone) medicine, not only for symptom relief.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same as beat 7: sambong tablets are registered and listed in the formulary as a diuretic and for kidney stones, not only for symptom relief."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Registered use / water pill, kidney stones",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same as beat 7: the formulary lists sambong tablets as a diuretic and anti-urolithiasis medicine. 'Registered use / water pill, kidney stones' is accurate."
+    }
+   ]
+  },
+  {
+   "id": "official:mp_australia:1",
+   "lesson": "mp_australia",
+   "where": "visual 5",
+   "claim": "1950s / Corkwood farms start in Queensland",
+   "why": "Corkwood harvesting and plantations began during World War II, and hybrid trials were published by Queensland's agriculture department in 1949.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Duboisia use and production in Australia began in World War II (Wikipedia, Duboisia myoporoides). The Australian science-history encyclopedia (Technology in Australia) says wartime work led to plantations in Queensland, and the South Burnett (Kingaroy) industry began in WWII as wild foraging. So a timeline row saying farms 'start' in the 1950s is inaccurate. '1940s' is right."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "1940s / Corkwood farming starts in Queensland",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "1940s | Corkwood industry starts in Queensland",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:mp_thailand:0",
+   "lesson": "mp_thailand",
+   "where": "visual 1",
+   "claim": "2008 | Wat Pho inscriptions: UNESCO list",
+   "why": "The Wat Pho inscriptions were placed on UNESCO's Memory of the World Asia-Pacific (regional) register in 2008, but the international Memory of the World Register lists 'Epigraphic Archives of Wat Pho' as inscribed in 2011. 'UNESCO list' with 2008 is ambiguous.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia's Wat Pho article dates the Memory of the World registration to 21 February 2008, but Wikipedia's list of the international register for Asia-Pacific gives 'Epigraphic Archives of Wat Pho' as inscribed in 2011. The 2008 listing was the regional Asia-Pacific register, so naming that list resolves the conflict."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Ministry ranks top herbal medicines",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "2008 | Wat Pho inscriptions: UNESCO Asia-Pacific list",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:mp_indonesia:0",
+   "lesson": "mp_indonesia",
+   "where": "visual 4",
+   "claim": "乾姜 | kankyō | dried ginger crude drug",
+   "why": "In the Japanese Pharmacopoeia, simply dried ginger rhizome is 生姜 (shōkyō); 乾姜 (kankyō) is ginger that has been steamed and then dried, a separate crude drug. Calling kankyō just 'dried ginger' blurs this in a Japanese kampo context. (Beat 4's sentence 'dried ginger is a common kampo crude drug' is fine.)",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Use 生姜 / shōkyō / 'dried ginger crude drug' / しょうきょう, or keep 乾姜 / kankyō with the label 'steamed, dried ginger crude drug'.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "kankyō: steamed and dried ginger (crude drug)",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "乾姜 | kankyō | steamed, dried ginger (kampo)",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:mp_australia:0",
+   "lesson": "mp_australia",
+   "where": "beat 6",
+   "claim": "New South Wales recorded 2,049 eucalyptus oil poisonings from 2014 to 2018, mostly children, almost half of all essential oil poisonings.",
+   "why": "The source study (Lee, Harnett & Cairns, Med J Aust 2020) counted 4,412 essential oil exposure calls to the NSW Poisons Information Centre, July 2014 to June 2018; 2,049 (46%) involved eucalyptus oil. These were exposures (calls), not confirmed poisonings: only 31% of callers had symptoms. 63% of all essential oil cases were children under 15; a eucalyptus-only child figure was not confirmed.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia (Eucalyptus oil) gives 2,049 cases in NSW from 2014 to 2018, 46.4% of essential oil incidents, citing Lee, Harnett & Cairns, MJA 2020. That study counted exposure calls to the NSW Poisons Information Centre, not confirmed poisonings, and its 'mostly children' figure (63%) covers all essential oils, not eucalyptus alone. The fix wording is accurate."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "But it's toxic: from 2014 to 2018, the NSW Poisons Information Centre got 2,049 calls about eucalyptus oil exposures, many involving children. That's almost half of all essential oil calls.",
+     "fix_ja": "でも毒があるんだ。2014年から2018年に、ニューサウスウェールズ州の中毒情報センターには、ユーカリ油を飲んだりさわったりしたという相談が2049件あって、子どもの例も多かったよ。精油についての相談の半分近くをしめていたんだ。",
+     "why": "The study (Lee, Harnett and Cairns, MJA 2020, using NSW Poisons Information Centre data) counts 4,412 exposure calls. Eucalyptus accounted for 2,049 (46.4%). Only about 31% of callers had symptoms, and 63% of all essential-oil cases involved children under 15. So these are exposure calls, not confirmed poisonings, and 'mostly children' is not confirmed for eucalyptus alone. The visual label and sub should also change, e.g. 'eucalyptus oil exposure calls, NSW' and '2014-2018, many children'."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "But it's toxic: from 2014 to 2018, the NSW Poisons Information Centre got 2,049 calls about eucalyptus oil exposures, many involving children. That's almost half of all essential oil calls.",
+     "fix_ja": "でも毒があるんだ。2014年から2018年に、ニューサウスウェールズ州の中毒情報センターには、ユーカリ油を飲んだりさわったりしたという相談が2049件あって、子どもの例も多かったよ。精油についての相談の半分近くをしめていたんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:mp_australia:1",
+   "lesson": "mp_australia",
+   "where": "visual 5",
+   "claim": "1950s | Corkwood farms start in Queensland",
+   "why": "A historical review (Foley 2006, Historical Records of Australian Science) says demand for scopolamine during World War II started the Queensland Duboisia industry and its plantations; Boehringer Ingelheim's investment then revived it in the mid-1950s. So the start is the 1940s, with growth from the 1950s. Beat 8's 'since the 1950s' fits the revival but the timeline row reads as the beginning.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wartime scopolamine demand started the Queensland Duboisia industry in the 1940s (Wikipedia; Technology in Australia), and it was revived in the mid-1950s. '1940s | Corkwood industry starts in Queensland' is accurate."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "1940s / Corkwood farming starts in Queensland",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "1940s | Corkwood industry starts in Queensland",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "id": "official:mp_thailand:2",
+   "lesson": "mp_thailand",
+   "where": "beat 5",
+   "claim": "health agencies in New Zealand and Australia have issued warnings",
+   "why": "Outdated as of late 2026. Australia's TGA went beyond warnings: after a 2026 safety review (287 anaphylaxis reports to end of 2025) it removed Andrographis from the permitted ingredients for listed medicines from 17 September 2026, and products were recalled or cancelled. Medsafe (NZ) issued a new alert in December 2026 telling people to stop using such products.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "disagree",
+     "fix": "Andrographis can cause allergic reactions, some of them severe. New Zealand has warned people, and in 2026 Australia stopped allowing it in new low-risk 'listed' medicines. That's another reason to ask a pharmacist first.",
+     "fix_ja": "アンドログラフィスはアレルギー反応を起こすことがあって、重いものもあるんだ。ニュージーランドは注意をよびかけていて、オーストラリアは2026年に、新しい低リスクの「登録薬」に使うことを認めなくなったよ。だから、まず薬剤師さんに相談することが大事なんだ。",
+     "why": "The original is still true. Both agencies did issue warnings (Wikipedia: severe allergic reactions led to 'warnings by trade and government agencies', citing Medsafe), and Australia's 2026 removal came after those warnings. Adding the update is optional. If it is added, the proposed fix goes too far: the TGA removed Andrographis from the permissible ingredients for listed medicines from 17 September 2026, but existing listed products may still be supplied and recalls were encouraged, not ordered across the board. So 'so products were recalled' is too strong. Suggested wording above."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Andrographis can cause allergic reactions, some of them severe. New Zealand has warned people, and in 2026 Australia stopped allowing it in over-the-counter listed medicines, so products were recalled. That's another reason to ask a pharmacist first.",
+     "fix_ja": "アンドログラフィスはアレルギー反応を起こすことがあって、重いものもあるんだ。ニュージーランドは注意をよびかけていて、オーストラリアは2026年に、店で買える登録薬に使うことを認めなくなり、製品が回収されたよ。だから、まず薬剤師さんに相談することが大事なんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The TGA confirms that from 17 September 2026 Andrographis paniculata was removed from the ingredients allowed in low-risk listed medicines, after an April 2026 safety review (287 anaphylaxis reports up to the end of 2025). Sponsors were told to cancel or recall products, and recalls followed. So 'have issued warnings' is out of date for Australia. The fix is accurate. I could not open the Medsafe page myself, but 'New Zealand has warned people' is safe either way."
+    }
+   ]
+  },
+  {
+   "id": "official:mp_thailand:3",
+   "lesson": "mp_thailand",
+   "where": "visual 5",
+   "claim": "warnings in New Zealand and Australia",
+   "why": "Outdated: Australia's TGA removed Andrographis from listed medicines in September 2026 and products were recalled; NZ Medsafe issued a new alert in December 2026.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "disagree",
+     "fix": "Warnings in NZ; Australia limited it in 2026",
+     "fix_ja": "",
+     "why": "'Warnings in New Zealand and Australia' is still accurate, since both regulators issued warnings. Australia's September 2026 removal from the listed-medicines framework is an optional update. If it is added, 'removed it' overstates things, because existing listed products may still be sold."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "NZ warnings; Australia removed it in 2026",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same as beat 5: Australia's TGA removed Andrographis from listed medicines in September 2026 and products were recalled, so 'warnings' alone is out of date. The short label fix is accurate."
+    }
+   ]
+  },
+  {
+   "id": "official:mp_australia:0",
+   "lesson": "mp_australia",
+   "where": "beat 8",
+   "claim": "Since the 1950s, Queensland farms, especially around Kingaroy, have grown hybrid corkwood for medicine.",
+   "why": "The Duboisia industry began in World War II (wild harvesting, then plantations for wartime scopolamine demand), and Queensland's Department of Agriculture published work on the D. myoporoides x D. leichhardtii hybrid in 1949. The 1950s were when the industry was revived by overseas investment, not when farming started.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "'Since the 1950s ... have grown hybrid corkwood' can be defended. Wartime Duboisia production (wild harvest plus early plantations) stopped after the war, when synthetic drugs took over. Boehringer Ingelheim revived the industry in the mid-1950s, and hybrid plantations have run continuously since then. The 1949 hybrid paper was a trial, not commercial hybrid farming. The proposed fix is also acceptable, but the original is not wrong."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Since the 1940s and 1950s, Queensland farms, especially around Kingaroy, have grown corkwood, including hybrids, for medicine.",
+     "fix_ja": "1940年代から1950年代にかけて、クイーンズランド州、特にキンガロイ周辺の農場では、薬のために交配種などのコルクウッドを育ててきたんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Foley's history in Historical Records of Australian Science (CSIRO Publishing) says wartime CSIR work used mostly wild-collected Duboisia leaf. Government support faded after the war, and Boehringer Ingelheim's investment revived the industry in the mid-1950s. The 1949 Queensland paper describes hybrid seedlings raised in 1944-45 as trials, not farms. Since the 1950s, farms have indeed grown hybrid corkwood, so 'Since the 1950s ... have grown hybrid corkwood' is true. The fix is a little more complete, but the original is not wrong."
+    }
+   ]
+  },
+  {
+   "id": "official:mp_newzealand:0",
+   "lesson": "mp_newzealand",
+   "where": "beat 2",
+   "claim": "Health New Zealand now has a plan to bring rongoā into health services.",
+   "why": "Could not confirm a current Health New Zealand plan specific to rongoā. Rongoā expansion was part of the earlier Te Pae Tata interim plan and Te Aka Whai Ora (disestablished in 2024); the current Health NZ delivery plan priorities and the Ministry of Health's 2026 Māori Health Strategy do not clearly describe such a plan.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia (Rongoā) mentions 'an official Rongoā Māori Action Plan by Health New Zealand' and cites a Health NZ page titled 'Action Plan and integration into health services'. Health NZ's rongoā page still hosts the Rongoā Action Plan, which Te Aka Whai Ora wrote in 2023; Te Aka Whai Ora was merged into Health NZ in 2024. So 'Health New Zealand now has a plan to bring rongoā into health services' is supported."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "It was repealed in 1962, and rongoā revived late in the 20th century. Today it is practised alongside modern health care.",
+     "fix_ja": "この法律は1962年に廃止されて、20世紀の終わりにロンゴアは復活したよ。今では、現代の医療といっしょに行われているんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Today New Zealand's public health system funds some rongoā Māori services.",
+     "fix_ja": "今では、ニュージーランドの公的な医療制度が、一部のロンゴア・マオリのサービスにお金を出しているんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:mp_newzealand:1",
+   "lesson": "mp_newzealand",
+   "where": "visual 2",
+   "claim": "Plans to join health services",
+   "why": "Same as beat 2: no current Health NZ rongoā plan could be confirmed.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same as beat 2: Health NZ hosts a Rongoā Māori Action Plan for integrating rongoā into health services, and Wikipedia describes it the same way. 'Plans to join health services' is fine."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Used alongside modern care",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Today New Zealand's public health system funds some rongoā Māori services.",
+     "fix_ja": "今では、ニュージーランドの公的な医療制度が、一部のロンゴア・マオリのサービスにお金を出しているんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:mp_newzealand:0",
+   "lesson": "mp_newzealand",
+   "where": "beat 2",
+   "claim": "Health New Zealand now has a plan to bring rongoā into health services.",
+   "why": "I could not find a specific Health New Zealand plan for bringing rongoā into health services. Health NZ / Te Aka Whai Ora documents talk about more funding and wider coverage of Rongoā Māori Services, and the 2026 Māori Health Strategy (Ministry of Health) mentions rongoā, but there is no standalone integration plan. The same applies to visual 2's row 'Today | Plans to join health services'.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "There is a specific plan: the Rongoā Māori Action Plan, from Te Aka Whai Ora in 2023 and now hosted by Health NZ, whose rongoā page is titled 'Action Plan and integration into health services'. Wikipedia (Rongoā) calls it 'an official Rongoā Māori Action Plan by Health New Zealand'. The original claim is supported."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "It was repealed in 1962, and rongoā revived late in the 20th century. Today it is practised alongside modern health care.",
+     "fix_ja": "この法律は1962年に廃止されて、20世紀の終わりにロンゴアは復活したよ。今では、現代の医療といっしょに行われているんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Today New Zealand's public health system funds some rongoā Māori services.",
+     "fix_ja": "今では、ニュージーランドの公的な医療制度が、一部のロンゴア・マオリのサービスにお金を出しているんだ。",
+     "why": ""
+    }
+   ]
+  }
+ ]
+}

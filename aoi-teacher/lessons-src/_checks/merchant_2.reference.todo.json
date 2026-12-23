@@ -1,0 +1,187 @@
+{
+ "file": "merchant_2",
+ "role": "reference",
+ "flags": [
+  {
+   "where": "beat 8",
+   "claim": "Japan's consumption tax is 10%, with a reduced 8% rate for food and non-alcoholic drinks bought to take home, and for newspaper subscriptions. Eating in at a restaurant is 10%.",
+   "verdict": "unclear",
+   "why": "Correct today (Dec 2026), but a law passed on 14 Dec 2026 cuts the rate on food and non-alcoholic drinks to 1% from 1 April 2027 to 31 March 2029, then back to 8%. Newspapers stay at 8%; eating in and alcohol stay at 10%. The beat (and the 'Groceries, takeout 8%' bar in visual 8) will be out of date in a few months.",
+   "fix": "Japan's consumption tax is 10%, with a reduced 8% rate for food and non-alcoholic drinks bought to take home, and for newspaper subscriptions. From April 2027, the food rate drops to 1% for two years. Eating in at a restaurant is 10%.",
+   "fix_ja": "日本の消費税は10%で、持ち帰りで買う食べ物やお酒以外の飲み物、それに定期購読の新聞は軽減税率の8%なんだ。2027年4月からは、食べ物の税率が2年間だけ1%に下がるよ。お店の中で食べるときは10%だよ。",
+   "sources": [
+    "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0026008-127_leaflet.pdf",
+    "https://www.kantei.go.jp/jp/105/statement/2026/0730kaiken.html",
+    "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/01.htm"
+   ],
+   "id": "official:mc_books:0",
+   "role": "official",
+   "lesson": "mc_books"
+  },
+  {
+   "where": "quiz 4",
+   "claim": "What is Japan's reduced consumption tax rate on groceries? (answer: 8%)",
+   "verdict": "unclear",
+   "why": "8% is right until 31 March 2027; from 1 April 2027 to 31 March 2029 the food rate is 1% under the newly passed law, so the question needs a time frame.",
+   "fix": "Question: 'In 2026, what is Japan's reduced consumption tax rate on groceries?' Explanation: 'Food and non-alcoholic drinks to take home are 8% (cut to 1% for two years from April 2027).'",
+   "fix_ja": "",
+   "sources": [
+    "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0026008-127_leaflet.pdf",
+    "https://www.kantei.go.jp/jp/105/statement/2026/0730kaiken.html"
+   ],
+   "id": "official:mc_books:1",
+   "role": "official",
+   "lesson": "mc_books"
+  },
+  {
+   "where": "visual 9",
+   "claim": "Paid once a year",
+   "verdict": "unclear",
+   "why": "The return is filed once a year, but profit tax is often paid in instalments: UK sole traders make payments on account on 31 January and 31 July, and Japanese sole traders with larger tax bills make advance payments (yotei nōzei) in July and November.",
+   "fix": "Usually filed once a year",
+   "fix_ja": "",
+   "sources": [
+    "https://www.gov.uk/understand-self-assessment-bill/payments-on-account"
+   ],
+   "id": "official:mc_books:2",
+   "role": "official",
+   "lesson": "mc_books"
+  },
+  {
+   "where": "beat 3",
+   "claim": "Japan produces only about 38% of the food energy it eats, measured in calories",
+   "verdict": "wrong",
+   "why": "MAFF's latest figure (FY2025, released 2026) is 37% on a calorie basis, down 1 point from 38% in FY2024.",
+   "fix": "Japan produces only about 37% of the food energy it eats, measured in calories, so trade really does keep dinner on the table.",
+   "fix_ja": "日本は、食べ物のカロリーで見ると、自分の国で作っているのは約37%だけなんだ。だから貿易が本当に毎日のごはんを支えているんだよ。",
+   "sources": [
+    "https://www.maff.go.jp/j/zyukyu/zikyu_ritu/012.html"
+   ],
+   "id": "official:mc_trade:0",
+   "role": "official",
+   "lesson": "mc_trade"
+  },
+  {
+   "where": "visual 3",
+   "claim": "38% / calorie basis, recent years",
+   "verdict": "wrong",
+   "why": "The latest MAFF calorie-based food self-sufficiency rate is 37% (FY2025).",
+   "fix": "big: 37%; sub: calorie basis, FY2025",
+   "fix_ja": "",
+   "sources": [
+    "https://www.maff.go.jp/j/zyukyu/zikyu_ritu/012.html"
+   ],
+   "id": "official:mc_trade:1",
+   "role": "official",
+   "lesson": "mc_trade"
+  },
+  {
+   "where": "beat 8",
+   "claim": "Japan's consumption tax is 10%, with a reduced 8% rate for food and non-alcoholic drinks bought to take home, and for newspaper subscriptions. Eating in at a restaurant is 10%.",
+   "verdict": "unclear",
+   "why": "True in December 2026, but on 14 December 2026 the Diet passed a law cutting the tax on food and drinks (the items now taxed at 8%) to 1% for two years from April 2027, then returning to 8%. The lesson will be out of date from April 2027.",
+   "fix": "Japan's consumption tax is 10%, with a reduced 8% rate for food and non-alcoholic drinks bought to take home, and for newspaper subscriptions. Eating in is 10%. A new law cuts the food rate to 1% for two years from April 2027.",
+   "fix_ja": "日本の消費税は10%で、持ち帰りで買う食べ物やお酒以外の飲み物、それに定期購読の新聞は軽減税率の8%なんだ。お店の中で食べるときは10%だよ。新しい法律で、2027年4月から2年間、食べ物の税率は1%に下がるんだ。",
+   "sources": [
+    "https://news.web.nhk/newsweb/na/nd-20261217de92902",
+    "https://news.web.nhk/newsweb/na/nd-20261214de91517",
+    "https://www.kantei.go.jp/jp/105/statement/2026/0730kaiken.html"
+   ],
+   "id": "scholarly:mc_books:0",
+   "role": "scholarly",
+   "lesson": "mc_books"
+  },
+  {
+   "where": "quiz 4",
+   "claim": "What is Japan's reduced consumption tax rate on groceries? (answer: 8%)",
+   "verdict": "unclear",
+   "why": "Correct until March 2027 only: a law passed in December 2026 sets the food rate at 1% from April 2027 to March 2029, after which it returns to 8%.",
+   "fix": "Question: 'Before the 2027 cut, what was Japan's reduced consumption tax rate on groceries?' Answer 8%. Explanation: 'Food and non-alcoholic drinks to take home are 8%; a 1% rate runs for two years from April 2027.'",
+   "fix_ja": "",
+   "sources": [
+    "https://news.web.nhk/newsweb/na/nd-20261217de92902",
+    "https://www.kantei.go.jp/jp/105/statement/2026/0730kaiken.html"
+   ],
+   "id": "scholarly:mc_books:1",
+   "role": "scholarly",
+   "lesson": "mc_books"
+  },
+  {
+   "where": "visual 9",
+   "claim": "Paid once a year",
+   "verdict": "unclear",
+   "why": "Profit taxes are often paid in instalments, not once a year: UK sole traders make payments on account on 31 January and 31 July, Japanese sole traders with larger tax bills make advance payments (yotei nōzei) in July and November, and US businesses pay estimated tax quarterly.",
+   "fix": "Often paid in instalments",
+   "fix_ja": "",
+   "sources": [
+    "https://www.gov.uk/understand-self-assessment-bill/payments-on-account"
+   ],
+   "id": "scholarly:mc_books:2",
+   "role": "scholarly",
+   "lesson": "mc_books"
+  },
+  {
+   "where": "beat 3",
+   "claim": "Japan produces only about 38% of the food energy it eats, measured in calories",
+   "verdict": "unclear",
+   "why": "38% was the figure for FY2021-FY2024, but the latest figure, for FY2025 (published by MAFF in August 2026), is 37%, down 1 point.",
+   "fix": "Japan produces only about 37% of the food energy it eats, measured in calories, so trade really does keep dinner on the table.",
+   "fix_ja": "日本は、食べ物のカロリーで見ると、自分の国で作っているのは約37%だけなんだ。だから貿易が本当に毎日のごはんを支えているんだよ。",
+   "sources": [
+    "https://www.maff.go.jp/j/zyukyu/zikyu_ritu/012.html",
+    "https://www.maff.go.jp/j/press/kanbo/anpo/260807.html",
+    "https://alic.go.jp/joho-c/joho05_004491.html"
+   ],
+   "id": "scholarly:mc_trade:0",
+   "role": "scholarly",
+   "lesson": "mc_trade"
+  },
+  {
+   "where": "visual 3",
+   "claim": "38% / calorie basis, recent years",
+   "verdict": "unclear",
+   "why": "Latest figure (FY2025) is 37%.",
+   "fix": "37% / calorie basis, FY2025",
+   "fix_ja": "",
+   "sources": [
+    "https://www.maff.go.jp/j/zyukyu/zikyu_ritu/012.html",
+    "https://www.maff.go.jp/j/press/kanbo/anpo/260807.html"
+   ],
+   "id": "scholarly:mc_trade:1",
+   "role": "scholarly",
+   "lesson": "mc_trade"
+  },
+  {
+   "where": "beat 9",
+   "claim": "Most trade by volume travels by sea, packed in standard steel shipping containers.",
+   "verdict": "wrong",
+   "why": "Over 80% of trade by volume does go by sea, but most of it by tonnage is bulk cargo (oil, iron ore, coal, grain) carried in tankers and bulk carriers. UNCTAD puts containerised trade at only about 17% of seaborne tonnage, with dry bulk about 30-36% and crude oil about 18%. Containers carry most manufactured goods. The 1956 McLean voyage (Ideal X, Newark to Houston) is correct.",
+   "fix": "Most trade by volume travels by sea. Oil, ore and grain go in huge bulk ships, and most manufactured goods ride in standard steel containers. Containers spread after 1956, when Malcom McLean shipped them from New Jersey to Texas.",
+   "fix_ja": "量で見ると、貿易のほとんどは海を通るよ。石油や鉱石や穀物は大きなばら積み船やタンカーで、工業製品の多くは規格のそろった鉄のコンテナで運ばれるんだ。コンテナは1956年、マルコム・マクリーンがニュージャージーからテキサスへ運んでから広まったんだよ。",
+   "sources": [
+    "https://unctad.org/system/files/official-document/rmt2023overview_en.pdf",
+    "https://unctad.org/en/PublicationsLibrary/rmt2018_en.pdf",
+    "https://www.smithsonianmag.com/innovation/shipping-container-idea-before-time-180963730/",
+    "https://onlinepubs.trb.org/onlinepubs/trnews/trnews246containerrevolution.pdf"
+   ],
+   "id": "scholarly:mc_trade:2",
+   "role": "scholarly",
+   "lesson": "mc_trade"
+  },
+  {
+   "where": "visual 9",
+   "claim": "packed in standard shipping containers",
+   "verdict": "wrong",
+   "why": "Most seaborne trade by tonnage is bulk cargo, not containers (containers are about 17% of tonnage).",
+   "fix": "in tankers, bulk carriers and container ships",
+   "fix_ja": "",
+   "sources": [
+    "https://unctad.org/system/files/official-document/rmt2023overview_en.pdf",
+    "https://unctad.org/en/PublicationsLibrary/rmt2018_en.pdf"
+   ],
+   "id": "scholarly:mc_trade:3",
+   "role": "scholarly",
+   "lesson": "mc_trade"
+  }
+ ]
+}

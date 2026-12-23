@@ -1,0 +1,130 @@
+{
+ "file": "xleft_2",
+ "agreed": [
+  {
+   "id": "reference:x_crystals:0",
+   "lesson": "x_crystals",
+   "where": "visual 5",
+   "claim": "sides on every snow crystal",
+   "why": "Wikipedia's Snowflake article says most snow particles are irregular in form, rare triangular (three-fold) snowflakes form around -2 °C, and fewer than 0.1% show the ideal six-fold shape. The six-sided pattern is the typical form that comes from the hexagonal ice structure, not something every snow crystal has.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "sides on a typical snow crystal",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "sides on a typical snow crystal",
+     "fix_ja": "",
+     "why": "NOAA/NASA education pages describe six-fold radial symmetry as the usual pattern, coming from the hexagonal ice lattice. Snow crystals that grow with three-fold (triangular) symmetry are rare but real, and most falling snow particles are irregular, so 'every' overstates it. 'Typical' is accurate. The visual label has no Japanese text."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "sides on a typical snow crystal",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:x_elements:0",
+   "lesson": "x_elements",
+   "where": "beat 4",
+   "claim": "When gallium, scandium and germanium were discovered over the next few years",
+   "why": "Gallium was found in 1875, scandium in 1879 and germanium in 1886, so the discoveries took 6 to 17 years after the 1869 table, not just 'a few years'.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "He even predicted their weights and properties. When gallium, scandium and germanium were discovered between 1875 and 1886, they matched his predictions remarkably well, and the table became famous.",
+     "fix_ja": "メンデレーエフは、その元素の重さや性質まで予想したんだ。1875年から1886年のあいだにガリウム、スカンジウム、ゲルマニウムが見つかると、予想とびっくりするほど合っていて、周期表は有名になったんだよ。",
+     "why": "Wikipedia gives gallium 1875, scandium late 1879 and germanium 1886, i.e. 6 to 17 years after the 1869 table, which is more than 'a few years'. The lesson's own timeline visual shows these dates. The fix matches the sources."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "He even predicted their weights and properties. When gallium, scandium and germanium were discovered between 1875 and 1886, they matched his predictions remarkably well, and the table became famous.",
+     "fix_ja": "メンデレーエフは、その元素の重さや性質まで予想したんだ。1875年から1886年のあいだにガリウム、スカンジウム、ゲルマニウムが見つかると、予想とびっくりするほど合っていて、周期表は有名になったんだよ。",
+     "why": "Gallium was found in 1875, scandium in 1879 and germanium in 1886, which is 6 to 17 years after the 1869 table. 'Over the next few years' is loose, and the fix gives the exact range, which also matches the beat 3 timeline."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "He even predicted their weights and properties. When gallium, scandium and germanium were discovered between 1875 and 1886, they matched his predictions remarkably well, and the table became famous.",
+     "fix_ja": "メンデレーエフは、その元素の重さや性質まで予想したんだ。1875年から1886年のあいだにガリウム、スカンジウム、ゲルマニウムが見つかると、予想とびっくりするほど合っていて、周期表は有名になったんだよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:x_crystals:0",
+   "lesson": "x_crystals",
+   "where": "visual 5",
+   "claim": "sides on every snow crystal",
+   "why": "Snow crystals usually show six-fold symmetry, but not every one: rare triangular (three-fold) crystals form around -2 C, and most snow particles are irregular.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "sides on a typical snow crystal",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "sides on a typical snow crystal",
+     "fix_ja": "",
+     "why": "Same as reference:x_crystals:0. Six-fold symmetry is the usual form (NOAA/NASA), but rare triangular crystals and many irregular particles exist, so 'every' is too strong."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "sides on a typical snow crystal",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:x_python:0",
+   "lesson": "x_python",
+   "where": "beat 2",
+   "claim": "many Macs and Linux computers already have it",
+   "why": "The Python docs say macOS only bundled Python 2.7 (macOS 10.8 to 12.3) and now invite Mac users to install Python 3 from python.org; Python 2.7 was removed in macOS 12.3. Most Linux systems do include Python 3.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "To start, install Python 3 from python.org; many Linux computers already have it. Save your code in a file ending in .py, then run it from a terminal.",
+     "fix_ja": "まず、パイソン・ドット・オーグからパイソン3をインストールしよう。リナックスのパソコンには、もう入っていることも多いよ。コードを「ドット・パイ」で終わるファイルに保存して、ターミナルから実行するんだ。",
+     "why": "Wikipedia's macOS Monterey article confirms the bundled Python 2.7 was removed in 12.3, and a new Mac does not come with Python 3 ready to use (it appears only after extra developer tools are installed). So for a beginner the Mac part is misleading; the fix is accurate and also matches the Japanese."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "To start, install Python 3 from python.org; many Linux computers already have it. Save your code in a file ending in .py, then run it from a terminal.",
+     "fix_ja": "まず、パイソン・ドット・オーグからパイソン3をインストールしよう。リナックスのパソコンには、もう入っていることも多いよ。コードを「ドット・パイ」で終わるファイルに保存して、ターミナルから実行するんだ。",
+     "why": "Apple's macOS 12.3 release notes say Python 2.7 was removed. On current macOS, /usr/bin/python3 is only a stub that asks you to install the Xcode Command Line Tools, so a new Mac does not come ready to run Python 3. The Python docs tell Mac users to install Python 3 from python.org. Most Linux distributions do include Python 3. The fixed English and Japanese match each other."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "To start, install Python 3 from python.org; many Linux computers already have it. Save your code in a file ending in .py, then run it from a terminal.",
+     "fix_ja": "まず、パイソン・ドット・オーグからパイソン3をインストールしよう。リナックスのパソコンには、もう入っていることも多いよ。コードを「ドット・パイ」で終わるファイルに保存して、ターミナルから実行するんだ。",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": []
+}

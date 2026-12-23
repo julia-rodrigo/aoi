@@ -1,0 +1,77 @@
+{
+ "file": "ex_car_1",
+ "role": "official",
+ "flags": [
+  {
+   "where": "beat 2",
+   "claim": "Check it about once a month, and before a long drive.",
+   "verdict": "unclear",
+   "why": "The UK Highway Code (Annex 6, vehicle maintenance) says to check the fluid levels in your vehicle at least weekly; once a month is less often than this official advice.",
+   "fix": "Oil is the engine's lifeblood: it stops the metal parts grinding together. Check it often, ideally every week, and before a long drive.",
+   "fix_ja": "オイルはエンジンの血液みたいなもの。金属の部品どうしがこすれ合わないようにしてくれるの。できれば毎週と、長いドライブの前にチェックしよう。",
+   "sources": [
+    "https://www.gov.uk/guidance/the-highway-code/annex-6-vehicle-maintenance-safety-and-security"
+   ],
+   "id": "reference:car_oil:0",
+   "role": "reference",
+   "lesson": "car_oil"
+  },
+  {
+   "where": "beat 5",
+   "claim": "On a UK motorway, stop on the hard shoulder or in an emergency area, as far left as you can.",
+   "verdict": "unclear",
+   "why": "The current Highway Code (updated Oct 2025, Rules 275 and 277) says first to leave at the next exit or pull into a service area if possible; only if you cannot should you go to an emergency area or the hard shoulder. It also notes hard shoulders give less protection.",
+   "fix": "On a UK motorway, leave at the next exit or a service area if you can. If not, stop in an emergency area or on the hard shoulder, as far left as you can. Get out by the left-hand doors and wait behind the barrier, well away from the traffic. Don't use a warning triangle there.",
+   "fix_ja": "イギリスの高速道路では、できれば次の出口かサービスエリアまで行こう。むりなら、非常駐車帯か路肩の、できるだけ左に止めてね。左側のドアから降りて、ガードレールの後ろで、車から離れて待とう。高速道路では三角表示板は置かないよ。",
+   "sources": [
+    "https://www.gov.uk/guidance/the-highway-code/breakdowns-and-incidents-274-to-287"
+   ],
+   "id": "reference:car_breakdown:0",
+   "role": "reference",
+   "lesson": "car_breakdown"
+  },
+  {
+   "where": "beat 6",
+   "claim": "If you can't get off the carriageway, or anyone is in danger, call 999 straight away.",
+   "verdict": "unclear",
+   "why": "The current Highway Code (Rule 277) says that if you can't reach the left lane or a place of relative safety and get out safely, you should stay in the vehicle with seat belts and hazard lights on and call 999 (asking for the police) immediately. The lesson leaves out the 'stay in the car, belted up' instruction.",
+   "fix": "If you can't get to a safe place, or can't get out safely, stay in the car with your seatbelt and hazard lights on and call 999 straight away. Otherwise, call your breakdown service and tell them exactly where you are.",
+   "fix_ja": "安全な場所まで行けないときや、安全に降りられないときは、シートベルトをしたままハザードをつけて車の中にいて、すぐに999へ。そうでなければ、ロードサービスに電話して、今いる場所を正確に伝えよう。",
+   "sources": [
+    "https://www.gov.uk/guidance/the-highway-code/breakdowns-and-incidents-274-to-287"
+   ],
+   "id": "reference:car_breakdown:1",
+   "role": "reference",
+   "lesson": "car_breakdown"
+  },
+  {
+   "where": "quiz 3",
+   "claim": "On a UK motorway you should wait… (wrong option: in the car with the seatbelt on)",
+   "verdict": "unclear",
+   "why": "Under Highway Code Rule 277, staying in the car with seat belts on is the correct advice when you cannot get to a place of relative safety and exit safely, so this distractor can also be right.",
+   "fix": "If you've stopped on the hard shoulder of a UK motorway and can get out safely, you should wait… (keep 'behind the barrier, away from the traffic' as the answer; replace 'in the car with the seatbelt on' with 'standing next to the car')",
+   "fix_ja": "",
+   "sources": [
+    "https://www.gov.uk/guidance/the-highway-code/breakdowns-and-incidents-274-to-287"
+   ],
+   "id": "reference:car_breakdown:2",
+   "role": "reference",
+   "lesson": "car_breakdown"
+  },
+  {
+   "where": "beat 5",
+   "claim": "Every car is laid out a bit differently, so check your handbook, but the same parts are always there.",
+   "verdict": "wrong",
+   "why": "Not always: an oil dipstick is found on most (not all) combustion engines, some cars have no dipstick and use an electronic oil-level gauge, and some cars keep the battery under a seat or in the boot with only a jump terminal under the bonnet.",
+   "fix": "Every car is laid out a bit differently, so check your handbook, but you'll usually find the same main parts.",
+   "fix_ja": "車によって配置は少しずつちがうから取扱説明書を見てね。でも、主な部品はたいてい同じだよ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dipstick",
+    "https://en.wikipedia.org/wiki/Jump_start_(vehicle)"
+   ],
+   "id": "scholarly:car_bonnet:0",
+   "role": "scholarly",
+   "lesson": "car_bonnet"
+  }
+ ]
+}

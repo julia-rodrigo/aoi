@@ -1,0 +1,52 @@
+{
+ "file": "ex_claude_1",
+ "role": "official",
+ "flags": [
+  {
+   "where": "beat 3",
+   "claim": "Cloud sessions need a repo. Tap send without one, and the Repositories list pops right up!",
+   "verdict": "unclear",
+   "why": "The current cloud quickstart says you pick a repo with the repository selector below the input box (web and the mobile Code tab), and that at claude.ai/code you can also start with 'No repository' or 'Start from scratch'. So a repo is not strictly required everywhere, and the 'tap send and the list pops up' behaviour is not documented.",
+   "fix": "Cloud sessions usually work in a repo. Tap the repository picker under the message box and choose one!",
+   "fix_ja": "",
+   "sources": [
+    "https://code.claude.com/docs/en/web-quickstart",
+    "https://code.claude.com/docs/en/mobile"
+   ],
+   "id": "reference:claude_Claude Code on Your Phone:0",
+   "role": "reference",
+   "lesson": "claude_Claude Code on Your Phone"
+  },
+  {
+   "where": "beat 6",
+   "claim": "New session. Add repository. Pick a repo. Then type and send.",
+   "verdict": "unclear",
+   "why": "The mobile docs describe the steps as: tap Code, select a repository and branch from the Code tab, then describe the task and submit it. An 'Add repository' button is not documented, so the exact labels cannot be confirmed.",
+   "fix": "Let's recap! Open the Code tab. Pick a repo. Then type your task and send. That's all!",
+   "fix_ja": "",
+   "sources": [
+    "https://code.claude.com/docs/en/mobile",
+    "https://code.claude.com/docs/en/web-quickstart"
+   ],
+   "id": "reference:claude_Claude Code on Your Phone:1",
+   "role": "reference",
+   "lesson": "claude_Claude Code on Your Phone"
+  },
+  {
+   "where": "beat 3",
+   "claim": "Cloud sessions need a repo. Tap send without one, and the Repositories list pops right up!",
+   "verdict": "unclear",
+   "why": "Coverage and Anthropic's docs say cloud sessions normally clone a GitHub repo you pick from the repository selector, and the mobile docs say to select a repository and branch before you send. But by late 2026 the web version (claude.ai/code) also offers 'No repository' / 'Start from scratch', so 'need a repo' is no longer true everywhere. No source confirms that tapping send without a repo makes the Repositories list pop up.",
+   "fix": "On your phone, a cloud session works from a GitHub repo. So pick one from the Repositories list before you send!",
+   "fix_ja": "",
+   "sources": [
+    "https://code.claude.com/docs/en/web-quickstart.md",
+    "https://code.claude.com/docs/en/mobile.md",
+    "https://www.engadget.com/ai/anthropic-brings-claude-code-to-ios-and-the-web-180023611.html"
+   ],
+   "id": "scholarly:claude_Claude Code on Your Phone:0",
+   "role": "scholarly",
+   "lesson": "claude_Claude Code on Your Phone"
+  }
+ ]
+}

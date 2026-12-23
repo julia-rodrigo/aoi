@@ -1,0 +1,223 @@
+{
+ "file": "ex_car_1",
+ "agreed": [
+  {
+   "id": "reference:car_oil:0",
+   "lesson": "car_oil",
+   "where": "beat 2",
+   "claim": "Check it about once a month, and before a long drive.",
+   "why": "The UK Highway Code (Annex 6, vehicle maintenance) says to check the fluid levels in your vehicle at least weekly; once a month is less often than this official advice.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Oil is the engine's lifeblood: it stops the metal parts grinding together. Check it often, ideally every week, and before a long drive.",
+     "fix_ja": "オイルはエンジンの血液みたいなもの。金属の部品どうしがこすれ合わないようにしてくれるの。できれば毎週と、長いドライブの前にチェックしよう。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Highway Code Annex 6 (Vehicle maintenance) says: 'Fluid levels. Check the fluid levels in your vehicle at least weekly.' 'About once a month' is less often than the official UK advice, so the weekly wording in the fix is right. The DVSA show me/tell me questions also expect drivers to know how to check the oil on the dipstick or oil-level indicator."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The Highway Code, Annex 6, says: 'Check the fluid levels in your vehicle at least weekly.' This is a UK-focused lesson, so 'about once a month' asks for checks less often than the official UK advice. The suggested fix ('ideally every week, and before a long drive') matches the official advice, and the Japanese matches the English."
+    }
+   ]
+  },
+  {
+   "id": "reference:car_breakdown:0",
+   "lesson": "car_breakdown",
+   "where": "beat 5",
+   "claim": "On a UK motorway, stop on the hard shoulder or in an emergency area, as far left as you can.",
+   "why": "The current Highway Code (updated Oct 2025, Rules 275 and 277) says first to leave at the next exit or pull into a service area if possible; only if you cannot should you go to an emergency area or the hard shoulder. It also notes hard shoulders give less protection.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "On a UK motorway, leave at the next exit or a service area if you can. If not, stop in an emergency area or on the hard shoulder, as far left as you can. Get out by the left-hand doors and wait behind the barrier, well away from the traffic. Don't use a warning triangle there.",
+     "fix_ja": "イギリスの高速道路では、できれば次の出口かサービスエリアまで行こう。むりなら、非常駐車帯か路肩の、できるだけ左に止めてね。左側のドアから降りて、ガードレールの後ろで、車から離れて待とう。高速道路では三角表示板は置かないよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Highway Code Rule 277 says: 'leave the carriageway at the next exit or pull into a service area if possible. If you cannot... pull into an emergency area or onto a hard shoulder... stop as far to the left as possible.' Rule 275 says a service area is the safest place on a motorway and that hard shoulders give less protection. Rule 276 says never to use warning triangles on motorways. The fix matches all of this."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Highway Code Rule 277 says: 'leave the carriageway at the next exit or pull into a service area if possible'. Only if you cannot should you go left into an emergency area or onto the hard shoulder, 'as far to the left as possible'. Rule 275 says the service area is the safest place and that hard shoulders give less protection. Rule 276 says never to use warning triangles on motorways. The fix gives the steps in the right order and keeps the rest of the beat accurate."
+    }
+   ]
+  },
+  {
+   "id": "reference:car_breakdown:1",
+   "lesson": "car_breakdown",
+   "where": "beat 6",
+   "claim": "If you can't get off the carriageway, or anyone is in danger, call 999 straight away.",
+   "why": "The current Highway Code (Rule 277) says that if you can't reach the left lane or a place of relative safety and get out safely, you should stay in the vehicle with seat belts and hazard lights on and call 999 (asking for the police) immediately. The lesson leaves out the 'stay in the car, belted up' instruction.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "If you can't get to a safe place, or can't get out safely, stay in the car with your seatbelt and hazard lights on and call 999 straight away. Otherwise, call your breakdown service and tell them exactly where you are.",
+     "fix_ja": "安全な場所まで行けないときや、安全に降りられないときは、シートベルトをしたままハザードをつけて車の中にいて、すぐに999へ。そうでなければ、ロードサービスに電話して、今いる場所を正確に伝えよう。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Highway Code Rule 277 says that if you can't get the vehicle to the left lane or a place of relative safety, and can't get out safely, you should 'stay in your vehicle, keep your seat belts and hazard warning lights on, call 999 immediately and ask for the police'. Leaving out 'stay in the car, belted up' is a real safety gap, and the fix adds it correctly. Rule 279 gives the same stay-in-the-car advice to disabled drivers."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Highway Code Rule 277 says that if you cannot get to a place of relative safety and get out of the vehicle safely, you should stay in it with seat belts and hazard warning lights on, and call 999 immediately and ask for the police. National Highways gives the same live-lane advice. The original leaves out the important 'stay in the car, belted up' step, and the fix adds it correctly. A small optional addition would be 'and ask for the police'."
+    }
+   ]
+  },
+  {
+   "id": "reference:car_breakdown:2",
+   "lesson": "car_breakdown",
+   "where": "quiz 3",
+   "claim": "On a UK motorway you should wait… (wrong option: in the car with the seatbelt on)",
+   "why": "Under Highway Code Rule 277, staying in the car with seat belts on is the correct advice when you cannot get to a place of relative safety and exit safely, so this distractor can also be right.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "If you've stopped on the hard shoulder of a UK motorway and can get out safely, you should wait… (keep 'behind the barrier, away from the traffic' as the answer; replace 'in the car with the seatbelt on' with 'standing next to the car')",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "If you stop on a UK motorway's hard shoulder, you should wait… behind the barrier, away from the traffic",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Under Rule 277, staying in the car with your seatbelt on is the correct advice when you cannot reach a place of relative safety or get out safely, so the distractor can be a right answer. If the question says you are on the hard shoulder and can get out safely, the only correct answer is 'behind the barrier, away from the traffic'. Rule 277 says to keep well away from your vehicle and not to stand where it could be pushed into you. The replacement distractor, 'standing next to the car', is clearly wrong under that rule."
+    }
+   ]
+  },
+  {
+   "id": "official:car_bonnet:0",
+   "lesson": "car_bonnet",
+   "where": "beat 5",
+   "claim": "Every car is laid out a bit differently, so check your handbook, but the same parts are always there.",
+   "why": "'Always' overstates it: electric cars have no engine oil, dipstick or oil filler, and some modern engines have no dipstick (electronic oil level only), as manufacturers' manuals describe different oil-level checks. Also the Japanese 'ある部品はいつも同じ' reads as 'some parts are always the same', not 'the same parts are always there'.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia says the oil dipstick is found on 'most' internal combustion engines, not all, and electric cars have no engine oil at all, so 'always there' overstates it. The Japanese 'ある部品はいつも同じ' also drifts from the English. The proposed English and Japanese wording ('most cars have these same parts') is accurate and fits the style."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Here's a typical engine bay from above. Every car is laid out a bit differently, so check your handbook, but most cars have these same parts.",
+     "fix_ja": "これが上から見た、よくあるエンジンルーム。車によって配置は少しずつちがうから取扱説明書を見てね。でも、ほとんどの車に同じ部品があるよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Every car is laid out a bit differently, so check your handbook, but you'll usually find the same main parts.",
+     "fix_ja": "車によって配置は少しずつちがうから取扱説明書を見てね。でも、主な部品はたいてい同じだよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:car_breakdown:0",
+   "lesson": "car_breakdown",
+   "where": "quiz 3",
+   "claim": "On a UK motorway you should wait… behind the barrier, away from the traffic (wrong option: in the car with the seatbelt on)",
+   "why": "The Highway Code (rule 277, current numbering) says that if you stop on a motorway and cannot safely get out and away from the vehicle (e.g. stopped in a live lane), you should stay in the vehicle with seat belts and hazard lights on and call 999. So the distractor 'in the car with the seatbelt on' is the correct advice in that situation; the question should say the car is on the hard shoulder or in an emergency area.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "If you've stopped on the hard shoulder of a UK motorway and can get out safely, you should wait… (keep 'behind the barrier, away from the traffic' as the answer; replace 'in the car with the seatbelt on' with 'standing next to the car')",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "If you stop on a UK motorway's hard shoulder, you should wait… behind the barrier, away from the traffic",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "fix-wrong",
+     "fix": "If you've stopped on a UK motorway's hard shoulder and can get out safely, you should wait… (answer: behind the barrier, away from the traffic; replace the distractor 'in the car with the seatbelt on' with 'standing next to the car')",
+     "fix_ja": "",
+     "why": "The claim does need fixing: under Rule 277, 'stay in the car with seat belts on' is correct when you cannot get out safely. However, saying only 'hard shoulder' still leaves the distractor possibly right. Rule 277 (and Rule 279 for disabled drivers) says to stay in the car whenever you cannot get out safely, even on a hard shoulder. Adding 'and can get out safely', or swapping the distractor, makes the question have only one right answer."
+    }
+   ]
+  },
+  {
+   "id": "scholarly:car_bonnet:0",
+   "lesson": "car_bonnet",
+   "where": "beat 5",
+   "claim": "Every car is laid out a bit differently, so check your handbook, but the same parts are always there.",
+   "why": "Not always: an oil dipstick is found on most (not all) combustion engines, some cars have no dipstick and use an electronic oil-level gauge, and some cars keep the battery under a seat or in the boot with only a jump terminal under the bonnet.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia says the oil dipstick is found on 'most' internal combustion engines, so 'always there' is too strong. 'You'll usually find the same main parts' is accurate, and the Japanese fix matches it."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Here's a typical engine bay from above. Every car is laid out a bit differently, so check your handbook, but most cars have these same parts.",
+     "fix_ja": "これが上から見た、よくあるエンジンルーム。車によって配置は少しずつちがうから取扱説明書を見てね。でも、ほとんどの車に同じ部品があるよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Every car is laid out a bit differently, so check your handbook, but you'll usually find the same main parts.",
+     "fix_ja": "車によって配置は少しずつちがうから取扱説明書を見てね。でも、主な部品はたいてい同じだよ。",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": []
+}

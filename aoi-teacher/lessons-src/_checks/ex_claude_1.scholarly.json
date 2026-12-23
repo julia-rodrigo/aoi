@@ -1,0 +1,20 @@
+{"file":"ex_claude_1","role":"scholarly","lessons":{
+ "claude_Claude Code on Your Phone":{
+  "sources":[
+   "https://www.techcrunch.com/2025/10/20/anthropic-brings-claude-code-to-the-web/",
+   "https://www.engadget.com/ai/anthropic-brings-claude-code-to-ios-and-the-web-180023611.html",
+   "https://www.techradar.com/pro/anthropic-reveals-remote-control-a-mobile-version-of-claude-code-to-keep-you-productive-on-the-move",
+   "https://infoq.com/news/2025/10/anthropic-claude-code",
+   "https://code.claude.com/docs/en/remote-control.md",
+   "https://code.claude.com/docs/en/web-quickstart.md"
+  ],
+  "flags":[
+   {"where":"beat 3",
+    "claim":"Cloud sessions need a repo. Tap send without one, and the Repositories list pops right up!",
+    "verdict":"unclear",
+    "why":"Coverage and Anthropic's docs say cloud sessions normally clone a GitHub repo you pick from the repository selector, and the mobile docs say to select a repository and branch before you send. But by late 2026 the web version (claude.ai/code) also offers 'No repository' / 'Start from scratch', so 'need a repo' is no longer true everywhere. No source confirms that tapping send without a repo makes the Repositories list pop up.",
+    "fix":"On your phone, a cloud session works from a GitHub repo. So pick one from the Repositories list before you send!",
+    "fix_ja":"",
+    "sources":["https://code.claude.com/docs/en/web-quickstart.md","https://code.claude.com/docs/en/mobile.md","https://www.engadget.com/ai/anthropic-brings-claude-code-to-ios-and-the-web-180023611.html"]}
+  ]}
+}}

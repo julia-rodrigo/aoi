@@ -1,0 +1,50 @@
+{
+ "file": "ex_car_1",
+ "role": "reference",
+ "flags": [
+  {
+   "where": "beat 5",
+   "claim": "Every car is laid out a bit differently, so check your handbook, but the same parts are always there.",
+   "verdict": "unclear",
+   "why": "'Always' overstates it: electric cars have no engine oil, dipstick or oil filler, and some modern engines have no dipstick (electronic oil level only), as manufacturers' manuals describe different oil-level checks. Also the Japanese 'ある部品はいつも同じ' reads as 'some parts are always the same', not 'the same parts are always there'.",
+   "fix": "Here's a typical engine bay from above. Every car is laid out a bit differently, so check your handbook, but most cars have these same parts.",
+   "fix_ja": "これが上から見た、よくあるエンジンルーム。車によって配置は少しずつちがうから取扱説明書を見てね。でも、ほとんどの車に同じ部品があるよ。",
+   "sources": [
+    "https://www.gov.uk/government/publications/car-show-me-tell-me-vehicle-safety-questions/car-show-me-tell-me-vehicle-safety-questions",
+    "https://www.mazdausa.com/static/manuals/2019/mx5/contents/07030403.html"
+   ],
+   "id": "official:car_bonnet:0",
+   "role": "official",
+   "lesson": "car_bonnet"
+  },
+  {
+   "where": "quiz 3",
+   "claim": "On a UK motorway you should wait… behind the barrier, away from the traffic (wrong option: in the car with the seatbelt on)",
+   "verdict": "unclear",
+   "why": "The Highway Code (rule 277, current numbering) says that if you stop on a motorway and cannot safely get out and away from the vehicle (e.g. stopped in a live lane), you should stay in the vehicle with seat belts and hazard lights on and call 999. So the distractor 'in the car with the seatbelt on' is the correct advice in that situation; the question should say the car is on the hard shoulder or in an emergency area.",
+   "fix": "If you stop on a UK motorway's hard shoulder, you should wait… behind the barrier, away from the traffic",
+   "fix_ja": "",
+   "sources": [
+    "https://www.gov.uk/guidance/the-highway-code/breakdowns-and-incidents-274-to-287"
+   ],
+   "id": "official:car_breakdown:0",
+   "role": "official",
+   "lesson": "car_breakdown"
+  },
+  {
+   "where": "beat 5",
+   "claim": "Every car is laid out a bit differently, so check your handbook, but the same parts are always there.",
+   "verdict": "wrong",
+   "why": "Not always: an oil dipstick is found on most (not all) combustion engines, some cars have no dipstick and use an electronic oil-level gauge, and some cars keep the battery under a seat or in the boot with only a jump terminal under the bonnet.",
+   "fix": "Every car is laid out a bit differently, so check your handbook, but you'll usually find the same main parts.",
+   "fix_ja": "車によって配置は少しずつちがうから取扱説明書を見てね。でも、主な部品はたいてい同じだよ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dipstick",
+    "https://en.wikipedia.org/wiki/Jump_start_(vehicle)"
+   ],
+   "id": "scholarly:car_bonnet:0",
+   "role": "scholarly",
+   "lesson": "car_bonnet"
+  }
+ ]
+}

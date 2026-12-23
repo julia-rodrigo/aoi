@@ -1,0 +1,42 @@
+{
+ "file": "ex_claude_1",
+ "role": "reference",
+ "lessons": {
+  "claude_Claude Code on Your Phone": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Claude_(language_model)",
+    "https://ja.wikipedia.org/wiki/Claude_(言語モデル)",
+    "https://code.claude.com/docs/en/mobile",
+    "https://code.claude.com/docs/en/web-quickstart",
+    "https://code.claude.com/docs/en/remote-control",
+    "https://code.claude.com/docs/en/claude-code-on-the-web"
+   ],
+   "flags": [
+    {
+     "where": "beat 3",
+     "claim": "Cloud sessions need a repo. Tap send without one, and the Repositories list pops right up!",
+     "verdict": "unclear",
+     "why": "The current cloud quickstart says you pick a repo with the repository selector below the input box (web and the mobile Code tab), and that at claude.ai/code you can also start with 'No repository' or 'Start from scratch'. So a repo is not strictly required everywhere, and the 'tap send and the list pops up' behaviour is not documented.",
+     "fix": "Cloud sessions usually work in a repo. Tap the repository picker under the message box and choose one!",
+     "fix_ja": "",
+     "sources": [
+      "https://code.claude.com/docs/en/web-quickstart",
+      "https://code.claude.com/docs/en/mobile"
+     ]
+    },
+    {
+     "where": "beat 6",
+     "claim": "New session. Add repository. Pick a repo. Then type and send.",
+     "verdict": "unclear",
+     "why": "The mobile docs describe the steps as: tap Code, select a repository and branch from the Code tab, then describe the task and submit it. An 'Add repository' button is not documented, so the exact labels cannot be confirmed.",
+     "fix": "Let's recap! Open the Code tab. Pick a repo. Then type your task and send. That's all!",
+     "fix_ja": "",
+     "sources": [
+      "https://code.claude.com/docs/en/mobile",
+      "https://code.claude.com/docs/en/web-quickstart"
+     ]
+    }
+   ]
+  }
+ }
+}

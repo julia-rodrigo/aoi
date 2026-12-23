@@ -1,0 +1,68 @@
+{
+ "file": "ex_car_1",
+ "role": "official",
+ "lessons": {
+  "car_bonnet": {
+   "sources": [
+    "https://www.gov.uk/government/publications/car-show-me-tell-me-vehicle-safety-questions/car-show-me-tell-me-vehicle-safety-questions",
+    "https://www.mazdausa.com/static/manuals/2019/mx5/contents/07030403.html",
+    "https://ownersmanual.kia.com/full_webhelp/MQ4a/2026/en_US/topics/t00756.html",
+    "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2022/2500_3500/om_html/GUID-6D4C7E54-1FE5-43A2-8FDA-1D386B880EC7.html"
+   ],
+   "flags": [
+    {
+     "where": "beat 5",
+     "claim": "Every car is laid out a bit differently, so check your handbook, but the same parts are always there.",
+     "verdict": "unclear",
+     "why": "'Always' overstates it: electric cars have no engine oil, dipstick or oil filler, and some modern engines have no dipstick (electronic oil level only), as manufacturers' manuals describe different oil-level checks. Also the Japanese 'ある部品はいつも同じ' reads as 'some parts are always the same', not 'the same parts are always there'.",
+     "fix": "Here's a typical engine bay from above. Every car is laid out a bit differently, so check your handbook, but most cars have these same parts.",
+     "fix_ja": "これが上から見た、よくあるエンジンルーム。車によって配置は少しずつちがうから取扱説明書を見てね。でも、ほとんどの車に同じ部品があるよ。",
+     "sources": [
+      "https://www.gov.uk/government/publications/car-show-me-tell-me-vehicle-safety-questions/car-show-me-tell-me-vehicle-safety-questions",
+      "https://www.mazdausa.com/static/manuals/2019/mx5/contents/07030403.html"
+     ]
+    }
+   ]
+  },
+  "car_oil": {
+   "sources": [
+    "https://www.mazdausa.com/static/manuals/2019/mx5/contents/07030403.html",
+    "https://ownersmanual.kia.com/docview/webhelp/doc/77877899-7c15-4284-8936-c1f0ad99ff77/topics/chapter8_6_1.html",
+    "https://www.gov.uk/government/publications/car-show-me-tell-me-vehicle-safety-questions/car-show-me-tell-me-vehicle-safety-questions",
+    "https://www.mazdausa.com/static/manuals/2017/mazda6/contents/07030403.html"
+   ],
+   "flags": []
+  },
+  "car_jump": {
+   "sources": [
+    "https://ownersmanual.kia.com/full_webhelp/MQ4a/2026/en_US/topics/t00756.html",
+    "https://www.mazdausa.com/static/manuals/2017/cx9/contents/08030100.html",
+    "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2022/2500_3500/om_html/GUID-6D4C7E54-1FE5-43A2-8FDA-1D386B880EC7.html",
+    "https://jaf.or.jp/-/media/1/2590/2610/2639/2640/4484/2025_year_four.pdf"
+   ],
+   "flags": []
+  },
+  "car_breakdown": {
+   "sources": [
+    "https://www.gov.uk/guidance/the-highway-code/breakdowns-and-incidents-274-to-287",
+    "https://www.c-nexco.co.jp/safety/justincase/accident/",
+    "https://www.w-nexco.co.jp/safety_drive/highway_rule/accident/",
+    "https://english.jaf.or.jp/call-road-service/call-jaf",
+    "https://jafmate.jp/safety/what-would-you-do_20250207.html"
+   ],
+   "flags": [
+    {
+     "where": "quiz 3",
+     "claim": "On a UK motorway you should wait… behind the barrier, away from the traffic (wrong option: in the car with the seatbelt on)",
+     "verdict": "unclear",
+     "why": "The Highway Code (rule 277, current numbering) says that if you stop on a motorway and cannot safely get out and away from the vehicle (e.g. stopped in a live lane), you should stay in the vehicle with seat belts and hazard lights on and call 999. So the distractor 'in the car with the seatbelt on' is the correct advice in that situation; the question should say the car is on the hard shoulder or in an emergency area.",
+     "fix": "If you stop on a UK motorway's hard shoulder, you should wait… behind the barrier, away from the traffic",
+     "fix_ja": "",
+     "sources": [
+      "https://www.gov.uk/guidance/the-highway-code/breakdowns-and-incidents-274-to-287"
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -4830,20 +4830,20 @@ var CLAUDE_CODE_BEATS = [
       '</div></div>'
   },
   {
-    text: "Cloud sessions need a repo. Tap send without one, and the Repositories list pops right up!",
+    text: "On your phone, a cloud session works from a GitHub repo. So pick a repo and branch in the Code tab before you send!",
     pose: "present_l", eyes: null, audio: "audio/tutorial/scene3_repo.mp3",
     visual: '<div class="mockScene"><div class="ctag">New session</div>' +
       '<div class="phone"><div class="notch"></div>' +
       '<div class="apphead"><h3 style="font-size:17px">New session</h3></div>' +
       '<div class="input"><span>Fix the login bug&hellip;</span><span class="send">' + MOCK_ICONS.send + '</span></div>' +
-      '<div class="chips"><span class="chip cy">' + MOCK_ICON_SM('cloud', 13) + ' Default</span><span class="chip">+ Add repository</span></div>' +
+      '<div class="chips"><span class="chip cy">' + MOCK_ICON_SM('cloud', 13) + ' Default</span><span class="chip">Branch: main</span></div>' +
       '<div class="sheet"><div class="grab"></div><h5>Repositories</h5>' +
       '<div class="repo hl">' + MOCK_ICONS.repo + ' julia-rodrigo/test</div>' +
       '<div class="repo">' + MOCK_ICONS.repo + ' Add from GitHub&hellip;</div>' +
       '</div></div></div>'
   },
   {
-    text: "Want your other projects to stay private? In the Claude GitHub app settings, pick “Only select repositories” and choose just one, like test.",
+    text: "Want Claude to see just one of your private repos? In the Claude GitHub App settings, pick “Only select repositories” and choose just one, like test.",
     pose: "present_l", eyes: "eyes_think", audio: "audio/tutorial/scene4_private.mp3",
     visual: '<div class="mockScene"><div class="ctag">github.com &middot; Claude app settings</div>' +
       '<div class="gh"><h3>Repository access</h3><p class="s">Choose what Claude can see</p>' +
@@ -4871,13 +4871,13 @@ var CLAUDE_CODE_BEATS = [
       '</div>'
   },
   {
-    text: "Let's recap! New session. Add repository. Pick a repo. Then type and send. That's all!",
+    text: "Let's recap! Tap Code. Pick a repo and branch. Then type and send. That's all!",
     pose: null, eyes: null, audio: "audio/tutorial/scene6_recap.mp3",
     visual: '<div class="mockScene"><div class="ctag">Your checklist</div>' +
       '<ul class="check">' +
-      '<li><span class="n">1</span>New session<span class="bx">' + MOCK_ICONS.check + '</span></li>' +
-      '<li><span class="n">2</span>Add repository<span class="bx">' + MOCK_ICONS.check + '</span></li>' +
-      '<li><span class="n">3</span>Pick a repo <span class="mono">test</span><span class="bx">' + MOCK_ICONS.check + '</span></li>' +
+      '<li><span class="n">1</span>Tap Code<span class="bx">' + MOCK_ICONS.check + '</span></li>' +
+      '<li><span class="n">2</span>Pick a repo <span class="mono">test</span><span class="bx">' + MOCK_ICONS.check + '</span></li>' +
+      '<li><span class="n">3</span>Pick a branch<span class="bx">' + MOCK_ICONS.check + '</span></li>' +
       '<li><span class="n">4</span>Type and send<span class="bx">' + MOCK_ICONS.check + '</span></li>' +
       '</ul></div>'
   },
@@ -10389,7 +10389,7 @@ var CAR = [
    {text:"First, the release lever. It's inside the car, usually low down by the driver's footwell, with a little picture of a car with its bonnet open. Pull it and the bonnet pops up a little.", visual:function(){ return r8b('1 · Pull the release lever', carRelease(1), "Lever by the driver's footwell"); }},
    {text:"Then go to the front. Slide your fingers under the middle of the bonnet's edge, find the safety catch, push or lift it, and raise the bonnet.", visual:function(){ return r8b('2 · Find the safety catch', carRelease(2), 'Catch under the front edge, in the middle'); }},
    {text:"Hold it up with the prop rod: clip the rod into the marked slot under the bonnet. Many newer cars have gas struts that hold it up for you.", visual:function(){ return r8b('3 · Prop it up', carRelease(3), 'Rod into its slot, or gas struts'); }},
-   {text:"Here's a typical engine bay from above. Every car is laid out a bit differently, so check your handbook, but the same parts are always there.", visual:function(){ return '<div class="vstack">' + r8b('The engine bay from above', carBay([], true), null) + photoCard('car_bay') + '</div>'; }},
+   {text:"Here's a typical engine bay from above. Every car is laid out a bit differently, so check your handbook, but you'll usually find the same main parts.", visual:function(){ return '<div class="vstack">' + r8b('The engine bay from above', carBay([], true), null) + photoCard('car_bay') + '</div>'; }},
    {text:"The battery: a black box with a red plus terminal and a black minus terminal. The yellow cap with an oil-can symbol is where oil goes in, and the yellow loop is the dipstick that measures it.", visual:function(){ return r8b('Battery, oil cap, dipstick', carBay(['battery','oilcap','dipstick']), 'Oil goes in the cap, not the dipstick'); }},
    {text:"The coolant tank is see-through with MIN and MAX lines and usually pink, green or blue liquid. Never open it while the engine is hot: it's under pressure and can spray scalding liquid.", visual:function(){ return r8b('Coolant: check it cold', carBay(['coolant']), 'Never open it when the engine is hot'); }},
    {text:"The brake fluid reservoir is small, near the windscreen, often with a yellow cap. The washer fluid has a blue cap with a windscreen symbol: that's the one you'll top up most.", visual:function(){ return r8b('Brake fluid and washer fluid', carBay(['brake','washer']), 'Low brake fluid? Get the brakes checked'); }}],
@@ -10399,7 +10399,7 @@ var CAR = [
         ["The battery's red terminal is…", ["positive (+)", "negative (−)", "the earth", "the fuse"], 0, "Red is plus, black is minus."]]},
  {id:"car_oil", title:"Check the oil and find the oil filter", icon:"car", blurb:"Read the dipstick properly, top up the right way, and see where the oil filter lives.",
   beats:[
-   {text:"Oil is the engine's lifeblood: it stops the metal parts grinding together. Check it about once a month, and before a long drive.", visual:function(){ return r8b('Why oil matters', carBay(['oilcap','dipstick']), 'Check monthly and before long trips'); }},
+   {text:"Oil is the engine's lifeblood: it stops the metal parts grinding together. Check it at least once a week, and before a long drive.", visual:function(){ return r8b('Why oil matters', carBay(['oilcap','dipstick']), 'Check weekly and before long trips'); }},
    {text:"Park on level ground, switch the engine off and wait about five minutes so the oil drains down. Pull out the dipstick and wipe it clean.", visual:function(){ return r8b('Read the dipstick', carDipstick(), 'Level ground, engine off, wait 5 minutes'); }},
    {text:"Push it all the way back in, pull it out again, and look at the tip. The oil should sit between the MIN and MAX marks. If it's near MIN, top up.", visual:function(){ return r8b('Between MIN and MAX', carDipstick(), 'Near MIN? Top up'); }},
    {text:"Top up through the oil filler cap, a little at a time, using the oil grade in your handbook. Wait a minute and check again. Too much oil is bad too.", visual:function(){ return r8b('Top up a little at a time', carBay(['oilcap']), 'The right grade, a little at a time'); }},
@@ -10429,14 +10429,14 @@ var CAR = [
    {text:"Warning lights tell you how urgent it is. Red means stop as soon as it's safe. Amber means get it checked soon.", visual:function(){ return r8b('Red: stop. Amber: check soon.', carLights(), null); }},
    {text:"If something goes wrong, signal, slow down and get as far off the road as you can: a lay-by, a car park, or the verge. Switch on your hazard lights.", visual:function(){ return r8b('Get off the road, hazards on', carRoad(false), 'Hazard lights on'); }},
    {text:"On an ordinary road, if it's safe, put a warning triangle at least 45 metres behind the car, on the same side of the road. Wear a bright jacket if you have one.", visual:function(){ return r8b('A warning triangle', carRoad(false), 'At least 45 m behind, same side'); }},
-   {text:"On a UK motorway, stop on the hard shoulder or in an emergency area, as far left as you can. Get out by the left-hand doors and wait behind the barrier, well away from the traffic. Don't use a warning triangle there.", visual:function(){ return r8b('Motorway: behind the barrier', carRoad(true), 'Out on the left, wait behind the barrier'); }},
-   {text:"If you can't get off the carriageway, or anyone is in danger, call 999 straight away. Otherwise, call your breakdown service and tell them exactly where you are.", visual:function(){ return r8b('Who to call', carCalls(), 'In danger? 999 first'); }},
+   {text:"On a UK motorway, leave at the next exit or a service area if you can. If not, stop in an emergency area or on the hard shoulder, as far left as you can. Get out by the left-hand doors and wait behind the barrier, well away from the traffic. Don't use a warning triangle there.", visual:function(){ return r8b('Motorway: behind the barrier', carRoad(true), 'Out on the left, wait behind the barrier'); }},
+   {text:"If you can't get to a safe place, or can't get out safely, stay in the car with your seatbelt and hazard lights on and call 999 straight away. Otherwise, call your breakdown service and tell them exactly where you are.", visual:function(){ return r8b('Who to call', carCalls(), 'In danger? 999 first'); }},
    {text:"In Japan it's a little different. On expressways you must put out a warning triangle behind the car, then get behind the barrier. Call 110 for the police, #9910 for road emergencies, or JAF on #8139.", visual:function(){ return '<div class="vstack">' + r8b('In Japan', carCalls(), null) + r5Words([['故障','こしょう','breakdown'],['三角表示板','さんかくひょうじばん','warning triangle'],['路肩','ろかた','hard shoulder'],['ハザード','はざーど','hazard lights']]) + '</div>'; }},
    {text:"To know where you are, use motorway marker posts or road signs, or your phone's map. Steam from the bonnet means overheating: never open a hot coolant cap.", visual:function(){ return r8b('Overheating', carBay(['coolant']), 'Steam? Wait. Never open a hot coolant cap'); }},
    {text:"Most of all: stay safe, stay visible, and let the professionals do the repair. A car can be fixed. You can't.", visual:function(){ return r8b('Stay safe', carRoad(true), 'Safe, visible, and let the pros fix it'); }}],
   quiz:[["A red warning light on the dashboard means…", ["stop as soon as it's safe", "ignore it", "get it checked next year", "speed up"], 0, "Amber means get it checked soon."],
         ["On an ordinary road, a warning triangle goes…", ["at least 45 metres behind the car", "right next to the car", "in front of the car", "on the roof"], 0, "On the same side of the road."],
-        ["On a UK motorway you should wait…", ["behind the barrier, away from the traffic", "in the car with the seatbelt on", "in front of the car", "on the motorway lane"], 0, "Get out by the left-hand doors."],
+        ["If you've stopped on the hard shoulder of a UK motorway and can get out safely, you should wait…", ["behind the barrier, away from the traffic", "standing next to the car", "in front of the car", "on the motorway lane"], 0, "Get out by the left-hand doors."],
         ["JAF's number in Japan is…", ["#8139", "#9910", "110", "119"], 0, "#9910 is for road emergencies, 110 is the police."]]}
 ];
 infoSubject("car", "Car care", CAR);

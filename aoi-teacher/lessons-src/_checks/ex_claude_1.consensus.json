@@ -1,0 +1,193 @@
+{
+ "file": "ex_claude_1",
+ "agreed": [
+  {
+   "id": "reference:claude_Claude Code on Your Phone:0",
+   "lesson": "claude_Claude Code on Your Phone",
+   "where": "beat 3",
+   "claim": "Cloud sessions need a repo. Tap send without one, and the Repositories list pops right up!",
+   "why": "The current cloud quickstart says you pick a repo with the repository selector below the input box (web and the mobile Code tab), and that at claude.ai/code you can also start with 'No repository' or 'Start from scratch'. So a repo is not strictly required everywhere, and the 'tap send and the list pops up' behaviour is not documented.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Cloud sessions usually work in a repo. Tap the repository picker under the message box and choose one!",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "On your phone, cloud sessions start from a repo. Pick one from the Repositories list before you send. (On the website you can also choose No repository.)",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "On your phone, a cloud session works from a GitHub repo. So pick one from the Repositories list before you send!",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:claude_Claude Code on Your Phone:1",
+   "lesson": "claude_Claude Code on Your Phone",
+   "where": "beat 6",
+   "claim": "New session. Add repository. Pick a repo. Then type and send.",
+   "why": "The mobile docs describe the steps as: tap Code, select a repository and branch from the Code tab, then describe the task and submit it. An 'Add repository' button is not documented, so the exact labels cannot be confirmed.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Let's recap! Open the Code tab. Pick a repo. Then type your task and send. That's all!",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The mobile doc gives the steps as: select a repository and branch from the Code tab, then describe the task and submit it. The official docs mention no 'New session' / 'Add repository' buttons on mobile. (The web quickstart says you can add more than one repository, but you do that through the repository selector.) The fix matches the documented steps."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The mobile docs say to open the Code tab, select a repository and branch, then describe the task and submit it. No 'Add repository' button is documented. The quickstart only says you 'can add multiple repositories' through the repository selector. The fix follows the documented steps."
+    }
+   ]
+  },
+  {
+   "id": "official:claude_Claude Code on Your Phone:1",
+   "lesson": "claude_Claude Code on Your Phone",
+   "where": "beat 3",
+   "claim": "Cloud sessions need a repo. Tap send without one, and the Repositories list pops right up!",
+   "why": "The cloud quickstart now says you can start without a repository at claude.ai/code by choosing 'No repository' or 'Start from scratch' in the repository selector, so a repo is not strictly required. For the phone app, the docs only say to select a repository and branch from the Code tab before you submit. They do not mention the list popping up when you tap send.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Cloud sessions usually work in a repo. Tap the repository picker under the message box and choose one!",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "On your phone, cloud sessions start from a repo. Pick one from the Repositories list before you send. (On the website you can also choose No repository.)",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "On your phone, a cloud session works from a GitHub repo. So pick one from the Repositories list before you send!",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:claude_Claude Code on Your Phone:2",
+   "lesson": "claude_Claude Code on Your Phone",
+   "where": "beat 4",
+   "claim": "Want your other projects to stay private? In the Claude GitHub app settings, pick “Only select repositories” and choose just one, like test.",
+   "why": "'Only select repositories' is a real GitHub App setting, and it limits which repos the app can reach. But the docs say cloud sessions can clone any public repo whether or not the app is installed. The app setting only controls access to private repos, and if you connected with /web-setup, sessions can reach every repo your gh token can access. Your repos stay private on GitHub either way. The setting decides what Claude can see.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The docs say a cloud session can clone any public repository. The Claude GitHub App only controls which private repositories Claude can reach. If you connected with /web-setup, sessions can reach every repository your gh token can access, with or without the app. 'Only select repositories' limits what Claude can see. It does not make anything more 'private' on GitHub. The fix, 'Want Claude to see just one of your private repos?', is accurate."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Want Claude to see just one of your private repos? In the Claude GitHub App settings, pick “Only select repositories” and choose just one, like test.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The quickstart says 'A session can clone any public repository' and that the Claude GitHub App is needed for private repos. The cloud docs say the GitHub App gives access to 'Any public repository, and private repositories that the Claude GitHub App is installed on', and that /web-setup gives access to any repo your gh token can reach without the app. So the setting limits which private repos Claude can see. It does not make your other projects private. The fix states this correctly."
+    }
+   ]
+  },
+  {
+   "id": "scholarly:claude_Claude Code on Your Phone:0",
+   "lesson": "claude_Claude Code on Your Phone",
+   "where": "beat 3",
+   "claim": "Cloud sessions need a repo. Tap send without one, and the Repositories list pops right up!",
+   "why": "Coverage and Anthropic's docs say cloud sessions normally clone a GitHub repo you pick from the repository selector, and the mobile docs say to select a repository and branch before you send. But by late 2026 the web version (claude.ai/code) also offers 'No repository' / 'Start from scratch', so 'need a repo' is no longer true everywhere. No source confirms that tapping send without a repo makes the Repositories list pop up.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Cloud sessions usually work in a repo. Tap the repository picker under the message box and choose one!",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "On your phone, cloud sessions start from a repo. Pick one from the Repositories list before you send. (On the website you can also choose No repository.)",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "On your phone, a cloud session works from a GitHub repo. So pick one from the Repositories list before you send!",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "id": "official:claude_Claude Code on Your Phone:0",
+   "lesson": "claude_Claude Code on Your Phone",
+   "where": "beat 2",
+   "claim": "There are two kinds of sessions.",
+   "why": "The current mobile docs list three things you can reach from the Code tab: cloud sessions, Projects (Claude runs several cloud threads and reports back), and Remote Control. Cloud sessions and Remote Control are still the two places a session can run, so the rest of the beat is right.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Reference works (Wikipedia's Claude article) only say a web/cloud version of Claude Code launched in October 2025, with no detail on mobile session types, so I checked the product docs directly. The Remote Control page says to use Remote Control for local work and a cloud session for work with no local setup. It also says a project 'combines the two': its threads run in the cloud, or on your computer through Remote Control. So a project is not a third place where a session runs. Cloud and Remote Control are still the two kinds of session, and the beat is right as written. Saying 'two main kinds' would also be fine, but no change is needed."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "There are two main kinds of sessions. Cloud sessions run on Anthropic's cloud and work from a GitHub repo. Remote control sessions run on your computer, and your phone is the remote.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The mobile docs table lists three things you can reach from the app: Cloud sessions, Projects, and Remote Control. Cloud sessions and Remote Control are still the two places a session runs (in the cloud or on your own machine), so 'two main kinds' with the rest of the beat unchanged is accurate."
+    }
+   ]
+  }
+ ]
+}

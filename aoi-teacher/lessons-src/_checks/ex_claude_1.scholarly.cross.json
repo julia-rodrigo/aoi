@@ -1,0 +1,62 @@
+{
+ "file": "ex_claude_1",
+ "role": "scholarly",
+ "answers": [
+  {
+   "id": "reference:claude_Claude Code on Your Phone:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "The cloud quickstart says that at claude.ai/code and in the mobile Code tab you click the repository selector below the input box to choose a repo. At claude.ai/code you can also pick 'No repository' or 'Start from scratch', so a repo is not strictly required. No doc describes the list popping up when you tap send. The fix matches the docs.",
+   "sources": [
+    "https://code.claude.com/docs/en/web-quickstart",
+    "https://code.claude.com/docs/en/mobile"
+   ]
+  },
+  {
+   "id": "reference:claude_Claude Code on Your Phone:1",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "The mobile docs say to open the Code tab, select a repository and branch, then describe the task and submit it. No 'Add repository' button is documented. The quickstart only says you 'can add multiple repositories' through the repository selector. The fix follows the documented steps.",
+   "sources": [
+    "https://code.claude.com/docs/en/mobile",
+    "https://code.claude.com/docs/en/web-quickstart"
+   ]
+  },
+  {
+   "id": "official:claude_Claude Code on Your Phone:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "The mobile docs table lists three things you can reach from the app: Cloud sessions, Projects, and Remote Control. Cloud sessions and Remote Control are still the two places a session runs (in the cloud or on your own machine), so 'two main kinds' with the rest of the beat unchanged is accurate.",
+   "sources": [
+    "https://code.claude.com/docs/en/mobile",
+    "https://code.claude.com/docs/en/remote-control"
+   ]
+  },
+  {
+   "id": "official:claude_Claude Code on Your Phone:1",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "Confirmed. On the phone the docs only describe choosing a repository and branch from the Code tab, using the repository selector below the input box. 'No repository' and 'Start from scratch' are documented for claude.ai/code. Tapping send without a repo and having the list pop up is not documented. The fix is supported.",
+   "sources": [
+    "https://code.claude.com/docs/en/web-quickstart",
+    "https://code.claude.com/docs/en/mobile"
+   ]
+  },
+  {
+   "id": "official:claude_Claude Code on Your Phone:2",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "The quickstart says 'A session can clone any public repository' and that the Claude GitHub App is needed for private repos. The cloud docs say the GitHub App gives access to 'Any public repository, and private repositories that the Claude GitHub App is installed on', and that /web-setup gives access to any repo your gh token can reach without the app. So the setting limits which private repos Claude can see. It does not make your other projects private. The fix states this correctly.",
+   "sources": [
+    "https://code.claude.com/docs/en/web-quickstart",
+    "https://code.claude.com/docs/en/claude-code-on-the-web",
+    "https://code.claude.com/docs/en/github-actions"
+   ]
+  }
+ ]
+}

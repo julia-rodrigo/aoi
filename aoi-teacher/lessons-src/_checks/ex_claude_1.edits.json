@@ -1,0 +1,38 @@
+{
+ "file": "ex_claude_1",
+ "edits": [
+  {
+   "old": "Cloud sessions need a repo. Tap send without one, and the Repositories list pops right up!",
+   "new": "On your phone, a cloud session works from a GitHub repo. So pick a repo and branch in the Code tab before you send!",
+   "tutorial_ja": "スマホでは、クラウドセッションは GitHub のリポジトリを使うの。だから送る前に、コードタブでリポジトリとブランチを選んでね！",
+   "ja": "",
+   "note": "voiced by audio/tutorial/scene*.mp3 (re-recorded), not the narration pipeline"
+  },
+  {
+   "old": "Want your other projects to stay private? In the Claude GitHub app settings, pick “Only select repositories” and choose just one, like test.",
+   "new": "Want Claude to see just one of your private repos? In the Claude GitHub App settings, pick “Only select repositories” and choose just one, like test.",
+   "tutorial_ja": "クロードに見せるプライベートなリポジトリを、1つだけにしたい？クロードの GitHub アプリの設定で「オンリー・セレクト・リポジトリーズ」を選んで、テストみたいに1つだけ選んでね。",
+   "ja": "",
+   "note": "voiced by audio/tutorial/scene*.mp3 (re-recorded), not the narration pipeline"
+  },
+  {
+   "old": "Let's recap! New session. Add repository. Pick a repo. Then type and send. That's all!",
+   "new": "Let's recap! Tap Code. Pick a repo and branch. Then type and send. That's all!",
+   "tutorial_ja": "おさらいしよう！コードをタップ。リポジトリとブランチを選ぶ。あとは入力して送る。それだけだよ！",
+   "ja": "",
+   "note": "voiced by audio/tutorial/scene*.mp3 (re-recorded), not the narration pipeline"
+  },
+  {
+   "old": "<div class=\"chips\"><span class=\"chip cy\">' + MOCK_ICON_SM('cloud', 13) + ' Default</span><span class=\"chip\">+ Add repository</span></div>",
+   "new": "<div class=\"chips\"><span class=\"chip cy\">' + MOCK_ICON_SM('cloud', 13) + ' Default</span><span class=\"chip\">Branch: main</span></div>",
+   "ja": "",
+   "note": "on-screen mockup, matches the corrected narration"
+  },
+  {
+   "old": "<li><span class=\"n\">1</span>New session<span class=\"bx\">' + MOCK_ICONS.check + '</span></li>' +\n      '<li><span class=\"n\">2</span>Add repository<span class=\"bx\">' + MOCK_ICONS.check + '</span></li>' +\n      '<li><span class=\"n\">3</span>Pick a repo <span class=\"mono\">test</span><span class=\"bx\">",
+   "new": "<li><span class=\"n\">1</span>Tap Code<span class=\"bx\">' + MOCK_ICONS.check + '</span></li>' +\n      '<li><span class=\"n\">2</span>Pick a repo <span class=\"mono\">test</span><span class=\"bx\">' + MOCK_ICONS.check + '</span></li>' +\n      '<li><span class=\"n\">3</span>Pick a branch<span class=\"bx\">",
+   "ja": "",
+   "note": "on-screen mockup, matches the corrected narration"
+  }
+ ]
+}

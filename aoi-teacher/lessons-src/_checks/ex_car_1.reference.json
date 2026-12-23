@@ -1,0 +1,90 @@
+{
+ "file": "ex_car_1",
+ "role": "reference",
+ "lessons": {
+  "car_bonnet": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hood_(car)",
+    "https://en.wikipedia.org/wiki/Antifreeze",
+    "https://en.wikipedia.org/wiki/Automotive_battery",
+    "https://en.wikipedia.org/wiki/Brake_fluid",
+    "https://www.gov.uk/government/publications/car-show-me-tell-me-vehicle-safety-questions/car-show-me-tell-me-vehicle-safety-questions"
+   ],
+   "flags": []
+  },
+  "car_oil": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Motor_oil",
+    "https://en.wikipedia.org/wiki/Oil_filter",
+    "https://en.wikipedia.org/wiki/Oil_pressure",
+    "https://www.gov.uk/guidance/the-highway-code/annex-6-vehicle-maintenance-safety-and-security",
+    "https://www.gov.uk/government/publications/car-show-me-tell-me-vehicle-safety-questions/car-show-me-tell-me-vehicle-safety-questions"
+   ],
+   "flags": [
+    {
+     "where": "beat 2",
+     "claim": "Check it about once a month, and before a long drive.",
+     "verdict": "unclear",
+     "why": "The UK Highway Code (Annex 6, vehicle maintenance) says to check the fluid levels in your vehicle at least weekly; once a month is less often than this official advice.",
+     "fix": "Oil is the engine's lifeblood: it stops the metal parts grinding together. Check it often, ideally every week, and before a long drive.",
+     "fix_ja": "オイルはエンジンの血液みたいなもの。金属の部品どうしがこすれ合わないようにしてくれるの。できれば毎週と、長いドライブの前にチェックしよう。",
+     "sources": [
+      "https://www.gov.uk/guidance/the-highway-code/annex-6-vehicle-maintenance-safety-and-security"
+     ]
+    }
+   ]
+  },
+  "car_jump": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jump_start_(vehicle)",
+    "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%BC%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB",
+    "https://en.wikipedia.org/wiki/Automotive_battery"
+   ],
+   "flags": []
+  },
+  "car_breakdown": {
+   "sources": [
+    "https://www.gov.uk/guidance/the-highway-code/breakdowns-and-incidents-274-to-287",
+    "https://en.wikipedia.org/wiki/Warning_triangle",
+    "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%A7%92%E8%A1%A8%E7%A4%BA%E6%9D%BF",
+    "https://ja.wikipedia.org/wiki/%E9%81%93%E8%B7%AF%E7%B7%8A%E6%80%A5%E3%83%80%E3%82%A4%E3%83%A4%E3%83%AB",
+    "https://www.gov.uk/guidance/the-highway-code/annex-6-vehicle-maintenance-safety-and-security"
+   ],
+   "flags": [
+    {
+     "where": "beat 5",
+     "claim": "On a UK motorway, stop on the hard shoulder or in an emergency area, as far left as you can.",
+     "verdict": "unclear",
+     "why": "The current Highway Code (updated Oct 2025, Rules 275 and 277) says first to leave at the next exit or pull into a service area if possible; only if you cannot should you go to an emergency area or the hard shoulder. It also notes hard shoulders give less protection.",
+     "fix": "On a UK motorway, leave at the next exit or a service area if you can. If not, stop in an emergency area or on the hard shoulder, as far left as you can. Get out by the left-hand doors and wait behind the barrier, well away from the traffic. Don't use a warning triangle there.",
+     "fix_ja": "イギリスの高速道路では、できれば次の出口かサービスエリアまで行こう。むりなら、非常駐車帯か路肩の、できるだけ左に止めてね。左側のドアから降りて、ガードレールの後ろで、車から離れて待とう。高速道路では三角表示板は置かないよ。",
+     "sources": [
+      "https://www.gov.uk/guidance/the-highway-code/breakdowns-and-incidents-274-to-287"
+     ]
+    },
+    {
+     "where": "beat 6",
+     "claim": "If you can't get off the carriageway, or anyone is in danger, call 999 straight away.",
+     "verdict": "unclear",
+     "why": "The current Highway Code (Rule 277) says that if you can't reach the left lane or a place of relative safety and get out safely, you should stay in the vehicle with seat belts and hazard lights on and call 999 (asking for the police) immediately. The lesson leaves out the 'stay in the car, belted up' instruction.",
+     "fix": "If you can't get to a safe place, or can't get out safely, stay in the car with your seatbelt and hazard lights on and call 999 straight away. Otherwise, call your breakdown service and tell them exactly where you are.",
+     "fix_ja": "安全な場所まで行けないときや、安全に降りられないときは、シートベルトをしたままハザードをつけて車の中にいて、すぐに999へ。そうでなければ、ロードサービスに電話して、今いる場所を正確に伝えよう。",
+     "sources": [
+      "https://www.gov.uk/guidance/the-highway-code/breakdowns-and-incidents-274-to-287"
+     ]
+    },
+    {
+     "where": "quiz 3",
+     "claim": "On a UK motorway you should wait… (wrong option: in the car with the seatbelt on)",
+     "verdict": "unclear",
+     "why": "Under Highway Code Rule 277, staying in the car with seat belts on is the correct advice when you cannot get to a place of relative safety and exit safely, so this distractor can also be right.",
+     "fix": "If you've stopped on the hard shoulder of a UK motorway and can get out safely, you should wait… (keep 'behind the barrier, away from the traffic' as the answer; replace 'in the car with the seatbelt on' with 'standing next to the car')",
+     "fix_ja": "",
+     "sources": [
+      "https://www.gov.uk/guidance/the-highway-code/breakdowns-and-incidents-274-to-287"
+     ]
+    }
+   ]
+  }
+ }
+}

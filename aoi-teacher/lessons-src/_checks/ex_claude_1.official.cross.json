@@ -1,0 +1,41 @@
+{
+ "file": "ex_claude_1",
+ "role": "official",
+ "answers": [
+  {
+   "id": "reference:claude_Claude Code on Your Phone:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "Anthropic's mobile doc says to start a cloud session you select a repository and branch from the Code tab, then submit the task. The cloud quickstart says you choose a repo with the repository selector below the input box (web and the mobile Code tab), and that only at claude.ai/code you can start without one ('No repository' / 'Start from scratch'). No official page describes the Repositories list popping up when you tap send without a repo. The fix matches the docs.",
+   "sources": [
+    "https://code.claude.com/docs/en/mobile.md",
+    "https://code.claude.com/docs/en/web-quickstart.md",
+    "https://code.claude.com/docs/en/claude-code-on-the-web.md"
+   ]
+  },
+  {
+   "id": "reference:claude_Claude Code on Your Phone:1",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "The mobile doc gives the steps as: select a repository and branch from the Code tab, then describe the task and submit it. The official docs mention no 'New session' / 'Add repository' buttons on mobile. (The web quickstart says you can add more than one repository, but you do that through the repository selector.) The fix matches the documented steps.",
+   "sources": [
+    "https://code.claude.com/docs/en/mobile.md",
+    "https://code.claude.com/docs/en/web-quickstart.md"
+   ]
+  },
+  {
+   "id": "scholarly:claude_Claude Code on Your Phone:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "The official docs agree. On the phone you start a cloud session by picking a repository (and branch) in the Code tab before you submit. The 'No repository' / 'Start from scratch' option is documented only for claude.ai/code. A 'Repositories' submenu does exist in the repository selector. Nothing documents a list popping up when you tap send. The fix is accurate.",
+   "sources": [
+    "https://code.claude.com/docs/en/mobile.md",
+    "https://code.claude.com/docs/en/web-quickstart.md",
+    "https://code.claude.com/docs/en/claude-code-on-the-web.md"
+   ]
+  }
+ ]
+}

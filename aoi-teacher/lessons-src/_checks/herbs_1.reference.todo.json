@@ -1,0 +1,224 @@
+{
+ "file": "herbs_1",
+ "role": "reference",
+ "flags": [
+  {
+   "where": "beat 1",
+   "claim": "In 2016, Kew Gardens counted 17,810 plant species with a recorded medicinal use.",
+   "verdict": "unclear",
+   "why": "Correct for Kew's first State of the World's Plants report (2016), but out of date: Kew's 2017 report raised the count to at least 28,187 species with a recorded medicinal use.",
+   "fix": "Kew Gardens has counted at least 28,187 plant species with a recorded medicinal use (2017).",
+   "fix_ja": "イギリスのキュー植物園は、薬として使われた記録がある植物を少なくとも2万8187種と数えているよ(2017年)。",
+   "sources": [
+    "https://www.eurekalert.org/news-releases/665039",
+    "https://ebooks.mpdl.mpg.de/ebooks/Record/EB001839341"
+   ],
+   "id": "official:mp_what:0",
+   "role": "official",
+   "lesson": "mp_what"
+  },
+  {
+   "where": "visual 1",
+   "claim": "17,810 / Kew Gardens estimate, 2016",
+   "verdict": "unclear",
+   "why": "Superseded by Kew's 2017 count of at least 28,187 medicinal plant species.",
+   "fix": "28,187+ / plant species with a medicinal use / Kew Gardens count, 2017",
+   "fix_ja": "",
+   "sources": [
+    "https://ebooks.mpdl.mpg.de/ebooks/Record/EB001839341"
+   ],
+   "id": "official:mp_what:1",
+   "role": "official",
+   "lesson": "mp_what"
+  },
+  {
+   "where": "beat 5",
+   "claim": "Willow was used against fever in ancient Greece.",
+   "verdict": "unclear",
+   "why": "Often repeated, but translations of Hippocrates do not mention willow; ancient writers (Celsus, Dioscorides) used willow for other things. The first clear record of willow bark for fever is Edward Stone's 1763 letter to the Royal Society.",
+   "fix": "Ancient writers used willow for other things, but the first clear report of willow bark easing fever came in 1763, when Edward Stone wrote to London's Royal Society. In 1897 Bayer made a pure, stable form, and by 1899 sold it as Aspirin.",
+   "fix_ja": "昔の人もヤナギを薬に使っていたけど、ヤナギの樹皮が熱に効くというはっきりした最初の報告は、1763年にエドワード・ストーンがロンドンの王立協会に送った手紙なんだ。1897年にバイエル社が純粋で安定した形を作って、1899年にはアスピリンとして売り出したよ。",
+   "sources": [
+    "https://royalsocietypublishing.org/doi/10.1098/rstl.1763.0033",
+    "https://en.wikipedia.org/wiki/History_of_aspirin"
+   ],
+   "id": "official:mp_what:2",
+   "role": "official",
+   "lesson": "mp_what"
+  },
+  {
+   "where": "visual 5",
+   "claim": "c.400BC / Willow used against fever, Greece",
+   "verdict": "unclear",
+   "why": "No ancient Greek text clearly records willow for fever; the Hippocrates-willow story is disputed. Dioscorides (1st century AD) mentions willow-bark ash for corns.",
+   "fix": "1st century AD / Dioscorides: willow ash for corns",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/History_of_aspirin"
+   ],
+   "id": "official:mp_what:3",
+   "role": "official",
+   "lesson": "mp_what"
+  },
+  {
+   "where": "beat 3",
+   "claim": "Today it grows about 5,000 kinds of plants.",
+   "verdict": "unclear",
+   "why": "Chelsea Physic Garden's own website says it is home to over 4,500 medicinal, edible and useful plants; the 5,000 figure comes from older secondary sources.",
+   "fix": "Today it grows more than 4,500 kinds of plants.",
+   "fix_ja": "今では4500種類以上の植物が育てられているよ。",
+   "sources": [
+    "https://www.chelseaphysicgarden.co.uk/"
+   ],
+   "id": "official:mp_gardens:0",
+   "role": "official",
+   "lesson": "mp_gardens"
+  },
+  {
+   "where": "visual 2",
+   "claim": "About 5,000 plants",
+   "verdict": "unclear",
+   "why": "The garden's official site gives over 4,500 plants.",
+   "fix": "Over 4,500 plants",
+   "fix_ja": "",
+   "sources": [
+    "https://www.chelseaphysicgarden.co.uk/"
+   ],
+   "id": "official:mp_gardens:1",
+   "role": "official",
+   "lesson": "mp_gardens"
+  },
+  {
+   "where": "ja 5",
+   "claim": "WHOは、ヨモギ茶のように植物そのものを使ってマラリアを治すことは支持していないんだ。",
+   "verdict": "wrong",
+   "why": "The English means tea made from sweet wormwood (Artemisia annua, クソニンジン), the plant WHO's 2019 statement on non-pharmaceutical Artemisia is about. ヨモギ茶 is mugwort tea (a different plant, Artemisia princeps).",
+   "fix": "",
+   "fix_ja": "WHOは、クソニンジンのお茶のように植物そのものを使ってマラリアを治すことは支持していないんだ。",
+   "sources": [
+    "https://www.who.int/publications/i/item/WHO-CDS-GMP-2019.14"
+   ],
+   "id": "official:mp_china:0",
+   "role": "official",
+   "lesson": "mp_china"
+  },
+  {
+   "where": "beat 6",
+   "claim": "reviews find no good evidence that it treats any medical condition",
+   "verdict": "unclear",
+   "why": "MedlinePlus (Natural Medicines database) rates Panax ginseng 'possibly effective' for a few things, such as erectile dysfunction and memory in middle-aged adults. Evidence is weak and limited, but saying there is no good evidence for any condition goes too far.",
+   "fix": "Ginseng is sold for energy, immunity and more, but there's no strong evidence that it treats illness; only a few small possible benefits have been seen. It may interact with the blood thinner warfarin and cause headaches or poor sleep.",
+   "fix_ja": "人参は元気や免疫などのために売られているけど、病気を治すという強い証拠はなくて、小さな効果があるかもしれない、という研究が少しあるだけなんだ。血液をサラサラにする薬ワルファリンと飲み合わせが悪いことがあって、頭痛や眠れなくなることもあるよ。",
+   "sources": [
+    "https://medlineplus.gov/druginfo/natural/1000.html"
+   ],
+   "id": "official:mp_korea:0",
+   "role": "official",
+   "lesson": "mp_korea"
+  },
+  {
+   "where": "visual 6",
+   "claim": "no good proof it treats illness",
+   "verdict": "unclear",
+   "why": "Same as beat 6: evidence is weak, not absent.",
+   "fix": "no strong proof it treats illness",
+   "fix_ja": "",
+   "sources": [
+    "https://medlineplus.gov/druginfo/natural/1000.html"
+   ],
+   "id": "official:mp_korea:1",
+   "role": "official",
+   "lesson": "mp_korea"
+  },
+  {
+   "where": "quiz 3",
+   "claim": "no good evidence / Reviews find no good evidence that it treats any condition.",
+   "verdict": "unclear",
+   "why": "Same as beat 6: a few 'possibly effective' ratings exist.",
+   "fix": "Answer: 'no strong evidence'. Explanation: There's no strong evidence that ginseng treats illness.",
+   "fix_ja": "",
+   "sources": [
+    "https://medlineplus.gov/druginfo/natural/1000.html"
+   ],
+   "id": "official:mp_korea:2",
+   "role": "official",
+   "lesson": "mp_korea"
+  },
+  {
+   "where": "beat 5",
+   "claim": "Willow was used against fever in ancient Greece.",
+   "verdict": "unclear",
+   "why": "Sources disagree. The Wikipedia Aspirin article repeats that Hippocrates used willow for fever around 400 BC. But History of aspirin (citing Jeffreys 2004 and the Hippocratic texts) and historian Philippa Martyr say the Hippocratic writings do not prescribe willow for fever or pain. Their one willow mention is burning the leaves as a fumigant. These sources say the first known report of willow bark treating fever is Edward Stone's in 1763. Ancient writers such as Dioscorides and Celsus did use willow, but for other problems.",
+   "fix": "Ancient Greek and Roman doctors used willow for some problems, but the first clear report of willow bark against fever came in 1763, when Edward Stone wrote to London's Royal Society. In 1897 Bayer made a pure, stable form, and by 1899 sold it as Aspirin.",
+   "fix_ja": "古代ギリシャやローマのお医者さんもヤナギを薬に使っていたけど、ヤナギの樹皮が熱に効くというはっきりした最初の報告は、1763年にエドワード・ストーンがロンドンの王立協会に送ったものなんだ。1897年にバイエル社が純粋で安定した形を作って、1899年にはアスピリンとして売り出したよ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/History_of_aspirin",
+    "https://theconversation.com/hippocrates-and-willow-bark-what-you-know-about-the-history-of-aspirin-is-probably-wrong-148087",
+    "https://en.wikipedia.org/wiki/Aspirin"
+   ],
+   "id": "scholarly:mp_what:0",
+   "role": "scholarly",
+   "lesson": "mp_what"
+  },
+  {
+   "where": "visual 5",
+   "claim": "c.400BC | Willow used against fever, Greece",
+   "verdict": "unclear",
+   "why": "Same issue as beat 5. The claim that Hippocrates used willow for fever around 400 BC is disputed: the Hippocratic texts do not prescribe willow for fever, and the earliest known fever use is Stone's in 1763.",
+   "fix": "Ancient times | Willow used in Greek and Roman medicine",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/History_of_aspirin",
+    "https://theconversation.com/hippocrates-and-willow-bark-what-you-know-about-the-history-of-aspirin-is-probably-wrong-148087"
+   ],
+   "id": "scholarly:mp_what:1",
+   "role": "scholarly",
+   "lesson": "mp_what"
+  },
+  {
+   "where": "ja 5",
+   "claim": "WHOは、ヨモギ茶のように植物そのものを使ってマラリアを治すことは支持していないんだ。",
+   "verdict": "wrong",
+   "why": "The English means tea made from sweet wormwood (Artemisia annua), which is the plant WHO's 2019 statement on non-pharmaceutical Artemisia is about. In Japanese, ヨモギ is Japanese mugwort (Artemisia princeps), a different plant. Artemisia annua is クソニンジン (qinghao 青蒿), as the lesson itself says in beat 2. So ヨモギ茶 names the wrong plant. The English is fine.",
+   "fix": "WHO does not support using the plant itself, such as wormwood tea, to treat malaria.",
+   "fix_ja": "今、WHOは、血液検査でマラリアと確かめたあと、合併症のないマラリアにアルテミシニン併用療法をすすめているよ。WHOは、クソニンジンのお茶のように植物そのものを使ってマラリアを治すことは支持していないんだ。",
+   "sources": [
+    "https://www.who.int/publications/i/item/WHO-CDS-GMP-2019.14",
+    "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%82%BD%E3%83%8B%E3%83%B3%E3%82%B8%E3%83%B3"
+   ],
+   "id": "scholarly:mp_china:0",
+   "role": "scholarly",
+   "lesson": "mp_china"
+  },
+  {
+   "where": "beat 8",
+   "claim": "a bear ate only mugwort and garlic in a cave for 100 days and became a woman, the mother of Dangun",
+   "verdict": "unclear",
+   "why": "In the Samguk Yusa version, Hwanung told the bear and tiger to eat only mugwort and garlic and stay out of the sunlight for 100 days. The bear was changed into a woman after 21 days, not after 100. The Wikipedia Dangun article gives only the 100-day order and does not say when she changed.",
+   "fix": "In Korea's founding legend, a bear was told to eat only mugwort and garlic in a dark cave for 100 days. After 21 days she became a woman, the mother of Dangun.",
+   "fix_ja": "ヨモギは韓国語でスックだよ。韓国の建国神話では、クマが「暗い洞窟でヨモギとニンニクだけを食べて100日すごしなさい」と言われたんだ。21日たつと女性になって、檀君のお母さんになったよ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ungnyeo",
+    "https://en.wikipedia.org/wiki/Dangun"
+   ],
+   "id": "scholarly:mp_korea:0",
+   "role": "scholarly",
+   "lesson": "mp_korea"
+  },
+  {
+   "where": "quiz 4",
+   "claim": "The bear ate only mugwort and garlic for 100 days.",
+   "verdict": "unclear",
+   "why": "In the Samguk Yusa, 100 days was the order the bear was given. She became a woman after 21 days (see beat 8). The question and answer are fine.",
+   "fix": "The bear was told to eat only mugwort and garlic for 100 days.",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ungnyeo",
+    "https://en.wikipedia.org/wiki/Dangun"
+   ],
+   "id": "scholarly:mp_korea:1",
+   "role": "scholarly",
+   "lesson": "mp_korea"
+  }
+ ]
+}

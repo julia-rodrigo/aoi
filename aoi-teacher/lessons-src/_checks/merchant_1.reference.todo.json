@@ -1,0 +1,80 @@
+{
+ "file": "merchant_1",
+ "role": "reference",
+ "flags": [
+  {
+   "where": "beat 4",
+   "claim": "The word bank comes from the Italian banco, the bench where money changers sat in the market.",
+   "verdict": "unclear",
+   "why": "Merriam-Webster traces English 'bank' (the money sense) to Middle French banque, from Old Italian banca, literally 'bench'; other accounts use the related form banco. Naming only banco is not clearly supported.",
+   "fix": "The word bank comes from the Italian banca (also banco), the bench where money changers sat in the market.",
+   "fix_ja": "「バンク」という言葉は、市場で両替商が座っていた長いすを意味するイタリア語のバンカ(バンコとも)から来ているんだ。",
+   "sources": [
+    "https://www.merriam-webster.com/dictionary/bank"
+   ],
+   "id": "official:mc_cities:0",
+   "role": "official",
+   "lesson": "mc_cities"
+  },
+  {
+   "where": "quiz 1",
+   "claim": "What does the Italian word banco, the origin of 'bank', mean?",
+   "verdict": "unclear",
+   "why": "Merriam-Webster gives Old Italian banca ('bench') as the origin of 'bank'; banco is a related variant. The answer 'A bench' is right either way.",
+   "fix": "What does the Italian word banca (or banco), the origin of 'bank', mean?",
+   "fix_ja": "",
+   "sources": [
+    "https://www.merriam-webster.com/dictionary/bank"
+   ],
+   "id": "official:mc_cities:1",
+   "role": "official",
+   "lesson": "mc_cities"
+  },
+  {
+   "where": "beat 2",
+   "claim": "A Confucian idea placed merchants last, after warriors, farmers and craftspeople, because they made nothing themselves.",
+   "verdict": "unclear",
+   "why": "Japanese textbooks dropped shi-nō-kō-shō as a description of Edo status (Meguro City human-rights page; university studies of textbook changes): historians now say the real divide was samurai vs. commoners (farmers and townspeople), with no official ranking among farmers, craftspeople and merchants. In the original Chinese idea, shi meant scholar-officials, not warriors. As written, the beat can read as describing how Edo society actually worked.",
+   "fix": "An old Confucian idea ranked merchants last, after warriors, farmers and craftspeople, because they made nothing. In real Edo life, samurai simply ranked above all commoners. Yet many merchants became richer than the samurai who looked down on them.",
+   "fix_ja": "儒教の古い考え方では、商人は武士、農民、職人のあとの最後とされていたんだ。自分では何も作らないからってね。でも実際の江戸の社会では、武士がそれ以外の人たちの上に立つという分け方だったんだ。それでも多くの商人は、彼らを見下す武士よりお金持ちになったんだよ。",
+   "sources": [
+    "https://www.city.meguro.tokyo.jp/jinkenseisaku/kurashi/jinken/dowamondai.html",
+    "https://ritsumei.repo.nii.ac.jp/record/1596/files/30015872_58_3-99.pdf"
+   ],
+   "id": "official:mc_edo:0",
+   "role": "official",
+   "lesson": "mc_edo"
+  },
+  {
+   "where": "beat 2",
+   "claim": "A Confucian idea placed merchants last, after warriors, farmers and craftspeople, because they made nothing themselves.",
+   "verdict": "unclear",
+   "why": "The Confucian 'four occupations' idea did rank merchants last, but research since the 1990s shows Edo Japan did not rank farmers, craftspeople and merchants this way. Samurai stood above everyone else; farmers and townspeople were separate groups, not ranks one above the other. Japanese school textbooks have dropped the shi-nō-kō-shō hierarchy for this reason. As written, the beat (and the 'in theory' chart) makes it sound like Edo society really worked this way.",
+   "fix": "An old Confucian idea ranked merchants last, after warriors, farmers and craftspeople, because they made nothing themselves. Historians say Edo Japan didn't really rank farmers, craftspeople and merchants like that, but samurai stood above them all. Yet many merchants became richer than the samurai who looked down on them.",
+   "fix_ja": "儒教の古い考え方では、商人は武士、農民、職人のあとの最後に置かれていたんだ。自分では何も作らないからってね。でも今の研究では、江戸時代の農民・職人・商人のあいだにそんな上下はなかったとされているよ。上の身分は武士だったんだ。それでも多くの商人は、彼らを見下す武士よりお金持ちになったんだよ。",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/士農工商",
+    "https://en.wikipedia.org/wiki/Edo_society",
+    "https://yohashi.w.waseda.jp/25法政「日本近世史」4.身分とジェンダー.pdf"
+   ],
+   "id": "scholarly:mc_edo:0",
+   "role": "scholarly",
+   "lesson": "mc_edo"
+  },
+  {
+   "where": "visual 2",
+   "claim": "Shi-nō-kō-shō, in theory",
+   "verdict": "unclear",
+   "why": "The chart shows a four-step ranking as Edo Japan's 'theory'. Historians say it was not an official Edo ranking: samurai were above the rest, and farmers, craftspeople and merchants were treated as roughly equal groups. It should be labelled as a Confucian idea, not as how Edo society was ranked.",
+   "fix": "Shi-nō-kō-shō: an old Confucian idea (last row: 'last in the idea, rich in fact')",
+   "fix_ja": "",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/士農工商",
+    "https://en.wikipedia.org/wiki/Edo_society"
+   ],
+   "id": "scholarly:mc_edo:1",
+   "role": "scholarly",
+   "lesson": "mc_edo"
+  }
+ ]
+}

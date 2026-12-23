@@ -1,0 +1,158 @@
+{
+ "file": "herbs_1",
+ "role": "reference",
+ "lessons": {
+  "mp_what": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Medicinal_plants",
+    "https://en.wikipedia.org/wiki/Aspirin",
+    "https://www.merriam-webster.com/dictionary/salicin"
+   ],
+   "flags": []
+  },
+  "mp_science": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Paracelsus",
+    "https://en.wikipedia.org/wiki/Phases_of_clinical_research",
+    "https://www.merriam-webster.com/dictionary/double-blind",
+    "https://www.merriam-webster.com/dictionary/ethnobotany",
+    "https://ja.wikipedia.org/wiki/トリカブト",
+    "https://www.mhlw.go.jp/topics/syokuchu/poison/higher_det_15.html"
+   ],
+   "flags": []
+  },
+  "mp_safety": {
+   "sources": [
+    "https://www.nhs.uk/conditions/herbal-medicines/",
+    "https://en.wikipedia.org/wiki/Conium_maculatum",
+    "https://en.wikipedia.org/wiki/Hypericum_perforatum",
+    "https://ja.wikipedia.org/wiki/トリカブト",
+    "https://www.mhlw.go.jp/topics/syokuchu/poison/higher_det_15.html"
+   ],
+   "flags": [
+    {
+     "where": "beat 7",
+     "claim": "The NHS says herbal medicines are not recommended for children, and you should not take them if you're pregnant or breastfeeding, or have kidney or liver problems, because too little is known about their safety.",
+     "verdict": "unclear",
+     "why": "The NHS page (reviewed May 2026) gives 'not enough is known about their safety' as the reason only for children. It lists pregnancy, breastfeeding and kidney or liver problems separately without giving that reason, and it also adds people taking certain medicines. The 'Why' column in the visual (small bodies, reaching the baby, harder to clear) is not on the NHS page.",
+     "fix": "The NHS says herbal medicines are not recommended for children, because not enough is known about their safety. It also says not to take them if you're pregnant or breastfeeding, have kidney or liver problems, or take certain medicines.",
+     "fix_ja": "NHSによると、ハーブの薬は安全性について分かっていることが少ないので、子どもにはすすめられていないよ。妊娠中や授乳中の人、腎臓や肝臓に問題がある人、ある種の薬を飲んでいる人も使わないように、と言っているんだ。",
+     "sources": [
+      "https://www.nhs.uk/conditions/herbal-medicines/"
+     ]
+    },
+    {
+     "where": "quiz 5",
+     "claim": "Too little is known about their safety in pregnancy and breastfeeding.",
+     "verdict": "unclear",
+     "why": "The NHS links 'not enough is known about their safety' to children. For pregnancy and breastfeeding it just says you should not take herbal medicines.",
+     "fix": "The NHS says not to take herbal medicines if you're pregnant or breastfeeding.",
+     "fix_ja": "",
+     "sources": [
+      "https://www.nhs.uk/conditions/herbal-medicines/"
+     ]
+    }
+   ]
+  },
+  "mp_gardens": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Orto_botanico_di_Padova",
+    "https://en.wikipedia.org/wiki/Chelsea_Physic_Garden",
+    "https://en.wikipedia.org/wiki/Koishikawa_Botanical_Garden",
+    "https://ja.wikipedia.org/wiki/東京大学大学院理学系研究科附属植物園",
+    "https://ja.wikipedia.org/wiki/東京都薬用植物園",
+    "https://ja.wikipedia.org/wiki/森野旧薬園",
+    "https://en.wikipedia.org/wiki/CITES",
+    "https://en.wikipedia.org/wiki/Nagoya_Protocol",
+    "https://en.wikipedia.org/wiki/Rauvolfia_serpentina",
+    "https://www.merriam-webster.com/dictionary/physic%20garden"
+   ],
+   "flags": []
+  },
+  "mp_japan": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kampo",
+    "https://ja.wikipedia.org/wiki/葛根湯",
+    "https://ja.wikipedia.org/wiki/ドクダミ",
+    "https://ja.wikipedia.org/wiki/センブリ",
+    "https://ja.wikipedia.org/wiki/ゲンノショウコ",
+    "https://ja.wikipedia.org/wiki/トリカブト",
+    "https://www.nhs.uk/conditions/constipation/",
+    "https://www.nhs.uk/conditions/diarrhoea-and-vomiting/"
+   ],
+   "flags": []
+  },
+  "mp_china": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tu_Youyou",
+    "https://en.wikipedia.org/wiki/Artemisia_annua",
+    "https://en.wikipedia.org/wiki/Ephedrine",
+    "https://en.wikipedia.org/wiki/Ephedra_(medicine)",
+    "https://en.wikipedia.org/wiki/Ephedra_sinica",
+    "https://en.wikipedia.org/wiki/Nagai_Nagayoshi",
+    "https://en.wikipedia.org/wiki/Ginseng",
+    "https://en.wikipedia.org/wiki/Tong_Ren_Tang",
+    "https://en.wikipedia.org/wiki/Bencao_Gangmu",
+    "https://www.who.int/news-room/fact-sheets/detail/malaria",
+    "https://www.merriam-webster.com/dictionary/ephedrine",
+    "https://www.merriam-webster.com/dictionary/artemisinin"
+   ],
+   "flags": [
+    {
+     "where": "ja 5",
+     "claim": "WHOは、ヨモギ茶のように植物そのものを使ってマラリアを治すことは支持していないんだ。",
+     "verdict": "wrong",
+     "why": "The English 'wormwood tea' means tea made from sweet wormwood (Artemisia annua, クソニンジン). In Japanese, ヨモギ茶 means tea made from yomogi (Japanese mugwort, Artemisia princeps), which is a different plant and a common Japanese tea. So the Japanese does not say the same thing as the English and could make yomogi tea sound like a failed malaria cure. Wikipedia says WHO discourages A. annua tea for malaria.",
+     "fix": "Today the WHO recommends artemisinin-based combination therapies for uncomplicated malaria, after a blood test confirms it. WHO does not support using the plant itself, such as sweet wormwood tea, to treat malaria.",
+     "fix_ja": "今、WHOは、血液検査でマラリアと確かめたあと、合併症のないマラリアにアルテミシニン併用療法をすすめているよ。WHOは、クソニンジンのお茶のように植物そのものを使ってマラリアを治すことは支持していないんだ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Artemisia_annua",
+      "https://en.wikipedia.org/wiki/Artemisia_princeps"
+     ]
+    }
+   ]
+  },
+  "mp_korea": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Donguibogam",
+    "https://en.wikipedia.org/wiki/Gyeongdong_Market",
+    "https://en.wikipedia.org/wiki/Daegu_Yangnyeongsi_Festival",
+    "https://en.wikipedia.org/wiki/Tan'gun",
+    "https://en.wikipedia.org/wiki/Ginseng",
+    "https://en.wikipedia.org/wiki/Panax_ginseng",
+    "https://ja.wikipedia.org/wiki/オタネニンジン",
+    "https://en.wikipedia.org/wiki/Geumsan_County",
+    "https://en.wikipedia.org/wiki/Artemisia_princeps",
+    "https://en.wikipedia.org/wiki/Moxibustion",
+    "https://medlineplus.gov/druginfo/natural/1000.html",
+    "https://www.nhs.uk/conditions/tiredness-and-fatigue/"
+   ],
+   "flags": [
+    {
+     "where": "beat 6",
+     "claim": "reviews find no good evidence that it treats any medical condition",
+     "verdict": "unclear",
+     "why": "This is stronger than the sources. Wikipedia says there is 'little evidence' for health effects. MedlinePlus (Natural Medicines database) rates Panax ginseng 'possibly effective' for erectile dysfunction, preventing flu or colds, and tiredness in multiple sclerosis. So 'no good evidence for any condition' overstates it. The visual line 'no good proof it treats illness' has the same problem.",
+     "fix": "Ginseng is sold for energy, immunity and more, but there is little good evidence that it treats medical conditions. It may interact with the blood thinner warfarin and cause headaches or poor sleep.",
+     "fix_ja": "人参は元気や免疫などのために売られているけど、病気を治すという良い証拠はほとんどないんだ。血液をサラサラにする薬ワルファリンと飲み合わせが悪いことがあって、頭痛や眠れなくなることもあるよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Panax_ginseng",
+      "https://medlineplus.gov/druginfo/natural/1000.html"
+     ]
+    },
+    {
+     "where": "quiz 3",
+     "claim": "no good evidence / Reviews find no good evidence that it treats any condition.",
+     "verdict": "unclear",
+     "why": "Same as beat 6: the sources say 'little evidence'. MedlinePlus rates ginseng 'possibly effective' for a few conditions.",
+     "fix": "Answer: 'little good evidence'. Explanation: Reviews find little good evidence that ginseng treats medical conditions.",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Panax_ginseng",
+      "https://medlineplus.gov/druginfo/natural/1000.html"
+     ]
+    }
+   ]
+  }
+ }
+}

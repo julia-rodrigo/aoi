@@ -1,0 +1,148 @@
+{
+ "file": "vet_2",
+ "role": "official",
+ "lessons": {
+  "vt_dogs": {
+   "sources": [
+    "https://www.merckvetmanual.com/ear-disorders/otitis-externa/otitis-externa-in-animals",
+    "https://www.merckvetmanual.com/digestive-system/diseases-of-the-stomach-and-intestines-in-small-animals/gastric-dilation-and-volvulus-in-small-animals",
+    "https://www.merckvetmanual.com/endocrine-system/the-pancreas/diabetes-mellitus-in-dogs-and-cats",
+    "https://www.merckvetmanual.com/dog-owners/bone-joint-and-muscle-disorders-of-dogs/osteoarthritis-degenerative-joint-disease",
+    "https://www.merckvetmanual.com/pharmacology/inflammation/nonsteroidal-anti-inflammatory-drugs-in-animals",
+    "https://acvs.org/small-animal/gastric-dilatation-volvulus/",
+    "https://www.fda.gov/animal-veterinary/cvm-updates/fda-approves-first-monoclonal-antibody-dogs-osteoarthritis-pain",
+    "https://www.fda.gov/animal-veterinary/product-safety-information/dear-veterinarian-letter-notifying-veterinarians-about-adverse-events-reported-dogs-treated-librela"
+   ],
+   "flags": []
+  },
+  "vt_cats": {
+   "sources": [
+    "https://www.merckvetmanual.com/cat-owners/digestive-disorders-of-cats/dental-disorders-of-cats",
+    "https://www.merckvetmanual.com/digestive-system/dentistry-in-small-animals/tooth-resorption-in-small-animals",
+    "https://www.merckvetmanual.com/endocrine-system/the-pancreas/diabetes-mellitus-in-dogs-and-cats",
+    "https://www.merckvetmanual.com/cat-owners/hormonal-disorders-of-cats/disorders-of-the-thyroid-gland-in-cats",
+    "https://www.merckvetmanual.com/cat-owners/kidney-and-urinary-tract-disorders-of-cats/urinary-emergencies-in-cats",
+    "https://www.merckvetmanual.com/cat-owners/kidney-and-urinary-tract-disorders-of-cats/sterile-cystitis-in-cats",
+    "https://www.merckvetmanual.com/cat-owners/kidney-and-urinary-tract-disorders-of-cats/chronic-kidney-disease-in-cats",
+    "https://www.fda.gov/animal-veterinary/animal-health-literacy/two-new-drugs-treat-diabetes-cats-one-right-your-cat",
+    "https://avma.org/news/drugs-treating-epilepsy-feline-diabetes-receive-fda-approval",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11383098"
+   ],
+   "flags": [
+    {
+     "where": "beat 9",
+     "claim": "tooth resorption, where a tooth slowly dissolves from the inside, often below the gumline",
+     "verdict": "wrong",
+     "why": "The Merck Veterinary Manual (written by a veterinary dental specialist) says tooth resorption is done by the body's own cells, called odontoclasts. In cats it usually starts on the outside of the root, where the cementum is damaged, then spreads into the dentin. The damage is often seen at the neck of the tooth by the gumline. Internal resorption does exist, but the typical cat lesion is external, so 'from the inside' gets the usual process wrong.",
+     "fix": "Cats get gum disease and tooth resorption, where the body's own cells slowly eat away a tooth, often starting at or below the gumline. It's painful and very common, and the usual treatment is removing the affected teeth under anaesthesia.",
+     "fix_ja": "猫は歯周病や、歯の吸収病巣にもなるの。歯の吸収病巣は、体の細胞が歯を少しずつこわしていく病気で、歯ぐきのあたりや歯ぐきの下から始まることが多いよ。痛くて、とても多い病気で、ふつうは麻酔をかけて、その歯を抜いて治療するんだ。",
+     "sources": [
+      "https://www.merckvetmanual.com/digestive-system/dentistry-in-small-animals/tooth-resorption-in-small-animals",
+      "https://www.merckvetmanual.com/cat-owners/digestive-disorders-of-cats/dental-disorders-of-cats",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11383098"
+     ]
+    },
+    {
+     "where": "quiz 4",
+     "claim": "A tooth slowly dissolving from the inside",
+     "verdict": "wrong",
+     "why": "This is the same error as in beat 9. In cats, tooth resorption is mainly external: odontoclasts break down the tooth starting from the root surface or the neck of the tooth.",
+     "fix": "Correct answer: \"A tooth slowly being eaten away by the body's own cells\"",
+     "fix_ja": "",
+     "sources": [
+      "https://www.merckvetmanual.com/digestive-system/dentistry-in-small-animals/tooth-resorption-in-small-animals"
+     ]
+    },
+    {
+     "where": "beat 10",
+     "claim": "It's usually treated with insulin and a high-protein, low-carb diet",
+     "verdict": "unclear",
+     "why": "This is incomplete as of 2026. Since 2022–2023, oral SGLT2-inhibitor drugs (bexagliflozin as Bexacat, velagliflozin as Senvelgo) have been licensed for diabetic cats. The FDA, AVMA and Merck say they are for otherwise healthy, newly diagnosed cats that have never had insulin. Insulin is still the main treatment, and remission is still possible.",
+     "fix": "It's usually treated with insulin, or for some newly diagnosed cats a daily oral medicine, plus a high-protein, low-carb diet. With good early control, some cats go into remission.",
+     "fix_ja": "ふつうはインスリン、または診断されたばかりの一部の猫には毎日の飲み薬と、高タンパク・低炭水化物の食事で治療するよ。早めにしっかり管理すると、寛解して、治療がいらなくなる猫もいるんだ。",
+     "sources": [
+      "https://www.merckvetmanual.com/endocrine-system/the-pancreas/diabetes-mellitus-in-dogs-and-cats",
+      "https://www.fda.gov/animal-veterinary/animal-health-literacy/two-new-drugs-treat-diabetes-cats-one-right-your-cat",
+      "https://avma.org/news/drugs-treating-epilepsy-feline-diabetes-receive-fda-approval"
+     ]
+    }
+   ]
+  },
+  "vt_small": {
+   "sources": [
+    "https://www.merckvetmanual.com/all-other-pets/rabbits/dental-care-of-rabbits",
+    "https://www.merckvetmanual.com/all-other-pets/rabbits/diet-for-rabbits",
+    "https://www.merckvetmanual.com/all-other-pets/rabbits/digestive-disorders-of-rabbits",
+    "https://www.merckvetmanual.com/all-other-pets/rabbits/disorders-and-diseases-of-rabbits",
+    "https://www.merckvetmanual.com/all-other-pets/guinea-pigs/diet-for-a-guinea-pig",
+    "https://www.merckvetmanual.com/all-other-pets/guinea-pigs/nutritional-problems-of-guinea-pigs",
+    "https://www.merckvetmanual.com/bird-owners/routine-care-and-safety-of-birds/illness-in-pet-birds"
+   ],
+   "flags": [
+    {
+     "where": "ja 2",
+     "claim": "毎日、ウサギの体と同じくらいの量の牧草をすすめているよ",
+     "verdict": "unclear",
+     "why": "The English says 'at least as big as the rabbit', but the Japanese leaves out 'at least' (少なくとも). Merck also recommends unlimited grass hay, so the amount is a minimum, not a target.",
+     "fix": "",
+     "fix_ja": "イギリスの動物福祉団体は、毎日、少なくともウサギの体と同じくらいの量の牧草をすすめているよ。",
+     "sources": [
+      "https://www.merckvetmanual.com/all-other-pets/rabbits/diet-for-rabbits"
+     ]
+    }
+   ]
+  },
+  "vt_farm": {
+   "sources": [
+    "https://www.gov.uk/guidance/foot-and-mouth-disease",
+    "https://www.maff.go.jp/j/syouan/douei/katiku_yobo/k_fmd/",
+    "https://www.maff.go.jp/j/syouan/douei/katiku_yobo/k_fmd/22fmd.html",
+    "https://www.maff.go.jp/j/syouan/douei/katiku_yobo/k_fmd/attach/pdf/22fmd-15.pdf",
+    "https://www.merckvetmanual.com/reproductive-system/mastitis-in-large-animals/mastitis-in-cattle",
+    "https://www.merckvetmanual.com/musculoskeletal-system/lameness-in-cattle/digital-dermatitis-in-cattle"
+   ],
+   "flags": []
+  },
+  "vt_exam": {
+   "sources": [
+    "https://www.merckvetmanual.com/special-pet-topics/diagnostic-tests-and-imaging/common-laboratory-tests-in-veterinary-medicine",
+    "https://www.merckvetmanual.com/special-pet-topics/diagnostic-tests-and-imaging/diagnostic-imaging",
+    "https://www.merckvetmanual.com/special-pet-topics/emergencies/evaluation-and-initial-treatment-of-dog-and-cat-emergencies",
+    "https://www.merckvetmanual.com/management-and-nutrition/euthanasia/overview-of-euthanasia",
+    "https://acvs.org/small-animal/gastric-dilatation-volvulus/"
+   ],
+   "flags": []
+  },
+  "vt_urgent": {
+   "sources": [
+    "https://www.merckvetmanual.com/special-pet-topics/pain-management/recognizing-and-assessing-pain-in-animals",
+    "https://www.merckvetmanual.com/therapeutics/pain-assessment-and-management/recognition-and-assessment-of-pain-in-animals",
+    "https://www.merckvetmanual.com/pharmacology/inflammation/nonsteroidal-anti-inflammatory-drugs-in-animals",
+    "https://www.merckvetmanual.com/special-pet-topics/emergencies/what-to-do-in-a-dog-or-cat-emergency",
+    "https://www.merckvetmanual.com/special-pet-topics/emergencies/evaluation-and-initial-treatment-of-dog-and-cat-emergencies",
+    "https://www.avma.org/News/JAVMANews/Pages/191001c.aspx",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6911058"
+   ],
+   "flags": []
+  },
+  "vt_bye": {
+   "sources": [
+    "https://www.merckvetmanual.com/management-and-nutrition/euthanasia/overview-of-euthanasia",
+    "https://www.merckvetmanual.com/special-pet-topics/health-and-the-human-animal-bond/euthanasia-and-pet-loss",
+    "https://www.rcvs.org.uk/setting-standards/advice-and-guidance/code-of-professional-conduct-for-veterinary-surgeons/supporting-guidance/euthanasia-of-animals/",
+    "https://www.merriam-webster.com/dictionary/euthanasia"
+   ],
+   "flags": []
+  },
+  "vt_jp": {
+   "sources": [
+    "https://jvma-vet.jp/clinic/ryokin_pdf/h27.pdf",
+    "https://jvma-vet.jp/about/pdf/3-2.pdf",
+    "https://www.jftc.go.jp/dk/soudanjirei/h14/h14dantaimokuji/h14eigyo/h14dantai49.html",
+    "https://www.pref.yamagata.jp/documents/1875/doubutu.pdf",
+    "https://www.maff.go.jp/j/syouan/tikusui/zyui/"
+   ],
+   "flags": []
+  }
+ }
+}

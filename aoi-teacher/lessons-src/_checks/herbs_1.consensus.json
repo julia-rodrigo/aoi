@@ -1,0 +1,627 @@
+{
+ "file": "herbs_1",
+ "agreed": [
+  {
+   "id": "reference:mp_safety:0",
+   "lesson": "mp_safety",
+   "where": "beat 7",
+   "claim": "The NHS says herbal medicines are not recommended for children, and you should not take them if you're pregnant or breastfeeding, or have kidney or liver problems, because too little is known about their safety.",
+   "why": "The NHS page (reviewed May 2026) gives 'not enough is known about their safety' as the reason only for children. It lists pregnancy, breastfeeding and kidney or liver problems separately without giving that reason, and it also adds people taking certain medicines. The 'Why' column in the visual (small bodies, reaching the baby, harder to clear) is not on the NHS page.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "The NHS says herbal medicines are not recommended for children, because not enough is known about their safety. It also says not to take them if you're pregnant or breastfeeding, have kidney or liver problems, or take certain medicines.",
+     "fix_ja": "NHSによると、ハーブの薬は安全性について分かっていることが少ないので、子どもにはすすめられていないよ。妊娠中や授乳中の人、腎臓や肝臓に問題がある人、ある種の薬を飲んでいる人も使わないように、と言っているんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The NHS herbal medicines page says herbal medicines are not recommended for children 'because not enough is known about their safety'. It then lists pregnancy or breastfeeding, kidney or liver problems and taking certain medicines as separate reasons not to take them, with no reason attached. So the lesson moves the 'too little known' reason onto all groups. The fix matches the NHS wording. The visual's 'Why' column (small bodies, can reach the baby, harder to clear) is not on the NHS page either, so it should be cut back to match."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The NHS page says herbal medicines are not recommended for children 'because not enough is known about their safety'. It then lists pregnancy or breastfeeding, kidney or liver problems and taking certain medicines as separate cases, without giving that reason. The fix matches the page. The visual's 'Why' column (small bodies, reaching the baby, harder to clear) is not on the NHS page either, so it should be cut back to match."
+    }
+   ]
+  },
+  {
+   "id": "reference:mp_safety:1",
+   "lesson": "mp_safety",
+   "where": "quiz 5",
+   "claim": "Too little is known about their safety in pregnancy and breastfeeding.",
+   "why": "The NHS links 'not enough is known about their safety' to children. For pregnancy and breastfeeding it just says you should not take herbal medicines.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "The NHS says not to take herbal medicines if you're pregnant or breastfeeding.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The NHS says only 'You should not take herbal medicines if you're pregnant or breastfeeding'. It gives 'not enough is known about their safety' as the reason only for children. The fix matches the NHS page, and the question and answer are fine."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "On the NHS page, 'not enough is known about their safety' is the reason given only for children. For pregnancy and breastfeeding the page simply says not to take herbal medicines. The fixed explanation matches the page."
+    }
+   ]
+  },
+  {
+   "id": "reference:mp_china:0",
+   "lesson": "mp_china",
+   "where": "ja 5",
+   "claim": "WHOは、ヨモギ茶のように植物そのものを使ってマラリアを治すことは支持していないんだ。",
+   "why": "The English 'wormwood tea' means tea made from sweet wormwood (Artemisia annua, クソニンジン). In Japanese, ヨモギ茶 means tea made from yomogi (Japanese mugwort, Artemisia princeps), which is a different plant and a common Japanese tea. So the Japanese does not say the same thing as the English and could make yomogi tea sound like a failed malaria cure. Wikipedia says WHO discourages A. annua tea for malaria.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Today the WHO recommends artemisinin-based combination therapies for uncomplicated malaria, after a blood test confirms it. WHO does not support using the plant itself, such as sweet wormwood tea, to treat malaria.",
+     "fix_ja": "今、WHOは、血液検査でマラリアと確かめたあと、合併症のないマラリアにアルテミシニン併用療法をすすめているよ。WHOは、クソニンジンのお茶のように植物そのものを使ってマラリアを治すことは支持していないんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "WHOは、クソニンジンのお茶のように植物そのものを使ってマラリアを治すことは支持していないんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "WHO does not support using the plant itself, such as wormwood tea, to treat malaria.",
+     "fix_ja": "今、WHOは、血液検査でマラリアと確かめたあと、合併症のないマラリアにアルテミシニン併用療法をすすめているよ。WHOは、クソニンジンのお茶のように植物そのものを使ってマラリアを治すことは支持していないんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:mp_korea:0",
+   "lesson": "mp_korea",
+   "where": "beat 6",
+   "claim": "reviews find no good evidence that it treats any medical condition",
+   "why": "This is stronger than the sources. Wikipedia says there is 'little evidence' for health effects. MedlinePlus (Natural Medicines database) rates Panax ginseng 'possibly effective' for erectile dysfunction, preventing flu or colds, and tiredness in multiple sclerosis. So 'no good evidence for any condition' overstates it. The visual line 'no good proof it treats illness' has the same problem.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Ginseng is sold for energy, immunity and more, but there is little good evidence that it treats medical conditions. It may interact with the blood thinner warfarin and cause headaches or poor sleep.",
+     "fix_ja": "人参は元気や免疫などのために売られているけど、病気を治すという良い証拠はほとんどないんだ。血液をサラサラにする薬ワルファリンと飲み合わせが悪いことがあって、頭痛や眠れなくなることもあるよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Ginseng is sold for energy, immunity and more, but there's no strong evidence that it treats illness; only a few small possible benefits have been seen. It may interact with the blood thinner warfarin and cause headaches or poor sleep.",
+     "fix_ja": "人参は元気や免疫などのために売られているけど、病気を治すという強い証拠はなくて、小さな効果があるかもしれない、という研究が少しあるだけなんだ。血液をサラサラにする薬ワルファリンと飲み合わせが悪いことがあって、頭痛や眠れなくなることもあるよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The evidence is weak, not completely missing. MedlinePlus (Natural Medicines) rates Panax ginseng 'possibly effective' for a few things (erectile dysfunction, lowering the risk of colds or flu, MS fatigue, thinking skills in middle-aged adults). The 2021 Cochrane review on erectile dysfunction found only low-certainty evidence. Wikipedia's Ginseng article does say 'no good evidence', but 'little good evidence' is the safer wording that all the sources support. The warfarin, headache and sleep parts are supported."
+    }
+   ]
+  },
+  {
+   "id": "reference:mp_korea:1",
+   "lesson": "mp_korea",
+   "where": "quiz 3",
+   "claim": "no good evidence / Reviews find no good evidence that it treats any condition.",
+   "why": "Same as beat 6: the sources say 'little evidence'. MedlinePlus rates ginseng 'possibly effective' for a few conditions.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Answer: 'little good evidence'. Explanation: Reviews find little good evidence that ginseng treats medical conditions.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Answer: 'no strong evidence'. Explanation: There's no strong evidence that ginseng treats illness.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same as beat 6. 'Little good evidence' matches MedlinePlus's weak 'possibly effective' ratings and the low-certainty Cochrane findings. The quiz answer still clearly differs from the wrong options."
+    }
+   ]
+  },
+  {
+   "id": "official:mp_what:2",
+   "lesson": "mp_what",
+   "where": "beat 5",
+   "claim": "Willow was used against fever in ancient Greece.",
+   "why": "Often repeated, but translations of Hippocrates do not mention willow; ancient writers (Celsus, Dioscorides) used willow for other things. The first clear record of willow bark for fever is Edward Stone's 1763 letter to the Royal Society.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Reference sources disagree, so the claim is at best unclear. Wikipedia's History of aspirin says translations of Hippocrates do not mention willow at all, that Celsus and Dioscorides used willow for other problems, and that 'the earliest known mention of willow bark extract for treating fever came in 1763' in Edward Stone's letter to the Royal Society. Only the main Aspirin article repeats the Hippocrates story around 400 BC. The fix fits History of aspirin."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Ancient writers used willow for other things, but the first clear report of willow bark easing fever came in 1763, when Edward Stone wrote to London's Royal Society. In 1897 Bayer made a pure, stable form, and by 1899 sold it as Aspirin.",
+     "fix_ja": "昔の人もヤナギを薬に使っていたけど、ヤナギの樹皮が熱に効くというはっきりした最初の報告は、1763年にエドワード・ストーンがロンドンの王立協会に送った手紙なんだ。1897年にバイエル社が純粋で安定した形を作って、1899年にはアスピリンとして売り出したよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Ancient Greek and Roman doctors used willow for some problems, but the first clear report of willow bark against fever came in 1763, when Edward Stone wrote to London's Royal Society. In 1897 Bayer made a pure, stable form, and by 1899 sold it as Aspirin.",
+     "fix_ja": "古代ギリシャやローマのお医者さんもヤナギを薬に使っていたけど、ヤナギの樹皮が熱に効くというはっきりした最初の報告は、1763年にエドワード・ストーンがロンドンの王立協会に送ったものなんだ。1897年にバイエル社が純粋で安定した形を作って、1899年にはアスピリンとして売り出したよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:mp_what:3",
+   "lesson": "mp_what",
+   "where": "visual 5",
+   "claim": "c.400BC / Willow used against fever, Greece",
+   "why": "No ancient Greek text clearly records willow for fever; the Hippocrates-willow story is disputed. Dioscorides (1st century AD) mentions willow-bark ash for corns.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "History of aspirin quotes Gerard citing Dioscorides (1st century AD): willow bark 'burnt to ashes, and steeped in vinegar, takes away corns'. It also says Hippocrates does not mention willow, so 'c.400BC willow against fever' is doubtful."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "1st century AD / Dioscorides: willow ash for corns",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Ancient Greek and Roman doctors used willow for some problems, but the first clear report of willow bark against fever came in 1763, when Edward Stone wrote to London's Royal Society. In 1897 Bayer made a pure, stable form, and by 1899 sold it as Aspirin.",
+     "fix_ja": "古代ギリシャやローマのお医者さんもヤナギを薬に使っていたけど、ヤナギの樹皮が熱に効くというはっきりした最初の報告は、1763年にエドワード・ストーンがロンドンの王立協会に送ったものなんだ。1897年にバイエル社が純粋で安定した形を作って、1899年にはアスピリンとして売り出したよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:mp_china:0",
+   "lesson": "mp_china",
+   "where": "ja 5",
+   "claim": "WHOは、ヨモギ茶のように植物そのものを使ってマラリアを治すことは支持していないんだ。",
+   "why": "The English means tea made from sweet wormwood (Artemisia annua, クソニンジン), the plant WHO's 2019 statement on non-pharmaceutical Artemisia is about. ヨモギ茶 is mugwort tea (a different plant, Artemisia princeps).",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Today the WHO recommends artemisinin-based combination therapies for uncomplicated malaria, after a blood test confirms it. WHO does not support using the plant itself, such as sweet wormwood tea, to treat malaria.",
+     "fix_ja": "今、WHOは、血液検査でマラリアと確かめたあと、合併症のないマラリアにアルテミシニン併用療法をすすめているよ。WHOは、クソニンジンのお茶のように植物そのものを使ってマラリアを治すことは支持していないんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "",
+     "fix_ja": "WHOは、クソニンジンのお茶のように植物そのものを使ってマラリアを治すことは支持していないんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "WHO does not support using the plant itself, such as wormwood tea, to treat malaria.",
+     "fix_ja": "今、WHOは、血液検査でマラリアと確かめたあと、合併症のないマラリアにアルテミシニン併用療法をすすめているよ。WHOは、クソニンジンのお茶のように植物そのものを使ってマラリアを治すことは支持していないんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:mp_korea:0",
+   "lesson": "mp_korea",
+   "where": "beat 6",
+   "claim": "reviews find no good evidence that it treats any medical condition",
+   "why": "MedlinePlus (Natural Medicines database) rates Panax ginseng 'possibly effective' for a few things, such as erectile dysfunction and memory in middle-aged adults. Evidence is weak and limited, but saying there is no good evidence for any condition goes too far.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Ginseng is sold for energy, immunity and more, but there is little good evidence that it treats medical conditions. It may interact with the blood thinner warfarin and cause headaches or poor sleep.",
+     "fix_ja": "人参は元気や免疫などのために売られているけど、病気を治すという良い証拠はほとんどないんだ。血液をサラサラにする薬ワルファリンと飲み合わせが悪いことがあって、頭痛や眠れなくなることもあるよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Ginseng is sold for energy, immunity and more, but there's no strong evidence that it treats illness; only a few small possible benefits have been seen. It may interact with the blood thinner warfarin and cause headaches or poor sleep.",
+     "fix_ja": "人参は元気や免疫などのために売られているけど、病気を治すという強い証拠はなくて、小さな効果があるかもしれない、という研究が少しあるだけなんだ。血液をサラサラにする薬ワルファリンと飲み合わせが悪いことがあって、頭痛や眠れなくなることもあるよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "This is the same point as reference:mp_korea:0. 'No strong evidence ... only a few small possible benefits' is supported by MedlinePlus's 'possibly effective' ratings and the low-certainty Cochrane review. Either this wording or 'little good evidence' is fine; use one wording across beat 6, visual 6 and quiz 3."
+    }
+   ]
+  },
+  {
+   "id": "official:mp_korea:1",
+   "lesson": "mp_korea",
+   "where": "visual 6",
+   "claim": "no good proof it treats illness",
+   "why": "Same as beat 6: evidence is weak, not absent.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Ginseng is sold for energy, immunity and more, but there is little good evidence that it treats medical conditions. It may interact with the blood thinner warfarin and cause headaches or poor sleep.",
+     "fix_ja": "人参は元気や免疫などのために売られているけど、病気を治すという良い証拠はほとんどないんだ。血液をサラサラにする薬ワルファリンと飲み合わせが悪いことがあって、頭痛や眠れなくなることもあるよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "no strong proof it treats illness",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The evidence is weak, not absent: MedlinePlus has a few 'possibly effective' ratings. 'No strong proof it treats illness' is accurate. Keep it consistent with whatever wording beat 6 uses."
+    }
+   ]
+  },
+  {
+   "id": "official:mp_korea:2",
+   "lesson": "mp_korea",
+   "where": "quiz 3",
+   "claim": "no good evidence / Reviews find no good evidence that it treats any condition.",
+   "why": "Same as beat 6: a few 'possibly effective' ratings exist.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Answer: 'little good evidence'. Explanation: Reviews find little good evidence that ginseng treats medical conditions.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Answer: 'no strong evidence'. Explanation: There's no strong evidence that ginseng treats illness.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same as beat 6. 'No strong evidence' is accurate. Match the wording chosen for beat 6 and visual 6 (this or 'little good evidence')."
+    }
+   ]
+  },
+  {
+   "id": "scholarly:mp_what:0",
+   "lesson": "mp_what",
+   "where": "beat 5",
+   "claim": "Willow was used against fever in ancient Greece.",
+   "why": "Sources disagree. The Wikipedia Aspirin article repeats that Hippocrates used willow for fever around 400 BC. But History of aspirin (citing Jeffreys 2004 and the Hippocratic texts) and historian Philippa Martyr say the Hippocratic writings do not prescribe willow for fever or pain. Their one willow mention is burning the leaves as a fumigant. These sources say the first known report of willow bark treating fever is Edward Stone's in 1763. Ancient writers such as Dioscorides and Celsus did use willow, but for other problems.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia's History of aspirin says Hippocrates does not mention willow, that Celsus (Roman) and Dioscorides (Greek) used it for other problems, and that the first known use of willow bark for fever is Stone's 1763 letter. Only the main Aspirin article repeats the 400 BC Hippocrates claim. The fix is accurate."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Ancient writers used willow for other things, but the first clear report of willow bark easing fever came in 1763, when Edward Stone wrote to London's Royal Society. In 1897 Bayer made a pure, stable form, and by 1899 sold it as Aspirin.",
+     "fix_ja": "昔の人もヤナギを薬に使っていたけど、ヤナギの樹皮が熱に効くというはっきりした最初の報告は、1763年にエドワード・ストーンがロンドンの王立協会に送った手紙なんだ。1897年にバイエル社が純粋で安定した形を作って、1899年にはアスピリンとして売り出したよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Ancient Greek and Roman doctors used willow for some problems, but the first clear report of willow bark against fever came in 1763, when Edward Stone wrote to London's Royal Society. In 1897 Bayer made a pure, stable form, and by 1899 sold it as Aspirin.",
+     "fix_ja": "古代ギリシャやローマのお医者さんもヤナギを薬に使っていたけど、ヤナギの樹皮が熱に効くというはっきりした最初の報告は、1763年にエドワード・ストーンがロンドンの王立協会に送ったものなんだ。1897年にバイエル社が純粋で安定した形を作って、1899年にはアスピリンとして売り出したよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:mp_what:1",
+   "lesson": "mp_what",
+   "where": "visual 5",
+   "claim": "c.400BC | Willow used against fever, Greece",
+   "why": "Same issue as beat 5. The claim that Hippocrates used willow for fever around 400 BC is disputed: the Hippocratic texts do not prescribe willow for fever, and the earliest known fever use is Stone's in 1763.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "History of aspirin supports 'willow used in Greek and Roman medicine' (Dioscorides, Celsus) but not 'against fever, c.400BC'."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Ancient writers used willow for other things, but the first clear report of willow bark easing fever came in 1763, when Edward Stone wrote to London's Royal Society. In 1897 Bayer made a pure, stable form, and by 1899 sold it as Aspirin.",
+     "fix_ja": "昔の人もヤナギを薬に使っていたけど、ヤナギの樹皮が熱に効くというはっきりした最初の報告は、1763年にエドワード・ストーンがロンドンの王立協会に送った手紙なんだ。1897年にバイエル社が純粋で安定した形を作って、1899年にはアスピリンとして売り出したよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Ancient times | Willow used in Greek and Roman medicine",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:mp_china:0",
+   "lesson": "mp_china",
+   "where": "ja 5",
+   "claim": "WHOは、ヨモギ茶のように植物そのものを使ってマラリアを治すことは支持していないんだ。",
+   "why": "The English means tea made from sweet wormwood (Artemisia annua), which is the plant WHO's 2019 statement on non-pharmaceutical Artemisia is about. In Japanese, ヨモギ is Japanese mugwort (Artemisia princeps), a different plant. Artemisia annua is クソニンジン (qinghao 青蒿), as the lesson itself says in beat 2. So ヨモギ茶 names the wrong plant. The English is fine.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Today the WHO recommends artemisinin-based combination therapies for uncomplicated malaria, after a blood test confirms it. WHO does not support using the plant itself, such as sweet wormwood tea, to treat malaria.",
+     "fix_ja": "今、WHOは、血液検査でマラリアと確かめたあと、合併症のないマラリアにアルテミシニン併用療法をすすめているよ。WHOは、クソニンジンのお茶のように植物そのものを使ってマラリアを治すことは支持していないんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "WHOは、クソニンジンのお茶のように植物そのものを使ってマラリアを治すことは支持していないんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "WHO does not support using the plant itself, such as wormwood tea, to treat malaria.",
+     "fix_ja": "今、WHOは、血液検査でマラリアと確かめたあと、合併症のないマラリアにアルテミシニン併用療法をすすめているよ。WHOは、クソニンジンのお茶のように植物そのものを使ってマラリアを治すことは支持していないんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:mp_korea:0",
+   "lesson": "mp_korea",
+   "where": "beat 8",
+   "claim": "a bear ate only mugwort and garlic in a cave for 100 days and became a woman, the mother of Dangun",
+   "why": "In the Samguk Yusa version, Hwanung told the bear and tiger to eat only mugwort and garlic and stay out of the sunlight for 100 days. The bear was changed into a woman after 21 days, not after 100. The Wikipedia Dangun article gives only the 100-day order and does not say when she changed.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia's Ungnyeo article says Hwanung ordered the bear and tiger to stay out of the sunlight and eat only garlic and mugwort for 100 days, and 'After 21 days, she was transformed into a woman'. The fix matches this."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "In the Samguk Yusa, Hwanung tells the bear and the tiger to eat only mugwort and garlic and stay out of the sunlight for 100 days. The bear became a woman after 'three sevens' of days, which is 21 days (忌三七日熊得女身). So 'for 100 days and became a woman' gets the timing wrong, and the fix is right. I could not open any Korean government page from here, so this rests on the Ungnyeo article and the classical text."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "In Korea's founding legend, a bear was told to eat only mugwort and garlic in a dark cave for 100 days. After 21 days she became a woman, the mother of Dangun.",
+     "fix_ja": "ヨモギは韓国語でスックだよ。韓国の建国神話では、クマが「暗い洞窟でヨモギとニンニクだけを食べて100日すごしなさい」と言われたんだ。21日たつと女性になって、檀君のお母さんになったよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:mp_korea:1",
+   "lesson": "mp_korea",
+   "where": "quiz 4",
+   "claim": "The bear ate only mugwort and garlic for 100 days.",
+   "why": "In the Samguk Yusa, 100 days was the order the bear was given. She became a woman after 21 days (see beat 8). The question and answer are fine.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Per Ungnyeo, 100 days was the order, and she became a woman after 21 days. 'Was told to eat ... for 100 days' is accurate."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "100 days was the order the bear was given. She was changed into a woman after 21 days. 'Was told to eat only mugwort and garlic for 100 days' is accurate, and the question and answer are fine."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "The bear was told to eat only mugwort and garlic for 100 days.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "id": "official:mp_what:0",
+   "lesson": "mp_what",
+   "where": "beat 1",
+   "claim": "In 2016, Kew Gardens counted 17,810 plant species with a recorded medicinal use.",
+   "why": "Correct for Kew's first State of the World's Plants report (2016), but out of date: Kew's 2017 report raised the count to at least 28,187 species with a recorded medicinal use.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The claim is dated ('In 2016') and accurate as stated: Wikipedia's Medicinal plants article, citing Kew's State of the World's Plants 2016, says Kew 'more conservatively estimated in 2016 that 17,810 plant species have a medicinal use'. Kew's 2017 figure of 28,187 is a newer count, but it does not make the 2016 statement wrong. The update is optional."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Kew Gardens has counted at least 28,187 plant species with a recorded medicinal use (2017).",
+     "fix_ja": "イギリスのキュー植物園は、薬として使われた記録がある植物を少なくとも2万8187種と数えているよ(2017年)。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The claim as written is accurate. Kew's 2016 State of the World's Plants did count 17,810 plant species with a medicinal use (Wikipedia's Medicinal plants article cites it the same way), and the lesson dates the figure to 2016. Kew's 2017 report raised the count to at least 28,187 species, so the suggested update would be an improvement, but the original is not wrong. If the editors update it, the proposed fix and fix_ja are accurate."
+    }
+   ]
+  },
+  {
+   "id": "official:mp_what:1",
+   "lesson": "mp_what",
+   "where": "visual 1",
+   "claim": "17,810 / Kew Gardens estimate, 2016",
+   "why": "Superseded by Kew's 2017 count of at least 28,187 medicinal plant species.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The label '17,810 / Kew Gardens estimate, 2016' matches Wikipedia's Medicinal plants article (Kew's 2016 estimate). The year is in the label, so it is not wrong, only older than Kew's 2017 count."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "28,187+ / plant species with a medicinal use / Kew Gardens count, 2017",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "'17,810 / Kew Gardens estimate, 2016' is accurate for the 2016 report. The 2017 count of at least 28,187 is newer, and '28,187+ / Kew Gardens count, 2017' is an optional update. If beat 1 is changed, change this label to match."
+    }
+   ]
+  },
+  {
+   "id": "official:mp_gardens:0",
+   "lesson": "mp_gardens",
+   "where": "beat 3",
+   "claim": "Today it grows about 5,000 kinds of plants.",
+   "why": "Chelsea Physic Garden's own website says it is home to over 4,500 medicinal, edible and useful plants; the 5,000 figure comes from older secondary sources.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia's Chelsea Physic Garden article gives 5,000 species in its infobox and says 'As of October 2017, the garden included 5,000 plants', citing the garden's plant-collections page. 'About 5,000' also fits the garden's current 'over 4,500', so the two figures do not clash. Switching to 'more than 4,500' is fine but not needed."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Today it grows more than 4,500 kinds of plants.",
+     "fix_ja": "今では4500種類以上の植物が育てられているよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The garden's current materials say it has over 4,500 medicinal, edible and useful plants. The 5,000 in Wikipedia is dated 'as of October 2017'. 'More than 4,500' is the current figure."
+    }
+   ]
+  },
+  {
+   "id": "official:mp_gardens:1",
+   "lesson": "mp_gardens",
+   "where": "visual 2",
+   "claim": "About 5,000 plants",
+   "why": "The garden's official site gives over 4,500 plants.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same as beat 3: Wikipedia gives 5,000 plants, and 'about 5,000' fits 'over 4,500'."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Over 4,500 plants",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same as beat 3. The garden's own site gives over 4,500 plants, and 5,000 is an older (2017) figure."
+    }
+   ]
+  }
+ ]
+}

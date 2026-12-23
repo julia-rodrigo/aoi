@@ -1,0 +1,317 @@
+{
+ "file": "vet_2",
+ "agreed": [
+  {
+   "id": "reference:vt_cats:0",
+   "lesson": "vt_cats",
+   "where": "beat 9",
+   "claim": "tooth resorption, where a tooth slowly dissolves from the inside, often below the gumline",
+   "why": "Reference works describe feline tooth resorption as the body's own cells (odontoclasts) eating away the tooth from its outer surface at or below the gumline (cementum and dentin of the root/neck first), only later reaching the pulp inside. It does not start from the inside.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "tooth resorption, where the body's own cells slowly eat away a tooth, usually starting at or below the gumline",
+     "fix_ja": "猫は歯周病や、歯の吸収病巣にもなるの。歯の吸収病巣は、体の細胞が歯を少しずつこわしていく病気で、歯ぐきのきわや、その下から始まることが多いよ。痛くて、とても多い病気で、ふつうは麻酔をかけて、その歯を抜いて治療するんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Cats get gum disease and tooth resorption, where the body's own cells slowly eat away a tooth, often starting at or below the gumline. It's painful and very common, and the usual treatment is removing the affected teeth under anaesthesia.",
+     "fix_ja": "猫は歯周病や、歯の吸収病巣にもなるの。歯の吸収病巣は、体の細胞が歯を少しずつこわしていく病気で、歯ぐきのあたりや歯ぐきの下から始まることが多いよ。痛くて、とても多い病気で、ふつうは麻酔をかけて、その歯を抜いて治療するんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Cats get gum disease and tooth resorption, where the body's own cells slowly eat away a tooth, usually starting at the root near or below the gumline. It's painful and very common, and the usual treatment is removing the affected teeth under anaesthesia.",
+     "fix_ja": "猫は歯周病や、歯の吸収病巣にもなるの。歯の吸収病巣は、体の細胞が歯を少しずつこわしていく病気で、歯ぐきのあたりや歯ぐきの下の歯の根から始まることが多いよ。痛くて、とても多い病気で、ふつうは麻酔をかけて、その歯を抜いて治療するんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:vt_cats:1",
+   "lesson": "vt_cats",
+   "where": "quiz 4",
+   "claim": "A tooth slowly dissolving from the inside",
+   "why": "Same issue as beat 9: resorption begins on the outer surface of the tooth at the gum line (cervical line lesions) and works inward, not from the inside.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "A tooth slowly being eaten away by the body's own cells",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Correct answer: \"A tooth slowly being eaten away by the body's own cells\"",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "A tooth slowly being eaten away by the body's own cells",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:vt_cats:0",
+   "lesson": "vt_cats",
+   "where": "beat 9",
+   "claim": "tooth resorption, where a tooth slowly dissolves from the inside, often below the gumline",
+   "why": "The Merck Veterinary Manual (written by a veterinary dental specialist) says tooth resorption is done by the body's own cells, called odontoclasts. In cats it usually starts on the outside of the root, where the cementum is damaged, then spreads into the dentin. The damage is often seen at the neck of the tooth by the gumline. Internal resorption does exist, but the typical cat lesion is external, so 'from the inside' gets the usual process wrong.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "tooth resorption, where the body's own cells slowly eat away a tooth, usually starting at or below the gumline",
+     "fix_ja": "猫は歯周病や、歯の吸収病巣にもなるの。歯の吸収病巣は、体の細胞が歯を少しずつこわしていく病気で、歯ぐきのきわや、その下から始まることが多いよ。痛くて、とても多い病気で、ふつうは麻酔をかけて、その歯を抜いて治療するんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Cats get gum disease and tooth resorption, where the body's own cells slowly eat away a tooth, often starting at or below the gumline. It's painful and very common, and the usual treatment is removing the affected teeth under anaesthesia.",
+     "fix_ja": "猫は歯周病や、歯の吸収病巣にもなるの。歯の吸収病巣は、体の細胞が歯を少しずつこわしていく病気で、歯ぐきのあたりや歯ぐきの下から始まることが多いよ。痛くて、とても多い病気で、ふつうは麻酔をかけて、その歯を抜いて治療するんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Cats get gum disease and tooth resorption, where the body's own cells slowly eat away a tooth, usually starting at the root near or below the gumline. It's painful and very common, and the usual treatment is removing the affected teeth under anaesthesia.",
+     "fix_ja": "猫は歯周病や、歯の吸収病巣にもなるの。歯の吸収病巣は、体の細胞が歯を少しずつこわしていく病気で、歯ぐきのあたりや歯ぐきの下の歯の根から始まることが多いよ。痛くて、とても多い病気で、ふつうは麻酔をかけて、その歯を抜いて治療するんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:vt_cats:1",
+   "lesson": "vt_cats",
+   "where": "quiz 4",
+   "claim": "A tooth slowly dissolving from the inside",
+   "why": "This is the same error as in beat 9. In cats, tooth resorption is mainly external: odontoclasts break down the tooth starting from the root surface or the neck of the tooth.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "A tooth slowly being eaten away by the body's own cells",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Correct answer: \"A tooth slowly being eaten away by the body's own cells\"",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "A tooth slowly being eaten away by the body's own cells",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:vt_small:0",
+   "lesson": "vt_small",
+   "where": "ja 2",
+   "claim": "毎日、ウサギの体と同じくらいの量の牧草をすすめているよ",
+   "why": "The English says 'at least as big as the rabbit', but the Japanese leaves out 'at least' (少なくとも). Merck also recommends unlimited grass hay, so the amount is a minimum, not a target.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "イギリスの動物福祉団体は、毎日、少なくともウサギの体と同じくらいの量の牧草をすすめているよ。",
+     "why": "The Japanese drops 'at least' (少なくとも), so it reads like a target amount instead of a minimum. Merck recommends unlimited grass hay, so a minimum is the right message. The fixed ja matches the English."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "",
+     "fix_ja": "イギリスの動物福祉団体は、毎日、少なくともウサギの体と同じくらいの量の牧草をすすめているよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "だからウサギの食事は、ほとんどを牧草にして、新鮮な葉もの野菜と、ペレットは少しだけにするの。イギリスの動物福祉団体は、毎日、少なくともウサギの体と同じ大きさの牧草をあげるようにすすめているよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:vt_cats:0",
+   "lesson": "vt_cats",
+   "where": "beat 9",
+   "claim": "tooth resorption, where a tooth slowly dissolves from the inside, often below the gumline",
+   "why": "In cats, tooth resorption does not start inside the tooth. Body cells called odontoclasts break down the tooth from the outer surface of the root, starting in the ligament and cementum near the gumline (the cementoenamel junction), and the damage moves inward later (PMC review). The Merck manual describes it as the breakdown and loss of tooth material, starting at the 'cervical line' (the neck of the tooth). The rest of the beat is correct: it is very common and usually treated by extraction under anaesthesia.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "tooth resorption, where the body's own cells slowly eat away a tooth, usually starting at or below the gumline",
+     "fix_ja": "猫は歯周病や、歯の吸収病巣にもなるの。歯の吸収病巣は、体の細胞が歯を少しずつこわしていく病気で、歯ぐきのきわや、その下から始まることが多いよ。痛くて、とても多い病気で、ふつうは麻酔をかけて、その歯を抜いて治療するんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Cats get gum disease and tooth resorption, where the body's own cells slowly eat away a tooth, often starting at or below the gumline. It's painful and very common, and the usual treatment is removing the affected teeth under anaesthesia.",
+     "fix_ja": "猫は歯周病や、歯の吸収病巣にもなるの。歯の吸収病巣は、体の細胞が歯を少しずつこわしていく病気で、歯ぐきのあたりや歯ぐきの下から始まることが多いよ。痛くて、とても多い病気で、ふつうは麻酔をかけて、その歯を抜いて治療するんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Cats get gum disease and tooth resorption, where the body's own cells slowly eat away a tooth, usually starting at the root near or below the gumline. It's painful and very common, and the usual treatment is removing the affected teeth under anaesthesia.",
+     "fix_ja": "猫は歯周病や、歯の吸収病巣にもなるの。歯の吸収病巣は、体の細胞が歯を少しずつこわしていく病気で、歯ぐきのあたりや歯ぐきの下の歯の根から始まることが多いよ。痛くて、とても多い病気で、ふつうは麻酔をかけて、その歯を抜いて治療するんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:vt_cats:1",
+   "lesson": "vt_cats",
+   "where": "ja 9",
+   "claim": "歯の吸収病巣は、歯が中から少しずつとけていく病気で、歯ぐきの下で起きることが多いよ。",
+   "why": "The Japanese has the same mistake as the English: resorption starts on the outer root surface near the gumline, not inside the tooth.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The Japanese repeats the 'from the inside' (中から) error. The fixed ja (body cells destroy the tooth, starting at the root near or below the gumline) matches Merck and Wikipedia."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The Japanese '歯が中から少しずつとけていく' has the same error as the English. The disease is external resorption by odontoclasts, starting at the root and cementum near the gumline (PMC; Merck 'cervical line'). The suggested Japanese is correct and matches the corrected English."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "(see beat 9)",
+     "fix_ja": "歯の吸収病巣は、体の細胞が歯を少しずつこわしていく病気で、歯ぐきのあたりや歯ぐきの下の歯の根から始まることが多いよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:vt_cats:2",
+   "lesson": "vt_cats",
+   "where": "quiz 4",
+   "claim": "A tooth slowly dissolving from the inside",
+   "why": "This correct answer has the same mistake as beat 9. Feline tooth resorption starts on the outer root surface (ligament and cementum near the gumline) and spreads inward later.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "A tooth slowly being eaten away by the body's own cells",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Correct answer: \"A tooth slowly being eaten away by the body's own cells\"",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "A tooth slowly being eaten away by the body's own cells",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:vt_small:0",
+   "lesson": "vt_small",
+   "where": "ja 2",
+   "claim": "毎日、ウサギの体と同じくらいの量の牧草をすすめているよ。",
+   "why": "The English says the hay pile should be 'at least as big as the rabbit'. The Japanese says only 'about the same amount as the rabbit's body' and drops 'at least', so it sounds like an upper limit. Hay should be about 85-90% of the diet and given freely (Merck), so a minimum is the right message.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The ja leaves out 'at least' (少なくとも), which changes a minimum into what sounds like a set amount. Merck says hay should be unlimited. The full corrected ja for the beat is right."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "イギリスの動物福祉団体は、毎日、少なくともウサギの体と同じくらいの量の牧草をすすめているよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "",
+     "fix_ja": "だからウサギの食事は、ほとんどを牧草にして、新鮮な葉もの野菜と、ペレットは少しだけにするの。イギリスの動物福祉団体は、毎日、少なくともウサギの体と同じ大きさの牧草をあげるようにすすめているよ。",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "id": "official:vt_cats:2",
+   "lesson": "vt_cats",
+   "where": "beat 10",
+   "claim": "It's usually treated with insulin and a high-protein, low-carb diet",
+   "why": "This is incomplete as of 2026. Since 2022–2023, oral SGLT2-inhibitor drugs (bexagliflozin as Bexacat, velagliflozin as Senvelgo) have been licensed for diabetic cats. The FDA, AVMA and Merck say they are for otherwise healthy, newly diagnosed cats that have never had insulin. Insulin is still the main treatment, and remission is still possible.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The claim says 'usually', and that is still true. Merck says treatment is a mix of weight loss, diet, insulin and possibly oral drugs, and that diet plus insulin brings many cats into remission. SGLT2 inhibitors (bexagliflozin, velagliflozin) are only for some newly diagnosed cats that have never had insulin. Wikipedia's Feline diabetes article says the same. So the sentence is not wrong. The proposed fix is also accurate and could be used as an optional update."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "It's usually treated with insulin, or for some newly diagnosed cats a daily oral medicine, plus a high-protein, low-carb diet. With good early control, some cats go into remission.",
+     "fix_ja": "ふつうはインスリン、または診断されたばかりの一部の猫には毎日の飲み薬と、高タンパク・低炭水化物の食事で治療するよ。早めにしっかり管理すると、寛解して、治療がいらなくなる猫もいるんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The original is correct as worded: Merck Vet Manual states 'the treatment is administration of insulin, along with modification of the diet', recommends a high-protein, low-carbohydrate diet, and says many cats achieve remission. SGLT2 inhibitors (licensed 2022) exist but Merck says they should be used only in newly diagnosed cats, so 'usually treated with insulin' remains true. The suggested addition is an optional enhancement, not a correction."
+    }
+   ]
+  }
+ ]
+}

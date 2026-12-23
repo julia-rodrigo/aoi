@@ -1,0 +1,209 @@
+{
+ "file": "herbs_2",
+ "role": "scholarly",
+ "flags": [
+  {
+   "where": "beat 9",
+   "claim": "Reserpine is rarely used now because it can cause depression.",
+   "verdict": "unclear",
+   "why": "Reserpine is indeed rarely used (MedlinePlus: no longer available in the US) and depression is a listed serious side effect, but Wikipedia notes a 2003 review found little evidence it actually causes depression, and a 2016 Cochrane review found it lowers blood pressure as well as other first-line drugs. Its decline is put down to side effects in general plus newer drugs, not depression alone.",
+   "fix": "Reserpine is rarely used now, partly because of side effects such as depression, and because newer drugs work well.",
+   "fix_ja": "レセルピンは、うつ状態などの副作用があることや、新しい薬がよく効くことから、今はあまり使われていないんだ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Reserpine",
+    "https://medlineplus.gov/druginfo/meds/a601107.html"
+   ],
+   "id": "reference:mp_india:0",
+   "role": "reference",
+   "lesson": "mp_india"
+  },
+  {
+   "where": "visual 4",
+   "claim": "乾姜 / kankyō / dried ginger crude drug",
+   "verdict": "wrong",
+   "why": "In Japanese kampo and the Japanese Pharmacopoeia, plain dried ginger root is 生姜 (shōkyō); 乾姜 (kankyō) is ginger that has been steamed and then dried, a different crude drug (ja.wikipedia ショウガ). The beat text ('dried ginger is a common kampo crude drug') is fine, but this label pairs it with the wrong word.",
+   "fix": "Use 生姜 / shōkyō / 'dried ginger crude drug' / しょうきょう, or keep 乾姜 / kankyō with the label 'steamed, dried ginger crude drug'.",
+   "fix_ja": "",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/ショウガ"
+   ],
+   "id": "reference:mp_indonesia:0",
+   "role": "reference",
+   "lesson": "mp_indonesia"
+  },
+  {
+   "where": "beat 3",
+   "claim": "in forests of the North Island and the north of the South Island",
+   "verdict": "unclear",
+   "why": "Wikipedia says kawakawa grows throughout the North Island and as far south as Ōkārito on the West Coast and Banks Peninsula on the east coast of the South Island, i.e. roughly the northern half of the South Island, not just its north.",
+   "fix": "Its main subspecies grows only in New Zealand, throughout the North Island and down to about the middle of the South Island.",
+   "fix_ja": "主な亜種はニュージーランドだけに生えていて、北島全体と、南島のまん中あたりまでの森で育つんだ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Piper_excelsum"
+   ],
+   "id": "reference:mp_newzealand:0",
+   "role": "reference",
+   "lesson": "mp_newzealand"
+  },
+  {
+   "where": "beat 2",
+   "claim": "In 2024 the health ministry added 18 more.",
+   "verdict": "unclear",
+   "why": "Only press reports (July 2024) describe '18 herbs added' and the 2019-2023 value ranking; no Thai ministry or Thai FDA document could be reached to confirm it, and a Thai FDA notice from March 2024 reportedly mentions two herbs added that year, so the 18 may be the herbs ranked or promoted rather than newly added. The ranking itself (fa thalai chon first, turmeric second) is consistently reported.",
+   "fix": "Thailand puts herbal medicines on its National List of Essential Medicines. A 2024 health ministry review found fa thalai chon ranked first by value dispensed from 2019 to 2023, and turmeric second.",
+   "fix_ja": "タイは、ハーブの薬を国の必須医薬品リストに入れているんだ。2024年の保健省のまとめでは、2019年から2023年に出された量の金額で、ファータライチョンが1位、ウコンが2位だったよ。",
+   "sources": [
+    "https://en.fda.moph.go.th/news/announcement-of-drug-system-development-action-plan"
+   ],
+   "id": "official:mp_thailand:0",
+   "role": "official",
+   "lesson": "mp_thailand"
+  },
+  {
+   "where": "visual 1",
+   "claim": "18 herbs added to medicine list",
+   "verdict": "unclear",
+   "why": "Same as beat 2: the '18 herbs added in 2024' figure rests on press reports only and could not be confirmed from Thai ministry sources.",
+   "fix": "Ministry ranks top herbal medicines",
+   "fix_ja": "",
+   "sources": [
+    "https://en.fda.moph.go.th/news/announcement-of-drug-system-development-action-plan"
+   ],
+   "id": "official:mp_thailand:1",
+   "role": "official",
+   "lesson": "mp_thailand"
+  },
+  {
+   "where": "beat 5",
+   "claim": "health agencies in New Zealand and Australia have issued warnings",
+   "verdict": "unclear",
+   "why": "Outdated as of late 2026. Australia's TGA went beyond warnings: after a 2026 safety review (287 anaphylaxis reports to end of 2025) it removed Andrographis from the permitted ingredients for listed medicines from 17 September 2026, and products were recalled or cancelled. Medsafe (NZ) issued a new alert in December 2026 telling people to stop using such products.",
+   "fix": "Andrographis can cause allergic reactions, some of them severe. New Zealand has warned people, and in 2026 Australia stopped allowing it in over-the-counter listed medicines, so products were recalled. That's another reason to ask a pharmacist first.",
+   "fix_ja": "アンドログラフィスはアレルギー反応を起こすことがあって、重いものもあるんだ。ニュージーランドは注意をよびかけていて、オーストラリアは2026年に、店で買える登録薬に使うことを認めなくなり、製品が回収されたよ。だから、まず薬剤師さんに相談することが大事なんだ。",
+   "sources": [
+    "https://www.tga.gov.au/node/575457",
+    "https://www.tga.gov.au/sites/default/files/2026-04/andrographis-paniculata-andrographis-anaphylaxis-updated-safety-review.pdf",
+    "https://www.medsafe.govt.nz/Safety/Alerts/AndrographisPaniculataAndSevereAllergicReactions.asp"
+   ],
+   "id": "official:mp_thailand:2",
+   "role": "official",
+   "lesson": "mp_thailand"
+  },
+  {
+   "where": "visual 5",
+   "claim": "warnings in New Zealand and Australia",
+   "verdict": "unclear",
+   "why": "Outdated: Australia's TGA removed Andrographis from listed medicines in September 2026 and products were recalled; NZ Medsafe issued a new alert in December 2026.",
+   "fix": "NZ warnings; Australia removed it in 2026",
+   "fix_ja": "",
+   "sources": [
+    "https://www.tga.gov.au/node/575457",
+    "https://www.medsafe.govt.nz/Safety/Alerts/AndrographisPaniculataAndSevereAllergicReactions.asp"
+   ],
+   "id": "official:mp_thailand:3",
+   "role": "official",
+   "lesson": "mp_thailand"
+  },
+  {
+   "where": "visual 4",
+   "claim": "乾姜 / kankyō / dried ginger crude drug",
+   "verdict": "unclear",
+   "why": "In Japanese kampo (Japanese Pharmacopoeia usage), plain dried ginger rhizome is 生姜 (shōkyō); 乾姜 (kankyō) is ginger that has been peeled/steamed and then dried ('Processed Ginger'). Calling kankyō simply 'dried ginger' blurs the two crude drugs.",
+   "fix": "kankyō: steamed and dried ginger (crude drug)",
+   "fix_ja": "",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A7%E3%82%A6%E3%82%AC"
+   ],
+   "id": "official:mp_indonesia:0",
+   "role": "official",
+   "lesson": "mp_indonesia"
+  },
+  {
+   "where": "beat 7",
+   "claim": "Its approved use is only to help relieve symptoms.",
+   "verdict": "wrong",
+   "why": "Philippine government sources show sambong tablets are registered with the Philippine FDA as an herbal medicine for anti-urolithiasis (kidney stones) and as a diuretic, and the Philippine National Formulary lists sambong for fluid retention and, since a January 2022 DOH decision, for kidney stones. The evidence behind this (four studies, high risk of bias) is weak, but the approved use is not limited to symptom relief.",
+   "fix": "Philippine sambong tablets are registered as a water pill and to help with kidney stones, but the studies behind them are small. It does not cure kidney disease or kidney infections.",
+   "fix_ja": "フィリピンのサンボンの錠剤は、利尿薬として、また腎臓の結石を助ける薬として登録されているけど、裏づけの研究は小さいものなんだ。腎臓病や腎臓の感染症を治すものじゃないよ。",
+   "sources": [
+    "https://hta.dost.gov.ph/published-assessment/htac-recommendation-on-the-minor-inclusion-of-sambong-250mg-tablet-for-anti-urolithiasis-kidney-stones-in-the-philippine-national-formulary-pnf/",
+    "https://hta.dost.gov.ph/wp-content/uploads/2021/12/Advisory_-Preliminary-Recommendation-on-Sambong-250mg-tablets_21-December-2021.pdf"
+   ],
+   "id": "official:mp_philippines:0",
+   "role": "official",
+   "lesson": "mp_philippines"
+  },
+  {
+   "where": "visual 7",
+   "claim": "Allowed claim / symptom relief only",
+   "verdict": "wrong",
+   "why": "Sambong tablets are registered and listed in the Philippine National Formulary as a diuretic and anti-urolithiasis (kidney stone) medicine, not only for symptom relief.",
+   "fix": "Registered use / water pill, kidney stones",
+   "fix_ja": "",
+   "sources": [
+    "https://hta.dost.gov.ph/published-assessment/htac-recommendation-on-the-minor-inclusion-of-sambong-250mg-tablet-for-anti-urolithiasis-kidney-stones-in-the-philippine-national-formulary-pnf/"
+   ],
+   "id": "official:mp_philippines:1",
+   "role": "official",
+   "lesson": "mp_philippines"
+  },
+  {
+   "where": "beat 8",
+   "claim": "Since the 1950s, Queensland farms, especially around Kingaroy, have grown hybrid corkwood for medicine.",
+   "verdict": "unclear",
+   "why": "The Duboisia industry began in World War II (wild harvesting, then plantations for wartime scopolamine demand), and Queensland's Department of Agriculture published work on the D. myoporoides x D. leichhardtii hybrid in 1949. The 1950s were when the industry was revived by overseas investment, not when farming started.",
+   "fix": "Since the 1940s and 1950s, Queensland farms, especially around Kingaroy, have grown corkwood, including hybrids, for medicine.",
+   "fix_ja": "1940年代から1950年代にかけて、クイーンズランド州、特にキンガロイ周辺の農場では、薬のために交配種などのコルクウッドを育ててきたんだ。",
+   "sources": [
+    "https://era.daf.qld.gov.au/id/eprint/13433/1/QJAS_6%5B3%5D_1949_pp196-203_kelenyi%26rodwell.pdf",
+    "https://en.wikipedia.org/wiki/Duboisia_myoporoides"
+   ],
+   "id": "official:mp_australia:0",
+   "role": "official",
+   "lesson": "mp_australia"
+  },
+  {
+   "where": "visual 5",
+   "claim": "1950s / Corkwood farms start in Queensland",
+   "verdict": "unclear",
+   "why": "Corkwood harvesting and plantations began during World War II, and hybrid trials were published by Queensland's agriculture department in 1949.",
+   "fix": "1940s / Corkwood farming starts in Queensland",
+   "fix_ja": "",
+   "sources": [
+    "https://era.daf.qld.gov.au/id/eprint/13433/1/QJAS_6%5B3%5D_1949_pp196-203_kelenyi%26rodwell.pdf"
+   ],
+   "id": "official:mp_australia:1",
+   "role": "official",
+   "lesson": "mp_australia"
+  },
+  {
+   "where": "beat 2",
+   "claim": "Health New Zealand now has a plan to bring rongoā into health services.",
+   "verdict": "unclear",
+   "why": "Could not confirm a current Health New Zealand plan specific to rongoā. Rongoā expansion was part of the earlier Te Pae Tata interim plan and Te Aka Whai Ora (disestablished in 2024); the current Health NZ delivery plan priorities and the Ministry of Health's 2026 Māori Health Strategy do not clearly describe such a plan.",
+   "fix": "It was repealed in 1962, and rongoā revived late in the 20th century. Today it is practised alongside modern health care.",
+   "fix_ja": "この法律は1962年に廃止されて、20世紀の終わりにロンゴアは復活したよ。今では、現代の医療といっしょに行われているんだ。",
+   "sources": [
+    "https://www.health.govt.nz/publications/maori-health-strategy-online-version",
+    "https://www.tewhatuora.govt.nz/assets/Publications/Health-delivery/Health-New-Zealand-Delivery-Plan-Summary-FY-25-26.pdf"
+   ],
+   "id": "official:mp_newzealand:0",
+   "role": "official",
+   "lesson": "mp_newzealand"
+  },
+  {
+   "where": "visual 2",
+   "claim": "Plans to join health services",
+   "verdict": "unclear",
+   "why": "Same as beat 2: no current Health NZ rongoā plan could be confirmed.",
+   "fix": "Used alongside modern care",
+   "fix_ja": "",
+   "sources": [
+    "https://www.tewhatuora.govt.nz/assets/Publications/Health-delivery/Health-New-Zealand-Delivery-Plan-Summary-FY-25-26.pdf"
+   ],
+   "id": "official:mp_newzealand:1",
+   "role": "official",
+   "lesson": "mp_newzealand"
+  }
+ ]
+}

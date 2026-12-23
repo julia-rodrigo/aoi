@@ -1,0 +1,96 @@
+{
+ "file": "vet_2",
+ "role": "scholarly",
+ "flags": [
+  {
+   "where": "beat 9",
+   "claim": "tooth resorption, where a tooth slowly dissolves from the inside, often below the gumline",
+   "verdict": "wrong",
+   "why": "Reference works describe feline tooth resorption as the body's own cells (odontoclasts) eating away the tooth from its outer surface at or below the gumline (cementum and dentin of the root/neck first), only later reaching the pulp inside. It does not start from the inside.",
+   "fix": "tooth resorption, where the body's own cells slowly eat away a tooth, usually starting at or below the gumline",
+   "fix_ja": "猫は歯周病や、歯の吸収病巣にもなるの。歯の吸収病巣は、体の細胞が歯を少しずつこわしていく病気で、歯ぐきのきわや、その下から始まることが多いよ。痛くて、とても多い病気で、ふつうは麻酔をかけて、その歯を抜いて治療するんだ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Feline_odontoclastic_resorptive_lesion",
+    "https://www.merckvetmanual.com/cat-owners/digestive-disorders-of-cats/dental-disorders-of-cats"
+   ],
+   "id": "reference:vt_cats:0",
+   "role": "reference",
+   "lesson": "vt_cats"
+  },
+  {
+   "where": "quiz 4",
+   "claim": "A tooth slowly dissolving from the inside",
+   "verdict": "wrong",
+   "why": "Same issue as beat 9: resorption begins on the outer surface of the tooth at the gum line (cervical line lesions) and works inward, not from the inside.",
+   "fix": "A tooth slowly being eaten away by the body's own cells",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Feline_odontoclastic_resorptive_lesion",
+    "https://www.merckvetmanual.com/cat-owners/digestive-disorders-of-cats/dental-disorders-of-cats"
+   ],
+   "id": "reference:vt_cats:1",
+   "role": "reference",
+   "lesson": "vt_cats"
+  },
+  {
+   "where": "beat 9",
+   "claim": "tooth resorption, where a tooth slowly dissolves from the inside, often below the gumline",
+   "verdict": "wrong",
+   "why": "The Merck Veterinary Manual (written by a veterinary dental specialist) says tooth resorption is done by the body's own cells, called odontoclasts. In cats it usually starts on the outside of the root, where the cementum is damaged, then spreads into the dentin. The damage is often seen at the neck of the tooth by the gumline. Internal resorption does exist, but the typical cat lesion is external, so 'from the inside' gets the usual process wrong.",
+   "fix": "Cats get gum disease and tooth resorption, where the body's own cells slowly eat away a tooth, often starting at or below the gumline. It's painful and very common, and the usual treatment is removing the affected teeth under anaesthesia.",
+   "fix_ja": "猫は歯周病や、歯の吸収病巣にもなるの。歯の吸収病巣は、体の細胞が歯を少しずつこわしていく病気で、歯ぐきのあたりや歯ぐきの下から始まることが多いよ。痛くて、とても多い病気で、ふつうは麻酔をかけて、その歯を抜いて治療するんだ。",
+   "sources": [
+    "https://www.merckvetmanual.com/digestive-system/dentistry-in-small-animals/tooth-resorption-in-small-animals",
+    "https://www.merckvetmanual.com/cat-owners/digestive-disorders-of-cats/dental-disorders-of-cats",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11383098"
+   ],
+   "id": "official:vt_cats:0",
+   "role": "official",
+   "lesson": "vt_cats"
+  },
+  {
+   "where": "quiz 4",
+   "claim": "A tooth slowly dissolving from the inside",
+   "verdict": "wrong",
+   "why": "This is the same error as in beat 9. In cats, tooth resorption is mainly external: odontoclasts break down the tooth starting from the root surface or the neck of the tooth.",
+   "fix": "Correct answer: \"A tooth slowly being eaten away by the body's own cells\"",
+   "fix_ja": "",
+   "sources": [
+    "https://www.merckvetmanual.com/digestive-system/dentistry-in-small-animals/tooth-resorption-in-small-animals"
+   ],
+   "id": "official:vt_cats:1",
+   "role": "official",
+   "lesson": "vt_cats"
+  },
+  {
+   "where": "beat 10",
+   "claim": "It's usually treated with insulin and a high-protein, low-carb diet",
+   "verdict": "unclear",
+   "why": "This is incomplete as of 2026. Since 2022–2023, oral SGLT2-inhibitor drugs (bexagliflozin as Bexacat, velagliflozin as Senvelgo) have been licensed for diabetic cats. The FDA, AVMA and Merck say they are for otherwise healthy, newly diagnosed cats that have never had insulin. Insulin is still the main treatment, and remission is still possible.",
+   "fix": "It's usually treated with insulin, or for some newly diagnosed cats a daily oral medicine, plus a high-protein, low-carb diet. With good early control, some cats go into remission.",
+   "fix_ja": "ふつうはインスリン、または診断されたばかりの一部の猫には毎日の飲み薬と、高タンパク・低炭水化物の食事で治療するよ。早めにしっかり管理すると、寛解して、治療がいらなくなる猫もいるんだ。",
+   "sources": [
+    "https://www.merckvetmanual.com/endocrine-system/the-pancreas/diabetes-mellitus-in-dogs-and-cats",
+    "https://www.fda.gov/animal-veterinary/animal-health-literacy/two-new-drugs-treat-diabetes-cats-one-right-your-cat",
+    "https://avma.org/news/drugs-treating-epilepsy-feline-diabetes-receive-fda-approval"
+   ],
+   "id": "official:vt_cats:2",
+   "role": "official",
+   "lesson": "vt_cats"
+  },
+  {
+   "where": "ja 2",
+   "claim": "毎日、ウサギの体と同じくらいの量の牧草をすすめているよ",
+   "verdict": "unclear",
+   "why": "The English says 'at least as big as the rabbit', but the Japanese leaves out 'at least' (少なくとも). Merck also recommends unlimited grass hay, so the amount is a minimum, not a target.",
+   "fix": "",
+   "fix_ja": "イギリスの動物福祉団体は、毎日、少なくともウサギの体と同じくらいの量の牧草をすすめているよ。",
+   "sources": [
+    "https://www.merckvetmanual.com/all-other-pets/rabbits/diet-for-rabbits"
+   ],
+   "id": "official:vt_small:0",
+   "role": "official",
+   "lesson": "vt_small"
+  }
+ ]
+}

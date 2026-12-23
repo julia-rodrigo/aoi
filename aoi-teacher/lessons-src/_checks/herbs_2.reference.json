@@ -1,0 +1,124 @@
+{
+ "file": "herbs_2",
+ "role": "reference",
+ "lessons": {
+  "mp_india": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ayurveda",
+    "https://en.wikipedia.org/wiki/Ministry_of_Ayush",
+    "https://en.wikipedia.org/wiki/Azadirachta_indica",
+    "https://en.wikipedia.org/wiki/Turmeric",
+    "https://en.wikipedia.org/wiki/Withania_somnifera",
+    "https://en.wikipedia.org/wiki/Reserpine",
+    "https://en.wikipedia.org/wiki/Rauvolfia_serpentina",
+    "https://en.wikipedia.org/wiki/Acharya_Jagadish_Chandra_Bose_Indian_Botanic_Garden",
+    "https://ja.wikipedia.org/wiki/インドジャボク",
+    "https://ja.wikipedia.org/wiki/インドセンダン",
+    "https://ja.wikipedia.org/wiki/ウコン",
+    "https://medlineplus.gov/druginfo/meds/a601107.html"
+   ],
+   "flags": [
+    {
+     "where": "beat 9",
+     "claim": "Reserpine is rarely used now because it can cause depression.",
+     "verdict": "unclear",
+     "why": "Reserpine is indeed rarely used (MedlinePlus: no longer available in the US) and depression is a listed serious side effect, but Wikipedia notes a 2003 review found little evidence it actually causes depression, and a 2016 Cochrane review found it lowers blood pressure as well as other first-line drugs. Its decline is put down to side effects in general plus newer drugs, not depression alone.",
+     "fix": "Reserpine is rarely used now, partly because of side effects such as depression, and because newer drugs work well.",
+     "fix_ja": "レセルピンは、うつ状態などの副作用があることや、新しい薬がよく効くことから、今はあまり使われていないんだ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Reserpine",
+      "https://medlineplus.gov/druginfo/meds/a601107.html"
+     ]
+    }
+   ]
+  },
+  "mp_thailand": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Wat_Pho",
+    "https://en.wikipedia.org/wiki/Andrographis_paniculata",
+    "https://en.wikipedia.org/wiki/Zingiber_montanum",
+    "https://en.wikipedia.org/wiki/Queen_Sirikit_Botanic_Garden",
+    "https://ja.wikipedia.org/wiki/センシンレン",
+    "https://ja.wikipedia.org/wiki/ウコン",
+    "https://www.nhs.uk/conditions/sprains-and-strains/",
+    "https://www.pubmed.gov/29154071/",
+    "https://www.pattayamail.com/thailandnews/health-ministry-adds-18-herbs-to-essential-medicines-list-466150"
+   ],
+   "flags": []
+  },
+  "mp_indonesia": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jamu",
+    "https://en.wikipedia.org/wiki/Ginger",
+    "https://en.wikipedia.org/wiki/Curcuma_zanthorrhiza",
+    "https://ja.wikipedia.org/wiki/ショウガ",
+    "https://www.nhs.uk/pregnancy/related-conditions/common-symptoms/vomiting-and-morning-sickness/",
+    "https://peraturan.bpk.go.id/Download/344156/peraturan-bpom-no-32-tahun-2019.pdf"
+   ],
+   "flags": [
+    {
+     "where": "visual 4",
+     "claim": "乾姜 / kankyō / dried ginger crude drug",
+     "verdict": "wrong",
+     "why": "In Japanese kampo and the Japanese Pharmacopoeia, plain dried ginger root is 生姜 (shōkyō); 乾姜 (kankyō) is ginger that has been steamed and then dried, a different crude drug (ja.wikipedia ショウガ). The beat text ('dried ginger is a common kampo crude drug') is fine, but this label pairs it with the wrong word.",
+     "fix": "Use 生姜 / shōkyō / 'dried ginger crude drug' / しょうきょう, or keep 乾姜 / kankyō with the label 'steamed, dried ginger crude drug'.",
+     "fix_ja": "",
+     "sources": [
+      "https://ja.wikipedia.org/wiki/ショウガ"
+     ]
+    }
+   ]
+  },
+  "mp_philippines": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vitex_negundo",
+    "https://en.wikipedia.org/wiki/Blumea_balsamifera",
+    "https://en.wikipedia.org/wiki/Albularyo",
+    "https://en.wikipedia.org/wiki/Quiapo_Church",
+    "https://www.nhs.uk/conditions/cough/",
+    "https://www.nhs.uk/conditions/kidney-stones/treatment/"
+   ],
+   "flags": []
+  },
+  "mp_australia": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tea_tree_oil",
+    "https://en.wikipedia.org/wiki/Eucalyptus_oil",
+    "https://en.wikipedia.org/wiki/Duboisia",
+    "https://en.wikipedia.org/wiki/Duboisia_myoporoides",
+    "https://en.wikipedia.org/wiki/Royal_Botanic_Garden,_Sydney",
+    "https://en.wikipedia.org/wiki/Australian_National_Botanic_Gardens",
+    "https://ja.wikipedia.org/wiki/ティーツリー",
+    "https://www.nhs.uk/conditions/motion-sickness/"
+   ],
+   "flags": []
+  },
+  "mp_newzealand": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rongo%C4%81",
+    "https://en.wikipedia.org/wiki/Tohunga_Suppression_Act_1907",
+    "https://en.wikipedia.org/wiki/Piper_excelsum",
+    "https://en.wikipedia.org/wiki/Leptospermum_scoparium",
+    "https://en.wikipedia.org/wiki/M%C4%81nuka_honey",
+    "https://en.wikipedia.org/wiki/%C5%8Ctari-Wilton%27s_Bush",
+    "https://en.wikipedia.org/wiki/Austropuccinia_psidii",
+    "https://ja.wikipedia.org/wiki/ギョリュウバイ",
+    "https://www.nhs.uk/conditions/toothache/",
+    "https://medlineplus.gov/ency/article/001384.htm"
+   ],
+   "flags": [
+    {
+     "where": "beat 3",
+     "claim": "in forests of the North Island and the north of the South Island",
+     "verdict": "unclear",
+     "why": "Wikipedia says kawakawa grows throughout the North Island and as far south as Ōkārito on the West Coast and Banks Peninsula on the east coast of the South Island, i.e. roughly the northern half of the South Island, not just its north.",
+     "fix": "Its main subspecies grows only in New Zealand, throughout the North Island and down to about the middle of the South Island.",
+     "fix_ja": "主な亜種はニュージーランドだけに生えていて、北島全体と、南島のまん中あたりまでの森で育つんだ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Piper_excelsum"
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "file": "vet_2",
+ "role": "official",
+ "flags": [
+  {
+   "where": "beat 9",
+   "claim": "tooth resorption, where a tooth slowly dissolves from the inside, often below the gumline",
+   "verdict": "wrong",
+   "why": "Reference works describe feline tooth resorption as the body's own cells (odontoclasts) eating away the tooth from its outer surface at or below the gumline (cementum and dentin of the root/neck first), only later reaching the pulp inside. It does not start from the inside.",
+   "fix": "tooth resorption, where the body's own cells slowly eat away a tooth, usually starting at or below the gumline",
+   "fix_ja": "猫は歯周病や、歯の吸収病巣にもなるの。歯の吸収病巣は、体の細胞が歯を少しずつこわしていく病気で、歯ぐきのきわや、その下から始まることが多いよ。痛くて、とても多い病気で、ふつうは麻酔をかけて、その歯を抜いて治療するんだ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Feline_odontoclastic_resorptive_lesion",
+    "https://www.merckvetmanual.com/cat-owners/digestive-disorders-of-cats/dental-disorders-of-cats"
+   ],
+   "id": "reference:vt_cats:0",
+   "role": "reference",
+   "lesson": "vt_cats"
+  },
+  {
+   "where": "quiz 4",
+   "claim": "A tooth slowly dissolving from the inside",
+   "verdict": "wrong",
+   "why": "Same issue as beat 9: resorption begins on the outer surface of the tooth at the gum line (cervical line lesions) and works inward, not from the inside.",
+   "fix": "A tooth slowly being eaten away by the body's own cells",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Feline_odontoclastic_resorptive_lesion",
+    "https://www.merckvetmanual.com/cat-owners/digestive-disorders-of-cats/dental-disorders-of-cats"
+   ],
+   "id": "reference:vt_cats:1",
+   "role": "reference",
+   "lesson": "vt_cats"
+  },
+  {
+   "where": "beat 9",
+   "claim": "tooth resorption, where a tooth slowly dissolves from the inside, often below the gumline",
+   "verdict": "wrong",
+   "why": "In cats, tooth resorption does not start inside the tooth. Body cells called odontoclasts break down the tooth from the outer surface of the root, starting in the ligament and cementum near the gumline (the cementoenamel junction), and the damage moves inward later (PMC review). The Merck manual describes it as the breakdown and loss of tooth material, starting at the 'cervical line' (the neck of the tooth). The rest of the beat is correct: it is very common and usually treated by extraction under anaesthesia.",
+   "fix": "Cats get gum disease and tooth resorption, where the body's own cells slowly eat away a tooth, usually starting at the root near or below the gumline. It's painful and very common, and the usual treatment is removing the affected teeth under anaesthesia.",
+   "fix_ja": "猫は歯周病や、歯の吸収病巣にもなるの。歯の吸収病巣は、体の細胞が歯を少しずつこわしていく病気で、歯ぐきのあたりや歯ぐきの下の歯の根から始まることが多いよ。痛くて、とても多い病気で、ふつうは麻酔をかけて、その歯を抜いて治療するんだ。",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10417119/",
+    "https://www.merckvetmanual.com/cat-owners/digestive-disorders-of-cats/dental-disorders-of-cats"
+   ],
+   "id": "scholarly:vt_cats:0",
+   "role": "scholarly",
+   "lesson": "vt_cats"
+  },
+  {
+   "where": "ja 9",
+   "claim": "歯の吸収病巣は、歯が中から少しずつとけていく病気で、歯ぐきの下で起きることが多いよ。",
+   "verdict": "wrong",
+   "why": "The Japanese has the same mistake as the English: resorption starts on the outer root surface near the gumline, not inside the tooth.",
+   "fix": "(see beat 9)",
+   "fix_ja": "歯の吸収病巣は、体の細胞が歯を少しずつこわしていく病気で、歯ぐきのあたりや歯ぐきの下の歯の根から始まることが多いよ。",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10417119/"
+   ],
+   "id": "scholarly:vt_cats:1",
+   "role": "scholarly",
+   "lesson": "vt_cats"
+  },
+  {
+   "where": "quiz 4",
+   "claim": "A tooth slowly dissolving from the inside",
+   "verdict": "wrong",
+   "why": "This correct answer has the same mistake as beat 9. Feline tooth resorption starts on the outer root surface (ligament and cementum near the gumline) and spreads inward later.",
+   "fix": "A tooth slowly being eaten away by the body's own cells",
+   "fix_ja": "",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10417119/",
+    "https://www.merckvetmanual.com/cat-owners/digestive-disorders-of-cats/dental-disorders-of-cats"
+   ],
+   "id": "scholarly:vt_cats:2",
+   "role": "scholarly",
+   "lesson": "vt_cats"
+  },
+  {
+   "where": "ja 2",
+   "claim": "毎日、ウサギの体と同じくらいの量の牧草をすすめているよ。",
+   "verdict": "unclear",
+   "why": "The English says the hay pile should be 'at least as big as the rabbit'. The Japanese says only 'about the same amount as the rabbit's body' and drops 'at least', so it sounds like an upper limit. Hay should be about 85-90% of the diet and given freely (Merck), so a minimum is the right message.",
+   "fix": "",
+   "fix_ja": "だからウサギの食事は、ほとんどを牧草にして、新鮮な葉もの野菜と、ペレットは少しだけにするの。イギリスの動物福祉団体は、毎日、少なくともウサギの体と同じ大きさの牧草をあげるようにすすめているよ。",
+   "sources": [
+    "https://www.merckvetmanual.com/all-other-pets/rabbits/diet-for-rabbits"
+   ],
+   "id": "scholarly:vt_small:0",
+   "role": "scholarly",
+   "lesson": "vt_small"
+  }
+ ]
+}

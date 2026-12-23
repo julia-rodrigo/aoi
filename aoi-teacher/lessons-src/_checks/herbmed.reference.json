@@ -1,0 +1,77 @@
+{
+  "file": "herbmed",
+  "role": "reference",
+  "lessons": {
+    "mp_remedies": {
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tincture",
+        "https://en.wikipedia.org/wiki/Kampo",
+        "https://ja.wikipedia.org/wiki/漢方薬",
+        "https://www.gov.uk/guidance/apply-for-a-traditional-herbal-registration-thr",
+        "https://en.wikipedia.org/wiki/Dietary_Supplement_Health_and_Education_Act_of_1994"
+      ],
+      "flags": [
+        {
+          "where": "beat 10",
+          "claim": "claims on the label must say the FDA hasn't evaluated them",
+          "verdict": "unclear",
+          "why": "Under DSHEA the 'This statement has not been evaluated by the FDA' disclaimer is required when a supplement makes a structure/function claim (a claim about an effect on the body), not for every label claim. The Japanese line already says this correctly (体への働きを書く時), so the English is broader than the sources and than the ja.",
+          "fix": "In the US, most herbal products are sold as dietary supplements under a 1994 law. The FDA does not approve them for safety or effectiveness before sale, and a label that claims an effect on the body must say the FDA hasn't evaluated that claim.",
+          "fix_ja": "",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Dietary_Supplement_Health_and_Education_Act_of_1994"
+          ]
+        }
+      ]
+    },
+    "mp_interact": {
+      "sources": [
+        "https://www.nhs.uk/medicines/warfarin/",
+        "https://www.nhs.uk/medicines/sertraline/",
+        "https://www.nhs.uk/medicines/simvastatin/",
+        "https://www.msdmanuals.com/home/special-subjects/dietary-supplements-and-vitamins/ginkgo",
+        "https://www.msdmanuals.com/home/special-subjects/dietary-supplements-and-vitamins/garlic",
+        "https://www.msdmanuals.com/home/special-subjects/dietary-supplements-and-vitamins/st-john-s-wort",
+        "https://en.wikipedia.org/wiki/Grapefruit–drug_interactions",
+        "https://en.wikipedia.org/wiki/Hypericum_perforatum",
+        "https://en.wikipedia.org/wiki/Liquorice",
+        "https://www.mhlw.go.jp/topics/2006/11/dl/tp1122-1d01.pdf",
+        "https://ja.wikipedia.org/wiki/漢方薬"
+      ],
+      "flags": []
+    },
+    "mp_topill": {
+      "sources": [
+        "https://en.wikipedia.org/wiki/Aspirin",
+        "https://en.wikipedia.org/wiki/Friedrich_Sertürner",
+        "https://en.wikipedia.org/wiki/Morphine",
+        "https://en.wikipedia.org/wiki/William_Withering",
+        "https://en.wikipedia.org/wiki/Digoxin",
+        "https://en.wikipedia.org/wiki/Digitalis",
+        "https://en.wikipedia.org/wiki/Tu_Youyou",
+        "https://en.wikipedia.org/wiki/Metformin",
+        "https://en.wikipedia.org/wiki/Galega_officinalis",
+        "https://en.wikipedia.org/wiki/Sinecatechins",
+        "https://en.wikipedia.org/wiki/Crofelemer",
+        "https://ja.wikipedia.org/wiki/アセチルサリチル酸",
+        "https://lex.dk/William_Withering",
+        "https://pubmed.ncbi.nlm.nih.gov/3886745/"
+      ],
+      "flags": []
+    },
+    "mp_integrate": {
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kampo",
+        "https://ja.wikipedia.org/wiki/漢方医学",
+        "https://ja.wikipedia.org/wiki/大建中湯",
+        "https://ja.wikipedia.org/wiki/小柴胡湯",
+        "https://ja.wikipedia.org/wiki/韓医学",
+        "https://en.wikipedia.org/wiki/Traditional_Chinese_medicine",
+        "https://en.wikipedia.org/wiki/ICD-11",
+        "https://www.who.int/news-room/questions-and-answers/item/traditional-medicine",
+        "https://www.who.int/initiatives/who-global-traditional-medicine-centre"
+      ],
+      "flags": []
+    }
+  }
+}

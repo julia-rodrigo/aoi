@@ -1,0 +1,162 @@
+{
+ "file": "herbmed",
+ "agreed": [
+  {
+   "id": "reference:mp_remedies:0",
+   "lesson": "mp_remedies",
+   "where": "beat 10",
+   "claim": "claims on the label must say the FDA hasn't evaluated them",
+   "why": "Under DSHEA the 'This statement has not been evaluated by the FDA' disclaimer is required when a supplement makes a structure/function claim (a claim about an effect on the body), not for every label claim. The Japanese line already says this correctly (体への働きを書く時), so the English is broader than the sources and than the ja.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "In the US, most herbal products are sold as dietary supplements under a 1994 law. The FDA does not approve them for safety or effectiveness before sale, and a label that claims an effect on the body must say the FDA hasn't evaluated that claim.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "21 CFR 101.93 requires the 'This statement has not been evaluated by the Food and Drug Administration...' disclaimer for statements made under section 403(r)(6), which are structure/function claims (effects on the body). Authorized health claims and nutrient content claims do not need it. The MSD Manual consumer page puts it more broadly, but the regulation itself is the narrower rule. The proposed English fix is accurate and matches the existing Japanese."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "In the US, most herbal products are sold as dietary supplements under a 1994 law. The FDA does not approve them for safety or effectiveness before sale, and a label that claims an effect on the body must say the FDA hasn't evaluated that claim.",
+     "fix_ja": "",
+     "why": "21 CFR 101.93 and the DSHEA summary both tie the 'This statement has not been evaluated by the FDA' disclaimer to structure/function statements (claims about effects on the body), not to every label claim. FDA-authorized health claims, for example, carry no such disclaimer. The proposed fix matches the law and the existing Japanese line."
+    }
+   ]
+  },
+  {
+   "id": "official:mp_interact:0",
+   "lesson": "mp_interact",
+   "where": "ja 8",
+   "claim": "日本では、甘草は多くの漢方薬や、一部のかぜ薬、胃腸薬に入っているよ。",
+   "why": "The English says liquorice is in 'most' kampo formulas, and the MHLW pseudoaldosteronism manual (2022 revision) agrees: 'ほとんどの漢方薬に甘草が含まれている'. The Japanese says only 多くの ('many'), so it is weaker than the English. Make the Japanese match the English and MHLW.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Japanese Wikipedia (甘草) says liquorice is used in about 70% of kampo medicines sold in Japan, and calls it one of the most basic kampo herbs, found in many formulas. So the English 'most' is right. The Japanese 多く ('many') is weaker than the English. Changing it to ほとんどの matches the English and the MHLW wording. 大部分の would also work."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "In Japan, liquorice, called kanzō, is in most kampo formulas and some cold and stomach medicines. Japan's health ministry warns it can cause pseudoaldosteronism, with high blood pressure and swelling, and taking several products at once can add up.",
+     "fix_ja": "日本では、甘草はほとんどの漢方薬や、一部のかぜ薬、胃腸薬に入っているよ。厚生労働省は、甘草で偽アルドステロン症が起きて、血圧が上がったりむくんだりすることがあると注意しているんだ。いくつも同時に飲むと、甘草の量が重なってしまうよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "fix-wrong",
+     "fix": "",
+     "fix_ja": "日本では、甘草は漢方薬の7割以上や、一部のかぜ薬、胃腸薬に入っているよ。厚生労働省は、甘草で偽アルドステロン症が起きて、血圧が上がったりむくんだりすることがあると注意しているんだ。いくつも同時に飲むと、甘草の量が重なってしまうよ。",
+     "why": "It is fair to say the Japanese is weaker than the English 'most'. But peer-reviewed studies put licorice in a little over 70% of the MHLW-approved kampo formulas. 'ほとんど' means 'almost all', so it overstates that figure. The English 'most' is fine. To match it, the Japanese should say 7割以上 (or 大部分), not ほとんど."
+    }
+   ]
+  },
+  {
+   "id": "scholarly:mp_topill:0",
+   "lesson": "mp_topill",
+   "where": "beat 2",
+   "claim": "In 1897 Bayer made a pure, stable form, sold as Aspirin from 1899.",
+   "why": "As written this reads as a pure form of salicylic acid. Bayer's 1897 product was acetylsalicylic acid, a chemically changed, less stomach-irritating relative of salicylic acid, made in a pure, stable form. This also fits the lesson's later point that chemists change the molecule.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia's Aspirin article says Hoffmann (or Eichengrün) at Bayer was the first to make acetylsalicylic acid, not salicylic acid, in a pure, stable form in 1897. Bayer was looking into it as a less irritating replacement for the usual salicylate medicines. The fix names the right compound and fits the sources."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "In 1897 Felix Hoffmann at Bayer made acetylsalicylic acid in a chemically pure, stable form. Bayer was looking for a less irritating replacement for salicylate medicines such as sodium salicylate. It was not a pure form of salicylic acid. The original sentence leaves this unclear, and the fix (with its Japanese) states it correctly. Aspirin went on sale as Aspirin in 1899."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "In 1897 Bayer made a gentler relative, acetylsalicylic acid, in a pure, stable form, sold as Aspirin from 1899.",
+     "fix_ja": "1897年にバイエルが、サリチル酸を少し変えた、胃にやさしいアセチルサリチル酸を純粋で安定した形で作って、1899年からアスピリンとして売り出したよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:mp_topill:1",
+   "lesson": "mp_topill",
+   "where": "beat 4",
+   "claim": "In 1785 William Withering published careful notes on 163 cases. Its modern medicine, digoxin, was isolated in 1930",
+   "why": "(1) Sources disagree on the case count: 163 is often repeated, but other accounts give 156 or 158, so the exact number is uncertain. (2) Withering used the purple foxglove (Digitalis purpurea), whose main glycoside is digitoxin. Digoxin was isolated in 1930 by Sydney Smith from a different species, the woolly or Grecian foxglove (Digitalis lanata). So digoxin is a related medicine, not the one from Withering's plant.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia's William Withering article says he documented 156 cases. A university library catalogue record (HEIRS) gives 163. Because the counts differ, 'more than 150' is the safe wording. The same Wikipedia article says the active ingredient of the purple foxglove he used is digitoxin, while digoxin is a similar compound from the woolly foxglove, Digitalis lanata. The Digoxin and Digitalis articles say digoxin was first isolated in 1930 by Sydney Smith from D. lanata. So 'A related medicine, digoxin, ... from woolly foxglove' is accurate. ケジギタリス is the standard Japanese name for D. lanata."
+    },
+    {
+     "role": "official",
+     "vote": "fix-wrong",
+     "fix": "In 1785 William Withering published careful notes on 163 cases. A related medicine, digoxin, was isolated from woolly foxglove in 1930 and is still used, with blood tests to keep the dose safe.",
+     "fix_ja": "1785年、ウィリアム・ウィザリングが163の例をていねいに記録して発表したんだ。仲間のケジギタリスから1930年に取り出されたジゴキシンは、今も血液検査で量を確かめながら使われているよ。",
+     "why": "The digoxin part of the flag is right. Digoxin was isolated in 1930 (by Sydney Smith) from Digitalis lanata, not from Withering's purple foxglove, so 'a related medicine ... from woolly foxglove' is better. The case-count part is wrong. Troehler (JRSM 2007) explains that Withering waited until he had all 156 cases from his private practice plus 7 he had treated at Birmingham Hospital, which makes 163. So 163 is the full count in the 1785 Account, and 156 is only the private-practice part. Keep 163."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "In 1785 William Withering published careful notes on more than 150 cases. A related medicine, digoxin, was isolated from woolly foxglove in 1930 and is still used, with blood tests to keep the dose safe.",
+     "fix_ja": "1785年、ウィリアム・ウィザリングが150以上の例をていねいに記録して発表したんだ。仲間のケジギタリスから1930年に取り出されたジゴキシンは、今も血液検査で量を確かめながら使われているよ。",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "id": "scholarly:mp_topill:2",
+   "lesson": "mp_topill",
+   "where": "visual 4",
+   "claim": "163 cases; the path to digoxin",
+   "why": "The case count differs between sources (156, 158 or 163).",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same evidence as the beat 4 flag: Wikipedia gives 156 cases and the HEIRS library record gives 163. '150+ cases' is supported by both. Also change '163の例' to '150以上の例' in ja 4 so the two match."
+    },
+    {
+     "role": "official",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "163 is correct: 156 private-practice cases plus 7 Birmingham Hospital cases, as reported in Withering's 1785 Account (Troehler, JRSM 2007). The figure of 156 counts only the private-practice cases. The label '163 cases; the path to digoxin' can stay."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "150+ cases; the path to digoxin",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "file": "cures_1",
+ "role": "reference",
+ "lessons": {
+  "pq_syph": {
+   "sources": [
+    "https://www.who.int/news-room/fact-sheets/detail/syphilis",
+    "https://www.nhs.uk/conditions/syphilis/",
+    "https://en.wikipedia.org/wiki/Syphilis",
+    "https://ja.wikipedia.org/wiki/梅毒",
+    "https://en.wikipedia.org/wiki/Hideyo_Noguchi"
+   ],
+   "flags": [
+    {
+     "where": "beat 4",
+     "claim": "In 2023 there were 14,906, the most since the current counting system began in 1999.",
+     "verdict": "unclear",
+     "why": "14,906 is the preliminary national count published in January 2024 (it is the figure Japanese Wikipedia gives). Later revised surveillance tables quoted by local governments give about 15,000 for 2023 (e.g. 15,055), so the exact number depends on the data date. The record-since-1999 part is fine.",
+     "fix": "In 2023 there were about 15,000, the most since the current counting system began in 1999.",
+     "fix_ja": "2023年は約1万5000人で、1999年に今の集計方法になってから最多になったよ。",
+     "sources": [
+      "https://ja.wikipedia.org/wiki/梅毒"
+     ]
+    },
+    {
+     "where": "visual 4",
+     "claim": "\"2023\" bar labelled \"14,906\" (and \"2022\" bar drawn at 10,000)",
+     "verdict": "unclear",
+     "why": "14,906 is the early (preliminary) 2023 count; later revised data give about 15,000. The 2022 bar is drawn at exactly 10,000 although the full-year 2022 count was well above that (about 13,000), so the chart understates 2022.",
+     "fix": "2023 bar: about 15,000 (label \"~15,000\"); 2022 bar: draw it at about 13,000 with label \"13,000+\" or keep the label \"10,000+\".",
+     "fix_ja": "",
+     "sources": [
+      "https://ja.wikipedia.org/wiki/梅毒"
+     ]
+    },
+    {
+     "where": "quiz 5",
+     "claim": "How many syphilis cases did Japan report in 2023, a record? ... 14,906",
+     "verdict": "unclear",
+     "why": "The exact 2023 total was revised after the preliminary 14,906 count (later tables give about 15,000), so an exact-number quiz answer may not match up-to-date data.",
+     "fix": "Answer options: \"about 600\", \"about 15,000\", \"about 1,500\", \"about 150,000\"; correct: \"about 15,000\".",
+     "fix_ja": "",
+     "sources": [
+      "https://ja.wikipedia.org/wiki/梅毒"
+     ]
+    }
+   ]
+  },
+  "pq_syphrx": {
+   "sources": [
+    "https://www.who.int/news-room/fact-sheets/detail/syphilis",
+    "https://www.nhs.uk/conditions/syphilis/",
+    "https://en.wikipedia.org/wiki/Syphilis",
+    "https://ja.wikipedia.org/wiki/梅毒"
+   ],
+   "flags": [
+    {
+     "where": "beat 7",
+     "claim": "Japan approved the shot in 2021, and it went on sale in 2022.",
+     "verdict": "unclear",
+     "why": "True as far as it goes (approved 27 Sep 2021, on sale 26 Jan 2022), but as of late 2026 shipments of the shot (Stelluiz) in Japan have been halted by a manufacturing/equipment problem, with restart expected in the second half of 2027, and amoxicillin supply is also restricted. Learners in Japan today may be treated with pills instead.",
+     "fix": "Japan approved the shot in 2021 and it went on sale in 2022. But a factory problem stopped supplies in 2026, so for now many people in Japan get pills again.",
+     "fix_ja": "日本で注射が承認されたのは2021年で、2022年に発売されたよ。でも2026年に工場のトラブルで出荷が止まって、今はまた飲み薬で治療することが多いんだ。",
+     "sources": [
+      "https://ja.wikipedia.org/wiki/梅毒"
+     ]
+    },
+    {
+     "where": "visual 7",
+     "claim": "2022: The shot goes on sale in Japan",
+     "verdict": "unclear",
+     "why": "Timeline ends in 2022 and omits the 2026 supply halt of the shot in Japan (restart expected late 2027).",
+     "fix": "Add a row: \"2026\" / \"Supply halted by a factory problem\".",
+     "fix_ja": "",
+     "sources": [
+      "https://ja.wikipedia.org/wiki/梅毒"
+     ]
+    }
+   ]
+  },
+  "pq_pen": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/History_of_penicillin",
+    "https://en.wikipedia.org/wiki/Penicillin",
+    "https://en.wikipedia.org/wiki/Antimicrobial_resistance",
+    "https://en.wikipedia.org/wiki/Penicillin_drug_reaction",
+    "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance",
+    "https://ja.wikipedia.org/wiki/ペニシリン"
+   ],
+   "flags": []
+  },
+  "pq_pox": {
+   "sources": [
+    "https://www.who.int/health-topics/smallpox",
+    "https://en.wikipedia.org/wiki/Smallpox",
+    "https://en.wikipedia.org/wiki/Edward_Jenner",
+    "https://en.wikipedia.org/wiki/Variolation",
+    "https://en.wikipedia.org/wiki/735%E2%80%93737_Japanese_smallpox_epidemic",
+    "https://en.wikipedia.org/wiki/Smallpox_vaccine",
+    "https://ja.wikipedia.org/wiki/種痘",
+    "https://ja.wikipedia.org/wiki/お玉ヶ池種痘所"
+   ],
+   "flags": [
+    {
+     "where": "beat 8",
+     "claim": "Two months later, Jenner exposed Phipps to smallpox material, and he didn't fall ill.",
+     "verdict": "unclear",
+     "why": "Jenner vaccinated Phipps on 14 May 1796 and challenged him with smallpox material on 1 July 1796, about seven weeks later, not two months.",
+     "fix": "About seven weeks later, on 1 July 1796, Jenner exposed Phipps to smallpox material, and he didn't fall ill.",
+     "fix_ja": "約7週間後の1796年7月1日、ジェンナーがフィップスに天然痘の物質を入れても、彼は病気にならなかったんだ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Edward_Jenner"
+     ]
+    },
+    {
+     "where": "visual 7",
+     "claim": "James Phipps: First vaccinated",
+     "verdict": "unclear",
+     "why": "Others had already used cowpox against smallpox before Jenner, e.g. farmer Benjamin Jesty vaccinated his family in 1774. Phipps was Jenner's first vaccination, the first tested scientifically.",
+     "fix": "Jenner's first vaccination",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Edward_Jenner"
+     ]
+    },
+    {
+     "where": "beat 9",
+     "claim": "Cowpox vaccine reached Japan in 1849, when the Dutch doctor Otto Mohnike vaccinated children in Nagasaki.",
+     "verdict": "unclear",
+     "why": "Nakagawa Gorōji, back from Russia, had already given cowpox vaccinations in Ezo (Hokkaido) in 1824, and Mohnike's first cowpox in 1848 failed. 1849 is when vaccine lymph from Batavia first worked in Nagasaki and then spread across Japan.",
+     "fix": "Cowpox vaccination took hold in Japan in 1849, when the Dutch doctor Otto Mohnike successfully vaccinated children in Nagasaki.",
+     "fix_ja": "牛痘の種痘が日本に広まり始めたのは1849年で、オランダ人医師のオットー・モーニッケが長崎で子どもたちへの種痘に成功したんだ。",
+     "sources": [
+      "https://ja.wikipedia.org/wiki/種痘"
+     ]
+    }
+   ]
+  },
+  "pq_erad": {
+   "sources": [
+    "https://www.who.int/health-topics/smallpox",
+    "https://www.who.int/news/item/13-12-2019-who-commemorates-the-40th-anniversary-of-smallpox-eradication",
+    "https://en.wikipedia.org/wiki/Smallpox",
+    "https://en.wikipedia.org/wiki/Ali_Maow_Maalin",
+    "https://en.wikipedia.org/wiki/Ring_vaccination",
+    "https://en.wikipedia.org/wiki/Tecovirimat",
+    "https://en.wikipedia.org/wiki/Smallpox_vaccine",
+    "https://en.wikipedia.org/wiki/1978_smallpox_outbreak_in_the_United_Kingdom",
+    "https://ja.wikipedia.org/wiki/種痘"
+   ],
+   "flags": []
+  }
+ }
+}

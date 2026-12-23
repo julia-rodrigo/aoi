@@ -1,0 +1,122 @@
+{
+ "file": "cures_1",
+ "role": "scholarly",
+ "lessons": {
+  "pq_syph": {
+   "sources": [
+    "https://www.who.int/news-room/fact-sheets/detail/syphilis",
+    "https://www.msdmanuals.com/professional/infectious-diseases/sexually-transmitted-infections-stis/syphilis",
+    "https://www.nhs.uk/conditions/syphilis/",
+    "https://ja.wikipedia.org/wiki/%E6%A2%85%E6%AF%92"
+   ],
+   "flags": [
+    {
+     "where": "visual 1",
+     "claim": "Treponema pallidum card: jp \"梅毒\" (baidoku, ばいどく)",
+     "verdict": "wrong",
+     "why": "The card names the germ Treponema pallidum, but 梅毒 means the disease syphilis. The Japanese name of the bacterium is 梅毒トレポネーマ.",
+     "fix": "Card Japanese label: 梅毒トレポネーマ (baidoku toreponēma, ばいどくトレポネーマ)",
+     "fix_ja": "梅毒トレポネーマ",
+     "sources": [
+      "https://ja.wikipedia.org/wiki/%E6%A2%85%E6%AF%92",
+      "https://www.msdmanuals.com/professional/infectious-diseases/sexually-transmitted-infections-stis/syphilis"
+     ]
+    }
+   ]
+  },
+  "pq_syphrx": {
+   "sources": [
+    "https://www.who.int/news-room/fact-sheets/detail/syphilis",
+    "https://www.msdmanuals.com/professional/infectious-diseases/sexually-transmitted-infections-stis/syphilis",
+    "https://www.nhs.uk/conditions/syphilis/",
+    "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/seikansenshou/index.html",
+    "https://www.jstage.jst.go.jp/article/kanzo/64/4/64_194/_article/-char/ja",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3956094/",
+    "https://en.wikipedia.org/wiki/Arsphenamine"
+   ],
+   "flags": []
+  },
+  "pq_pen": {
+   "sources": [
+    "https://www.nationalgeographic.com/magazine/article/how-world-war-ii-put-penicillin-into-every-pharmacy",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5369031/",
+    "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance",
+    "https://www.cdc.gov/antibiotic-use/hcp/clinical-signs/index.html",
+    "https://en.wikipedia.org/wiki/History_of_penicillin",
+    "https://ja.wikipedia.org/wiki/%E3%83%9A%E3%83%8B%E3%82%B7%E3%83%AA%E3%83%B3"
+   ],
+   "flags": [
+    {
+     "where": "beat 6",
+     "claim": "It was called hekiso, after its blue colour",
+     "verdict": "unclear",
+     "why": "Japanese accounts confirm the wartime drug was named 碧素 (hekiso), but none I could check says it was named for the colour of the drug itself; 碧 means blue-green, and the name is usually linked to the blue-green (aokabi) mould it came from. Only a secondary encyclopedia line says 'after its blue colour'.",
+     "fix": "It was called hekiso, meaning 'blue-green substance', a name linked to the blue-green mould, and by 1948 Japan made all it needed.",
+     "fix_ja": "「碧素」と呼ばれたよ。青緑色を意味する「碧」の字は、青カビにちなんだものなんだ。1948年には、日本は必要な分を全部自分でつくれるようになったんだ。",
+     "sources": [
+      "https://ja.wikipedia.org/wiki/%E3%83%9A%E3%83%8B%E3%82%B7%E3%83%AA%E3%83%B3",
+      "https://en.wikipedia.org/wiki/History_of_penicillin"
+     ]
+    }
+   ]
+  },
+  "pq_pox": {
+   "sources": [
+    "https://www.who.int/health-topics/smallpox",
+    "https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1200696/",
+    "https://en.wikipedia.org/wiki/735%E2%80%93737_Japanese_smallpox_epidemic",
+    "https://ja.wikipedia.org/wiki/%E9%99%A4%E7%97%98%E9%A4%A8",
+    "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%83%E3%83%88%E3%83%BC%E3%83%BB%E3%83%A2%E3%83%BC%E3%83%8B%E3%83%83%E3%82%B1"
+   ],
+   "flags": [
+    {
+     "where": "beat 5",
+     "claim": "It seems to have begun in China around the 1500s, by blowing powdered scabs into the nose.",
+     "verdict": "unclear",
+     "why": "WHO says the oldest written accounts of nasal insufflation in China date from the mid-1500s, but variolation was also practised in India and Africa, and some sources place it much earlier (even 200 BCE). Riedel's review says it was likely practised in Africa, India and China long before the 18th century. So the oldest clear record is Chinese, but where it began is unknown.",
+     "fix": "The oldest clear records come from China in the mid-1500s, where powdered scabs were blown into the nose. Similar methods were used in India and Africa.",
+     "fix_ja": "はっきりした記録でいちばん古いのは1500年代半ばの中国で、かさぶたの粉を鼻に吹きこむ方法だったよ。インドやアフリカでも似た方法が使われていたんだ。",
+     "sources": [
+      "https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC1200696/"
+     ]
+    },
+    {
+     "where": "visual 7",
+     "claim": "James Phipps: First vaccinated",
+     "verdict": "unclear",
+     "why": "Phipps was Jenner's first test case in 1796, but Riedel's review documents that farmer Benjamin Jesty deliberately gave cowpox to his wife and two sons in 1774. Phipps was not literally the first person ever given cowpox to prevent smallpox.",
+     "fix": "Jenner's first test case",
+     "fix_ja": "",
+     "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC1200696/"
+     ]
+    },
+    {
+     "where": "beat 9",
+     "claim": "the Dutch doctor Otto Mohnike",
+     "verdict": "wrong",
+     "why": "Otto Mohnike (1814-1887) was a German doctor, born in Stralsund, who served as physician to the Dutch trading post at Dejima. He was not Dutch.",
+     "fix": "Cowpox vaccine reached Japan in 1849, when Otto Mohnike, the German-born doctor at the Dutch trading post, vaccinated children in Nagasaki.",
+     "fix_ja": "牛痘のワクチンが日本に届いたのは1849年で、オランダ商館のドイツ生まれの医師オットー・モーニッケが長崎で子どもたちに種痘をしたんだ。",
+     "sources": [
+      "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%83%E3%83%88%E3%83%BC%E3%83%BB%E3%83%A2%E3%83%BC%E3%83%8B%E3%83%83%E3%82%B1",
+      "https://ja.wikipedia.org/wiki/%E9%99%A4%E7%97%98%E9%A4%A8"
+     ]
+    }
+   ]
+  },
+  "pq_erad": {
+   "sources": [
+    "https://www.who.int/health-topics/smallpox",
+    "https://www.cdc.gov/smallpox/about/history.html",
+    "https://www.cdc.gov/smallpox/vaccines/index.html",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6086581/",
+    "https://en.wikipedia.org/wiki/Smallpox",
+    "https://en.wikipedia.org/wiki/Ali_Maow_Maalin"
+   ],
+   "flags": []
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "file": "herbmed",
+ "role": "scholarly",
+ "answers": [
+  {
+   "id": "reference:mp_remedies:0",
+   "vote": "agree",
+   "fix": "In the US, most herbal products are sold as dietary supplements under a 1994 law. The FDA does not approve them for safety or effectiveness before sale, and a label that claims an effect on the body must say the FDA hasn't evaluated that claim.",
+   "fix_ja": "",
+   "why": "21 CFR 101.93 and the DSHEA summary both tie the 'This statement has not been evaluated by the FDA' disclaimer to structure/function statements (claims about effects on the body), not to every label claim. FDA-authorized health claims, for example, carry no such disclaimer. The proposed fix matches the law and the existing Japanese line.",
+   "sources": [
+    "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-F/section-101.93",
+    "https://en.wikipedia.org/wiki/Dietary_Supplement_Health_and_Education_Act_of_1994"
+   ]
+  },
+  {
+   "id": "official:mp_interact:0",
+   "vote": "fix-wrong",
+   "fix": "",
+   "fix_ja": "日本では、甘草は漢方薬の7割以上や、一部のかぜ薬、胃腸薬に入っているよ。厚生労働省は、甘草で偽アルドステロン症が起きて、血圧が上がったりむくんだりすることがあると注意しているんだ。いくつも同時に飲むと、甘草の量が重なってしまうよ。",
+   "why": "It is fair to say the Japanese is weaker than the English 'most'. But peer-reviewed studies put licorice in a little over 70% of the MHLW-approved kampo formulas. 'ほとんど' means 'almost all', so it overstates that figure. The English 'most' is fine. To match it, the Japanese should say 7割以上 (or 大部分), not ほとんど.",
+   "sources": [
+    "https://www.jstage.jst.go.jp/article/bpb/43/10/43_b20-00424/_article/-char/en",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7902566",
+    "https://www.frontiersin.org/articles/10.3389/fnut.2021.719197/full"
+   ]
+  }
+ ]
+}

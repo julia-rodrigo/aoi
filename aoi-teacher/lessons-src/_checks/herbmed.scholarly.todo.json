@@ -1,0 +1,34 @@
+{
+ "file": "herbmed",
+ "role": "scholarly",
+ "flags": [
+  {
+   "where": "beat 10",
+   "claim": "claims on the label must say the FDA hasn't evaluated them",
+   "verdict": "unclear",
+   "why": "Under DSHEA the 'This statement has not been evaluated by the FDA' disclaimer is required when a supplement makes a structure/function claim (a claim about an effect on the body), not for every label claim. The Japanese line already says this correctly (体への働きを書く時), so the English is broader than the sources and than the ja.",
+   "fix": "In the US, most herbal products are sold as dietary supplements under a 1994 law. The FDA does not approve them for safety or effectiveness before sale, and a label that claims an effect on the body must say the FDA hasn't evaluated that claim.",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dietary_Supplement_Health_and_Education_Act_of_1994"
+   ],
+   "id": "reference:mp_remedies:0",
+   "role": "reference",
+   "lesson": "mp_remedies"
+  },
+  {
+   "where": "ja 8",
+   "claim": "日本では、甘草は多くの漢方薬や、一部のかぜ薬、胃腸薬に入っているよ。",
+   "verdict": "unclear",
+   "why": "The English says liquorice is in 'most' kampo formulas, and the MHLW pseudoaldosteronism manual (2022 revision) agrees: 'ほとんどの漢方薬に甘草が含まれている'. The Japanese says only 多くの ('many'), so it is weaker than the English. Make the Japanese match the English and MHLW.",
+   "fix": "In Japan, liquorice, called kanzō, is in most kampo formulas and some cold and stomach medicines. Japan's health ministry warns it can cause pseudoaldosteronism, with high blood pressure and swelling, and taking several products at once can add up.",
+   "fix_ja": "日本では、甘草はほとんどの漢方薬や、一部のかぜ薬、胃腸薬に入っているよ。厚生労働省は、甘草で偽アルドステロン症が起きて、血圧が上がったりむくんだりすることがあると注意しているんだ。いくつも同時に飲むと、甘草の量が重なってしまうよ。",
+   "sources": [
+    "https://www.mhlw.go.jp/topics/2006/11/dl/tp1122-1d29.pdf"
+   ],
+   "id": "official:mp_interact:0",
+   "role": "official",
+   "lesson": "mp_interact"
+  }
+ ]
+}

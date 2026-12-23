@@ -1,0 +1,51 @@
+{
+ "file": "herbmed",
+ "role": "official",
+ "answers": [
+  {
+   "id": "reference:mp_remedies:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "21 CFR 101.93 requires the 'This statement has not been evaluated by the Food and Drug Administration...' disclaimer for statements made under section 403(r)(6), which are structure/function claims (effects on the body). Authorized health claims and nutrient content claims do not need it. The MSD Manual consumer page puts it more broadly, but the regulation itself is the narrower rule. The proposed English fix is accurate and matches the existing Japanese.",
+   "sources": [
+    "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-F/section-101.93",
+    "https://www.msdmanuals.com/home/special-subjects/dietary-supplements-and-vitamins/overview-of-dietary-supplements"
+   ]
+  },
+  {
+   "id": "scholarly:mp_topill:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "In 1897 Felix Hoffmann at Bayer made acetylsalicylic acid in a chemically pure, stable form. Bayer was looking for a less irritating replacement for salicylate medicines such as sodium salicylate. It was not a pure form of salicylic acid. The original sentence leaves this unclear, and the fix (with its Japanese) states it correctly. Aspirin went on sale as Aspirin in 1899.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aspirin",
+    "https://en.wikipedia.org/wiki/Felix_Hoffmann"
+   ]
+  },
+  {
+   "id": "scholarly:mp_topill:1",
+   "vote": "fix-wrong",
+   "fix": "In 1785 William Withering published careful notes on 163 cases. A related medicine, digoxin, was isolated from woolly foxglove in 1930 and is still used, with blood tests to keep the dose safe.",
+   "fix_ja": "1785年、ウィリアム・ウィザリングが163の例をていねいに記録して発表したんだ。仲間のケジギタリスから1930年に取り出されたジゴキシンは、今も血液検査で量を確かめながら使われているよ。",
+   "why": "The digoxin part of the flag is right. Digoxin was isolated in 1930 (by Sydney Smith) from Digitalis lanata, not from Withering's purple foxglove, so 'a related medicine ... from woolly foxglove' is better. The case-count part is wrong. Troehler (JRSM 2007) explains that Withering waited until he had all 156 cases from his private practice plus 7 he had treated at Birmingham Hospital, which makes 163. So 163 is the full count in the 1785 Account, and 156 is only the private-practice part. Keep 163.",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1809157/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2350584/",
+    "https://en.wikipedia.org/wiki/Digoxin"
+   ]
+  },
+  {
+   "id": "scholarly:mp_topill:2",
+   "vote": "disagree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "163 is correct: 156 private-practice cases plus 7 Birmingham Hospital cases, as reported in Withering's 1785 Account (Troehler, JRSM 2007). The figure of 156 counts only the private-practice cases. The label '163 cases; the path to digoxin' can stay.",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1809157/",
+    "https://en.wikipedia.org/wiki/William_Withering"
+   ]
+  }
+ ]
+}

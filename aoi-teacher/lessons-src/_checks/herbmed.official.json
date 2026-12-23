@@ -1,0 +1,74 @@
+{
+ "file": "herbmed",
+ "role": "official",
+ "lessons": {
+  "mp_remedies": {
+   "sources": [
+    "https://www.gov.uk/guidance/apply-for-a-traditional-herbal-registration-thr",
+    "https://www.gov.uk/drug-safety-update/herbal-medicines-report-suspected-adverse-reactions-to-the-yellow-card-scheme",
+    "https://www.msdmanuals.com/home/special-subjects/dietary-supplements-and-vitamins/overview-of-dietary-supplements",
+    "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-F/section-101.93",
+    "https://mhlw-grants.niph.go.jp/system/files/2018/183041/201824024A_upload/201824024A0007.pdf",
+    "https://www.mhlw.go.jp/topics/2006/11/dl/tp1122-1d29.pdf"
+   ],
+   "flags": []
+  },
+  "mp_interact": {
+   "sources": [
+    "https://www.nhs.uk/medicines/warfarin/",
+    "https://www.nhs.uk/medicines/sertraline/",
+    "https://www.nhs.uk/medicines/simvastatin/",
+    "https://www.msdmanuals.com/home/special-subjects/dietary-supplements-and-vitamins/st-john-s-wort",
+    "https://www.msdmanuals.com/home/special-subjects/dietary-supplements-and-vitamins/ginkgo",
+    "https://www.msdmanuals.com/home/special-subjects/dietary-supplements-and-vitamins/garlic",
+    "https://www.msdmanuals.com/home/special-subjects/dietary-supplements-and-vitamins/licorice",
+    "https://www.gov.uk/drug-safety-update/st-john-s-wort-interaction-with-hormonal-contraceptives-including-implants",
+    "https://www.mhlw.go.jp/topics/2006/11/dl/tp1122-1d29.pdf",
+    "https://medlineplus.gov/ency/article/007272.htm"
+   ],
+   "flags": [
+    {
+     "where": "ja 8",
+     "claim": "日本では、甘草は多くの漢方薬や、一部のかぜ薬、胃腸薬に入っているよ。",
+     "verdict": "unclear",
+     "why": "The English says liquorice is in 'most' kampo formulas, and the MHLW pseudoaldosteronism manual (2022 revision) agrees: 'ほとんどの漢方薬に甘草が含まれている'. The Japanese says only 多くの ('many'), so it is weaker than the English. Make the Japanese match the English and MHLW.",
+     "fix": "In Japan, liquorice, called kanzō, is in most kampo formulas and some cold and stomach medicines. Japan's health ministry warns it can cause pseudoaldosteronism, with high blood pressure and swelling, and taking several products at once can add up.",
+     "fix_ja": "日本では、甘草はほとんどの漢方薬や、一部のかぜ薬、胃腸薬に入っているよ。厚生労働省は、甘草で偽アルドステロン症が起きて、血圧が上がったりむくんだりすることがあると注意しているんだ。いくつも同時に飲むと、甘草の量が重なってしまうよ。",
+     "sources": [
+      "https://www.mhlw.go.jp/topics/2006/11/dl/tp1122-1d29.pdf"
+     ]
+    }
+   ]
+  },
+  "mp_topill": {
+   "sources": [
+    "https://www.nhs.uk/medicines/digoxin/",
+    "https://www.nhs.uk/medicines/metformin/",
+    "https://www.who.int/news-room/questions-and-answers/item/traditional-medicine",
+    "https://en.wikipedia.org/wiki/Artemisinin",
+    "https://en.wikipedia.org/wiki/Digoxin",
+    "https://en.wikipedia.org/wiki/Metformin",
+    "https://en.wikipedia.org/wiki/Friedrich_Sert%C3%BCrner",
+    "https://en.wikipedia.org/wiki/Aspirin",
+    "https://en.wikipedia.org/wiki/Sinecatechins",
+    "https://en.wikipedia.org/wiki/Crofelemer"
+   ],
+   "flags": []
+  },
+  "mp_integrate": {
+   "sources": [
+    "https://www.who.int/news-room/questions-and-answers/item/traditional-medicine",
+    "https://www.who.int/initiatives/who-global-traditional-medicine-centre",
+    "https://www.who.int/health-topics/traditional-complementary-and-integrative-medicine",
+    "https://www.who.int/standards/classifications/frequently-asked-questions/traditional-medicine",
+    "https://www.who.int/news/item/25-05-2019-world-health-assembly-update",
+    "https://www.who.int/countries",
+    "https://www.mhlw.go.jp/topics/2006/11/dl/tp1122-1b02_r08.pdf",
+    "https://www.mhlw.go.jp/topics/2006/11/dl/tp1122-1d29.pdf",
+    "https://en.wikipedia.org/wiki/Kampo",
+    "https://en.wikipedia.org/wiki/Traditional_Chinese_medicine"
+   ],
+   "flags": []
+  }
+ }
+}

@@ -1,0 +1,83 @@
+{
+  "file": "herbmed",
+  "role": "scholarly",
+  "lessons": {
+    "mp_remedies": {
+      "sources": [
+        "https://www.gov.uk/guidance/apply-for-a-traditional-herbal-registration-thr",
+        "https://www.msdmanuals.com/home/special-subjects/dietary-supplements-and-vitamins/overview-of-dietary-supplements",
+        "https://med.or.jp/english/activities/pdf/2009_03/147_149.pdf",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3114407/",
+        "https://en.wikipedia.org/wiki/Tincture"
+      ],
+      "flags": []
+    },
+    "mp_interact": {
+      "sources": [
+        "https://www.nhs.uk/medicines/sertraline/taking-sertraline-with-other-medicines-and-herbal-supplements/",
+        "https://www.nhs.uk/medicines/warfarin/",
+        "https://www.nhs.uk/medicines/simvastatin/common-questions-about-simvastatin/",
+        "https://www.msdmanuals.com/home/special-subjects/dietary-supplements-and-vitamins/st-john-s-wort",
+        "https://www.msdmanuals.com/home/special-subjects/dietary-supplements-and-vitamins/ginkgo",
+        "https://www.msdmanuals.com/home/special-subjects/dietary-supplements-and-vitamins/garlic",
+        "https://www.msdmanuals.com/home/special-subjects/dietary-supplements-and-vitamins/licorice",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3589309/",
+        "https://www.mhlw.go.jp/topics/2006/11/dl/tp1122-1d01.pdf"
+      ],
+      "flags": []
+    },
+    "mp_topill": {
+      "sources": [
+        "https://en.wikipedia.org/wiki/Aspirin",
+        "https://en.wikipedia.org/wiki/Morphine",
+        "https://en.wikipedia.org/wiki/William_Withering",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2350584/",
+        "https://research.aston.ac.uk/en/publications/metformin-historical-overview/",
+        "https://en.wikipedia.org/wiki/Artemisinin",
+        "https://en.wikipedia.org/wiki/Sinecatechins",
+        "https://en.wikipedia.org/wiki/Crofelemer"
+      ],
+      "flags": [
+        {
+          "where": "beat 2",
+          "claim": "In 1897 Bayer made a pure, stable form, sold as Aspirin from 1899.",
+          "verdict": "unclear",
+          "why": "As written this reads as a pure form of salicylic acid. Bayer's 1897 product was acetylsalicylic acid, a chemically changed, less stomach-irritating relative of salicylic acid, made in a pure, stable form. This also fits the lesson's later point that chemists change the molecule.",
+          "fix": "In 1897 Bayer made a gentler relative, acetylsalicylic acid, in a pure, stable form, sold as Aspirin from 1899.",
+          "fix_ja": "1897年にバイエルが、サリチル酸を少し変えた、胃にやさしいアセチルサリチル酸を純粋で安定した形で作って、1899年からアスピリンとして売り出したよ。",
+          "sources": ["https://en.wikipedia.org/wiki/Aspirin"]
+        },
+        {
+          "where": "beat 4",
+          "claim": "In 1785 William Withering published careful notes on 163 cases. Its modern medicine, digoxin, was isolated in 1930",
+          "verdict": "unclear",
+          "why": "(1) Sources disagree on the case count: 163 is often repeated, but other accounts give 156 or 158, so the exact number is uncertain. (2) Withering used the purple foxglove (Digitalis purpurea), whose main glycoside is digitoxin. Digoxin was isolated in 1930 by Sydney Smith from a different species, the woolly or Grecian foxglove (Digitalis lanata). So digoxin is a related medicine, not the one from Withering's plant.",
+          "fix": "In 1785 William Withering published careful notes on more than 150 cases. A related medicine, digoxin, was isolated from woolly foxglove in 1930 and is still used, with blood tests to keep the dose safe.",
+          "fix_ja": "1785年、ウィリアム・ウィザリングが150以上の例をていねいに記録して発表したんだ。仲間のケジギタリスから1930年に取り出されたジゴキシンは、今も血液検査で量を確かめながら使われているよ。",
+          "sources": ["https://en.wikipedia.org/wiki/William_Withering", "https://en.wikipedia.org/wiki/Digoxin", "https://pmc.ncbi.nlm.nih.gov/articles/PMC2350584/"]
+        },
+        {
+          "where": "visual 4",
+          "claim": "163 cases; the path to digoxin",
+          "verdict": "unclear",
+          "why": "The case count differs between sources (156, 158 or 163).",
+          "fix": "150+ cases; the path to digoxin",
+          "fix_ja": "",
+          "sources": ["https://en.wikipedia.org/wiki/William_Withering"]
+        }
+      ]
+    },
+    "mp_integrate": {
+      "sources": [
+        "https://www.who.int/news-room/q-a-detail/traditional-medicine",
+        "https://www.who.int/news/item/17-12-2025-who-hosts-the-second-global-summit-to-advance-evidence--integration-and-innovation-for-traditional-medicine",
+        "https://www.who.int/standards/classifications/frequently-asked-questions/traditional-medicine",
+        "https://med.or.jp/english/activities/pdf/2009_03/147_149.pdf",
+        "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD012271.pub2/information",
+        "https://en.wikipedia.org/wiki/Traditional_Chinese_medicine",
+        "https://ja.wikipedia.org/wiki/%E6%BC%A2%E6%96%B9%E5%8C%BB%E5%AD%A6"
+      ],
+      "flags": []
+    }
+  }
+}

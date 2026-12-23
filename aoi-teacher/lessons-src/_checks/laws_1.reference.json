@@ -1,0 +1,128 @@
+{
+ "file": "laws_1",
+ "role": "reference",
+ "lessons": {
+  "lw_what": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Code_of_Hammurabi",
+    "https://en.wikipedia.org/wiki/Magna_Carta",
+    "https://en.wikipedia.org/wiki/Constitution_of_Japan",
+    "https://www.merriam-webster.com/dictionary/law",
+    "https://www.merriam-webster.com/dictionary/precedent",
+    "https://www.un.org/en/about-us/udhr/history-of-the-declaration"
+   ],
+   "flags": []
+  },
+  "lw_systems": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Civil_law_(legal_system)",
+    "https://en.wikipedia.org/wiki/Common_law",
+    "https://ja.wikipedia.org/wiki/国家訴追主義",
+    "https://www.merriam-webster.com/dictionary/common%20law"
+   ],
+   "flags": []
+  },
+  "lw_crimciv": {
+   "sources": [
+    "https://ja.wikipedia.org/wiki/国家訴追主義",
+    "https://en.wikipedia.org/wiki/Criminal_justice_system_of_Japan",
+    "https://ja.wikipedia.org/wiki/少額訴訟",
+    "https://ja.wikipedia.org/wiki/民事調停",
+    "https://en.wikipedia.org/wiki/Universal_Declaration_of_Human_Rights",
+    "https://www.merriam-webster.com/dictionary/presumption%20of%20innocence"
+   ],
+   "flags": [
+    {
+     "where": "beat 6",
+     "claim": "In Japan, only public prosecutors can bring criminal charges",
+     "verdict": "unclear",
+     "why": "Japan's Code of Criminal Procedure (Art. 247) gives prosecutors a near-monopoly on indictment, but Japanese Wikipedia notes two exceptions: court-ordered prosecution (fushinpan, Art. 262ff) and mandatory indictment after a second vote by a Prosecution Review Commission, where court-appointed lawyers prosecute.",
+     "fix": "In Japan, almost all criminal charges are brought by public prosecutors, and they choose carefully which cases go to court. Of the cases that reach trial, over 99 percent end in a conviction.",
+     "fix_ja": "日本では、刑事事件の起訴は、ほとんどすべて検察官がするの。どの事件を裁判にするか、慎重に選ぶんだ。実際に裁判になった事件では、99パーセント以上が有罪になっているよ。",
+     "sources": ["https://ja.wikipedia.org/wiki/国家訴追主義"]
+    }
+   ]
+  },
+  "lw_courts": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lay_judges_in_Japan",
+    "https://ja.wikipedia.org/wiki/裁判員制度",
+    "https://en.wikipedia.org/wiki/Judicial_system_of_Japan",
+    "https://en.wikipedia.org/wiki/Juries_in_England_and_Wales",
+    "https://www.merriam-webster.com/dictionary/precedent"
+   ],
+   "flags": []
+  },
+  "lw_rights": {
+   "sources": [
+    "https://www.un.org/en/about-us/udhr/history-of-the-declaration",
+    "https://en.wikipedia.org/wiki/Universal_Declaration_of_Human_Rights",
+    "https://en.wikipedia.org/wiki/Constitution_of_Japan",
+    "https://www.merriam-webster.com/dictionary/law"
+   ],
+   "flags": []
+  },
+  "lw_ages": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Voting_age",
+    "https://en.wikipedia.org/wiki/Legal_drinking_age",
+    "https://en.wikipedia.org/wiki/Age_of_criminal_responsibility",
+    "https://en.wikipedia.org/wiki/Marriageable_age",
+    "https://www.japan-guide.com/e/e2022.html",
+    "https://www.japan-guide.com/e/e2228.html",
+    "https://ja.wikipedia.org/wiki/裁判員制度"
+   ],
+   "flags": [
+    {
+     "where": "beat 5",
+     "claim": "It's 20 in Japan, 21 across the US, and 18 to buy alcohol in the UK.",
+     "verdict": "unclear",
+     "why": "Wikipedia's Legal drinking age article says the US National Minimum Drinking Age Act sets 21 as the minimum purchase (and public possession) age, does not apply to consumption, and many states allow under-21s to drink under parental supervision. So 21 is the age to buy alcohol across the US, not strictly the age to drink.",
+     "fix": "Drinking ages vary a lot. It's 20 in Japan, 21 to buy alcohol across the US, and 18 to buy it in the UK. In Germany, 16-year-olds may drink beer and wine, but spirits wait until 18.",
+     "fix_ja": "お酒の年齢はかなりちがうよ。日本は20歳、アメリカは全国で買えるのが21歳から、イギリスは買えるのが18歳から。ドイツでは16歳でビールやワインは飲めるけど、強いお酒は18歳からなの。",
+     "sources": ["https://en.wikipedia.org/wiki/Legal_drinking_age"]
+    },
+    {
+     "where": "quiz 3",
+     "claim": "Across the US, the minimum age to drink alcohol is…",
+     "verdict": "unclear",
+     "why": "Same point: the 1984 federal law sets 21 as the minimum age to buy (and publicly possess) alcohol; some states allow supervised drinking under 21.",
+     "fix": "Across the US, the minimum age to buy alcohol is…",
+     "fix_ja": "",
+     "sources": ["https://en.wikipedia.org/wiki/Legal_drinking_age"]
+    }
+   ]
+  },
+  "lw_drive": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic",
+    "https://ja.wikipedia.org/wiki/730_(交通)",
+    "https://ja.wikipedia.org/wiki/飲酒運転",
+    "https://www.japan-guide.com/e/e2022.html"
+   ],
+   "flags": []
+  },
+  "lw_subst": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Smoking_in_Japan",
+    "https://www.japan-guide.com/e/e2228.html",
+    "https://ja.wikipedia.org/wiki/路上喫煙",
+    "https://ja.wikipedia.org/wiki/大麻草の栽培の規制に関する法律",
+    "https://en.wikipedia.org/wiki/Cannabis_in_Thailand",
+    "https://en.wikipedia.org/wiki/Legality_of_cannabis_by_U.S._jurisdiction",
+    "https://ja.wikipedia.org/wiki/渋谷"
+   ],
+   "flags": [
+    {
+     "where": "beat 2",
+     "claim": "a revised Health Promotion Act has banned smoking inside most restaurants, offices and public buildings, except in special smoking rooms",
+     "verdict": "unclear",
+     "why": "Wikipedia (Smoking in Japan) and japan-guide say the 2020 rules exempt small existing restaurants and bars (capital of 50 million yen or less, up to 100 m2), which may allow smoking with a sign; press reports cited there said a large share of restaurants qualify, so 'most restaurants' with 'smoking rooms only' is not confirmed.",
+     "fix": "In Japan, you must be 20 to smoke. Since April 2020, a revised Health Promotion Act has banned smoking inside most offices, public buildings and many restaurants, except in special smoking rooms. Some small, older bars and eateries are exempt.",
+     "fix_ja": "日本では、たばこは20歳から。2020年4月からは、改正健康増進法で、ほとんどのオフィスや公共の建物、それに多くの飲食店の中での喫煙が禁止になったの。専用の喫煙室は別だよ。昔からある小さなお店などは例外になっていることもあるんだ。",
+     "sources": ["https://en.wikipedia.org/wiki/Smoking_in_Japan", "https://www.japan-guide.com/e/e2228.html"]
+    }
+   ]
+  }
+ }
+}

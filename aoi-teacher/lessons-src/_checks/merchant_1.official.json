@@ -1,0 +1,115 @@
+{
+ "file": "merchant_1",
+ "role": "official",
+ "lessons": {
+  "mc_money": {
+   "sources": [
+    "https://www.britishmuseum.org/collection/object/C_RPK-p146C-1-Sam",
+    "https://www.bk.mufg.jp/currency_museum/exhibit/japan/index.html",
+    "https://citeco.fr/en/first-banknotes-or-paper-money"
+   ],
+   "flags": []
+  },
+  "mc_silk": {
+   "sources": [
+    "https://es.unesco.org/silkroad/node/249",
+    "https://webarchive.unesco.org/web/20151222180111/http://unesdoc.unesco.org/images/0015/001591/159189E.pdf",
+    "https://ndlsearch.ndl.go.jp/en/books/R100000002-I032104272",
+    "https://narahaku.repo.nii.ac.jp/record/751/files/dayori_114.pdf"
+   ],
+   "flags": []
+  },
+  "mc_cities": {
+   "sources": [
+    "https://hanse.org/en/the-medieval-hanseatic-league/die-kontore",
+    "https://hanse.org/en/the-medieval-hanseatic-league/the-hanseatic-day",
+    "https://www-archiv.fdm.uni-hamburg.de/hanselexikon/pdf/HansLex_Ende%20der%20Hanse_Grassmann.pdf",
+    "https://www.merriam-webster.com/dictionary/bank"
+   ],
+   "flags": [
+    {
+     "where": "beat 4",
+     "claim": "The word bank comes from the Italian banco, the bench where money changers sat in the market.",
+     "verdict": "unclear",
+     "why": "Merriam-Webster traces English 'bank' (the money sense) to Middle French banque, from Old Italian banca, literally 'bench'; other accounts use the related form banco. Naming only banco is not clearly supported.",
+     "fix": "The word bank comes from the Italian banca (also banco), the bench where money changers sat in the market.",
+     "fix_ja": "「バンク」という言葉は、市場で両替商が座っていた長いすを意味するイタリア語のバンカ(バンコとも)から来ているんだ。",
+     "sources": [
+      "https://www.merriam-webster.com/dictionary/bank"
+     ]
+    },
+    {
+     "where": "quiz 1",
+     "claim": "What does the Italian word banco, the origin of 'bank', mean?",
+     "verdict": "unclear",
+     "why": "Merriam-Webster gives Old Italian banca ('bench') as the origin of 'bank'; banco is a related variant. The answer 'A bench' is right either way.",
+     "fix": "What does the Italian word banca (or banco), the origin of 'bank', mean?",
+     "fix_ja": "",
+     "sources": [
+      "https://www.merriam-webster.com/dictionary/bank"
+     ]
+    }
+   ]
+  },
+  "mc_spice": {
+   "sources": [
+    "https://collection.sciencemuseumgroup.org.uk/people/cp82736/east-india-company",
+    "https://qdl.qa/en/brief-history-english-east-india-company-1600–1858",
+    "https://ndl.go.jp/nichiran/e/s1/s1_2.html",
+    "https://www.mlit.go.jp/tagengo-db/common/001564006.pdf",
+    "https://www.nationalgeographic.com/culture/article/british-east-india-trading-company-most-powerful-business"
+   ],
+   "flags": []
+  },
+  "mc_edo": {
+   "sources": [
+    "https://www.jpx.co.jp/dojima/ja/index.html",
+    "https://www.fsa.go.jp/kouhou/meiji/180906.pdf",
+    "https://www.city.meguro.tokyo.jp/jinkenseisaku/kurashi/jinken/dowamondai.html",
+    "https://kanagawa-u.repo.nii.ac.jp/record/15341/files/09%20%E6%AD%B4%E5%8F%B2%E6%95%99%E7%A7%91%E6%9B%B8%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E8%A2%AB%E5%B7%AE%E5%88%A5%E8%BA%AB%E5%88%86%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%AE%E8%A8%98%E8%BF%B0%E3%81%AE%E5%A4%89%E9%81%B7%E3%81%A8%E6%8C%87%E5%B0%8E%E4%B8%8A%E3%81%AE%E7%95%99%E6%84%8F%E7%82%B9%20%E2%94%80%E6%B1%9F%E6%88%B8%E6%99%82%E4%BB%A3%E3%81%AE%E8%BA%AB%E5%88%86%E5%88%B6%E5%BA%A6%E3%81%AE%E6%AD%A3%E3%81%97%E3%81%84%E7%9F%A5%E8%AD%98%E3%81%A8%E4%B8%AD%E5%AD%A6%E3%83%BB%E9%AB%98%E6%A0%A1%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E6%8C%87%E5%B0%8E%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E2%94%80.pdf"
+   ],
+   "flags": [
+    {
+     "where": "beat 2",
+     "claim": "A Confucian idea placed merchants last, after warriors, farmers and craftspeople, because they made nothing themselves.",
+     "verdict": "unclear",
+     "why": "Japanese textbooks dropped shi-nō-kō-shō as a description of Edo status (Meguro City human-rights page; university studies of textbook changes): historians now say the real divide was samurai vs. commoners (farmers and townspeople), with no official ranking among farmers, craftspeople and merchants. In the original Chinese idea, shi meant scholar-officials, not warriors. As written, the beat can read as describing how Edo society actually worked.",
+     "fix": "An old Confucian idea ranked merchants last, after warriors, farmers and craftspeople, because they made nothing. In real Edo life, samurai simply ranked above all commoners. Yet many merchants became richer than the samurai who looked down on them.",
+     "fix_ja": "儒教の古い考え方では、商人は武士、農民、職人のあとの最後とされていたんだ。自分では何も作らないからってね。でも実際の江戸の社会では、武士がそれ以外の人たちの上に立つという分け方だったんだ。それでも多くの商人は、彼らを見下す武士よりお金持ちになったんだよ。",
+     "sources": [
+      "https://www.city.meguro.tokyo.jp/jinkenseisaku/kurashi/jinken/dowamondai.html",
+      "https://ritsumei.repo.nii.ac.jp/record/1596/files/30015872_58_3-99.pdf"
+     ]
+    }
+   ]
+  },
+  "mc_omi": {
+   "sources": [
+    "https://www.itochu.co.jp/ja/files/ar2019J_01.pdf",
+    "https://doshisha.repo.nii.ac.jp/record/22973/files/034064040004.pdf",
+    "https://www.ndl.go.jp/portrait/pickup/029",
+    "https://shiga-u.repo.nii.ac.jp/record/8162/files/arima.pdf",
+    "https://kanagawa-u.repo.nii.ac.jp/record/11409/files/kana-8-11-1-0005.pdf"
+   ],
+   "flags": []
+  },
+  "mc_shop": {
+   "sources": [
+    "https://www.sba.gov/business-guide/plan-your-business/market-research-competitive-analysis",
+    "https://sba.gov/es/node/56191",
+    "https://pressbooks.cuny.edu/amarketinghandbook/?p=39"
+   ],
+   "flags": []
+  },
+  "mc_margin": {
+   "sources": [
+    "https://webarchive.library.unt.edu/web/20121001204834/http://www.sba.gov/content/breakeven-analysis",
+    "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm",
+    "https://www.gov-online.go.jp/article/202104/entry-10238.html",
+    "https://www.mof.go.jp/tax_policy/summary/consumption/sougakuhyoji_faq.htm",
+    "https://bradley.edu/academic/colleges/fcba/centers/turner/resources/even.dot"
+   ],
+   "flags": []
+  }
+ }
+}

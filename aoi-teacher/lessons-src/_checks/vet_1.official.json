@@ -1,0 +1,177 @@
+{
+ "file": "vet_1",
+ "role": "official",
+ "lessons": {
+  "vt_what": {
+   "sources": [
+    "https://www.cdc.gov/one-health/about/about-zoonotic-diseases.html",
+    "https://www.cdc.gov/one-health/about/index.html",
+    "https://www.who.int/news-room/fact-sheets/detail/zoonoses",
+    "https://www.maff.go.jp/j/syouan/tikusui/zyui/",
+    "https://ja.wikipedia.org/wiki/獣医師",
+    "https://en.wikipedia.org/wiki/Claude_Bourgelat"
+   ],
+   "flags": []
+  },
+  "vt_path": {
+   "sources": [
+    "https://www.aavmc.org/wp-content/uploads/2026/06/AAVMC-VMCAS-ApplicantGuide-2027-updated.pdf",
+    "https://www.icva.net/support/resource-library/pathways-to-the-navle-senior-students/",
+    "https://www.avma.org/education/foreign/information-foreign-veterinary-graduates-working-veterinarian-us",
+    "https://www.rcvs.org.uk/students-and-careers/i-want-to-be-a-vet/how-do-i-become-a-vet",
+    "https://www.rcvs.org.uk/lifelong-learning/continuing-professional-development-cpd/",
+    "https://www.rcvs.org.uk/students-and-careers/i-want-to-be-a-vet-nurse/what-does-a-vet-nurse-do",
+    "https://www.maff.go.jp/j/syouan/tikusui/zyui/",
+    "https://www.maff.go.jp/j/syouan/tikusui/zyui/shiken/shiken.html",
+    "https://www.maff.go.jp/j/syouan/tikusui/doubutsu_kango/index.html",
+    "https://ja.wikipedia.org/wiki/獣医師"
+   ],
+   "flags": []
+  },
+  "vt_body": {
+   "sources": [
+    "https://www.merckvetmanual.com/digestive-system/dental-development-and-anatomy/dentition-and-dental-nomenclature-of-animals",
+    "https://www.merckvetmanual.com/management-and-nutrition/nutrition-small-animals/nutritional-requirements-of-small-animals",
+    "https://www.merckvetmanual.com/special-subjects/reference-guides/normal-rectal-temperature-ranges",
+    "https://www.merckvetmanual.com/special-subjects/reference-guides/resting-heart-rates",
+    "https://www.merckvetmanual.com/special-subjects/reference-guides/resting-respiratory-rates",
+    "https://medlineplus.gov/ency/article/003399.htm",
+    "https://www.nhs.uk/conditions/fever-in-adults/"
+   ],
+   "flags": [
+    {
+     "where": "beat 8",
+     "claim": "A resting dog's heart beats roughly 60 to 140 times a minute, slower in big dogs, and a cat's roughly 120 to 200.",
+     "verdict": "unclear",
+     "why": "The Merck Veterinary Manual reference table (resting heart rates) gives cat 120-140 bpm and dog 70-120 bpm. The lesson's wider ranges (60-140 for dogs, up to 200 for cats) are clinic or stressed values, not resting ones, so sources disagree with the 'resting' wording.",
+     "fix": "Smaller bodies have faster hearts. A resting dog's heart beats roughly 70 to 120 times a minute, slower in big dogs, and a cat's roughly 120 to 140. Stress at the clinic pushes these numbers up.",
+     "fix_ja": "小さい体ほど、心臓は速く打つの。休んでいる犬の心拍は1分におよそ70から120回で、大きい犬ほどゆっくり。猫はおよそ120から140回だよ。病院で緊張すると、この数字は上がるんだ。",
+     "sources": [
+      "https://www.merckvetmanual.com/special-subjects/reference-guides/resting-heart-rates"
+     ]
+    },
+    {
+     "where": "visual 8",
+     "claim": "Dog ~60-140; Cat ~120-200 (Resting heart rate per min)",
+     "verdict": "unclear",
+     "why": "Same issue as beat 8: Merck Veterinary Manual lists resting rates of 70-120 bpm (dog) and 120-140 bpm (cat). The human 60-100 label is correct (MedlinePlus).",
+     "fix": "Dog ~70-120 (bar 95); Cat ~120-140 (bar 130); Adult human ~60-100",
+     "fix_ja": "",
+     "sources": [
+      "https://www.merckvetmanual.com/special-subjects/reference-guides/resting-heart-rates",
+      "https://medlineplus.gov/ency/article/003399.htm"
+     ]
+    }
+   ]
+  },
+  "vt_words": {
+   "sources": [
+    "https://www.who.int/news-room/fact-sheets/detail/zoonoses",
+    "https://www.cdc.gov/ringworm/about/index.html",
+    "https://www.who.int/news-room/fact-sheets/detail/rabies",
+    "https://www.merckvetmanual.com/management-and-nutrition/preventative-health-care-and-husbandry-in-small-animals/preventative-health-care-for-small-animals",
+    "https://www.merckvetmanual.com/management-and-nutrition/nutrition-small-animals/nutrition-in-disease-management-in-small-animals"
+   ],
+   "flags": []
+  },
+  "vt_vacc": {
+   "sources": [
+    "https://www.who.int/news-room/fact-sheets/detail/rabies",
+    "https://www.nhs.uk/conditions/rabies/",
+    "https://www.mhlw.go.jp/bunya/kenkou/kekkaku-kansenshou10/",
+    "https://www.mhlw.go.jp/bunya/kenkou/kekkaku-kansenshou10/07.html",
+    "https://www.merckvetmanual.com/management-and-nutrition/preventative-health-care-and-husbandry-in-small-animals/preventative-health-care-for-small-animals",
+    "https://www.aaha.org/resources/2022-aaha-canine-vaccination-guidelines/",
+    "https://pubmed.ncbi.nlm.nih.gov/39480742/"
+   ],
+   "flags": [
+    {
+     "where": "beat 5",
+     "claim": "Non-core dog vaccines include leptospirosis, a bacterial disease spread in rat urine and water that can also infect people, plus kennel cough, and Lyme disease where ticks carry it.",
+     "verdict": "unclear",
+     "why": "Guidelines now disagree. AAHA updated its canine vaccination guidelines in 2024 to make leptospirosis a recommended core vaccine for all dogs (North America); the WSAVA 2024 global guidelines and the Merck Veterinary Manual still list it as non-core, given according to risk.",
+     "fix": "Leptospirosis, a bacterial disease spread in rat urine and water that can also infect people, is non-core in some guidelines but now core for all dogs in North America. Kennel cough, and Lyme disease where ticks carry it, are non-core.",
+     "fix_ja": "レプトスピラ症は、ネズミのおしっこや水からうつる細菌の病気で、人にもうつるの。ノンコアとする指針もあるけど、北アメリカでは今、すべての犬のコアワクチンになっているよ。ケンネルコフや、マダニが運ぶ地域でのライム病のワクチンはノンコアなんだ。",
+     "sources": [
+      "https://www.aaha.org/resources/2022-aaha-canine-vaccination-guidelines/",
+      "https://pubmed.ncbi.nlm.nih.gov/39480742/",
+      "https://www.merckvetmanual.com/management-and-nutrition/preventative-health-care-and-husbandry-in-small-animals/preventative-health-care-for-small-animals"
+     ]
+    },
+    {
+     "where": "visual 5",
+     "claim": "Non-core dog vaccines: Leptospirosis - bacteria in rat urine, water",
+     "verdict": "unclear",
+     "why": "Guidelines now disagree. AAHA updated its canine vaccination guidelines in 2024 to make leptospirosis a recommended core vaccine for all dogs (North America); the WSAVA 2024 global guidelines and the Merck Veterinary Manual still list it as non-core, given according to risk.",
+     "fix": "Leptospirosis: bacteria in rat urine, water; core in North America, non-core in some guidelines",
+     "fix_ja": "",
+     "sources": [
+      "https://www.aaha.org/resources/2022-aaha-canine-vaccination-guidelines/",
+      "https://www.merckvetmanual.com/management-and-nutrition/preventative-health-care-and-husbandry-in-small-animals/preventative-health-care-for-small-animals"
+     ]
+    },
+    {
+     "where": "quiz 3",
+     "claim": "Which of these is a core vaccine for dogs? (wrong options include Leptospirosis)",
+     "verdict": "unclear",
+     "why": "Under the 2024 AAHA update leptospirosis is a core vaccine for all dogs in North America, so 'Leptospirosis' could also be a correct answer.",
+     "fix": "Replace the 'Leptospirosis' option with 'Canine influenza' (non-core in all current guidelines).",
+     "fix_ja": "",
+     "sources": [
+      "https://www.aaha.org/resources/2022-aaha-canine-vaccination-guidelines/",
+      "https://www.merckvetmanual.com/management-and-nutrition/preventative-health-care-and-husbandry-in-small-animals/preventative-health-care-for-small-animals"
+     ]
+    },
+    {
+     "where": "visual 6",
+     "claim": "FeLV (non-core) - often advised for kittens, outdoor cats",
+     "verdict": "unclear",
+     "why": "The 2020 AAHA/AAFP feline guidelines (summarised by the Merck Veterinary Manual) list FeLV as core for kittens (cats under 1 year), and rabies as core; WSAVA lists FeLV as non-core. Calling it simply 'non-core' is guideline-dependent.",
+     "fix": "FeLV: core for kittens in US guidelines; advised for outdoor cats",
+     "fix_ja": "",
+     "sources": [
+      "https://www.merckvetmanual.com/management-and-nutrition/preventative-health-care-and-husbandry-in-small-animals/preventative-health-care-for-small-animals"
+     ]
+    }
+   ]
+  },
+  "vt_paras": {
+   "sources": [
+    "https://www.merckvetmanual.com/integumentary-system/fleas-and-flea-allergy-dermatitis/fleas-in-dogs-and-cats",
+    "https://www.merckvetmanual.com/circulatory-system/heartworm-disease/heartworm-disease-in-dogs-cats-and-ferrets",
+    "https://www.merckvetmanual.com/digestive-system/gastrointestinal-parasites-of-small-animals/roundworms-in-small-animals",
+    "https://www.cdc.gov/toxocariasis/about/index.html",
+    "https://www.epa.gov/pets/controlling-fleas-and-ticks-your-pet",
+    "https://www.epa.gov/pets/epa-evaluation-pet-spot-products-analysis-and-plans-reducing-harmful-effects",
+    "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000169522.html"
+   ],
+   "flags": []
+  },
+  "vt_food": {
+   "sources": [
+    "https://www.merckvetmanual.com/toxicology/food-hazards/chocolate-toxicosis-in-animals",
+    "https://www.merckvetmanual.com/toxicology/food-hazards/grape-raisin-and-tamarind-vitis-spp-tamarindus-spp-toxicosis-in-dogs",
+    "https://www.merckvetmanual.com/toxicology/food-hazards/garlic-and-onion-allium-spp-toxicosis-in-animals",
+    "https://www.merckvetmanual.com/toxicology/food-hazards/xylitol-toxicosis-in-dogs",
+    "https://www.merckvetmanual.com/toxicology/poisonous-plants/houseplants-and-ornamentals-toxic-to-animals",
+    "https://www.merckvetmanual.com/digestive-system/hepatic-diseases-of-small-animals/feline-hepatic-lipidosis",
+    "https://www.merckvetmanual.com/management-and-nutrition/nutrition-small-animals/nutritional-requirements-of-small-animals",
+    "https://www.avma.org/resources-tools/pet-owners/petcare/household-hazards",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10695652/"
+   ],
+   "flags": []
+  },
+  "vt_spay": {
+   "sources": [
+    "https://www.avma.org/resources-tools/pet-owners/petcare/spaying-and-neutering",
+    "https://www.avma.org/news/press-releases/avma-doggie-breath-could-be-sign-serious-disease",
+    "https://www.merckvetmanual.com/reproductive-system/reproductive-diseases-of-the-female-small-animal/cystic-endometrial-hyperplasia-pyometra-complex-in-small-animals",
+    "https://www.merckvetmanual.com/reproductive-system/mammary-tumors-in-dogs/mammary-tumors-in-dogs",
+    "https://www.merckvetmanual.com/digestive-system/dentistry-in-small-animals/periodontal-disease-in-small-animals",
+    "https://www.merckvetmanual.com/management-and-nutrition/preventative-health-care-and-husbandry-in-small-animals/preventative-health-care-for-small-animals",
+    "https://www.merckvetmanual.com/toxicology/food-hazards/xylitol-toxicosis-in-dogs"
+   ],
+   "flags": []
+  }
+ }
+}

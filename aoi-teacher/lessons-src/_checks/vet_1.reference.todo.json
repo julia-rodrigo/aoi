@@ -1,0 +1,187 @@
+{
+ "file": "vet_1",
+ "role": "reference",
+ "flags": [
+  {
+   "where": "beat 8",
+   "claim": "A resting dog's heart beats roughly 60 to 140 times a minute, slower in big dogs, and a cat's roughly 120 to 200.",
+   "verdict": "unclear",
+   "why": "The Merck Veterinary Manual reference table (resting heart rates) gives cat 120-140 bpm and dog 70-120 bpm. The lesson's wider ranges (60-140 for dogs, up to 200 for cats) are clinic or stressed values, not resting ones, so sources disagree with the 'resting' wording.",
+   "fix": "Smaller bodies have faster hearts. A resting dog's heart beats roughly 70 to 120 times a minute, slower in big dogs, and a cat's roughly 120 to 140. Stress at the clinic pushes these numbers up.",
+   "fix_ja": "小さい体ほど、心臓は速く打つの。休んでいる犬の心拍は1分におよそ70から120回で、大きい犬ほどゆっくり。猫はおよそ120から140回だよ。病院で緊張すると、この数字は上がるんだ。",
+   "sources": [
+    "https://www.merckvetmanual.com/special-subjects/reference-guides/resting-heart-rates"
+   ],
+   "id": "official:vt_body:0",
+   "role": "official",
+   "lesson": "vt_body"
+  },
+  {
+   "where": "visual 8",
+   "claim": "Dog ~60-140; Cat ~120-200 (Resting heart rate per min)",
+   "verdict": "unclear",
+   "why": "Same issue as beat 8: Merck Veterinary Manual lists resting rates of 70-120 bpm (dog) and 120-140 bpm (cat). The human 60-100 label is correct (MedlinePlus).",
+   "fix": "Dog ~70-120 (bar 95); Cat ~120-140 (bar 130); Adult human ~60-100",
+   "fix_ja": "",
+   "sources": [
+    "https://www.merckvetmanual.com/special-subjects/reference-guides/resting-heart-rates",
+    "https://medlineplus.gov/ency/article/003399.htm"
+   ],
+   "id": "official:vt_body:1",
+   "role": "official",
+   "lesson": "vt_body"
+  },
+  {
+   "where": "beat 5",
+   "claim": "Non-core dog vaccines include leptospirosis, a bacterial disease spread in rat urine and water that can also infect people, plus kennel cough, and Lyme disease where ticks carry it.",
+   "verdict": "unclear",
+   "why": "Guidelines now disagree. AAHA updated its canine vaccination guidelines in 2024 to make leptospirosis a recommended core vaccine for all dogs (North America); the WSAVA 2024 global guidelines and the Merck Veterinary Manual still list it as non-core, given according to risk.",
+   "fix": "Leptospirosis, a bacterial disease spread in rat urine and water that can also infect people, is non-core in some guidelines but now core for all dogs in North America. Kennel cough, and Lyme disease where ticks carry it, are non-core.",
+   "fix_ja": "レプトスピラ症は、ネズミのおしっこや水からうつる細菌の病気で、人にもうつるの。ノンコアとする指針もあるけど、北アメリカでは今、すべての犬のコアワクチンになっているよ。ケンネルコフや、マダニが運ぶ地域でのライム病のワクチンはノンコアなんだ。",
+   "sources": [
+    "https://www.aaha.org/resources/2022-aaha-canine-vaccination-guidelines/",
+    "https://pubmed.ncbi.nlm.nih.gov/39480742/",
+    "https://www.merckvetmanual.com/management-and-nutrition/preventative-health-care-and-husbandry-in-small-animals/preventative-health-care-for-small-animals"
+   ],
+   "id": "official:vt_vacc:0",
+   "role": "official",
+   "lesson": "vt_vacc"
+  },
+  {
+   "where": "visual 5",
+   "claim": "Non-core dog vaccines: Leptospirosis - bacteria in rat urine, water",
+   "verdict": "unclear",
+   "why": "Guidelines now disagree. AAHA updated its canine vaccination guidelines in 2024 to make leptospirosis a recommended core vaccine for all dogs (North America); the WSAVA 2024 global guidelines and the Merck Veterinary Manual still list it as non-core, given according to risk.",
+   "fix": "Leptospirosis: bacteria in rat urine, water; core in North America, non-core in some guidelines",
+   "fix_ja": "",
+   "sources": [
+    "https://www.aaha.org/resources/2022-aaha-canine-vaccination-guidelines/",
+    "https://www.merckvetmanual.com/management-and-nutrition/preventative-health-care-and-husbandry-in-small-animals/preventative-health-care-for-small-animals"
+   ],
+   "id": "official:vt_vacc:1",
+   "role": "official",
+   "lesson": "vt_vacc"
+  },
+  {
+   "where": "quiz 3",
+   "claim": "Which of these is a core vaccine for dogs? (wrong options include Leptospirosis)",
+   "verdict": "unclear",
+   "why": "Under the 2024 AAHA update leptospirosis is a core vaccine for all dogs in North America, so 'Leptospirosis' could also be a correct answer.",
+   "fix": "Replace the 'Leptospirosis' option with 'Canine influenza' (non-core in all current guidelines).",
+   "fix_ja": "",
+   "sources": [
+    "https://www.aaha.org/resources/2022-aaha-canine-vaccination-guidelines/",
+    "https://www.merckvetmanual.com/management-and-nutrition/preventative-health-care-and-husbandry-in-small-animals/preventative-health-care-for-small-animals"
+   ],
+   "id": "official:vt_vacc:2",
+   "role": "official",
+   "lesson": "vt_vacc"
+  },
+  {
+   "where": "visual 6",
+   "claim": "FeLV (non-core) - often advised for kittens, outdoor cats",
+   "verdict": "unclear",
+   "why": "The 2020 AAHA/AAFP feline guidelines (summarised by the Merck Veterinary Manual) list FeLV as core for kittens (cats under 1 year), and rabies as core; WSAVA lists FeLV as non-core. Calling it simply 'non-core' is guideline-dependent.",
+   "fix": "FeLV: core for kittens in US guidelines; advised for outdoor cats",
+   "fix_ja": "",
+   "sources": [
+    "https://www.merckvetmanual.com/management-and-nutrition/preventative-health-care-and-husbandry-in-small-animals/preventative-health-care-for-small-animals"
+   ],
+   "id": "official:vt_vacc:3",
+   "role": "official",
+   "lesson": "vt_vacc"
+  },
+  {
+   "where": "beat 6",
+   "claim": "Their sweat glands are mainly in their paw pads, and they cool down by panting",
+   "verdict": "unclear",
+   "why": "Panting is the main way dogs cool down, but cats mostly cool by grooming (saliva evaporating from the fur). Cats can pant, but in cats it is uncommon and usually a sign of heat stress, so 'dogs and cats cool down by panting' fits dogs, not cats.",
+   "fix": "Dogs and cats can't sweat all over like we do. Their sweat glands are mainly in their paw pads. Dogs cool down mainly by panting, and cats mostly by grooming, as saliva dries on their fur. So hot cars and hot days are dangerous.",
+   "fix_ja": "犬や猫は、人みたいに全身で汗をかけないの。汗腺は主に肉球にあるよ。犬はおもにハアハアするパンティングで、猫はおもに毛づくろいで、毛についただ液が乾くことで体を冷やすの。だから、暑い車の中や暑い日は、とても危ないんだよ。",
+   "sources": [
+    "https://www.nationalgeographic.com/animals/article/how-extreme-heat-can-affect-our-pets-and-how-to-help-them",
+    "https://www.scientificamerican.com/article/most-pets-cant-sweat-heres-what-you-can-do-for-them-in-a-heat-wave/"
+   ],
+   "id": "scholarly:vt_body:0",
+   "role": "scholarly",
+   "lesson": "vt_body"
+  },
+  {
+   "where": "visual 6",
+   "claim": "Dog or cat: cools by panting",
+   "verdict": "unclear",
+   "why": "Same issue as beat 6: panting is the main cooling method for dogs; cats mainly cool by grooming and pant mostly when overheated or stressed.",
+   "fix": "Dog or cat: sweats on paw pads; dogs pant, cats groom to cool; heatstroke risk",
+   "fix_ja": "",
+   "sources": [
+    "https://www.nationalgeographic.com/animals/article/how-extreme-heat-can-affect-our-pets-and-how-to-help-them",
+    "https://www.scientificamerican.com/article/most-pets-cant-sweat-heres-what-you-can-do-for-them-in-a-heat-wave/"
+   ],
+   "id": "scholarly:vt_body:1",
+   "role": "scholarly",
+   "lesson": "vt_body"
+  },
+  {
+   "where": "beat 5",
+   "claim": "Non-core dog vaccines include leptospirosis",
+   "verdict": "wrong",
+   "why": "Out of date. The 2024 WSAVA guidelines say leptospirosis vaccination should be considered core wherever the disease is endemic, and the 2024 update of the AAHA canine guidelines made leptospirosis a core vaccine for most dogs in North America. Kennel cough and Lyme remain lifestyle/region vaccines.",
+   "fix": "Leptospirosis, a bacterial disease spread in rat urine and water that can also infect people, is now counted as core in many places where it is common. Kennel cough and Lyme disease vaccines depend on lifestyle and region.",
+   "fix_ja": "レプトスピラ症は、ネズミのおしっこや水からうつる細菌の病気で、人にもうつるの。この病気がよくある地域では、今はコアワクチンとして扱われることが多いんだ。ケンネルコフやライム病のワクチンは、暮らし方や地域しだいだよ。",
+   "sources": [
+    "https://wsava.org/wp-content/uploads/2024/05/2024-Guidelines-for-the-Vaccination-of-Dogs-and-Cats.pdf",
+    "https://researchonline.jcu.edu.au/87272/",
+    "https://pubmed.ncbi.nlm.nih.gov/39480742/",
+    "https://www.aaha.org/newstat/publications/leptospirosis-vaccination-recommended-to-be-core-for-most-dogs/"
+   ],
+   "id": "scholarly:vt_vacc:0",
+   "role": "scholarly",
+   "lesson": "vt_vacc"
+  },
+  {
+   "where": "visual 5",
+   "claim": "Non-core dog vaccines: Leptospirosis",
+   "verdict": "wrong",
+   "why": "Under 2024 WSAVA (core where endemic) and 2024 AAHA (core for most dogs) guidelines, leptospirosis is no longer simply non-core.",
+   "fix": "Title: 'Vaccines that depend on where you live'; Leptospirosis row: 'core in many areas where it is common'",
+   "fix_ja": "",
+   "sources": [
+    "https://wsava.org/wp-content/uploads/2024/05/2024-Guidelines-for-the-Vaccination-of-Dogs-and-Cats.pdf",
+    "https://www.aaha.org/newstat/publications/leptospirosis-vaccination-recommended-to-be-core-for-most-dogs/"
+   ],
+   "id": "scholarly:vt_vacc:1",
+   "role": "scholarly",
+   "lesson": "vt_vacc"
+  },
+  {
+   "where": "quiz 3",
+   "claim": "Which of these is a core vaccine for dogs? (wrong option: Leptospirosis)",
+   "verdict": "unclear",
+   "why": "Because current WSAVA and AAHA guidelines treat leptospirosis as core in many regions, 'Leptospirosis' can also be a correct answer, so the question has two defensible answers.",
+   "fix": "Replace the 'Leptospirosis' option with 'Canine influenza' (a lifestyle vaccine).",
+   "fix_ja": "",
+   "sources": [
+    "https://wsava.org/wp-content/uploads/2024/05/2024-Guidelines-for-the-Vaccination-of-Dogs-and-Cats.pdf",
+    "https://www.aaha.org/newstat/publications/leptospirosis-vaccination-recommended-to-be-core-for-most-dogs/"
+   ],
+   "id": "scholarly:vt_vacc:2",
+   "role": "scholarly",
+   "lesson": "vt_vacc"
+  },
+  {
+   "where": "visual 6",
+   "claim": "FeLV (non-core): often advised for kittens, outdoor cats",
+   "verdict": "unclear",
+   "why": "Guidelines disagree on the label: WSAVA treats FeLV as non-core, but the 2020 AAHA/AAFP feline guidelines count FeLV as core for all kittens and cats under 1 year.",
+   "fix": "FeLV: advised for kittens (core for kittens in US guidelines) and outdoor cats",
+   "fix_ja": "",
+   "sources": [
+    "https://journals.sagepub.com/doi/10.1177/1098612X20941784",
+    "https://wsava.org/wp-content/uploads/2024/05/2024-Guidelines-for-the-Vaccination-of-Dogs-and-Cats.pdf"
+   ],
+   "id": "scholarly:vt_vacc:3",
+   "role": "scholarly",
+   "lesson": "vt_vacc"
+  }
+ ]
+}

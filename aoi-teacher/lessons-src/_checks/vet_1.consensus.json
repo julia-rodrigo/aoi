@@ -1,0 +1,564 @@
+{
+ "file": "vet_1",
+ "agreed": [
+  {
+   "id": "reference:vt_body:0",
+   "lesson": "vt_body",
+   "where": "beat 1",
+   "claim": "Puppies have 28 baby teeth and kittens 26, replaced by adult teeth by about 6 months.",
+   "why": "Tooth counts are right, but the Merck Veterinary Manual says all permanent teeth are in by about 7 months in dogs, and cat permanent teeth come in at about 4 to 7 months. 'About 6 months' is a bit early, especially for dogs.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Puppies have 28 baby teeth and kittens 26, replaced by adult teeth by about 6 to 7 months.",
+     "fix_ja": "大人の犬の歯は42本、大人の猫は30本。大人の人は32本だね。子犬の乳歯は28本、子猫は26本で、だいたい生後6〜7か月までに大人の歯に生えかわるんだよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Merck Veterinary Manual (owner versions): dogs have 28 deciduous and 42 permanent teeth, with all permanent teeth present by about 7 months; cats have 26 and 30, with permanent teeth appearing at about 4 to 7 months. 'About 6 to 7 months' matches better than 'about 6 months'."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Merck Veterinary Manual: dogs 28 deciduous/42 permanent teeth, all permanent teeth present by about 7 months; cats 26/30, permanent teeth appear around 4 to 7 months. 'About 6 to 7 months' fits better than 'about 6 months'."
+    }
+   ]
+  },
+  {
+   "id": "reference:vt_body:1",
+   "lesson": "vt_body",
+   "where": "beat 6",
+   "claim": "Their sweat glands are mainly in their paw pads, and they cool down by panting, so hot cars and hot days are dangerous.",
+   "why": "Correct for dogs. But Wikipedia's Cat anatomy article (citing physiology studies) says cats lose heat mainly by evaporation from the mouth (grooming saliva) and pant only at very high temperatures or when stressed. So panting is not how cats normally cool down, and a panting cat is a warning sign.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Dogs and cats can't sweat all over like we do. Their sweat glands are mainly in their paw pads. Dogs cool down mainly by panting. Cats pant only when very hot or stressed, so hot cars and hot days are dangerous for both.",
+     "fix_ja": "犬や猫は、人みたいに全身で汗をかけないの。汗腺は主に肉球にあるよ。犬はおもにハアハアするパンティングで体を冷やすけど、猫がハアハアするのは、とても暑いときや緊張したときだけ。だから、暑い車の中や暑い日は、どちらにもとても危ないんだよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "fix-wrong",
+     "fix": "Dogs and cats can't sweat all over like we do. Their sweat glands are mainly in their paw pads. Dogs cool down mainly by panting. Cats also cool by grooming, as saliva dries on their fur, and a panting cat may be overheating. So hot cars and hot days are dangerous.",
+     "fix_ja": "犬や猫は、人みたいに全身で汗をかけないの。汗腺は主に肉球にあるよ。犬はおもにハアハアするパンティングで体を冷やすの。猫は毛づくろいもして、毛についただ液が乾くことで体を冷やすよ。猫がハアハアしていたら、暑すぎるのかもしれないね。だから、暑い車の中や暑い日は、とても危ないんだよ。",
+     "why": "Merck Veterinary Manual: atrichial sweat glands are only on the footpads, and 'dogs and cats thermoregulate primarily by panting, drooling, and spreading saliva on their coats (cats)'. So panting is not wrong for cats, but the beat leaves out cat grooming, and vet charities (PDSA, Blue Cross, International Cat Care) say cats cool by grooming and that a panting cat is a warning sign. 'Cats pant only when very hot or stressed' is close, but Merck lists panting among cats' primary cooling methods, so a softer wording that adds grooming is safer."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Dogs and cats can't sweat all over like we do. Their sweat glands are mainly in their paw pads. Dogs cool down mainly by panting, and cats mostly by grooming, as saliva dries on their fur. So hot cars and hot days are dangerous.",
+     "fix_ja": "犬や猫は、人みたいに全身で汗をかけないの。汗腺は主に肉球にあるよ。犬はおもにハアハアするパンティングで、猫はおもに毛づくろいで、毛についただ液が乾くことで体を冷やすの。だから、暑い車の中や暑い日は、とても危ないんだよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:vt_body:2",
+   "lesson": "vt_body",
+   "where": "visual 6",
+   "claim": "Dog or cat: sweats on paw pads, cools by panting",
+   "why": "Same issue as beat 6: panting is the dog's main cooling method; cats pant only when very hot or stressed.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Dog or cat: sweats on paw pads / dogs cool by panting / a panting cat is too hot or stressed / heatstroke risk",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "fix-wrong",
+     "fix": "Dog or cat: sweats on paw pads / dogs cool by panting / cats also groom to cool; a panting cat may be too hot / heatstroke risk",
+     "fix_ja": "",
+     "why": "Same as beat 6: Merck says dogs and cats cool mainly by panting and drooling, with cats also spreading saliva on their coats; charities flag panting cats as overheated or stressed. Label should mention cat grooming without saying cats never pant to cool."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Dogs and cats can't sweat all over like we do. Their sweat glands are mainly in their paw pads. Dogs cool down mainly by panting, and cats mostly by grooming, as saliva dries on their fur. So hot cars and hot days are dangerous.",
+     "fix_ja": "犬や猫は、人みたいに全身で汗をかけないの。汗腺は主に肉球にあるよ。犬はおもにハアハアするパンティングで、猫はおもに毛づくろいで、毛についただ液が乾くことで体を冷やすの。だから、暑い車の中や暑い日は、とても危ないんだよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:vt_vacc:0",
+   "lesson": "vt_vacc",
+   "where": "beat 5",
+   "claim": "Non-core dog vaccines include leptospirosis, a bacterial disease spread in rat urine and water that can also infect people, plus kennel cough, and Lyme disease where ticks carry it.",
+   "why": "Kennel cough and Lyme are non-core everywhere. Leptospirosis is different: global (WSAVA) and many national guidelines treat it as lifestyle- or region-based, but the 2024 update of the AAHA Canine Vaccination Guidelines (North America) now recommends it as a core vaccine for all dogs. Calling it simply 'non-core' is out of date for US readers.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Lifestyle vaccines for dogs include kennel cough, and Lyme disease where ticks carry it. Leptospirosis, a bacterial disease spread in rat urine and water that can also infect people, depends on area in many countries, but North American guidelines now count it as core for all dogs.",
+     "fix_ja": "犬の暮らし方しだいのワクチンには、ケンネルコフ、それにマダニが運ぶ地域ではライム病のワクチンがあるよ。レプトスピラ症は、ネズミのおしっこや水からうつる細菌の病気で、人にもうつるの。多くの国では地域しだいで決めるけど、北アメリカのガイドラインでは、今はすべての犬のコアワクチンになっているんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Leptospirosis, a bacterial disease spread in rat urine and water that can also infect people, is non-core in some guidelines but now core for all dogs in North America. Kennel cough, and Lyme disease where ticks carry it, are non-core.",
+     "fix_ja": "レプトスピラ症は、ネズミのおしっこや水からうつる細菌の病気で、人にもうつるの。ノンコアとする指針もあるけど、北アメリカでは今、すべての犬のコアワクチンになっているよ。ケンネルコフや、マダニが運ぶ地域でのライム病のワクチンはノンコアなんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Leptospirosis, a bacterial disease spread in rat urine and water that can also infect people, is now counted as core in many places where it is common. Kennel cough and Lyme disease vaccines depend on lifestyle and region.",
+     "fix_ja": "レプトスピラ症は、ネズミのおしっこや水からうつる細菌の病気で、人にもうつるの。この病気がよくある地域では、今はコアワクチンとして扱われることが多いんだ。ケンネルコフやライム病のワクチンは、暮らし方や地域しだいだよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:vt_vacc:1",
+   "lesson": "vt_vacc",
+   "where": "visual 5",
+   "claim": "Non-core dog vaccines: Leptospirosis - bacteria in rat urine, water",
+   "why": "Since the AAHA 2024 update, leptospirosis is core for all dogs in North America; it stays lifestyle/region-based in other guidelines.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Title 'Lifestyle and regional dog vaccines'; Leptospirosis row: 'rat urine, water; core in North America'",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Leptospirosis, a bacterial disease spread in rat urine and water that can also infect people, is non-core in some guidelines but now core for all dogs in North America. Kennel cough, and Lyme disease where ticks carry it, are non-core.",
+     "fix_ja": "レプトスピラ症は、ネズミのおしっこや水からうつる細菌の病気で、人にもうつるの。ノンコアとする指針もあるけど、北アメリカでは今、すべての犬のコアワクチンになっているよ。ケンネルコフや、マダニが運ぶ地域でのライム病のワクチンはノンコアなんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Leptospirosis, a bacterial disease spread in rat urine and water that can also infect people, is now counted as core in many places where it is common. Kennel cough and Lyme disease vaccines depend on lifestyle and region.",
+     "fix_ja": "レプトスピラ症は、ネズミのおしっこや水からうつる細菌の病気で、人にもうつるの。この病気がよくある地域では、今はコアワクチンとして扱われることが多いんだ。ケンネルコフやライム病のワクチンは、暮らし方や地域しだいだよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:vt_vacc:2",
+   "lesson": "vt_vacc",
+   "where": "quiz 3",
+   "claim": "Which of these is a core vaccine for dogs? (wrong options include Leptospirosis)",
+   "why": "Under the 2024 AAHA update, leptospirosis is core for all dogs in North America, so a North American learner could fairly pick it. The question then has two defensible answers.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Replace the 'Leptospirosis' option with 'Canine influenza' (non-core in all major guidelines); keep 'Canine parvovirus' as the answer.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Replace the 'Leptospirosis' option with 'Canine influenza' (non-core in all current guidelines).",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Replace the 'Leptospirosis' option with 'Canine influenza' (a lifestyle vaccine).",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:vt_body:0",
+   "lesson": "vt_body",
+   "where": "beat 8",
+   "claim": "A resting dog's heart beats roughly 60 to 140 times a minute, slower in big dogs, and a cat's roughly 120 to 200.",
+   "why": "The Merck Veterinary Manual reference table (resting heart rates) gives cat 120-140 bpm and dog 70-120 bpm. The lesson's wider ranges (60-140 for dogs, up to 200 for cats) are clinic or stressed values, not resting ones, so sources disagree with the 'resting' wording.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "fix-wrong",
+     "fix": "Smaller bodies have faster hearts. A resting dog's heart beats roughly 70 to 120 times a minute, slower in big dogs, and a cat's roughly 120 to 180. Stress at the clinic pushes these numbers up.",
+     "fix_ja": "小さい体ほど、心臓は速く打つの。休んでいる犬の心拍は1分におよそ70から120回で、大きい犬ほどゆっくり。猫はおよそ120から180回だよ。病院で緊張すると、この数字は上がるんだ。",
+     "why": "The dog part is right: the Merck Veterinary Manual gives 70-120 bpm for dogs in both its professional table and its dog-owner table, which adds that small dogs have faster rates. For cats, reference works disagree. Merck (and the physiology table in Wikipedia's Cat anatomy article) gives 120-140, but the same Wikipedia article says the average resting rate is usually 150-180 bpm, with a normal range of 140-220. Cutting the cat range to 120-140 would contradict that, so a cat range of about 120-180 fits both."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Smaller bodies have faster hearts. A resting dog's heart beats roughly 70 to 120 times a minute, slower in big dogs, and a cat's roughly 120 to 140. Stress at the clinic pushes these numbers up.",
+     "fix_ja": "小さい体ほど、心臓は速く打つの。休んでいる犬の心拍は1分におよそ70から120回で、大きい犬ほどゆっくり。猫はおよそ120から140回だよ。病院で緊張すると、この数字は上がるんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Merck's resting heart rate table gives dog 70-120 and cat 120-140 bpm. A telemetry study of healthy cats (Abbott 2005) found a mean of 132 bpm at home versus 150 in a hospital room and 187 when restrained, so the '200' figure reflects clinic stress, not rest. The fix matches the sources and keeps the clinic-stress note."
+    }
+   ]
+  },
+  {
+   "id": "official:vt_body:1",
+   "lesson": "vt_body",
+   "where": "visual 8",
+   "claim": "Dog ~60-140; Cat ~120-200 (Resting heart rate per min)",
+   "why": "Same issue as beat 8: Merck Veterinary Manual lists resting rates of 70-120 bpm (dog) and 120-140 bpm (cat). The human 60-100 label is correct (MedlinePlus).",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "fix-wrong",
+     "fix": "Dog ~70-120 (bar 95); Cat ~120-180 (bar 150); Adult human ~60-100",
+     "fix_ja": "",
+     "why": "Same as beat 8. Dog 70-120 is backed by Merck. For cats, Merck's 120-140 is lower than Wikipedia's Cat anatomy article, which gives an average resting rate of 150-180, so a cat label of ~120-180 is better supported. The human 60-100 label is fine."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Dog ~70-120 (bar 95); Cat ~120-140 (bar 130); Adult human ~60-100",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same evidence as beat 8: Merck gives resting dog 70-120 and cat 120-140 bpm; cats at home average about 132 bpm (Abbott 2005). The human 60-100 figure is correct."
+    }
+   ]
+  },
+  {
+   "id": "official:vt_vacc:0",
+   "lesson": "vt_vacc",
+   "where": "beat 5",
+   "claim": "Non-core dog vaccines include leptospirosis, a bacterial disease spread in rat urine and water that can also infect people, plus kennel cough, and Lyme disease where ticks carry it.",
+   "why": "Guidelines now disagree. AAHA updated its canine vaccination guidelines in 2024 to make leptospirosis a recommended core vaccine for all dogs (North America); the WSAVA 2024 global guidelines and the Merck Veterinary Manual still list it as non-core, given according to risk.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Lifestyle vaccines for dogs include kennel cough, and Lyme disease where ticks carry it. Leptospirosis, a bacterial disease spread in rat urine and water that can also infect people, depends on area in many countries, but North American guidelines now count it as core for all dogs.",
+     "fix_ja": "犬の暮らし方しだいのワクチンには、ケンネルコフ、それにマダニが運ぶ地域ではライム病のワクチンがあるよ。レプトスピラ症は、ネズミのおしっこや水からうつる細菌の病気で、人にもうつるの。多くの国では地域しだいで決めるけど、北アメリカのガイドラインでは、今はすべての犬のコアワクチンになっているんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Leptospirosis, a bacterial disease spread in rat urine and water that can also infect people, is non-core in some guidelines but now core for all dogs in North America. Kennel cough, and Lyme disease where ticks carry it, are non-core.",
+     "fix_ja": "レプトスピラ症は、ネズミのおしっこや水からうつる細菌の病気で、人にもうつるの。ノンコアとする指針もあるけど、北アメリカでは今、すべての犬のコアワクチンになっているよ。ケンネルコフや、マダニが運ぶ地域でのライム病のワクチンはノンコアなんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Leptospirosis, a bacterial disease spread in rat urine and water that can also infect people, is now counted as core in many places where it is common. Kennel cough and Lyme disease vaccines depend on lifestyle and region.",
+     "fix_ja": "レプトスピラ症は、ネズミのおしっこや水からうつる細菌の病気で、人にもうつるの。この病気がよくある地域では、今はコアワクチンとして扱われることが多いんだ。ケンネルコフやライム病のワクチンは、暮らし方や地域しだいだよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:vt_vacc:1",
+   "lesson": "vt_vacc",
+   "where": "visual 5",
+   "claim": "Non-core dog vaccines: Leptospirosis - bacteria in rat urine, water",
+   "why": "Guidelines now disagree. AAHA updated its canine vaccination guidelines in 2024 to make leptospirosis a recommended core vaccine for all dogs (North America); the WSAVA 2024 global guidelines and the Merck Veterinary Manual still list it as non-core, given according to risk.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Lifestyle vaccines for dogs include kennel cough, and Lyme disease where ticks carry it. Leptospirosis, a bacterial disease spread in rat urine and water that can also infect people, depends on area in many countries, but North American guidelines now count it as core for all dogs.",
+     "fix_ja": "犬の暮らし方しだいのワクチンには、ケンネルコフ、それにマダニが運ぶ地域ではライム病のワクチンがあるよ。レプトスピラ症は、ネズミのおしっこや水からうつる細菌の病気で、人にもうつるの。多くの国では地域しだいで決めるけど、北アメリカのガイドラインでは、今はすべての犬のコアワクチンになっているんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Leptospirosis: bacteria in rat urine, water; core in North America, non-core in some guidelines",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Leptospirosis, a bacterial disease spread in rat urine and water that can also infect people, is now counted as core in many places where it is common. Kennel cough and Lyme disease vaccines depend on lifestyle and region.",
+     "fix_ja": "レプトスピラ症は、ネズミのおしっこや水からうつる細菌の病気で、人にもうつるの。この病気がよくある地域では、今はコアワクチンとして扱われることが多いんだ。ケンネルコフやライム病のワクチンは、暮らし方や地域しだいだよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:vt_vacc:2",
+   "lesson": "vt_vacc",
+   "where": "quiz 3",
+   "claim": "Which of these is a core vaccine for dogs? (wrong options include Leptospirosis)",
+   "why": "Under the 2024 AAHA update leptospirosis is a core vaccine for all dogs in North America, so 'Leptospirosis' could also be a correct answer.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Replace the 'Leptospirosis' option with 'Canine influenza' (non-core in all major guidelines); keep 'Canine parvovirus' as the answer.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Replace the 'Leptospirosis' option with 'Canine influenza' (non-core in all current guidelines).",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Replace the 'Leptospirosis' option with 'Canine influenza' (a lifestyle vaccine).",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:vt_vacc:3",
+   "lesson": "vt_vacc",
+   "where": "visual 6",
+   "claim": "FeLV (non-core) - often advised for kittens, outdoor cats",
+   "why": "The 2020 AAHA/AAFP feline guidelines (summarised by the Merck Veterinary Manual) list FeLV as core for kittens (cats under 1 year), and rabies as core; WSAVA lists FeLV as non-core. Calling it simply 'non-core' is guideline-dependent.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The Merck Veterinary Manual says that in the current US feline guidelines the rabies and FeLV vaccines 'are now also considered core'. Wikipedia's 'Feline vaccination' article, following WSAVA, lists FeLV as non-core. The label depends on which guideline you follow, and the fix reflects that."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "FeLV: core for kittens in US guidelines; advised for outdoor cats",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "FeLV: advised for kittens (core for kittens in US guidelines) and outdoor cats",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:vt_body:0",
+   "lesson": "vt_body",
+   "where": "beat 6",
+   "claim": "Their sweat glands are mainly in their paw pads, and they cool down by panting",
+   "why": "Panting is the main way dogs cool down, but cats mostly cool by grooming (saliva evaporating from the fur). Cats can pant, but in cats it is uncommon and usually a sign of heat stress, so 'dogs and cats cool down by panting' fits dogs, not cats.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Dogs and cats can't sweat all over like we do. Their sweat glands are mainly in their paw pads. Dogs cool down mainly by panting. Cats pant only when very hot or stressed, so hot cars and hot days are dangerous for both.",
+     "fix_ja": "犬や猫は、人みたいに全身で汗をかけないの。汗腺は主に肉球にあるよ。犬はおもにハアハアするパンティングで体を冷やすけど、猫がハアハアするのは、とても暑いときや緊張したときだけ。だから、暑い車の中や暑い日は、どちらにもとても危ないんだよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "fix-wrong",
+     "fix": "Dogs and cats can't sweat all over like we do. Their sweat glands are mainly in their paw pads. Dogs cool down mainly by panting. Cats also cool by grooming, as saliva dries on their fur, and a panting cat may be overheating. So hot cars and hot days are dangerous.",
+     "fix_ja": "犬や猫は、人みたいに全身で汗をかけないの。汗腺は主に肉球にあるよ。犬はおもにハアハアするパンティングで体を冷やすの。猫は毛づくろいもして、毛についただ液が乾くことで体を冷やすよ。猫がハアハアしていたら、暑すぎるのかもしれないね。だから、暑い車の中や暑い日は、とても危ないんだよ。",
+     "why": "Merck Veterinary Manual: atrichial sweat glands are only on the footpads, and 'dogs and cats thermoregulate primarily by panting, drooling, and spreading saliva on their coats (cats)'. So panting is not wrong for cats, but the beat leaves out cat grooming, and vet charities (PDSA, Blue Cross, International Cat Care) say cats cool by grooming and that a panting cat is a warning sign. 'Cats mostly cool by grooming' goes too far the other way: Merck lists panting first for both species. Better to say dogs mainly pant and cats also groom."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Dogs and cats can't sweat all over like we do. Their sweat glands are mainly in their paw pads. Dogs cool down mainly by panting, and cats mostly by grooming, as saliva dries on their fur. So hot cars and hot days are dangerous.",
+     "fix_ja": "犬や猫は、人みたいに全身で汗をかけないの。汗腺は主に肉球にあるよ。犬はおもにハアハアするパンティングで、猫はおもに毛づくろいで、毛についただ液が乾くことで体を冷やすの。だから、暑い車の中や暑い日は、とても危ないんだよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:vt_body:1",
+   "lesson": "vt_body",
+   "where": "visual 6",
+   "claim": "Dog or cat: cools by panting",
+   "why": "Same issue as beat 6: panting is the main cooling method for dogs; cats mainly cool by grooming and pant mostly when overheated or stressed.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Dogs and cats can't sweat all over like we do. Their sweat glands are mainly in their paw pads. Dogs cool down mainly by panting. Cats pant only when very hot or stressed, so hot cars and hot days are dangerous for both.",
+     "fix_ja": "犬や猫は、人みたいに全身で汗をかけないの。汗腺は主に肉球にあるよ。犬はおもにハアハアするパンティングで体を冷やすけど、猫がハアハアするのは、とても暑いときや緊張したときだけ。だから、暑い車の中や暑い日は、どちらにもとても危ないんだよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "fix-wrong",
+     "fix": "Dog or cat: sweats on paw pads / dogs cool by panting / cats also groom to cool; a panting cat may be too hot / heatstroke risk",
+     "fix_ja": "",
+     "why": "Merck says cats also cool by panting and drooling, so 'cats groom to cool' alone implies cats never pant to cool. Keep grooming as an addition and note a panting cat may be too hot."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Dog or cat: sweats on paw pads; dogs pant, cats groom to cool; heatstroke risk",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:vt_vacc:0",
+   "lesson": "vt_vacc",
+   "where": "beat 5",
+   "claim": "Non-core dog vaccines include leptospirosis",
+   "why": "Out of date. The 2024 WSAVA guidelines say leptospirosis vaccination should be considered core wherever the disease is endemic, and the 2024 update of the AAHA canine guidelines made leptospirosis a core vaccine for most dogs in North America. Kennel cough and Lyme remain lifestyle/region vaccines.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Lifestyle vaccines for dogs include kennel cough, and Lyme disease where ticks carry it. Leptospirosis, a bacterial disease spread in rat urine and water that can also infect people, depends on area in many countries, but North American guidelines now count it as core for all dogs.",
+     "fix_ja": "犬の暮らし方しだいのワクチンには、ケンネルコフ、それにマダニが運ぶ地域ではライム病のワクチンがあるよ。レプトスピラ症は、ネズミのおしっこや水からうつる細菌の病気で、人にもうつるの。多くの国では地域しだいで決めるけど、北アメリカのガイドラインでは、今はすべての犬のコアワクチンになっているんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Leptospirosis, a bacterial disease spread in rat urine and water that can also infect people, is non-core in some guidelines but now core for all dogs in North America. Kennel cough, and Lyme disease where ticks carry it, are non-core.",
+     "fix_ja": "レプトスピラ症は、ネズミのおしっこや水からうつる細菌の病気で、人にもうつるの。ノンコアとする指針もあるけど、北アメリカでは今、すべての犬のコアワクチンになっているよ。ケンネルコフや、マダニが運ぶ地域でのライム病のワクチンはノンコアなんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Leptospirosis, a bacterial disease spread in rat urine and water that can also infect people, is now counted as core in many places where it is common. Kennel cough and Lyme disease vaccines depend on lifestyle and region.",
+     "fix_ja": "レプトスピラ症は、ネズミのおしっこや水からうつる細菌の病気で、人にもうつるの。この病気がよくある地域では、今はコアワクチンとして扱われることが多いんだ。ケンネルコフやライム病のワクチンは、暮らし方や地域しだいだよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:vt_vacc:1",
+   "lesson": "vt_vacc",
+   "where": "visual 5",
+   "claim": "Non-core dog vaccines: Leptospirosis",
+   "why": "Under 2024 WSAVA (core where endemic) and 2024 AAHA (core for most dogs) guidelines, leptospirosis is no longer simply non-core.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Lifestyle vaccines for dogs include kennel cough, and Lyme disease where ticks carry it. Leptospirosis, a bacterial disease spread in rat urine and water that can also infect people, depends on area in many countries, but North American guidelines now count it as core for all dogs.",
+     "fix_ja": "犬の暮らし方しだいのワクチンには、ケンネルコフ、それにマダニが運ぶ地域ではライム病のワクチンがあるよ。レプトスピラ症は、ネズミのおしっこや水からうつる細菌の病気で、人にもうつるの。多くの国では地域しだいで決めるけど、北アメリカのガイドラインでは、今はすべての犬のコアワクチンになっているんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Leptospirosis, a bacterial disease spread in rat urine and water that can also infect people, is non-core in some guidelines but now core for all dogs in North America. Kennel cough, and Lyme disease where ticks carry it, are non-core.",
+     "fix_ja": "レプトスピラ症は、ネズミのおしっこや水からうつる細菌の病気で、人にもうつるの。ノンコアとする指針もあるけど、北アメリカでは今、すべての犬のコアワクチンになっているよ。ケンネルコフや、マダニが運ぶ地域でのライム病のワクチンはノンコアなんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Title: 'Vaccines that depend on where you live'; Leptospirosis row: 'core in many areas where it is common'",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:vt_vacc:2",
+   "lesson": "vt_vacc",
+   "where": "quiz 3",
+   "claim": "Which of these is a core vaccine for dogs? (wrong option: Leptospirosis)",
+   "why": "Because current WSAVA and AAHA guidelines treat leptospirosis as core in many regions, 'Leptospirosis' can also be a correct answer, so the question has two defensible answers.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Replace the 'Leptospirosis' option with 'Canine influenza' (non-core in all major guidelines); keep 'Canine parvovirus' as the answer.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Replace the 'Leptospirosis' option with 'Canine influenza' (non-core in all current guidelines).",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Replace the 'Leptospirosis' option with 'Canine influenza' (a lifestyle vaccine).",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:vt_vacc:3",
+   "lesson": "vt_vacc",
+   "where": "visual 6",
+   "claim": "FeLV (non-core): often advised for kittens, outdoor cats",
+   "why": "Guidelines disagree on the label: WSAVA treats FeLV as non-core, but the 2020 AAHA/AAFP feline guidelines count FeLV as core for all kittens and cats under 1 year.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Merck reports that the current US feline guidelines count FeLV as core, while Wikipedia's 'Feline vaccination' article (WSAVA) lists it as non-core. The label depends on the guideline, and the fix is accurate."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "FeLV: core for kittens in US guidelines; advised for outdoor cats",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "FeLV: advised for kittens (core for kittens in US guidelines) and outdoor cats",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": []
+}

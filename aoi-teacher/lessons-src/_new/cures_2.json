@@ -1,0 +1,1195 @@
+{
+ "source": "cures.json",
+ "lessons": [
+  {
+   "id": "pq_venom",
+   "ch": "Snakebite",
+   "title": "Snake venom and first aid",
+   "icon": "warn",
+   "blurb": "Cobras, vipers and their venom: what different venoms do to the body, and the right first aid if someone is bitten. This is safety information, so let's get it right.",
+   "blurb_ja": "コブラやクサリヘビと、その毒の話だよ。毒の種類によって体に何が起きるのか、そしてかまれたときの正しい応急手当を学ぼう。大事な安全の知識だから、しっかり覚えてね。",
+   "beats": [
+    {
+     "text": "WHO estimates about 5.4 million snakebites a year, with 1.8 to 2.7 million poisonings and roughly 81,000 to 138,000 deaths. Around three times as many people suffer amputations or other lasting disabilities.",
+     "ja": "WHOの推計では、ヘビにかまれる人は毎年約540万人で、そのうち180万から270万人が毒にやられ、約8万1000人から13万8000人が亡くなっているんだ。手足の切断などの後遺症が残る人は、その約3倍もいるよ。",
+     "visual": {
+      "type": "stat",
+      "big": "5.4M",
+      "label": "snakebites worldwide each year",
+      "sub": "81,000 to 138,000 deaths (WHO)",
+      "emo": "🐍",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "Most dangerous bites come from two snake families: elapids, like cobras, kraits, mambas and sea snakes, and vipers, like rattlesnakes, Russell's vipers and Japan's mamushi and habu.",
+     "ja": "危ないかみ傷のほとんどは、2つのヘビのグループによるものだよ。コブラ、アマガサヘビ、マンバ、ウミヘビなどのコブラ科と、ガラガラヘビ、ラッセルクサリヘビ、日本のマムシやハブなどのクサリヘビ科なんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Elapids",
+        "e": "🐍",
+        "jp": "コブラ科",
+        "ro": "kobura-ka",
+        "kana": "こぶらか",
+        "facts": [
+         "Cobras, kraits",
+         "Mambas, sea snakes",
+         "Often neurotoxic"
+        ],
+        "c": "#b9a4ff"
+       },
+       {
+        "name": "Vipers",
+        "e": "🐍",
+        "jp": "クサリヘビ科",
+        "ro": "kusarihebi-ka",
+        "kana": "くさりへびか",
+        "facts": [
+         "Rattlesnakes",
+         "Mamushi, habu",
+         "Often haemotoxic"
+        ],
+        "c": "#ffd166"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Many elapid venoms are neurotoxic: they block signals from nerves to muscles. Signs include drooping eyelids, blurred vision, and trouble speaking or swallowing. In severe cases the breathing muscles stop.",
+     "ja": "コブラ科の毒の多くは神経毒で、神経から筋肉への信号を止めてしまうんだ。まぶたが下がる、ものがぼやけて見える、話したり飲みこんだりしにくい、といった症状が出るよ。ひどいと、息をする筋肉が止まってしまうんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Neurotoxic venom",
+      "rows": [
+       [
+        "Drooping eyelids",
+        "often an early sign",
+        "#b9a4ff"
+       ],
+       [
+        "Blurred vision",
+        "double vision too",
+        "#5cc8ff"
+       ],
+       [
+        "Speech, swallowing",
+        "become difficult",
+        "#ffd166"
+       ],
+       [
+        "Breathing",
+        "can fail: needs a hospital",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Many viper venoms are haemotoxic and cytotoxic: they stop blood clotting, causing bleeding, and destroy tissue near the bite, with painful swelling and blisters. Real venoms are mixtures, so one snake can do several things.",
+     "ja": "クサリヘビ科の毒の多くは、出血毒と細胞毒なんだ。血が固まらなくなって出血したり、かまれたところの組織がこわれて、痛い腫れや水ぶくれができたりするよ。本物の毒はいろいろ混ざっているから、1匹のヘビがいくつもの害を起こすこともあるんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Neurotoxic",
+      "l1": [
+       "nerves and muscles",
+       "paralysis",
+       "breathing failure",
+       "e.g. kraits, mambas"
+      ],
+      "t2": "Haemo/cytotoxic",
+      "l2": [
+       "blood and tissue",
+       "bleeding",
+       "swelling, blisters",
+       "e.g. most vipers"
+      ]
+     }
+    },
+    {
+     "text": "Not every bite injects venom; a 'dry bite' delivers little or none. But nobody can tell at first, so WHO says every snakebite should be treated as a medical emergency.",
+     "ja": "かまれても毒が入らないこともあって、毒がほとんど入らないかみ方を「ドライバイト」っていうよ。でも最初は見分けられないから、WHOは、ヘビにかまれたら必ず緊急事態として扱うべきだと言っているんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "SOS",
+      "label": "treat every bite as an emergency",
+      "sub": "even if it looks small (WHO)",
+      "emo": "🚑",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "First aid: move away from the snake, stay calm and call emergency services. Take off rings, watches, bracelets and tight clothing near the bite before swelling starts.",
+     "ja": "応急手当だよ。まずヘビから離れて、落ち着いて救急車を呼ぼう。腫れる前に、かまれたところの近くの指輪や時計、ブレスレット、きつい服を外してね。",
+     "visual": {
+      "type": "steps",
+      "title": "First aid: do",
+      "rows": [
+       [
+        "Move away",
+        "out of the snake's reach",
+        "#06d6a0"
+       ],
+       [
+        "Stay calm",
+        "most bites don't kill quickly",
+        "#5cc8ff"
+       ],
+       [
+        "Call for help",
+        "emergency services now",
+        "#ef476f"
+       ],
+       [
+        "Remove rings",
+        "and anything tight",
+        "#ffd166"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Keep the person and the bitten limb as still as possible. Splint the limb like a broken bone and carry or drive them to hospital fast, rather than letting them walk. If they vomit, lay them on their left side.",
+     "ja": "かまれた人と、かまれた手足をできるだけ動かさないで。骨折のときみたいに添え木で固定して、歩かせずに運んだり車に乗せたりして、急いで病院に行こう。吐いたら、左側を下にして横に寝かせてね。",
+     "visual": {
+      "type": "steps",
+      "title": "Keep still, go fast",
+      "rows": [
+       [
+        "Keep still",
+        "movement spreads venom",
+        "#5cc8ff"
+       ],
+       [
+        "Splint the limb",
+        "like a broken bone",
+        "#ffd166"
+       ],
+       [
+        "Transport",
+        "carry or drive; don't walk",
+        "#06d6a0"
+       ],
+       [
+        "If vomiting",
+        "lie on the left side",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Don't cut the bite, suck out venom, tie a tight tourniquet or put ice on it. These don't remove venom and can cause infection, tissue death or loss of a limb. Avoid herbal and traditional remedies.",
+     "ja": "かまれたところを切ったり、毒を吸い出したり、きつくしばったり、氷で冷やしたりしないで。毒は取れないし、感染や組織の壊死、手足を失うことにつながるんだ。薬草や昔ながらの民間療法も避けてね。",
+     "visual": {
+      "type": "steps",
+      "title": "First aid: don't",
+      "rows": [
+       [
+        "Don't cut",
+        "causes damage and infection",
+        "#ef476f"
+       ],
+       [
+        "Don't suck",
+        "removes almost no venom",
+        "#ef476f"
+       ],
+       [
+        "No tourniquet",
+        "can cost the limb",
+        "#ef476f"
+       ],
+       [
+        "No ice",
+        "harms tissue",
+        "#ef476f"
+       ],
+       [
+        "No home remedies",
+        "they delay real care",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "For pain, paracetamol may be given, but not aspirin or ibuprofen, which can make bleeding worse. Don't try to catch or kill the snake; a photo from a safe distance helps doctors choose antivenom.",
+     "ja": "痛みにはパラセタモール、アセトアミノフェンを使うことがあるけど、アスピリンやイブプロフェンはだめだよ。出血がひどくなるかもしれないからね。ヘビを捕まえたり殺したりしないで。安全な距離から撮った写真があると、お医者さんが血清を選ぶ助けになるよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Helpful",
+      "l1": [
+       "paracetamol for pain",
+       "photo from far away",
+       "note colour, pattern"
+      ],
+      "t2": "Harmful",
+      "l2": [
+       "aspirin, ibuprofen",
+       "catching the snake",
+       "killing the snake"
+      ]
+     }
+    },
+    {
+     "text": "Advice varies by region. In Australia, where many dangerous snakes are neurotoxic elapids, first aid adds a firm pressure bandage over the whole limb with a splint. Always follow your local emergency service.",
+     "ja": "地域によってアドバイスが少しちがうんだ。危ないヘビに神経毒のコブラ科が多いオーストラリアでは、手足全体にしっかり圧迫包帯を巻いて添え木もするよ。いつも、その土地の救急サービスの指示に従ってね。",
+     "visual": {
+      "type": "vs",
+      "t1": "Australia",
+      "l1": [
+       "pressure bandage",
+       "whole limb + splint",
+       "mostly elapids"
+      ],
+      "t2": "Everywhere",
+      "l2": [
+       "keep still",
+       "splint the limb",
+       "hospital fast"
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "Which type of venom mainly attacks the nerves and can cause paralysis?",
+     [
+      "haemotoxic",
+      "neurotoxic",
+      "cytotoxic",
+      "antivenom"
+     ],
+     1,
+     "Neurotoxins block nerve signals to muscles."
+    ],
+    [
+     "Which of these is correct snakebite first aid?",
+     [
+      "suck out the venom",
+      "cut across the bite",
+      "put ice on it",
+      "keep still and immobilise the limb"
+     ],
+     3,
+     "Then get to hospital fast."
+    ],
+    [
+     "Why should you remove rings and watches after a bite?",
+     [
+      "the limb may swell",
+      "they attract snakes",
+      "venom sticks to metal",
+      "it lowers fever"
+     ],
+     0,
+     "Swelling can make tight items dangerous."
+    ],
+    [
+     "What is a 'dry bite'?",
+     [
+      "a bite in a desert",
+      "a bite that bleeds a lot",
+      "a bite with little or no venom",
+      "a bite from a sea snake"
+     ],
+     2,
+     "You can't tell at first, so treat every bite as an emergency."
+    ],
+    [
+     "Roughly how many people does WHO estimate die from snakebite each year?",
+     [
+      "about 1,000",
+      "81,000 to 138,000",
+      "5.4 million",
+      "none"
+     ],
+     1,
+     "And about three times as many are left disabled."
+    ]
+   ]
+  },
+  {
+   "id": "pq_antiv",
+   "ch": "Snakebite",
+   "title": "Antivenom, Japan's snakes and the WHO",
+   "icon": "paw",
+   "blurb": "How hospitals treat snakebite, how antivenom is made, Japan's mamushi and habu, and why WHO calls snakebite a neglected tropical disease.",
+   "blurb_ja": "病院でのヘビにかまれたときの治療、血清のつくり方、日本のマムシとハブ、そしてWHOがヘビ咬傷を「顧みられない熱帯病」と呼ぶ理由を学ぼう。",
+   "beats": [
+    {
+     "text": "In hospital, doctors watch for signs of poisoning, often for 24 hours or more, and run blood tests, including clotting tests. If venom is affecting the body, the key treatment is antivenom, given by drip into a vein.",
+     "ja": "病院では、お医者さんが毒の症状が出ないか、24時間以上見守ることが多いよ。血が固まるかを調べる検査などの血液検査もするんだ。毒が体に効いていたら、いちばん大事な治療は抗毒素血清で、点滴で静脈に入れるよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Hospital care",
+      "rows": [
+       [
+        "Observe",
+        "often 24 hours or more",
+        "#5cc8ff"
+       ],
+       [
+        "Blood tests",
+        "clotting, kidneys",
+        "#ffd166"
+       ],
+       [
+        "Antivenom",
+        "by drip into a vein",
+        "#06d6a0"
+       ],
+       [
+        "Support",
+        "breathing help, fluids",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Antivenom is made by giving horses or sheep tiny, safe doses of venom over time. Their immune systems make antibodies, which are collected from their blood plasma and purified.",
+     "ja": "血清は、馬や羊に少しずつ安全な量の毒を与えてつくるんだ。動物の免疫が抗体をつくるから、それを血液の血しょうから集めて、きれいに精製するよ。",
+     "visual": {
+      "type": "steps",
+      "title": "How antivenom is made",
+      "rows": [
+       [
+        "Collect venom",
+        "'milking' the snakes",
+        "#ffd166"
+       ],
+       [
+        "Immunise",
+        "small doses to horses or sheep",
+        "#ff9ecf"
+       ],
+       [
+        "Collect plasma",
+        "rich in antibodies",
+        "#5cc8ff"
+       ],
+       [
+        "Purify",
+        "keep the useful antibodies",
+        "#06d6a0"
+       ],
+       [
+        "Package",
+        "often freeze-dried vials",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "The antibodies grab venom toxins and neutralise them. Monovalent antivenom works against one species; polyvalent works against several. Because it's made from animal proteins, it can cause allergic reactions, so it's given where staff can treat them at once.",
+     "ja": "抗体は毒の成分にくっついて、働けなくするんだ。単価の血清は1種類のヘビに、多価の血清は何種類ものヘビに効くよ。動物のたんぱく質からできているからアレルギー反応が起きることがあって、すぐに対応できる病院で使うんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Monovalent",
+      "l1": [
+       "one species",
+       "snake must be known"
+      ],
+      "t2": "Polyvalent",
+      "l2": [
+       "several species",
+       "useful if unknown"
+      ]
+     }
+    },
+    {
+     "text": "In the 1890s Albert Calmette at the Pasteur Institute made the first commercial antivenom, from horses immunised with Indian cobra venom. In 1901 Vital Brazil in São Paulo made antivenoms for Brazil's snakes.",
+     "ja": "1890年代に、パスツール研究所のアルベール・カルメットが、インドコブラの毒で免疫をつけた馬から、初めて売り出された血清をつくったんだ。1901年には、サンパウロのヴィタル・ブラジルがブラジルのヘビ用の血清をつくったよ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "1890s",
+        "Calmette's cobra antivenom"
+       ],
+       [
+        "1901",
+        "Vital Brazil, São Paulo"
+       ],
+       [
+        "1904",
+        "Japan's first habu antivenom"
+       ],
+       [
+        "2017",
+        "WHO lists snakebite as NTD"
+       ],
+       [
+        "2019",
+        "WHO goal: halve harm by 2030"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Japan's mamushi, Gloydius blomhoffii, is a stout pit viper up to about 80 cm long, found on Hokkaido, Honshu, Shikoku and Kyushu. Bites often happen while farming, picking wild plants or cutting grass.",
+     "ja": "日本のニホンマムシは、ずんぐりしたクサリヘビ科のヘビで、長さは最大80センチくらい。北海道、本州、四国、九州にいるよ。かまれるのは、農作業や山菜とり、草刈りのときが多いんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Mamushi",
+        "e": "🐍",
+        "jp": "蝮",
+        "ro": "mamushi",
+        "kana": "まむし",
+        "facts": [
+         "Pit viper, ≤80 cm",
+         "Japan's main islands",
+         "Hides in grass"
+        ],
+        "c": "#ffd166"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Mamushi venom causes pain and spreading swelling, and can lower platelets and harm the kidneys. In Japan, call 119; hospitals give mamushi antivenom, ideally within about 6 hours, and watch patients for at least a day.",
+     "ja": "マムシの毒は、痛みと広がる腫れを起こして、血小板を減らしたり腎臓を傷めたりすることがあるよ。日本では119番に電話してね。病院ではできれば6時間以内にマムシの血清を使って、少なくとも1日は様子を見るんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "119",
+      "label": "ambulance number in Japan",
+      "sub": "mamushi antivenom, ideally within ~6 hours",
+      "emo": "📞",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "The habu, Protobothrops flavoviridis, lives only in the Amami and Okinawa islands. It's 1 to 2.4 m long, with long fangs and lots of venom. Kitajima Taichi made the first habu antivenom in 1904.",
+     "ja": "ハブは、奄美と沖縄の島々にだけすむヘビだよ。長さは1メートルから2.4メートルで、長い牙とたくさんの毒を持っているんだ。1904年に北島多一が、初めてハブの血清をつくったよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Habu",
+        "e": "🐍",
+        "jp": "波布",
+        "ro": "habu",
+        "kana": "はぶ",
+        "facts": [
+         "1 to 2.4 m long",
+         "Amami and Okinawa",
+         "Active at night"
+        ],
+        "c": "#06d6a0"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Habu bites have fallen sharply, from about 300 a year in the 1970s to about 100 in the 1990s and fewer than 30 by 2015. Thanks to antivenom, deaths are now very rare.",
+     "ja": "ハブにかまれる人は大きく減ったんだ。1970年代は年に約300人、1990年代は約100人、2015年には30人未満になったよ。血清のおかげで、今では亡くなる人はとても少ないんだ。",
+     "visual": {
+      "type": "bars",
+      "title": "Habu bites per year",
+      "rows": [
+       [
+        "1970s",
+        300,
+        "#ef476f",
+        "~300"
+       ],
+       [
+        "1990s",
+        100,
+        "#ffd166",
+        "~100"
+       ],
+       [
+        "2015",
+        30,
+        "#06d6a0",
+        "<30"
+       ]
+      ],
+      "foot": "Antivenom has made deaths very rare"
+     }
+    },
+    {
+     "text": "In June 2017 WHO listed snakebite envenoming as a highest-priority neglected tropical disease. Its 2019 strategy aims to halve deaths and disabilities by 2030, mainly through safe, affordable antivenom.",
+     "ja": "2017年6月、WHOはヘビ咬傷による中毒を、最優先の「顧みられない熱帯病」に加えたんだ。2019年の戦略では、2030年までに死亡と後遺症を半分にすることをめざしていて、そのために安全で手ごろな血清を届けることを大事にしているよ。",
+     "visual": {
+      "type": "stat",
+      "big": "50%",
+      "label": "fewer deaths and disabilities",
+      "sub": "WHO snakebite goal for 2030",
+      "emo": "🎯",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "Prevention: wear boots and long trousers in grass, carry a torch at night, watch where you put your hands, and never handle snakes. Japan also has the yamakagashi, whose bite can cause serious bleeding.",
+     "ja": "予防の方法だよ。草むらでは長ぐつと長ズボンをはいて、夜は懐中電灯を持って、手を置く場所をよく見て、ヘビには絶対に手を出さないこと。日本にはヤマカガシもいて、かまれるとひどい出血が起きることがあるんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "蝮",
+        "mamushi",
+        "Japanese pit viper",
+        "まむし"
+       ],
+       [
+        "ヤマカガシ",
+        "yamakagashi",
+        "tiger keelback snake",
+        "やまかがし"
+       ],
+       [
+        "血清",
+        "kessei",
+        "antivenom (serum)",
+        "けっせい"
+       ],
+       [
+        "毒蛇",
+        "dokuhebi",
+        "venomous snake",
+        "どくへび"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "How is antivenom usually made?",
+     [
+      "by mixing medicinal herbs",
+      "from snake skin",
+      "by immunising horses or sheep with small doses of venom",
+      "from penicillin mould"
+     ],
+     2,
+     "Their antibodies are collected and purified."
+    ],
+    [
+     "Where does the habu live?",
+     [
+      "Hokkaido",
+      "the Amami and Okinawa islands",
+      "all of Honshu",
+      "Kyushu only"
+     ],
+     1,
+     "It's found only in those southern islands."
+    ],
+    [
+     "What did WHO do in June 2017?",
+     [
+      "declared snakebite eradicated",
+      "banned antivenom",
+      "made the first snake vaccine",
+      "listed snakebite envenoming as a neglected tropical disease"
+     ],
+     3,
+     "Its goal is to halve deaths and disabilities by 2030."
+    ],
+    [
+     "Which number do you call for an ambulance in Japan?",
+     [
+      "110",
+      "999",
+      "119",
+      "911"
+     ],
+     2,
+     "110 is the police in Japan."
+    ],
+    [
+     "Why is antivenom given in hospital?",
+     [
+      "it can cause allergic reactions that need fast treatment",
+      "it must be frozen",
+      "it's illegal at home",
+      "it only works at night"
+     ],
+     0,
+     "It's made from animal proteins."
+    ]
+   ]
+  },
+  {
+   "id": "pq_alch",
+   "ch": "Alchemy",
+   "title": "Alchemists and their dreams",
+   "icon": "pot",
+   "blurb": "Gold from lead, a philosopher's stone, an elixir of life: let's explore what alchemists in the Islamic world, Europe, China and Japan dreamed of, and what they really found.",
+   "blurb_ja": "鉛から金、賢者の石、不老不死の霊薬。イスラム世界、ヨーロッパ、中国、日本の錬金術師たちが何を夢見て、本当は何を見つけたのかを探検しよう。",
+   "beats": [
+    {
+     "text": "Alchemy mixed early science, craft and philosophy. Alchemists hoped to turn cheap metals like lead into gold, make a philosopher's stone, and brew an elixir of life to cure illness and hold off death.",
+     "ja": "錬金術は、昔の科学と職人の技と哲学がまざったものなんだ。錬金術師たちは、鉛みたいな安い金属を金に変えたり、賢者の石をつくったり、病気を治して死を遠ざける不老不死の霊薬をつくったりしたいと願っていたよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Alchemy's big dreams",
+      "rows": [
+       [
+        "Transmutation",
+        "turn lead into gold",
+        "#ffd166"
+       ],
+       [
+        "Philosopher's stone",
+        "the substance to do it",
+        "#ef476f"
+       ],
+       [
+        "Elixir of life",
+        "cure disease, delay death",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "The word alchemy comes from Arabic al-kimiya. Western alchemy grew in Greco-Roman Egypt, where Zosimos of Panopolis wrote about it around 300 CE.",
+     "ja": "アルケミー、錬金術という言葉は、アラビア語のアル・キーミヤーから来ているんだ。西洋の錬金術はローマ時代のエジプトで育って、紀元300年ごろにパノポリスのゾシモスが錬金術について書いているよ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "c. 300",
+        "Zosimos writes, Egypt"
+       ],
+       [
+        "800s",
+        "Arabic alchemy flourishes"
+       ],
+       [
+        "1100s",
+        "Arabic books reach Latin Europe"
+       ],
+       [
+        "1500s",
+        "Paracelsus: chemistry for medicine"
+       ],
+       [
+        "1600s",
+        "Boyle and Newton experiment"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Many alchemists believed metals were made of sulfur and mercury in different mixes, so changing the balance might turn a metal into gold. This sulfur-mercury theory is linked to Jabir ibn Hayyan.",
+     "ja": "多くの錬金術師は、金属は硫黄と水銀がいろいろな割合でまざってできていると考えていたんだ。だからその割合を変えれば、金属を金に変えられるかもしれないと思ったんだよ。この「硫黄・水銀説」は、ジャービル・イブン・ハイヤーンと結びつけられているよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Sulfur",
+      "l1": [
+       "the 'burning' part",
+       "dry and hot"
+      ],
+      "t2": "Mercury",
+      "l2": [
+       "the 'metallic' part",
+       "cold and moist"
+      ]
+     }
+    },
+    {
+     "text": "Jabir ibn Hayyan is said to have lived in the 700s. Hundreds of Arabic books carry his name, but many historians think several authors wrote them later. In Latin Europe he was called Geber.",
+     "ja": "ジャービル・イブン・ハイヤーンは、700年代に生きたと言われているよ。彼の名前がついたアラビア語の本は何百冊もあるけど、多くの歴史家は、もっと後に何人もの人が書いたと考えているんだ。ラテン語のヨーロッパでは、ゲベルと呼ばれたよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Jabir ibn Hayyan",
+        "e": "📜",
+        "facts": [
+         "Said to live in 700s",
+         "Latin name: Geber",
+         "Sulfur-mercury idea"
+        ],
+        "c": "#b9a4ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Alchemists in the Islamic world improved lab methods like distillation. Several English words come from Arabic alchemy: alembic, a still; alcohol; alkali; and elixir.",
+     "ja": "イスラム世界の錬金術師たちは、蒸留のような実験の方法を発展させたんだ。英語のいくつかの言葉は、アラビアの錬金術から来ているよ。蒸留器のアレンビック、アルコール、アルカリ、そしてエリクサーなんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Arabic words in English",
+      "rows": [
+       [
+        "alembic",
+        "al-anbiq: a still",
+        "#5cc8ff"
+       ],
+       [
+        "alcohol",
+        "from al-kuhl",
+        "#ffd166"
+       ],
+       [
+        "alkali",
+        "al-qali: plant ashes",
+        "#06d6a0"
+       ],
+       [
+        "elixir",
+        "al-iksir, from Greek xerion",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "In China, alchemy focused on living forever. Outer alchemy made elixirs from minerals like cinnabar, mercury and lead, while inner alchemy refined the body through breathing and meditation.",
+     "ja": "中国の錬金術、錬丹術は、永遠に生きることに集中していたんだ。外丹は、辰砂や水銀、鉛みたいな鉱物から霊薬をつくって、内丹は呼吸や瞑想で体の中をきたえる方法だったよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Outer (waidan)",
+      "l1": [
+       "elixirs from minerals",
+       "cinnabar, mercury",
+       "lead, gold"
+      ],
+      "t2": "Inner (neidan)",
+      "l2": [
+       "breathing",
+       "meditation",
+       "refining the body"
+      ]
+     }
+    },
+    {
+     "text": "Ge Hong's 4th-century book Baopuzi said gold never decays, so eating it might make the body last too. But elixirs with mercury and arsenic were poisonous: five Tang emperors are thought to have died from them.",
+     "ja": "4世紀の葛洪の本『抱朴子』は、金は決してくさらないから、それを飲めば体も長持ちするかもしれないと書いているんだ。でも水銀やヒ素が入った霊薬は毒で、唐の皇帝5人がそれで亡くなったと考えられているよ。",
+     "visual": {
+      "type": "stat",
+      "big": "5",
+      "label": "Tang emperors thought poisoned",
+      "sub": "by mercury and arsenic elixirs, 9th century",
+      "emo": "☠️",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "While seeking elixirs, Chinese alchemists mixed saltpetre, sulfur and charcoal and found gunpowder by the 9th century. Its Chinese name, huoyao, means 'fire medicine'.",
+     "ja": "霊薬を探しているうちに、中国の錬金術師たちは硝石と硫黄と炭をまぜて、9世紀までに火薬を見つけたんだ。中国語の名前「火薬」は、「火の薬」っていう意味なんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "An accidental invention",
+      "rows": [
+       [
+        "Saltpetre",
+        "potassium nitrate",
+        "#eef3ff"
+       ],
+       [
+        "Sulfur",
+        "a yellow mineral",
+        "#ffd166"
+       ],
+       [
+        "Charcoal",
+        "burnt wood",
+        "#8d98b3"
+       ],
+       [
+        "Gunpowder",
+        "huoyao, 'fire medicine'",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Japan has a famous elixir legend. China's first emperor, Qin Shi Huang, sent Xu Fu across the eastern sea to find the elixir of immortality. Legends say he reached Japan, and Shingū in Wakayama has a tomb said to be his.",
+     "ja": "日本にも有名な霊薬の伝説があるよ。中国の最初の皇帝、始皇帝は、不老不死の薬を探しに徐福を東の海へ送ったんだ。徐福は日本にたどり着いたという伝説があって、和歌山県新宮市には徐福の墓と伝えられるものがあるよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Xu Fu",
+        "e": "⛵",
+        "jp": "徐福",
+        "ro": "Jofuku",
+        "kana": "じょふく",
+        "facts": [
+         "Sent by Qin Shi Huang",
+         "Sought immortality",
+         "Legend: reached Japan"
+        ],
+        "c": "#5cc8ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "In Japanese, alchemy is renkinjutsu, 'the art of refining gold', and the philosopher's stone is kenja no ishi. Chinese-style elixir alchemy is rentanjutsu, and furō fushi means never ageing, never dying.",
+     "ja": "日本語では、アルケミーは錬金術、つまり「金をねる術」で、賢者の石は「けんじゃのいし」だよ。中国式の霊薬の錬金術は錬丹術で、不老不死は年をとらず死なないことなんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "錬金術",
+        "renkinjutsu",
+        "alchemy",
+        "れんきんじゅつ"
+       ],
+       [
+        "賢者の石",
+        "kenja no ishi",
+        "philosopher's stone",
+        "けんじゃのいし"
+       ],
+       [
+        "錬丹術",
+        "rentanjutsu",
+        "Chinese elixir alchemy",
+        "れんたんじゅつ"
+       ],
+       [
+        "不老不死",
+        "furō fushi",
+        "eternal youth and life",
+        "ふろうふし"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What was the philosopher's stone supposed to do?",
+     [
+      "cure snakebites",
+      "turn base metals into gold",
+      "make gunpowder",
+      "measure temperature"
+     ],
+     1,
+     "It was alchemy's most famous goal."
+    ],
+    [
+     "Which theory said metals were mixes of sulfur and mercury?",
+     [
+      "the sulfur-mercury theory",
+      "the germ theory",
+      "the cell theory",
+      "the theory of gravity"
+     ],
+     0,
+     "It's linked to the Jabirian writings."
+    ],
+    [
+     "Why were Chinese elixirs of immortality dangerous?",
+     [
+      "they were too sweet",
+      "they were frozen",
+      "they contained mercury and arsenic",
+      "they had no effect at all"
+     ],
+     2,
+     "Several emperors are thought to have died from them."
+    ],
+    [
+     "What did Chinese alchemists discover while seeking elixirs?",
+     [
+      "penicillin",
+      "oxygen",
+      "vaccines",
+      "gunpowder"
+     ],
+     3,
+     "Its name, huoyao, means 'fire medicine'."
+    ],
+    [
+     "What does renkinjutsu mean in Japanese?",
+     [
+      "alchemy",
+      "antivenom",
+      "vaccination",
+      "smallpox"
+     ],
+     0,
+     "Literally 'the art of refining gold'."
+    ]
+   ]
+  },
+  {
+   "id": "pq_chem",
+   "ch": "Alchemy",
+   "title": "From Paracelsus to chemistry",
+   "icon": "molecule",
+   "blurb": "A rebel doctor who brought chemicals into medicine, Newton's secret experiments, and the scientists who turned alchemy into modern chemistry.",
+   "blurb_ja": "化学物質を医学に持ちこんだ型破りなお医者さん、ニュートンの秘密の実験、そして錬金術を近代化学に変えた科学者たちの話だよ。",
+   "beats": [
+    {
+     "text": "Paracelsus, born Theophrastus von Hohenheim in 1493 in what is now Switzerland, was a doctor who said alchemy should make medicines, not gold. He died in Salzburg in 1541.",
+     "ja": "パラケルススは、本名をテオフラストゥス・フォン・ホーエンハイムといって、1493年に今のスイスで生まれたお医者さんだよ。錬金術は金ではなく薬をつくるためにあるべきだと言ったんだ。1541年にザルツブルクで亡くなったよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Paracelsus",
+        "e": "⚗️",
+        "facts": [
+         "Born 1493, Swiss",
+         "Died 1541, Salzburg",
+         "Chemicals as medicine"
+        ],
+        "c": "#ffd166"
+       }
+      ]
+     }
+    },
+    {
+     "text": "He used minerals and metals as medicines, which shocked many doctors of his day. His idea, often summed up as 'the dose makes the poison', is a founding idea of toxicology.",
+     "ja": "彼は鉱物や金属を薬として使って、当時のお医者さんたちをびっくりさせたんだ。「量が毒をつくる」とまとめられる彼の考えは、毒性学の基本の考え方になっているよ。",
+     "visual": {
+      "type": "stat",
+      "big": "Dose",
+      "label": "makes the poison",
+      "sub": "any substance can harm in a big enough amount",
+      "emo": "⚖️",
+      "col": "#b9a4ff"
+     }
+    },
+    {
+     "text": "Syphilis was the frightening new disease of his time. Paracelsus wrote about it in 1530, called the popular guaiac wood cure useless, and used mercury against it.",
+     "ja": "梅毒は、彼の時代の恐ろしい新しい病気だったんだ。パラケルススは1530年に梅毒について本を書いて、人気のあったグアヤク木の治療は役に立たないと言って、水銀を使ったよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Guaiac wood",
+      "l1": [
+       "popular, imported",
+       "Paracelsus: useless"
+      ],
+      "t2": "Mercury",
+      "l2": [
+       "Paracelsus used it",
+       "toxic side effects"
+      ]
+     }
+    },
+    {
+     "text": "Mercury could ease some sores, but it was poisonous, causing drooling, loose teeth and kidney and nerve damage, and it didn't reliably cure syphilis. Real cures came only with Salvarsan and then penicillin.",
+     "ja": "水銀は傷を少しよくすることもあったけど、毒だったんだ。よだれが止まらなくなったり、歯がぐらぐらしたり、腎臓や神経を傷めたりして、しかも梅毒をちゃんと治せなかったよ。本当の治療は、サルバルサン、そしてペニシリンの登場を待つことになったんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Mercury, 1500s",
+      "l1": [
+       "toxic",
+       "unreliable",
+       "used for centuries"
+      ],
+      "t2": "Penicillin today",
+      "l2": [
+       "targets bacteria",
+       "cures syphilis",
+       "safe for most"
+      ]
+     }
+    },
+    {
+     "text": "Isaac Newton, the great physicist, studied alchemy for decades in secret. He wrote and copied about a million words on it, and seems to have hoped to find the philosopher's stone.",
+     "ja": "偉大な物理学者アイザック・ニュートンは、何十年もこっそり錬金術を研究していたんだ。錬金術について約100万語も書いたり写したりしていて、賢者の石を見つけたいと思っていたみたいだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "1M",
+      "label": "words Newton wrote on alchemy",
+      "sub": "written and copied, mostly unpublished",
+      "emo": "✒️",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "His alchemy papers resurfaced at a 1936 auction. Economist John Maynard Keynes bought many of them and called Newton 'the last of the magicians'.",
+     "ja": "ニュートンの錬金術の書類は、1936年のオークションで再び世に出たんだ。経済学者のジョン・メイナード・ケインズがその多くを買って、ニュートンを「最後の魔術師」と呼んだよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Isaac Newton",
+        "e": "🍎",
+        "facts": [
+         "Physicist",
+         "Secret alchemist"
+        ],
+        "c": "#5cc8ff"
+       },
+       {
+        "name": "J. M. Keynes",
+        "e": "📚",
+        "facts": [
+         "Bought papers, 1936",
+         "'Last of magicians'"
+        ],
+        "c": "#ff9ecf"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Robert Boyle's 1661 book, The Sceptical Chymist, challenged the old idea of four elements and argued that matter is made of tiny particles in motion. He trusted careful experiments, yet still thought transmutation might be possible.",
+     "ja": "ロバート・ボイルが1661年に出した本『懐疑的化学者』は、昔からの四元素の考えに疑問を投げかけて、物は動く小さな粒でできていると主張したんだ。ボイルはていねいな実験を大事にしたけど、金属を変えることもできるかもしれないと思っていたよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Old idea",
+      "l1": [
+       "earth, air",
+       "fire, water",
+       "four elements"
+      ],
+      "t2": "Boyle, 1661",
+      "l2": [
+       "tiny particles",
+       "in motion",
+       "test by experiment"
+      ]
+     }
+    },
+    {
+     "text": "In France, Antoine Lavoisier weighed everything precisely and showed that mass is conserved in chemical reactions. He named oxygen in 1778 and recognised hydrogen as an element in 1783.",
+     "ja": "フランスのアントワーヌ・ラボアジエは、何でも正確に重さをはかって、化学反応では質量が保存されることを示したんだ。1778年に酸素を名づけて、1783年には水素を元素だと認めたよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Lavoisier's big ideas",
+      "rows": [
+       [
+        "Weigh everything",
+        "precise measurements",
+        "#5cc8ff"
+       ],
+       [
+        "Mass is conserved",
+        "nothing lost in reactions",
+        "#06d6a0"
+       ],
+       [
+        "Oxygen",
+        "named in 1778",
+        "#ef476f"
+       ],
+       [
+        "Hydrogen",
+        "an element, 1783",
+        "#ffd166"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "His 1789 textbook listed 33 substances he couldn't break down as elements, replacing earth, air, fire and water. He's often called the father of modern chemistry. He was guillotined in 1794, during the French Revolution.",
+     "ja": "1789年の教科書で、彼はそれ以上分けられない33の物質を元素として並べて、土・空気・火・水の考えに置きかえたんだ。近代化学の父とよく呼ばれているよ。フランス革命のさなか、1794年に処刑されてしまったんだ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "1530",
+        "Paracelsus writes on syphilis"
+       ],
+       [
+        "1661",
+        "Boyle: The Sceptical Chymist"
+       ],
+       [
+        "1778",
+        "Lavoisier names oxygen"
+       ],
+       [
+        "1789",
+        "Lavoisier lists 33 elements"
+       ],
+       [
+        "1794",
+        "Lavoisier is executed"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Turning one element into another is possible, but with nuclear physics, not chemistry. In 1980 Glenn Seaborg's team turned bismuth into several thousand gold atoms, and in 2025 CERN reported fleeting gold made from lead. Far too costly to get rich!",
+     "ja": "元素を別の元素に変えることは、実はできるんだ。でもそれは化学じゃなくて原子核物理学の力なんだよ。1980年にグレン・シーボーグのチームがビスマスから金の原子を数千個つくって、2025年にはセルンが鉛から一瞬だけ金ができたと発表したよ。でもお金がかかりすぎて、お金持ちにはなれないね！",
+     "visual": {
+      "type": "vs",
+      "t1": "Alchemists",
+      "l1": [
+       "chemical recipes",
+       "never made gold"
+      ],
+      "t2": "Nuclear physics",
+      "l2": [
+       "1980: bismuth to gold",
+       "2025: lead to gold",
+       "tiny, costly traces"
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "Which treatment did Paracelsus use against syphilis?",
+     [
+      "penicillin",
+      "antivenom",
+      "mercury",
+      "cowpox"
+     ],
+     2,
+     "It was toxic and didn't reliably cure it."
+    ],
+    [
+     "What does 'the dose makes the poison' mean?",
+     [
+      "any substance can harm in a large enough amount",
+      "only metals are poisons",
+      "poisons can never be medicines",
+      "doses don't matter"
+     ],
+     0,
+     "It's a founding idea of toxicology."
+    ],
+    [
+     "Who called Newton 'the last of the magicians'?",
+     [
+      "Robert Boyle",
+      "Antoine Lavoisier",
+      "Paracelsus",
+      "John Maynard Keynes"
+     ],
+     3,
+     "Keynes bought many of Newton's alchemy papers in 1936."
+    ],
+    [
+     "What did Lavoisier show?",
+     [
+      "lead turns into gold",
+      "mass is conserved in chemical reactions",
+      "the four elements are real",
+      "mercury cures syphilis"
+     ],
+     1,
+     "He weighed everything precisely."
+    ],
+    [
+     "What did Boyle's The Sceptical Chymist (1661) challenge?",
+     [
+      "vaccines",
+      "the old idea of four elements",
+      "penicillin",
+      "the germ theory"
+     ],
+     1,
+     "He argued matter is made of tiny particles."
+    ]
+   ]
+  }
+ ]
+}

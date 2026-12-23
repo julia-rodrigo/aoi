@@ -189,7 +189,7 @@ LESSONS = [
    {"say": "For 'X is Y', use X は Y です. です at the end is the polite 'is'.", "ex": "order6"}],
   "quiz": [
    ["Where does the verb go in a Japanese sentence?", ["At the end", "At the start", "Right after the subject", "Anywhere"], 0,
-    "The verb (or です) comes last; everything else comes before it."],
+    "The verb (or です) comes last; only little ending words like か can follow it."],
    ["In 私はラーメンを食べます, what does を mark?", ["The thing being eaten", "The topic", "The time", "A question"], 0,
     "を marks the object: the thing the action is done to."],
    ["Which is natural Japanese for 'I'm going to the station'?", ["駅に行きます", "行きます駅に", "に駅行きます", "駅行きますに"], 0,
@@ -283,10 +283,10 @@ LESSONS = [
   "beats": [
    {"say": "To ask someone to do something, use the て-form plus ください.", "ex": "r_matte"},
    {"say": "ru-verbs make the て-form by swapping る for て.", "ex": "r_mite"},
-   {"say": "u-verbs change by their last sound. 行く is the one exception: 行って.", "chart": ["teform", [1, 4, 6, 7, 8, 9], "both"]},
+   {"say": "u-verbs change by their last sound. 行く is the big exception: 行って.", "chart": ["teform", [1, 4, 6, 7, 8, 9], "both"]},
    {"say": "To invite, ask in the negative with ませんか: won't you?", "ex": "r_masenka"},
    {"say": "ましょう means 'let's'.", "ex": "r_mashou"},
-   {"say": "With friends, the casual 'let's' ends in おう or よう.", "ex": "r_ikou"}],
+   {"say": "With friends, the casual 'let's' ends in -ō or -yō: 行こう, 食べよう.", "ex": "r_ikou"}],
   "quiz": [
    ["て-form of 飲む (to drink)?", ["飲んで", "飲みて", "飲って", "飲いて"], 0, "む, ぶ, ぬ → んで."],
    ["て-form of 行く (to go)?", ["行って", "行いて", "行きて", "行んで"], 0, "行く is the exception to く → いて."],

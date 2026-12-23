@@ -1,0 +1,2746 @@
+{
+ "section": {
+  "id": "cures",
+  "key": "cure",
+  "title": "Plagues & Cures",
+  "tag": "Plagues & cures",
+  "icon": "molecule",
+  "blurb": "Famous diseases and the cures that beat them: syphilis, penicillin, smallpox and snakebite, how doctors prevent and treat them today, and how alchemy grew into chemistry."
+ },
+ "append_to": null,
+ "lessons": [
+  {
+   "id": "pq_syph",
+   "ch": "Syphilis",
+   "title": "Syphilis: the germ and its stages",
+   "icon": "cell",
+   "blurb": "Syphilis is an old disease that's still common today. Let's meet the germ behind it, learn how it spreads, and follow its stages.",
+   "blurb_ja": "梅毒は昔からある病気だけど、今もよく見られるんだ。原因の細菌、うつり方、そして病気の段階を順番に見ていこう。",
+   "beats": [
+    {
+     "text": "Syphilis is a sexually transmitted infection, or STI, caused by a corkscrew-shaped bacterium called Treponema pallidum. It's preventable, and it's curable with antibiotics.",
+     "ja": "梅毒は性感染症、STIのひとつで、トレポネーマ・パリダムという、コルク抜きみたいならせん形の細菌が原因なんだ。予防できるし、抗生物質で治せる病気だよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Treponema pallidum",
+        "e": "🦠",
+        "jp": "梅毒",
+        "ro": "baidoku",
+        "kana": "ばいどく",
+        "facts": [
+         "Spiral bacterium",
+         "Causes syphilis",
+         "Curable with drugs"
+        ],
+        "c": "#ff9ecf"
+       }
+      ]
+     }
+    },
+    {
+     "text": "It spreads mainly through direct contact with a syphilis sore during vaginal, anal or oral sex. It can also pass from a pregnant person to the baby, or through shared needles, but not via toilet seats or shared cups.",
+     "ja": "おもに、性行為のときに梅毒の傷に直接ふれることでうつるよ。妊娠中にお母さんから赤ちゃんにうつったり、注射針の使い回しでうつったりもするんだ。でも、トイレの便座やコップの共用ではうつらないよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Can spread it",
+      "l1": [
+       "sex with a sore",
+       "pregnancy",
+       "shared needles"
+      ],
+      "t2": "Doesn't spread",
+      "l2": [
+       "toilet seats",
+       "door handles",
+       "pools or baths",
+       "shared cups"
+      ]
+     }
+    },
+    {
+     "text": "WHO estimates that 8 million adults aged 15 to 49 caught syphilis worldwide in 2022. Many people have no symptoms or don't notice them, which helps it spread.",
+     "ja": "WHOの推計では、2022年に世界で15歳から49歳の大人800万人が梅毒にかかったんだ。症状がなかったり、気づかなかったりする人が多いから、広がりやすいんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "8M",
+      "label": "adults newly infected in 2022",
+      "sub": "WHO estimate, ages 15 to 49, worldwide",
+      "emo": "🌍",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "In Japan, reported cases rose from about 600 in 2010 to over 10,000 in 2022. In 2023 there were 14,906, the most since the current counting system began in 1999.",
+     "ja": "日本では、報告数が2010年の約600件から、2022年には1万件をこえたんだ。2023年は1万4906人で、1999年に今の集計方法になってから最多になったよ。",
+     "visual": {
+      "type": "bars",
+      "title": "Syphilis reports in Japan",
+      "rows": [
+       [
+        "2010",
+        600,
+        "#8d98b3",
+        "~600"
+       ],
+       [
+        "2022",
+        10000,
+        "#ffd166",
+        "10,000+"
+       ],
+       [
+        "2023",
+        14906,
+        "#ef476f",
+        "14,906"
+       ],
+       [
+        "2024 (preliminary)",
+        14663,
+        "#ff9ecf",
+        "14,663"
+       ]
+      ],
+      "foot": "Current counting system since 1999"
+     }
+    },
+    {
+     "text": "Without treatment, syphilis moves through stages: primary, secondary, latent and tertiary. Symptoms can come and go, so feeling better doesn't mean the infection is gone.",
+     "ja": "治療しないと、梅毒は1期、2期、潜伏期、3期と段階を進んでいくよ。症状は出たり消えたりするから、よくなったように感じても、感染が消えたわけじゃないんだ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "~3 wks",
+        "Primary: a painless sore (chancre)"
+       ],
+       [
+        "≤3 mo",
+        "Secondary: rash, fever, glands"
+       ],
+       [
+        "years",
+        "Latent: often no symptoms at all"
+       ],
+       [
+        "decades",
+        "Tertiary: heart, brain, organs"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Primary syphilis: usually about 3 weeks after infection, a firm, round, usually painless sore called a chancre appears where the germ got in. It heals by itself, but the germ stays.",
+     "ja": "1期梅毒では、ふつう感染から3週間くらいで、細菌が入ったところに、硬くて丸い、たいてい痛くない傷ができるよ。これを硬性下疳、シャンカーっていうんだ。自然に治るけど、細菌は体に残っているよ。",
+     "visual": {
+      "type": "stat",
+      "big": "~3 wks",
+      "label": "until the first sore appears",
+      "sub": "can take longer; often painless and unnoticed",
+      "emo": "⏳",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "Secondary syphilis: a rash that usually doesn't itch, often on the palms of the hands and soles of the feet. There may also be fever, tiredness, swollen glands and patchy hair loss.",
+     "ja": "2期梅毒では、たいていかゆくない発疹が、手のひらや足の裏によく出るよ。熱、だるさ、リンパ節の腫れ、まだらな脱毛が出ることもあるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Secondary syphilis signs",
+      "rows": [
+       [
+        "Rash",
+        "palms and soles, not itchy",
+        "#ff9ecf"
+       ],
+       [
+        "Flu-like",
+        "fever, headache, tiredness",
+        "#ffd166"
+       ],
+       [
+        "Swollen glands",
+        "lymph nodes",
+        "#5cc8ff"
+       ],
+       [
+        "Patchy hair loss",
+        "scalp, beard, eyebrows",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Latent syphilis: the signs disappear, and there may be no symptoms for years. But the germ is still in the body, a blood test can still find it, and treatment is still needed.",
+     "ja": "潜伏梅毒では、症状が消えて、何年も何もないことがあるよ。でも細菌はまだ体の中にいて、血液検査で見つけられるし、治療もやっぱり必要なんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "What you see",
+      "l1": [
+       "no sores",
+       "no rash",
+       "feels healthy"
+      ],
+      "t2": "What's true",
+      "l2": [
+       "germ still inside",
+       "blood test finds it",
+       "treatment needed"
+      ]
+     }
+    },
+    {
+     "text": "Untreated, syphilis can turn tertiary years or decades later, damaging the heart, blood vessels, brain, nerves, eyes and bones. It can reach the brain, eyes or ears at any stage.",
+     "ja": "治療しないと、何年も何十年もたってから3期梅毒になって、心臓や血管、脳、神経、目、骨を傷つけることがあるよ。脳や目や耳には、どの段階でも広がる可能性があるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "What late syphilis can harm",
+      "rows": [
+       [
+        "Heart and vessels",
+        "e.g. aortic aneurysm",
+        "#ef476f"
+       ],
+       [
+        "Brain and nerves",
+        "neurosyphilis, dementia",
+        "#b9a4ff"
+       ],
+       [
+        "Eyes and ears",
+        "ocular syphilis, otosyphilis",
+        "#5cc8ff"
+       ],
+       [
+        "Bones and organs",
+        "many body systems",
+        "#ffd166"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "In pregnancy, untreated or late-treated syphilis leads to harm in 50 to 80% of cases, such as stillbirth or a baby born with syphilis. That's why WHO says every pregnant woman should be tested at her first prenatal visit.",
+     "ja": "妊娠中に梅毒を治療しなかったり、治療が遅れたりすると、50から80％で死産や先天梅毒など赤ちゃんに悪い影響が出るんだ。だからWHOは、妊婦さんは最初の妊婦健診で検査を受けるべきだと言っているよ。",
+     "visual": {
+      "type": "stat",
+      "big": "50-80%",
+      "label": "pregnancies harmed if untreated",
+      "sub": "WHO: test at the first prenatal visit",
+      "emo": "🤰",
+      "col": "#ff9ecf"
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What causes syphilis?",
+     [
+      "a virus",
+      "Treponema pallidum, a bacterium",
+      "a fungus",
+      "a parasitic worm"
+     ],
+     1,
+     "Syphilis is caused by the spiral bacterium Treponema pallidum."
+    ],
+    [
+     "What is a chancre?",
+     [
+      "the usually painless first sore",
+      "a rash on the palms",
+      "a heart problem",
+      "a type of blood test"
+     ],
+     0,
+     "The chancre is the sign of primary syphilis."
+    ],
+    [
+     "Where does the secondary-stage rash often appear?",
+     [
+      "only on the face",
+      "inside the ears",
+      "on the palms and soles",
+      "nowhere on the skin"
+     ],
+     2,
+     "It's usually not itchy and often on palms and soles."
+    ],
+    [
+     "In latent syphilis…",
+     [
+      "the infection has cured itself",
+      "the person is immune",
+      "a chancre always shows",
+      "there may be no symptoms, but the germ is still there"
+     ],
+     3,
+     "A blood test can still find it, and it still needs treatment."
+    ],
+    [
+     "How many syphilis cases did Japan report in 2023, a record?",
+     [
+      "about 600",
+      "14,906",
+      "1,490",
+      "149,060"
+     ],
+     1,
+     "The most since the current system began in 1999."
+    ]
+   ]
+  },
+  {
+   "id": "pq_syphrx",
+   "ch": "Syphilis",
+   "title": "Syphilis: tests, cure and prevention",
+   "icon": "steth",
+   "blurb": "How doctors find syphilis, how a penicillin injection cures it, and the simple steps that prevent it. Plus a little history, from mercury to Salvarsan.",
+   "blurb_ja": "お医者さんが梅毒をどうやって見つけるか、ペニシリンの注射でどう治すか、そして予防の方法を学ぼう。水銀からサルバルサンまでの歴史もちょっと紹介するよ。",
+   "beats": [
+    {
+     "text": "The only way to know if you have syphilis is a test. A doctor or nurse asks about symptoms, checks for sores and rashes, may swab a sore, and takes a blood sample.",
+     "ja": "梅毒かどうか知る方法は、検査だけなんだ。お医者さんや看護師さんが症状を聞いて、傷や発疹がないか見て、傷の液を綿棒でとったり、血液をとったりするよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Getting tested",
+      "rows": [
+       [
+        "Talk",
+        "history and any symptoms",
+        "#5cc8ff"
+       ],
+       [
+        "Look",
+        "check for sores or a rash",
+        "#ffd166"
+       ],
+       [
+        "Swab",
+        "fluid from a sore, if any",
+        "#ff9ecf"
+       ],
+       [
+        "Blood test",
+        "the main way to diagnose",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Blood tests come in two kinds. Treponemal tests usually stay positive for life, even after a cure. Non-treponemal tests, like RPR, fall after treatment, so they're used to check the cure worked.",
+     "ja": "血液検査には2種類あるよ。トレポネーマ検査は、治ったあとも一生陽性のままのことが多いんだ。RPRみたいな非トレポネーマ検査は治療すると下がるから、治ったかどうかの確認に使うよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Treponemal",
+      "l1": [
+       "e.g. TPPA, TPHA, EIA",
+       "positive for life",
+       "past or present"
+      ],
+      "t2": "Non-treponemal",
+      "l2": [
+       "e.g. RPR, VDRL",
+       "falls after a cure",
+       "used for follow-up"
+      ]
+     }
+    },
+    {
+     "text": "Rapid tests can give a result in minutes, so treatment can start at the same visit. WHO says people at higher risk should test at least once a year, and pregnant women at their first prenatal visit.",
+     "ja": "迅速検査なら数分で結果がわかるから、その日のうちに治療を始められるんだ。WHOは、リスクの高い人は少なくとも年に1回、妊婦さんは最初の妊婦健診で検査を受けるよう勧めているよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Who should get tested",
+      "rows": [
+       [
+        "Anyone with symptoms",
+        "sores, rash, or a partner's diagnosis",
+        "#ef476f"
+       ],
+       [
+        "Higher risk",
+        "at least once a year (WHO)",
+        "#ffd166"
+       ],
+       [
+        "Pregnant women",
+        "at the first prenatal visit",
+        "#ff9ecf"
+       ],
+       [
+        "Rapid tests",
+        "results in minutes",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "In Japan, public health centres, called hokenjo, offer syphilis tests free and anonymously. In the UK, sexual health clinics test for free on the NHS, and self-test kits are also available.",
+     "ja": "日本では、保健所で梅毒の検査を無料・匿名で受けられるよ。イギリスでは、性感染症のクリニックでNHSの無料検査が受けられて、自分で検体をとるキットもあるんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "保健所",
+        "hokenjo",
+        "public health centre",
+        "ほけんじょ"
+       ],
+       [
+        "梅毒",
+        "baidoku",
+        "syphilis",
+        "ばいどく"
+       ],
+       [
+        "検査",
+        "kensa",
+        "test, examination",
+        "けんさ"
+       ],
+       [
+        "性感染症",
+        "seikansenshō",
+        "STI",
+        "せいかんせんしょう"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Syphilis is cured with antibiotics. WHO's first choice is benzathine penicillin G, a long-acting penicillin injected into a muscle. Early syphilis is usually cured with a single injection.",
+     "ja": "梅毒は抗生物質で治るよ。WHOがいちばんに勧めるのは、ベンザチンペニシリンGっていう、長く効くペニシリンの筋肉注射なんだ。早い段階の梅毒は、ふつう1回の注射で治るよ。",
+     "visual": {
+      "type": "stat",
+      "big": "1 shot",
+      "label": "usually cures early syphilis",
+      "sub": "benzathine penicillin G, into a muscle",
+      "emo": "💉",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "Later stages need more doses, usually weekly for three weeks, and syphilis of the brain is treated in hospital through a vein. People allergic to penicillin may get doxycycline, but in pregnancy WHO recommends only penicillin, which also protects the baby.",
+     "ja": "もっと進んだ段階では、ふつう週1回を3週間と注射の回数が増えて、脳の梅毒は入院して静脈から治療するよ。ペニシリンアレルギーの人にはドキシサイクリンを使うことがあるけど、妊娠中にWHOが勧めるのはペニシリンだけなんだ。赤ちゃんも守ってくれるからだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Treatment by stage (WHO)",
+      "rows": [
+       [
+        "Early syphilis",
+        "one penicillin injection",
+        "#06d6a0"
+       ],
+       [
+        "Late or unknown stage",
+        "once a week for 3 weeks",
+        "#ffd166"
+       ],
+       [
+        "Neurosyphilis",
+        "penicillin into a vein, hospital",
+        "#b9a4ff"
+       ],
+       [
+        "Pregnancy",
+        "penicillin only; protects baby",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "For decades Japan didn't use the long-acting shot and treated syphilis with penicillin-type pills taken for weeks. Japan approved the shot in 2021, and it went on sale in 2022.",
+     "ja": "日本では何十年も長く効く注射が使われていなくて、ペニシリン系の飲み薬を何週間も飲んで治療していたんだ。日本で注射が承認されたのは2021年で、2022年に発売されたよ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "before",
+        "Japan: penicillin-type pills"
+       ],
+       [
+        "2021",
+        "Japan approves the shot"
+       ],
+       [
+        "2022",
+        "The shot goes on sale in Japan"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Within a day of starting treatment, some people get fever, headache and aching muscles as the germs die. Follow-up blood tests check the cure. You can catch syphilis again: there's no lasting immunity.",
+     "ja": "治療を始めて1日以内に、細菌が死ぬことで熱や頭痛、筋肉の痛みが出る人もいるよ。治ったかどうかは、あとの血液検査で確かめるんだ。梅毒は、また感染することがあるよ。ずっと続く免疫はできないんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "After treatment",
+      "rows": [
+       [
+        "First 24 hours",
+        "flu-like reaction can occur",
+        "#ffd166"
+       ],
+       [
+        "Follow-up tests",
+        "blood tests over months",
+        "#5cc8ff"
+       ],
+       [
+        "Partners",
+        "tested and treated too",
+        "#ff9ecf"
+       ],
+       [
+        "No immunity",
+        "you can catch it again",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Prevention: use condoms correctly every time, though sores outside the area a condom covers can still spread it. Test regularly if at risk, tell partners, and avoid sex until 2 weeks after you both finish treatment.",
+     "ja": "予防の方法だよ。毎回コンドームを正しく使うこと。ただ、コンドームでおおわれていない場所の傷からもうつることがあるんだ。リスクがあるなら定期的に検査して、パートナーにも伝えて、2人とも治療が終わってから2週間は性行為をしないでね。",
+     "visual": {
+      "type": "steps",
+      "title": "Preventing syphilis",
+      "rows": [
+       [
+        "Condoms",
+        "every time, used correctly",
+        "#06d6a0"
+       ],
+       [
+        "Regular tests",
+        "if you're at higher risk",
+        "#5cc8ff"
+       ],
+       [
+        "Tell partners",
+        "so they get tested and treated",
+        "#ffd166"
+       ],
+       [
+        "Wait 2 weeks",
+        "after both finish treatment (NHS)",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Syphilis swept Europe from 1495, and for centuries doctors used toxic mercury. Paul Ehrlich's lab, with Japan's Sahachiro Hata, introduced Salvarsan in 1910. Penicillin took over from 1943.",
+     "ja": "梅毒は1495年からヨーロッパに広がって、何百年もお医者さんは毒のある水銀を使っていたんだ。1910年に、パウル・エールリヒの研究室が、日本の秦佐八郎と一緒にサルバルサンを出したよ。1943年からはペニシリンが主役になったんだ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "1495",
+        "Outbreak in Naples, Italy"
+       ],
+       [
+        "1500s",
+        "Mercury treatments, toxic"
+       ],
+       [
+        "1905",
+        "The germ is identified, Berlin"
+       ],
+       [
+        "1910",
+        "Salvarsan: Ehrlich and Hata"
+       ],
+       [
+        "1913",
+        "Noguchi finds it in the brain"
+       ],
+       [
+        "1943",
+        "Penicillin cures syphilis"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What is WHO's first-choice treatment for syphilis?",
+     [
+      "antiviral pills",
+      "rest and fluids only",
+      "a benzathine penicillin G injection",
+      "surgery"
+     ],
+     2,
+     "A long-acting penicillin injected into a muscle."
+    ],
+    [
+     "Which blood test usually stays positive for life, even after a cure?",
+     [
+      "a treponemal test, like TPPA",
+      "RPR",
+      "a blood sugar test",
+      "a pregnancy test"
+     ],
+     0,
+     "That's why RPR is used to check the cure."
+    ],
+    [
+     "Where can you get a free, anonymous syphilis test in Japan?",
+     [
+      "a post office",
+      "a bank",
+      "a train station",
+      "a public health centre (hokenjo)"
+     ],
+     3,
+     "Hokenjo offer free, anonymous tests."
+    ],
+    [
+     "Who worked with Paul Ehrlich on Salvarsan?",
+     [
+      "Hideyo Noguchi",
+      "Sahachiro Hata",
+      "Alexander Fleming",
+      "Edward Jenner"
+     ],
+     1,
+     "Salvarsan came out in 1910."
+    ],
+    [
+     "After syphilis is cured, can you catch it again?",
+     [
+      "No, you're immune for life",
+      "Only after 50 years",
+      "Yes, there's no lasting immunity",
+      "Only from food"
+     ],
+     2,
+     "Reinfection is possible, so prevention still matters."
+    ]
+   ]
+  },
+  {
+   "id": "pq_pen",
+   "ch": "Penicillin",
+   "title": "Penicillin: the mould that changed medicine",
+   "icon": "molecule",
+   "blurb": "A mouldy dish in London became the first great antibiotic. Let's see how penicillin was found, made in bulk, how it kills bacteria, and how to keep it working.",
+   "blurb_ja": "ロンドンのカビの生えたお皿から、最初の偉大な抗生物質が生まれたんだ。ペニシリンの発見、大量生産、細菌をやっつけるしくみ、そして効き目を守る方法を学ぼう。",
+   "beats": [
+    {
+     "text": "In 1928, at St Mary's Hospital in London, Alexander Fleming noticed that a mould on a dish of Staphylococcus bacteria had killed the bacteria around it. He named the substance penicillin.",
+     "ja": "1928年、ロンドンのセント・メアリー病院で、アレクサンダー・フレミングは、ブドウ球菌を育てていたお皿に生えたカビのまわりで、細菌が死んでいることに気づいたんだ。彼はその物質をペニシリンと名づけたよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Alexander Fleming",
+        "e": "🔬",
+        "facts": [
+         "Scottish doctor",
+         "St Mary's, London",
+         "Found penicillin 1928"
+        ],
+        "c": "#5cc8ff"
+       },
+       {
+        "name": "Penicillium mould",
+        "e": "🍞",
+        "jp": "青カビ",
+        "ro": "aokabi",
+        "kana": "あおかび",
+        "facts": [
+         "Now P. rubens",
+         "Makes penicillin"
+        ],
+        "c": "#06d6a0"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Fleming published in 1929, but penicillin was hard to purify. In 1939 at Oxford, Howard Florey and Ernst Chain led a team, including Norman Heatley, that learned to extract, purify and store it.",
+     "ja": "フレミングは1929年に発表したけど、ペニシリンは精製するのが難しかったんだ。1939年、オックスフォード大学でハワード・フローリーとエルンスト・チェーンがチームを率いて、ノーマン・ヒートリーたちと一緒に、取り出して精製して保存する方法を見つけたよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Howard Florey",
+        "e": "🧪",
+        "facts": [
+         "Australian scientist",
+         "Led the Oxford team"
+        ],
+        "c": "#ffd166"
+       },
+       {
+        "name": "Ernst Chain",
+        "e": "⚗️",
+        "facts": [
+         "German-born chemist",
+         "Revived Fleming's work"
+        ],
+        "c": "#ff9ecf"
+       },
+       {
+        "name": "Norman Heatley",
+        "e": "🛠️",
+        "facts": [
+         "Built the equipment",
+         "Scaled up extraction"
+        ],
+        "c": "#b9a4ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "On 25 May 1940, they gave eight mice deadly bacteria, then treated four with penicillin. By early the next morning all four untreated mice were dead, while the treated mice were still alive.",
+     "ja": "1940年5月25日、チームは8匹のネズミに危ない細菌を注射して、そのうち4匹にペニシリンを与えたんだ。次の朝、治療しなかった4匹はみんな死んでしまったけど、治療したネズミは生きていたよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "No penicillin",
+      "l1": [
+       "4 mice",
+       "all dead by morning"
+      ],
+      "t2": "With penicillin",
+      "l2": [
+       "4 mice",
+       "still alive",
+       "'a miracle'"
+      ]
+     }
+    },
+    {
+     "text": "In 1941 an Oxford policeman, Albert Alexander, with a severe infection, began to recover on penicillin. But supplies ran out, even after reusing penicillin from his urine, and he died. Children, needing smaller doses, were treated next.",
+     "ja": "1941年、ひどい感染症になったオックスフォードの警察官、アルバート・アレクサンダーさんは、ペニシリンでよくなり始めたんだ。でも、尿からペニシリンを回収して使い直しても足りなくて、亡くなってしまったよ。そのあとは、少ない量ですむ子どもたちが治療されたんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "The first patients, 1941",
+      "rows": [
+       [
+        "February",
+        "Albert Alexander starts to recover",
+        "#06d6a0"
+       ],
+       [
+        "Supply runs out",
+        "even reused from urine",
+        "#ef476f"
+       ],
+       [
+        "March",
+        "he relapses and dies",
+        "#8d98b3"
+       ],
+       [
+        "Next",
+        "children, who need less, recover",
+        "#5cc8ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Wartime Britain couldn't make enough, so work moved to the US. A government lab in Peoria, Illinois, boosted yields with corn steep liquor, firms grew mould in huge tanks, and output soared. Fleming, Florey and Chain shared the 1945 Nobel Prize.",
+     "ja": "戦争中のイギリスでは十分につくれなかったから、研究はアメリカに移ったんだ。イリノイ州ピオリアの政府の研究所が、とうもろこしの浸漬液で収量を増やして、会社が巨大なタンクでカビを育てて、生産量が一気に増えたよ。フレミング、フローリー、チェーンは1945年にノーベル賞を一緒に受賞したんだ。",
+     "visual": {
+      "type": "bars",
+      "title": "US penicillin output",
+      "rows": [
+       [
+        "1943",
+        21,
+        "#8d98b3",
+        "21 bn"
+       ],
+       [
+        "1944",
+        1663,
+        "#ffd166",
+        "1,663 bn"
+       ],
+       [
+        "1945 (estimate)",
+        6852,
+        "#06d6a0",
+        "6,852 bn"
+       ]
+      ],
+      "foot": "Billions of units per year"
+     }
+    },
+    {
+     "text": "Japan made its own penicillin from 1944, after reading about the Oxford work in a German journal. It was called hekiso, after its blue colour, and by 1948 Japan made all it needed.",
+     "ja": "日本は、オックスフォードの研究をドイツの雑誌で知って、1944年から自分たちでペニシリンをつくったんだ。その色から碧素と呼ばれたよ。1948年には、日本は必要な分を全部自分でつくれるようになったんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "碧素",
+        "hekiso",
+        "Japan's wartime drug",
+        "へきそ"
+       ],
+       [
+        "抗生物質",
+        "kōsei busshitsu",
+        "antibiotic",
+        "こうせいぶっしつ"
+       ],
+       [
+        "細菌",
+        "saikin",
+        "bacteria",
+        "さいきん"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Bacteria are wrapped in a tough cell wall. Penicillin stops them building it properly, so growing bacteria burst. Human cells have no cell wall, which is why penicillin can target bacteria.",
+     "ja": "細菌は、丈夫な細胞壁に包まれているんだ。ペニシリンは細胞壁をうまく作れなくするから、増えようとする細菌は破れてしまうよ。人間の細胞には細胞壁がないから、ペニシリンは細菌だけをねらえるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "How penicillin works",
+      "rows": [
+       [
+        "Bacterium grows",
+        "needs to build more cell wall",
+        "#5cc8ff"
+       ],
+       [
+        "Penicillin blocks",
+        "the wall-building enzymes",
+        "#ffd166"
+       ],
+       [
+        "Wall weakens",
+        "the bacterium bursts",
+        "#ef476f"
+       ],
+       [
+        "Human cells",
+        "no cell wall, so unaffected",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Some people are allergic to penicillin, with a rash, swelling or, rarely, anaphylaxis, an emergency. In the US about 10% of people report the allergy, but fewer than 1% are truly allergic. Allergy tests can check.",
+     "ja": "ペニシリンにアレルギーがある人もいて、発疹や腫れ、まれにアナフィラキシーという緊急事態が起きるよ。アメリカでは約10％の人がアレルギーがあると言うけど、本当にアレルギーがあるのは1％未満なんだ。アレルギー検査で確かめられるよ。",
+     "visual": {
+      "type": "stat",
+      "big": "<1%",
+      "label": "are truly allergic to penicillin",
+      "sub": "though about 10% report it (US, CDC)",
+      "emo": "🩺",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "Bacteria can evolve resistance. Some Staphylococcus resisted penicillin by 1942, and Fleming warned in 1945 that underdosing could train germs to survive. WHO links resistant bacteria to over 4.7 million deaths in 2021.",
+     "ja": "細菌は薬に負けないように進化することがあるんだ。1942年にはもうペニシリンが効かないブドウ球菌がいて、フレミングも1945年に、薬が少なすぎると細菌が耐性をつけると警告していたよ。WHOによると、2021年には470万人以上の死亡に薬剤耐性菌が関わっていたんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "4.7M+",
+      "label": "deaths linked to resistant germs",
+      "sub": "worldwide in 2021 (WHO)",
+      "emo": "⚠️",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "To keep antibiotics working, take them exactly as prescribed and finish the course unless your doctor says otherwise. Never share or save them, and don't expect them for colds or flu: antibiotics don't work on viruses.",
+     "ja": "抗生物質の効き目を守るには、処方どおりに飲んで、お医者さんの指示がない限り最後まで飲みきること。人にあげたり、とっておいたりしないでね。それに、かぜやインフルエンザには効かないよ。抗生物質はウイルスには効かないんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Use antibiotics wisely",
+      "rows": [
+       [
+        "Take as prescribed",
+        "right dose, right times",
+        "#06d6a0"
+       ],
+       [
+        "Finish the course",
+        "unless your doctor says stop",
+        "#5cc8ff"
+       ],
+       [
+        "Never share or save",
+        "only take your own",
+        "#ffd166"
+       ],
+       [
+        "Not for viruses",
+        "colds and flu won't respond",
+        "#ef476f"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "Where did Fleming discover penicillin in 1928?",
+     [
+      "Oxford",
+      "St Mary's Hospital, London",
+      "Peoria, Illinois",
+      "Berlin"
+     ],
+     1,
+     "A mould killed bacteria on his culture dish."
+    ],
+    [
+     "Who led the Oxford team that purified penicillin from 1939?",
+     [
+      "Jenner and Phipps",
+      "Ehrlich and Hata",
+      "Boyle and Newton",
+      "Howard Florey and Ernst Chain"
+     ],
+     3,
+     "With Norman Heatley and others."
+    ],
+    [
+     "How does penicillin kill bacteria?",
+     [
+      "It blocks viruses",
+      "It cools the body",
+      "It stops them building their cell wall",
+      "It feeds human cells"
+     ],
+     2,
+     "Without a sound wall, growing bacteria burst."
+    ],
+    [
+     "Why won't antibiotics help a cold?",
+     [
+      "Colds are caused by viruses, which antibiotics don't affect",
+      "They taste bad",
+      "Colds are always resistant bacteria",
+      "They make colds last forever"
+     ],
+     0,
+     "Antibiotics act on bacteria, not viruses."
+    ],
+    [
+     "About 10% of people in the US report a penicillin allergy. How many are truly allergic?",
+     [
+      "about half",
+      "fewer than 1%",
+      "all of them",
+      "about 10%"
+     ],
+     1,
+     "Allergy testing can often remove the label."
+    ]
+   ]
+  },
+  {
+   "id": "pq_pox",
+   "ch": "Smallpox",
+   "title": "Smallpox and the first vaccine",
+   "icon": "shield",
+   "blurb": "Smallpox was one of the deadliest diseases in history. Let's learn what it did, how people tried to protect themselves, and how Jenner's cowpox made the first vaccine.",
+   "blurb_ja": "天然痘は、歴史の中でいちばん恐ろしい病気のひとつだったんだ。どんな病気だったか、人々がどう身を守ろうとしたか、そしてジェンナーの牛痘が最初のワクチンになった話を学ぼう。",
+   "beats": [
+    {
+     "text": "Smallpox was caused by the variola virus. It spread mainly through droplets during close, face-to-face contact, and sometimes through contaminated clothes or bedding. It infected only humans.",
+     "ja": "天然痘は、ヴァリオラウイルス、天然痘ウイルスが原因だったんだ。おもに顔を合わせるような近い距離で、しぶきを通してうつったよ。汚れた服や寝具からうつることもあったんだ。感染するのは人間だけだったよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Variola virus",
+        "e": "🦠",
+        "jp": "天然痘",
+        "ro": "tennentō",
+        "kana": "てんねんとう",
+        "facts": [
+         "An orthopoxvirus",
+         "Humans only",
+         "Spread face to face"
+        ],
+        "c": "#ef476f"
+       }
+      ]
+     }
+    },
+    {
+     "text": "After 7 to 17 days came high fever, tiredness and severe back pain. Two or three days later a rash began on the face and hands, became fluid-filled bumps, then crusts that fell off.",
+     "ja": "感染から7日から17日たつと、高い熱、だるさ、ひどい腰の痛みが出たんだ。その2、3日後に顔と手から発疹が始まって、液のたまったぶつぶつになり、かさぶたになって落ちたよ。",
+     "visual": {
+      "type": "steps",
+      "title": "How smallpox progressed",
+      "rows": [
+       [
+        "7 to 17 days",
+        "no signs yet (incubation)",
+        "#8d98b3"
+       ],
+       [
+        "Fever",
+        "tiredness, severe back pain",
+        "#ef476f"
+       ],
+       [
+        "Rash",
+        "starts on face and hands",
+        "#ffd166"
+       ],
+       [
+        "Bumps",
+        "fill with fluid, then crust",
+        "#ff9ecf"
+       ],
+       [
+        "Scabs fall off",
+        "often leaving scars",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Smallpox killed up to 30% of the people it infected. Many survivors had deep scars, and some went blind. Estimates say it killed up to 300 million people in the 20th century alone.",
+     "ja": "天然痘は、かかった人の最大30％の命をうばったんだ。助かった人も深い傷あとが残ることが多くて、目が見えなくなる人もいたよ。20世紀だけで、最大3億人が亡くなったと推定されているんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "30%",
+      "label": "of infected people died",
+      "sub": "up to 300 million deaths in the 1900s",
+      "emo": "💀",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "Japan suffered too. A smallpox epidemic from 735 to 737 is believed to have killed as much as one third of Japan's population at the time.",
+     "ja": "日本も苦しんだんだ。735年から737年の天然痘の大流行では、当時の日本の人口の3分の1ほどが亡くなったと考えられているよ。",
+     "visual": {
+      "type": "stat",
+      "big": "1/3",
+      "label": "of Japan's people may have died",
+      "sub": "in the smallpox epidemic of 735 to 737",
+      "emo": "🏯",
+      "col": "#ff9ecf"
+     }
+    },
+    {
+     "text": "Before vaccines, people used variolation: giving healthy people material from smallpox sores to cause a milder case and lifelong protection. It seems to have begun in China around the 1500s, by blowing powdered scabs into the nose.",
+     "ja": "ワクチンの前には、人痘法、バリオレーションが使われていたよ。天然痘の傷の物質を健康な人にわざとうつして、軽くかからせて一生の免疫をつけるんだ。1500年代ごろの中国で、かさぶたの粉を鼻に吹きこむ方法から始まったらしいよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Variolation",
+      "rows": [
+       [
+        "Take material",
+        "from a mild smallpox case",
+        "#ffd166"
+       ],
+       [
+        "Give it",
+        "into the nose or a skin scratch",
+        "#5cc8ff"
+       ],
+       [
+        "Milder illness",
+        "usually, not always",
+        "#ff9ecf"
+       ],
+       [
+        "Immunity",
+        "lifelong protection",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Lady Mary Wortley Montagu saw variolation in the Ottoman Empire and had her son variolated in 1718, helping it spread in Britain. But some variolated people died, and they could pass full smallpox to others.",
+     "ja": "メアリー・ウォートリー・モンタギュー夫人はオスマン帝国で人痘法を見て、1718年に息子に受けさせたんだ。それがイギリスに広まるきっかけになったよ。でも、人痘法で亡くなる人もいたし、まわりの人に本物の天然痘をうつしてしまうこともあったんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Benefits",
+      "l1": [
+       "usually milder",
+       "lifelong immunity"
+      ],
+      "t2": "Risks",
+      "l2": [
+       "some people died",
+       "could spread smallpox"
+      ]
+     }
+    },
+    {
+     "text": "Milkmaids who'd caught cowpox, a mild disease from cows, seemed safe from smallpox. On 14 May 1796, Edward Jenner put cowpox material from milkmaid Sarah Nelmes into scratches on the arm of 8-year-old James Phipps.",
+     "ja": "牛からうつる軽い病気、牛痘にかかった乳しぼりの女性は、天然痘にかからないようだったんだ。1796年5月14日、エドワード・ジェンナーは、乳しぼりのサラ・ネルムズの牛痘の物質を、8歳のジェームズ・フィップスの腕の小さな傷に入れたよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Edward Jenner",
+        "e": "👨‍⚕️",
+        "facts": [
+         "English doctor",
+         "Cowpox test, 1796"
+        ],
+        "c": "#5cc8ff"
+       },
+       {
+        "name": "James Phipps",
+        "e": "👦",
+        "facts": [
+         "Aged 8",
+         "First vaccinated"
+        ],
+        "c": "#06d6a0"
+       },
+       {
+        "name": "Cowpox",
+        "e": "🐄",
+        "jp": "牛痘",
+        "ro": "gyūtō",
+        "kana": "ぎゅうとう",
+        "facts": [
+         "Mild disease",
+         "From cows"
+        ],
+        "c": "#ffd166"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Two months later, Jenner exposed Phipps to smallpox material, and he didn't fall ill. This was the first vaccine. The word comes from Latin vacca, meaning cow.",
+     "ja": "2か月後、ジェンナーがフィップスに天然痘の物質を入れても、彼は病気にならなかったんだ。これが最初のワクチンだよ。ワクチンという言葉は、ラテン語で牛を意味するワッカから来ているんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "1796",
+      "label": "the first vaccine",
+      "sub": "'vaccine' comes from Latin vacca, cow",
+      "emo": "💉",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "Cowpox vaccine reached Japan in 1849, when the Dutch doctor Otto Mohnike vaccinated children in Nagasaki. That same year, Ogata Kōan and others opened the Jotōkan vaccination centre in Osaka.",
+     "ja": "牛痘のワクチンが日本に届いたのは1849年で、オランダ人医師のオットー・モーニッケが長崎で子どもたちに種痘をしたんだ。同じ年、緒方洪庵たちが大阪に種痘の施設、除痘館を開いたよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "種痘",
+        "shutō",
+        "smallpox vaccination",
+        "しゅとう"
+       ],
+       [
+        "天然痘",
+        "tennentō",
+        "smallpox",
+        "てんねんとう"
+       ],
+       [
+        "除痘館",
+        "Jotōkan",
+        "Osaka vaccine centre",
+        "じょとうかん"
+       ],
+       [
+        "緒方洪庵",
+        "Ogata Kōan",
+        "doctor, Osaka",
+        "おがたこうあん"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "In Edo, doctors opened the Otamagaike vaccination centre in 1858, a forerunner of the University of Tokyo. Japan stopped routine smallpox vaccination in 1976, as the disease neared its end.",
+     "ja": "江戸では1858年に、お医者さんたちがお玉が池種痘所を開いたんだ。これは東京大学の前身のひとつだよ。天然痘が終わりに近づいたので、日本は1976年に定期の種痘をやめたんだ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "1796",
+        "Jenner vaccinates James Phipps"
+       ],
+       [
+        "1849",
+        "Vaccine reaches Nagasaki"
+       ],
+       [
+        "1849",
+        "Jotokan opens in Osaka"
+       ],
+       [
+        "1858",
+        "Otamagaike centre opens in Edo"
+       ],
+       [
+        "1976",
+        "Japan ends routine vaccination"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What caused smallpox?",
+     [
+      "a bacterium",
+      "a fungus",
+      "the variola virus",
+      "cowpox"
+     ],
+     2,
+     "Variola is an orthopoxvirus that infected only humans."
+    ],
+    [
+     "What was variolation?",
+     [
+      "giving material from smallpox sores to cause a milder case",
+      "a cowpox vaccine",
+      "a kind of surgery",
+      "a pill made from herbs"
+     ],
+     0,
+     "It gave immunity but was risky."
+    ],
+    [
+     "Whom did Jenner vaccinate in 1796?",
+     [
+      "Sarah Nelmes",
+      "James Phipps",
+      "Lady Mary Wortley Montagu",
+      "Ogata Kōan"
+     ],
+     1,
+     "Phipps was 8 years old."
+    ],
+    [
+     "Where does the word 'vaccine' come from?",
+     [
+      "Greek for needle",
+      "Arabic for medicine",
+      "Jenner's middle name",
+      "Latin vacca, cow"
+     ],
+     3,
+     "From cowpox, a disease of cows."
+    ],
+    [
+     "When did cowpox vaccine reach Nagasaki?",
+     [
+      "1796",
+      "1849",
+      "1980",
+      "1543"
+     ],
+     1,
+     "Otto Mohnike brought it in 1849."
+    ]
+   ]
+  },
+  {
+   "id": "pq_erad",
+   "ch": "Smallpox",
+   "title": "Wiping smallpox off the Earth",
+   "icon": "globe",
+   "blurb": "Smallpox is the only human disease ever eradicated. Here's how the world did it, how patients were cared for, and how countries stay ready today.",
+   "blurb_ja": "天然痘は、人間の病気でただひとつ根絶された病気なんだ。世界がどうやってなくしたのか、患者さんがどう看病されたのか、そして今どう備えているのかを学ぼう。",
+   "beats": [
+    {
+     "text": "As late as 1967, WHO estimated that 15 million people caught smallpox in a single year. That year, WHO launched its Intensified Smallpox Eradication Programme.",
+     "ja": "1967年になっても、WHOの推計では1年に1500万人が天然痘にかかっていたんだ。その年、WHOは天然痘根絶強化計画を始めたよ。",
+     "visual": {
+      "type": "stat",
+      "big": "15M",
+      "label": "smallpox cases in 1967",
+      "sub": "WHO estimate; the big campaign begins",
+      "emo": "🌍",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "Vaccinating everyone on Earth was impossible, so teams used surveillance and containment: find every case fast, isolate the patient, and vaccinate everyone around them.",
+     "ja": "世界中の人全員にワクチンを打つのは無理だったから、チームは「監視と封じ込め」をしたんだ。患者さんをすばやく見つけて、隔離して、まわりの人みんなにワクチンを打つんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Surveillance and containment",
+      "rows": [
+       [
+        "Find",
+        "search for every new case",
+        "#5cc8ff"
+       ],
+       [
+        "Isolate",
+        "keep the patient apart",
+        "#ffd166"
+       ],
+       [
+        "Vaccinate",
+        "everyone around them",
+        "#06d6a0"
+       ],
+       [
+        "Repeat",
+        "until no cases are left",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "This is called ring vaccination: vaccinate the patient's contacts, and then their contacts, to build a ring of protected people that the virus can't cross.",
+     "ja": "これをリングワクチネーション、包囲接種っていうよ。患者さんと接触した人、さらにその人と接触した人にワクチンを打って、ウイルスがこえられない守りの輪をつくるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Ring vaccination",
+      "rows": [
+       [
+        "Centre",
+        "the patient, isolated",
+        "#ef476f"
+       ],
+       [
+        "Ring 1",
+        "family, neighbours, friends",
+        "#ffd166"
+       ],
+       [
+        "Ring 2",
+        "the contacts' contacts",
+        "#06d6a0"
+       ],
+       [
+        "Result",
+        "the virus has nowhere to go",
+        "#5cc8ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Vaccine given within 3 days of exposure prevented smallpox or made it much milder in most people. A simple two-pronged bifurcated needle made vaccinating quick and saved vaccine.",
+     "ja": "うつってから3日以内にワクチンを打つと、ほとんどの人は天然痘にならないか、ずっと軽くすんだんだ。先が2つに分かれた二又針という簡単な針のおかげで、接種が速くなって、ワクチンも節約できたよ。",
+     "visual": {
+      "type": "stat",
+      "big": "3 days",
+      "label": "vaccine window after exposure",
+      "sub": "prevented or eased the disease in most",
+      "emo": "⏱️",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "The last natural case was Ali Maow Maalin, a hospital cook in Merca, Somalia, in October 1977. He recovered, none of his contacts fell ill, and he later worked on polio vaccination.",
+     "ja": "自然に感染した最後の患者は、ソマリアのメルカで病院の料理人をしていたアリ・マオ・マーランさんで、1977年10月のことだったよ。彼は回復して、接触した人もだれも発病しなかったんだ。のちに彼はポリオのワクチン活動で働いたよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Ali Maow Maalin",
+        "e": "🇸🇴",
+        "facts": [
+         "Merca, Somalia",
+         "October 1977",
+         "Last natural case"
+        ],
+        "c": "#06d6a0"
+       },
+       {
+        "name": "Janet Parker",
+        "e": "🇬🇧",
+        "facts": [
+         "Birmingham, 1978",
+         "Lab-linked case",
+         "Last known death"
+        ],
+        "c": "#8d98b3"
+       }
+      ]
+     }
+    },
+    {
+     "text": "In 1978, medical photographer Janet Parker caught smallpox linked to a laboratory in Birmingham, England, and died. She is the last known person to have died of smallpox.",
+     "ja": "1978年、医療写真家のジャネット・パーカーさんが、イギリスのバーミンガムの研究所とつながる天然痘にかかって亡くなったんだ。天然痘で亡くなった最後の人として知られているよ。",
+     "visual": {
+      "type": "stat",
+      "big": "1978",
+      "label": "last known smallpox death",
+      "sub": "laboratory-linked, Birmingham, England",
+      "emo": "🕯️",
+      "col": "#8d98b3"
+     }
+    },
+    {
+     "text": "In December 1979 an independent Global Commission certified eradication, and on 8 May 1980 the World Health Assembly declared the world free of smallpox. It's still the only human disease eradicated.",
+     "ja": "1979年12月に、独立した世界委員会が根絶を確認して、1980年5月8日に世界保健総会が、世界から天然痘がなくなったと宣言したんだ。今でも、根絶された人間の病気はこれだけなんだよ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "1967",
+        "WHO's intensified programme"
+       ],
+       [
+        "1977",
+        "Last natural case, Somalia"
+       ],
+       [
+        "1978",
+        "Last death, Birmingham lab"
+       ],
+       [
+        "1979",
+        "Global Commission certifies"
+       ],
+       [
+        "1980",
+        "Declared eradicated, 8 May"
+       ],
+       [
+        "2011",
+        "Rinderpest, a cattle disease, too"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "There was no cure for smallpox. Doctors gave supportive care: fluids, relief from fever and pain, careful skin care, and antibiotics for bacterial infections that could follow.",
+     "ja": "天然痘を治す薬はなかったんだ。お医者さんは支持療法をしたよ。水分補給、熱や痛みをやわらげること、ていねいな皮ふのケア、そして後から起こる細菌感染には抗生物質を使ったんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Supportive care",
+      "rows": [
+       [
+        "Fluids",
+        "prevent dehydration",
+        "#5cc8ff"
+       ],
+       [
+        "Fever and pain",
+        "relief and rest",
+        "#ffd166"
+       ],
+       [
+        "Skin and eyes",
+        "careful nursing",
+        "#ff9ecf"
+       ],
+       [
+        "Antibiotics",
+        "only for extra bacterial infections",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Live smallpox virus is kept in only two labs: the US CDC in Atlanta and the VECTOR centre in Koltsovo, Russia. Countries stockpile vaccines, including Japan's LC16m8, in case it ever returns.",
+     "ja": "生きた天然痘ウイルスは、アメリカのアトランタにあるCDCと、ロシアのコルツォボにあるベクター研究所の2か所だけに保管されているんだ。もしもに備えて、各国は日本で開発されたワクチンなどを備蓄しているよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "CDC, Atlanta",
+        "e": "🇺🇸",
+        "facts": [
+         "United States",
+         "Holds live virus"
+        ],
+        "c": "#5cc8ff"
+       },
+       {
+        "name": "VECTOR, Koltsovo",
+        "e": "🇷🇺",
+        "facts": [
+         "Russia",
+         "Holds live virus"
+        ],
+        "c": "#ff9ecf"
+       }
+      ]
+     }
+    },
+    {
+     "text": "In July 2018 the US FDA approved tecovirimat, the first drug to treat smallpox. With no patients to test it on, it was tested in animals and for safety in healthy people. It's kept in the US national stockpile.",
+     "ja": "2018年7月、アメリカのFDAが、天然痘を治療する初めての薬、テコビリマットを承認したんだ。患者さんがいないから、効き目は動物で、安全性は健康な人で調べられたよ。アメリカの国家備蓄にも保管されているんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "2018",
+      "label": "first smallpox drug approved (US)",
+      "sub": "tecovirimat; tested in animals",
+      "emo": "💊",
+      "col": "#b9a4ff"
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What is ring vaccination?",
+     [
+      "vaccinating whole countries at once",
+      "giving rings to patients",
+      "vaccinating animals only",
+      "vaccinating a case's contacts, and their contacts"
+     ],
+     3,
+     "It builds a ring of protected people around each case."
+    ],
+    [
+     "Who was the last natural smallpox case, in 1977?",
+     [
+      "Janet Parker",
+      "Ali Maow Maalin",
+      "James Phipps",
+      "Edward Jenner"
+     ],
+     1,
+     "A hospital cook in Merca, Somalia, who recovered."
+    ],
+    [
+     "When did the World Health Assembly declare smallpox eradicated?",
+     [
+      "1796",
+      "1967",
+      "8 May 1980",
+      "2011"
+     ],
+     2,
+     "It's the only human disease eradicated so far."
+    ],
+    [
+     "How were smallpox patients treated in those days?",
+     [
+      "with supportive care; there was no cure",
+      "with penicillin, which cured it",
+      "with antivenom",
+      "with mercury, which cured it"
+     ],
+     0,
+     "Fluids, fever relief, skin care and antibiotics for extra infections."
+    ],
+    [
+     "Which drug did the US FDA approve in 2018 to treat smallpox?",
+     [
+      "penicillin",
+      "Salvarsan",
+      "tecovirimat",
+      "doxycycline"
+     ],
+     2,
+     "It was tested in animals because there are no patients."
+    ]
+   ]
+  },
+  {
+   "id": "pq_venom",
+   "ch": "Snakebite",
+   "title": "Snake venom and first aid",
+   "icon": "warn",
+   "blurb": "Cobras, vipers and their venom: what different venoms do to the body, and the right first aid if someone is bitten. This is safety information, so let's get it right.",
+   "blurb_ja": "コブラやクサリヘビと、その毒の話だよ。毒の種類によって体に何が起きるのか、そしてかまれたときの正しい応急手当を学ぼう。大事な安全の知識だから、しっかり覚えてね。",
+   "beats": [
+    {
+     "text": "WHO estimates about 5.4 million snakebites a year, with 1.8 to 2.7 million poisonings and roughly 81,000 to 138,000 deaths. Around three times as many people suffer amputations or other lasting disabilities.",
+     "ja": "WHOの推計では、ヘビにかまれる人は毎年約540万人で、そのうち180万から270万人が毒にやられ、約8万1000人から13万8000人が亡くなっているんだ。手足の切断などの後遺症が残る人は、その約3倍もいるよ。",
+     "visual": {
+      "type": "stat",
+      "big": "5.4M",
+      "label": "snakebites worldwide each year",
+      "sub": "81,000 to 138,000 deaths (WHO)",
+      "emo": "🐍",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "Most dangerous bites come from two snake families: elapids, like cobras, kraits, mambas and sea snakes, and vipers, like rattlesnakes, Russell's vipers and Japan's mamushi and habu.",
+     "ja": "危ないかみ傷のほとんどは、2つのヘビのグループによるものだよ。コブラ、アマガサヘビ、マンバ、ウミヘビなどのコブラ科と、ガラガラヘビ、ラッセルクサリヘビ、日本のマムシやハブなどのクサリヘビ科なんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Elapids",
+        "e": "🐍",
+        "jp": "コブラ科",
+        "ro": "kobura-ka",
+        "kana": "こぶらか",
+        "facts": [
+         "Cobras, kraits",
+         "Mambas, sea snakes",
+         "Often neurotoxic"
+        ],
+        "c": "#b9a4ff"
+       },
+       {
+        "name": "Vipers",
+        "e": "🐍",
+        "jp": "クサリヘビ科",
+        "ro": "kusarihebi-ka",
+        "kana": "くさりへびか",
+        "facts": [
+         "Rattlesnakes",
+         "Mamushi, habu",
+         "Often haemotoxic"
+        ],
+        "c": "#ffd166"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Many elapid venoms are neurotoxic: they block signals from nerves to muscles. Signs include drooping eyelids, blurred vision, and trouble speaking or swallowing. In severe cases the breathing muscles stop.",
+     "ja": "コブラ科の毒の多くは神経毒で、神経から筋肉への信号を止めてしまうんだ。まぶたが下がる、ものがぼやけて見える、話したり飲みこんだりしにくい、といった症状が出るよ。ひどいと、息をする筋肉が止まってしまうんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Neurotoxic venom",
+      "rows": [
+       [
+        "Drooping eyelids",
+        "often an early sign",
+        "#b9a4ff"
+       ],
+       [
+        "Blurred vision",
+        "double vision too",
+        "#5cc8ff"
+       ],
+       [
+        "Speech, swallowing",
+        "become difficult",
+        "#ffd166"
+       ],
+       [
+        "Breathing",
+        "can fail: needs a hospital",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Many viper venoms are haemotoxic and cytotoxic: they stop blood clotting, causing bleeding, and destroy tissue near the bite, with painful swelling and blisters. Real venoms are mixtures, so one snake can do several things.",
+     "ja": "クサリヘビ科の毒の多くは、出血毒と細胞毒なんだ。血が固まらなくなって出血したり、かまれたところの組織がこわれて、痛い腫れや水ぶくれができたりするよ。本物の毒はいろいろ混ざっているから、1匹のヘビがいくつもの害を起こすこともあるんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Neurotoxic",
+      "l1": [
+       "nerves and muscles",
+       "paralysis",
+       "breathing failure",
+       "e.g. kraits, mambas"
+      ],
+      "t2": "Haemo/cytotoxic",
+      "l2": [
+       "blood and tissue",
+       "bleeding",
+       "swelling, blisters",
+       "e.g. most vipers"
+      ]
+     }
+    },
+    {
+     "text": "Not every bite injects venom; a 'dry bite' delivers little or none. But nobody can tell at first, so WHO says every snakebite should be treated as a medical emergency.",
+     "ja": "かまれても毒が入らないこともあって、毒がほとんど入らないかみ方を「ドライバイト」っていうよ。でも最初は見分けられないから、WHOは、ヘビにかまれたら必ず緊急事態として扱うべきだと言っているんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "SOS",
+      "label": "treat every bite as an emergency",
+      "sub": "even if it looks small (WHO)",
+      "emo": "🚑",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "First aid: move away from the snake, stay calm and call emergency services. Take off rings, watches, bracelets and tight clothing near the bite before swelling starts.",
+     "ja": "応急手当だよ。まずヘビから離れて、落ち着いて救急車を呼ぼう。腫れる前に、かまれたところの近くの指輪や時計、ブレスレット、きつい服を外してね。",
+     "visual": {
+      "type": "steps",
+      "title": "First aid: do",
+      "rows": [
+       [
+        "Move away",
+        "out of the snake's reach",
+        "#06d6a0"
+       ],
+       [
+        "Stay calm",
+        "most bites don't kill quickly",
+        "#5cc8ff"
+       ],
+       [
+        "Call for help",
+        "emergency services now",
+        "#ef476f"
+       ],
+       [
+        "Remove rings",
+        "and anything tight",
+        "#ffd166"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Keep the person and the bitten limb as still as possible. Splint the limb like a broken bone and carry or drive them to hospital fast, rather than letting them walk. If they vomit, lay them on their left side.",
+     "ja": "かまれた人と、かまれた手足をできるだけ動かさないで。骨折のときみたいに添え木で固定して、歩かせずに運んだり車に乗せたりして、急いで病院に行こう。吐いたら、左側を下にして横に寝かせてね。",
+     "visual": {
+      "type": "steps",
+      "title": "Keep still, go fast",
+      "rows": [
+       [
+        "Keep still",
+        "movement spreads venom",
+        "#5cc8ff"
+       ],
+       [
+        "Splint the limb",
+        "like a broken bone",
+        "#ffd166"
+       ],
+       [
+        "Transport",
+        "carry or drive; don't walk",
+        "#06d6a0"
+       ],
+       [
+        "If vomiting",
+        "lie on the left side",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Don't cut the bite, suck out venom, tie a tight tourniquet or put ice on it. These don't remove venom and can cause infection, tissue death or loss of a limb. Avoid herbal and traditional remedies.",
+     "ja": "かまれたところを切ったり、毒を吸い出したり、きつくしばったり、氷で冷やしたりしないで。毒は取れないし、感染や組織の壊死、手足を失うことにつながるんだ。薬草や昔ながらの民間療法も避けてね。",
+     "visual": {
+      "type": "steps",
+      "title": "First aid: don't",
+      "rows": [
+       [
+        "Don't cut",
+        "causes damage and infection",
+        "#ef476f"
+       ],
+       [
+        "Don't suck",
+        "removes almost no venom",
+        "#ef476f"
+       ],
+       [
+        "No tourniquet",
+        "can cost the limb",
+        "#ef476f"
+       ],
+       [
+        "No ice",
+        "harms tissue",
+        "#ef476f"
+       ],
+       [
+        "No home remedies",
+        "they delay real care",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "For pain, paracetamol may be given, but not aspirin or ibuprofen, which can make bleeding worse. Don't try to catch or kill the snake; a photo from a safe distance helps doctors choose antivenom.",
+     "ja": "痛みにはパラセタモール、アセトアミノフェンを使うことがあるけど、アスピリンやイブプロフェンはだめだよ。出血がひどくなるかもしれないからね。ヘビを捕まえたり殺したりしないで。安全な距離から撮った写真があると、お医者さんが血清を選ぶ助けになるよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Helpful",
+      "l1": [
+       "paracetamol for pain",
+       "photo from far away",
+       "note colour, pattern"
+      ],
+      "t2": "Harmful",
+      "l2": [
+       "aspirin, ibuprofen",
+       "catching the snake",
+       "killing the snake"
+      ]
+     }
+    },
+    {
+     "text": "Advice varies by region. In Australia, where many dangerous snakes are neurotoxic elapids, first aid adds a firm pressure bandage over the whole limb with a splint. Always follow your local emergency service.",
+     "ja": "地域によってアドバイスが少しちがうんだ。危ないヘビに神経毒のコブラ科が多いオーストラリアでは、手足全体にしっかり圧迫包帯を巻いて添え木もするよ。いつも、その土地の救急サービスの指示に従ってね。",
+     "visual": {
+      "type": "vs",
+      "t1": "Australia",
+      "l1": [
+       "pressure bandage",
+       "whole limb + splint",
+       "mostly elapids"
+      ],
+      "t2": "Everywhere",
+      "l2": [
+       "keep still",
+       "splint the limb",
+       "hospital fast"
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "Which type of venom mainly attacks the nerves and can cause paralysis?",
+     [
+      "haemotoxic",
+      "neurotoxic",
+      "cytotoxic",
+      "antivenom"
+     ],
+     1,
+     "Neurotoxins block nerve signals to muscles."
+    ],
+    [
+     "Which of these is correct snakebite first aid?",
+     [
+      "suck out the venom",
+      "cut across the bite",
+      "put ice on it",
+      "keep still and immobilise the limb"
+     ],
+     3,
+     "Then get to hospital fast."
+    ],
+    [
+     "Why should you remove rings and watches after a bite?",
+     [
+      "the limb may swell",
+      "they attract snakes",
+      "venom sticks to metal",
+      "it lowers fever"
+     ],
+     0,
+     "Swelling can make tight items dangerous."
+    ],
+    [
+     "What is a 'dry bite'?",
+     [
+      "a bite in a desert",
+      "a bite that bleeds a lot",
+      "a bite with little or no venom",
+      "a bite from a sea snake"
+     ],
+     2,
+     "You can't tell at first, so treat every bite as an emergency."
+    ],
+    [
+     "Roughly how many people does WHO estimate die from snakebite each year?",
+     [
+      "about 1,000",
+      "81,000 to 138,000",
+      "5.4 million",
+      "none"
+     ],
+     1,
+     "And about three times as many are left disabled."
+    ]
+   ]
+  },
+  {
+   "id": "pq_antiv",
+   "ch": "Snakebite",
+   "title": "Antivenom, Japan's snakes and the WHO",
+   "icon": "paw",
+   "blurb": "How hospitals treat snakebite, how antivenom is made, Japan's mamushi and habu, and why WHO calls snakebite a neglected tropical disease.",
+   "blurb_ja": "病院でのヘビにかまれたときの治療、血清のつくり方、日本のマムシとハブ、そしてWHOがヘビ咬傷を「顧みられない熱帯病」と呼ぶ理由を学ぼう。",
+   "beats": [
+    {
+     "text": "In hospital, doctors watch for signs of poisoning, often for 24 hours or more, and run blood tests, including clotting tests. If venom is affecting the body, the key treatment is antivenom, given by drip into a vein.",
+     "ja": "病院では、お医者さんが毒の症状が出ないか、24時間以上見守ることが多いよ。血が固まるかを調べる検査などの血液検査もするんだ。毒が体に効いていたら、いちばん大事な治療は抗毒素血清で、点滴で静脈に入れるよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Hospital care",
+      "rows": [
+       [
+        "Observe",
+        "often 24 hours or more",
+        "#5cc8ff"
+       ],
+       [
+        "Blood tests",
+        "clotting, kidneys",
+        "#ffd166"
+       ],
+       [
+        "Antivenom",
+        "by drip into a vein",
+        "#06d6a0"
+       ],
+       [
+        "Support",
+        "breathing help, fluids",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Antivenom is made by giving horses or sheep tiny, safe doses of venom over time. Their immune systems make antibodies, which are collected from their blood plasma and purified.",
+     "ja": "血清は、馬や羊に少しずつ安全な量の毒を与えてつくるんだ。動物の免疫が抗体をつくるから、それを血液の血しょうから集めて、きれいに精製するよ。",
+     "visual": {
+      "type": "steps",
+      "title": "How antivenom is made",
+      "rows": [
+       [
+        "Collect venom",
+        "'milking' the snakes",
+        "#ffd166"
+       ],
+       [
+        "Immunise",
+        "small doses to horses or sheep",
+        "#ff9ecf"
+       ],
+       [
+        "Collect plasma",
+        "rich in antibodies",
+        "#5cc8ff"
+       ],
+       [
+        "Purify",
+        "keep the useful antibodies",
+        "#06d6a0"
+       ],
+       [
+        "Package",
+        "often freeze-dried vials",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "The antibodies grab venom toxins and neutralise them. Monovalent antivenom works against one species; polyvalent works against several. Because it's made from animal proteins, it can cause allergic reactions, so it's given where staff can treat them at once.",
+     "ja": "抗体は毒の成分にくっついて、働けなくするんだ。単価の血清は1種類のヘビに、多価の血清は何種類ものヘビに効くよ。動物のたんぱく質からできているからアレルギー反応が起きることがあって、すぐに対応できる病院で使うんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Monovalent",
+      "l1": [
+       "one species",
+       "snake must be known"
+      ],
+      "t2": "Polyvalent",
+      "l2": [
+       "several species",
+       "useful if unknown"
+      ]
+     }
+    },
+    {
+     "text": "In the 1890s Albert Calmette at the Pasteur Institute made the first commercial antivenom, from horses immunised with Indian cobra venom. In 1901 Vital Brazil in São Paulo made antivenoms for Brazil's snakes.",
+     "ja": "1890年代に、パスツール研究所のアルベール・カルメットが、インドコブラの毒で免疫をつけた馬から、初めて売り出された血清をつくったんだ。1901年には、サンパウロのヴィタル・ブラジルがブラジルのヘビ用の血清をつくったよ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "1890s",
+        "Calmette's cobra antivenom"
+       ],
+       [
+        "1901",
+        "Vital Brazil, São Paulo"
+       ],
+       [
+        "1904",
+        "Japan's first habu antivenom"
+       ],
+       [
+        "2017",
+        "WHO lists snakebite as NTD"
+       ],
+       [
+        "2019",
+        "WHO goal: halve harm by 2030"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Japan's mamushi, Gloydius blomhoffii, is a stout pit viper up to about 80 cm long, found on Hokkaido, Honshu, Shikoku and Kyushu. Bites often happen while farming, picking wild plants or cutting grass.",
+     "ja": "日本のニホンマムシは、ずんぐりしたクサリヘビ科のヘビで、長さは最大80センチくらい。北海道、本州、四国、九州にいるよ。かまれるのは、農作業や山菜とり、草刈りのときが多いんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Mamushi",
+        "e": "🐍",
+        "jp": "蝮",
+        "ro": "mamushi",
+        "kana": "まむし",
+        "facts": [
+         "Pit viper, ≤80 cm",
+         "Japan's main islands",
+         "Hides in grass"
+        ],
+        "c": "#ffd166"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Mamushi venom causes pain and spreading swelling, and can lower platelets and harm the kidneys. In Japan, call 119; hospitals give mamushi antivenom, ideally within about 6 hours, and watch patients for at least a day.",
+     "ja": "マムシの毒は、痛みと広がる腫れを起こして、血小板を減らしたり腎臓を傷めたりすることがあるよ。日本では119番に電話してね。病院ではできれば6時間以内にマムシの血清を使って、少なくとも1日は様子を見るんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "119",
+      "label": "ambulance number in Japan",
+      "sub": "mamushi antivenom, ideally within ~6 hours",
+      "emo": "📞",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "The habu, Protobothrops flavoviridis, lives only in the Amami and Okinawa islands. It's 1 to 2.4 m long, with long fangs and lots of venom. Kitajima Taichi made the first habu antivenom in 1904.",
+     "ja": "ハブは、奄美と沖縄の島々にだけすむヘビだよ。長さは1メートルから2.4メートルで、長い牙とたくさんの毒を持っているんだ。1904年に北島多一が、初めてハブの血清をつくったよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Habu",
+        "e": "🐍",
+        "jp": "波布",
+        "ro": "habu",
+        "kana": "はぶ",
+        "facts": [
+         "1 to 2.4 m long",
+         "Amami and Okinawa",
+         "Active at night"
+        ],
+        "c": "#06d6a0"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Habu bites have fallen sharply, from about 300 a year in the 1970s to about 100 in the 1990s and fewer than 30 by 2015. Thanks to antivenom, deaths are now very rare.",
+     "ja": "ハブにかまれる人は大きく減ったんだ。1970年代は年に約300人、1990年代は約100人、2015年には30人未満になったよ。血清のおかげで、今では亡くなる人はとても少ないんだ。",
+     "visual": {
+      "type": "bars",
+      "title": "Habu bites per year",
+      "rows": [
+       [
+        "1970s",
+        300,
+        "#ef476f",
+        "~300"
+       ],
+       [
+        "1990s",
+        100,
+        "#ffd166",
+        "~100"
+       ],
+       [
+        "2015",
+        30,
+        "#06d6a0",
+        "<30"
+       ]
+      ],
+      "foot": "Antivenom has made deaths very rare"
+     }
+    },
+    {
+     "text": "In June 2017 WHO listed snakebite envenoming as a highest-priority neglected tropical disease. Its 2019 strategy aims to halve deaths and disabilities by 2030, mainly through safe, affordable antivenom.",
+     "ja": "2017年6月、WHOはヘビ咬傷による中毒を、最優先の「顧みられない熱帯病」に加えたんだ。2019年の戦略では、2030年までに死亡と後遺症を半分にすることをめざしていて、そのために安全で手ごろな血清を届けることを大事にしているよ。",
+     "visual": {
+      "type": "stat",
+      "big": "50%",
+      "label": "fewer deaths and disabilities",
+      "sub": "WHO snakebite goal for 2030",
+      "emo": "🎯",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "Prevention: wear boots and long trousers in grass, carry a torch at night, watch where you put your hands, and never handle snakes. Japan also has the yamakagashi, whose bite can cause serious bleeding.",
+     "ja": "予防の方法だよ。草むらでは長ぐつと長ズボンをはいて、夜は懐中電灯を持って、手を置く場所をよく見て、ヘビには絶対に手を出さないこと。日本にはヤマカガシもいて、かまれるとひどい出血が起きることがあるんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "蝮",
+        "mamushi",
+        "Japanese pit viper",
+        "まむし"
+       ],
+       [
+        "ヤマカガシ",
+        "yamakagashi",
+        "tiger keelback snake",
+        "やまかがし"
+       ],
+       [
+        "血清",
+        "kessei",
+        "antivenom (serum)",
+        "けっせい"
+       ],
+       [
+        "毒蛇",
+        "dokuhebi",
+        "venomous snake",
+        "どくへび"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "How is antivenom usually made?",
+     [
+      "by mixing medicinal herbs",
+      "from snake skin",
+      "by immunising horses or sheep with small doses of venom",
+      "from penicillin mould"
+     ],
+     2,
+     "Their antibodies are collected and purified."
+    ],
+    [
+     "Where does the habu live?",
+     [
+      "Hokkaido",
+      "the Amami and Okinawa islands",
+      "all of Honshu",
+      "Kyushu only"
+     ],
+     1,
+     "It's found only in those southern islands."
+    ],
+    [
+     "What did WHO do in June 2017?",
+     [
+      "declared snakebite eradicated",
+      "banned antivenom",
+      "made the first snake vaccine",
+      "listed snakebite envenoming as a neglected tropical disease"
+     ],
+     3,
+     "Its goal is to halve deaths and disabilities by 2030."
+    ],
+    [
+     "Which number do you call for an ambulance in Japan?",
+     [
+      "110",
+      "999",
+      "119",
+      "911"
+     ],
+     2,
+     "110 is the police in Japan."
+    ],
+    [
+     "Why is antivenom given in hospital?",
+     [
+      "it can cause allergic reactions that need fast treatment",
+      "it must be frozen",
+      "it's illegal at home",
+      "it only works at night"
+     ],
+     0,
+     "It's made from animal proteins."
+    ]
+   ]
+  },
+  {
+   "id": "pq_alch",
+   "ch": "Alchemy",
+   "title": "Alchemists and their dreams",
+   "icon": "pot",
+   "blurb": "Gold from lead, a philosopher's stone, an elixir of life: let's explore what alchemists in the Islamic world, Europe, China and Japan dreamed of, and what they really found.",
+   "blurb_ja": "鉛から金、賢者の石、不老不死の霊薬。イスラム世界、ヨーロッパ、中国、日本の錬金術師たちが何を夢見て、本当は何を見つけたのかを探検しよう。",
+   "beats": [
+    {
+     "text": "Alchemy mixed early science, craft and philosophy. Alchemists hoped to turn cheap metals like lead into gold, make a philosopher's stone, and brew an elixir of life to cure illness and hold off death.",
+     "ja": "錬金術は、昔の科学と職人の技と哲学がまざったものなんだ。錬金術師たちは、鉛みたいな安い金属を金に変えたり、賢者の石をつくったり、病気を治して死を遠ざける不老不死の霊薬をつくったりしたいと願っていたよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Alchemy's big dreams",
+      "rows": [
+       [
+        "Transmutation",
+        "turn lead into gold",
+        "#ffd166"
+       ],
+       [
+        "Philosopher's stone",
+        "the substance to do it",
+        "#ef476f"
+       ],
+       [
+        "Elixir of life",
+        "cure disease, delay death",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "The word alchemy comes from Arabic al-kimiya. Western alchemy grew in Greco-Roman Egypt, where Zosimos of Panopolis wrote about it around 300 CE.",
+     "ja": "アルケミー、錬金術という言葉は、アラビア語のアル・キーミヤーから来ているんだ。西洋の錬金術はローマ時代のエジプトで育って、紀元300年ごろにパノポリスのゾシモスが錬金術について書いているよ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "c. 300",
+        "Zosimos writes, Egypt"
+       ],
+       [
+        "800s",
+        "Arabic alchemy flourishes"
+       ],
+       [
+        "1100s",
+        "Arabic books reach Latin Europe"
+       ],
+       [
+        "1500s",
+        "Paracelsus: chemistry for medicine"
+       ],
+       [
+        "1600s",
+        "Boyle and Newton experiment"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Many alchemists believed metals were made of sulfur and mercury in different mixes, so changing the balance might turn a metal into gold. This sulfur-mercury theory is linked to Jabir ibn Hayyan.",
+     "ja": "多くの錬金術師は、金属は硫黄と水銀がいろいろな割合でまざってできていると考えていたんだ。だからその割合を変えれば、金属を金に変えられるかもしれないと思ったんだよ。この「硫黄・水銀説」は、ジャービル・イブン・ハイヤーンと結びつけられているよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Sulfur",
+      "l1": [
+       "the 'burning' part",
+       "dry and hot"
+      ],
+      "t2": "Mercury",
+      "l2": [
+       "the 'metallic' part",
+       "cold and moist"
+      ]
+     }
+    },
+    {
+     "text": "Jabir ibn Hayyan is said to have lived in the 700s. Hundreds of Arabic books carry his name, but many historians think several authors wrote them later. In Latin Europe he was called Geber.",
+     "ja": "ジャービル・イブン・ハイヤーンは、700年代に生きたと言われているよ。彼の名前がついたアラビア語の本は何百冊もあるけど、多くの歴史家は、もっと後に何人もの人が書いたと考えているんだ。ラテン語のヨーロッパでは、ゲベルと呼ばれたよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Jabir ibn Hayyan",
+        "e": "📜",
+        "facts": [
+         "Said to live in 700s",
+         "Latin name: Geber",
+         "Sulfur-mercury idea"
+        ],
+        "c": "#b9a4ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Alchemists in the Islamic world improved lab methods like distillation. Several English words come from Arabic alchemy: alembic, a still; alcohol; alkali; and elixir.",
+     "ja": "イスラム世界の錬金術師たちは、蒸留のような実験の方法を発展させたんだ。英語のいくつかの言葉は、アラビアの錬金術から来ているよ。蒸留器のアレンビック、アルコール、アルカリ、そしてエリクサーなんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Arabic words in English",
+      "rows": [
+       [
+        "alembic",
+        "al-anbiq: a still",
+        "#5cc8ff"
+       ],
+       [
+        "alcohol",
+        "from al-kuhl",
+        "#ffd166"
+       ],
+       [
+        "alkali",
+        "al-qali: plant ashes",
+        "#06d6a0"
+       ],
+       [
+        "elixir",
+        "al-iksir, from Greek xerion",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "In China, alchemy focused on living forever. Outer alchemy made elixirs from minerals like cinnabar, mercury and lead, while inner alchemy refined the body through breathing and meditation.",
+     "ja": "中国の錬金術、錬丹術は、永遠に生きることに集中していたんだ。外丹は、辰砂や水銀、鉛みたいな鉱物から霊薬をつくって、内丹は呼吸や瞑想で体の中をきたえる方法だったよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Outer (waidan)",
+      "l1": [
+       "elixirs from minerals",
+       "cinnabar, mercury",
+       "lead, gold"
+      ],
+      "t2": "Inner (neidan)",
+      "l2": [
+       "breathing",
+       "meditation",
+       "refining the body"
+      ]
+     }
+    },
+    {
+     "text": "Ge Hong's 4th-century book Baopuzi said gold never decays, so eating it might make the body last too. But elixirs with mercury and arsenic were poisonous: five Tang emperors are thought to have died from them.",
+     "ja": "4世紀の葛洪の本『抱朴子』は、金は決してくさらないから、それを飲めば体も長持ちするかもしれないと書いているんだ。でも水銀やヒ素が入った霊薬は毒で、唐の皇帝5人がそれで亡くなったと考えられているよ。",
+     "visual": {
+      "type": "stat",
+      "big": "5",
+      "label": "Tang emperors thought poisoned",
+      "sub": "by mercury and arsenic elixirs, 9th century",
+      "emo": "☠️",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "While seeking elixirs, Chinese alchemists mixed saltpetre, sulfur and charcoal and found gunpowder by the 9th century. Its Chinese name, huoyao, means 'fire medicine'.",
+     "ja": "霊薬を探しているうちに、中国の錬金術師たちは硝石と硫黄と炭をまぜて、9世紀までに火薬を見つけたんだ。中国語の名前「火薬」は、「火の薬」っていう意味なんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "An accidental invention",
+      "rows": [
+       [
+        "Saltpetre",
+        "potassium nitrate",
+        "#eef3ff"
+       ],
+       [
+        "Sulfur",
+        "a yellow mineral",
+        "#ffd166"
+       ],
+       [
+        "Charcoal",
+        "burnt wood",
+        "#8d98b3"
+       ],
+       [
+        "Gunpowder",
+        "huoyao, 'fire medicine'",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Japan has a famous elixir legend. China's first emperor, Qin Shi Huang, sent Xu Fu across the eastern sea to find the elixir of immortality. Legends say he reached Japan, and Shingū in Wakayama has a tomb said to be his.",
+     "ja": "日本にも有名な霊薬の伝説があるよ。中国の最初の皇帝、始皇帝は、不老不死の薬を探しに徐福を東の海へ送ったんだ。徐福は日本にたどり着いたという伝説があって、和歌山県新宮市には徐福の墓と伝えられるものがあるよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Xu Fu",
+        "e": "⛵",
+        "jp": "徐福",
+        "ro": "Jofuku",
+        "kana": "じょふく",
+        "facts": [
+         "Sent by Qin Shi Huang",
+         "Sought immortality",
+         "Legend: reached Japan"
+        ],
+        "c": "#5cc8ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "In Japanese, alchemy is renkinjutsu, 'the art of refining gold', and the philosopher's stone is kenja no ishi. Chinese-style elixir alchemy is rentanjutsu, and furō fushi means never ageing, never dying.",
+     "ja": "日本語では、アルケミーは錬金術、つまり「金をねる術」で、賢者の石は「けんじゃのいし」だよ。中国式の霊薬の錬金術は錬丹術で、不老不死は年をとらず死なないことなんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "錬金術",
+        "renkinjutsu",
+        "alchemy",
+        "れんきんじゅつ"
+       ],
+       [
+        "賢者の石",
+        "kenja no ishi",
+        "philosopher's stone",
+        "けんじゃのいし"
+       ],
+       [
+        "錬丹術",
+        "rentanjutsu",
+        "Chinese elixir alchemy",
+        "れんたんじゅつ"
+       ],
+       [
+        "不老不死",
+        "furō fushi",
+        "eternal youth and life",
+        "ふろうふし"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What was the philosopher's stone supposed to do?",
+     [
+      "cure snakebites",
+      "turn base metals into gold",
+      "make gunpowder",
+      "measure temperature"
+     ],
+     1,
+     "It was alchemy's most famous goal."
+    ],
+    [
+     "Which theory said metals were mixes of sulfur and mercury?",
+     [
+      "the sulfur-mercury theory",
+      "the germ theory",
+      "the cell theory",
+      "the theory of gravity"
+     ],
+     0,
+     "It's linked to the Jabirian writings."
+    ],
+    [
+     "Why were Chinese elixirs of immortality dangerous?",
+     [
+      "they were too sweet",
+      "they were frozen",
+      "they contained mercury and arsenic",
+      "they had no effect at all"
+     ],
+     2,
+     "Several emperors are thought to have died from them."
+    ],
+    [
+     "What did Chinese alchemists discover while seeking elixirs?",
+     [
+      "penicillin",
+      "oxygen",
+      "vaccines",
+      "gunpowder"
+     ],
+     3,
+     "Its name, huoyao, means 'fire medicine'."
+    ],
+    [
+     "What does renkinjutsu mean in Japanese?",
+     [
+      "alchemy",
+      "antivenom",
+      "vaccination",
+      "smallpox"
+     ],
+     0,
+     "Literally 'the art of refining gold'."
+    ]
+   ]
+  },
+  {
+   "id": "pq_chem",
+   "ch": "Alchemy",
+   "title": "From Paracelsus to chemistry",
+   "icon": "molecule",
+   "blurb": "A rebel doctor who brought chemicals into medicine, Newton's secret experiments, and the scientists who turned alchemy into modern chemistry.",
+   "blurb_ja": "化学物質を医学に持ちこんだ型破りなお医者さん、ニュートンの秘密の実験、そして錬金術を近代化学に変えた科学者たちの話だよ。",
+   "beats": [
+    {
+     "text": "Paracelsus, born Theophrastus von Hohenheim in 1493 in what is now Switzerland, was a doctor who said alchemy should make medicines, not gold. He died in Salzburg in 1541.",
+     "ja": "パラケルススは、本名をテオフラストゥス・フォン・ホーエンハイムといって、1493年に今のスイスで生まれたお医者さんだよ。錬金術は金ではなく薬をつくるためにあるべきだと言ったんだ。1541年にザルツブルクで亡くなったよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Paracelsus",
+        "e": "⚗️",
+        "facts": [
+         "Born 1493, Swiss",
+         "Died 1541, Salzburg",
+         "Chemicals as medicine"
+        ],
+        "c": "#ffd166"
+       }
+      ]
+     }
+    },
+    {
+     "text": "He used minerals and metals as medicines, which shocked many doctors of his day. His idea, often summed up as 'the dose makes the poison', is a founding idea of toxicology.",
+     "ja": "彼は鉱物や金属を薬として使って、当時のお医者さんたちをびっくりさせたんだ。「量が毒をつくる」とまとめられる彼の考えは、毒性学の基本の考え方になっているよ。",
+     "visual": {
+      "type": "stat",
+      "big": "Dose",
+      "label": "makes the poison",
+      "sub": "any substance can harm in a big enough amount",
+      "emo": "⚖️",
+      "col": "#b9a4ff"
+     }
+    },
+    {
+     "text": "Syphilis was the frightening new disease of his time. Paracelsus wrote about it in 1530, called the popular guaiac wood cure useless, and used mercury against it.",
+     "ja": "梅毒は、彼の時代の恐ろしい新しい病気だったんだ。パラケルススは1530年に梅毒について本を書いて、人気のあったグアヤク木の治療は役に立たないと言って、水銀を使ったよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Guaiac wood",
+      "l1": [
+       "popular, imported",
+       "Paracelsus: useless"
+      ],
+      "t2": "Mercury",
+      "l2": [
+       "Paracelsus used it",
+       "toxic side effects"
+      ]
+     }
+    },
+    {
+     "text": "Mercury could ease some sores, but it was poisonous, causing drooling, loose teeth and kidney and nerve damage, and it didn't reliably cure syphilis. Real cures came only with Salvarsan and then penicillin.",
+     "ja": "水銀は傷を少しよくすることもあったけど、毒だったんだ。よだれが止まらなくなったり、歯がぐらぐらしたり、腎臓や神経を傷めたりして、しかも梅毒をちゃんと治せなかったよ。本当の治療は、サルバルサン、そしてペニシリンの登場を待つことになったんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Mercury, 1500s",
+      "l1": [
+       "toxic",
+       "unreliable",
+       "used for centuries"
+      ],
+      "t2": "Penicillin today",
+      "l2": [
+       "targets bacteria",
+       "cures syphilis",
+       "safe for most"
+      ]
+     }
+    },
+    {
+     "text": "Isaac Newton, the great physicist, studied alchemy for decades in secret. He wrote and copied about a million words on it, and seems to have hoped to find the philosopher's stone.",
+     "ja": "偉大な物理学者アイザック・ニュートンは、何十年もこっそり錬金術を研究していたんだ。錬金術について約100万語も書いたり写したりしていて、賢者の石を見つけたいと思っていたみたいだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "1M",
+      "label": "words Newton wrote on alchemy",
+      "sub": "written and copied, mostly unpublished",
+      "emo": "✒️",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "His alchemy papers resurfaced at a 1936 auction. Economist John Maynard Keynes bought many of them and called Newton 'the last of the magicians'.",
+     "ja": "ニュートンの錬金術の書類は、1936年のオークションで再び世に出たんだ。経済学者のジョン・メイナード・ケインズがその多くを買って、ニュートンを「最後の魔術師」と呼んだよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Isaac Newton",
+        "e": "🍎",
+        "facts": [
+         "Physicist",
+         "Secret alchemist"
+        ],
+        "c": "#5cc8ff"
+       },
+       {
+        "name": "J. M. Keynes",
+        "e": "📚",
+        "facts": [
+         "Bought papers, 1936",
+         "'Last of magicians'"
+        ],
+        "c": "#ff9ecf"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Robert Boyle's 1661 book, The Sceptical Chymist, challenged the old idea of four elements and argued that matter is made of tiny particles in motion. He trusted careful experiments, yet still thought transmutation might be possible.",
+     "ja": "ロバート・ボイルが1661年に出した本『懐疑的化学者』は、昔からの四元素の考えに疑問を投げかけて、物は動く小さな粒でできていると主張したんだ。ボイルはていねいな実験を大事にしたけど、金属を変えることもできるかもしれないと思っていたよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Old idea",
+      "l1": [
+       "earth, air",
+       "fire, water",
+       "four elements"
+      ],
+      "t2": "Boyle, 1661",
+      "l2": [
+       "tiny particles",
+       "in motion",
+       "test by experiment"
+      ]
+     }
+    },
+    {
+     "text": "In France, Antoine Lavoisier weighed everything precisely and showed that mass is conserved in chemical reactions. He named oxygen in 1778 and recognised hydrogen as an element in 1783.",
+     "ja": "フランスのアントワーヌ・ラボアジエは、何でも正確に重さをはかって、化学反応では質量が保存されることを示したんだ。1778年に酸素を名づけて、1783年には水素を元素だと認めたよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Lavoisier's big ideas",
+      "rows": [
+       [
+        "Weigh everything",
+        "precise measurements",
+        "#5cc8ff"
+       ],
+       [
+        "Mass is conserved",
+        "nothing lost in reactions",
+        "#06d6a0"
+       ],
+       [
+        "Oxygen",
+        "named in 1778",
+        "#ef476f"
+       ],
+       [
+        "Hydrogen",
+        "an element, 1783",
+        "#ffd166"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "His 1789 textbook listed 33 substances he couldn't break down as elements, replacing earth, air, fire and water. He's often called the father of modern chemistry. He was guillotined in 1794, during the French Revolution.",
+     "ja": "1789年の教科書で、彼はそれ以上分けられない33の物質を元素として並べて、土・空気・火・水の考えに置きかえたんだ。近代化学の父とよく呼ばれているよ。フランス革命のさなか、1794年に処刑されてしまったんだ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "1530",
+        "Paracelsus writes on syphilis"
+       ],
+       [
+        "1661",
+        "Boyle: The Sceptical Chymist"
+       ],
+       [
+        "1778",
+        "Lavoisier names oxygen"
+       ],
+       [
+        "1789",
+        "Lavoisier lists 33 elements"
+       ],
+       [
+        "1794",
+        "Lavoisier is executed"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Turning one element into another is possible, but with nuclear physics, not chemistry. In 1980 Glenn Seaborg's team turned bismuth into several thousand gold atoms, and in 2025 CERN reported fleeting gold made from lead. Far too costly to get rich!",
+     "ja": "元素を別の元素に変えることは、実はできるんだ。でもそれは化学じゃなくて原子核物理学の力なんだよ。1980年にグレン・シーボーグのチームがビスマスから金の原子を数千個つくって、2025年にはセルンが鉛から一瞬だけ金ができたと発表したよ。でもお金がかかりすぎて、お金持ちにはなれないね！",
+     "visual": {
+      "type": "vs",
+      "t1": "Alchemists",
+      "l1": [
+       "chemical recipes",
+       "never made gold"
+      ],
+      "t2": "Nuclear physics",
+      "l2": [
+       "1980: bismuth to gold",
+       "2025: lead to gold",
+       "tiny, costly traces"
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "Which treatment did Paracelsus use against syphilis?",
+     [
+      "penicillin",
+      "antivenom",
+      "mercury",
+      "cowpox"
+     ],
+     2,
+     "It was toxic and didn't reliably cure it."
+    ],
+    [
+     "What does 'the dose makes the poison' mean?",
+     [
+      "any substance can harm in a large enough amount",
+      "only metals are poisons",
+      "poisons can never be medicines",
+      "doses don't matter"
+     ],
+     0,
+     "It's a founding idea of toxicology."
+    ],
+    [
+     "Who called Newton 'the last of the magicians'?",
+     [
+      "Robert Boyle",
+      "Antoine Lavoisier",
+      "Paracelsus",
+      "John Maynard Keynes"
+     ],
+     3,
+     "Keynes bought many of Newton's alchemy papers in 1936."
+    ],
+    [
+     "What did Lavoisier show?",
+     [
+      "lead turns into gold",
+      "mass is conserved in chemical reactions",
+      "the four elements are real",
+      "mercury cures syphilis"
+     ],
+     1,
+     "He weighed everything precisely."
+    ],
+    [
+     "What did Boyle's The Sceptical Chymist (1661) challenge?",
+     [
+      "vaccines",
+      "the old idea of four elements",
+      "penicillin",
+      "the germ theory"
+     ],
+     1,
+     "He argued matter is made of tiny particles."
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "file": "ex_ppl_4",
+ "role": "scholarly",
+ "flags": [
+  {
+   "where": "beat 2",
+   "claim": "above 18,000 feet MSL (in Class A airspace), the standard setting of 29.92 inHg is used instead.",
+   "verdict": "wrong",
+   "why": "14 CFR 91.121 says 29.92 is set 'at or above 18,000 feet MSL'; Class A also starts at 18,000 ft MSL (FL180), so 18,000 ft itself is included. 'Above' leaves out the boundary. The Japanese '18000フィート以上' already means 'at or above' and is fine.",
+   "fix": "Below 18,000 feet MSL, pilots set the current local altimeter setting in the Kollsman window; at or above 18,000 feet MSL (Class A airspace), they use the standard setting of 29.92 inHg instead.",
+   "fix_ja": "",
+   "sources": [
+    "https://www.ecfr.gov/current/title-14/section-91.121",
+    "https://en.wikipedia.org/wiki/Flight_level"
+   ],
+   "id": "reference:instr:0",
+   "role": "reference",
+   "lesson": "instr"
+  },
+  {
+   "where": "quiz 1",
+   "claim": "above 18,000 feet MSL (in Class A airspace), the standard setting of 29.92 inHg is used instead.",
+   "verdict": "wrong",
+   "why": "The explanation repeats beat 2. 14 CFR 91.121(a)(2) says 'at or above 18,000 feet MSL'.",
+   "fix": "Below 18,000 feet MSL, pilots set the current local altimeter setting in the Kollsman window; at or above 18,000 feet MSL (Class A airspace), they use the standard setting of 29.92 inHg instead.",
+   "fix_ja": "",
+   "sources": [
+    "https://www.ecfr.gov/current/title-14/section-91.121"
+   ],
+   "id": "reference:instr:1",
+   "role": "reference",
+   "lesson": "instr"
+  },
+  {
+   "where": "quiz 6",
+   "claim": "A steady green light signal from the control tower to an aircraft on the ground means: Cleared to taxi (marked correct); explanation: For an aircraft on the ground, a steady green light means cleared to taxi",
+   "verdict": "wrong",
+   "why": "The FAA light gun table (AIM TBL 4-3-13) and Wikipedia's light signal table both say steady green to an aircraft on the ground means 'Cleared for takeoff'. 'Cleared to taxi' is FLASHING green. In flight, steady green means 'Cleared to land'. The answer key points to the wrong option; 'Cleared for takeoff' (option 2) should be the correct answer.",
+   "fix": "Correct answer: Cleared for takeoff. Explanation: For an aircraft on the ground, a steady green light means cleared for takeoff, and a flashing green means cleared to taxi; for an aircraft in flight, a steady green means cleared to land.",
+   "fix_ja": "",
+   "sources": [
+    "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_3.html",
+    "https://en.wikipedia.org/wiki/Aviation_light_signals"
+   ],
+   "id": "reference:comm:0",
+   "role": "reference",
+   "lesson": "comm"
+  },
+  {
+   "where": "beat 2",
+   "claim": "\"roger\" only means a transmission was received, not understood or agreed to.",
+   "verdict": "unclear",
+   "why": "The FAA Pilot/Controller Glossary (quoted by Wikipedia's Procedure word article) defines roger as 'I have received all of your last transmission' and says it is not a yes/no answer. It does not say roger means 'not understood'. Merriam-Webster defines roger as 'a message has been received and understood'. So the 'not understood' part goes beyond, and partly against, the reference sources. The safe point is that roger is not a yes and not a promise to comply.",
+   "fix": "\"Say again\" is the standard phrase requesting that the last transmission be repeated; \"roger\" only means \"I have received all of your last transmission.\" It is not a yes, and it does not mean you will comply.",
+   "fix_ja": "「セイ アゲイン」は、最後の送信をくり返してもらう決まった言い方。「ラジャー」は「最後の送信を全部受け取った」という意味だけで、「はい」や「従います」という意味じゃないよ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Procedure_word",
+    "https://www.merriam-webster.com/dictionary/roger"
+   ],
+   "id": "reference:comm:1",
+   "role": "reference",
+   "lesson": "comm"
+  },
+  {
+   "where": "quiz 1",
+   "claim": "\"roger\" only means a transmission was received, not understood or agreed to.",
+   "verdict": "unclear",
+   "why": "The explanation repeats beat 2. The FAA definition is 'I have received all of your last transmission', and Merriam-Webster says 'received and understood'. Neither supports 'not understood'.",
+   "fix": "\"Say again\" is the standard phrase requesting that the last transmission be repeated; \"roger\" only means \"I have received all of your last transmission.\" It is not a yes, and it does not mean you will comply.",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Procedure_word",
+    "https://www.merriam-webster.com/dictionary/roger"
+   ],
+   "id": "reference:comm:2",
+   "role": "reference",
+   "lesson": "comm"
+  },
+  {
+   "where": "beat 2",
+   "claim": "above 18,000 feet MSL (in Class A airspace), the standard setting of 29.92 inHg is used instead",
+   "verdict": "unclear",
+   "why": "14 CFR 91.121(a)(2) says 29.92 is set AT OR ABOVE 18,000 ft MSL (Class A begins at 18,000 ft MSL). Saying only 'below' and 'above' leaves 18,000 ft itself uncovered. The Japanese (18000フィート以上) already says 'at or above'.",
+   "fix": "Below 18,000 feet MSL, pilots set the current local altimeter setting in the Kollsman window; at or above 18,000 feet MSL (in Class A airspace), the standard setting of 29.92 inHg is used instead.",
+   "fix_ja": "",
+   "sources": [
+    "https://www.ecfr.gov/current/title-14/part-91/section-91.121"
+   ],
+   "id": "official:instr:0",
+   "role": "official",
+   "lesson": "instr"
+  },
+  {
+   "where": "quiz 1",
+   "claim": "above 18,000 feet MSL (in Class A airspace), the standard setting of 29.92 inHg is used instead",
+   "verdict": "unclear",
+   "why": "Same wording as beat 2 in the explanation. 14 CFR 91.121(a)(2) says 29.92 is used at or above 18,000 ft MSL.",
+   "fix": "Below 18,000 feet MSL, pilots set the current local altimeter setting in the Kollsman window; at or above 18,000 feet MSL (in Class A airspace), the standard setting of 29.92 inHg is used instead.",
+   "fix_ja": "",
+   "sources": [
+    "https://www.ecfr.gov/current/title-14/part-91/section-91.121"
+   ],
+   "id": "official:instr:1",
+   "role": "official",
+   "lesson": "instr"
+  },
+  {
+   "where": "quiz 6",
+   "claim": "A steady green light signal from the control tower to an aircraft on the ground means: Cleared to taxi (correct answer); For an aircraft on the ground, a steady green light means cleared to taxi",
+   "verdict": "wrong",
+   "why": "AIM Table 4-3-1 (ATC light signals) says that for an aircraft on the ground, steady green means 'Cleared for takeoff' and flashing green means 'Cleared for taxi'. In flight, steady green means 'Cleared to land'. So the marked answer is wrong. The correct choice, 'Cleared for takeoff', is already option 2 and should be the answer (index 1), or the options should be reordered.",
+   "fix": "Correct answer: Cleared for takeoff. Explanation: For an aircraft on the ground, a steady green light means cleared for takeoff, and a flashing green means cleared to taxi; for an aircraft in flight, a steady green means cleared to land.",
+   "fix_ja": "",
+   "sources": [
+    "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_3.html"
+   ],
+   "id": "official:comm:0",
+   "role": "official",
+   "lesson": "comm"
+  }
+ ]
+}

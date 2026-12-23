@@ -1,0 +1,41 @@
+{
+ "file": "ex_ppl_4",
+ "edits": [
+  {
+   "old": "Below 18,000 feet MSL, pilots set the current local altimeter setting in the Kollsman window; above 18,000 feet MSL (in Class A airspace), the standard setting of 29.92 inHg is used instead.",
+   "new": "Below 18,000 feet MSL, pilots set the current local altimeter setting in the Kollsman window; at or above 18,000 feet MSL (in Class A airspace), the standard setting of 29.92 inHg is used instead.",
+   "ja": "18000フィート未満では、コールスマン窓にその地域の今の高度計規正値を合わせるの。18000フィート以上、クラス A 空域では、代わりに標準の29.92インチを使うよ。"
+  },
+  {
+   "old": "\"Say again\" is the standard phrase requesting that the last transmission be repeated; \"roger\" only means a transmission was received, not understood or agreed to.",
+   "new": "\"Say again\" is the standard phrase requesting that the last transmission be repeated; \"roger\" only means \"I have received all of your last transmission.\" It is not a yes, and it does not mean you will comply.",
+   "ja": "「セイ アゲイン」は、最後の送信をくり返してもらう決まった言い方。「ラジャー」は「最後の送信を全部受け取った」という意味だけで、「はい」や「従います」という意味じゃないよ。"
+  },
+  {
+   "old": "For an aircraft on the ground, a steady green light means cleared to taxi; for an aircraft in flight, a steady green means cleared to land.",
+   "new": "For an aircraft on the ground, a steady green light means cleared for takeoff, and a flashing green means cleared to taxi; for an aircraft in flight, a steady green means cleared to land.",
+   "ja": "地上の機体に向けた緑の光の点灯は、離陸してよし。緑の点滅なら、地上走行してよし。飛んでいる機体に向けた緑の点灯は、着陸してよし、だよ。"
+  },
+  {
+   "old": "[\"Cleared to taxi\", \"Cleared for takeoff\", \"Stop\"],0",
+   "new": "[\"Cleared to taxi\", \"Cleared for takeoff\", \"Stop\"],1",
+   "ja": "",
+   "note": "comm6 correct answer index 0 -> 1: steady green to an aircraft on the ground = Cleared for takeoff"
+  },
+  {
+   "old": "A rhumb line maintains a constant compass heading throughout the route, which is simpler to fly but usually results in a longer path than the great circle route, especially over long distances.",
+   "new": "A rhumb line keeps a constant true course, crossing every meridian at the same angle; it is simpler to fly but usually longer than the great circle route, especially over long distances.",
+   "ja": "航程線、ラームラインは、すべての子午線と同じ角度で交わって、ずっと同じ真方位のコースを保つ道。飛ぶのはかんたんだけど、特に長距離では、ふつう大圏コースより長くなるよ。"
+  },
+  {
+   "old": "Best glide speed gives the most distance traveled per altitude lost, maximizing the time and area available to choose and reach a suitable landing site.",
+   "new": "Best glide speed gives the most distance traveled per altitude lost, maximizing the area you can reach to choose a suitable landing site.",
+   "ja": "最良滑空速度は、失う高度に対して一番遠くまで進める速度。適した着陸場所を選んでたどり着ける範囲を、一番大きくしてくれるよ。"
+  },
+  {
+   "old": "Following an engine failure, to maximize gliding time and distance available to select a landing site, a pilot should establish:",
+   "new": "Following an engine failure, to maximize the gliding distance available to select a landing site, a pilot should establish:",
+   "ja": "エンジンが止まったあと、着陸する場所を選ぶための滑空距離をいちばん長くするには、パイロットは何を作る？"
+  }
+ ]
+}

@@ -1,0 +1,348 @@
+{
+ "file": "ex_animals_1",
+ "agreed": [
+  {
+   "id": "reference:an_dinos:0",
+   "lesson": "an_dinos",
+   "where": "beat 2",
+   "claim": "Dinosaurs ruled the land for about 165 million years.",
+   "why": "About 165 million years is how long non-bird dinosaurs existed (first appearing about 233 million years ago, gone 66 million years ago). Wikipedia says they became the dominant land animals only after the Triassic-Jurassic extinction about 201 million years ago, so they ruled for about 135 million years. When they first appeared they were not the dominant land animals.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Dinosaurs lived on Earth for about 165 million years, and ruled the land for most of that time.",
+     "fix_ja": "恐竜は、およそ1億6500万年もの間地球に生きていて、その大部分の時代、陸を支配していたの。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "National Geographic says that for most of the Triassic, archosaurs and other reptiles were the dominant land vertebrates. It says dinosaurs 'indeed ruled the world' by the middle Jurassic and describes them as dominant for about 150 million years. The Natural History Museum (London) says they rose after the end-Triassic extinction. About 165 million years is how long they existed, not how long they ruled, so the fix is right."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Dinosaurs lived for about 165 million years, and ruled the land for most of that time.",
+     "fix_ja": "恐竜は、およそ1億6500万年もの間生きていて、そのほとんどの間、陸を支配していたの。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:an_dogs:0",
+   "lesson": "an_dogs",
+   "where": "beat 2",
+   "claim": "Japan has six native breeds, called 日本犬, nihon-ken.",
+   "why": "Japanese Wikipedia says 日本犬 usually means the six breeds in the Nihon Ken Hozonkai's 1934 standard, which are the ones designated as national Natural Monuments. But it also lists other native Japanese dogs that still exist, such as the Kawakami-ken (a Nagano Prefecture natural monument) and the Ryukyu-ken (Okinawa). So Japan has more than six native breeds. Six is the number of the famous 日本犬 breeds.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Dog is 犬, inu, and Japanese dogs say ワンワン, wan wan. Japan's six best-known native breeds are called 日本犬, nihon-ken.",
+     "fix_ja": "犬は、いぬ。日本の犬は、ワンワンって鳴くよ。日本を代表する六つの在来犬種は、日本犬と呼ばれているの。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Dog is 犬, inu, and Japanese dogs say ワンワン, wan wan. Japan's six traditional native breeds are called 日本犬, nihon-ken.",
+     "fix_ja": "犬は、いぬ。日本の犬は、ワンワンって鳴くよ。日本に昔からいる六つの犬種は、日本犬と呼ばれているの。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "In its usual sense, 日本犬 means the six breeds in the Nihon Ken Hozonkai's 1934 standard, all designated Natural Monuments between 1931 and 1937. But Japan has other native dogs that still exist: the Kawakami-ken (a Nagano Prefecture monument, 1983), the Ryukyu-ken (an Okinawa monument, 1995) and others. Japan also developed the Chin, Tosa, Japanese Terrier and Japanese Spitz. So 'six best-known native breeds' is accurate, and its Japanese matches."
+    }
+   ]
+  },
+  {
+   "id": "reference:an_dogs:1",
+   "lesson": "an_dogs",
+   "where": "quiz 1",
+   "claim": "Japan has how many native dog breeds? (answer: 6)",
+   "why": "Japan has other native dogs besides the six, such as the Kawakami-ken and Ryukyu-ken (protected by their prefectures). Six is the number of breeds that are national Natural Monuments, the classic 日本犬.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "How many Japanese dog breeds are national Natural Monuments (日本犬)? Answer: 6",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "How many traditional breeds are 日本犬, protected as Natural Monuments? (answer: 6)",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "fix-wrong",
+     "fix": "How many classic breeds make up the 日本犬 (nihon-ken) group? (answer: 6)",
+     "fix_ja": "",
+     "why": "The claim is too absolute, but the suggested question asks how many breeds are 'national Natural Monuments', and that count is not clearly 6. A seventh breed, the Koshi-no-inu, was also designated a national Natural Monument in 1934 and died out as a pure breed in 1971. The standard sources still list it among the designated breeds. Asking about the classic 日本犬 group, which is defined as these six, avoids that problem."
+    }
+   ]
+  },
+  {
+   "id": "official:an_dogs:0",
+   "lesson": "an_dogs",
+   "where": "beat 2",
+   "claim": "Japan has six native breeds, called 日本犬, nihon-ken.",
+   "why": "The six breeds designated as national Natural Monuments by the Agency for Cultural Affairs (Akita 1931, Kai and Kishu 1934, Shiba 1936, Shikoku and Hokkaido 1937) are what 日本犬 usually means, but they are not Japan's only home-grown breeds: the Tosa, Japanese Chin, Japanese Spitz and Japanese Terrier were also developed in Japan, and a seventh designated breed, the Koshi-no-inu, has died out. So 'Japan has six native breeds' is too absolute.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Dog is 犬, inu, and Japanese dogs say ワンワン, wan wan. Japan's six best-known native breeds are called 日本犬, nihon-ken.",
+     "fix_ja": "犬は、いぬ。日本の犬は、ワンワンって鳴くよ。日本を代表する六つの在来犬種は、日本犬と呼ばれているの。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Dog is 犬, inu, and Japanese dogs say ワンワン, wan wan. Japan's six traditional native breeds are called 日本犬, nihon-ken.",
+     "fix_ja": "犬は、いぬ。日本の犬は、ワンワンって鳴くよ。日本に昔からいる六つの犬種は、日本犬と呼ばれているの。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Six is the number of traditional 日本犬 breeds. Japan also has other native dogs (Kawakami-ken, Ryukyu-ken, the extinct Koshi-no-inu) and breeds developed in Japan (Chin, Tosa, Japanese Terrier, Japanese Spitz). 'Six traditional native breeds' is accurate, and its Japanese matches."
+    }
+   ]
+  },
+  {
+   "id": "official:an_dogs:1",
+   "lesson": "an_dogs",
+   "where": "quiz 1",
+   "claim": "Japan has how many native dog breeds? (answer: 6)",
+   "why": "Same issue as beat 2: six is the number of traditional nihon-ken breeds protected as Natural Monuments, not the number of all breeds that come from Japan (Tosa, Japanese Chin, Japanese Spitz, Japanese Terrier).",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "How many Japanese dog breeds are national Natural Monuments (日本犬)? Answer: 6",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "How many traditional breeds are 日本犬, protected as Natural Monuments? (answer: 6)",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The six traditional 日本犬 breeds (Akita, Kai, Kishu, Shiba, Shikoku, Hokkaido) are all protected as Natural Monuments. The fix asks about traditional 日本犬 breeds rather than all Japanese breeds, so the answer of 6 holds."
+    }
+   ]
+  },
+  {
+   "id": "official:an_cats:0",
+   "lesson": "an_cats",
+   "where": "beat 8",
+   "claim": "The Fold's ears come from a cartilage gene that can cause painful joint problems, so many vets urge caution about breeding them.",
+   "why": "Understated. The UK government's Animal Welfare Committee opinion (2024) says every Scottish Fold has the inherited cartilage disorder osteochondrodysplasia, which cannot be bred out; the British Veterinary Association says vets should advise against breeding affected animals, the GCCF no longer registers the breed, and breeding it is banned or treated as a licence breach in some places (Scotland, the Netherlands, Flanders, Victoria). 'Can cause' and 'urge caution' do not match this.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia: all Scottish Folds are affected by feline osteochondrodysplasia and all develop arthritis; researchers recommend abandoning Fold breeding; breeding is banned in several countries and the GCCF and FIFe do not recognise the breed. 'Can cause' and 'urge caution' understate this; the fix matches."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Popular breeds in Japan include the Scottish Fold and the Munchkin. The Fold's folded ears come from a cartilage gene that affects every Fold's joints and often causes painful arthritis, so many vets say they should not be bred. Plenty of Japan's cats are happy mixed breeds, 雑種.",
+     "fix_ja": "日本で人気の猫種には、スコティッシュフォールドやマンチカンがいるよ。フォールドの折れた耳は軟骨の遺伝子によるもので、この遺伝子はどのフォールドの関節にも影響して、痛い関節炎になることが多いの。だから、繁殖させるべきではないと言う獣医さんも多いんだよ。日本の猫の多くは、元気な雑種なんだよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "The Fold's ears come from a cartilage gene that affects the joints of every folded-ear cat and can make them painful, so many vets say Folds should not be bred.",
+     "fix_ja": "フォールドの折れた耳は軟骨の遺伝子によるもので、耳の折れた猫はみんな関節に影響が出て、痛くなることもあるの。だから、多くの獣医さんが、フォールドは繁殖させるべきではないと言っているよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:an_dinos:0",
+   "lesson": "an_dinos",
+   "where": "beat 2",
+   "claim": "Dinosaurs ruled the land for about 165 million years.",
+   "why": "About 165 million years is how long dinosaurs existed (first appearing about 230+ million years ago, ending 66 million years ago). Scholarly sources say they were not the dominant land animals when they first appeared and only became dominant after the Triassic-Jurassic extinction about 201 million years ago, so they 'ruled' for roughly 135 million years.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Dinosaurs lived on Earth for about 165 million years, and ruled the land for most of that time.",
+     "fix_ja": "恐竜は、およそ1億6500万年もの間地球に生きていて、その大部分の時代、陸を支配していたの。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "This is the same issue as reference:an_dinos:0. Dinosaurs became dominant only after the Triassic-Jurassic extinction (National Geographic says they dominated for about 150 million years), so they did not rule for the whole 165 million years."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Dinosaurs lived for about 165 million years, and ruled the land for most of that time.",
+     "fix_ja": "恐竜は、およそ1億6500万年もの間生きていて、そのほとんどの間、陸を支配していたの。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:an_dinos:1",
+   "lesson": "an_dinos",
+   "where": "beat 8",
+   "claim": "Together with huge volcanic eruptions, it ended the age of the non-bird dinosaurs.",
+   "why": "The impact is generally accepted as the main cause; the Deccan Traps volcanism is a proposed contributing factor that remains debated, and 2020 climate modelling favoured the asteroid as the decisive cause. Stating as fact that the eruptions acted 'together' with the impact overstates the evidence.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia's K–Pg extinction article says the extinction is generally thought to come from the Chicxulub impact, and the evidence supports that the impact triggered it. Deccan Traps volcanism is discussed as a possible contributing factor and is still debated. The fix's 'may also have played a part' matches this."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "National Geographic says the Cretaceous-Paleogene extinction was 'caused mainly by a huge asteroid' and that Deccan volcanism in India 'may have aggravated the event'. It treats the volcanic role as possible, not as an equal partner. The fix ('may also have played a part') matches this."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "About 66 million years ago, an asteroid around 10 kilometres wide hit Chicxulub, in what is now Mexico, and ended the age of the non-bird dinosaurs. Huge volcanic eruptions in India may also have played a part.",
+     "fix_ja": "およそ6600万年前、直径10キロくらいの小惑星が、今のメキシコのチクシュルーブに衝突して、鳥以外の恐竜の時代は終わったの。インドの大きな火山の噴火も関係していたかもしれないよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:an_dogs:0",
+   "lesson": "an_dogs",
+   "where": "beat 7",
+   "claim": "the Toy Poodle, the Chihuahua, the Miniature Dachshund and the Pomeranian, with the Shiba close behind.",
+   "why": "Rankings disagree by data source. The Anicom pet-insurance ranking reported by nippon.com puts the Shiba 4th overall (after Toy Poodle, Chihuahua and small mixed breeds), ahead of the Miniature Dachshund (5th) and Pomeranian (6th); a 2023 Rakuten Insight survey also had the Shiba 4th. Saying the Shiba is behind the Dachshund and Pomeranian is not supported by all sources.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Sources disagree about the order. English Wikipedia (Shiba Inu, citing the AKC) even calls the Shiba the number one companion dog in Japan, while other rankings put it behind the Toy Poodle and Chihuahua. The fix keeps Toy Poodle and Chihuahua at the top and does not order the Shiba, Dachshund and Pomeranian, so it fits all sources."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The ranking depends on the data. In the Japan Kennel Club registrations, Poodle, Chihuahua, Dachshund and Pomeranian are the top four, while the Shiba is low (around 16th) because most Shibas are registered with the Nihon Ken Hozonkai instead. With those registrations added it is around 5th. Anicom's insurance-based ranking puts the Shiba 4th, ahead of the Dachshund and Pomeranian. The fix (Toy Poodle and Chihuahua lead, with the Shiba, Dachshund and Pomeranian close behind) fits all of these."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Japan's most popular pet breeds are mostly small: the Toy Poodle and the Chihuahua lead, with the Shiba, the Miniature Dachshund and the Pomeranian close behind.",
+     "fix_ja": "日本で人気のペットの犬種は、ほとんどが小さな犬。トイ・プードルとチワワが一番人気で、柴犬、ミニチュア・ダックスフンド、ポメラニアンがすぐうしろだよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:an_cats:0",
+   "lesson": "an_cats",
+   "where": "beat 8",
+   "claim": "The Fold's ears come from a cartilage gene that can cause painful joint problems, so many vets urge caution about breeding them.",
+   "why": "Research (TRPV4 variant, osteochondrodysplasia) shows the gene affects cartilage and bone in every folded-ear cat, not just some, and all develop joint changes. Veterinary and welfare sources recommend not breeding folded-ear cats at all, and several places (Netherlands, Austria, Flanders, Victoria in Australia) ban it, so 'urge caution' understates the position.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia: the TRPV4 variant causes osteochondrodysplasia in every folded-ear cat, all Folds develop arthritis, researchers recommend stopping Fold breeding, and several countries ban it. The fix and its Japanese are accurate."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Popular breeds in Japan include the Scottish Fold and the Munchkin. The Fold's folded ears come from a cartilage gene that affects every Fold's joints and often causes painful arthritis, so many vets say they should not be bred. Plenty of Japan's cats are happy mixed breeds, 雑種.",
+     "fix_ja": "日本で人気の猫種には、スコティッシュフォールドやマンチカンがいるよ。フォールドの折れた耳は軟骨の遺伝子によるもので、この遺伝子はどのフォールドの関節にも影響して、痛い関節炎になることが多いの。だから、繁殖させるべきではないと言う獣医さんも多いんだよ。日本の猫の多くは、元気な雑種なんだよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "The Fold's ears come from a cartilage gene that affects the joints of every folded-ear cat and can make them painful, so many vets say Folds should not be bred.",
+     "fix_ja": "フォールドの折れた耳は軟骨の遺伝子によるもので、耳の折れた猫はみんな関節に影響が出て、痛くなることもあるの。だから、多くの獣医さんが、フォールドは繁殖させるべきではないと言っているよ。",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "id": "official:an_cats:1",
+   "lesson": "an_cats",
+   "where": "beat 6",
+   "claim": "the tourists she drew helped save the little railway line",
+   "why": "The Kishigawa Line's survival was decided in 2006, when Wakayama Electric Railway took it over, before Tama was appointed on 5 January 2007. Wakayama's governor says ridership rose about 10% when the line was kept, then about another 10% mainly from tourists coming to see Tama. So she boosted the rescued line rather than saving it.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Reference works describe Tama as helping save the line: English Wikipedia says she 'is credited with saving the station and line from closure', and its Kishigawa Line article says the cat station masters 'helped rescue the rural train line'. The lesson already hedges with 'helped save', which matches these sources, even though the 2006 takeover by Wakayama Electric Railway came before she was appointed."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "In 2007, a calico called Tama became station master of Kishi Station in Wakayama, and the tourists she drew helped the struggling little railway line get back on its feet.",
+     "fix_ja": "2007年に、たまという三毛猫が、和歌山の貴志駅の駅長さんになったの。たまに会いに来る観光客のおかげで、苦しかった小さな鉄道の路線が元気を取り戻したんだよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The line was kept open in April 2006, when the new Wakayama Electric Railway took over from Nankai. Tama was appointed in January 2007. After that, ridership rose: January 2007 was about 17% above January 2006, and the year to March 2007 was up about 10%. Rides went from about 1.92 million (FY2005) to 2.27 million (FY2014). Japan Times (2008) reported an economic boost of about 1.1 billion yen. Popular stories say she 'saved' the line, but she actually revived a line that had already been rescued. The fix wording is accurate, and its Japanese matches."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "file": "ex_ppl_4",
+ "role": "reference",
+ "answers": [
+  {
+   "id": "official:instr:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "14 CFR 91.121(a)(2) says 29.92 inHg is set 'at or above 18,000 feet MSL'. Wikipedia says US Class A airspace starts at 18,000 ft MSL and the US transition altitude is 18,000 ft. 'Above' leaves out 18,000 ft itself. The Japanese 以上 already means 'at or above', so only the English needs the fix.",
+   "sources": [
+    "https://www.ecfr.gov/current/title-14/part-91/section-91.121",
+    "https://en.wikipedia.org/wiki/Airspace_class_(United_States)",
+    "https://en.wikipedia.org/wiki/Flight_level"
+   ]
+  },
+  {
+   "id": "official:instr:1",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "This is the same sentence as beat 2, in the quiz explanation. 14 CFR 91.121(a)(2) says 29.92 inHg is set 'at or above 18,000 feet MSL'. Wikipedia says US Class A airspace starts at 18,000 ft MSL and the US transition altitude is 18,000 ft. 'Above' leaves out 18,000 ft itself. The Japanese 以上 already means 'at or above', so only the English needs the fix.",
+   "sources": [
+    "https://www.ecfr.gov/current/title-14/part-91/section-91.121",
+    "https://en.wikipedia.org/wiki/Airspace_class_(United_States)",
+    "https://en.wikipedia.org/wiki/Flight_level"
+   ]
+  },
+  {
+   "id": "official:comm:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "The FAA/ICAO light-signal table on Wikipedia (Aviation light signals) and AIM Table 4-3-1 both say: on the ground, STEADY green = cleared for takeoff and FLASHING green = cleared to taxi; in flight, steady green = cleared to land. The keyed answer 'Cleared to taxi' is wrong. The answer should be option 2, 'Cleared for takeoff' (answer index 1). The fix explanation is correct.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aviation_light_signals",
+    "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_3.html"
+   ]
+  },
+  {
+   "id": "scholarly:instr:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "14 CFR 91.121(a)(2) says 29.92 inHg is set 'at or above 18,000 feet MSL'. Wikipedia says US Class A airspace starts at 18,000 ft MSL and the US transition altitude is 18,000 ft. 'Above' leaves out 18,000 ft itself. The Japanese 以上 already means 'at or above', so only the English needs the fix. (This is a duplicate of official:instr:0. Either wording, 'at or above' or 'at and above', is fine.)",
+   "sources": [
+    "https://www.ecfr.gov/current/title-14/part-91/section-91.121",
+    "https://en.wikipedia.org/wiki/Airspace_class_(United_States)",
+    "https://en.wikipedia.org/wiki/Flight_level"
+   ]
+  },
+  {
+   "id": "scholarly:instr:1",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "This is a duplicate of official:instr:1. 14 CFR 91.121(a)(2) says 29.92 inHg is set 'at or above 18,000 feet MSL'. Wikipedia says US Class A airspace starts at 18,000 ft MSL and the US transition altitude is 18,000 ft. 'Above' leaves out 18,000 ft itself. The Japanese 以上 already means 'at or above', so only the English needs the fix.",
+   "sources": [
+    "https://www.ecfr.gov/current/title-14/part-91/section-91.121",
+    "https://en.wikipedia.org/wiki/Airspace_class_(United_States)",
+    "https://en.wikipedia.org/wiki/Flight_level"
+   ]
+  },
+  {
+   "id": "scholarly:comm:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "The FAA/ICAO light-signal table on Wikipedia (Aviation light signals) and AIM Table 4-3-1 both say: on the ground, STEADY green = cleared for takeoff and FLASHING green = cleared to taxi; in flight, steady green = cleared to land. The keyed answer 'Cleared to taxi' is wrong. The answer should be option 2, 'Cleared for takeoff' (answer index 1). The fix explanation is correct. (This is a duplicate of official:comm:0.)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aviation_light_signals",
+    "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_3.html"
+   ]
+  },
+  {
+   "id": "scholarly:nav:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "Wikipedia says a rhumb line crosses all meridians at the same angle and is a path of constant azimuth relative to TRUE north. To steer it with a magnetic compass, you must account for magnetic declination (variation). So in pilot terms, the compass heading is not constant when variation or wind changes. Merriam-Webster loosely calls it 'a single compass bearing', so the original wording is a common simplification, not a gross error. Still, the fix ('constant true course, crossing every meridian at the same angle') is more accurate and matches the sources. The answer option 'Holds a constant heading, though longer' can stay as a short form.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rhumb_line",
+    "https://www.merriam-webster.com/dictionary/rhumb%20line"
+   ]
+  },
+  {
+   "id": "scholarly:emg:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "Wikipedia (Gliding flight) says best glide (best L/D) gives the flattest glide, which 'will maximize the distance flown'. Minimum sink speed is a separate, slower speed (V speeds: V_ms, the speed with the lowest descent rate), and that is the one that gives the most time aloft. So 'maximizing the time' is wrong for best glide. The fix, which talks only about distance and reachable area, is correct. The proposed fix_ja correctly drops 時間と.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gliding_flight",
+    "https://en.wikipedia.org/wiki/V_speeds",
+    "https://en.wikipedia.org/wiki/Lift-to-drag_ratio"
+   ]
+  },
+  {
+   "id": "scholarly:emg:1",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "Wikipedia (Gliding flight) says best glide (best L/D) gives the flattest glide, which 'will maximize the distance flown'. Minimum sink speed is a separate, slower speed (V speeds: V_ms, the speed with the lowest descent rate), and that is the one that gives the most time aloft. So 'maximizing the time' is wrong for best glide. The fix, which talks only about distance and reachable area, is correct. The question stem 'maximize gliding time and distance' has the same problem, so changing it to 'gliding distance' is right.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gliding_flight",
+    "https://en.wikipedia.org/wiki/V_speeds"
+   ]
+  }
+ ]
+}

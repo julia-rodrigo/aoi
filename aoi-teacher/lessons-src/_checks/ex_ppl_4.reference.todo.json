@@ -1,0 +1,137 @@
+{
+ "file": "ex_ppl_4",
+ "role": "reference",
+ "flags": [
+  {
+   "where": "beat 2",
+   "claim": "above 18,000 feet MSL (in Class A airspace), the standard setting of 29.92 inHg is used instead",
+   "verdict": "unclear",
+   "why": "14 CFR 91.121(a)(2) says 29.92 is set AT OR ABOVE 18,000 ft MSL (Class A begins at 18,000 ft MSL). Saying only 'below' and 'above' leaves 18,000 ft itself uncovered. The Japanese (18000フィート以上) already says 'at or above'.",
+   "fix": "Below 18,000 feet MSL, pilots set the current local altimeter setting in the Kollsman window; at or above 18,000 feet MSL (in Class A airspace), the standard setting of 29.92 inHg is used instead.",
+   "fix_ja": "",
+   "sources": [
+    "https://www.ecfr.gov/current/title-14/part-91/section-91.121"
+   ],
+   "id": "official:instr:0",
+   "role": "official",
+   "lesson": "instr"
+  },
+  {
+   "where": "quiz 1",
+   "claim": "above 18,000 feet MSL (in Class A airspace), the standard setting of 29.92 inHg is used instead",
+   "verdict": "unclear",
+   "why": "Same wording as beat 2 in the explanation. 14 CFR 91.121(a)(2) says 29.92 is used at or above 18,000 ft MSL.",
+   "fix": "Below 18,000 feet MSL, pilots set the current local altimeter setting in the Kollsman window; at or above 18,000 feet MSL (in Class A airspace), the standard setting of 29.92 inHg is used instead.",
+   "fix_ja": "",
+   "sources": [
+    "https://www.ecfr.gov/current/title-14/part-91/section-91.121"
+   ],
+   "id": "official:instr:1",
+   "role": "official",
+   "lesson": "instr"
+  },
+  {
+   "where": "quiz 6",
+   "claim": "A steady green light signal from the control tower to an aircraft on the ground means: Cleared to taxi (correct answer); For an aircraft on the ground, a steady green light means cleared to taxi",
+   "verdict": "wrong",
+   "why": "AIM Table 4-3-1 (ATC light signals) says that for an aircraft on the ground, steady green means 'Cleared for takeoff' and flashing green means 'Cleared for taxi'. In flight, steady green means 'Cleared to land'. So the marked answer is wrong. The correct choice, 'Cleared for takeoff', is already option 2 and should be the answer (index 1), or the options should be reordered.",
+   "fix": "Correct answer: Cleared for takeoff. Explanation: For an aircraft on the ground, a steady green light means cleared for takeoff, and a flashing green means cleared to taxi; for an aircraft in flight, a steady green means cleared to land.",
+   "fix_ja": "",
+   "sources": [
+    "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_3.html"
+   ],
+   "id": "official:comm:0",
+   "role": "official",
+   "lesson": "comm"
+  },
+  {
+   "where": "quiz 26",
+   "claim": "A rhumb line maintains a constant compass heading throughout the route",
+   "verdict": "unclear",
+   "why": "A rhumb line crosses every meridian at the same angle, so it keeps a constant TRUE course. Magnetic and compass headings still change as variation (and wind) change along the way, so 'constant compass heading' is only a loose simplification.",
+   "fix": "A rhumb line keeps a constant true course, crossing every meridian at the same angle; it is simpler to fly but usually longer than the great circle route, especially over long distances.",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rhumb_line",
+    "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf"
+   ],
+   "id": "scholarly:nav:0",
+   "role": "scholarly",
+   "lesson": "nav"
+  },
+  {
+   "where": "beat 2",
+   "claim": "above 18,000 feet MSL (in Class A airspace), the standard setting of 29.92 inHg is used instead",
+   "verdict": "unclear",
+   "why": "14 CFR 91.121 says the current setting is used below 18,000 ft MSL and 29.92 is used 'at or above 18,000 feet MSL'. 'Above' leaves out 18,000 ft itself. The Japanese already says 以上 (at or above), so the English and Japanese do not quite match. The same sentence is the quiz 1 explanation.",
+   "fix": "Below 18,000 feet MSL, pilots set the current local altimeter setting in the Kollsman window; at and above 18,000 feet MSL (Class A airspace), the standard setting of 29.92 inHg is used instead.",
+   "fix_ja": "",
+   "sources": [
+    "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-91/section-91.121"
+   ],
+   "id": "scholarly:instr:0",
+   "role": "scholarly",
+   "lesson": "instr"
+  },
+  {
+   "where": "quiz 1",
+   "claim": "above 18,000 feet MSL (in Class A airspace), the standard setting of 29.92 inHg is used instead",
+   "verdict": "unclear",
+   "why": "Same as beat 2. The rule is 'at or above 18,000 feet MSL' (14 CFR 91.121).",
+   "fix": "Below 18,000 feet MSL, pilots set the current local altimeter setting in the Kollsman window; at and above 18,000 feet MSL (Class A airspace), the standard setting of 29.92 inHg is used instead.",
+   "fix_ja": "",
+   "sources": [
+    "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-91/section-91.121"
+   ],
+   "id": "scholarly:instr:1",
+   "role": "scholarly",
+   "lesson": "instr"
+  },
+  {
+   "where": "quiz 6",
+   "claim": "A steady green light signal from the control tower to an aircraft on the ground means: Cleared to taxi (marked correct); explanation: For an aircraft on the ground, a steady green light means cleared to taxi",
+   "verdict": "wrong",
+   "why": "The AIM 4-3-13 light gun table and the PHAK both say that for an aircraft on the ground, STEADY green means 'Cleared for takeoff' and FLASHING green means 'Cleared for taxi'. In flight, steady green means 'Cleared to land'. The keyed answer is wrong; the correct choice is option 2, 'Cleared for takeoff'.",
+   "fix": "Correct answer: 'Cleared for takeoff'. Explanation: For an aircraft on the ground, a steady green light means cleared for takeoff and a flashing green means cleared to taxi; for an aircraft in flight, a steady green means cleared to land.",
+   "fix_ja": "",
+   "sources": [
+    "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_3.html",
+    "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf"
+   ],
+   "id": "scholarly:comm:0",
+   "role": "scholarly",
+   "lesson": "comm"
+  },
+  {
+   "where": "beat 5",
+   "claim": "Best glide speed gives the most distance traveled per altitude lost, maximizing the time and area available to choose and reach a suitable landing site.",
+   "verdict": "wrong",
+   "why": "The FAA Airplane Flying Handbook (ch. 3) says best glide speed maximizes the distance flown, while minimum sink speed, a few knots slower, maximizes the time in the air. Best glide does not maximize time. The Japanese also says 時間と範囲を一番大きく. The same sentence is the quiz 4 explanation.",
+   "fix": "Best glide speed gives the most distance traveled per altitude lost, maximizing the area you can reach to choose a suitable landing site.",
+   "fix_ja": "最良滑空速度は、失う高度に対して一番遠くまで進める速度。適した着陸場所を選んでたどり着ける範囲を、一番大きくしてくれるよ。",
+   "sources": [
+    "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/04_afh_ch3.pdf",
+    "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/20_afh_glossary.pdf",
+    "https://en.wikipedia.org/wiki/Gliding_flight"
+   ],
+   "id": "scholarly:emg:0",
+   "role": "scholarly",
+   "lesson": "emg"
+  },
+  {
+   "where": "quiz 4",
+   "claim": "to maximize gliding time and distance available to select a landing site ... Best glide speed (explanation: maximizing the time and area available)",
+   "verdict": "wrong",
+   "why": "Per the AFH, best glide speed maximizes distance, and minimum sink speed (slower) maximizes time aloft. The question stem and explanation say best glide maximizes time as well.",
+   "fix": "Question: 'Following an engine failure, to maximize the gliding distance available to select a landing site, a pilot should establish:' Explanation: 'Best glide speed gives the most distance traveled per altitude lost, maximizing the area you can reach to choose a suitable landing site.'",
+   "fix_ja": "",
+   "sources": [
+    "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/04_afh_ch3.pdf",
+    "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/20_afh_glossary.pdf"
+   ],
+   "id": "scholarly:emg:1",
+   "role": "scholarly",
+   "lesson": "emg"
+  }
+ ]
+}

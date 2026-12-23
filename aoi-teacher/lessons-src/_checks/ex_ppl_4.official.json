@@ -1,0 +1,93 @@
+{
+ "file": "ex_ppl_4",
+ "role": "official",
+ "lessons": {
+  "nav": {
+   "sources": [
+    "https://www.faa.gov/air_traffic/flight_info/aeronav/productcatalog/vfrcharts/sectional",
+    "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html",
+    "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_1.html",
+    "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_4.html"
+   ],
+   "flags": []
+  },
+  "human": {
+   "sources": [
+    "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap8_section_1.html",
+    "https://www.ecfr.gov/current/title-14/part-91/section-91.17",
+    "https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf"
+   ],
+   "flags": []
+  },
+  "instr": {
+   "sources": [
+    "https://www.ecfr.gov/current/title-14/part-91/section-91.121",
+    "https://www.faa.gov/sites/faa.gov/files/10_phak_ch8.pdf",
+    "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_2.html"
+   ],
+   "flags": [
+    {
+     "where": "beat 2",
+     "claim": "above 18,000 feet MSL (in Class A airspace), the standard setting of 29.92 inHg is used instead",
+     "verdict": "unclear",
+     "why": "14 CFR 91.121(a)(2) says 29.92 is set AT OR ABOVE 18,000 ft MSL (Class A begins at 18,000 ft MSL). Saying only 'below' and 'above' leaves 18,000 ft itself uncovered. The Japanese (18000フィート以上) already says 'at or above'.",
+     "fix": "Below 18,000 feet MSL, pilots set the current local altimeter setting in the Kollsman window; at or above 18,000 feet MSL (in Class A airspace), the standard setting of 29.92 inHg is used instead.",
+     "fix_ja": "",
+     "sources": [
+      "https://www.ecfr.gov/current/title-14/part-91/section-91.121"
+     ]
+    },
+    {
+     "where": "quiz 1",
+     "claim": "above 18,000 feet MSL (in Class A airspace), the standard setting of 29.92 inHg is used instead",
+     "verdict": "unclear",
+     "why": "Same wording as beat 2 in the explanation. 14 CFR 91.121(a)(2) says 29.92 is used at or above 18,000 ft MSL.",
+     "fix": "Below 18,000 feet MSL, pilots set the current local altimeter setting in the Kollsman window; at or above 18,000 feet MSL (in Class A airspace), the standard setting of 29.92 inHg is used instead.",
+     "fix_ja": "",
+     "sources": [
+      "https://www.ecfr.gov/current/title-14/part-91/section-91.121"
+     ]
+    }
+   ]
+  },
+  "comm": {
+   "sources": [
+    "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_3.html",
+    "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_2.html",
+    "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_4.html",
+    "https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/"
+   ],
+   "flags": [
+    {
+     "where": "quiz 6",
+     "claim": "A steady green light signal from the control tower to an aircraft on the ground means: Cleared to taxi (correct answer); For an aircraft on the ground, a steady green light means cleared to taxi",
+     "verdict": "wrong",
+     "why": "AIM Table 4-3-1 (ATC light signals) says that for an aircraft on the ground, steady green means 'Cleared for takeoff' and flashing green means 'Cleared for taxi'. In flight, steady green means 'Cleared to land'. So the marked answer is wrong. The correct choice, 'Cleared for takeoff', is already option 2 and should be the answer (index 1), or the options should be reordered.",
+     "fix": "Correct answer: Cleared for takeoff. Explanation: For an aircraft on the ground, a steady green light means cleared for takeoff, and a flashing green means cleared to taxi; for an aircraft in flight, a steady green means cleared to land.",
+     "fix_ja": "",
+     "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_3.html"
+     ]
+    }
+   ]
+  },
+  "airport": {
+   "sources": [
+    "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_1.html",
+    "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_3.html",
+    "https://www.ecfr.gov/current/title-14/part-91/section-91.113",
+    "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_3.html"
+   ],
+   "flags": []
+  },
+  "emg": {
+   "sources": [
+    "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/19_afh_ch18.pdf",
+    "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_4.html",
+    "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_3.html",
+    "https://www.faa.gov/sites/faa.gov/files/10_phak_ch8.pdf"
+   ],
+   "flags": []
+  }
+ }
+}

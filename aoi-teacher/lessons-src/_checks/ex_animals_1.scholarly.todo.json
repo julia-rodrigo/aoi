@@ -1,0 +1,108 @@
+{
+ "file": "ex_animals_1",
+ "role": "scholarly",
+ "flags": [
+  {
+   "where": "beat 2",
+   "claim": "Dinosaurs ruled the land for about 165 million years.",
+   "verdict": "unclear",
+   "why": "About 165 million years is how long non-bird dinosaurs existed (first appearing about 233 million years ago, gone 66 million years ago). Wikipedia says they became the dominant land animals only after the Triassic-Jurassic extinction about 201 million years ago, so they ruled for about 135 million years. When they first appeared they were not the dominant land animals.",
+   "fix": "Dinosaurs lived on Earth for about 165 million years, and ruled the land for most of that time.",
+   "fix_ja": "恐竜は、およそ1億6500万年もの間地球に生きていて、その大部分の時代、陸を支配していたの。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dinosaur",
+    "https://ja.wikipedia.org/wiki/%E6%81%90%E7%AB%9C"
+   ],
+   "id": "reference:an_dinos:0",
+   "role": "reference",
+   "lesson": "an_dinos"
+  },
+  {
+   "where": "beat 2",
+   "claim": "Japan has six native breeds, called 日本犬, nihon-ken.",
+   "verdict": "unclear",
+   "why": "Japanese Wikipedia says 日本犬 usually means the six breeds in the Nihon Ken Hozonkai's 1934 standard, which are the ones designated as national Natural Monuments. But it also lists other native Japanese dogs that still exist, such as the Kawakami-ken (a Nagano Prefecture natural monument) and the Ryukyu-ken (Okinawa). So Japan has more than six native breeds. Six is the number of the famous 日本犬 breeds.",
+   "fix": "Dog is 犬, inu, and Japanese dogs say ワンワン, wan wan. Japan's six best-known native breeds are called 日本犬, nihon-ken.",
+   "fix_ja": "犬は、いぬ。日本の犬は、ワンワンって鳴くよ。日本を代表する六つの在来犬種は、日本犬と呼ばれているの。",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E7%8A%AC"
+   ],
+   "id": "reference:an_dogs:0",
+   "role": "reference",
+   "lesson": "an_dogs"
+  },
+  {
+   "where": "quiz 1",
+   "claim": "Japan has how many native dog breeds? (answer: 6)",
+   "verdict": "unclear",
+   "why": "Japan has other native dogs besides the six, such as the Kawakami-ken and Ryukyu-ken (protected by their prefectures). Six is the number of breeds that are national Natural Monuments, the classic 日本犬.",
+   "fix": "How many Japanese dog breeds are national Natural Monuments (日本犬)? Answer: 6",
+   "fix_ja": "",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E7%8A%AC"
+   ],
+   "id": "reference:an_dogs:1",
+   "role": "reference",
+   "lesson": "an_dogs"
+  },
+  {
+   "where": "beat 2",
+   "claim": "Japan has six native breeds, called 日本犬, nihon-ken.",
+   "verdict": "unclear",
+   "why": "The six breeds designated as national Natural Monuments by the Agency for Cultural Affairs (Akita 1931, Kai and Kishu 1934, Shiba 1936, Shikoku and Hokkaido 1937) are what 日本犬 usually means, but they are not Japan's only home-grown breeds: the Tosa, Japanese Chin, Japanese Spitz and Japanese Terrier were also developed in Japan, and a seventh designated breed, the Koshi-no-inu, has died out. So 'Japan has six native breeds' is too absolute.",
+   "fix": "Dog is 犬, inu, and Japanese dogs say ワンワン, wan wan. Japan's six traditional native breeds are called 日本犬, nihon-ken.",
+   "fix_ja": "犬は、いぬ。日本の犬は、ワンワンって鳴くよ。日本に昔からいる六つの犬種は、日本犬と呼ばれているの。",
+   "sources": [
+    "https://kunishitei.bunka.go.jp/heritage/detail/401/3105",
+    "https://online.bunka.go.jp/db/heritages/detail/206963"
+   ],
+   "id": "official:an_dogs:0",
+   "role": "official",
+   "lesson": "an_dogs"
+  },
+  {
+   "where": "quiz 1",
+   "claim": "Japan has how many native dog breeds? (answer: 6)",
+   "verdict": "unclear",
+   "why": "Same issue as beat 2: six is the number of traditional nihon-ken breeds protected as Natural Monuments, not the number of all breeds that come from Japan (Tosa, Japanese Chin, Japanese Spitz, Japanese Terrier).",
+   "fix": "How many traditional breeds are 日本犬, protected as Natural Monuments? (answer: 6)",
+   "fix_ja": "",
+   "sources": [
+    "https://kunishitei.bunka.go.jp/heritage/detail/401/3105"
+   ],
+   "id": "official:an_dogs:1",
+   "role": "official",
+   "lesson": "an_dogs"
+  },
+  {
+   "where": "beat 8",
+   "claim": "The Fold's ears come from a cartilage gene that can cause painful joint problems, so many vets urge caution about breeding them.",
+   "verdict": "unclear",
+   "why": "Understated. The UK government's Animal Welfare Committee opinion (2024) says every Scottish Fold has the inherited cartilage disorder osteochondrodysplasia, which cannot be bred out; the British Veterinary Association says vets should advise against breeding affected animals, the GCCF no longer registers the breed, and breeding it is banned or treated as a licence breach in some places (Scotland, the Netherlands, Flanders, Victoria). 'Can cause' and 'urge caution' do not match this.",
+   "fix": "Popular breeds in Japan include the Scottish Fold and the Munchkin. The Fold's folded ears come from a cartilage gene that affects every Fold's joints and often causes painful arthritis, so many vets say they should not be bred. Plenty of Japan's cats are happy mixed breeds, 雑種.",
+   "fix_ja": "日本で人気の猫種には、スコティッシュフォールドやマンチカンがいるよ。フォールドの折れた耳は軟骨の遺伝子によるもので、この遺伝子はどのフォールドの関節にも影響して、痛い関節炎になることが多いの。だから、繁殖させるべきではないと言う獣医さんも多いんだよ。日本の猫の多くは、元気な雑種なんだよ。",
+   "sources": [
+    "https://www.gov.uk/government/publications/opinion-on-cat-breeding-practices/opinion-on-the-welfare-implications-of-current-and-emergent-feline-breeding-practices",
+    "https://www.bva.co.uk/take-action/our-policies/extreme-conformation/"
+   ],
+   "id": "official:an_cats:0",
+   "role": "official",
+   "lesson": "an_cats"
+  },
+  {
+   "where": "beat 6",
+   "claim": "the tourists she drew helped save the little railway line",
+   "verdict": "unclear",
+   "why": "The Kishigawa Line's survival was decided in 2006, when Wakayama Electric Railway took it over, before Tama was appointed on 5 January 2007. Wakayama's governor says ridership rose about 10% when the line was kept, then about another 10% mainly from tourists coming to see Tama. So she boosted the rescued line rather than saving it.",
+   "fix": "In 2007, a calico called Tama became station master of Kishi Station in Wakayama, and the tourists she drew helped the struggling little railway line get back on its feet.",
+   "fix_ja": "2007年に、たまという三毛猫が、和歌山の貴志駅の駅長さんになったの。たまに会いに来る観光客のおかげで、苦しかった小さな鉄道の路線が元気を取り戻したんだよ。",
+   "sources": [
+    "https://www.pref.wakayama.lg.jp/bcms/prefg/000200/nagomi/w32/12_15/",
+    "https://wakayama-dentetsu.co.jp/cat-stationmaster/"
+   ],
+   "id": "official:an_cats:1",
+   "role": "official",
+   "lesson": "an_cats"
+  }
+ ]
+}

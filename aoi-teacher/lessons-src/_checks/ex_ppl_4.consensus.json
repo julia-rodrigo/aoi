@@ -1,0 +1,440 @@
+{
+ "file": "ex_ppl_4",
+ "agreed": [
+  {
+   "id": "reference:instr:0",
+   "lesson": "instr",
+   "where": "beat 2",
+   "claim": "above 18,000 feet MSL (in Class A airspace), the standard setting of 29.92 inHg is used instead.",
+   "why": "14 CFR 91.121 says 29.92 is set 'at or above 18,000 feet MSL'; Class A also starts at 18,000 ft MSL (FL180), so 18,000 ft itself is included. 'Above' leaves out the boundary. The Japanese '18000フィート以上' already means 'at or above' and is fine.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Below 18,000 feet MSL, pilots set the current local altimeter setting in the Kollsman window; at or above 18,000 feet MSL (Class A airspace), they use the standard setting of 29.92 inHg instead.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Below 18,000 feet MSL, pilots set the current local altimeter setting in the Kollsman window; at or above 18,000 feet MSL (in Class A airspace), the standard setting of 29.92 inHg is used instead.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Below 18,000 feet MSL, pilots set the current local altimeter setting in the Kollsman window; at and above 18,000 feet MSL (Class A airspace), the standard setting of 29.92 inHg is used instead.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:instr:1",
+   "lesson": "instr",
+   "where": "quiz 1",
+   "claim": "above 18,000 feet MSL (in Class A airspace), the standard setting of 29.92 inHg is used instead.",
+   "why": "The explanation repeats beat 2. 14 CFR 91.121(a)(2) says 'at or above 18,000 feet MSL'.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Below 18,000 feet MSL, pilots set the current local altimeter setting in the Kollsman window; at or above 18,000 feet MSL (Class A airspace), they use the standard setting of 29.92 inHg instead.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Below 18,000 feet MSL, pilots set the current local altimeter setting in the Kollsman window; at or above 18,000 feet MSL (in Class A airspace), the standard setting of 29.92 inHg is used instead.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Below 18,000 feet MSL, pilots set the current local altimeter setting in the Kollsman window; at and above 18,000 feet MSL (Class A airspace), the standard setting of 29.92 inHg is used instead.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:comm:0",
+   "lesson": "comm",
+   "where": "quiz 6",
+   "claim": "A steady green light signal from the control tower to an aircraft on the ground means: Cleared to taxi (marked correct); explanation: For an aircraft on the ground, a steady green light means cleared to taxi",
+   "why": "The FAA light gun table (AIM TBL 4-3-13) and Wikipedia's light signal table both say steady green to an aircraft on the ground means 'Cleared for takeoff'. 'Cleared to taxi' is FLASHING green. In flight, steady green means 'Cleared to land'. The answer key points to the wrong option; 'Cleared for takeoff' (option 2) should be the correct answer.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Correct answer: Cleared for takeoff. Explanation: For an aircraft on the ground, a steady green light means cleared for takeoff, and a flashing green means cleared to taxi; for an aircraft in flight, a steady green means cleared to land.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Correct answer: Cleared for takeoff. Explanation: For an aircraft on the ground, a steady green light means cleared for takeoff, and a flashing green means cleared to taxi; for an aircraft in flight, a steady green means cleared to land.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Correct answer: 'Cleared for takeoff'. Explanation: For an aircraft on the ground, a steady green light means cleared for takeoff and a flashing green means cleared to taxi; for an aircraft in flight, a steady green means cleared to land.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:comm:1",
+   "lesson": "comm",
+   "where": "beat 2",
+   "claim": "\"roger\" only means a transmission was received, not understood or agreed to.",
+   "why": "The FAA Pilot/Controller Glossary (quoted by Wikipedia's Procedure word article) defines roger as 'I have received all of your last transmission' and says it is not a yes/no answer. It does not say roger means 'not understood'. Merriam-Webster defines roger as 'a message has been received and understood'. So the 'not understood' part goes beyond, and partly against, the reference sources. The safe point is that roger is not a yes and not a promise to comply.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "\"Say again\" is the standard phrase requesting that the last transmission be repeated; \"roger\" only means \"I have received all of your last transmission.\" It is not a yes, and it does not mean you will comply.",
+     "fix_ja": "「セイ アゲイン」は、最後の送信をくり返してもらう決まった言い方。「ラジャー」は「最後の送信を全部受け取った」という意味だけで、「はい」や「従います」という意味じゃないよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The FAA Pilot/Controller Glossary defines ROGER as 'I have received all of your last transmission. It should not be used to answer a question requiring a yes or a no answer.' It does not say roger means 'not understood'. AIM 4-2-3 lists Roger and Wilco as separate acknowledgments. The fix matches the official wording."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "\"Say again\" is the standard phrase requesting that the last transmission be repeated; \"roger\" only means \"I have received all of your last transmission.\" It is not a yes, and it does not mean you will comply.",
+     "fix_ja": "「セイ アゲイン」は、最後の送信をくり返してもらう決まった言い方。「ラジャー」は「最後の送信を全部受け取った」という意味だけで、「はい」や「従います」という意味じゃないよ。",
+     "why": "The FAA Pilot/Controller Glossary defines ROGER as 'I have received all of your last transmission' and says it should not be used to answer a yes/no question. It does not say roger means 'not understood', so the fix, which sticks to the FAA definition, is better."
+    }
+   ]
+  },
+  {
+   "id": "reference:comm:2",
+   "lesson": "comm",
+   "where": "quiz 1",
+   "claim": "\"roger\" only means a transmission was received, not understood or agreed to.",
+   "why": "The explanation repeats beat 2. The FAA definition is 'I have received all of your last transmission', and Merriam-Webster says 'received and understood'. Neither supports 'not understood'.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "\"Say again\" is the standard phrase requesting that the last transmission be repeated; \"roger\" only means \"I have received all of your last transmission.\" It is not a yes, and it does not mean you will comply.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same as beat 2. The FAA P/C Glossary says roger is 'I have received all of your last transmission', not a yes or no. 'Not understood' is not in the official definition."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "\"Say again\" is the standard phrase requesting that the last transmission be repeated; \"roger\" only means \"I have received all of your last transmission.\" It is not a yes, and it does not mean you will comply.",
+     "fix_ja": "",
+     "why": "The FAA Pilot/Controller Glossary defines ROGER as 'I have received all of your last transmission' and says it should not be used to answer a yes/no question. It does not say roger means 'not understood', so the fix, which sticks to the FAA definition, is better."
+    }
+   ]
+  },
+  {
+   "id": "official:instr:0",
+   "lesson": "instr",
+   "where": "beat 2",
+   "claim": "above 18,000 feet MSL (in Class A airspace), the standard setting of 29.92 inHg is used instead",
+   "why": "14 CFR 91.121(a)(2) says 29.92 is set AT OR ABOVE 18,000 ft MSL (Class A begins at 18,000 ft MSL). Saying only 'below' and 'above' leaves 18,000 ft itself uncovered. The Japanese (18000フィート以上) already says 'at or above'.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Below 18,000 feet MSL, pilots set the current local altimeter setting in the Kollsman window; at or above 18,000 feet MSL (Class A airspace), they use the standard setting of 29.92 inHg instead.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Below 18,000 feet MSL, pilots set the current local altimeter setting in the Kollsman window; at or above 18,000 feet MSL (in Class A airspace), the standard setting of 29.92 inHg is used instead.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Below 18,000 feet MSL, pilots set the current local altimeter setting in the Kollsman window; at and above 18,000 feet MSL (Class A airspace), the standard setting of 29.92 inHg is used instead.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:instr:1",
+   "lesson": "instr",
+   "where": "quiz 1",
+   "claim": "above 18,000 feet MSL (in Class A airspace), the standard setting of 29.92 inHg is used instead",
+   "why": "Same wording as beat 2 in the explanation. 14 CFR 91.121(a)(2) says 29.92 is used at or above 18,000 ft MSL.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Below 18,000 feet MSL, pilots set the current local altimeter setting in the Kollsman window; at or above 18,000 feet MSL (Class A airspace), they use the standard setting of 29.92 inHg instead.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Below 18,000 feet MSL, pilots set the current local altimeter setting in the Kollsman window; at or above 18,000 feet MSL (in Class A airspace), the standard setting of 29.92 inHg is used instead.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Below 18,000 feet MSL, pilots set the current local altimeter setting in the Kollsman window; at and above 18,000 feet MSL (Class A airspace), the standard setting of 29.92 inHg is used instead.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:comm:0",
+   "lesson": "comm",
+   "where": "quiz 6",
+   "claim": "A steady green light signal from the control tower to an aircraft on the ground means: Cleared to taxi (correct answer); For an aircraft on the ground, a steady green light means cleared to taxi",
+   "why": "AIM Table 4-3-1 (ATC light signals) says that for an aircraft on the ground, steady green means 'Cleared for takeoff' and flashing green means 'Cleared for taxi'. In flight, steady green means 'Cleared to land'. So the marked answer is wrong. The correct choice, 'Cleared for takeoff', is already option 2 and should be the answer (index 1), or the options should be reordered.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Correct answer: Cleared for takeoff. Explanation: For an aircraft on the ground, a steady green light means cleared for takeoff, and a flashing green means cleared to taxi; for an aircraft in flight, a steady green means cleared to land.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Correct answer: Cleared for takeoff. Explanation: For an aircraft on the ground, a steady green light means cleared for takeoff, and a flashing green means cleared to taxi; for an aircraft in flight, a steady green means cleared to land.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Correct answer: 'Cleared for takeoff'. Explanation: For an aircraft on the ground, a steady green light means cleared for takeoff and a flashing green means cleared to taxi; for an aircraft in flight, a steady green means cleared to land.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:nav:0",
+   "lesson": "nav",
+   "where": "quiz 26",
+   "claim": "A rhumb line maintains a constant compass heading throughout the route",
+   "why": "A rhumb line crosses every meridian at the same angle, so it keeps a constant TRUE course. Magnetic and compass headings still change as variation (and wind) change along the way, so 'constant compass heading' is only a loose simplification.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia says a rhumb line crosses all meridians at the same angle and is a path of constant azimuth relative to TRUE north. To steer it with a magnetic compass, you must account for magnetic declination (variation). So in pilot terms, the compass heading is not constant when variation or wind changes. Merriam-Webster loosely calls it 'a single compass bearing', so the original wording is a common simplification, not a gross error. Still, the fix ('constant true course, crossing every meridian at the same angle') is more accurate and matches the sources. The answer option 'Holds a constant heading, though longer' can stay as a short form."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "FAA AC 90-92 describes a rhumb-line route as one that keeps a constant true course. USGS (Snyder, PP 1453) calls rhumb lines lines of constant true bearing that cross all meridians at the same angle. Magnetic and compass headings still change as variation changes, so 'constant compass heading' is a loose simplification. The fix is accurate."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "A rhumb line keeps a constant true course, crossing every meridian at the same angle; it is simpler to fly but usually longer than the great circle route, especially over long distances.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:instr:0",
+   "lesson": "instr",
+   "where": "beat 2",
+   "claim": "above 18,000 feet MSL (in Class A airspace), the standard setting of 29.92 inHg is used instead",
+   "why": "14 CFR 91.121 says the current setting is used below 18,000 ft MSL and 29.92 is used 'at or above 18,000 feet MSL'. 'Above' leaves out 18,000 ft itself. The Japanese already says 以上 (at or above), so the English and Japanese do not quite match. The same sentence is the quiz 1 explanation.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Below 18,000 feet MSL, pilots set the current local altimeter setting in the Kollsman window; at or above 18,000 feet MSL (Class A airspace), they use the standard setting of 29.92 inHg instead.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Below 18,000 feet MSL, pilots set the current local altimeter setting in the Kollsman window; at or above 18,000 feet MSL (in Class A airspace), the standard setting of 29.92 inHg is used instead.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Below 18,000 feet MSL, pilots set the current local altimeter setting in the Kollsman window; at and above 18,000 feet MSL (Class A airspace), the standard setting of 29.92 inHg is used instead.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:instr:1",
+   "lesson": "instr",
+   "where": "quiz 1",
+   "claim": "above 18,000 feet MSL (in Class A airspace), the standard setting of 29.92 inHg is used instead",
+   "why": "Same as beat 2. The rule is 'at or above 18,000 feet MSL' (14 CFR 91.121).",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Below 18,000 feet MSL, pilots set the current local altimeter setting in the Kollsman window; at or above 18,000 feet MSL (Class A airspace), they use the standard setting of 29.92 inHg instead.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Below 18,000 feet MSL, pilots set the current local altimeter setting in the Kollsman window; at or above 18,000 feet MSL (in Class A airspace), the standard setting of 29.92 inHg is used instead.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Below 18,000 feet MSL, pilots set the current local altimeter setting in the Kollsman window; at and above 18,000 feet MSL (Class A airspace), the standard setting of 29.92 inHg is used instead.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:comm:0",
+   "lesson": "comm",
+   "where": "quiz 6",
+   "claim": "A steady green light signal from the control tower to an aircraft on the ground means: Cleared to taxi (marked correct); explanation: For an aircraft on the ground, a steady green light means cleared to taxi",
+   "why": "The AIM 4-3-13 light gun table and the PHAK both say that for an aircraft on the ground, STEADY green means 'Cleared for takeoff' and FLASHING green means 'Cleared for taxi'. In flight, steady green means 'Cleared to land'. The keyed answer is wrong; the correct choice is option 2, 'Cleared for takeoff'.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Correct answer: Cleared for takeoff. Explanation: For an aircraft on the ground, a steady green light means cleared for takeoff, and a flashing green means cleared to taxi; for an aircraft in flight, a steady green means cleared to land.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Correct answer: Cleared for takeoff. Explanation: For an aircraft on the ground, a steady green light means cleared for takeoff, and a flashing green means cleared to taxi; for an aircraft in flight, a steady green means cleared to land.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Correct answer: 'Cleared for takeoff'. Explanation: For an aircraft on the ground, a steady green light means cleared for takeoff and a flashing green means cleared to taxi; for an aircraft in flight, a steady green means cleared to land.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:emg:0",
+   "lesson": "emg",
+   "where": "beat 5",
+   "claim": "Best glide speed gives the most distance traveled per altitude lost, maximizing the time and area available to choose and reach a suitable landing site.",
+   "why": "The FAA Airplane Flying Handbook (ch. 3) says best glide speed maximizes the distance flown, while minimum sink speed, a few knots slower, maximizes the time in the air. Best glide does not maximize time. The Japanese also says 時間と範囲を一番大きく. The same sentence is the quiz 4 explanation.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia (Gliding flight) says best glide (best L/D) gives the flattest glide, which 'will maximize the distance flown'. Minimum sink speed is a separate, slower speed (V speeds: V_ms, the speed with the lowest descent rate), and that is the one that gives the most time aloft. So 'maximizing the time' is wrong for best glide. The fix, which talks only about distance and reachable area, is correct. The proposed fix_ja correctly drops 時間と."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The FAA Airplane Flying Handbook, ch. 3, says 'The best glide airspeed is used to maximize the distance flown' and 'Minimum sink speed is used to maximize the time that the airplane remains in flight ... generally is a few knots less than best glide speed.' So best glide does not maximize time. The fix and its Japanese are correct."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Best glide speed gives the most distance traveled per altitude lost, maximizing the area you can reach to choose a suitable landing site.",
+     "fix_ja": "最良滑空速度は、失う高度に対して一番遠くまで進める速度。適した着陸場所を選んでたどり着ける範囲を、一番大きくしてくれるよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:emg:1",
+   "lesson": "emg",
+   "where": "quiz 4",
+   "claim": "to maximize gliding time and distance available to select a landing site ... Best glide speed (explanation: maximizing the time and area available)",
+   "why": "Per the AFH, best glide speed maximizes distance, and minimum sink speed (slower) maximizes time aloft. The question stem and explanation say best glide maximizes time as well.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia (Gliding flight) says best glide (best L/D) gives the flattest glide, which 'will maximize the distance flown'. Minimum sink speed is a separate, slower speed (V speeds: V_ms, the speed with the lowest descent rate), and that is the one that gives the most time aloft. So 'maximizing the time' is wrong for best glide. The fix, which talks only about distance and reachable area, is correct. The question stem 'maximize gliding time and distance' has the same problem, so changing it to 'gliding distance' is right."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The AFH ch. 3 says best glide maximizes distance and minimum sink maximizes time aloft. The question stem and explanation should talk about distance only. Best glide stays the correct answer."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Question: 'Following an engine failure, to maximize the gliding distance available to select a landing site, a pilot should establish:' Explanation: 'Best glide speed gives the most distance traveled per altitude lost, maximizing the area you can reach to choose a suitable landing site.'",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": []
+}

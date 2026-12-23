@@ -1,0 +1,51 @@
+{
+ "file": "bedsores_1",
+ "role": "reference",
+ "answers": [
+  {
+   "id": "official:md_bedsore:0",
+   "vote": "agree",
+   "fix": "Four factors work together. Pressure squeezes. Shear drags deep layers one way while the skin stays stuck, as when someone slides down in bed. Friction rubs the surface, and moisture from sweat or incontinence softens the skin.",
+   "fix_ja": "4つの要因がいっしょに働くよ。圧迫は押しつぶす力。ずれ、つまりシアーは、ベッドでずり落ちる時みたいに、皮膚はくっついたまま、奥の層だけが引っぱられる力なんだ。摩擦は表面をこすって、汗や失禁による湿気は皮膚をふやけさせるよ。",
+   "why": "Wikipedia (Pressure ulcer) lists 'four mechanisms' (friction, shear, moisture, pressure), and the MSD Manual says injuries come from unrelieved pressure 'in combination with friction, shearing forces, and moisture'. Pressure, shear and friction are forces, but moisture (sweat, urine) is a skin condition, not a force. 'Factors' is accurate; the visual title 'The four forces' should also become 'The four factors'.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pressure_ulcer",
+    "https://www.msdmanuals.com/professional/dermatologic-disorders/pressure-injury/pressure-injuries"
+   ]
+  },
+  {
+   "id": "official:md_bedsore_stages:0",
+   "vote": "agree",
+   "fix": "Stages aren't a ladder. Damage can start deep, so the first thing seen may already be stage 3 or 4. Healing isn't counted backward either: a healing stage 4 is still called a healing stage 4, not stage 2.",
+   "fix_ja": "ステージははしごじゃないよ。ダメージは奥から始まることがあるから、最初に見つかった時にもうステージ3や4のこともあるんだ。治る時も逆に数えないよ。治りかけのステージ4は、ステージ2じゃなくて「治りかけのステージ4」と呼ぶんだ。",
+   "why": "The MSD Manual (updated Feb 2026) says pressure injuries 'do not always manifest as stage 1' and 'Sometimes, the first sign is a deep, necrotic stage 3 or 4 injury', and that muscle ischemia 'may initiate some pressure injuries'. Wikipedia describes the deep tissue route as one of two processes and says the sore 'initially starts as a red, painful area' in the usual route. Nothing supports 'often'; 'can' is right.",
+   "sources": [
+    "https://www.msdmanuals.com/professional/dermatologic-disorders/pressure-injury/pressure-injuries",
+    "https://en.wikipedia.org/wiki/Pressure_ulcer"
+   ]
+  },
+  {
+   "id": "scholarly:md_bedsore_stages:0",
+   "vote": "agree",
+   "fix": "Damage can start deep, so the first thing seen may already be stage 3 or 4.",
+   "fix_ja": "ダメージが奥から始まることもあるから、最初に見つかった時にもうステージ3や4のこともあるんだ。",
+   "why": "Same point as the previous flag: the MSD Manual says 'Sometimes, the first sign is a deep, necrotic stage 3 or 4 injury' and that muscle damage 'may initiate some' injuries. Wikipedia presents the deep route as one of two processes and the red surface area as the usual start. 'Can' fits these sources; 'often' does not.",
+   "sources": [
+    "https://www.msdmanuals.com/professional/dermatologic-disorders/pressure-injury/pressure-injuries",
+    "https://en.wikipedia.org/wiki/Pressure_ulcer"
+   ]
+  },
+  {
+   "id": "scholarly:md_bedsore_jp:0",
+   "vote": "agree",
+   "fix": "2004: extra fee for at-risk patients' care plans",
+   "fix_ja": "",
+   "why": "Kotobank and ja.wikipedia (褥瘡) have nothing on these fees. A 2008 MHLW fee-schedule document lists 褥瘡患者管理加算 and 褥瘡ハイリスク患者ケア加算 as two separate fees. Japanese Society of Pressure Ulcers material (seen as web search text, because the site is blocked here) dates 褥瘡患者管理加算 to FY2004. It says 褥瘡ハイリスク患者ケア加算 was created in FY2006, when the 2002 penalty was dropped. So the 'high-risk' fee is the 2006 one, and the 2004 row should say 'at-risk', not 'high-risk'.",
+   "sources": [
+    "https://www.mhlw.go.jp/shingi/2008/02/dl/s0213-4d_0002.pdf",
+    "https://www.jspu.org/medical/books/docs/hoshukaitei2018.pdf",
+    "https://ja.wikipedia.org/wiki/%E8%A4%A5%E7%98%A1"
+   ]
+  }
+ ]
+}

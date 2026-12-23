@@ -1,0 +1,139 @@
+{
+ "file": "xleft_1",
+ "role": "official",
+ "flags": [
+  {
+   "where": "visual 5",
+   "claim": "Butterflies & moths ... ~160,000",
+   "verdict": "unclear",
+   "why": "Wikipedia's Lepidoptera article gives about 180,000 described species (174,250 as of 2007); ~160,000 is lower than the reference figure.",
+   "fix": "Butterflies & moths: ~180,000",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lepidoptera"
+   ],
+   "id": "reference:x_bugs:0",
+   "role": "reference",
+   "lesson": "x_bugs"
+  },
+  {
+   "where": "beat 9",
+   "claim": "since 2008 they've been released on Sado Island",
+   "verdict": "unclear",
+   "why": "Not wrong, but out of date: ja.wikipedia (updated Nov 2026) says releases also began in the Noto area of Ishikawa in 2026, and en.wikipedia now lists reintroduced populations on Sado Island and the Noto Peninsula.",
+   "fix": "Japan's last native toki died in 2003, but a breeding program using birds from China brought them back. Releases began on Sado Island in 2008, and in 2026 on the Noto Peninsula too.",
+   "fix_ja": "日本生まれの最後のトキは2003年に死んでしまったけど、中国からきたトキで繁殖をして、2008年から佐渡島で、2026年からは能登半島でも野生にもどしているんだ。",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/トキ",
+    "https://en.wikipedia.org/wiki/Crested_ibis"
+   ],
+   "id": "reference:x_jpwild:0",
+   "role": "reference",
+   "lesson": "x_jpwild"
+  },
+  {
+   "where": "beat 7",
+   "claim": "Some places follow the old calendar instead. Sendai's famous Tanabata festival is held on August 6th to 8th",
+   "verdict": "wrong",
+   "why": "Sendai does not use the old lunisolar calendar (whose Tanabata date moves around, e.g. Aug 19 in 2026). It holds the festival one month late (tsuki-okure), centred on August 7, every year on Aug 6-8.",
+   "fix": "Some places hold it a month later instead. Sendai's famous Tanabata festival is held on August 6th to 8th, with huge, colourful paper streamers filling the shopping arcades.",
+   "fix_ja": "1か月おくれで開く場所もあるよ。仙台の有名な七夕まつりは8月6日から8日に開かれて、大きくてカラフルな吹き流しが商店街をうめつくすんだ。",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/仙台七夕まつり",
+    "https://en.wikipedia.org/wiki/Tanabata"
+   ],
+   "id": "reference:x_fest:0",
+   "role": "reference",
+   "lesson": "x_fest"
+  },
+  {
+   "where": "quiz 3",
+   "claim": "Sendai follows the old calendar timing.",
+   "verdict": "wrong",
+   "why": "Sendai holds Tanabata a month late (centred on August 7), not on the old lunisolar date.",
+   "fix": "Sendai holds it a month late, centred on August 7.",
+   "fix_ja": "仙台は1か月おくれの8月7日を中心に開くよ。",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/仙台七夕まつり"
+   ],
+   "id": "reference:x_fest:1",
+   "role": "reference",
+   "lesson": "x_fest"
+  },
+  {
+   "where": "beat 9",
+   "claim": "which falls between mid-September and early October",
+   "verdict": "wrong",
+   "why": "The 15th night of the 8th lunar month can fall anywhere from about 7 September to 8 October, so it is sometimes in early September (e.g. 2027: Sept 15, but 2014: Sept 8).",
+   "fix": "which falls between early September and early October",
+   "fix_ja": "9月の初めから10月の初めのどこかにあって、",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mid-Autumn_Festival",
+    "https://en.wikipedia.org/wiki/Tsukimi"
+   ],
+   "id": "reference:x_fest:2",
+   "role": "reference",
+   "lesson": "x_fest"
+  },
+  {
+   "where": "beat 9",
+   "claim": "Post them by about December 25th and Japan Post delivers them right on January 1st.",
+   "verdict": "unclear",
+   "why": "Out of date for this season. Because fewer cards are being sent, Japan Post changed the schedule in 2026: it now starts accepting New Year cards on December 20th (it used to be the 15th) and gives December 27th as the posting deadline for New Year's Day delivery (it used to be the 25th). The Asahi Shimbun (15 Dec 2026), cited on ja.wikipedia's 年賀状 page, and Japan Post's 2026 notice both report this. Cards posted before the 20th are no longer handled as New Year mail, so 'by the 25th' alone no longer gives the full rule.",
+   "fix": "Post them between December 20th and about the 27th, and Japan Post delivers them right on January 1st.",
+   "fix_ja": "12月20日から27日ごろまでに出すと、日本郵便が1月1日ぴったりに届けてくれるんだよ。",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/%E5%B9%B4%E8%B3%80%E7%8A%B6",
+    "https://en.wikipedia.org/wiki/Nengaj%C5%8D",
+    "https://files.japanpost.jp/assets/34d9d11432734cfaa759e78fe395b688/159168aef19d465baf3350d358e46fa9/20260831_02_06.pdf"
+   ],
+   "id": "scholarly:x_xmas:0",
+   "role": "scholarly",
+   "lesson": "x_xmas"
+  },
+  {
+   "where": "beat 7",
+   "claim": "Some places follow the old calendar instead. Sendai's famous Tanabata festival is held on August 6th to 8th",
+   "verdict": "unclear",
+   "why": "Sendai does not use the actual old lunar date (in the old calendar, the 7th day of the 7th month moves around each year, falling in August in most years). Sendai uses the fixed 'tsuki-okure' (one month later) date: August 7th, with the festival running August 6th to 8th. The August dates are right, but 'follow the old calendar' is not quite accurate.",
+   "fix": "Some places hold Tanabata a month later instead. Sendai's famous Tanabata festival is held on August 6th to 8th",
+   "fix_ja": "1か月おくれの8月にお祝いする場所もあるよ。仙台の有名な七夕まつりは8月6日から8日に開かれて",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/%E4%BB%99%E5%8F%B0%E4%B8%83%E5%A4%95%E3%81%BE%E3%81%A4%E3%82%8A",
+    "https://www.japan-guide.com/e/e2283.html"
+   ],
+   "id": "scholarly:x_fest:0",
+   "role": "scholarly",
+   "lesson": "x_fest"
+  },
+  {
+   "where": "quiz 3",
+   "claim": "Sendai follows the old calendar timing.",
+   "verdict": "unclear",
+   "why": "As in beat 7: Sendai uses the 'one month later' date (centred on August 7th), not the actual old lunar calendar date.",
+   "fix": "Sendai holds it a month later, in August.",
+   "fix_ja": "",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/%E4%BB%99%E5%8F%B0%E4%B8%83%E5%A4%95%E3%81%BE%E3%81%A4%E3%82%8A"
+   ],
+   "id": "scholarly:x_fest:1",
+   "role": "scholarly",
+   "lesson": "x_fest"
+  },
+  {
+   "where": "beat 9",
+   "claim": "the night of the harvest moon, which falls between mid-September and early October",
+   "verdict": "wrong",
+   "why": "Jūgoya is the 15th night of the 8th month of the old lunisolar calendar, which can fall anywhere from about September 7th to October 8th. In some years it comes before mid-September (e.g. September 8th, 2014; September 10th, 2022; September 12th, 2030).",
+   "fix": "the night of the harvest moon, which falls between early September and early October",
+   "fix_ja": "お月見は、十五夜の満月をながめる行事だよ。9月の初めから10月の初めのどこかにあって、まるい白いお団子とススキをかざって、収穫に感謝するんだ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mid-Autumn_Festival",
+    "https://ja.wikipedia.org/wiki/%E5%8D%81%E4%BA%94%E5%A4%9C"
+   ],
+   "id": "scholarly:x_fest:2",
+   "role": "scholarly",
+   "lesson": "x_fest"
+  }
+ ]
+}

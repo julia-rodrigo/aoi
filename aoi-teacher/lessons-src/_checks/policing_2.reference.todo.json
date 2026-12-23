@@ -1,0 +1,95 @@
+{
+ "file": "policing_2",
+ "role": "reference",
+ "flags": [
+  {
+   "where": "beat 3",
+   "claim": "New officers then live and train at a police school: about 6 months for university graduates and about 10 months for high school graduates.",
+   "verdict": "unclear",
+   "why": "The lengths are right for now: Tokyo MPD gives 6 months for university graduates and 10 months for high school graduates, and the visual notes small differences between prefectures. But the NPA's 2026 white paper (Reiwa 8 edition, topics section) says that under its April 2026 emergency recruitment plan, the time recruits spend at police school (採用時教養における入校期間) will be shortened from fiscal 2027. So these figures will soon be out of date.",
+   "fix": "New officers then live and train at a police school: currently about 6 months for university graduates and about 10 months for high school graduates, though Japan plans to shorten this from April 2027. They study law, judo or kendo, arrest techniques and firearms.",
+   "fix_ja": "採用されたら、警察学校で寮生活をしながら訓練するんだ。今は大学卒が約6か月、高校卒が約10か月だけど、2027年4月からは短くなる予定なんだ。法律や、柔道か剣道、逮捕術、拳銃のあつかいを学ぶよ。",
+   "sources": [
+    "https://www.npa.go.jp/hakusyo/r08/pdf/03_topics.pdf",
+    "https://www.npa.go.jp/policies/policy/20260409_5.pdf",
+    "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/katsudo/police_academy.html"
+   ],
+   "id": "official:pl_join:0",
+   "role": "official",
+   "lesson": "pl_join"
+  },
+  {
+   "where": "beat 6",
+   "claim": "In the UK, recruits must pass a job-related fitness test: a shuttle run, often called the bleep test, where they must reach level 5.4.",
+   "verdict": "wrong",
+   "why": "Level 5.4 on the 15m shuttle run is the College of Policing's job-related fitness standard for forces in England and Wales. It does not apply across the whole UK: the Police Service of Northern Ireland uses a different test, the Physical Competency Assessment, which is a timed circuit rather than a shuttle run.",
+   "fix": "Fitness matters. In England and Wales, recruits must pass a job-related fitness test: a shuttle run, often called the bleep test, where they must reach level 5.4.",
+   "fix_ja": "体力も大事だよ。イングランドとウェールズでは、仕事に関係した体力テストに合格しなきゃいけないんだ。「ビープテスト」って呼ばれる往復走で、レベル5.4まで走れれば合格なんだよ。",
+   "sources": [
+    "https://www.college.police.uk/support-forces/health-safety-welfare/job-related-fitness-standards",
+    "https://www.psni.police.uk/foi-disclosure-log/physical-competency-test"
+   ],
+   "id": "official:pl_join:1",
+   "role": "official",
+   "lesson": "pl_join"
+  },
+  {
+   "where": "visual 6",
+   "claim": "UK bleep test level to pass",
+   "verdict": "wrong",
+   "why": "The 5.4 standard is for England and Wales. The PSNI uses a circuit-based Physical Competency Assessment instead.",
+   "fix": "England & Wales bleep test pass level",
+   "fix_ja": "",
+   "sources": [
+    "https://www.college.police.uk/support-forces/health-safety-welfare/job-related-fitness-standards",
+    "https://www.psni.police.uk/foi-disclosure-log/physical-competency-test"
+   ],
+   "id": "official:pl_join:2",
+   "role": "official",
+   "lesson": "pl_join"
+  },
+  {
+   "where": "quiz 3",
+   "claim": "What level must UK recruits reach on the bleep test?",
+   "verdict": "wrong",
+   "why": "The level 5.4 bleep-test standard is for England and Wales, not the whole UK. Northern Ireland's PSNI uses a circuit test instead.",
+   "fix": "In England and Wales, what level must police recruits reach on the bleep test?",
+   "fix_ja": "",
+   "sources": [
+    "https://www.college.police.uk/support-forces/health-safety-welfare/job-related-fitness-standards",
+    "https://www.psni.police.uk/foi-disclosure-log/physical-competency-test"
+   ],
+   "id": "official:pl_join:3",
+   "role": "official",
+   "lesson": "pl_join"
+  },
+  {
+   "where": "beat 7",
+   "claim": "So a suspect can be held for up to 23 days before prosecutors decide whether to charge them.",
+   "verdict": "unclear",
+   "why": "23 days (72 hours plus 10 plus 10 days) is the normal maximum. But Japanese legal encyclopedias (Nipponica, Heibonsha World Encyclopedia on Kotobank) say detention can be extended by up to 5 more days for a few special crimes such as insurrection (Code of Criminal Procedure art. 208-2). So 23 days is the limit for most crimes, not for every crime. The visual's '~23 days max' and quiz 2 are fine once the beat says 'most crimes'.",
+   "fix": "So for most crimes, a suspect can be held for up to 23 days before prosecutors decide whether to charge them. Prosecutors often decide not to charge, for example in minor cases or when the evidence is weak.",
+   "fix_ja": "つまり、ほとんどの犯罪では、容疑者は起訴されるかどうか決まるまで、最大23日間拘束されることがあるんだ。検察官は、軽い事件や証拠が弱いときなど、起訴しないと決めることも多いよ。",
+   "sources": [
+    "https://kotobank.jp/word/%E5%8B%BE%E7%95%99"
+   ],
+   "id": "scholarly:pl_court:0",
+   "role": "scholarly",
+   "lesson": "pl_court"
+  },
+  {
+   "where": "ja 2",
+   "claim": "海の事故は118番だよ",
+   "verdict": "unclear",
+   "why": "The English says 118 is for 'emergencies at sea' (the visual also says so). 118 is the Japan Coast Guard number for both incidents and accidents at sea (海上での事件・事故), so the Japanese '海の事故' (only accidents) is narrower than the English.",
+   "fix": "",
+   "fix_ja": "日本は、警察が110番、消防と救急が119番、海での事件や事故は118番だよ。110番は「ひゃくとおばん」って読むんだ。「とお」は、10の和語の読み方なんだよ。",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/118%E7%95%AA"
+   ],
+   "id": "scholarly:pl_help:0",
+   "role": "scholarly",
+   "lesson": "pl_help"
+  }
+ ]
+}

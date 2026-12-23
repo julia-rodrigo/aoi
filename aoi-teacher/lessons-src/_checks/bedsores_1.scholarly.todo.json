@@ -1,0 +1,48 @@
+{
+ "file": "bedsores_1",
+ "role": "scholarly",
+ "flags": [
+  {
+   "where": "beat 7",
+   "claim": "and wards have a pressure ulcer team with an assigned doctor and nurse",
+   "verdict": "unclear",
+   "why": "The MHLW summary of the fee rules describes the requirement as a pressure ulcer team (褥瘡対策チーム) made up of a designated doctor and nurse, set up by the hospital as a facility standard, not a team on each ward. The Japanese line already says 病院には (hospitals), so the English and Japanese do not match.",
+   "fix": "and hospitals must have a pressure ulcer team with an assigned doctor and nurse.",
+   "fix_ja": "",
+   "sources": [
+    "https://www.mhlw.go.jp/stf/shingi/2r98520000034aax-att/2r985200000358ih.pdf"
+   ],
+   "id": "reference:md_bedsore_jp:0",
+   "role": "reference",
+   "lesson": "md_bedsore_jp"
+  },
+  {
+   "where": "beat 5",
+   "claim": "Four forces work together.",
+   "verdict": "unclear",
+   "why": "The MSD Manual describes pressure injuries as caused by unrelieved pressure in combination with friction, shearing forces and moisture. Pressure, shear and friction are mechanical forces, but moisture (sweat, incontinence) is a skin factor, not a force. Calling all four 'forces' is loose wording. The visual title 'The four forces' has the same problem.",
+   "fix": "Four factors work together. Pressure squeezes. Shear drags deep layers one way while the skin stays stuck, as when someone slides down in bed. Friction rubs the surface, and moisture from sweat or incontinence softens the skin.",
+   "fix_ja": "4つの要因がいっしょに働くよ。圧迫は押しつぶす力。ずれ、つまりシアーは、ベッドでずり落ちる時みたいに、皮膚はくっついたまま、奥の層だけが引っぱられる力なんだ。摩擦は表面をこすって、汗や失禁による湿気は皮膚をふやけさせるよ。",
+   "sources": [
+    "https://www.msdmanuals.com/professional/dermatologic-disorders/pressure-injury/pressure-injuries"
+   ],
+   "id": "official:md_bedsore:0",
+   "role": "official",
+   "lesson": "md_bedsore"
+  },
+  {
+   "where": "beat 9",
+   "claim": "Damage often starts deep, so the first thing seen may already be stage 3 or 4.",
+   "verdict": "unclear",
+   "why": "The MSD Manual says that because muscle is more sensitive to compression than skin, muscle damage 'may initiate some pressure injuries', and that the staging scale does not imply a sore progresses from stage 1 to 4. The sources support 'can start deep', but not that this is what 'often' happens.",
+   "fix": "Stages aren't a ladder. Damage can start deep, so the first thing seen may already be stage 3 or 4. Healing isn't counted backward either: a healing stage 4 is still called a healing stage 4, not stage 2.",
+   "fix_ja": "ステージははしごじゃないよ。ダメージは奥から始まることがあるから、最初に見つかった時にもうステージ3や4のこともあるんだ。治る時も逆に数えないよ。治りかけのステージ4は、ステージ2じゃなくて「治りかけのステージ4」と呼ぶんだ。",
+   "sources": [
+    "https://www.msdmanuals.com/professional/dermatologic-disorders/pressure-injury/pressure-injuries"
+   ],
+   "id": "official:md_bedsore_stages:0",
+   "role": "official",
+   "lesson": "md_bedsore_stages"
+  }
+ ]
+}

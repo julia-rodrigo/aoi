@@ -1,0 +1,59 @@
+{
+ "file": "bedsores_1",
+ "role": "reference",
+ "lessons": {
+  "md_bedsore": {
+   "sources": [
+    "https://www.msdmanuals.com/professional/dermatologic-disorders/pressure-injury/pressure-injuries",
+    "https://en.wikipedia.org/wiki/Pressure_ulcer",
+    "https://www.nhs.uk/conditions/pressure-sores/",
+    "https://www.merriam-webster.com/medical/decubitus",
+    "https://medlineplus.gov/ency/patientinstructions/000147.htm"
+   ],
+   "flags": []
+  },
+  "md_bedsore_stages": {
+   "sources": [
+    "https://www.msdmanuals.com/professional/dermatologic-disorders/pressure-injury/pressure-injuries",
+    "https://en.wikipedia.org/wiki/Pressure_ulcer",
+    "https://ja.wikipedia.org/wiki/%E8%A4%A5%E7%98%A1",
+    "https://www.nhs.uk/conditions/pressure-sores/"
+   ],
+   "flags": []
+  },
+  "md_bedsore_care": {
+   "sources": [
+    "https://www.msdmanuals.com/professional/dermatologic-disorders/pressure-injury/pressure-injuries",
+    "https://medlineplus.gov/ency/patientinstructions/000147.htm",
+    "https://en.wikipedia.org/wiki/Braden_Scale",
+    "https://en.wikipedia.org/wiki/Pressure_ulcer",
+    "https://www.nhs.uk/conditions/pressure-sores/",
+    "https://ja.wikipedia.org/wiki/%E8%A4%A5%E7%98%A1"
+   ],
+   "flags": []
+  },
+  "md_bedsore_jp": {
+   "sources": [
+    "https://ja.wikipedia.org/wiki/%E8%A4%A5%E7%98%A1",
+    "https://www.mhlw.go.jp/stf/shingi/2r98520000034aax-att/2r985200000358ih.pdf",
+    "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000212398.html",
+    "https://www.merckvetmanual.com/emergency-medicine-and-critical-care/wound-management-in-small-animals/management-of-specific-wounds-in-small-animals",
+    "https://www.merckvetmanual.com/special-pet-topics/emergencies/wound-management",
+    "https://www.merckvetmanual.com/emergency-medicine-and-critical-care/monitoring-the-critically-ill-small-animal/monitoring-the-critically-ill-small-animal-using-the-rule-of-20"
+   ],
+   "flags": [
+    {
+     "where": "beat 7",
+     "claim": "and wards have a pressure ulcer team with an assigned doctor and nurse",
+     "verdict": "unclear",
+     "why": "The MHLW summary of the fee rules describes the requirement as a pressure ulcer team (褥瘡対策チーム) made up of a designated doctor and nurse, set up by the hospital as a facility standard, not a team on each ward. The Japanese line already says 病院には (hospitals), so the English and Japanese do not match.",
+     "fix": "and hospitals must have a pressure ulcer team with an assigned doctor and nurse.",
+     "fix_ja": "",
+     "sources": [
+      "https://www.mhlw.go.jp/stf/shingi/2r98520000034aax-att/2r985200000358ih.pdf"
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "file": "bedsores_1",
+ "role": "official",
+ "flags": [
+  {
+   "where": "beat 7",
+   "claim": "and wards have a pressure ulcer team with an assigned doctor and nurse",
+   "verdict": "unclear",
+   "why": "The MHLW summary of the fee rules describes the requirement as a pressure ulcer team (褥瘡対策チーム) made up of a designated doctor and nurse, set up by the hospital as a facility standard, not a team on each ward. The Japanese line already says 病院には (hospitals), so the English and Japanese do not match.",
+   "fix": "and hospitals must have a pressure ulcer team with an assigned doctor and nurse.",
+   "fix_ja": "",
+   "sources": [
+    "https://www.mhlw.go.jp/stf/shingi/2r98520000034aax-att/2r985200000358ih.pdf"
+   ],
+   "id": "reference:md_bedsore_jp:0",
+   "role": "reference",
+   "lesson": "md_bedsore_jp"
+  },
+  {
+   "where": "beat 9",
+   "claim": "Damage often starts deep, so the first thing seen may already be stage 3 or 4.",
+   "verdict": "unclear",
+   "why": "The Merck/MSD Manual (Professional, 2025) says injuries do not always start at stage 1 and 'sometimes' the first sign is already a deep stage 3 or 4 injury. It does not say this is the usual pattern, and nursing textbooks describe many injuries that start at the surface (stage 1 and 2). So 'often' says more than the sources do.",
+   "fix": "Damage can start deep, so the first thing seen may already be stage 3 or 4.",
+   "fix_ja": "ダメージが奥から始まることもあるから、最初に見つかった時にもうステージ3や4のこともあるんだ。",
+   "sources": [
+    "https://www.msdmanuals.com/professional/dermatologic-disorders/pressure-injury/pressure-injuries"
+   ],
+   "id": "scholarly:md_bedsore_stages:0",
+   "role": "scholarly",
+   "lesson": "md_bedsore_stages"
+  },
+  {
+   "where": "visual 7",
+   "claim": "2004: extra fee for high-risk care plans",
+   "verdict": "unclear",
+   "why": "Two Japanese nursing journal papers (J-STAGE: Journal of the Japanese Society of Nursing Art and Science 12(3); Journal of the Japanese Society of Intensive Care Medicine 21(1)) say the 2004 fee revision added the 褥瘡患者管理加算 (20 points per admission), a fee for making and carrying out care plans for patients at risk. The fee for high-risk patients (褥瘡ハイリスク患者ケア加算) was added in 2006, in the same revision that made prevention a ward-fee requirement. So the 2004 row mixes up the two fees.",
+   "fix": "2004: extra fee for at-risk patients' care plans",
+   "fix_ja": "",
+   "sources": [
+    "https://www.jstage.jst.go.jp/article/jsnas/12/3/12_4/_article/-char/ja",
+    "https://www.jstage.jst.go.jp/article/jsicm/21/1/21_2/_article/-char/ja"
+   ],
+   "id": "scholarly:md_bedsore_jp:0",
+   "role": "scholarly",
+   "lesson": "md_bedsore_jp"
+  }
+ ]
+}

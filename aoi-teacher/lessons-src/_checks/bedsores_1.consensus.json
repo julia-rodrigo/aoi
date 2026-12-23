@@ -1,0 +1,162 @@
+{
+ "file": "bedsores_1",
+ "agreed": [
+  {
+   "id": "reference:md_bedsore_jp:0",
+   "lesson": "md_bedsore_jp",
+   "where": "beat 7",
+   "claim": "and wards have a pressure ulcer team with an assigned doctor and nurse",
+   "why": "The MHLW summary of the fee rules describes the requirement as a pressure ulcer team (褥瘡対策チーム) made up of a designated doctor and nurse, set up by the hospital as a facility standard, not a team on each ward. The Japanese line already says 病院には (hospitals), so the English and Japanese do not match.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "and hospitals must have a pressure ulcer team with an assigned doctor and nurse.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "and hospitals must have a pressure ulcer team with an assigned doctor and nurse.",
+     "fix_ja": "",
+     "why": "The MHLW committee paper (2013) lists the requirement as 褥瘡対策チームの設置: a team of a designated (専任) doctor and nurse set up by the medical institution as a condition of the basic inpatient fee, not a team on each ward. The fix also matches the Japanese line (病院には)."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "2004: extra fee for at-risk patients' care plans",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:md_bedsore:0",
+   "lesson": "md_bedsore",
+   "where": "beat 5",
+   "claim": "Four forces work together.",
+   "why": "The MSD Manual describes pressure injuries as caused by unrelieved pressure in combination with friction, shearing forces and moisture. Pressure, shear and friction are mechanical forces, but moisture (sweat, incontinence) is a skin factor, not a force. Calling all four 'forces' is loose wording. The visual title 'The four forces' has the same problem.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Four factors work together. Pressure squeezes. Shear drags deep layers one way while the skin stays stuck, as when someone slides down in bed. Friction rubs the surface, and moisture from sweat or incontinence softens the skin.",
+     "fix_ja": "4つの要因がいっしょに働くよ。圧迫は押しつぶす力。ずれ、つまりシアーは、ベッドでずり落ちる時みたいに、皮膚はくっついたまま、奥の層だけが引っぱられる力なんだ。摩擦は表面をこすって、汗や失禁による湿気は皮膚をふやけさせるよ。",
+     "why": "Wikipedia (Pressure ulcer) lists 'four mechanisms' (friction, shear, moisture, pressure), and the MSD Manual says injuries come from unrelieved pressure 'in combination with friction, shearing forces, and moisture'. Pressure, shear and friction are forces, but moisture (sweat, urine) is a skin condition, not a force. 'Factors' is accurate; the visual title 'The four forces' should also become 'The four factors'."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Four factors work together. Pressure squeezes. Shear drags deep layers one way while the skin stays stuck, as when someone slides down in bed. Friction rubs the surface, and moisture from sweat or incontinence softens the skin.",
+     "fix_ja": "4つの要因がいっしょに働くよ。圧迫は押しつぶす力。ずれ、つまりシアーは、ベッドでずり落ちる時みたいに、皮膚はくっついたまま、奥の層だけが引っぱられる力なんだ。摩擦は表面をこすって、汗や失禁による湿気は皮膚をふやけさせるよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Four factors work together. Pressure squeezes. Shear drags deep layers one way while the skin stays stuck, as when someone slides down in bed. Friction rubs the surface, and moisture from sweat or incontinence softens the skin.",
+     "fix_ja": "4つの要因がいっしょに働くよ。圧迫は押しつぶす力。ずれ、つまりシアーは、ベッドでずり落ちる時みたいに、皮膚はくっついたまま、奥の層だけが引っぱられる力なんだ。摩擦は表面をこすって、汗や失禁による湿気は皮膚をふやけさせるよ。",
+     "why": "The MSD Manual (both versions) says sores come from mechanical pressure combined with friction, shearing forces and moisture. It lists these as causes or factors, and moisture is a skin condition that causes maceration, not a force. The visual title 'The four forces' should also change, to 'The four factors'."
+    }
+   ]
+  },
+  {
+   "id": "official:md_bedsore_stages:0",
+   "lesson": "md_bedsore_stages",
+   "where": "beat 9",
+   "claim": "Damage often starts deep, so the first thing seen may already be stage 3 or 4.",
+   "why": "The MSD Manual says that because muscle is more sensitive to compression than skin, muscle damage 'may initiate some pressure injuries', and that the staging scale does not imply a sore progresses from stage 1 to 4. The sources support 'can start deep', but not that this is what 'often' happens.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Stages aren't a ladder. Damage can start deep, so the first thing seen may already be stage 3 or 4. Healing isn't counted backward either: a healing stage 4 is still called a healing stage 4, not stage 2.",
+     "fix_ja": "ステージははしごじゃないよ。ダメージは奥から始まることがあるから、最初に見つかった時にもうステージ3や4のこともあるんだ。治る時も逆に数えないよ。治りかけのステージ4は、ステージ2じゃなくて「治りかけのステージ4」と呼ぶんだ。",
+     "why": "The MSD Manual (updated Feb 2026) says pressure injuries 'do not always manifest as stage 1' and 'Sometimes, the first sign is a deep, necrotic stage 3 or 4 injury', and that muscle ischemia 'may initiate some pressure injuries'. Wikipedia describes the deep tissue route as one of two processes and says the sore 'initially starts as a red, painful area' in the usual route. Nothing supports 'often'; 'can' is right."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Stages aren't a ladder. Damage can start deep, so the first thing seen may already be stage 3 or 4. Healing isn't counted backward either: a healing stage 4 is still called a healing stage 4, not stage 2.",
+     "fix_ja": "ステージははしごじゃないよ。ダメージは奥から始まることがあるから、最初に見つかった時にもうステージ3や4のこともあるんだ。治る時も逆に数えないよ。治りかけのステージ4は、ステージ2じゃなくて「治りかけのステージ4」と呼ぶんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Damage can start deep, so the first thing seen may already be stage 3 or 4.",
+     "fix_ja": "ダメージが奥から始まることもあるから、最初に見つかった時にもうステージ3や4のこともあるんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:md_bedsore_stages:0",
+   "lesson": "md_bedsore_stages",
+   "where": "beat 9",
+   "claim": "Damage often starts deep, so the first thing seen may already be stage 3 or 4.",
+   "why": "The Merck/MSD Manual (Professional, 2025) says injuries do not always start at stage 1 and 'sometimes' the first sign is already a deep stage 3 or 4 injury. It does not say this is the usual pattern, and nursing textbooks describe many injuries that start at the surface (stage 1 and 2). So 'often' says more than the sources do.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Damage can start deep, so the first thing seen may already be stage 3 or 4.",
+     "fix_ja": "ダメージが奥から始まることもあるから、最初に見つかった時にもうステージ3や4のこともあるんだ。",
+     "why": "Same point as the previous flag: the MSD Manual says 'Sometimes, the first sign is a deep, necrotic stage 3 or 4 injury' and that muscle damage 'may initiate some' injuries. Wikipedia presents the deep route as one of two processes and the red surface area as the usual start. 'Can' fits these sources; 'often' does not."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Stages aren't a ladder. Damage can start deep, so the first thing seen may already be stage 3 or 4. Healing isn't counted backward either: a healing stage 4 is still called a healing stage 4, not stage 2.",
+     "fix_ja": "ステージははしごじゃないよ。ダメージは奥から始まることがあるから、最初に見つかった時にもうステージ3や4のこともあるんだ。治る時も逆に数えないよ。治りかけのステージ4は、ステージ2じゃなくて「治りかけのステージ4」と呼ぶんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Damage can start deep, so the first thing seen may already be stage 3 or 4.",
+     "fix_ja": "ダメージが奥から始まることもあるから、最初に見つかった時にもうステージ3や4のこともあるんだ。",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "id": "scholarly:md_bedsore_jp:0",
+   "lesson": "md_bedsore_jp",
+   "where": "visual 7",
+   "claim": "2004: extra fee for high-risk care plans",
+   "why": "Two Japanese nursing journal papers (J-STAGE: Journal of the Japanese Society of Nursing Art and Science 12(3); Journal of the Japanese Society of Intensive Care Medicine 21(1)) say the 2004 fee revision added the 褥瘡患者管理加算 (20 points per admission), a fee for making and carrying out care plans for patients at risk. The fee for high-risk patients (褥瘡ハイリスク患者ケア加算) was added in 2006, in the same revision that made prevention a ward-fee requirement. So the 2004 row mixes up the two fees.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "and hospitals must have a pressure ulcer team with an assigned doctor and nurse.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "MHLW's own history of the fee rules (褥瘡対策の経緯) says the 2004 (平成16年) revision created 褥瘡患者管理加算, an add-on fee for 'ハイリスク患者等に対する診療計画の作成' (care plans for high-risk patients and others) and the needed equipment. So 'extra fee for high-risk care plans' matches the official wording. 褥瘡ハイリスク患者ケア加算 came in 2006, but the 2004 row does not name that fee. The suggested wording ('at-risk patients') is also acceptable, but no change is needed."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "2004: extra fee for at-risk patients' care plans",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  }
+ ]
+}

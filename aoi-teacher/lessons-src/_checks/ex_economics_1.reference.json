@@ -1,0 +1,87 @@
+{
+ "file": "ex_economics_1",
+ "role": "reference",
+ "lessons": {
+  "ec_supply": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Supply_and_demand",
+    "https://ja.wikipedia.org/wiki/令和の米騒動",
+    "https://openstax.org/books/principles-economics-3e/pages/3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+    "https://www.merriam-webster.com/dictionary/supply%20and%20demand"
+   ],
+   "flags": []
+  },
+  "ec_money": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Money",
+    "https://en.wikipedia.org/wiki/Lost_Decades",
+    "https://ja.wikipedia.org/wiki/マイナス金利政策",
+    "https://ja.wikipedia.org/wiki/日本銀行",
+    "https://openstax.org/books/principles-economics-3e/pages/27-1-defining-money-by-its-functions",
+    "https://openstax.org/books/principles-economics-3e/pages/28-4-monetary-policy-and-economic-outcomes",
+    "https://www.merriam-webster.com/dictionary/inflation",
+    "https://www.merriam-webster.com/dictionary/deflation"
+   ],
+   "flags": []
+  },
+  "ec_gdp": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gross_domestic_product",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)",
+    "https://en.wikipedia.org/wiki/Recession",
+    "https://ja.wikipedia.org/wiki/消費税",
+    "https://ja.wikipedia.org/wiki/軽減税率",
+    "https://openstax.org/books/principles-economics-3e/pages/19-1-measuring-the-size-of-the-economy-gross-domestic-product",
+    "https://www.merriam-webster.com/dictionary/opportunity%20cost"
+   ],
+   "flags": [
+    {
+     "where": "beat 5",
+     "claim": "In Japan the consumption tax is 10%, or 8% on most food.",
+     "verdict": "unclear",
+     "why": "Correct today (December 2026), but Japanese Wikipedia (消費税) reports that on 9 October 2026 the Takaichi cabinet approved and submitted a bill cutting the tax on food and drink (excluding alcohol and eating out) from 8% to 1% for two years, 1 April 2027 to 31 March 2029. The 8% figure will soon be out of date if the bill is enacted.",
+     "fix": "In Japan the consumption tax is 10%, or 8% on most food. A temporary cut of the food rate to 1% is planned from April 2027.",
+     "fix_ja": "国は税金を集めて、学校や道路、医療、年金にお金を使うの。日本の消費税は10%で、ほとんどの食べ物は8%。2027年4月からは、食べ物の税率を一時的に1%に下げる予定なんだよ。",
+     "sources": [
+      "https://ja.wikipedia.org/wiki/消費税",
+      "https://ja.wikipedia.org/wiki/軽減税率"
+     ]
+    },
+    {
+     "where": "quiz 3",
+     "claim": "Japan's consumption tax on most food is… 8%",
+     "verdict": "unclear",
+     "why": "True in 2026, but a bill submitted in October 2026 would cut the food rate to 1% from April 2027 to March 2029 (Japanese Wikipedia, 消費税), so the quiz answer may soon be wrong. Pinning it to a year keeps it correct.",
+     "fix": "Question: \"In 2026, Japan's consumption tax on most food was…\" (answer 8%; explanation: \"Most other things are 10%. A temporary cut to 1% is planned from April 2027.\")",
+     "fix_ja": "",
+     "sources": [
+      "https://ja.wikipedia.org/wiki/消費税"
+     ]
+    },
+    {
+     "where": "ja 2",
+     "claim": "その国で一年間に作られたモノやサービスの価値を全部足したもの",
+     "verdict": "unclear",
+     "why": "The English correctly says \"final\" goods and services (as Wikipedia and OpenStax define GDP). The Japanese drops \"final\", so it reads as adding up the value of everything made, which would double-count parts and materials. The Japanese does not quite say the same thing as the English.",
+     "fix": "",
+     "fix_ja": "GDP、国内総生産は、その国で一年間に作られた、最終的なモノやサービスの価値を全部足したもの。経済の大きさをはかる、いちばんよく使う物差しだよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Gross_domestic_product",
+      "https://openstax.org/books/principles-economics-3e/pages/19-1-measuring-the-size-of-the-economy-gross-domestic-product"
+     ]
+    }
+   ]
+  },
+  "ec_trade": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Comparative_advantage",
+    "https://en.wikipedia.org/wiki/Nikkei_225",
+    "https://openstax.org/books/principles-economics-3e/pages/33-1-absolute-and-comparative-advantage",
+    "https://openstax.org/books/principles-economics-3e/pages/29-1-how-the-foreign-exchange-market-works",
+    "https://www.merriam-webster.com/dictionary/stock",
+    "https://www.merriam-webster.com/dictionary/profit"
+   ],
+   "flags": []
+  }
+ }
+}

@@ -1,0 +1,316 @@
+{
+ "file": "ex_economics_1",
+ "agreed": [
+  {
+   "id": "reference:ec_gdp:0",
+   "lesson": "ec_gdp",
+   "where": "beat 5",
+   "claim": "In Japan the consumption tax is 10%, or 8% on most food.",
+   "why": "Correct today (December 2026), but Japanese Wikipedia (消費税) reports that on 9 October 2026 the Takaichi cabinet approved and submitted a bill cutting the tax on food and drink (excluding alcohol and eating out) from 8% to 1% for two years, 1 April 2027 to 31 March 2029. The 8% figure will soon be out of date if the bill is enacted.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "In Japan the consumption tax is 10%, or 8% on most food. A temporary cut of the food rate to 1% is planned from April 2027.",
+     "fix_ja": "国は税金を集めて、学校や道路、医療、年金にお金を使うの。日本の消費税は10%で、ほとんどの食べ物は8%。2027年4月からは、食べ物の税率を一時的に1%に下げる予定なんだよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "In Japan the consumption tax is 10%, or 8% on most food. A new law cuts the food rate to 1% for two years from April 2027.",
+     "fix_ja": "日本の消費税は10%で、ほとんどの食べ物は8%。でも、2027年4月から2年間は、食べ物の消費税が1%に下がる法律ができたよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "In Japan the consumption tax is 10%, or 8% on most food. A new law cuts the food rate to 1% for two years from April 2027.",
+     "fix_ja": "日本の消費税は10%で、ほとんどの食べ物は8%。2027年4月からの2年間は、食べ物の税率を1%に下げる法律もできたよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:ec_gdp:1",
+   "lesson": "ec_gdp",
+   "where": "quiz 3",
+   "claim": "Japan's consumption tax on most food is… 8%",
+   "why": "True in 2026, but a bill submitted in October 2026 would cut the food rate to 1% from April 2027 to March 2029 (Japanese Wikipedia, 消費税), so the quiz answer may soon be wrong. Pinning it to a year keeps it correct.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Question: \"In 2026, Japan's consumption tax on most food was…\" (answer 8%; explanation: \"Most other things are 10%. A temporary cut to 1% is planned from April 2027.\")",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Until March 2027, Japan's consumption tax on most food is… 8%. Explanation: Most other things are 10%; from April 2027 food drops to 1% for two years.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Until March 2027, Japan's consumption tax on most food is… 8% (explanation: Most other things are 10%; food drops to 1% for two years from April 2027.)",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:ec_gdp:2",
+   "lesson": "ec_gdp",
+   "where": "ja 2",
+   "claim": "その国で一年間に作られたモノやサービスの価値を全部足したもの",
+   "why": "The English correctly says \"final\" goods and services (as Wikipedia and OpenStax define GDP). The Japanese drops \"final\", so it reads as adding up the value of everything made, which would double-count parts and materials. The Japanese does not quite say the same thing as the English.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "",
+     "fix_ja": "GDP、国内総生産は、その国で一年間に作られた、最終的なモノやサービスの価値を全部足したもの。経済の大きさをはかる、いちばんよく使う物差しだよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "GDP, gross domestic product, is the value of all the final goods and services a country produces in a year. It's the usual measure of an economy's size.",
+     "fix_ja": "GDP、国内総生産は、その国で一年間に作られた、最終的なモノやサービスの価値を全部足したもの。経済の大きさをはかる、いちばんよく使う物差しだよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "GDP、国内総生産は、その国で一年間に作られた、最終的なモノやサービスの価値を全部足したもの。経済の大きさをはかる、いちばんよく使う物差しだよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:ec_gdp:0",
+   "lesson": "ec_gdp",
+   "where": "beat 5",
+   "claim": "In Japan the consumption tax is 10%, or 8% on most food.",
+   "why": "Correct today (Dec 2026), but a law passed on 14 Dec 2026 cuts the consumption tax on food and drinks (same items as the 8% rate; eating out and alcohol stay at 10%) from 8% to 1% for two years, 1 Apr 2027 to 31 Mar 2029, so the lesson will be out of date from April 2027.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "In Japan the consumption tax is 10%, or 8% on most food. A temporary cut of the food rate to 1% is planned from April 2027.",
+     "fix_ja": "国は税金を集めて、学校や道路、医療、年金にお金を使うの。日本の消費税は10%で、ほとんどの食べ物は8%。2027年4月からは、食べ物の税率を一時的に1%に下げる予定なんだよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "In Japan the consumption tax is 10%, or 8% on most food. A new law cuts the food rate to 1% for two years from April 2027.",
+     "fix_ja": "日本の消費税は10%で、ほとんどの食べ物は8%。でも、2027年4月から2年間は、食べ物の消費税が1%に下がる法律ができたよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "In Japan the consumption tax is 10%, or 8% on most food. A new law cuts the food rate to 1% for two years from April 2027.",
+     "fix_ja": "日本の消費税は10%で、ほとんどの食べ物は8%。2027年4月からの2年間は、食べ物の税率を1%に下げる法律もできたよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:ec_gdp:1",
+   "lesson": "ec_gdp",
+   "where": "quiz 3",
+   "claim": "Japan's consumption tax on most food is… 8% (Most other things are 10%.)",
+   "why": "True until 31 Mar 2027 only; from 1 Apr 2027 to 31 Mar 2029 the food rate is cut to 1% under the law passed on 14 Dec 2026.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Question: \"In 2026, Japan's consumption tax on most food was…\" (answer 8%; explanation: \"Most other things are 10%. A temporary cut to 1% is planned from April 2027.\")",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Until March 2027, Japan's consumption tax on most food is… 8%. Explanation: Most other things are 10%; from April 2027 food drops to 1% for two years.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Until March 2027, Japan's consumption tax on most food is… 8% (explanation: Most other things are 10%; food drops to 1% for two years from April 2027.)",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:ec_gdp:2",
+   "lesson": "ec_gdp",
+   "where": "ja 2",
+   "claim": "その国で一年間に作られたモノやサービスの価値を全部足したもの",
+   "why": "The English correctly says 'final goods and services'; the Japanese drops 'final' and says the value of all goods and services is added up. BEA and IMF define GDP as final goods and services only, leaving out intermediate goods so nothing is counted twice.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "GDP、国内総生産は、その国で一年間に作られた、最終的なモノやサービスの価値を全部足したもの。経済の大きさをはかる、いちばんよく使う物差しだよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "GDP, gross domestic product, is the value of all the final goods and services a country produces in a year. It's the usual measure of an economy's size.",
+     "fix_ja": "GDP、国内総生産は、その国で一年間に作られた、最終的なモノやサービスの価値を全部足したもの。経済の大きさをはかる、いちばんよく使う物差しだよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "GDP、国内総生産は、その国で一年間に作られた、最終的なモノやサービスの価値を全部足したもの。経済の大きさをはかる、いちばんよく使う物差しだよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:ec_gdp:0",
+   "lesson": "ec_gdp",
+   "where": "beat 5",
+   "claim": "In Japan the consumption tax is 10%, or 8% on most food.",
+   "why": "True today, but a law passed by the Diet on 14 December 2026 cuts the reduced rate on food and non-alcoholic drinks from 8% to 1% for two years from April 2027 (to March 2029), so the line goes out of date in a few months.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "In Japan the consumption tax is 10%, or 8% on most food. A temporary cut of the food rate to 1% is planned from April 2027.",
+     "fix_ja": "国は税金を集めて、学校や道路、医療、年金にお金を使うの。日本の消費税は10%で、ほとんどの食べ物は8%。2027年4月からは、食べ物の税率を一時的に1%に下げる予定なんだよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "In Japan the consumption tax is 10%, or 8% on most food. A new law cuts the food rate to 1% for two years from April 2027.",
+     "fix_ja": "日本の消費税は10%で、ほとんどの食べ物は8%。でも、2027年4月から2年間は、食べ物の消費税が1%に下がる法律ができたよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "In Japan the consumption tax is 10%, or 8% on most food. A new law cuts the food rate to 1% for two years from April 2027.",
+     "fix_ja": "日本の消費税は10%で、ほとんどの食べ物は8%。2027年4月からの2年間は、食べ物の税率を1%に下げる法律もできたよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:ec_gdp:1",
+   "lesson": "ec_gdp",
+   "where": "quiz 3",
+   "claim": "Japan's consumption tax on most food is… 8%",
+   "why": "Correct until March 2027; from April 2027 to March 2029 the food rate will be 1% under the law enacted in December 2026, after which it is due to return to 8%.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Question: \"In 2026, Japan's consumption tax on most food was…\" (answer 8%; explanation: \"Most other things are 10%. A temporary cut to 1% is planned from April 2027.\")",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Until March 2027, Japan's consumption tax on most food is… 8%. Explanation: Most other things are 10%; from April 2027 food drops to 1% for two years.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Until March 2027, Japan's consumption tax on most food is… 8% (explanation: Most other things are 10%; food drops to 1% for two years from April 2027.)",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:ec_gdp:2",
+   "lesson": "ec_gdp",
+   "where": "ja 2",
+   "claim": "その国で一年間に作られたモノやサービスの価値を全部足したもの",
+   "why": "The English correctly says 'final' goods and services; the Japanese drops 'final' (最終), which describes the double-counting that GDP is designed to avoid (OpenStax 19.1).",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "GDP、国内総生産は、その国で一年間に作られた、最終的なモノやサービスの価値を全部足したもの。経済の大きさをはかる、いちばんよく使う物差しだよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "GDP, gross domestic product, is the value of all the final goods and services a country produces in a year. It's the usual measure of an economy's size.",
+     "fix_ja": "GDP、国内総生産は、その国で一年間に作られた、最終的なモノやサービスの価値を全部足したもの。経済の大きさをはかる、いちばんよく使う物差しだよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "",
+     "fix_ja": "GDP、国内総生産は、その国で一年間に作られた、最終的なモノやサービスの価値を全部足したもの。経済の大きさをはかる、いちばんよく使う物差しだよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:ec_gdp:3",
+   "lesson": "ec_gdp",
+   "where": "quiz 1",
+   "claim": "the value of everything a country produces in a year",
+   "why": "GDP counts only final goods and services; counting 'everything' (including parts and materials) would double count (OpenStax 19.1).",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "the value of all the final goods and services a country produces in a year",
+     "fix_ja": "",
+     "why": "Saying 'everything' a country produces would include intermediate goods, which GDP leaves out to avoid double counting. English Wikipedia and OpenStax both define GDP by final goods and services only. The fix also matches beat 2."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "OpenStax: GDP is 'the value of all final goods and services produced within a country in a given year'. Intermediate goods are excluded to avoid double counting, so 'everything' is loose. The fix matches beat 2."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "the value of all the final goods and services a country produces in a year",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": []
+}

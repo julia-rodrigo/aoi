@@ -1,0 +1,86 @@
+{
+ "file": "ex_economics_1",
+ "role": "official",
+ "answers": [
+  {
+   "id": "reference:ec_gdp:0",
+   "vote": "fix-wrong",
+   "fix": "In Japan the consumption tax is 10%, or 8% on most food. A new law cuts the food rate to 1% for two years from April 2027.",
+   "fix_ja": "国は税金を集めて、学校や道路、医療、年金にお金を使うの。日本の消費税は10%で、ほとんどの食べ物は8%。2027年4月からの2年間は、食べ物の税率を1%に下げる法律もできたよ。",
+   "why": "The claim is right for now but goes out of date: the bill (approved by Cabinet 9 Oct 2026, NHK) was enacted by the House of Councillors on 14 Dec 2026 (NHK, 126-117), cutting the food rate to 1% from 1 Apr 2027 to 31 Mar 2029. Saying 'planned' undersells it; it is now law, so the fix should say so.",
+   "sources": [
+    "https://www3.nhk.or.jp/nhkworld/news/20261009de57289/",
+    "https://news.web.nhk/newsweb/na/nd-20261214de91070",
+    "https://www.sn-hoki.co.jp/article/tamasters/tamaster5063436/",
+    "https://ja.wikipedia.org/wiki/%E6%B6%88%E8%B2%BB%E7%A8%8E"
+   ]
+  },
+  {
+   "id": "reference:ec_gdp:1",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "8% is correct for 2026, but the law enacted 14 Dec 2026 sets food at 1% from April 2027 to March 2029. Pinning the question to 2026 keeps the answer true. The explanation could say 'A new law cuts it to 1% for two years from April 2027.'",
+   "sources": [
+    "https://www3.nhk.or.jp/nhkworld/news/20261009de57289/",
+    "https://news.web.nhk/newsweb/na/nd-20261214de91070",
+    "https://www.sn-hoki.co.jp/article/tamasters/tamaster5063436/"
+   ]
+  },
+  {
+   "id": "reference:ec_gdp:2",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "OpenStax defines GDP as the value of all final goods and services and explains that intermediate goods are left out to avoid double counting. The Japanese leaves out 'final' (最終的な), so it does not match the English. The fix_ja adds it back.",
+   "sources": [
+    "https://openstax.org/books/principles-economics-3e/pages/19-1-measuring-the-size-of-the-economy-gross-domestic-product"
+   ]
+  },
+  {
+   "id": "scholarly:ec_gdp:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "Confirmed: the food consumption tax cut law passed the House of Councillors on 14 Dec 2026. It sets the rate on food and non-alcoholic drinks (excluding eating out) at 1% from 1 Apr 2027 to 31 Mar 2029, after which it returns to 8%. The fix and fix_ja are accurate.",
+   "sources": [
+    "https://www3.nhk.or.jp/nhkworld/news/20261009de57289/",
+    "https://news.web.nhk/newsweb/na/nd-20261214de91070",
+    "https://www.sn-hoki.co.jp/article/tamasters/tamaster5063436/",
+    "https://ja.wikipedia.org/wiki/%E6%B6%88%E8%B2%BB%E7%A8%8E"
+   ]
+  },
+  {
+   "id": "scholarly:ec_gdp:1",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "8% applies until 31 Mar 2027. The enacted law sets 1% from April 2027 for two years. The proposed wording and explanation are correct.",
+   "sources": [
+    "https://www3.nhk.or.jp/nhkworld/news/20261009de57289/",
+    "https://news.web.nhk/newsweb/na/nd-20261214de91070",
+    "https://www.sn-hoki.co.jp/article/tamasters/tamaster5063436/"
+   ]
+  },
+  {
+   "id": "scholarly:ec_gdp:2",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "Same issue as reference:ec_gdp:2. The English says 'final goods and services' (the OpenStax definition), but the Japanese leaves out 最終的な. The fix_ja adds it back.",
+   "sources": [
+    "https://openstax.org/books/principles-economics-3e/pages/19-1-measuring-the-size-of-the-economy-gross-domestic-product"
+   ]
+  },
+  {
+   "id": "scholarly:ec_gdp:3",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "OpenStax: GDP is 'the value of all final goods and services produced within a country in a given year'. Intermediate goods are excluded to avoid double counting, so 'everything' is loose. The fix matches beat 2.",
+   "sources": [
+    "https://openstax.org/books/principles-economics-3e/pages/19-1-measuring-the-size-of-the-economy-gross-domestic-product"
+   ]
+  }
+ ]
+}

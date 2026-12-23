@@ -7264,12 +7264,12 @@ var BAND_LESSONS = [
   beats:[
    {text:"The bass has four strings: E, A, D and G, an octave lower than a guitar's lowest four.", note:28},
    {text:"The bass player's first job is the root: the note the chord is named after. C chord, play C.", note:36},
-   {text:"Lock in with the kick drum: when the kick hits, the bass usually plays too. Together they're the rhythm section.", note:33},
+   {text:"Lock in with the kick drum: when the kick hits, the bass usually plays too. Bass and drums are the heart of the rhythm section.", note:33},
    {text:"Then add movement: the octave above the root, or the fifth. Same chord, more bounce.", note:45},
    {text:"Time to jam: Aoi plays guitar and drums, and you play the bass line on the fretboard.", note:31}],
   quiz:[["A bass has how many strings, usually?", ["4", "6", "5", "3"], 0, "E A D G."],
         ["The root of a G chord is…", ["G", "C", "D", "B"], 0, "The name of the chord."],
-        ["The bass and the kick drum together are…", ["the rhythm section", "the melody", "the chorus", "the solo"], 0, "The groove's engine."],
+        ["The bass and the drums together form the core of…", ["the rhythm section", "the melody", "the chorus", "the solo"], 0, "The groove's engine."],
         ["Bass strings, low to high, are…", ["E A D G", "G D A E", "C G D A", "E B G D"], 0, "Same as a guitar's lowest four."]]}
 ];
 function bandLesson(L){
@@ -9849,11 +9849,11 @@ var ECONOMICS = [
    {text:"GDP, gross domestic product, is the value of all the final goods and services a country produces in a year. It's the usual measure of an economy's size.", visual:function(){ return r5Words([["国内総生産", "こくないそうせいさん", "GDP"], ["景気", "けいき", "the economy's mood"], ["不景気", "ふけいき", "a downturn"]]); }},
    {text:"The United States and China have the two biggest economies by GDP.", visual:function(){ return crRow([{"e": "🇺🇸", "name": "United States", "jp": "アメリカ", "ro": "amerika", "facts": ["largest GDP"], "c": "#8fd6ff"}, {"e": "🇨🇳", "name": "China", "jp": "中国", "ro": "chūgoku", "facts": ["second largest"], "c": "#ffb3a7"}]); }},
    {text:"Economies move in cycles: booms, when output and jobs grow, and recessions, when they shrink. A common rule of thumb calls two quarters of falling GDP in a row a recession.", visual:function(){ return flowSvg(["Boom", "Peak", "Recession", "Recovery"], ZELDA); }},
-   {text:"Governments collect taxes to pay for schools, roads, health care and pensions. In Japan the consumption tax is 10%, or 8% on most food.", visual:function(){ return crRow([{"e": "🏫", "name": "Schools", "jp": "", "ro": "", "facts": ["education"], "c": "#a8e06c"}, {"e": "🛣️", "name": "Roads", "jp": "", "ro": "", "facts": ["transport"], "c": "#ffd166"}, {"e": "🏥", "name": "Health", "jp": "", "ro": "", "facts": ["care and pensions"], "c": "#8fd6ff"}, {"e": "🧾", "name": "消費税", "jp": "しょうひぜい", "ro": "shōhizei", "facts": ["10%, food 8%"], "c": "#ffb3a7"}]); }},
+   {text:"Governments collect taxes to pay for schools, roads, health care and pensions. In Japan the consumption tax is 10%, or 8% on most food. A new law cuts the food rate to 1% for two years from April 2027.", visual:function(){ return crRow([{"e": "🏫", "name": "Schools", "jp": "", "ro": "", "facts": ["education"], "c": "#a8e06c"}, {"e": "🛣️", "name": "Roads", "jp": "", "ro": "", "facts": ["transport"], "c": "#ffd166"}, {"e": "🏥", "name": "Health", "jp": "", "ro": "", "facts": ["care and pensions"], "c": "#8fd6ff"}, {"e": "🧾", "name": "消費税", "jp": "しょうひぜい", "ro": "shōhizei", "facts": ["10%, food 8% (1% Apr 2027–Mar 2029)"], "c": "#ffb3a7"}]); }},
    {text:"Opportunity cost is what you give up when you choose. An hour of games costs the hour of study you didn't do. Every choice has one.", visual:function(){ return crRow([{"e": "🎮", "name": "Choose games", "jp": "", "ro": "", "facts": ["1 hour"], "c": "#d6c1ff"}, {"e": "📚", "name": "Give up study", "jp": "機会費用", "ro": "kikai hiyō", "facts": ["the cost of the choice"], "c": "#8fd6ff"}]); }}],
-  quiz:[["GDP measures…", ["the value of everything a country produces in a year", "the number of people", "the price of rice", "the size of the army"], 0, "Gross domestic product."],
+  quiz:[["GDP measures…", ["the value of all the final goods and services a country produces in a year", "the number of people", "the price of rice", "the size of the army"], 0, "Gross domestic product."],
         ["A common rule of thumb for a recession is…", ["two quarters of falling GDP in a row", "one bad day on the stock market", "a new tax", "a holiday"], 0, "Output shrinking."],
-        ["Japan's consumption tax on most food is…", ["8%", "10%", "0%", "20%"], 0, "Most other things are 10%."],
+        ["Until March 2027, Japan's consumption tax on most food is…", ["8%", "10%", "0%", "20%"], 0, "Most other things are 10%. A new law cuts food to 1% for two years from April 2027."],
         ["Opportunity cost is…", ["what you give up when you choose", "the price on the tag", "a kind of tax", "a bank fee"], 0, "Every choice has one."]]},
  {id:"ec_trade", title:"Trade, yen and the stock market", icon:"gauge", blurb:"Why countries trade, what a weak yen does, and what owning a share means.",
   beats:[

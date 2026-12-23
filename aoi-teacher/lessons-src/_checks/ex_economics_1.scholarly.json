@@ -1,0 +1,95 @@
+{
+ "file": "ex_economics_1",
+ "role": "scholarly",
+ "lessons": {
+  "ec_supply": {
+   "sources": [
+    "https://openstax.org/books/principles-economics-3e/pages/3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+    "https://ja.wikipedia.org/wiki/%E4%BB%A4%E5%92%8C%E3%81%AE%E7%B1%B3%E9%A8%92%E5%8B%95",
+    "https://www.aljazeera.com/news/2025/5/23/japan-faces-a-rice-crisis-as-price-nearly-doubles-for-food-staple",
+    "https://www.globalplayer.com/podcasts/episodes/7DrrnRm"
+   ],
+   "flags": []
+  },
+  "ec_money": {
+   "sources": [
+    "https://openstax.org/books/principles-economics-3e/pages/27-1-defining-money-by-its-functions",
+    "https://en.wikipedia.org/wiki/Bank_of_Japan",
+    "https://en.wikipedia.org/wiki/Deflation",
+    "https://www.japantimes.co.jp/business/2024/03/19/boj-ends-negative-rates"
+   ],
+   "flags": []
+  },
+  "ec_gdp": {
+   "sources": [
+    "https://openstax.org/books/principles-economics-3e/pages/19-1-measuring-the-size-of-the-economy-gross-domestic-product",
+    "https://openstax.org/books/principles-economics-3e/pages/2-1-how-individuals-make-choices-based-on-their-budget-constraint",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)",
+    "https://en.wikipedia.org/wiki/Recession",
+    "https://ja.wikipedia.org/wiki/%E6%B6%88%E8%B2%BB%E7%A8%8E",
+    "https://www3.nhk.or.jp/nhkworld/news/20261009de57289/"
+   ],
+   "flags": [
+    {
+     "where": "beat 5",
+     "claim": "In Japan the consumption tax is 10%, or 8% on most food.",
+     "verdict": "unclear",
+     "why": "True today, but a law passed by the Diet on 14 December 2026 cuts the reduced rate on food and non-alcoholic drinks from 8% to 1% for two years from April 2027 (to March 2029), so the line goes out of date in a few months.",
+     "fix": "In Japan the consumption tax is 10%, or 8% on most food. A new law cuts the food rate to 1% for two years from April 2027.",
+     "fix_ja": "日本の消費税は10%で、ほとんどの食べ物は8%。2027年4月からの2年間は、食べ物の税率を1%に下げる法律もできたよ。",
+     "sources": [
+      "https://www3.nhk.or.jp/nhkworld/news/20261009de57289/",
+      "https://ja.wikipedia.org/wiki/%E6%B6%88%E8%B2%BB%E7%A8%8E",
+      "https://www.thestar.com.my/news/world/2026/12/14/japan-passes-two-year-food-tax-cut-in-win-for-pm-takaichi"
+     ]
+    },
+    {
+     "where": "quiz 3",
+     "claim": "Japan's consumption tax on most food is… 8%",
+     "verdict": "unclear",
+     "why": "Correct until March 2027; from April 2027 to March 2029 the food rate will be 1% under the law enacted in December 2026, after which it is due to return to 8%.",
+     "fix": "Until March 2027, Japan's consumption tax on most food is… 8% (explanation: Most other things are 10%; food drops to 1% for two years from April 2027.)",
+     "fix_ja": "",
+     "sources": [
+      "https://www3.nhk.or.jp/nhkworld/news/20261009de57289/",
+      "https://ja.wikipedia.org/wiki/%E6%B6%88%E8%B2%BB%E7%A8%8E"
+     ]
+    },
+    {
+     "where": "ja 2",
+     "claim": "その国で一年間に作られたモノやサービスの価値を全部足したもの",
+     "verdict": "unclear",
+     "why": "The English correctly says 'final' goods and services; the Japanese drops 'final' (最終), which describes the double-counting that GDP is designed to avoid (OpenStax 19.1).",
+     "fix": "",
+     "fix_ja": "GDP、国内総生産は、その国で一年間に作られた、最終的なモノやサービスの価値を全部足したもの。経済の大きさをはかる、いちばんよく使う物差しだよ。",
+     "sources": [
+      "https://openstax.org/books/principles-economics-3e/pages/19-1-measuring-the-size-of-the-economy-gross-domestic-product"
+     ]
+    },
+    {
+     "where": "quiz 1",
+     "claim": "the value of everything a country produces in a year",
+     "verdict": "unclear",
+     "why": "GDP counts only final goods and services; counting 'everything' (including parts and materials) would double count (OpenStax 19.1).",
+     "fix": "the value of all the final goods and services a country produces in a year",
+     "fix_ja": "",
+     "sources": [
+      "https://openstax.org/books/principles-economics-3e/pages/19-1-measuring-the-size-of-the-economy-gross-domestic-product"
+     ]
+    }
+   ]
+  },
+  "ec_trade": {
+   "sources": [
+    "https://openstax.org/books/principles-economics-3e/pages/33-1-absolute-and-comparative-advantage",
+    "https://openstax.org/books/principles-economics-3e/pages/7-1-explicit-and-implicit-costs-and-accounting-and-economic-profit",
+    "https://en.wikipedia.org/wiki/Nikkei_225",
+    "https://en.wikipedia.org/wiki/Stock",
+    "https://en.wikipedia.org/wiki/Comparative_advantage",
+    "https://eastasiaforum.org/2025/02/24/strong-reactions-to-a-weak-yen-shake-japans-economy/",
+    "https://www.rieti.go.jp/en/papers/contribution/willem-thorbecke/23.html"
+   ],
+   "flags": []
+  }
+ }
+}

@@ -1,0 +1,191 @@
+{
+ "file": "vet_1",
+ "role": "reference",
+ "lessons": {
+  "vt_what": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Claude_Bourgelat",
+    "https://en.wikipedia.org/wiki/%C3%89cole_nationale_v%C3%A9t%C3%A9rinaire_de_Lyon",
+    "https://en.wikipedia.org/wiki/Royal_Veterinary_College",
+    "https://en.wikipedia.org/wiki/Zoonosis",
+    "https://en.wikipedia.org/wiki/One_Health",
+    "https://ja.wikipedia.org/wiki/%E7%8D%A3%E5%8C%BB%E5%B8%AB",
+    "https://www.merriam-webster.com/dictionary/veterinarian",
+    "https://www.merckvetmanual.com/zoonotic-diseases-hub"
+   ],
+   "flags": []
+  },
+  "vt_path": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Veterinarian",
+    "https://en.wikipedia.org/wiki/Royal_College_of_Veterinary_Surgeons",
+    "https://www.rcvs.org.uk/lifelong-learning/continuing-professional-development-cpd/",
+    "https://ja.wikipedia.org/wiki/%E7%8D%A3%E5%8C%BB%E5%B8%AB",
+    "https://ja.wikipedia.org/wiki/%E7%8D%A3%E5%8C%BB%E5%B8%AB%E5%9B%BD%E5%AE%B6%E8%A9%A6%E9%A8%93",
+    "https://ja.wikipedia.org/wiki/%E6%84%9B%E7%8E%A9%E5%8B%95%E7%89%A9%E7%9C%8B%E8%AD%B7%E5%B8%AB"
+   ],
+   "flags": []
+  },
+  "vt_body": {
+   "sources": [
+    "https://www.merckvetmanual.com/dog-owners/digestive-disorders-of-dogs/dental-development-of-dogs",
+    "https://www.merckvetmanual.com/cat-owners/digestive-disorders-of-cats/dental-development-of-cats",
+    "https://www.merckvetmanual.com/appendixes/reference-guides/normal-rectal-temperature-ranges",
+    "https://www.merckvetmanual.com/appendixes/reference-guides/resting-heart-rates",
+    "https://www.merckvetmanual.com/appendixes/reference-guides/resting-respiratory-rates",
+    "https://en.wikipedia.org/wiki/Cat_anatomy",
+    "https://en.wikipedia.org/wiki/Dog_anatomy",
+    "https://en.wikipedia.org/wiki/Dog_sense_of_smell",
+    "https://en.wikipedia.org/wiki/Cat",
+    "https://en.wikipedia.org/wiki/Cat_food",
+    "https://en.wikipedia.org/wiki/Rumen",
+    "https://www.merriam-webster.com/dictionary/tapetum"
+   ],
+   "flags": [
+    {
+     "where": "beat 1",
+     "claim": "Puppies have 28 baby teeth and kittens 26, replaced by adult teeth by about 6 months.",
+     "verdict": "unclear",
+     "why": "Tooth counts are right, but the Merck Veterinary Manual says all permanent teeth are in by about 7 months in dogs, and cat permanent teeth come in at about 4 to 7 months. 'About 6 months' is a bit early, especially for dogs.",
+     "fix": "Puppies have 28 baby teeth and kittens 26, replaced by adult teeth by about 6 to 7 months.",
+     "fix_ja": "大人の犬の歯は42本、大人の猫は30本。大人の人は32本だね。子犬の乳歯は28本、子猫は26本で、だいたい生後6〜7か月までに大人の歯に生えかわるんだよ。",
+     "sources": [
+      "https://www.merckvetmanual.com/dog-owners/digestive-disorders-of-dogs/dental-development-of-dogs",
+      "https://www.merckvetmanual.com/cat-owners/digestive-disorders-of-cats/dental-development-of-cats"
+     ]
+    },
+    {
+     "where": "beat 6",
+     "claim": "Their sweat glands are mainly in their paw pads, and they cool down by panting, so hot cars and hot days are dangerous.",
+     "verdict": "unclear",
+     "why": "Correct for dogs. But Wikipedia's Cat anatomy article (citing physiology studies) says cats lose heat mainly by evaporation from the mouth (grooming saliva) and pant only at very high temperatures or when stressed. So panting is not how cats normally cool down, and a panting cat is a warning sign.",
+     "fix": "Dogs and cats can't sweat all over like we do. Their sweat glands are mainly in their paw pads. Dogs cool down mainly by panting. Cats pant only when very hot or stressed, so hot cars and hot days are dangerous for both.",
+     "fix_ja": "犬や猫は、人みたいに全身で汗をかけないの。汗腺は主に肉球にあるよ。犬はおもにハアハアするパンティングで体を冷やすけど、猫がハアハアするのは、とても暑いときや緊張したときだけ。だから、暑い車の中や暑い日は、どちらにもとても危ないんだよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Cat_anatomy",
+      "https://en.wikipedia.org/wiki/Dog_anatomy"
+     ]
+    },
+    {
+     "where": "visual 6",
+     "claim": "Dog or cat: sweats on paw pads, cools by panting",
+     "verdict": "unclear",
+     "why": "Same issue as beat 6: panting is the dog's main cooling method; cats pant only when very hot or stressed.",
+     "fix": "Dog or cat: sweats on paw pads / dogs cool by panting / a panting cat is too hot or stressed / heatstroke risk",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Cat_anatomy"
+     ]
+    }
+   ]
+  },
+  "vt_words": {
+   "sources": [
+    "https://www.merriam-webster.com/dictionary/canine",
+    "https://www.merriam-webster.com/dictionary/feline",
+    "https://www.merriam-webster.com/dictionary/bovine",
+    "https://www.merriam-webster.com/dictionary/equine",
+    "https://www.merriam-webster.com/dictionary/ovine",
+    "https://www.merriam-webster.com/dictionary/caprine",
+    "https://www.merriam-webster.com/dictionary/porcine",
+    "https://www.merriam-webster.com/dictionary/avian",
+    "https://www.merriam-webster.com/dictionary/zoonosis",
+    "https://en.wikipedia.org/wiki/Neutering",
+    "https://en.wikipedia.org/wiki/Obesity_in_pets",
+    "https://en.wikipedia.org/wiki/Zoonosis",
+    "https://www.merckvetmanual.com/zoonotic-diseases-hub"
+   ],
+   "flags": []
+  },
+  "vt_vacc": {
+   "sources": [
+    "https://www.who.int/news-room/fact-sheets/detail/rabies",
+    "https://www.mhlw.go.jp/bunya/kenkou/kekkaku-kansenshou10/",
+    "https://www.mhlw.go.jp/bunya/kenkou/kekkaku-kansenshou10/10.html",
+    "https://ja.wikipedia.org/wiki/%E7%8B%82%E7%8A%AC%E7%97%85",
+    "https://ja.wikipedia.org/wiki/%E7%8B%82%E7%8A%AC%E7%97%85%E4%BA%88%E9%98%B2%E6%B3%95",
+    "https://en.wikipedia.org/wiki/Feline_vaccination",
+    "https://en.wikipedia.org/wiki/Cat_flu",
+    "https://www.merckvetmanual.com/pharmacology/vaccines-and-immunotherapy/administration-of-vaccines-in-animals",
+    "https://www.merckvetmanual.com/dog-owners/routine-care-of-dogs/routine-health-care-of-dogs",
+    "https://www.merckvetmanual.com/generalized-conditions/leptospirosis/leptospirosis-in-dogs",
+    "https://www.aaha.org/aaha-guidelines/2022-aaha-canine-vaccination-guidelines/",
+    "https://pubmed.ncbi.nlm.nih.gov/39480742/"
+   ],
+   "flags": [
+    {
+     "where": "beat 5",
+     "claim": "Non-core dog vaccines include leptospirosis, a bacterial disease spread in rat urine and water that can also infect people, plus kennel cough, and Lyme disease where ticks carry it.",
+     "verdict": "unclear",
+     "why": "Kennel cough and Lyme are non-core everywhere. Leptospirosis is different: global (WSAVA) and many national guidelines treat it as lifestyle- or region-based, but the 2024 update of the AAHA Canine Vaccination Guidelines (North America) now recommends it as a core vaccine for all dogs. Calling it simply 'non-core' is out of date for US readers.",
+     "fix": "Lifestyle vaccines for dogs include kennel cough, and Lyme disease where ticks carry it. Leptospirosis, a bacterial disease spread in rat urine and water that can also infect people, depends on area in many countries, but North American guidelines now count it as core for all dogs.",
+     "fix_ja": "犬の暮らし方しだいのワクチンには、ケンネルコフ、それにマダニが運ぶ地域ではライム病のワクチンがあるよ。レプトスピラ症は、ネズミのおしっこや水からうつる細菌の病気で、人にもうつるの。多くの国では地域しだいで決めるけど、北アメリカのガイドラインでは、今はすべての犬のコアワクチンになっているんだ。",
+     "sources": [
+      "https://www.aaha.org/aaha-guidelines/2022-aaha-canine-vaccination-guidelines/",
+      "https://pubmed.ncbi.nlm.nih.gov/39480742/",
+      "https://www.merckvetmanual.com/generalized-conditions/leptospirosis/leptospirosis-in-dogs"
+     ]
+    },
+    {
+     "where": "visual 5",
+     "claim": "Non-core dog vaccines: Leptospirosis - bacteria in rat urine, water",
+     "verdict": "unclear",
+     "why": "Since the AAHA 2024 update, leptospirosis is core for all dogs in North America; it stays lifestyle/region-based in other guidelines.",
+     "fix": "Title 'Lifestyle and regional dog vaccines'; Leptospirosis row: 'rat urine, water; core in North America'",
+     "fix_ja": "",
+     "sources": [
+      "https://www.aaha.org/aaha-guidelines/2022-aaha-canine-vaccination-guidelines/",
+      "https://pubmed.ncbi.nlm.nih.gov/39480742/"
+     ]
+    },
+    {
+     "where": "quiz 3",
+     "claim": "Which of these is a core vaccine for dogs? (wrong options include Leptospirosis)",
+     "verdict": "unclear",
+     "why": "Under the 2024 AAHA update, leptospirosis is core for all dogs in North America, so a North American learner could fairly pick it. The question then has two defensible answers.",
+     "fix": "Replace the 'Leptospirosis' option with 'Canine influenza' (non-core in all major guidelines); keep 'Canine parvovirus' as the answer.",
+     "fix_ja": "",
+     "sources": [
+      "https://www.aaha.org/aaha-guidelines/2022-aaha-canine-vaccination-guidelines/",
+      "https://pubmed.ncbi.nlm.nih.gov/39480742/"
+     ]
+    }
+   ]
+  },
+  "vt_paras": {
+   "sources": [
+    "https://www.merckvetmanual.com/circulatory-system/heartworm-disease/heartworm-disease-in-dogs-cats-and-ferrets",
+    "https://en.wikipedia.org/wiki/Dirofilaria_immitis",
+    "https://en.wikipedia.org/wiki/Cat_flea",
+    "https://en.wikipedia.org/wiki/Toxocara_canis",
+    "https://en.wikipedia.org/wiki/Toxocara_cati",
+    "https://en.wikipedia.org/wiki/Permethrin",
+    "https://en.wikipedia.org/wiki/Severe_fever_with_thrombocytopenia_syndrome",
+    "https://www.merriam-webster.com/dictionary/heartworm"
+   ],
+   "flags": []
+  },
+  "vt_food": {
+   "sources": [
+    "https://www.merckvetmanual.com/toxicology/food-hazards/chocolate-toxicosis-in-animals",
+    "https://www.merckvetmanual.com/toxicology/food-hazards/xylitol-toxicosis-in-dogs",
+    "https://www.merckvetmanual.com/toxicology/food-hazards/allium-spp-toxicosis-in-animals",
+    "https://www.merckvetmanual.com/toxicology/food-hazards/grape-raisin-and-tamarind-vitis-spp-tamarindus-spp-toxicosis-in-dogs",
+    "https://en.wikipedia.org/wiki/Lilium",
+    "https://en.wikipedia.org/wiki/Feline_hepatic_lipidosis",
+    "https://en.wikipedia.org/wiki/Cat_food",
+    "https://pubmed.ncbi.nlm.nih.gov/11991408/"
+   ],
+   "flags": []
+  },
+  "vt_spay": {
+   "sources": [
+    "https://www.merckvetmanual.com/reproductive-system/reproductive-diseases-of-the-female-small-animal/cystic-endometrial-hyperplasia-pyometra-complex-in-small-animals",
+    "https://www.merckvetmanual.com/digestive-system/dentistry/periodontal-disease-in-small-animals",
+    "https://en.wikipedia.org/wiki/Neutering",
+    "https://www.merriam-webster.com/dictionary/pyometra"
+   ],
+   "flags": []
+  }
+ }
+}

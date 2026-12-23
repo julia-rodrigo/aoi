@@ -1,0 +1,168 @@
+{
+ "file": "dragons_1",
+ "role": "reference",
+ "lessons": {
+  "dr_classic": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dragon",
+    "https://en.wikipedia.org/wiki/European_dragon",
+    "https://en.wikipedia.org/wiki/Beowulf_dragon",
+    "https://en.wikipedia.org/wiki/Oracle_bone",
+    "https://www.merriam-webster.com/dictionary/dragon",
+    "https://www.merriam-webster.com/dictionary/drake",
+    "https://ja.wikipedia.org/wiki/恐竜",
+    "https://sacred-texts.com/neu/beo/beo30.htm"
+   ],
+   "flags": []
+  },
+  "dr_wyvern": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Wyvern",
+    "https://en.wikipedia.org/wiki/Lindworm",
+    "https://en.wikipedia.org/wiki/Lambton_Worm",
+    "https://en.wikipedia.org/wiki/Amphiptere",
+    "https://en.wikipedia.org/wiki/Klagenfurt",
+    "https://en.wikipedia.org/wiki/Dragon",
+    "https://www.merriam-webster.com/dictionary/wyvern",
+    "https://www.merriam-webster.com/dictionary/drake",
+    "https://www.merriam-webster.com/dictionary/lindworm"
+   ],
+   "flags": [
+    {
+     "where": "beat 9",
+     "claim": "a dragon has four legs, a wyvern two, a lindworm two or none, and an amphiptere none",
+     "verdict": "unclear",
+     "why": "Merriam-Webster says a lindworm usually resembles a wingless wyvern, but Wikipedia says a lindworm is not defined by its limbs: Central European lindworms can have four legs and even wings. The Klagenfurt lindworm in beat 7 has four legs and two wings. So 'two or none' holds only usually, and the same goes for the '0-2 legs' bar in the visual.",
+     "fix": "Quick count: a dragon has four legs, a wyvern two, a lindworm usually two or none, and an amphiptere none. Count the legs and wings, and you can usually name the beast!",
+     "fix_ja": "おさらいしよう。ドラゴンは脚4本、ワイバーンは2本、リンドヴルムはたいてい2本か0本、アンフィプテールは0本。脚と翼を数えれば、たいてい名前がわかるよ！",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Lindworm",
+      "https://www.merriam-webster.com/dictionary/lindworm"
+     ]
+    }
+   ]
+  },
+  "dr_hydra": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lernaean_Hydra",
+    "https://en.wikipedia.org/wiki/Hydra_(constellation)",
+    "https://en.wikipedia.org/wiki/Zmey_Gorynych",
+    "https://en.wikipedia.org/wiki/Lotan",
+    "https://en.wikipedia.org/wiki/Leviathan",
+    "https://en.wikipedia.org/wiki/Sea_serpent",
+    "https://en.wikipedia.org/wiki/Carta_marina",
+    "https://en.wikipedia.org/wiki/Giant_oarfish",
+    "https://ja.wikipedia.org/wiki/リュウグウノツカイ",
+    "https://www.merriam-webster.com/dictionary/hydra",
+    "https://www.merriam-webster.com/dictionary/leviathan",
+    "https://www.merriam-webster.com/dictionary/oarfish"
+   ],
+   "flags": []
+  },
+  "dr_tell": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Wyvern",
+    "https://en.wikipedia.org/wiki/Lindworm",
+    "https://en.wikipedia.org/wiki/Chinese_dragon",
+    "https://en.wikipedia.org/wiki/Japanese_dragon",
+    "https://en.wikipedia.org/wiki/Mušḫuššu",
+    "https://en.wikipedia.org/wiki/Quetzalcoatl",
+    "https://ja.wikipedia.org/wiki/ムシュフシュ",
+    "https://ja.wikipedia.org/wiki/竜",
+    "https://www.merriam-webster.com/dictionary/Quetzalcoatl"
+   ],
+   "flags": [
+    {
+     "where": "beat 9",
+     "claim": "龍 is the older, more complex form, and 竜 is the simpler form used in everyday writing today",
+     "verdict": "unclear",
+     "why": "Japanese Wikipedia (竜) says 龍 is the kyūjitai (traditional form) and 竜 is the simplified form, but it also notes 竜 is itself an ancient form (古字) of the character. So calling 龍 'the older form' is misleading. 'Traditional form' is accurate.",
+     "fix": "In Japanese, 竜 and 龍 are the same word. 龍 is the traditional, more complex form, and 竜 is the simpler standard form used in everyday writing today.",
+     "fix_ja": "日本語では、竜と龍は同じ言葉だよ。龍は画数の多い昔からの正式な形（旧字体）で、竜はふだんの文章で使う簡単な形なんだ。",
+     "sources": [
+      "https://ja.wikipedia.org/wiki/竜"
+     ]
+    },
+    {
+     "where": "visual 9",
+     "claim": "dragon (old form)",
+     "verdict": "unclear",
+     "why": "竜 is also an ancient form (古字) of 龍, so the label 'old form' for 龍 is misleading. 龍 is the traditional form (旧字体).",
+     "fix": "dragon (traditional form)",
+     "fix_ja": "",
+     "sources": [
+      "https://ja.wikipedia.org/wiki/竜"
+     ]
+    },
+    {
+     "where": "quiz 5",
+     "claim": "龍 is the older, traditional form.",
+     "verdict": "unclear",
+     "why": "Same issue: 龍 is the traditional form (旧字体), but 竜 is itself an ancient form (古字), so 'older' is misleading.",
+     "fix": "龍 is the traditional form.",
+     "fix_ja": "",
+     "sources": [
+      "https://ja.wikipedia.org/wiki/竜"
+     ]
+    }
+   ]
+  },
+  "dr_long": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chinese_dragon",
+    "https://en.wikipedia.org/wiki/Dragon_King",
+    "https://en.wikipedia.org/wiki/Longmen_(mythology)",
+    "https://en.wikipedia.org/wiki/Dragon_robe",
+    "https://ja.wikipedia.org/wiki/登竜門",
+    "https://ja.wikipedia.org/wiki/竜",
+    "https://amnh.org/exhibitions/mythic-creatures/dragons/imperial-dragon",
+    "https://www.kyohaku.go.jp/eng/learn/home/dictio/senshoku/48koutei/"
+   ],
+   "flags": []
+  },
+  "dr_ryu": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Japanese_dragon",
+    "https://en.wikipedia.org/wiki/Ryūjin",
+    "https://en.wikipedia.org/wiki/Toyotama-hime",
+    "https://en.wikipedia.org/wiki/Shōkoku-ji",
+    "https://en.wikipedia.org/wiki/Kennin-ji",
+    "https://ja.wikipedia.org/wiki/トヨタマヒメ",
+    "https://ja.wikipedia.org/wiki/八大竜王",
+    "https://ja.wikipedia.org/wiki/鳴き竜",
+    "https://ja.wikipedia.org/wiki/日光東照宮",
+    "https://www.japan-guide.com/e/e3801.html",
+    "https://www.mlit.go.jp/tagengo-db/en/R2-01181.html"
+   ],
+   "flags": []
+  },
+  "dr_orochi": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Yamata_no_Orochi",
+    "https://en.wikipedia.org/wiki/Kusanagi",
+    "https://en.wikipedia.org/wiki/Imperial_Regalia_of_Japan",
+    "https://ja.wikipedia.org/wiki/ヤマタノオロチ",
+    "https://ja.wikipedia.org/wiki/石見神楽",
+    "https://kotobank.jp/word/八岐大蛇"
+   ],
+   "flags": []
+  },
+  "dr_naga": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nāga",
+    "https://en.wikipedia.org/wiki/Shesha",
+    "https://en.wikipedia.org/wiki/Vasuki",
+    "https://en.wikipedia.org/wiki/Mucalinda",
+    "https://en.wikipedia.org/wiki/Imugi",
+    "https://en.wikipedia.org/wiki/Munmu_of_Silla",
+    "https://en.wikipedia.org/wiki/Lạc_Long_Quân",
+    "https://en.wikipedia.org/wiki/Hạ_Long_Bay",
+    "https://en.wikipedia.org/wiki/Hanoi",
+    "https://en.wikipedia.org/wiki/Flag_of_Bhutan",
+    "https://en.wikipedia.org/wiki/Druk",
+    "https://www.merriam-webster.com/dictionary/naga"
+   ],
+   "flags": []
+  }
+ }
+}

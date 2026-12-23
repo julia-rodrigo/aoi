@@ -1,0 +1,171 @@
+{
+ "file": "vet_1",
+ "role": "scholarly",
+ "lessons": {
+  "vt_what": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Claude_Bourgelat",
+    "https://en.wikipedia.org/wiki/Royal_Veterinary_College",
+    "https://en.wikipedia.org/wiki/Zoonosis",
+    "https://ja.wikipedia.org/wiki/獣医師",
+    "https://www.merckvetmanual.com/public-health/zoonoses/zoonotic-diseases"
+   ],
+   "flags": []
+  },
+  "vt_path": {
+   "sources": [
+    "https://ja.wikipedia.org/wiki/獣医学部",
+    "https://ja.wikipedia.org/wiki/獣医師国家試験",
+    "https://ja.wikipedia.org/wiki/愛玩動物看護師",
+    "https://en.wikipedia.org/wiki/Doctor_of_Veterinary_Medicine",
+    "https://en.wikipedia.org/wiki/Royal_College_of_Veterinary_Surgeons",
+    "https://www.rcvs.org.uk/lifelong-learning/continuing-professional-development-cpd/"
+   ],
+   "flags": []
+  },
+  "vt_body": {
+   "sources": [
+    "https://www.merckvetmanual.com/dog-owners/description-and-physical-characteristics-of-dogs/description-and-physical-characteristics-of-dogs",
+    "https://www.merckvetmanual.com/cat-owners/description-and-physical-characteristics-of-cats/description-and-physical-characteristics-of-cats",
+    "https://www.merckvetmanual.com/circulatory-system/cardiovascular-system-introduction/the-cardiovascular-system-in-animals",
+    "https://en.wikipedia.org/wiki/Cat",
+    "https://www.nationalgeographic.com/animals/article/how-extreme-heat-can-affect-our-pets-and-how-to-help-them",
+    "https://www.scientificamerican.com/article/most-pets-cant-sweat-heres-what-you-can-do-for-them-in-a-heat-wave/"
+   ],
+   "flags": [
+    {
+     "where": "beat 6",
+     "claim": "Their sweat glands are mainly in their paw pads, and they cool down by panting",
+     "verdict": "unclear",
+     "why": "Panting is the main way dogs cool down, but cats mostly cool by grooming (saliva evaporating from the fur). Cats can pant, but in cats it is uncommon and usually a sign of heat stress, so 'dogs and cats cool down by panting' fits dogs, not cats.",
+     "fix": "Dogs and cats can't sweat all over like we do. Their sweat glands are mainly in their paw pads. Dogs cool down mainly by panting, and cats mostly by grooming, as saliva dries on their fur. So hot cars and hot days are dangerous.",
+     "fix_ja": "犬や猫は、人みたいに全身で汗をかけないの。汗腺は主に肉球にあるよ。犬はおもにハアハアするパンティングで、猫はおもに毛づくろいで、毛についただ液が乾くことで体を冷やすの。だから、暑い車の中や暑い日は、とても危ないんだよ。",
+     "sources": [
+      "https://www.nationalgeographic.com/animals/article/how-extreme-heat-can-affect-our-pets-and-how-to-help-them",
+      "https://www.scientificamerican.com/article/most-pets-cant-sweat-heres-what-you-can-do-for-them-in-a-heat-wave/"
+     ]
+    },
+    {
+     "where": "visual 6",
+     "claim": "Dog or cat: cools by panting",
+     "verdict": "unclear",
+     "why": "Same issue as beat 6: panting is the main cooling method for dogs; cats mainly cool by grooming and pant mostly when overheated or stressed.",
+     "fix": "Dog or cat: sweats on paw pads; dogs pant, cats groom to cool; heatstroke risk",
+     "fix_ja": "",
+     "sources": [
+      "https://www.nationalgeographic.com/animals/article/how-extreme-heat-can-affect-our-pets-and-how-to-help-them",
+      "https://www.scientificamerican.com/article/most-pets-cant-sweat-heres-what-you-can-do-for-them-in-a-heat-wave/"
+     ]
+    }
+   ]
+  },
+  "vt_words": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Zoonosis",
+    "https://www.merckvetmanual.com/reproductive-system/reproductive-diseases-of-the-female-small-animal/cystic-endometrial-hyperplasia-pyometra-complex-in-small-animals",
+    "https://www.merckvetmanual.com/public-health/zoonoses/zoonotic-diseases",
+    "https://www.merckvetmanual.com/reproductive-system/mammary-tumors-in-dogs/mammary-tumors-in-dogs",
+    "https://www.merriam-webster.com/dictionary/bovine"
+   ],
+   "flags": []
+  },
+  "vt_vacc": {
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/39480742/",
+    "https://www.aaha.org/newstat/publications/leptospirosis-vaccination-recommended-to-be-core-for-most-dogs/",
+    "https://wsava.org/wp-content/uploads/2024/05/2024-Guidelines-for-the-Vaccination-of-Dogs-and-Cats.pdf",
+    "https://researchonline.jcu.edu.au/87272/",
+    "https://journals.sagepub.com/doi/10.1177/1098612X20941784",
+    "https://www.mhlw.go.jp/bunya/kenkou/kekkaku-kansenshou10/07.html",
+    "https://www.merckvetmanual.com/dog-owners/disorders-affecting-multiple-body-systems-of-dogs/leptospirosis-in-dogs",
+    "https://en.wikipedia.org/wiki/Rabies"
+   ],
+   "flags": [
+    {
+     "where": "beat 5",
+     "claim": "Non-core dog vaccines include leptospirosis",
+     "verdict": "wrong",
+     "why": "Out of date. The 2024 WSAVA guidelines say leptospirosis vaccination should be considered core wherever the disease is endemic, and the 2024 update of the AAHA canine guidelines made leptospirosis a core vaccine for most dogs in North America. Kennel cough and Lyme remain lifestyle/region vaccines.",
+     "fix": "Leptospirosis, a bacterial disease spread in rat urine and water that can also infect people, is now counted as core in many places where it is common. Kennel cough and Lyme disease vaccines depend on lifestyle and region.",
+     "fix_ja": "レプトスピラ症は、ネズミのおしっこや水からうつる細菌の病気で、人にもうつるの。この病気がよくある地域では、今はコアワクチンとして扱われることが多いんだ。ケンネルコフやライム病のワクチンは、暮らし方や地域しだいだよ。",
+     "sources": [
+      "https://wsava.org/wp-content/uploads/2024/05/2024-Guidelines-for-the-Vaccination-of-Dogs-and-Cats.pdf",
+      "https://researchonline.jcu.edu.au/87272/",
+      "https://pubmed.ncbi.nlm.nih.gov/39480742/",
+      "https://www.aaha.org/newstat/publications/leptospirosis-vaccination-recommended-to-be-core-for-most-dogs/"
+     ]
+    },
+    {
+     "where": "visual 5",
+     "claim": "Non-core dog vaccines: Leptospirosis",
+     "verdict": "wrong",
+     "why": "Under 2024 WSAVA (core where endemic) and 2024 AAHA (core for most dogs) guidelines, leptospirosis is no longer simply non-core.",
+     "fix": "Title: 'Vaccines that depend on where you live'; Leptospirosis row: 'core in many areas where it is common'",
+     "fix_ja": "",
+     "sources": [
+      "https://wsava.org/wp-content/uploads/2024/05/2024-Guidelines-for-the-Vaccination-of-Dogs-and-Cats.pdf",
+      "https://www.aaha.org/newstat/publications/leptospirosis-vaccination-recommended-to-be-core-for-most-dogs/"
+     ]
+    },
+    {
+     "where": "quiz 3",
+     "claim": "Which of these is a core vaccine for dogs? (wrong option: Leptospirosis)",
+     "verdict": "unclear",
+     "why": "Because current WSAVA and AAHA guidelines treat leptospirosis as core in many regions, 'Leptospirosis' can also be a correct answer, so the question has two defensible answers.",
+     "fix": "Replace the 'Leptospirosis' option with 'Canine influenza' (a lifestyle vaccine).",
+     "fix_ja": "",
+     "sources": [
+      "https://wsava.org/wp-content/uploads/2024/05/2024-Guidelines-for-the-Vaccination-of-Dogs-and-Cats.pdf",
+      "https://www.aaha.org/newstat/publications/leptospirosis-vaccination-recommended-to-be-core-for-most-dogs/"
+     ]
+    },
+    {
+     "where": "visual 6",
+     "claim": "FeLV (non-core): often advised for kittens, outdoor cats",
+     "verdict": "unclear",
+     "why": "Guidelines disagree on the label: WSAVA treats FeLV as non-core, but the 2020 AAHA/AAFP feline guidelines count FeLV as core for all kittens and cats under 1 year.",
+     "fix": "FeLV: advised for kittens (core for kittens in US guidelines) and outdoor cats",
+     "fix_ja": "",
+     "sources": [
+      "https://journals.sagepub.com/doi/10.1177/1098612X20941784",
+      "https://wsava.org/wp-content/uploads/2024/05/2024-Guidelines-for-the-Vaccination-of-Dogs-and-Cats.pdf"
+     ]
+    }
+   ]
+  },
+  "vt_paras": {
+   "sources": [
+    "https://www.merckvetmanual.com/circulatory-system/heartworm-disease/heartworm-disease-in-dogs-cats-and-ferrets",
+    "https://www.merckvetmanual.com/integumentary-system/fleas-and-flea-allergy-dermatitis/fleas-in-dogs-and-cats",
+    "https://www.merckvetmanual.com/digestive-system/gastrointestinal-parasites-of-small-animals/roundworms-in-small-animals",
+    "https://en.wikipedia.org/wiki/Severe_fever_with_thrombocytopenia_syndrome",
+    "https://en.wikipedia.org/wiki/Permethrin",
+    "https://www.scientificamerican.com/article/most-pets-cant-sweat-heres-what-you-can-do-for-them-in-a-heat-wave/"
+   ],
+   "flags": []
+  },
+  "vt_food": {
+   "sources": [
+    "https://www.merckvetmanual.com/toxicology/food-hazards/chocolate-toxicosis-in-animals",
+    "https://www.merckvetmanual.com/toxicology/food-hazards/xylitol-toxicosis-in-dogs",
+    "https://www.merckvetmanual.com/toxicology/food-hazards/grape-raisin-and-tamarind-vitis-spp-tamarindus-spp-toxicosis-in-dogs",
+    "https://www.merckvetmanual.com/toxicology/food-hazards/garlic-and-onion-allium-spp-toxicosis-in-animals",
+    "https://www.merckvetmanual.com/digestive-system/hepatic-diseases-of-small-animals/feline-hepatic-lipidosis",
+    "https://pubmed.ncbi.nlm.nih.gov/11991408/",
+    "https://en.wikipedia.org/wiki/Lilium"
+   ],
+   "flags": []
+  },
+  "vt_spay": {
+   "sources": [
+    "https://www.merckvetmanual.com/reproductive-system/reproductive-diseases-of-the-female-small-animal/cystic-endometrial-hyperplasia-pyometra-complex-in-small-animals",
+    "https://www.merckvetmanual.com/reproductive-system/mammary-tumors-in-dogs/mammary-tumors-in-dogs",
+    "https://www.merckvetmanual.com/reproductive-system/mammary-tumors-in-cats/mammary-tumors-in-cats",
+    "https://www.merckvetmanual.com/digestive-system/dentistry-in-small-animals/periodontal-disease-in-small-animals",
+    "https://www.frontiersin.org/articles/10.3389/fvets.2020.00388/full",
+    "https://en.wikipedia.org/wiki/Feline_immunodeficiency_virus"
+   ],
+   "flags": []
+  }
+ }
+}

@@ -1,0 +1,503 @@
+{
+ "file": "dragons_1",
+ "agreed": [
+  {
+   "id": "reference:dr_wyvern:0",
+   "lesson": "dr_wyvern",
+   "where": "beat 9",
+   "claim": "a dragon has four legs, a wyvern two, a lindworm two or none, and an amphiptere none",
+   "why": "Merriam-Webster says a lindworm usually resembles a wingless wyvern, but Wikipedia says a lindworm is not defined by its limbs: Central European lindworms can have four legs and even wings. The Klagenfurt lindworm in beat 7 has four legs and two wings. So 'two or none' holds only usually, and the same goes for the '0-2 legs' bar in the visual.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Quick count: a dragon has four legs, a wyvern two, a lindworm usually two or none, and an amphiptere none. Count the legs and wings, and you can usually name the beast!",
+     "fix_ja": "おさらいしよう。ドラゴンは脚4本、ワイバーンは2本、リンドヴルムはたいてい2本か0本、アンフィプテールは0本。脚と翼を数えれば、たいてい名前がわかるよ！",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Merriam-Webster says a lindworm 'usually' looks like a wingless wyvern. Wikipedia notes that Central European lindworms (e.g. the Klagenfurt statue) can have four legs, so 'two or none' is only usually true. Adding 'usually' fixes it."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia's Lindworm article says Central European lindworms usually have two forelimbs, often wings, and sometimes hindlimbs too. Its examples are the Klagenfurt fountain (four limbs and two wings) and the arms of several towns. Swedish lindworms have no limbs at all. So 'two or none' is only usually true, and adding 'usually' fixes it. The visual's '0-2 legs' bar and the 'Wings: dragon, wyvern, amphiptere' footer are also only typical, but with 'usually' in the text that is acceptable."
+    }
+   ]
+  },
+  {
+   "id": "reference:dr_tell:0",
+   "lesson": "dr_tell",
+   "where": "beat 9",
+   "claim": "龍 is the older, more complex form, and 竜 is the simpler form used in everyday writing today",
+   "why": "Japanese Wikipedia (竜) says 龍 is the kyūjitai (traditional form) and 竜 is the simplified form, but it also notes 竜 is itself an ancient form (古字) of the character. So calling 龍 'the older form' is misleading. 'Traditional form' is accurate.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "In Japanese, 竜 and 龍 are the same word. 龍 is the traditional, more complex form, and 竜 is the simpler standard form used in everyday writing today.",
+     "fix_ja": "日本語では、竜と龍は同じ言葉だよ。龍は画数の多い昔からの正式な形（旧字体）で、竜はふだんの文章で使う簡単な形なんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "龍 is the traditional, more complex form, and 竜 is the simpler form used in everyday writing today.",
+     "fix_ja": "龍は昔ながらの画数の多い形で、竜はふだんの文章で使う簡単な形なんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "In Japanese, 竜 and 龍 are the same word. 龍 is the traditional, more complex form, and 竜 is the simpler standard form used in everyday writing today.",
+     "fix_ja": "日本語では、竜と龍は同じ言葉だよ。龍は昔からの正式な形で画数が多く、竜はふだんの文章で使う簡単な標準の形なんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:dr_tell:1",
+   "lesson": "dr_tell",
+   "where": "visual 9",
+   "claim": "dragon (old form)",
+   "why": "竜 is also an ancient form (古字) of 龍, so the label 'old form' for 龍 is misleading. 龍 is the traditional form (旧字体).",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "dragon (traditional form)",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "龍 is the traditional, more complex form, and 竜 is the simpler form used in everyday writing today.",
+     "fix_ja": "龍は昔ながらの画数の多い形で、竜はふだんの文章で使う簡単な形なんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "In Japanese, 竜 and 龍 are the same word. 龍 is the traditional, more complex form, and 竜 is the simpler standard form used in everyday writing today.",
+     "fix_ja": "日本語では、竜と龍は同じ言葉だよ。龍は昔からの正式な形で画数が多く、竜はふだんの文章で使う簡単な標準の形なんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:dr_tell:2",
+   "lesson": "dr_tell",
+   "where": "quiz 5",
+   "claim": "龍 is the older, traditional form.",
+   "why": "Same issue: 龍 is the traditional form (旧字体), but 竜 is itself an ancient form (古字), so 'older' is misleading.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "龍 is the traditional form.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "龍 is the traditional, more complex form.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "龍 is the traditional form.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:dr_tell:0",
+   "lesson": "dr_tell",
+   "where": "beat 9",
+   "claim": "龍 is the older, more complex form, and 竜 is the simpler form used in everyday writing today.",
+   "why": "龍 is the traditional (kyūjitai / Kangxi) form and 竜 the standard modern form, but 竜 itself is recorded in old character dictionaries as an ancient variant of 龍, and some accounts say 竜 is the older shape. Calling 龍 'the older form' is not safely supported; 'traditional' is.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "In Japanese, 竜 and 龍 are the same word. 龍 is the traditional, more complex form, and 竜 is the simpler standard form used in everyday writing today.",
+     "fix_ja": "日本語では、竜と龍は同じ言葉だよ。龍は画数の多い昔からの正式な形（旧字体）で、竜はふだんの文章で使う簡単な形なんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "龍 is the traditional, more complex form, and 竜 is the simpler form used in everyday writing today.",
+     "fix_ja": "龍は昔ながらの画数の多い形で、竜はふだんの文章で使う簡単な形なんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "In Japanese, 竜 and 龍 are the same word. 龍 is the traditional, more complex form, and 竜 is the simpler standard form used in everyday writing today.",
+     "fix_ja": "日本語では、竜と龍は同じ言葉だよ。龍は昔からの正式な形で画数が多く、竜はふだんの文章で使う簡単な標準の形なんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:dr_tell:1",
+   "lesson": "dr_tell",
+   "where": "visual 9",
+   "claim": "dragon (old form)",
+   "why": "Same issue: 龍 is the traditional form; 竜 is itself attested as an ancient variant, so 'old form' is misleading.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "In Japanese, 竜 and 龍 are the same word. 龍 is the traditional, more complex form, and 竜 is the simpler standard form used in everyday writing today.",
+     "fix_ja": "日本語では、竜と龍は同じ言葉だよ。龍は画数の多い昔からの正式な形（旧字体）で、竜はふだんの文章で使う簡単な形なんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "dragon (traditional form)",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "In Japanese, 竜 and 龍 are the same word. 龍 is the traditional, more complex form, and 竜 is the simpler standard form used in everyday writing today.",
+     "fix_ja": "日本語では、竜と龍は同じ言葉だよ。龍は昔からの正式な形で画数が多く、竜はふだんの文章で使う簡単な標準の形なんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:dr_tell:2",
+   "lesson": "dr_tell",
+   "where": "quiz 5",
+   "claim": "龍 is the older, traditional form.",
+   "why": "Same issue: 'traditional' is right, 'older' is disputed because 竜 is recorded as an ancient form of 龍.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "龍 is the traditional form.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "龍 is the traditional, more complex form.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "龍 is the traditional form.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:dr_long:0",
+   "lesson": "dr_long",
+   "where": "beat 8",
+   "claim": "In the Ming and Qing dynasties, the five-clawed dragon was reserved for the emperor, and his robes were called dragon robes.",
+   "why": "Museum records say five-clawed dragon robes (longpao) were made for the emperor, his consorts and the crown prince, and five-clawed dragons also appear on robes of top-rank princes. So the motif was reserved for the emperor and his close family, not the emperor alone.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The Chinese dragon article says 'emperor only', but the Longpao article gives the details. In 1636 the emperor and first-rank princes could wear five-clawed dragons. A 1759 decree kept them for the imperial family (emperor, his sons, first- and second-rank princes). In the Qing, 'longpao' meant the robes of the emperor, his consorts and the crown prince. So 'emperor and his close family' is the accurate wording."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "In the Ming and Qing dynasties, the five-clawed dragon was kept for the emperor and his close family, and the emperor's robes were called dragon robes.",
+     "fix_ja": "明や清の時代には、5本爪の龍は皇帝とその近い家族だけのもので、皇帝の衣装は『龍袍』と呼ばれたんだよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia's Dragon robe article, citing Cammann and other specialists, says longpao in the Qing referred to robes of the emperor, his consorts and the crown prince. A 1636 dress code let first-rank princes wear five-clawed dragons, and a 1759 decree limited five-clawed dragons to the imperial family: the emperor, his sons, and princes of the first and second ranks. Female family members were also allowed them. The general Chinese dragon article still says 'emperor only', so 'emperor alone' is a common simplification, but the specialist sources clearly support 'emperor and his close family'."
+    }
+   ]
+  },
+  {
+   "id": "scholarly:dr_classic:0",
+   "lesson": "dr_classic",
+   "where": "beat 7",
+   "claim": "In China, fossil bones were long sold as dragon bones for traditional medicine. In 1899, some of these turned out to be ancient oracle bones carved with the earliest Chinese writing.",
+   "why": "The 1899 story is right, but oracle bones are not fossils: they are Shang-era turtle shells and ox shoulder blades that villagers sold as 'dragon bones' alongside real fossils. 'Some of these' makes the oracle bones sound like fossils.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia (Oracle bone): 19th-century villagers dug up Shang turtle shells and animal bones and used them as 'dragon bones', following the practice of grinding Pleistocene fossils for medicine. In 1899 Wang Yirong recognised the writing on them. Oracle bones are not fossils, so the fix's wording is better. Quiz 5's explanation 'Some even turned out to be oracle bones' has the same small issue and could read 'Some \"dragon bones\" were really oracle bones with writing.'"
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Oracle bones are Shang-dynasty turtle plastrons and ox shoulder blades, not fossils. Villagers sold them as 'dragon bones' along with real Pleistocene fossils, and in 1899 Wang Yirong spotted the writing on them. The fix keeps the two apart."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "In China, fossil bones were long sold as 'dragon bones' for medicine. In 1899, some 'dragon bones' turned out to be ancient oracle bones, turtle shells and ox bones carved with the earliest Chinese writing.",
+     "fix_ja": "中国では、化石の骨が『竜骨』として薬に使われてきたんだ。1899年、『竜骨』として売られていたものの中に、古代の文字が刻まれたカメの甲羅やウシの骨、つまり甲骨が見つかって、漢字のいちばん古い形の発見につながったんだよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:dr_wyvern:2",
+   "lesson": "dr_wyvern",
+   "where": "beat 7",
+   "claim": "a famous stone lindworm fountain from the late 1500s",
+   "why": "The stone lindworm was carved 1590-1593, but it was only set on its pedestal and the fountain completed in 1636 (with the Hercules statue). So the statue, not the finished fountain, is from the late 1500s. The same applies to visual 7 'fountain, late 1500s'.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia (Lindwurmbrunnen): the dragon sculpture was carved 1590-1593. It was raised onto its pedestal and the fountain finished only in 1636. The statue is from the 1590s and the finished fountain is not. Visual 7 should read 'statue, 1590s'."
+    },
+    {
+     "role": "official",
+     "vote": "fix-wrong",
+     "fix": "Klagenfurt in Austria has a lindworm on its coat of arms and a famous stone lindworm statue carved in the late 1500s, now the centre of a fountain. English worms, like the Lambton Worm, are similar legless dragons.",
+     "fix_ja": "オーストリアの町クラーゲンフルトは、紋章にリンドヴルムが描かれていて、1500年代の終わりにほられた有名なリンドヴルムの石像が、今は噴水のまん中にあるよ。イギリスの『ワーム』、たとえばラムトンのワームも、脚のない似たドラゴンなんだ。",
+     "why": "The claim is wrong: the statue is from the late 1500s, but the fountain was only finished in 1636, when the statue went onto its pedestal and Hercules was added. Sources disagree on the exact carving date (c.1582-83 in some, 1590-93 in Wikipedia), so 'late 1500s' is safer than 'the 1590s'. Visual 7 should also change from 'fountain, late 1500s' to 'statue, late 1500s'."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Klagenfurt in Austria has a lindworm on its coat of arms and a famous stone lindworm statue carved in the 1590s, now the centre of a fountain. English worms, like the Lambton Worm, are similar legless dragons.",
+     "fix_ja": "オーストリアの町クラーゲンフルトは、紋章にリンドヴルムが描かれていて、1590年代にほられた有名なリンドヴルムの石像が、今は噴水のまん中にあるよ。イギリスの『ワーム』、たとえばラムトンのワームも、脚のない似たドラゴンなんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:dr_tell:0",
+   "lesson": "dr_tell",
+   "where": "beat 9",
+   "claim": "龍 is the older, more complex form, and 竜 is the simpler form used in everyday writing today.",
+   "why": "In Japanese, 龍 is the traditional (kyūjitai) form and 竜 the standard simplified (shinjitai) form, but 竜 is not newer: it is itself an ancient variant (古字) of 龍. Calling 龍 'the older form' is misleading.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "In Japanese, 竜 and 龍 are the same word. 龍 is the traditional, more complex form, and 竜 is the simpler standard form used in everyday writing today.",
+     "fix_ja": "日本語では、竜と龍は同じ言葉だよ。龍は画数の多い昔からの正式な形（旧字体）で、竜はふだんの文章で使う簡単な形なんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "龍 is the traditional, more complex form, and 竜 is the simpler form used in everyday writing today.",
+     "fix_ja": "龍は昔ながらの画数の多い形で、竜はふだんの文章で使う簡単な形なんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "In Japanese, 竜 and 龍 are the same word. 龍 is the traditional, more complex form, and 竜 is the simpler standard form used in everyday writing today.",
+     "fix_ja": "日本語では、竜と龍は同じ言葉だよ。龍は昔からの正式な形で画数が多く、竜はふだんの文章で使う簡単な標準の形なんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:dr_tell:1",
+   "lesson": "dr_tell",
+   "where": "quiz 5",
+   "claim": "龍 is the older, traditional form.",
+   "why": "竜 is also an ancient form (古字) of 龍; 龍 is better called the traditional (kyūjitai) form.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "龍 is the traditional form.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "龍 is the traditional, more complex form.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "龍 is the traditional form.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:dr_long:0",
+   "lesson": "dr_long",
+   "where": "ja 5",
+   "claim": "西洋のドラゴンとちがって、龍はやさしい水の霊なんだ。",
+   "why": "The English says 'Unlike most Western dragons'; the Japanese drops 'most' and so says all Western dragons differ.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The English says 'Unlike most Western dragons' and the Japanese drops 'most' (多くの). Wikipedia also says Chinese dragons were first seen as benevolent, while Western dragons are mostly shown as evil, though not always. The fix_ja restores the hedge."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "This is a translation mismatch. The English says 'most Western dragons', but the Japanese drops 'most' (多くの). The fixed ja matches the English."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "",
+     "fix_ja": "多くの西洋のドラゴンとちがって、龍はやさしい水の霊なんだ。川や湖や海に住み、雲の上にのぼって、畑に必要な雨を降らせてくれるんだよ。",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "id": "scholarly:dr_wyvern:0",
+   "lesson": "dr_wyvern",
+   "where": "beat 6",
+   "claim": "It usually has no wings, and in art it often has just two front legs.",
+   "why": "Lindworms vary a lot. Swedish lindworms are limbless and wingless, but central European lindworms are often shown with front legs and often with wings too (the Klagenfurt lindworm itself has wings). Sources say a lindworm is not defined by its limbs.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia (Lindworm): in Central Europe it is 'often depicted as a serpent with forelimbs, often also with wings'. Swedish lindworms are limbless. 'A lindworm is not defined by limbs or lack thereof.' So 'usually has no wings' is not supported, and the fix matches the source. The visual card 'usually no wings' should change to match, e.g. 'often no wings'."
+    },
+    {
+     "role": "official",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The beat already hedges with 'usually' and 'often'. Merriam-Webster defines a lindworm as 'usually resembling a wingless wyvern'. Boutell's heraldic definition is 'a dragon without wings'. Wikipedia says Central European lindworms generally have two clawed forelimbs and only 'sometimes' wings. So the claim holds as written."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "A lindworm is a huge serpent dragon from Scandinavian and German folklore. Swedish ones have no legs or wings, while in central European art it often has two front legs and sometimes wings.",
+     "fix_ja": "リンドヴルムは、北欧やドイツの民話に出てくる巨大なヘビのようなドラゴンだよ。スウェーデンのものは脚も翼もないけど、中央ヨーロッパの絵では前脚が2本あって、翼がついていることもあるんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:dr_wyvern:1",
+   "lesson": "dr_wyvern",
+   "where": "quiz 5",
+   "claim": "A huge serpent dragon, usually wingless.",
+   "why": "Same issue: many central European lindworms have wings; only some traditions (e.g. Swedish) make them wingless.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same source: many Central European lindworms have wings. Some heraldic definitions (Boutell) call it 'a dragon without wings', so 'often wingless' is fair."
+    },
+    {
+     "role": "official",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Merriam-Webster's definition, 'usually resembling a wingless wyvern', supports 'usually wingless'. Boutell's heraldic definition (a dragon without wings) does too."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "A huge serpent dragon, often wingless.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:dr_tell:2",
+   "lesson": "dr_tell",
+   "where": "beat 3",
+   "claim": "No wings at all? A snake-like body with two legs or none is a lindworm or a worm.",
+   "why": "Many central European lindworms are drawn with wings (e.g. the Klagenfurt lindworm), so 'no wings' does not reliably mark a lindworm; only some traditions (Swedish) make it wingless. Visual 3 'no wings' has the same issue.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia (Lindworm): Central European lindworms often have wings (the Klagenfurt statue has two wings), and only some traditions, mainly Swedish, make it limbless and wingless. Hedging with 'often' is right. The Lindworm card's 'no wings' in visual 3 should also be softened, e.g. 'often no wings'."
+    },
+    {
+     "role": "official",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "This beat gives a sorting rule (a wingless snake-like body with 0-2 legs points to a lindworm or worm). It does not say every lindworm is wingless. Merriam-Webster ('usually resembling a wingless wyvern') and Boutell's heraldic 'dragon without wings' both support the rule, and beat 1 already says the checks sort out 'most' dragons."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "No wings? A snake-like body with two legs or none is often a lindworm or a worm. And many heads means a hydra-type dragon.",
+     "fix_ja": "翼がない？ 脚が2本か0本のヘビみたいな体なら、たいていリンドヴルムかワームだよ。そして頭がたくさんあれば、ヒュドラのタイプだね。",
+     "why": ""
+    }
+   ]
+  }
+ ]
+}

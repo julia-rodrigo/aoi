@@ -1,0 +1,121 @@
+{
+ "file": "dragons_1",
+ "role": "scholarly",
+ "flags": [
+  {
+   "where": "beat 9",
+   "claim": "a dragon has four legs, a wyvern two, a lindworm two or none, and an amphiptere none",
+   "verdict": "unclear",
+   "why": "Merriam-Webster says a lindworm usually resembles a wingless wyvern, but Wikipedia says a lindworm is not defined by its limbs: Central European lindworms can have four legs and even wings. The Klagenfurt lindworm in beat 7 has four legs and two wings. So 'two or none' holds only usually, and the same goes for the '0-2 legs' bar in the visual.",
+   "fix": "Quick count: a dragon has four legs, a wyvern two, a lindworm usually two or none, and an amphiptere none. Count the legs and wings, and you can usually name the beast!",
+   "fix_ja": "おさらいしよう。ドラゴンは脚4本、ワイバーンは2本、リンドヴルムはたいてい2本か0本、アンフィプテールは0本。脚と翼を数えれば、たいてい名前がわかるよ！",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lindworm",
+    "https://www.merriam-webster.com/dictionary/lindworm"
+   ],
+   "id": "reference:dr_wyvern:0",
+   "role": "reference",
+   "lesson": "dr_wyvern"
+  },
+  {
+   "where": "beat 9",
+   "claim": "龍 is the older, more complex form, and 竜 is the simpler form used in everyday writing today",
+   "verdict": "unclear",
+   "why": "Japanese Wikipedia (竜) says 龍 is the kyūjitai (traditional form) and 竜 is the simplified form, but it also notes 竜 is itself an ancient form (古字) of the character. So calling 龍 'the older form' is misleading. 'Traditional form' is accurate.",
+   "fix": "In Japanese, 竜 and 龍 are the same word. 龍 is the traditional, more complex form, and 竜 is the simpler standard form used in everyday writing today.",
+   "fix_ja": "日本語では、竜と龍は同じ言葉だよ。龍は画数の多い昔からの正式な形（旧字体）で、竜はふだんの文章で使う簡単な形なんだ。",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/竜"
+   ],
+   "id": "reference:dr_tell:0",
+   "role": "reference",
+   "lesson": "dr_tell"
+  },
+  {
+   "where": "visual 9",
+   "claim": "dragon (old form)",
+   "verdict": "unclear",
+   "why": "竜 is also an ancient form (古字) of 龍, so the label 'old form' for 龍 is misleading. 龍 is the traditional form (旧字体).",
+   "fix": "dragon (traditional form)",
+   "fix_ja": "",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/竜"
+   ],
+   "id": "reference:dr_tell:1",
+   "role": "reference",
+   "lesson": "dr_tell"
+  },
+  {
+   "where": "quiz 5",
+   "claim": "龍 is the older, traditional form.",
+   "verdict": "unclear",
+   "why": "Same issue: 龍 is the traditional form (旧字体), but 竜 is itself an ancient form (古字), so 'older' is misleading.",
+   "fix": "龍 is the traditional form.",
+   "fix_ja": "",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/竜"
+   ],
+   "id": "reference:dr_tell:2",
+   "role": "reference",
+   "lesson": "dr_tell"
+  },
+  {
+   "where": "beat 9",
+   "claim": "龍 is the older, more complex form, and 竜 is the simpler form used in everyday writing today.",
+   "verdict": "unclear",
+   "why": "龍 is the traditional (kyūjitai / Kangxi) form and 竜 the standard modern form, but 竜 itself is recorded in old character dictionaries as an ancient variant of 龍, and some accounts say 竜 is the older shape. Calling 龍 'the older form' is not safely supported; 'traditional' is.",
+   "fix": "龍 is the traditional, more complex form, and 竜 is the simpler form used in everyday writing today.",
+   "fix_ja": "龍は昔ながらの画数の多い形で、竜はふだんの文章で使う簡単な形なんだ。",
+   "sources": [
+    "https://home.hiroshima-u.ac.jp/jshira/papers/現代日本語における字体「竜」と「龍」の使用実態について（木村）.pdf",
+    "https://en.wiktionary.org/wiki/%E7%AB%9C"
+   ],
+   "id": "official:dr_tell:0",
+   "role": "official",
+   "lesson": "dr_tell"
+  },
+  {
+   "where": "visual 9",
+   "claim": "dragon (old form)",
+   "verdict": "unclear",
+   "why": "Same issue: 龍 is the traditional form; 竜 is itself attested as an ancient variant, so 'old form' is misleading.",
+   "fix": "dragon (traditional form)",
+   "fix_ja": "",
+   "sources": [
+    "https://home.hiroshima-u.ac.jp/jshira/papers/現代日本語における字体「竜」と「龍」の使用実態について（木村）.pdf"
+   ],
+   "id": "official:dr_tell:1",
+   "role": "official",
+   "lesson": "dr_tell"
+  },
+  {
+   "where": "quiz 5",
+   "claim": "龍 is the older, traditional form.",
+   "verdict": "unclear",
+   "why": "Same issue: 'traditional' is right, 'older' is disputed because 竜 is recorded as an ancient form of 龍.",
+   "fix": "龍 is the traditional, more complex form.",
+   "fix_ja": "",
+   "sources": [
+    "https://home.hiroshima-u.ac.jp/jshira/papers/現代日本語における字体「竜」と「龍」の使用実態について（木村）.pdf"
+   ],
+   "id": "official:dr_tell:2",
+   "role": "official",
+   "lesson": "dr_tell"
+  },
+  {
+   "where": "beat 8",
+   "claim": "In the Ming and Qing dynasties, the five-clawed dragon was reserved for the emperor, and his robes were called dragon robes.",
+   "verdict": "unclear",
+   "why": "Museum records say five-clawed dragon robes (longpao) were made for the emperor, his consorts and the crown prince, and five-clawed dragons also appear on robes of top-rank princes. So the motif was reserved for the emperor and his close family, not the emperor alone.",
+   "fix": "In the Ming and Qing dynasties, the five-clawed dragon was kept for the emperor and his close family, and the emperor's robes were called dragon robes.",
+   "fix_ja": "明や清の時代には、5本爪の龍は皇帝とその近い家族だけのもので、皇帝の衣装は『龍袍』と呼ばれたんだよ。",
+   "sources": [
+    "https://www.metmuseum.org/art/collection/search/69066",
+    "https://asia.si.edu/education/educator-resources/teaching-china-with-the-smithsonian/explore-by-object/summer-chaofu-formal-court-dress-for-a-top-rank-prince/"
+   ],
+   "id": "official:dr_long:0",
+   "role": "official",
+   "lesson": "dr_long"
+  }
+ ]
+}

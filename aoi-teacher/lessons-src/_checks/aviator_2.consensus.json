@@ -1,0 +1,99 @@
+{
+ "file": "aviator_2",
+ "agreed": [
+  {
+   "id": "reference:av_jobs:0",
+   "lesson": "av_jobs",
+   "where": "visual 4",
+   "claim": "in 46 of Japan's 47 prefectures",
+   "why": "Japanese Wikipedia says that since 2022 all 47 prefectures have a doctor-heli service (Kyoto is served through the Kansai Union of Governments). Only 46 prefectures have their own base hospital, so 'in 46 of 47 prefectures' can be read wrongly as one prefecture having no service. The article gives 56 helicopters as of 2022; adding the Fujita Health University helicopter that started in Feb 2024 makes 57, which matches the big number.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "based in 46 prefectures; all 47 are covered",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "based in 46 prefectures; all 47 were covered",
+     "fix_ja": "",
+     "why": "The claim is misleading and the fix is right for the Feb 2024 date on the label. In Feb 2024 every prefecture had doctor-heli service. Tokyo started its own (Kyorin University base), and Kyoto has no base hospital of its own; it is served by helicopters shared through the Kansai Union of Governments and its neighbours. So 46 prefectures had bases and all 47 were covered. One caution: Tokyo's service has been suspended since April 2026 because no operator could be found (Tokyo Metropolitan Government press release, 27 Feb 2026). MHLW's June 2026 drone-coordination list marks Tokyo as having no doctor-heli. So the past tense 'were covered' is safer than 'are'."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "covering all 47 of Japan's prefectures",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:av_jobs:0",
+   "lesson": "av_jobs",
+   "where": "visual 4",
+   "claim": "in 46 of Japan's 47 prefectures",
+   "why": "Beat 4's stat visual. The total of 57 (56 in 2022 plus the Fujita Health University helicopter in Aichi, Feb 2024) checks out, but Japanese Wikipedia's doctor-heli article (citing Mainichi Shimbun) says that once Kagawa started on 18 April 2022, all 47 prefectures had doctor-heli service. Kyoto has no base hospital of its own; it shares helicopters with neighbouring prefectures. So '46 of 47' can make children think one prefecture has no service.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "based in 46 prefectures; all 47 are covered",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "fix-wrong",
+     "fix": "based in 46 prefectures; all 47 were covered",
+     "fix_ja": "",
+     "why": "I agree that '46 of 47' is misleading for Feb 2024, because all 47 prefectures had service then (Kyoto through shared Kansai helicopters). But 'covering all 47 of Japan's prefectures' reads as true today, and it is not. Tokyo's doctor-heli has been suspended since April 2026 (Tokyo Metropolitan Government press release, 27 Feb 2026). MHLW's June 2026 list also marks Tokyo as 'ドクターヘリ未導入のため対象外' (no doctor-heli, so not covered). A past-tense wording tied to the 2024 date is accurate."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "covering all 47 of Japan's prefectures",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:av_life:0",
+   "lesson": "av_life",
+   "where": "beat 9",
+   "claim": "In Japan, every pilot also takes an alcohol breath test before each flight.",
+   "why": "The rule that took effect in Japan in December 2018, under an amended Civil Aeronautics Act Art. 104, applies to airline flight crew, cabin crew and controllers. It does not cover every pilot, such as private pilots. The lesson is about airline pilots, so naming them makes the claim correct.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "In Japan, every airline pilot also takes an alcohol breath test before each flight.",
+     "fix_ja": "それに日本では、航空会社のパイロットは全員、毎回のフライトの前にアルコールの呼気検査を受けるんだよ。",
+     "why": "Japanese Wikipedia's alcohol-testing article (citing MLIT documents) says the required tests, introduced in December 2018 through a revision of Civil Aeronautics Act Art. 104, cover airliner pilots, cabin crew and air traffic controllers. The rule applies to airline (air transport) operators, not to every pilot, such as private pilots. Saying 'airline pilot' makes the claim correct and fits the lesson's topic."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "In Japan, every airline pilot also takes an alcohol breath test before each flight.",
+     "fix_ja": "それに日本では、航空会社のパイロットは全員、毎回のフライトの前にアルコールの呼気検査を受けるんだよ。",
+     "why": "MLIT's drinking standards came into force on 31 January 2019, not December 2018. They require breath-alcohol testing before and after duty for the flight crew of Japanese air carriers (本邦航空運送事業者). The rules were later extended to cabin crew, mechanics and dispatchers. For private (自家用) operators, MLIT relies on awareness training, not a required test. So 'every pilot' is too broad, and 'every airline pilot' is correct."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "In Japan, every airline pilot also takes an alcohol breath test before each flight.",
+     "fix_ja": "それに日本では、航空会社のパイロットは全員、毎回のフライトの前にアルコールの呼気検査を受けるんだよ。",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": []
+}

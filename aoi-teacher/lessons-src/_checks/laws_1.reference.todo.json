@@ -1,0 +1,110 @@
+{
+ "file": "laws_1",
+ "role": "reference",
+ "flags": [
+  {
+   "where": "beat 6",
+   "claim": "In Japan, only public prosecutors can bring criminal charges",
+   "verdict": "unclear",
+   "why": "Prosecutors' monopoly on indictment (Code of Criminal Procedure Art. 247) is the rule, but Japanese law has exceptions: the court-referral procedure (fushinpan, CCP Art. 262ff) and, since 2009, mandatory indictment after two votes by a Prosecution Review Commission, where court-appointed lawyers prosecute. So 'only' overstates it.",
+   "fix": "In Japan, public prosecutors bring almost all criminal charges, and they choose carefully which cases go to court. Of the cases that reach trial, over 99 percent end in a conviction.",
+   "fix_ja": "日本では、刑事事件の起訴は、ほとんどすべて検察官がするの。どの事件を裁判にするか、慎重に選ぶんだ。実際に裁判になった事件では、99パーセント以上が有罪になっているよ。",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/%E8%B5%B7%E8%A8%B4%E7%8B%AC%E5%8D%A0%E4%B8%BB%E7%BE%A9"
+   ],
+   "id": "official:lw_crimciv:0",
+   "role": "official",
+   "lesson": "lw_crimciv"
+  },
+  {
+   "where": "beat 9",
+   "claim": "On Japan's ordinary roads the limit is 60 km/h unless signs say otherwise",
+   "verdict": "wrong",
+   "why": "Since 1 September 2026 (revised Road Traffic Act Enforcement Order), the legal speed on ordinary roads without a centre line, lane markings or median (mostly residential 'seikatsu doro', about 70% of Japan's public roads) is 30 km/h. 60 km/h remains the default only on roads with a centre line/lanes or a median.",
+   "fix": "On Japan's ordinary roads the default limit is 60 km/h, but since September 2026 it's 30 km/h on narrow roads with no centre line. Expressways are usually 100 km/h, with some sections up to 120. Always follow the signs.",
+   "fix_ja": "日本のふつうの道の制限速度は、標識がなければ時速60キロ。でも2026年9月からは、中央線のないせまい道は30キロになったよ。高速道路はだいたい100キロで、120キロの区間もあるの。いつも標識に従ってね。",
+   "sources": [
+    "https://www.gov-online.go.jp/article/202610/entry-11684.html",
+    "https://ja.wikipedia.org/wiki/%E6%B3%95%E5%AE%9A%E9%80%9F%E5%BA%A6"
+   ],
+   "id": "official:lw_drive:0",
+   "role": "official",
+   "lesson": "lw_drive"
+  },
+  {
+   "where": "visual 9",
+   "claim": "Ordinary roads (default) 60",
+   "verdict": "wrong",
+   "why": "Since 1 September 2026 the default is 60 km/h only on ordinary roads with a centre line, lanes or a median; roads without them default to 30 km/h.",
+   "fix": "Rows: 'Roads with no centre line' 30; 'Roads with a centre line' 60; 'Expressways (usual)' 100; 'Some expressway parts' 120",
+   "fix_ja": "",
+   "sources": [
+    "https://www.gov-online.go.jp/article/202610/entry-11684.html",
+    "https://ja.wikipedia.org/wiki/%E6%B3%95%E5%AE%9A%E9%80%9F%E5%BA%A6"
+   ],
+   "id": "official:lw_drive:1",
+   "role": "official",
+   "lesson": "lw_drive"
+  },
+  {
+   "where": "beat 8",
+   "claim": "Turning right on a red light is allowed in most US states",
+   "verdict": "unclear",
+   "why": "Right turn on red after stopping has been legal in all 50 states since 1980 (federal Energy Policy and Conservation Act condition), unless a sign forbids it; the main exception is New York City. 'Most states' suggests some states ban it.",
+   "fix": "Other rules differ too. In the US, turning right on a red light after stopping is allowed unless a sign says no (New York City is an exception), but in Japan you can't turn on red. Japan also requires seat belts in every seat, including the back.",
+   "fix_ja": "ほかにもちがいがあるよ。アメリカでは、止まってからなら赤信号でも右折できるの（標識で禁止の場所やニューヨーク市はだめ）。でも日本では赤信号で曲がることはできないんだ。日本では後ろの席も含めて、全員にシートベルトが必要だよ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Right_turn_on_red"
+   ],
+   "id": "official:lw_drive:2",
+   "role": "official",
+   "lesson": "lw_drive"
+  },
+  {
+   "where": "beat 6",
+   "claim": "In Japan, only public prosecutors can bring criminal charges",
+   "verdict": "unclear",
+   "why": "Prosecutors hold a near-monopoly on charging (起訴独占主義), but there are legal exceptions: since 2009, if a Prosecution Review Commission votes twice to indict, a court-appointed lawyer (指定弁護士) brings the charge (強制起訴), and the court can also refer abuse-of-power cases to trial (付審判). So 'only' is too strong; 'almost all' is accurate.",
+   "fix": "In Japan, public prosecutors bring almost all criminal charges, and they choose carefully which cases go to court. Of the cases that reach trial, over 99 percent end in a conviction.",
+   "fix_ja": "日本では、刑事事件を起訴するのはほとんどが検察官。どの事件を裁判にするか、慎重に選ぶの。実際に裁判になった事件では、99パーセント以上が有罪になっているよ。",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/検察審査会",
+    "https://ja.wikipedia.org/wiki/国家訴追主義"
+   ],
+   "id": "scholarly:lw_crimciv:0",
+   "role": "scholarly",
+   "lesson": "lw_crimciv"
+  },
+  {
+   "where": "beat 9",
+   "claim": "On Japan's ordinary roads the limit is 60 km/h unless signs say otherwise",
+   "verdict": "wrong",
+   "why": "Since 1 September 2026 the default (legal) speed on ordinary roads without a centre line, lane markings or median (mostly narrow residential roads) is 30 km/h; 60 km/h now applies only to roads with a centre line or separate lanes. The lesson's facts are stated as of 2025/2026, so this change must be reflected.",
+   "fix": "On Japan's ordinary roads, if there's no sign, the limit is 60 km/h where there's a centre line, but 30 km/h on narrow roads without one (since September 2026). Expressways are usually 100 km/h, with some sections up to 120. Always follow the signs.",
+   "fix_ja": "日本のふつうの道の制限速度は、標識がなければ、センターラインのある道は時速60キロ、センターラインのない細い道は2026年9月から時速30キロ。高速道路はだいたい100キロで、120キロの区間もあるよ。いつも標識に従ってね。",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/法定速度",
+    "https://www.japantimes.co.jp/news/2026/08/31/japan/residential-road-speed-limit/",
+    "https://www.nikkei.com/article/DGXZQOUE22AW60S4A720C2000000/"
+   ],
+   "id": "scholarly:lw_drive:0",
+   "role": "scholarly",
+   "lesson": "lw_drive"
+  },
+  {
+   "where": "visual 9",
+   "claim": "Ordinary roads (default) 60",
+   "verdict": "wrong",
+   "why": "The bars visual attached to beat 9: since 1 September 2026 the default is 30 km/h on roads without a centre line; 60 km/h is the default only on roads with a centre line or lanes.",
+   "fix": "Add a row 'Narrow roads, no centre line (default)': 30, and relabel the 60 row 'Roads with centre line (default)'.",
+   "fix_ja": "",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/法定速度",
+    "https://www.japantimes.co.jp/news/2026/08/31/japan/residential-road-speed-limit/"
+   ],
+   "id": "scholarly:lw_drive:1",
+   "role": "scholarly",
+   "lesson": "lw_drive"
+  }
+ ]
+}

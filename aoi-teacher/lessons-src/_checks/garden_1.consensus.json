@@ -1,0 +1,503 @@
+{
+ "file": "garden_1",
+ "agreed": [
+  {
+   "id": "reference:gd_plant:0",
+   "lesson": "gd_plant",
+   "where": "beat 3",
+   "claim": "It soaks up mostly red and blue light and bounces green light back, which is why leaves look green to us.",
+   "why": "Wikipedia (Chlorophyll) says chlorophyll absorbs mainly blue and red and absorbs green poorly. Leaves look green because green light that is not absorbed is scattered back by leaf structures such as cell walls. It cites Virtanen et al. 2022, 'Chlorophyll does not reflect green light - how to correct a misconception'. So 'chlorophyll bounces green light back' is the misconception that paper describes.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "It soaks up mostly red and blue light and uses less of the green, so more green light bounces back out of the leaf. That's why leaves look green to us.",
+     "fix_ja": "おもに赤と青の光を吸収して、緑の光はあまり吸収しないんだ。だから緑の光が多く葉っぱからはね返ってきて、葉っぱは緑に見えるんだね。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Primary research (Virtanen, Constantinidou & Tyystjarvi 2022, J. Biol. Educ.) shows chlorophyll absorbs green poorly. The green light that is not absorbed is scattered back out by leaf structures; the pigment itself does not 'reflect' it. The fix keeps the simple idea and is accurate, and the ja matches."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Virtanen, Constantinidou and Tyystjärvi (Journal of Biological Education 56(5), 2022) show that chlorophyll does not reflect green light. It absorbs mainly red and blue and absorbs green poorly. Leaf structures, probably the cellulose cell walls, scatter the unabsorbed green light back out. The fix's wording, 'uses less of the green, so more green light bounces back out of the leaf', matches this and stays simple."
+    }
+   ]
+  },
+  {
+   "id": "reference:gd_plant:1",
+   "lesson": "gd_plant",
+   "where": "quiz 4",
+   "claim": "Chlorophyll bounces green light back / Chlorophyll uses mostly red and blue light and reflects green.",
+   "why": "This is the same issue as beat 3. The reference says chlorophyll absorbs little green light, and the leaf's structures scatter that green back. It does not say chlorophyll itself reflects green.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Answer: 'Chlorophyll absorbs little green light'. Explanation: 'Chlorophyll uses mostly red and blue light, so more green light bounces back to our eyes.'",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "This is the same point as beat 3. 'Chlorophyll absorbs little green light' is the accurate answer, and the new explanation matches the corrected beat."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "This is the same point as beat 3. The 2022 J. Biol. Educ. paper says leaf colour comes from chlorophyll absorbing blue and red, while the green is scattered back by leaf tissue, not reflected by chlorophyll. Answer: 'Chlorophyll absorbs little green light'. Explanation: 'more green light bounces back to our eyes'. Both are accurate."
+    }
+   ]
+  },
+  {
+   "id": "reference:gd_needs:0",
+   "lesson": "gd_needs",
+   "where": "beat 8",
+   "claim": "Phosphorus, the P, helps flowers and fruit form and gives seedlings a good start. Potassium, the K, builds strong roots and stems and helps the plant resist disease and dry spells.",
+   "why": "Sources disagree on which nutrient does what. Japanese Wikipedia (肥料) gives the Japanese convention: P is 実肥 (flowers and fruit) and K is 根肥 (roots). The RHS says P is 'needed for healthy root and shoot growth' and K is 'needed for flowering, fruiting and general hardiness'. English Wikipedia (Fertilizer) says P helps roots, flowers, seeds and fruit, and K helps strong stems, water movement, flowering and fruiting. All sources agree on N for leaves. For P and K they agree only on the wording in the fix. The hagoe/migoe/negoe nicknames in beat 9 are correct as Japanese terms.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Phosphorus, the P, helps roots, flowers and fruit form and gives seedlings a good start. Potassium, the K, keeps the whole plant tough, with strong stems, and helps it resist disease and dry spells.",
+     "fix_ja": "リン酸のPは、根や花や実が育つのを助けて、苗のスタートも助けるよ。カリのKは、茎をじょうぶにして株全体を強くし、病気や乾燥に負けない力をくれるんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "fix-wrong",
+     "fix": "Phosphorus, the P, helps roots and shoots get a good start and helps flowers and seeds form. Potassium, the K, helps flowers and fruit, keeps the whole plant tough, and helps it resist disease and dry spells.",
+     "fix_ja": "リン酸のPは、根や芽のスタートを助けて、花やたねができるのも助けるよ。カリのKは、花や実を助けて、株全体を丈夫にして、病気や乾燥に負けない力をくれるんだ。",
+     "why": "The original is not supported as written. The RHS says P supports 'healthy root and shoot growth', and that K supports 'flowering, fruiting and cold hardiness'; a potassium shortage 'causes poor flowering and fruiting'. The proposed fix gives roots to P, which is right, but it drops potassium's main role in flowers and fruit, the role the RHS stresses most. The root-food link for K is only the Japanese 根肥 nickname, which beat 9 already covers."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Phosphorus, the P, helps roots and shoots get a good start and helps flowers and seeds form. Potassium, the K, helps flowers and fruit, keeps stems strong, and helps the plant resist disease and dry spells.",
+     "fix_ja": "リン酸のPは、根や芽のスタートを助けて、花やたねができるのも助けるよ。カリのKは、花や実を助けて、茎を丈夫にして、病気や乾燥に負けない力をくれるんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:gd_needs:1",
+   "lesson": "gd_needs",
+   "where": "visual 7",
+   "claim": "K: potassium - strong roots, overall health",
+   "why": "Only the Japanese convention (根肥) ties potassium to roots. The RHS gives 'flowering, fruiting and general hardiness', and English Wikipedia gives 'strong stem growth'. 'Overall health' is supported by every source.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "K: potassium - strong stems, overall health",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The RHS links root growth to phosphorus, not potassium. It gives potassium flowering, fruiting and general hardiness, so 'overall health' is supported. Strong stems is the usual short phrase for K. 'Strong roots' for K comes only from the Japanese nickname convention."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The English sources tie K to strong stem growth, water movement and general plant health, and they tie root development to P. 'Strong stems, overall health' is the supported wording. Row 2 of this visual already gives P 'young roots'."
+    }
+   ]
+  },
+  {
+   "id": "reference:gd_needs:2",
+   "lesson": "gd_needs",
+   "where": "visual 8",
+   "claim": "Potassium: Strong roots",
+   "why": "Same issue as visual 7. English sources tie potassium to stems and general hardiness, not mainly to roots.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Potassium: Tough, strong stems",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "This is the same issue as visual 7. The RHS does not link potassium to roots. It names hardiness, flowering and fruiting, so 'Tough, strong stems' is a safe card fact."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Phosphorus, the P, helps roots and shoots get a good start and helps flowers and seeds form. Potassium, the K, helps flowers and fruit, keeps stems strong, and helps the plant resist disease and dry spells.",
+     "fix_ja": "リン酸のPは、根や芽のスタートを助けて、花やたねができるのも助けるよ。カリのKは、花や実を助けて、茎を丈夫にして、病気や乾燥に負けない力をくれるんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:gd_seeds:0",
+   "lesson": "gd_seeds",
+   "where": "ja 8",
+   "claim": "ダイコンやレタスの間引き菜は、サラダにするとおいしいよ。",
+   "why": "The English says 'radish', but the Japanese says ダイコン. Beat 3 of this lesson treats ラディッシュ (radish) and ダイコン (daikon) as two different crops, so the Japanese no longer says the same thing as the English.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "",
+     "fix_ja": "ラディッシュやレタスの間引き菜は、サラダにするとおいしいよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The English says radish, and beat 3 of this lesson uses ラディッシュ for radish and ダイコン for daikon as separate crops. So the ja should say ラディッシュ. The RHS also treats radish thinnings as salad leaves."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "ラディッシュやレタスの間引き菜は、サラダにするとおいしいよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:gd_plant:0",
+   "lesson": "gd_plant",
+   "where": "beat 8",
+   "claim": "Basil, sunflowers and marigolds are annuals.",
+   "why": "RHS: many types of basil are actually perennial but need so much warmth and sun that they are usually treated as annuals. Sunflowers are true annuals.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Basil, sunflowers and marigolds are grown as annuals.",
+     "fix_ja": "バジル、ヒマワリ、マリーゴールドは一年草として育てるよ。",
+     "why": "Wikipedia (Basil): 'Basil is an annual, or sometimes perennial, herb'; 'In temperate climates basil is treated as an annual plant' and it 'can be grown as a short-lived perennial or biennial in warmer horticultural zones'. The genus Tagetes (marigolds) also includes perennials. 'Grown as annuals' is accurate for all three."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Basil, sunflowers and marigolds are grown as annuals.",
+     "fix_ja": "バジル、ヒマワリ、マリーゴールドは一年草として育てるよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia (Basil) says basil is 'an annual, or sometimes perennial, herb', treated as an annual in temperate climates but grown as a short-lived perennial in warm zones. Sunflower (Helianthus annuus) is a true annual. Garden marigolds are grown as annuals, though Tagetes includes perennial species. 'Grown as annuals' is accurate for all three."
+    }
+   ]
+  },
+  {
+   "id": "official:gd_plant:1",
+   "lesson": "gd_plant",
+   "where": "visual 8",
+   "claim": "An annual (Basil card)",
+   "why": "RHS: many basils are perennial and are usually treated as annuals because they are tender.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Grown as an annual",
+     "fix_ja": "",
+     "why": "Same as the beat 8 flag. Wikipedia says basil is treated as an annual in temperate climates but can be a short-lived perennial in warm zones. The card's other fact, 'Dies at first frost', fits 'grown as an annual'."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Grown as an annual",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Basil is treated as an annual in temperate climates but can live as a short-lived perennial in warm climates. 'Grown as an annual' is accurate, and the card's second fact, 'Dies at first frost', still holds."
+    }
+   ]
+  },
+  {
+   "id": "official:gd_compost:2",
+   "lesson": "gd_compost",
+   "where": "beat 8",
+   "claim": "That takes anywhere from about two months to a year.",
+   "why": "EPA: a well-kept pile is ready in about three to five months, an untended one may take a year. RHS: compost can take between six months and two years. Neither supports two months as a typical minimum, and RHS goes beyond a year.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "That takes anywhere from a few months to a year or more.",
+     "fix_ja": "だいたい数か月から1年以上かかるんだ。",
+     "why": "Wikipedia (Compost): the process takes 'months', and cold composting 'can take up to a year'. Intensive hot methods can be much faster (Berkeley method, 18 days; ja.wikipedia's quick compost, about 6 weeks). RHS gives six months to two years. A vague 'few months to a year or more' fits every source. The original 'about two months to a year' cuts off the RHS upper range."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "That takes anywhere from a few months to a year or more.",
+     "fix_ja": "だいたい数か月から1年以上かかるんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "That takes anywhere from a few months to a year or more.",
+     "fix_ja": "だいたい数か月から1年以上かかるんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:gd_needs:0",
+   "lesson": "gd_needs",
+   "where": "beat 8",
+   "claim": "Phosphorus, the P, helps flowers and fruit form and gives seedlings a good start. Potassium, the K, builds strong roots and stems and helps the plant resist disease and dry spells.",
+   "why": "Sources split the roles differently. The RHS says phosphorus is 'needed for healthy root and shoot growth' and potassium is 'needed for flowering, fruiting and general hardiness'. The Japanese convention (K = negoe, root fertilizer; P = migoe, fruit fertilizer) matches the lesson. As written, the lesson leaves out potassium's main role in flowers and fruit.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Phosphorus, the P, helps roots, flowers and fruit form and gives seedlings a good start. Potassium, the K, keeps the whole plant tough, with strong stems, and helps it resist disease and dry spells.",
+     "fix_ja": "リン酸のPは、根や花や実が育つのを助けて、苗のスタートも助けるよ。カリのKは、茎をじょうぶにして株全体を強くし、病気や乾燥に負けない力をくれるんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "This matches the RHS wording: P supports 'healthy root and shoot growth', and K supports 'flowering, fruiting and cold hardiness'. A K shortage causes poor flowering and fruiting, and potash-rich feeds 'promote cropping and flowering'. The Japanese nicknames in beat 9 can stay, presented as nicknames."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Phosphorus, the P, helps roots and shoots get a good start and helps flowers and seeds form. Potassium, the K, helps flowers and fruit, keeps stems strong, and helps the plant resist disease and dry spells.",
+     "fix_ja": "リン酸のPは、根や芽のスタートを助けて、花やたねができるのも助けるよ。カリのKは、花や実を助けて、茎を丈夫にして、病気や乾燥に負けない力をくれるんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:gd_compost:0",
+   "lesson": "gd_compost",
+   "where": "beat 8",
+   "claim": "That takes anywhere from about two months to a year.",
+   "why": "The EPA says a well-kept pile is ready in about three to five months and an untended one may take a year. The RHS says garden compost can take six months to two years. Neither supports two months as a typical minimum, and the RHS goes past one year.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "That takes anywhere from a few months to a year or more.",
+     "fix_ja": "だいたい数か月から1年以上かかるんだ。",
+     "why": "Duplicate of official:gd_compost:2. Wikipedia says composting takes 'months', and cold composting 'up to a year'. RHS says up to two years. The wider wording fits all sources."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "That takes anywhere from a few months to a year or more.",
+     "fix_ja": "だいたい数か月から1年以上かかるんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "That takes anywhere from a few months to a year or more.",
+     "fix_ja": "だいたい数か月から1年以上かかるんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:gd_seeds:0",
+   "lesson": "gd_seeds",
+   "where": "ja 8",
+   "claim": "ダイコンやレタスの間引き菜は、サラダにするとおいしいよ。",
+   "why": "The English says 'radish' (in this lesson, beat 3 uses ラディッシュ for radish and ダイコン for daikon as separate crops), but the Japanese says ダイコン. The two lines do not say the same thing.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "ラディッシュやレタスの間引き菜は、サラダにするとおいしいよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "This duplicates reference:gd_seeds:0. The ja must say ラディッシュ to match the English 'radish' and the lesson's own split between radish and daikon in beat 3."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "",
+     "fix_ja": "ラディッシュやレタスの間引き菜は、サラダにするとおいしいよ。",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "id": "official:gd_compost:0",
+   "lesson": "gd_compost",
+   "where": "beat 7",
+   "claim": "Turn the pile every week or two to add air.",
+   "why": "RHS advises turning compost several times a year (or forking it through every few months) and says it still works if you can't; EPA says turn it 'occasionally' / 'from time to time'. Weekly turning is one hot-composting method, not the general rule.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Turn the pile now and then to add air; the more often you turn it, the faster it works.",
+     "fix_ja": "ときどき山をかき混ぜて、空気を入れよう。よく混ぜるほど、早く分解が進むよ。",
+     "why": "Wikipedia (Compost) shows that turning schedules vary widely. The Berkeley hot method 'needs turning every two days', while 'Turning is not necessary with cold composting', which 'can take up to a year'. Every week or two is one common schedule, not a general rule. The fix is accurate and matches the link between turning and speed."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Turn the pile now and then to add air; the more often you turn it, the faster it works.",
+     "fix_ja": "ときどき山をかき混ぜて、空気を入れよう。よく混ぜるほど、早く分解が進むよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Beat 7 is about a big, active hot pile, and university extension guidance for that method recommends frequent turning. Utah State Extension says weekly turning can finish compost in 1-2 months. UC Master Gardeners say a pile turned weekly takes 6-8 weeks. Penn State says to turn frequently in the first 3-4 weeks. Illinois says turning every 2-4 weeks speeds things up. 'Every week or two' is standard advice for a hot pile, not an error. A cold pile also works without turning, but the beat is about speeding a busy pile."
+    }
+   ]
+  },
+  {
+   "id": "official:gd_compost:1",
+   "lesson": "gd_compost",
+   "where": "visual 6",
+   "claim": "every week or two, for air",
+   "why": "Same as beat 7: RHS says several times a year; EPA says occasionally.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "now and then, for air",
+     "fix_ja": "",
+     "why": "Same reasoning as beat 7: Wikipedia gives turning schedules from every two days to none at all for cold piles."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "now and then, for air",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same as beat 7. University extension guides (Utah State, UC Master Gardeners, Penn State) recommend turning an active pile about weekly to speed composting. The label is accurate for the hot-pile method the lesson describes."
+    }
+   ]
+  },
+  {
+   "id": "official:gd_seeds:0",
+   "lesson": "gd_seeds",
+   "where": "beat 9",
+   "claim": "Over about 7 to 14 days, set them outside a little longer each day",
+   "why": "RHS says hardening off typically takes two to three weeks (longer if plants were raised somewhere warm); many US guides say 7-14 days. Sources disagree, so a wider range is safer.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Over about one to three weeks, set them outside a little longer each day, so they get used to sun, wind and cold.",
+     "fix_ja": "1〜3週間くらいかけて、毎日少しずつ長く外に出して、日光や風や寒さに慣れさせるんだ。",
+     "why": "Sources disagree. The RHS says hardening off 'takes two to three weeks, but the warmer the initial growing conditions, the longer'. The Old Farmer's Almanac gives about a week to 14 days. Wikipedia (Transplanting) gives no length. 'One to three weeks' covers both. The visual timeline (Day 1-2 ... Day 10+) still fits."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Over about one to three weeks, set them outside a little longer each day, so they get used to sun, wind and cold.",
+     "fix_ja": "1〜3週間くらいかけて、毎日少しずつ長く外に出して、日光や風や寒さに慣れさせるんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "University extension sources support 'about 7 to 14 days'. SDSU Extension says to harden plants over 7 to 14 days. Nebraska (UNL) and Nevada Extension give 7-10 days, and Michigan State says to start 7-10 days before the frost-free date. The RHS figure of 2-3 weeks is longer advice for a cooler climate, but the lesson's 'about 7 to 14 days' is well supported and not wrong."
+    }
+   ]
+  },
+  {
+   "id": "official:gd_seeds:1",
+   "lesson": "gd_seeds",
+   "where": "quiz 5",
+   "claim": "A week or two of gradual outdoor time prevents shock.",
+   "why": "RHS gives two to three weeks for hardening off.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "One to three weeks of gradual outdoor time prevents shock.",
+     "fix_ja": "",
+     "why": "Same as beat 9: RHS gives two to three weeks, the Almanac one to two weeks, so 'one to three weeks' fits both."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "One to three weeks of gradual outdoor time prevents shock.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same as beat 9. Extension services (SDSU 7-14 days, UNL and Nevada 7-10 days) support 'a week or two' of gradual outdoor exposure."
+    }
+   ]
+  }
+ ]
+}

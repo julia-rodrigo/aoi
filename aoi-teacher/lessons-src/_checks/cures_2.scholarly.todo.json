@@ -1,0 +1,67 @@
+{
+ "file": "cures_2",
+ "role": "scholarly",
+ "flags": [
+  {
+   "where": "beat 5",
+   "claim": "a stout pit viper up to about 80 cm long",
+   "verdict": "unclear",
+   "why": "Minor point. Japanese Wikipedia gives a maximum total length of 80 cm, but English Wikipedia (citing Gumprecht et al., Asian Pitvipers) says mature adults are 45-81 cm and the longest recorded was 91 cm. So 80 cm is a typical upper size, not the absolute maximum. The Japanese 'クサリヘビ科' (viper family) is also less specific than the English 'pit viper'.",
+   "fix": "Japan's mamushi, Gloydius blomhoffii, is a stout pit viper, usually about 45 to 80 cm long, found on Hokkaido, Honshu, Shikoku and Kyushu.",
+   "fix_ja": "日本のニホンマムシは、ずんぐりしたマムシのなかまのヘビで、長さはふつう45センチから80センチくらい。北海道、本州、四国、九州にいるよ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gloydius_blomhoffii",
+    "https://ja.wikipedia.org/wiki/ニホンマムシ"
+   ],
+   "id": "reference:pq_antiv:0",
+   "role": "reference",
+   "lesson": "pq_antiv"
+  },
+  {
+   "where": "visual 5",
+   "claim": "Pit viper, ≤80 cm",
+   "verdict": "unclear",
+   "why": "Same as beat 5: 80 cm is a typical upper size, not a hard maximum. English Wikipedia records a 91 cm specimen.",
+   "fix": "Pit viper, ~45-80 cm",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gloydius_blomhoffii"
+   ],
+   "id": "reference:pq_antiv:1",
+   "role": "reference",
+   "lesson": "pq_antiv"
+  },
+  {
+   "where": "beat 8",
+   "claim": "Habu bites have fallen sharply, from about 300 a year in the 1970s to about 100 in the 1990s and fewer than 30 by 2015.",
+   "verdict": "unclear",
+   "why": "The figures fit Okinawa Prefecture only. Okinawa Prefecture's 2015 report counts 23 habu (Protobothrops flavoviridis) bites that year. But the habu also lives in the Amami Islands, where Kagoshima Prefecture counted 44 bites in FY2015 and still about 40 a year now. So all habu bites together were well over 30 in 2015, even though the lesson presents the numbers as the total for the habu.",
+   "fix": "In Okinawa, habu bites have fallen sharply, from about 300 a year in the 1970s to about 100 in the 1990s and fewer than 30 by 2015. Thanks to antivenom, deaths are now very rare.",
+   "fix_ja": "沖縄県では、ハブにかまれる人は大きく減ったんだ。1970年代は年に約300人、1990年代は約100人、2015年には30人未満になったよ。血清のおかげで、今では亡くなる人はとても少ないんだ。",
+   "sources": [
+    "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/005/058/h27kousyou.pdf",
+    "https://www.pref.okinawa.jp/kurashikankyo/petgaiju/1018721/1005049/1005058.html",
+    "https://www.pref.kagoshima.jp/aq04/chiiki/oshima/kurashi/habu-joho.html",
+    "https://www.pref.kagoshima.jp/aq03/documents/69716_20190325112449-1.pdf"
+   ],
+   "id": "official:pq_antiv:0",
+   "role": "official",
+   "lesson": "pq_antiv"
+  },
+  {
+   "where": "visual 8",
+   "claim": "Habu bites per year",
+   "verdict": "unclear",
+   "why": "The bar values (~300, ~100, <30) are Okinawa Prefecture figures. The Amami Islands (Kagoshima) had a further 44 bites in FY2015, so the chart needs to say which region it covers.",
+   "fix": "Habu bites per year in Okinawa",
+   "fix_ja": "",
+   "sources": [
+    "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/005/058/h27kousyou.pdf",
+    "https://www.pref.kagoshima.jp/aq03/documents/69716_20190325112449-1.pdf"
+   ],
+   "id": "official:pq_antiv:1",
+   "role": "official",
+   "lesson": "pq_antiv"
+  }
+ ]
+}

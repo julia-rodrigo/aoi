@@ -1,0 +1,52 @@
+{
+ "file": "cures_2",
+ "role": "reference",
+ "flags": [
+  {
+   "where": "beat 8",
+   "claim": "Habu bites have fallen sharply, from about 300 a year in the 1970s to about 100 in the 1990s and fewer than 30 by 2015.",
+   "verdict": "unclear",
+   "why": "The figures fit Okinawa Prefecture only. Okinawa Prefecture's 2015 report counts 23 habu (Protobothrops flavoviridis) bites that year. But the habu also lives in the Amami Islands, where Kagoshima Prefecture counted 44 bites in FY2015 and still about 40 a year now. So all habu bites together were well over 30 in 2015, even though the lesson presents the numbers as the total for the habu.",
+   "fix": "In Okinawa, habu bites have fallen sharply, from about 300 a year in the 1970s to about 100 in the 1990s and fewer than 30 by 2015. Thanks to antivenom, deaths are now very rare.",
+   "fix_ja": "沖縄県では、ハブにかまれる人は大きく減ったんだ。1970年代は年に約300人、1990年代は約100人、2015年には30人未満になったよ。血清のおかげで、今では亡くなる人はとても少ないんだ。",
+   "sources": [
+    "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/005/058/h27kousyou.pdf",
+    "https://www.pref.okinawa.jp/kurashikankyo/petgaiju/1018721/1005049/1005058.html",
+    "https://www.pref.kagoshima.jp/aq04/chiiki/oshima/kurashi/habu-joho.html",
+    "https://www.pref.kagoshima.jp/aq03/documents/69716_20190325112449-1.pdf"
+   ],
+   "id": "official:pq_antiv:0",
+   "role": "official",
+   "lesson": "pq_antiv"
+  },
+  {
+   "where": "visual 8",
+   "claim": "Habu bites per year",
+   "verdict": "unclear",
+   "why": "The bar values (~300, ~100, <30) are Okinawa Prefecture figures. The Amami Islands (Kagoshima) had a further 44 bites in FY2015, so the chart needs to say which region it covers.",
+   "fix": "Habu bites per year in Okinawa",
+   "fix_ja": "",
+   "sources": [
+    "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/005/058/h27kousyou.pdf",
+    "https://www.pref.kagoshima.jp/aq03/documents/69716_20190325112449-1.pdf"
+   ],
+   "id": "official:pq_antiv:1",
+   "role": "official",
+   "lesson": "pq_antiv"
+  },
+  {
+   "where": "beat 9",
+   "claim": "Its 2019 strategy aims to halve deaths and disabilities by 2030, mainly through safe, affordable antivenom.",
+   "verdict": "unclear",
+   "why": "WHO says the 50% reduction target is to be reached through four equal objectives: empowering and engaging communities, ensuring safe and effective treatment, strengthening health systems, and increasing partnerships. Antivenom is part of one of them, but WHO does not call it the main route.",
+   "fix": "Its 2019 strategy aims to halve deaths and disabilities by 2030, by helping communities, getting safe, effective treatment like antivenom to people, and making health systems stronger.",
+   "fix_ja": "2019年の戦略では、2030年までに死亡と後遺症を半分にすることをめざしているよ。そのために、地域の人たちを支えたり、血清のような安全で効く治療を届けたり、医療のしくみを強くしたりしているんだ。",
+   "sources": [
+    "https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming"
+   ],
+   "id": "scholarly:pq_antiv:0",
+   "role": "scholarly",
+   "lesson": "pq_antiv"
+  }
+ ]
+}

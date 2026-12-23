@@ -1,0 +1,162 @@
+{
+ "file": "cures_2",
+ "agreed": [
+  {
+   "id": "reference:pq_antiv:1",
+   "lesson": "pq_antiv",
+   "where": "visual 5",
+   "claim": "Pit viper, ≤80 cm",
+   "why": "Same as beat 5: 80 cm is a typical upper size, not a hard maximum. English Wikipedia records a 91 cm specimen.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Pit viper, ~45-80 cm",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "fix-wrong",
+     "fix": "Pit viper, ~40-60 cm",
+     "fix_ja": "",
+     "why": "The Ministry of the Environment gives the usual total length as about 40-60 cm, so '~45-80 cm' overstates the typical size."
+    },
+    {
+     "role": "scholarly",
+     "vote": "fix-wrong",
+     "fix": "Pit viper, up to ~80 cm",
+     "fix_ja": "",
+     "why": "The '≤' sign states a hard maximum, and a 91 cm individual has been recorded, so '≤80 cm' is slightly too strict. The proposed '~45-80 cm' would wrongly suggest that typical adults reach 80 cm, when most are about 40-65 cm (about 60 cm in the Hifumi et al. review). 'Up to ~80 cm' matches beat 5 and is still accurate."
+    }
+   ]
+  },
+  {
+   "id": "official:pq_antiv:0",
+   "lesson": "pq_antiv",
+   "where": "beat 8",
+   "claim": "Habu bites have fallen sharply, from about 300 a year in the 1970s to about 100 in the 1990s and fewer than 30 by 2015.",
+   "why": "The figures fit Okinawa Prefecture only. Okinawa Prefecture's 2015 report counts 23 habu (Protobothrops flavoviridis) bites that year. But the habu also lives in the Amami Islands, where Kagoshima Prefecture counted 44 bites in FY2015 and still about 40 a year now. So all habu bites together were well over 30 in 2015, even though the lesson presents the numbers as the total for the habu.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Japanese Wikipedia (citing the IUCN Red List assessment) gives the same series (about 300 a year in the 1970s, about 100 in the 1990s, fewer than 30 in 2015) but without naming a region. Kagoshima Prefecture counted 44 habu bites in the Amami Islands in FY2015 alone and still about 40 a year, so the species-wide total in 2015 was well over 30. The fewer-than-30 figure only fits Okinawa Prefecture, so limiting the sentence to Okinawa is correct."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "In Okinawa, habu bites have fallen sharply, from about 300 a year in the 1970s to about 100 in the 1990s and fewer than 30 by 2015. Thanks to antivenom, deaths are now very rare.",
+     "fix_ja": "沖縄県では、ハブにかまれる人は大きく減ったんだ。1970年代は年に約300人、1990年代は約100人、2015年には30人未満になったよ。血清のおかげで、今では亡くなる人はとても少ないんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The habu (Protobothrops flavoviridis) lives in both Okinawa and the Amami Islands. A 2015 peer-reviewed review (Hifumi et al., J Intensive Care) gives about 100 habu bites a year for Japan as a whole. That is far above 30, so 'fewer than 30 by 2015' is true only for Okinawa Prefecture (23 habu bites in 2015). Saying 'In Okinawa' fixes this. Okinawa's own figures match the rest: over 400 bites a year before 1972, falling to 30-60 a year for all species in 2006-2015."
+    }
+   ]
+  },
+  {
+   "id": "official:pq_antiv:1",
+   "lesson": "pq_antiv",
+   "where": "visual 8",
+   "claim": "Habu bites per year",
+   "why": "The bar values (~300, ~100, <30) are Okinawa Prefecture figures. The Amami Islands (Kagoshima) had a further 44 bites in FY2015, so the chart needs to say which region it covers.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same issue as the beat. The bar values only fit Okinawa Prefecture because Amami (Kagoshima) had a further 44 bites in FY2015, so the chart title should name Okinawa."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Habu bites per year in Okinawa",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The bar values are Okinawa Prefecture figures. Japan-wide habu bites were about 100 a year around 2015 (Hifumi et al. 2015), so the chart title should name Okinawa."
+    }
+   ]
+  },
+  {
+   "id": "scholarly:pq_antiv:0",
+   "lesson": "pq_antiv",
+   "where": "beat 9",
+   "claim": "Its 2019 strategy aims to halve deaths and disabilities by 2030, mainly through safe, affordable antivenom.",
+   "why": "WHO says the 50% reduction target is to be reached through four equal objectives: empowering and engaging communities, ensuring safe and effective treatment, strengthening health systems, and increasing partnerships. Antivenom is part of one of them, but WHO does not call it the main route.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The WHO fact sheet says the 50% cut in deaths and disability by 2030 will be reached through four key objectives: empower and engage communities, ensure safe and effective treatment, strengthen health systems, and increase partnerships, coordination and resources. Antivenom falls under one of these and is not called the main route. The fix matches what WHO says."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "WHO's fact sheet says the 50% reduction by 2030 'will be achieved through four key objectives: empower and engage communities; ensure safe, effective treatment; strengthen health systems; increase partnerships, coordination and resources.' Antivenom is not named as the main route. The suggested English and Japanese fixes match this."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Its 2019 strategy aims to halve deaths and disabilities by 2030, by helping communities, getting safe, effective treatment like antivenom to people, and making health systems stronger.",
+     "fix_ja": "2019年の戦略では、2030年までに死亡と後遺症を半分にすることをめざしているよ。そのために、地域の人たちを支えたり、血清のような安全で効く治療を届けたり、医療のしくみを強くしたりしているんだ。",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "id": "reference:pq_antiv:0",
+   "lesson": "pq_antiv",
+   "where": "beat 5",
+   "claim": "a stout pit viper up to about 80 cm long",
+   "why": "Minor point. Japanese Wikipedia gives a maximum total length of 80 cm, but English Wikipedia (citing Gumprecht et al., Asian Pitvipers) says mature adults are 45-81 cm and the longest recorded was 91 cm. So 80 cm is a typical upper size, not the absolute maximum. The Japanese 'クサリヘビ科' (viper family) is also less specific than the English 'pit viper'.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Japan's mamushi, Gloydius blomhoffii, is a stout pit viper, usually about 45 to 80 cm long, found on Hokkaido, Honshu, Shikoku and Kyushu.",
+     "fix_ja": "日本のニホンマムシは、ずんぐりしたマムシのなかまのヘビで、長さはふつう45センチから80センチくらい。北海道、本州、四国、九州にいるよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "fix-wrong",
+     "fix": "Japan's mamushi, Gloydius blomhoffii, is a stout pit viper, usually about 40 to 60 cm long, found on Hokkaido, Honshu, Shikoku and Kyushu.",
+     "fix_ja": "日本のニホンマムシは、ずんぐりしたマムシのなかまのヘビで、長さはふつう40センチから60センチくらい。北海道、本州、四国、九州にいるよ。",
+     "why": "Japan's Ministry of the Environment gives the mamushi's total length as about 40-60 cm (Kyoto Prefecture's Red Data Book and Kobe City's warning page give the same range, per search results). 'Up to about 80 cm' is a rare upper extreme, not a typical size. The suggested 'usually about 45 to 80 cm' overstates the normal size, so the fix should use the official 40-60 cm range. 'Pit viper' is correct. The Japanese 'クサリヘビ科' (viper family) is also correct, just less specific."
+    },
+    {
+     "role": "scholarly",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "'Up to about 80 cm' is a fair upper size. A peer-reviewed review calls the mamushi a small snake of about 60 cm, and field guides give 40-65 cm for typical adults. About 80 cm is the usual maximum, and the 91 cm record is a single outlier, so 'about' covers it. The proposed fix makes things worse: 'usually about 45 to 80 cm' overstates the normal size, because most adults are 40-65 cm. If the beat is changed at all, use 'usually about 40 to 65 cm long, rarely up to about 80 cm'. The Japanese 'クサリヘビ科' (viper family) is correct, just less specific than 'pit viper', so the meaning is not changed."
+    }
+   ]
+  }
+ ]
+}

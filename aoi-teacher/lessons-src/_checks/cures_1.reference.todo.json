@@ -1,0 +1,268 @@
+{
+ "file": "cures_1",
+ "role": "reference",
+ "flags": [
+  {
+   "where": "beat 4",
+   "claim": "In 2023 there were 14,906, the most since the current counting system began in 1999.",
+   "verdict": "wrong",
+   "why": "14,906 was the early (preliminary) count. MHLW's chart, based on the confirmed annual report figures for 2010-2024, gives 2023 as 9,710 men + 5,345 women = 15,055. It is still the highest since 1999.",
+   "fix": "In 2023 there were 15,055, the most since the current counting system began in 1999.",
+   "fix_ja": "2023年は1万5055人で、1999年に今の集計方法になってから最多になったよ。",
+   "sources": [
+    "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/seikansenshou/syphilis.html",
+    "https://www.mhlw.go.jp/content/10900000/001350776.png"
+   ],
+   "id": "official:pq_syph:0",
+   "role": "official",
+   "lesson": "pq_syph"
+  },
+  {
+   "where": "visual 4",
+   "claim": "['2022', 10000, '10,000+'], ['2023', 14906, '14,906'], ['2024 (preliminary)', 14663, '14,663']",
+   "verdict": "wrong",
+   "why": "MHLW gives confirmed figures for 2010-2024: 2010 = 621, 2022 = 13,221, 2023 = 15,055, 2024 = 14,829. The 2024 figure is no longer preliminary, and the 2022 bar drawn at 10,000 understates the real 13,221. (The preliminary figure for 2025 is about 13,530.)",
+   "fix": "Bars: 2010 = 621 (~600); 2022 = 13,221; 2023 = 15,055; 2024 = 14,829 (drop the 'preliminary' tag).",
+   "fix_ja": "",
+   "sources": [
+    "https://www.mhlw.go.jp/content/10900000/001350776.png",
+    "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/seikansenshou/syphilis.html"
+   ],
+   "id": "official:pq_syph:1",
+   "role": "official",
+   "lesson": "pq_syph"
+  },
+  {
+   "where": "quiz 5",
+   "claim": "How many syphilis cases did Japan report in 2023, a record? ... 14,906",
+   "verdict": "wrong",
+   "why": "The confirmed 2023 total is 15,055 (MHLW). 14,906 was the preliminary weekly-report count.",
+   "fix": "Correct answer '15,055'; change the distractors to fit (e.g. 'about 600', '1,505', '150,550').",
+   "fix_ja": "",
+   "sources": [
+    "https://www.mhlw.go.jp/content/10900000/001350776.png",
+    "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/seikansenshou/syphilis.html"
+   ],
+   "id": "official:pq_syph:2",
+   "role": "official",
+   "lesson": "pq_syph"
+  },
+  {
+   "where": "beat 4",
+   "claim": "In Japan, public health centres, called hokenjo, offer syphilis tests free and anonymously.",
+   "verdict": "unclear",
+   "why": "MHLW says only that in some areas, hokenjo and similar centres offer free, anonymous testing. Not every hokenjo does.",
+   "fix": "In Japan, many public health centres, called hokenjo, offer free, anonymous syphilis tests.",
+   "fix_ja": "日本では、地域によって保健所などで梅毒の検査を無料・匿名で受けられるよ。",
+   "sources": [
+    "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/syphilis_qa.html"
+   ],
+   "id": "official:pq_syphrx:0",
+   "role": "official",
+   "lesson": "pq_syphrx"
+  },
+  {
+   "where": "quiz 3",
+   "claim": "Hokenjo offer free, anonymous tests.",
+   "verdict": "unclear",
+   "why": "MHLW: free, anonymous testing is available at hokenjo and similar centres in some areas, not everywhere.",
+   "fix": "Many hokenjo offer free, anonymous tests.",
+   "fix_ja": "",
+   "sources": [
+    "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/syphilis_qa.html"
+   ],
+   "id": "official:pq_syphrx:1",
+   "role": "official",
+   "lesson": "pq_syphrx"
+  },
+  {
+   "where": "beat 6",
+   "claim": "It was called hekiso, after its blue colour, and by 1948 Japan made all it needed.",
+   "verdict": "unclear",
+   "why": "The drug was not blue; the 碧 ('blue-green') in hekiso most likely refers to the blue mould (青カビ) it came from, but I found no official source for the name's origin. I also could not confirm 'by 1948 Japan made all it needed'. Japanese sources say wartime output stayed tiny, and mass production by Japanese firms began in 1946 under occupation guidance, spreading through hospitals from 1947.",
+   "fix": "It was called hekiso ('blue-green substance'), after the blue mould. After the war, Japanese firms began mass-producing penicillin in 1946.",
+   "fix_ja": "青カビにちなんで、碧素と呼ばれたよ。戦後の1946年からは、日本の製薬会社が大量生産を始めたんだ。",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/ペニシリン"
+   ],
+   "id": "official:pq_pen:0",
+   "role": "official",
+   "lesson": "pq_pen"
+  },
+  {
+   "where": "beat 3",
+   "claim": "Estimates say it killed up to 300 million people in the 20th century alone.",
+   "verdict": "unclear",
+   "why": "WHO says smallpox killed 300 million people in the 20th century, and CDC says more than 300 million. Some estimates go up to 500 million. So 300 million is a floor, not an upper limit ('up to').",
+   "fix": "Estimates say it killed about 300 million people in the 20th century alone.",
+   "fix_ja": "20世紀だけで、およそ3億人が亡くなったと推定されているんだ。",
+   "sources": [
+    "https://www.who.int/news/item/08-05-2020-commemorating-smallpox-eradication-a-legacy-of-hope-for-covid-19-and-other-diseases",
+    "https://www.cdc.gov/smallpox/about/history.html"
+   ],
+   "id": "official:pq_pox:0",
+   "role": "official",
+   "lesson": "pq_pox"
+  },
+  {
+   "where": "visual 3",
+   "claim": "up to 300 million deaths in the 1900s",
+   "verdict": "unclear",
+   "why": "WHO gives 300 million and CDC more than 300 million for the 20th century, so 'up to' understates it.",
+   "fix": "about 300 million deaths in the 1900s",
+   "fix_ja": "",
+   "sources": [
+    "https://www.who.int/news/item/08-05-2020-commemorating-smallpox-eradication-a-legacy-of-hope-for-covid-19-and-other-diseases"
+   ],
+   "id": "official:pq_pox:1",
+   "role": "official",
+   "lesson": "pq_pox"
+  },
+  {
+   "where": "beat 5",
+   "claim": "It seems to have begun in China around the 1500s, by blowing powdered scabs into the nose.",
+   "verdict": "unclear",
+   "why": "WHO says written accounts from the mid-1500s describe insufflation in China. It adds that variolation was also practised in India and Africa, may be centuries older, and some sources date it to 200 BCE. The written record starts in the 1500s, but the practice itself may not have.",
+   "fix": "Written accounts from China in the mid-1500s describe blowing powdered scabs into the nose, and similar methods were used in India and Africa.",
+   "fix_ja": "1500年代半ばの中国の記録には、かさぶたの粉を鼻に吹きこむ方法が書かれているよ。インドやアフリカでも似た方法が使われていたんだ。",
+   "sources": [
+    "https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination"
+   ],
+   "id": "official:pq_pox:2",
+   "role": "official",
+   "lesson": "pq_pox"
+  },
+  {
+   "where": "beat 9",
+   "claim": "when the Dutch doctor Otto Mohnike vaccinated children in Nagasaki",
+   "verdict": "wrong",
+   "why": "The National Diet Library describes Mohnike as 'a German doctor who served as a Dutch factory doctor in Deshima, Nagasaki'. He was German, working for the Dutch trading post.",
+   "fix": "when Otto Mohnike, a German doctor at the Dutch trading post, vaccinated children in Nagasaki.",
+   "fix_ja": "オランダ商館のドイツ人医師オットー・モーニッケが長崎で子どもたちに種痘をしたんだ。",
+   "sources": [
+    "https://www.ndl.go.jp/kaleido/e/entry/11/1.html",
+    "https://ja.wikipedia.org/wiki/天然痘"
+   ],
+   "id": "official:pq_pox:3",
+   "role": "official",
+   "lesson": "pq_pox"
+  },
+  {
+   "where": "ja 9",
+   "claim": "オランダ人医師のオットー・モーニッケ",
+   "verdict": "wrong",
+   "why": "Mohnike was a German doctor serving the Dutch trading post at Dejima (NDL).",
+   "fix": "Otto Mohnike, a German doctor at the Dutch trading post",
+   "fix_ja": "オランダ商館のドイツ人医師オットー・モーニッケ",
+   "sources": [
+    "https://www.ndl.go.jp/kaleido/e/entry/11/1.html"
+   ],
+   "id": "official:pq_pox:4",
+   "role": "official",
+   "lesson": "pq_pox"
+  },
+  {
+   "where": "beat 1",
+   "claim": "As late as 1967, WHO estimated that 15 million people caught smallpox in a single year.",
+   "verdict": "unclear",
+   "why": "The usual estimate for 1967 (Henderson/WHO programme figures, cited in an NIH Bookshelf chapter) is a range of 10 to 15 million cases, so 15 million is the top of the range. I could not find a WHO page giving a single 15 million figure.",
+   "fix": "As late as 1967, an estimated 10 to 15 million people caught smallpox in a single year.",
+   "fix_ja": "1967年になっても、1年に1000万から1500万人が天然痘にかかっていたと推定されているんだ。",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK7294/",
+    "https://www.who.int/health-topics/smallpox"
+   ],
+   "id": "official:pq_erad:0",
+   "role": "official",
+   "lesson": "pq_erad"
+  },
+  {
+   "where": "visual 1",
+   "claim": "15M smallpox cases in 1967",
+   "verdict": "unclear",
+   "why": "The estimate is a range, 10 to 15 million (NIH Bookshelf, Henderson).",
+   "fix": "big: '10-15M', label: 'smallpox cases in 1967'",
+   "fix_ja": "",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK7294/"
+   ],
+   "id": "official:pq_erad:1",
+   "role": "official",
+   "lesson": "pq_erad"
+  },
+  {
+   "where": "visual 1",
+   "claim": "Treponema pallidum card: jp \"梅毒\" (baidoku, ばいどく)",
+   "verdict": "wrong",
+   "why": "The card names the germ Treponema pallidum, but 梅毒 means the disease syphilis. The Japanese name of the bacterium is 梅毒トレポネーマ.",
+   "fix": "Card Japanese label: 梅毒トレポネーマ (baidoku toreponēma, ばいどくトレポネーマ)",
+   "fix_ja": "梅毒トレポネーマ",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/%E6%A2%85%E6%AF%92",
+    "https://www.msdmanuals.com/professional/infectious-diseases/sexually-transmitted-infections-stis/syphilis"
+   ],
+   "id": "scholarly:pq_syph:0",
+   "role": "scholarly",
+   "lesson": "pq_syph"
+  },
+  {
+   "where": "beat 6",
+   "claim": "It was called hekiso, after its blue colour",
+   "verdict": "unclear",
+   "why": "Japanese accounts confirm the wartime drug was named 碧素 (hekiso), but none I could check says it was named for the colour of the drug itself; 碧 means blue-green, and the name is usually linked to the blue-green (aokabi) mould it came from. Only a secondary encyclopedia line says 'after its blue colour'.",
+   "fix": "It was called hekiso, meaning 'blue-green substance', a name linked to the blue-green mould, and by 1948 Japan made all it needed.",
+   "fix_ja": "「碧素」と呼ばれたよ。青緑色を意味する「碧」の字は、青カビにちなんだものなんだ。1948年には、日本は必要な分を全部自分でつくれるようになったんだ。",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/%E3%83%9A%E3%83%8B%E3%82%B7%E3%83%AA%E3%83%B3",
+    "https://en.wikipedia.org/wiki/History_of_penicillin"
+   ],
+   "id": "scholarly:pq_pen:0",
+   "role": "scholarly",
+   "lesson": "pq_pen"
+  },
+  {
+   "where": "beat 5",
+   "claim": "It seems to have begun in China around the 1500s, by blowing powdered scabs into the nose.",
+   "verdict": "unclear",
+   "why": "WHO says the oldest written accounts of nasal insufflation in China date from the mid-1500s, but variolation was also practised in India and Africa, and some sources place it much earlier (even 200 BCE). Riedel's review says it was likely practised in Africa, India and China long before the 18th century. So the oldest clear record is Chinese, but where it began is unknown.",
+   "fix": "The oldest clear records come from China in the mid-1500s, where powdered scabs were blown into the nose. Similar methods were used in India and Africa.",
+   "fix_ja": "はっきりした記録でいちばん古いのは1500年代半ばの中国で、かさぶたの粉を鼻に吹きこむ方法だったよ。インドやアフリカでも似た方法が使われていたんだ。",
+   "sources": [
+    "https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1200696/"
+   ],
+   "id": "scholarly:pq_pox:0",
+   "role": "scholarly",
+   "lesson": "pq_pox"
+  },
+  {
+   "where": "visual 7",
+   "claim": "James Phipps: First vaccinated",
+   "verdict": "unclear",
+   "why": "Phipps was Jenner's first test case in 1796, but Riedel's review documents that farmer Benjamin Jesty deliberately gave cowpox to his wife and two sons in 1774. Phipps was not literally the first person ever given cowpox to prevent smallpox.",
+   "fix": "Jenner's first test case",
+   "fix_ja": "",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1200696/"
+   ],
+   "id": "scholarly:pq_pox:1",
+   "role": "scholarly",
+   "lesson": "pq_pox"
+  },
+  {
+   "where": "beat 9",
+   "claim": "the Dutch doctor Otto Mohnike",
+   "verdict": "wrong",
+   "why": "Otto Mohnike (1814-1887) was a German doctor, born in Stralsund, who served as physician to the Dutch trading post at Dejima. He was not Dutch.",
+   "fix": "Cowpox vaccine reached Japan in 1849, when Otto Mohnike, the German-born doctor at the Dutch trading post, vaccinated children in Nagasaki.",
+   "fix_ja": "牛痘のワクチンが日本に届いたのは1849年で、オランダ商館のドイツ生まれの医師オットー・モーニッケが長崎で子どもたちに種痘をしたんだ。",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%83%E3%83%88%E3%83%BC%E3%83%BB%E3%83%A2%E3%83%BC%E3%83%8B%E3%83%83%E3%82%B1",
+    "https://ja.wikipedia.org/wiki/%E9%99%A4%E7%97%98%E9%A4%A8"
+   ],
+   "id": "scholarly:pq_pox:2",
+   "role": "scholarly",
+   "lesson": "pq_pox"
+  }
+ ]
+}

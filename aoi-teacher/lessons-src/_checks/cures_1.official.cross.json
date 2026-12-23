@@ -1,0 +1,150 @@
+{
+ "file": "cures_1",
+ "role": "official",
+ "answers": [
+  {
+   "id": "reference:pq_syph:0",
+   "vote": "agree",
+   "fix": "In 2023 there were about 15,000, the most since the current counting system began in 1999.",
+   "fix_ja": "2023年は約1万5000人で、1999年に今の集計方法になってから最多になったよ。",
+   "why": "MHLW's May 2025 briefing (citing the 2023 annual surveillance report, final figures published March 2025) gives 2023 by sex as 9,710 men + 5,345 women = 15,055, the most since notification under the Infectious Diseases Act began; 14,906 was only the January 2024 preliminary count. 'About 15,000' is right.",
+   "sources": [
+    "https://www.mhlw.go.jp/content/10906000/001534151.pdf",
+    "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/seikansenshou/syphilis.html"
+   ]
+  },
+  {
+   "id": "reference:pq_syph:1",
+   "vote": "agree",
+   "fix": "2023 bar: value 15055, label \"~15,000\"; 2022 bar: value 13220, label \"~13,000\".",
+   "fix_ja": "",
+   "why": "The final figures in MHLW's chart are 2023 = 15,055 (9,710 + 5,345) and 2022 = about 13,220 (8,701 + 4,519, plus 1 person whose sex was not recorded), so drawing the 2022 bar at 10,000 understates it. MHLW's page says only that reports have been over 10,000 a year since 2022. The 2024 figure of 14,663 is MHLW's preliminary count.",
+   "sources": [
+    "https://www.mhlw.go.jp/content/10906000/001534151.pdf",
+    "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/seikansenshou/syphilis.html"
+   ]
+  },
+  {
+   "id": "reference:pq_syph:2",
+   "vote": "agree",
+   "fix": "Options: \"about 600\", \"about 15,000\", \"about 1,500\", \"about 150,000\"; correct: \"about 15,000\".",
+   "fix_ja": "",
+   "why": "The final 2023 count is 15,055 (MHLW, citing the 2023 annual report), not 14,906. Rounded answer options avoid the preliminary/final mismatch.",
+   "sources": [
+    "https://www.mhlw.go.jp/content/10906000/001534151.pdf"
+   ]
+  },
+  {
+   "id": "reference:pq_syphrx:0",
+   "vote": "fix-wrong",
+   "fix": "Japan approved the shot in 2021, and it went on sale in 2022. Since late 2025, though, factory problems have made it scarce, so for now many people in Japan are treated with pills.",
+   "fix_ja": "日本で注射が承認されたのは2021年で、2022年に発売されたよ。でも2025年の終わりごろから工場のトラブルで注射が足りなくなって、今は飲み薬で治療することが多いんだ。",
+   "why": "The approval (2021) and launch (2022) are correct (PMDA approval documents for Stelluiz, 2021). A 2026 update is still worth adding. Reports from September 2026 citing Pfizer and the Japanese Society for STI say supply problems began with a voluntary recall for foreign matter in July 2025 and an equipment breakdown in November 2025, with production restart expected in the second half of 2027. So the supply problems started in late 2025, not in 2026. Also, 'stopped' is too strong for the whole period, because some limited shipments continued. MHLW's own page lists pills, drips and intramuscular shots as treatment options. I could only check the supply details in news text, not on an official page.",
+   "sources": [
+    "https://www.pmda.go.jp/drugs/2021/P20210827001/672212000_30300AMX00438_G100_1.pdf",
+    "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/seikansenshou/syphilis.html",
+    "https://www.kanaloco.jp/news/culture/bunka/article-1303061.html"
+   ]
+  },
+  {
+   "id": "reference:pq_syphrx:1",
+   "vote": "fix-wrong",
+   "fix": "Add a row: \"2025-\" / \"Factory problems make the shot scarce\".",
+   "fix_ja": "",
+   "why": "An added row is reasonable, but the supply problems began with a July 2025 recall and a November 2025 equipment breakdown, not in 2026, and limited shipments went on for a while. I could check this only in news reports.",
+   "sources": [
+    "https://www.pmda.go.jp/drugs/2021/P20210827001/672212000_30300AMX00438_G100_1.pdf",
+    "https://www.kanaloco.jp/news/culture/bunka/article-1303061.html"
+   ]
+  },
+  {
+   "id": "reference:pq_pox:0",
+   "vote": "disagree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "WHO's history of smallpox vaccination says: 'Two months later, in July 1796, Jenner took matter from a human smallpox sore and inoculated Phipps.' 14 May to 1 July is about seven weeks, so 'two months later' is a fair round figure that an official source uses. The more exact wording is optional, not a correction.",
+   "sources": [
+    "https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1200696/"
+   ]
+  },
+  {
+   "id": "reference:pq_pox:1",
+   "vote": "agree",
+   "fix": "Jenner's first vaccination",
+   "fix_ja": "",
+   "why": "WHO calls Phipps 'the first person to be vaccinated against smallpox', but Riedel's NIH-hosted review (Proc Bayl Univ Med Cent 2005) records that farmer Benjamin Jesty gave cowpox to his wife and two sons in 1774. So 'first vaccinated' is disputed. 'Jenner's first vaccination' is true under either account.",
+   "sources": [
+    "https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1200696/"
+   ]
+  },
+  {
+   "id": "reference:pq_pox:2",
+   "vote": "fix-wrong",
+   "fix": "Cowpox vaccination took hold in Japan in 1849, when Otto Mohnike, a German doctor at the Dutch trading post, successfully vaccinated children in Nagasaki.",
+   "fix_ja": "牛痘の種痘が日本に広まり始めたのは1849年で、オランダ商館のドイツ人医師オットー・モーニッケが長崎で子どもたちへの種痘に成功したんだ。",
+   "why": "I agree that 'reached Japan in 1849' should become 'took hold'. Nakagawa Goroji vaccinated people in Matsumae/Hakodate from 1824, and Mohnike's 1848 lymph did not take; scabs from Batavia worked in 1849 and that strain spread across Japan. But this fix keeps 'Dutch doctor'. Mohnike was a German doctor (born in Stralsund) working for the Dutch at Dejima, so that error needs fixing too.",
+   "sources": [
+    "https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination",
+    "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%83%E3%83%88%E3%83%BC%E3%83%BB%E3%82%B4%E3%83%83%E3%83%88%E3%83%AA%E3%83%BC%E3%83%97%E3%83%BB%E3%83%A2%E3%83%BC%E3%83%8B%E3%83%83%E3%82%B1",
+    "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B7%9D%E4%BA%94%E9%83%8E%E6%B2%BB"
+   ]
+  },
+  {
+   "id": "scholarly:pq_syph:0",
+   "vote": "agree",
+   "fix": "Card Japanese label: 梅毒トレポネーマ (baidoku toreponēma, ばいどくトレポネーマ)",
+   "fix_ja": "梅毒トレポネーマ",
+   "why": "MHLW's syphilis page says syphilis is caused by '梅毒トレポネーマという病原体'. 梅毒 is the name of the disease, not the germ.",
+   "sources": [
+    "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/seikansenshou/syphilis.html",
+    "https://www.mhlw.go.jp/content/10906000/001534151.pdf"
+   ]
+  },
+  {
+   "id": "scholarly:pq_pen:0",
+   "vote": "agree",
+   "fix": "It was called hekiso, meaning 'blue-green substance', a name linked to the blue-green mould, and by 1948 Japan made all it needed.",
+   "fix_ja": "「碧素」と呼ばれたよ。青緑色を意味する「碧」の字は、青カビにちなんだものなんだ。1948年には、日本は必要な分を全部自分でつくれるようになったんだ。",
+   "why": "None of my sources says the drug was named for its own blue colour. 碧 means blue-green, and the penicillin source mould is the blue-green 青カビ (Penicillium; compare the Chinese name 青霉素). Crude wartime penicillin was not a blue product. The hedged fix ('a name linked to the blue-green mould') is safe. Note: I could not reach an official page that states where the name came from.",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/%E3%83%9A%E3%83%8B%E3%82%B7%E3%83%AA%E3%83%B3",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1200696/"
+   ]
+  },
+  {
+   "id": "scholarly:pq_pox:0",
+   "vote": "agree",
+   "fix": "The oldest clear records come from China in the mid-1500s, where powdered scabs were blown into the nose. Similar methods were used in India and Africa.",
+   "fix_ja": "はっきりした記録でいちばん古いのは1500年代半ばの中国で、かさぶたの粉を鼻に吹きこむ方法だったよ。インドやアフリカでも似た方法が使われていたんだ。",
+   "why": "WHO says some sources put variolation as early as 200 BCE. It says written accounts from the mid-1500s describe insufflation in China, and that similar skin inoculation in India went back hundreds of years. So China has the oldest clear record, but WHO does not say variolation began there. Riedel adds Africa.",
+   "sources": [
+    "https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1200696/"
+   ]
+  },
+  {
+   "id": "scholarly:pq_pox:1",
+   "vote": "agree",
+   "fix": "Jenner's first test case",
+   "fix_ja": "",
+   "why": "Same point as reference:pq_pox:1. Riedel documents that Benjamin Jesty used cowpox on his family in 1774. Phipps was Jenner's first case. Either 'Jenner's first test case' or 'Jenner's first vaccination' is accurate.",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1200696/",
+    "https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination"
+   ]
+  },
+  {
+   "id": "scholarly:pq_pox:2",
+   "vote": "fix-wrong",
+   "fix": "Cowpox vaccination took hold in Japan in 1849, when Otto Mohnike, a German doctor at the Dutch trading post, successfully vaccinated children in Nagasaki.",
+   "fix_ja": "牛痘の種痘が日本に広まり始めたのは1849年で、オランダ商館のドイツ人医師オットー・モーニッケが長崎で子どもたちへの種痘に成功したんだ。",
+   "why": "The nationality point is right. Otto Gottlieb Mohnike (1814-1887) was born in Stralsund, Germany, and served the Dutch colonial service, working at Dejima from 1848 to 1851; he was not Dutch. But the fix keeps 'reached Japan in 1849'. Nakagawa Goroji was already vaccinating people in Ezo from 1824, and Mohnike's 1848 lymph failed. 1849 is when vaccination succeeded and began to spread, so 'took hold' is more accurate. This is the same combined wording as reference:pq_pox:2.",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%83%E3%83%88%E3%83%BC%E3%83%BB%E3%82%B4%E3%83%83%E3%83%88%E3%83%AA%E3%83%BC%E3%83%97%E3%83%BB%E3%83%A2%E3%83%BC%E3%83%8B%E3%83%83%E3%82%B1",
+    "https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination"
+   ]
+  }
+ ]
+}

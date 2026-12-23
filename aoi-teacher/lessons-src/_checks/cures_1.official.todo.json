@@ -1,0 +1,192 @@
+{
+ "file": "cures_1",
+ "role": "official",
+ "flags": [
+  {
+   "where": "beat 4",
+   "claim": "In 2023 there were 14,906, the most since the current counting system began in 1999.",
+   "verdict": "unclear",
+   "why": "14,906 is the preliminary national count published in January 2024 (it is the figure Japanese Wikipedia gives). Later revised surveillance tables quoted by local governments give about 15,000 for 2023 (e.g. 15,055), so the exact number depends on the data date. The record-since-1999 part is fine.",
+   "fix": "In 2023 there were about 15,000, the most since the current counting system began in 1999.",
+   "fix_ja": "2023年は約1万5000人で、1999年に今の集計方法になってから最多になったよ。",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/梅毒"
+   ],
+   "id": "reference:pq_syph:0",
+   "role": "reference",
+   "lesson": "pq_syph"
+  },
+  {
+   "where": "visual 4",
+   "claim": "\"2023\" bar labelled \"14,906\" (and \"2022\" bar drawn at 10,000)",
+   "verdict": "unclear",
+   "why": "14,906 is the early (preliminary) 2023 count; later revised data give about 15,000. The 2022 bar is drawn at exactly 10,000 although the full-year 2022 count was well above that (about 13,000), so the chart understates 2022.",
+   "fix": "2023 bar: about 15,000 (label \"~15,000\"); 2022 bar: draw it at about 13,000 with label \"13,000+\" or keep the label \"10,000+\".",
+   "fix_ja": "",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/梅毒"
+   ],
+   "id": "reference:pq_syph:1",
+   "role": "reference",
+   "lesson": "pq_syph"
+  },
+  {
+   "where": "quiz 5",
+   "claim": "How many syphilis cases did Japan report in 2023, a record? ... 14,906",
+   "verdict": "unclear",
+   "why": "The exact 2023 total was revised after the preliminary 14,906 count (later tables give about 15,000), so an exact-number quiz answer may not match up-to-date data.",
+   "fix": "Answer options: \"about 600\", \"about 15,000\", \"about 1,500\", \"about 150,000\"; correct: \"about 15,000\".",
+   "fix_ja": "",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/梅毒"
+   ],
+   "id": "reference:pq_syph:2",
+   "role": "reference",
+   "lesson": "pq_syph"
+  },
+  {
+   "where": "beat 7",
+   "claim": "Japan approved the shot in 2021, and it went on sale in 2022.",
+   "verdict": "unclear",
+   "why": "True as far as it goes (approved 27 Sep 2021, on sale 26 Jan 2022), but as of late 2026 shipments of the shot (Stelluiz) in Japan have been halted by a manufacturing/equipment problem, with restart expected in the second half of 2027, and amoxicillin supply is also restricted. Learners in Japan today may be treated with pills instead.",
+   "fix": "Japan approved the shot in 2021 and it went on sale in 2022. But a factory problem stopped supplies in 2026, so for now many people in Japan get pills again.",
+   "fix_ja": "日本で注射が承認されたのは2021年で、2022年に発売されたよ。でも2026年に工場のトラブルで出荷が止まって、今はまた飲み薬で治療することが多いんだ。",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/梅毒"
+   ],
+   "id": "reference:pq_syphrx:0",
+   "role": "reference",
+   "lesson": "pq_syphrx"
+  },
+  {
+   "where": "visual 7",
+   "claim": "2022: The shot goes on sale in Japan",
+   "verdict": "unclear",
+   "why": "Timeline ends in 2022 and omits the 2026 supply halt of the shot in Japan (restart expected late 2027).",
+   "fix": "Add a row: \"2026\" / \"Supply halted by a factory problem\".",
+   "fix_ja": "",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/梅毒"
+   ],
+   "id": "reference:pq_syphrx:1",
+   "role": "reference",
+   "lesson": "pq_syphrx"
+  },
+  {
+   "where": "beat 8",
+   "claim": "Two months later, Jenner exposed Phipps to smallpox material, and he didn't fall ill.",
+   "verdict": "unclear",
+   "why": "Jenner vaccinated Phipps on 14 May 1796 and challenged him with smallpox material on 1 July 1796, about seven weeks later, not two months.",
+   "fix": "About seven weeks later, on 1 July 1796, Jenner exposed Phipps to smallpox material, and he didn't fall ill.",
+   "fix_ja": "約7週間後の1796年7月1日、ジェンナーがフィップスに天然痘の物質を入れても、彼は病気にならなかったんだ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Edward_Jenner"
+   ],
+   "id": "reference:pq_pox:0",
+   "role": "reference",
+   "lesson": "pq_pox"
+  },
+  {
+   "where": "visual 7",
+   "claim": "James Phipps: First vaccinated",
+   "verdict": "unclear",
+   "why": "Others had already used cowpox against smallpox before Jenner, e.g. farmer Benjamin Jesty vaccinated his family in 1774. Phipps was Jenner's first vaccination, the first tested scientifically.",
+   "fix": "Jenner's first vaccination",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Edward_Jenner"
+   ],
+   "id": "reference:pq_pox:1",
+   "role": "reference",
+   "lesson": "pq_pox"
+  },
+  {
+   "where": "beat 9",
+   "claim": "Cowpox vaccine reached Japan in 1849, when the Dutch doctor Otto Mohnike vaccinated children in Nagasaki.",
+   "verdict": "unclear",
+   "why": "Nakagawa Gorōji, back from Russia, had already given cowpox vaccinations in Ezo (Hokkaido) in 1824, and Mohnike's first cowpox in 1848 failed. 1849 is when vaccine lymph from Batavia first worked in Nagasaki and then spread across Japan.",
+   "fix": "Cowpox vaccination took hold in Japan in 1849, when the Dutch doctor Otto Mohnike successfully vaccinated children in Nagasaki.",
+   "fix_ja": "牛痘の種痘が日本に広まり始めたのは1849年で、オランダ人医師のオットー・モーニッケが長崎で子どもたちへの種痘に成功したんだ。",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/種痘"
+   ],
+   "id": "reference:pq_pox:2",
+   "role": "reference",
+   "lesson": "pq_pox"
+  },
+  {
+   "where": "visual 1",
+   "claim": "Treponema pallidum card: jp \"梅毒\" (baidoku, ばいどく)",
+   "verdict": "wrong",
+   "why": "The card names the germ Treponema pallidum, but 梅毒 means the disease syphilis. The Japanese name of the bacterium is 梅毒トレポネーマ.",
+   "fix": "Card Japanese label: 梅毒トレポネーマ (baidoku toreponēma, ばいどくトレポネーマ)",
+   "fix_ja": "梅毒トレポネーマ",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/%E6%A2%85%E6%AF%92",
+    "https://www.msdmanuals.com/professional/infectious-diseases/sexually-transmitted-infections-stis/syphilis"
+   ],
+   "id": "scholarly:pq_syph:0",
+   "role": "scholarly",
+   "lesson": "pq_syph"
+  },
+  {
+   "where": "beat 6",
+   "claim": "It was called hekiso, after its blue colour",
+   "verdict": "unclear",
+   "why": "Japanese accounts confirm the wartime drug was named 碧素 (hekiso), but none I could check says it was named for the colour of the drug itself; 碧 means blue-green, and the name is usually linked to the blue-green (aokabi) mould it came from. Only a secondary encyclopedia line says 'after its blue colour'.",
+   "fix": "It was called hekiso, meaning 'blue-green substance', a name linked to the blue-green mould, and by 1948 Japan made all it needed.",
+   "fix_ja": "「碧素」と呼ばれたよ。青緑色を意味する「碧」の字は、青カビにちなんだものなんだ。1948年には、日本は必要な分を全部自分でつくれるようになったんだ。",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/%E3%83%9A%E3%83%8B%E3%82%B7%E3%83%AA%E3%83%B3",
+    "https://en.wikipedia.org/wiki/History_of_penicillin"
+   ],
+   "id": "scholarly:pq_pen:0",
+   "role": "scholarly",
+   "lesson": "pq_pen"
+  },
+  {
+   "where": "beat 5",
+   "claim": "It seems to have begun in China around the 1500s, by blowing powdered scabs into the nose.",
+   "verdict": "unclear",
+   "why": "WHO says the oldest written accounts of nasal insufflation in China date from the mid-1500s, but variolation was also practised in India and Africa, and some sources place it much earlier (even 200 BCE). Riedel's review says it was likely practised in Africa, India and China long before the 18th century. So the oldest clear record is Chinese, but where it began is unknown.",
+   "fix": "The oldest clear records come from China in the mid-1500s, where powdered scabs were blown into the nose. Similar methods were used in India and Africa.",
+   "fix_ja": "はっきりした記録でいちばん古いのは1500年代半ばの中国で、かさぶたの粉を鼻に吹きこむ方法だったよ。インドやアフリカでも似た方法が使われていたんだ。",
+   "sources": [
+    "https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1200696/"
+   ],
+   "id": "scholarly:pq_pox:0",
+   "role": "scholarly",
+   "lesson": "pq_pox"
+  },
+  {
+   "where": "visual 7",
+   "claim": "James Phipps: First vaccinated",
+   "verdict": "unclear",
+   "why": "Phipps was Jenner's first test case in 1796, but Riedel's review documents that farmer Benjamin Jesty deliberately gave cowpox to his wife and two sons in 1774. Phipps was not literally the first person ever given cowpox to prevent smallpox.",
+   "fix": "Jenner's first test case",
+   "fix_ja": "",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1200696/"
+   ],
+   "id": "scholarly:pq_pox:1",
+   "role": "scholarly",
+   "lesson": "pq_pox"
+  },
+  {
+   "where": "beat 9",
+   "claim": "the Dutch doctor Otto Mohnike",
+   "verdict": "wrong",
+   "why": "Otto Mohnike (1814-1887) was a German doctor, born in Stralsund, who served as physician to the Dutch trading post at Dejima. He was not Dutch.",
+   "fix": "Cowpox vaccine reached Japan in 1849, when Otto Mohnike, the German-born doctor at the Dutch trading post, vaccinated children in Nagasaki.",
+   "fix_ja": "牛痘のワクチンが日本に届いたのは1849年で、オランダ商館のドイツ生まれの医師オットー・モーニッケが長崎で子どもたちに種痘をしたんだ。",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%83%E3%83%88%E3%83%BC%E3%83%BB%E3%83%A2%E3%83%BC%E3%83%8B%E3%83%83%E3%82%B1",
+    "https://ja.wikipedia.org/wiki/%E9%99%A4%E7%97%98%E9%A4%A8"
+   ],
+   "id": "scholarly:pq_pox:2",
+   "role": "scholarly",
+   "lesson": "pq_pox"
+  }
+ ]
+}

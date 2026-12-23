@@ -1,0 +1,813 @@
+{
+ "file": "cures_1",
+ "agreed": [
+  {
+   "id": "reference:pq_syph:0",
+   "lesson": "pq_syph",
+   "where": "beat 4",
+   "claim": "In 2023 there were 14,906, the most since the current counting system began in 1999.",
+   "why": "14,906 is the preliminary national count published in January 2024 (it is the figure Japanese Wikipedia gives). Later revised surveillance tables quoted by local governments give about 15,000 for 2023 (e.g. 15,055), so the exact number depends on the data date. The record-since-1999 part is fine.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "In 2023 there were about 15,000, the most since the current counting system began in 1999.",
+     "fix_ja": "2023年は約1万5000人で、1999年に今の集計方法になってから最多になったよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "In 2023 there were 15,055, the most since the current counting system began in 1999.",
+     "fix_ja": "2023年は1万5055人で、1999年に今の集計方法になってから最多になったよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "MHLW's chart of confirmed annual-report figures gives 2023 as 9,710 men + 5,345 women = 15,055. 14,906 was the early weekly-report count. 'About 15,000' is correct and still the record since 1999."
+    }
+   ]
+  },
+  {
+   "id": "reference:pq_syph:1",
+   "lesson": "pq_syph",
+   "where": "visual 4",
+   "claim": "\"2023\" bar labelled \"14,906\" (and \"2022\" bar drawn at 10,000)",
+   "why": "14,906 is the early (preliminary) 2023 count; later revised data give about 15,000. The 2022 bar is drawn at exactly 10,000 although the full-year 2022 count was well above that (about 13,000), so the chart understates 2022.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "2023 bar: about 15,000 (label \"~15,000\"); 2022 bar: draw it at about 13,000 with label \"13,000+\" or keep the label \"10,000+\".",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "In 2023 there were 15,055, the most since the current counting system began in 1999.",
+     "fix_ja": "2023年は1万5055人で、1999年に今の集計方法になってから最多になったよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "fix-wrong",
+     "fix": "Bars: 2010 = 621 ('~600'); 2022 = 13,221 ('13,221'); 2023 = 15,055 ('15,055'); 2024 = 14,829 ('14,829', drop 'preliminary').",
+     "fix_ja": "",
+     "why": "The 2023 and 2022 points are right, but the fix leaves the 2024 bar as a 'preliminary' 14,663. MHLW now gives confirmed figures for 2010-2024: 2010 = 621, 2022 = 13,221, 2023 = 15,055, 2024 = 14,829."
+    }
+   ]
+  },
+  {
+   "id": "reference:pq_syph:2",
+   "lesson": "pq_syph",
+   "where": "quiz 5",
+   "claim": "How many syphilis cases did Japan report in 2023, a record? ... 14,906",
+   "why": "The exact 2023 total was revised after the preliminary 14,906 count (later tables give about 15,000), so an exact-number quiz answer may not match up-to-date data.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Answer options: \"about 600\", \"about 15,000\", \"about 1,500\", \"about 150,000\"; correct: \"about 15,000\".",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Correct answer '15,055'; change the distractors to fit (e.g. 'about 600', '1,505', '150,550').",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The confirmed 2023 total is 15,055 (MHLW), so 'about 15,000' is a safe correct answer."
+    }
+   ]
+  },
+  {
+   "id": "reference:pq_pox:1",
+   "lesson": "pq_pox",
+   "where": "visual 7",
+   "claim": "James Phipps: First vaccinated",
+   "why": "Others had already used cowpox against smallpox before Jenner, e.g. farmer Benjamin Jesty vaccinated his family in 1774. Phipps was Jenner's first vaccination, the first tested scientifically.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Jenner's first vaccination",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Jenner's first vaccination",
+     "fix_ja": "",
+     "why": "WHO calls Phipps 'the first person to be vaccinated against smallpox', but Riedel's NIH-hosted review (Proc Bayl Univ Med Cent 2005) records that farmer Benjamin Jesty gave cowpox to his wife and two sons in 1774. So 'first vaccinated' is disputed. 'Jenner's first vaccination' is true under either account."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Jenner's first test case",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:pq_pox:2",
+   "lesson": "pq_pox",
+   "where": "beat 9",
+   "claim": "Cowpox vaccine reached Japan in 1849, when the Dutch doctor Otto Mohnike vaccinated children in Nagasaki.",
+   "why": "Nakagawa Gorōji, back from Russia, had already given cowpox vaccinations in Ezo (Hokkaido) in 1824, and Mohnike's first cowpox in 1848 failed. 1849 is when vaccine lymph from Batavia first worked in Nagasaki and then spread across Japan.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Cowpox vaccination took hold in Japan in 1849, when the Dutch doctor Otto Mohnike successfully vaccinated children in Nagasaki.",
+     "fix_ja": "牛痘の種痘が日本に広まり始めたのは1849年で、オランダ人医師のオットー・モーニッケが長崎で子どもたちへの種痘に成功したんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "when Otto Mohnike, a German doctor at the Dutch trading post, vaccinated children in Nagasaki.",
+     "fix_ja": "オランダ商館のドイツ人医師オットー・モーニッケが長崎で子どもたちに種痘をしたんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Cowpox vaccine reached Japan in 1849, when Otto Mohnike, the German-born doctor at the Dutch trading post, vaccinated children in Nagasaki.",
+     "fix_ja": "牛痘のワクチンが日本に届いたのは1849年で、オランダ商館のドイツ生まれの医師オットー・モーニッケが長崎で子どもたちに種痘をしたんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:pq_syph:0",
+   "lesson": "pq_syph",
+   "where": "beat 4",
+   "claim": "In 2023 there were 14,906, the most since the current counting system began in 1999.",
+   "why": "14,906 was the early (preliminary) count. MHLW's chart, based on the confirmed annual report figures for 2010-2024, gives 2023 as 9,710 men + 5,345 women = 15,055. It is still the highest since 1999.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "In 2023 there were about 15,000, the most since the current counting system began in 1999.",
+     "fix_ja": "2023年は約1万5000人で、1999年に今の集計方法になってから最多になったよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "In 2023 there were 15,055, the most since the current counting system began in 1999.",
+     "fix_ja": "2023年は1万5055人で、1999年に今の集計方法になってから最多になったよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "MHLW chart (confirmed annual-report values for 2010-2024): 2023 = 9,710 + 5,345 = 15,055, the highest on the chart. 'Over 10,000 in 2022' still holds (13,221)."
+    }
+   ]
+  },
+  {
+   "id": "official:pq_syph:1",
+   "lesson": "pq_syph",
+   "where": "visual 4",
+   "claim": "['2022', 10000, '10,000+'], ['2023', 14906, '14,906'], ['2024 (preliminary)', 14663, '14,663']",
+   "why": "MHLW gives confirmed figures for 2010-2024: 2010 = 621, 2022 = 13,221, 2023 = 15,055, 2024 = 14,829. The 2024 figure is no longer preliminary, and the 2022 bar drawn at 10,000 understates the real 13,221. (The preliminary figure for 2025 is about 13,530.)",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "In 2023 there were about 15,000, the most since the current counting system began in 1999.",
+     "fix_ja": "2023年は約1万5000人で、1999年に今の集計方法になってから最多になったよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Bars: 2010 = 621 (~600); 2022 = 13,221; 2023 = 15,055; 2024 = 14,829 (drop the 'preliminary' tag).",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Checked the MHLW chart directly: 2010 = 497+124 = 621; 2022 = 8,701+4,519+1 = 13,221; 2023 = 15,055; 2024 = 9,504+5,324+1 = 14,829. The page notes that 2010-2024 are confirmed values, and only 2025 is preliminary."
+    }
+   ]
+  },
+  {
+   "id": "official:pq_syph:2",
+   "lesson": "pq_syph",
+   "where": "quiz 5",
+   "claim": "How many syphilis cases did Japan report in 2023, a record? ... 14,906",
+   "why": "The confirmed 2023 total is 15,055 (MHLW). 14,906 was the preliminary weekly-report count.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Answer options: \"about 600\", \"about 15,000\", \"about 1,500\", \"about 150,000\"; correct: \"about 15,000\".",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Correct answer '15,055'; change the distractors to fit (e.g. 'about 600', '1,505', '150,550').",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The confirmed 2023 total is 15,055 (MHLW). The suggested distractors work fine."
+    }
+   ]
+  },
+  {
+   "id": "official:pq_syphrx:0",
+   "lesson": "pq_syphrx",
+   "where": "beat 4",
+   "claim": "In Japan, public health centres, called hokenjo, offer syphilis tests free and anonymously.",
+   "why": "MHLW says only that in some areas, hokenjo and similar centres offer free, anonymous testing. Not every hokenjo does.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "ja.wikipedia says tests at hokenjo are free and anonymous. MHLW adds that this depends on the area. 'Many' fits both sources, and the 'depends on the area' wording in the Japanese fix is accurate."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "In Japan, many public health centres, called hokenjo, offer free, anonymous syphilis tests.",
+     "fix_ja": "日本では、地域によって保健所などで梅毒の検査を無料・匿名で受けられるよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "MHLW's syphilis Q&A says free, anonymous testing is available at hokenjo and similar centres in some areas. 'Many' is accurate, while saying all hokenjo offer it is not."
+    }
+   ]
+  },
+  {
+   "id": "official:pq_syphrx:1",
+   "lesson": "pq_syphrx",
+   "where": "quiz 3",
+   "claim": "Hokenjo offer free, anonymous tests.",
+   "why": "MHLW: free, anonymous testing is available at hokenjo and similar centres in some areas, not everywhere.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same point as the beat. Free, anonymous testing at hokenjo is common, but MHLW says it depends on the area, so 'Many hokenjo' is the safe wording. The quiz answer itself stays correct."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Many hokenjo offer free, anonymous tests.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same point: free, anonymous tests are offered at many hokenjo, depending on the area (MHLW)."
+    }
+   ]
+  },
+  {
+   "id": "official:pq_pen:0",
+   "lesson": "pq_pen",
+   "where": "beat 6",
+   "claim": "It was called hekiso, after its blue colour, and by 1948 Japan made all it needed.",
+   "why": "The drug was not blue; the 碧 ('blue-green') in hekiso most likely refers to the blue mould (青カビ) it came from, but I found no official source for the name's origin. I also could not confirm 'by 1948 Japan made all it needed'. Japanese sources say wartime output stayed tiny, and mass production by Japanese firms began in 1946 under occupation guidance, spreading through hospitals from 1947.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "fix-wrong",
+     "fix": "It was called hekiso ('blue-green substance'), a name linked to the blue-green mould it came from, and by 1948 Japan made all the penicillin it needed.",
+     "fix_ja": "青カビにちなんで、「碧素」と呼ばれたよ。1948年には、日本は必要な分を全部自分でつくれるようになったんだ。",
+     "why": "The naming point is fair: 碧 means blue-green, and 'after its blue colour' wrongly suggests the drug itself was blue. But the 1948 claim should stay. English Wikipedia (citing Kumazawa and Yagisawa 2002) says that by 1948 Japan was the third country, after the US and UK, to become self-sufficient in penicillin, and a University of Tsukuba research note says the same. Mass production starting in 1946 (ja.wikipedia) does not conflict with this."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "It was called hekiso ('blue-green substance'), after the blue mould. After the war, Japanese firms began mass-producing penicillin in 1946.",
+     "fix_ja": "青カビにちなんで、碧素と呼ばれたよ。戦後の1946年からは、日本の製薬会社が大量生産を始めたんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "It was called hekiso, meaning 'blue-green substance', a name linked to the blue-green mould, and by 1948 Japan made all it needed.",
+     "fix_ja": "「碧素」と呼ばれたよ。青緑色を意味する「碧」の字は、青カビにちなんだものなんだ。1948年には、日本は必要な分を全部自分でつくれるようになったんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:pq_pox:0",
+   "lesson": "pq_pox",
+   "where": "beat 3",
+   "claim": "Estimates say it killed up to 300 million people in the 20th century alone.",
+   "why": "WHO says smallpox killed 300 million people in the 20th century, and CDC says more than 300 million. Some estimates go up to 500 million. So 300 million is a floor, not an upper limit ('up to').",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The Wikipedia lead says 'up to 300 million', but its body gives 250-500 million for the 20th century, and Henderson's own estimate is 300 million. 'Up to' wrongly makes 300 million a ceiling. 'About 300 million' fits every source."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Estimates say it killed about 300 million people in the 20th century alone.",
+     "fix_ja": "20世紀だけで、およそ3億人が亡くなったと推定されているんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "WHO says smallpox killed 300 million people in the 20th century, and other estimates run from 250 to 500 million. 'Up to' wrongly makes 300 million sound like a ceiling, so 'about 300 million' is better."
+    }
+   ]
+  },
+  {
+   "id": "official:pq_pox:1",
+   "lesson": "pq_pox",
+   "where": "visual 3",
+   "claim": "up to 300 million deaths in the 1900s",
+   "why": "WHO gives 300 million and CDC more than 300 million for the 20th century, so 'up to' understates it.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same as beat 3. The estimates run from 250 to 500 million, with about 300 million the usual central figure, so 'about' is the right word."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "about 300 million deaths in the 1900s",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same as beat 3: WHO gives 300 million for the 20th century, with some estimates higher, so 'about' fits better than 'up to'."
+    }
+   ]
+  },
+  {
+   "id": "official:pq_pox:2",
+   "lesson": "pq_pox",
+   "where": "beat 5",
+   "claim": "It seems to have begun in China around the 1500s, by blowing powdered scabs into the nose.",
+   "why": "WHO says written accounts from the mid-1500s describe insufflation in China. It adds that variolation was also practised in India and Africa, may be centuries older, and some sources date it to 200 BCE. The written record starts in the 1500s, but the practice itself may not have.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia's Variolation article says China has the oldest documented use, from the 16th century (some sources say the 11th). It also says the method was used early in India, parts of Africa and the Middle East, and its origin is debated. The fix's 'written accounts' wording is accurate."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Written accounts from China in the mid-1500s describe blowing powdered scabs into the nose, and similar methods were used in India and Africa.",
+     "fix_ja": "1500年代半ばの中国の記録には、かさぶたの粉を鼻に吹きこむ方法が書かれているよ。インドやアフリカでも似た方法が使われていたんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "The oldest clear records come from China in the mid-1500s, where powdered scabs were blown into the nose. Similar methods were used in India and Africa.",
+     "fix_ja": "はっきりした記録でいちばん古いのは1500年代半ばの中国で、かさぶたの粉を鼻に吹きこむ方法だったよ。インドやアフリカでも似た方法が使われていたんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:pq_pox:3",
+   "lesson": "pq_pox",
+   "where": "beat 9",
+   "claim": "when the Dutch doctor Otto Mohnike vaccinated children in Nagasaki",
+   "why": "The National Diet Library describes Mohnike as 'a German doctor who served as a Dutch factory doctor in Deshima, Nagasaki'. He was German, working for the Dutch trading post.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Cowpox vaccination took hold in Japan in 1849, when the Dutch doctor Otto Mohnike successfully vaccinated children in Nagasaki.",
+     "fix_ja": "牛痘の種痘が日本に広まり始めたのは1849年で、オランダ人医師のオットー・モーニッケが長崎で子どもたちへの種痘に成功したんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "when Otto Mohnike, a German doctor at the Dutch trading post, vaccinated children in Nagasaki.",
+     "fix_ja": "オランダ商館のドイツ人医師オットー・モーニッケが長崎で子どもたちに種痘をしたんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Cowpox vaccine reached Japan in 1849, when Otto Mohnike, the German-born doctor at the Dutch trading post, vaccinated children in Nagasaki.",
+     "fix_ja": "牛痘のワクチンが日本に届いたのは1849年で、オランダ商館のドイツ生まれの医師オットー・モーニッケが長崎で子どもたちに種痘をしたんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:pq_pox:4",
+   "lesson": "pq_pox",
+   "where": "ja 9",
+   "claim": "オランダ人医師のオットー・モーニッケ",
+   "why": "Mohnike was a German doctor serving the Dutch trading post at Dejima (NDL).",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same fact in the Japanese text. Mohnike was German (ja.wikipedia: ドイツ帝国の医師), working for the Dutch trading post."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Otto Mohnike, a German doctor at the Dutch trading post",
+     "fix_ja": "オランダ商館のドイツ人医師オットー・モーニッケ",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The Japanese text needs the same correction: Mohnike was German, working at the Dutch trading post (NDL)."
+    }
+   ]
+  },
+  {
+   "id": "official:pq_erad:0",
+   "lesson": "pq_erad",
+   "where": "beat 1",
+   "claim": "As late as 1967, WHO estimated that 15 million people caught smallpox in a single year.",
+   "why": "The usual estimate for 1967 (Henderson/WHO programme figures, cited in an NIH Bookshelf chapter) is a range of 10 to 15 million cases, so 15 million is the top of the range. I could not find a WHO page giving a single 15 million figure.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia says WHO estimated 15 million, but the WHO-published history by Fenner et al. and other secondary summaries give a range of 10-15 million cases for 1967. The range is the safer wording."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "As late as 1967, an estimated 10 to 15 million people caught smallpox in a single year.",
+     "fix_ja": "1967年になっても、1年に1000万から1500万人が天然痘にかかっていたと推定されているんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "WHO's own history of the eradication (Fenner et al., the 'Red Book') and the review of Henderson's career (PMC5388283) give 10 to 15 million cases in 1967. An older WHO fact sheet did quote 15 million, so the original is not far off, but the range is the better-supported figure."
+    }
+   ]
+  },
+  {
+   "id": "official:pq_erad:1",
+   "lesson": "pq_erad",
+   "where": "visual 1",
+   "claim": "15M smallpox cases in 1967",
+   "why": "The estimate is a range, 10 to 15 million (NIH Bookshelf, Henderson).",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same as beat 1. The 1967 estimate is a range of 10-15 million."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "big: '10-15M', label: 'smallpox cases in 1967'",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same point: the estimate is a range of 10 to 15 million cases in 1967 (WHO Red Book, Henderson)."
+    }
+   ]
+  },
+  {
+   "id": "scholarly:pq_syph:0",
+   "lesson": "pq_syph",
+   "where": "visual 1",
+   "claim": "Treponema pallidum card: jp \"梅毒\" (baidoku, ばいどく)",
+   "why": "The card names the germ Treponema pallidum, but 梅毒 means the disease syphilis. The Japanese name of the bacterium is 梅毒トレポネーマ.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "ja.wikipedia: 梅毒 is the disease, caused by 梅毒トレポネーマ (Treponema pallidum). A card naming the germ should use 梅毒トレポネーマ (ばいどくトレポネーマ)."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Card Japanese label: 梅毒トレポネーマ (baidoku toreponēma, ばいどくトレポネーマ)",
+     "fix_ja": "梅毒トレポネーマ",
+     "why": "MHLW's syphilis page says syphilis is caused by '梅毒トレポネーマという病原体'. 梅毒 is the name of the disease, not the germ."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Card Japanese label: 梅毒トレポネーマ (baidoku toreponēma, ばいどくトレポネーマ)",
+     "fix_ja": "梅毒トレポネーマ",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:pq_pen:0",
+   "lesson": "pq_pen",
+   "where": "beat 6",
+   "claim": "It was called hekiso, after its blue colour",
+   "why": "Japanese accounts confirm the wartime drug was named 碧素 (hekiso), but none I could check says it was named for the colour of the drug itself; 碧 means blue-green, and the name is usually linked to the blue-green (aokabi) mould it came from. Only a secondary encyclopedia line says 'after its blue colour'.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "English Wikipedia's 'after its blue colour' is the only basis for the current wording. 碧 means blue-green, and the name is better tied to the blue-green mould. This fix rightly keeps the 1948 self-sufficiency claim, which English Wikipedia (citing Kumazawa and Yagisawa 2002) and a Tsukuba research note support."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "It was called hekiso ('blue-green substance'), after the blue mould. After the war, Japanese firms began mass-producing penicillin in 1946.",
+     "fix_ja": "青カビにちなんで、碧素と呼ばれたよ。戦後の1946年からは、日本の製薬会社が大量生産を始めたんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "It was called hekiso, meaning 'blue-green substance', a name linked to the blue-green mould, and by 1948 Japan made all it needed.",
+     "fix_ja": "「碧素」と呼ばれたよ。青緑色を意味する「碧」の字は、青カビにちなんだものなんだ。1948年には、日本は必要な分を全部自分でつくれるようになったんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:pq_pox:0",
+   "lesson": "pq_pox",
+   "where": "beat 5",
+   "claim": "It seems to have begun in China around the 1500s, by blowing powdered scabs into the nose.",
+   "why": "WHO says the oldest written accounts of nasal insufflation in China date from the mid-1500s, but variolation was also practised in India and Africa, and some sources place it much earlier (even 200 BCE). Riedel's review says it was likely practised in Africa, India and China long before the 18th century. So the oldest clear record is Chinese, but where it began is unknown.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia's Variolation article says China has the oldest documented use (16th century, or the 11th by some accounts). India, parts of Africa and the Middle East also used it early, and where it began is debated. 'Oldest clear records' is accurate."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Written accounts from China in the mid-1500s describe blowing powdered scabs into the nose, and similar methods were used in India and Africa.",
+     "fix_ja": "1500年代半ばの中国の記録には、かさぶたの粉を鼻に吹きこむ方法が書かれているよ。インドやアフリカでも似た方法が使われていたんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "The oldest clear records come from China in the mid-1500s, where powdered scabs were blown into the nose. Similar methods were used in India and Africa.",
+     "fix_ja": "はっきりした記録でいちばん古いのは1500年代半ばの中国で、かさぶたの粉を鼻に吹きこむ方法だったよ。インドやアフリカでも似た方法が使われていたんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:pq_pox:1",
+   "lesson": "pq_pox",
+   "where": "visual 7",
+   "claim": "James Phipps: First vaccinated",
+   "why": "Phipps was Jenner's first test case in 1796, but Riedel's review documents that farmer Benjamin Jesty deliberately gave cowpox to his wife and two sons in 1774. Phipps was not literally the first person ever given cowpox to prevent smallpox.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Jenner's first vaccination",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Jenner's first test case",
+     "fix_ja": "",
+     "why": "Same point as reference:pq_pox:1. Riedel documents that Benjamin Jesty used cowpox on his family in 1774. Phipps was Jenner's first case. Either 'Jenner's first test case' or 'Jenner's first vaccination' is accurate."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Jenner's first test case",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:pq_pox:2",
+   "lesson": "pq_pox",
+   "where": "beat 9",
+   "claim": "the Dutch doctor Otto Mohnike",
+   "why": "Otto Mohnike (1814-1887) was a German doctor, born in Stralsund, who served as physician to the Dutch trading post at Dejima. He was not Dutch.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Cowpox vaccination took hold in Japan in 1849, when the Dutch doctor Otto Mohnike successfully vaccinated children in Nagasaki.",
+     "fix_ja": "牛痘の種痘が日本に広まり始めたのは1849年で、オランダ人医師のオットー・モーニッケが長崎で子どもたちへの種痘に成功したんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "when Otto Mohnike, a German doctor at the Dutch trading post, vaccinated children in Nagasaki.",
+     "fix_ja": "オランダ商館のドイツ人医師オットー・モーニッケが長崎で子どもたちに種痘をしたんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Cowpox vaccine reached Japan in 1849, when Otto Mohnike, the German-born doctor at the Dutch trading post, vaccinated children in Nagasaki.",
+     "fix_ja": "牛痘のワクチンが日本に届いたのは1849年で、オランダ商館のドイツ生まれの医師オットー・モーニッケが長崎で子どもたちに種痘をしたんだ。",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "id": "reference:pq_syphrx:0",
+   "lesson": "pq_syphrx",
+   "where": "beat 7",
+   "claim": "Japan approved the shot in 2021, and it went on sale in 2022.",
+   "why": "True as far as it goes (approved 27 Sep 2021, on sale 26 Jan 2022), but as of late 2026 shipments of the shot (Stelluiz) in Japan have been halted by a manufacturing/equipment problem, with restart expected in the second half of 2027, and amoxicillin supply is also restricted. Learners in Japan today may be treated with pills instead.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Japan approved the shot in 2021 and it went on sale in 2022. But a factory problem stopped supplies in 2026, so for now many people in Japan get pills again.",
+     "fix_ja": "日本で注射が承認されたのは2021年で、2022年に発売されたよ。でも2026年に工場のトラブルで出荷が止まって、今はまた飲み薬で治療することが多いんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "fix-wrong",
+     "fix": "Japan approved the shot in 2021, and it went on sale in 2022. Since late 2025, though, factory problems have made it scarce, so for now many people in Japan are treated with pills.",
+     "fix_ja": "日本で注射が承認されたのは2021年で、2022年に発売されたよ。でも2025年の終わりごろから工場のトラブルで注射が足りなくなって、今は飲み薬で治療することが多いんだ。",
+     "why": "The approval (2021) and launch (2022) are correct (PMDA approval documents for Stelluiz, 2021). A 2026 update is still worth adding. Reports from September 2026 citing Pfizer and the Japanese Society for STI say supply problems began with a voluntary recall for foreign matter in July 2025 and an equipment breakdown in November 2025, with production restart expected in the second half of 2027. So the supply problems started in late 2025, not in 2026. Also, 'stopped' is too strong for the whole period, because some limited shipments continued. MHLW's own page lists pills, drips and intramuscular shots as treatment options. I could only check the supply details in news text, not on an official page."
+    },
+    {
+     "role": "scholarly",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The claim as written is correct: the shot was approved in 2021 and went on sale in 2022. A supply problem does exist. Kyodo (Sept 2026) reports that Pfizer's Stelluiz is still short, production stopped after a July 2025 recall and a November 2025 equipment failure, and the restart is expected in the second half of 2027. But I could not confirm that 'many people in Japan get pills again'. An optional note could say: 'Since 2025, a factory problem has made the shot hard to get in Japan.'"
+    }
+   ]
+  },
+  {
+   "id": "reference:pq_syphrx:1",
+   "lesson": "pq_syphrx",
+   "where": "visual 7",
+   "claim": "2022: The shot goes on sale in Japan",
+   "why": "Timeline ends in 2022 and omits the 2026 supply halt of the shot in Japan (restart expected late 2027).",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Add a row: \"2026\" / \"Supply halted by a factory problem\".",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "fix-wrong",
+     "fix": "Add a row: \"2025-\" / \"Factory problems make the shot scarce\".",
+     "fix_ja": "",
+     "why": "An added row is reasonable, but the supply problems began with a July 2025 recall and a November 2025 equipment breakdown, not in 2026, and limited shipments went on for a while. I could check this only in news reports."
+    },
+    {
+     "role": "scholarly",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The 2021/2022 timeline entries are correct. Leaving out the later supply shortage does not make them wrong. If a row is added, the problem began in 2025 (July recall, November equipment failure), not 2026. Suggested optional row: '2025' / 'Factory problem; shot in short supply'."
+    }
+   ]
+  },
+  {
+   "id": "reference:pq_pox:0",
+   "lesson": "pq_pox",
+   "where": "beat 8",
+   "claim": "Two months later, Jenner exposed Phipps to smallpox material, and he didn't fall ill.",
+   "why": "Jenner vaccinated Phipps on 14 May 1796 and challenged him with smallpox material on 1 July 1796, about seven weeks later, not two months.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "About seven weeks later, on 1 July 1796, Jenner exposed Phipps to smallpox material, and he didn't fall ill.",
+     "fix_ja": "約7週間後の1796年7月1日、ジェンナーがフィップスに天然痘の物質を入れても、彼は病気にならなかったんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "WHO's history of smallpox vaccination says: 'Two months later, in July 1796, Jenner took matter from a human smallpox sore and inoculated Phipps.' 14 May to 1 July is about seven weeks, so 'two months later' is a fair round figure that an official source uses. The more exact wording is optional, not a correction."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Riedel 2005: Phipps was inoculated on 14 May 1796 and challenged again in July 1796. Jenner's date was 1 July, which is 48 days later, about seven weeks rather than two months."
+    }
+   ]
+  }
+ ]
+}

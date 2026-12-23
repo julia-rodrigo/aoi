@@ -1,0 +1,306 @@
+{
+ "file": "cures_1",
+ "role": "scholarly",
+ "flags": [
+  {
+   "where": "beat 4",
+   "claim": "In 2023 there were 14,906, the most since the current counting system began in 1999.",
+   "verdict": "unclear",
+   "why": "14,906 is the preliminary national count published in January 2024 (it is the figure Japanese Wikipedia gives). Later revised surveillance tables quoted by local governments give about 15,000 for 2023 (e.g. 15,055), so the exact number depends on the data date. The record-since-1999 part is fine.",
+   "fix": "In 2023 there were about 15,000, the most since the current counting system began in 1999.",
+   "fix_ja": "2023年は約1万5000人で、1999年に今の集計方法になってから最多になったよ。",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/梅毒"
+   ],
+   "id": "reference:pq_syph:0",
+   "role": "reference",
+   "lesson": "pq_syph"
+  },
+  {
+   "where": "visual 4",
+   "claim": "\"2023\" bar labelled \"14,906\" (and \"2022\" bar drawn at 10,000)",
+   "verdict": "unclear",
+   "why": "14,906 is the early (preliminary) 2023 count; later revised data give about 15,000. The 2022 bar is drawn at exactly 10,000 although the full-year 2022 count was well above that (about 13,000), so the chart understates 2022.",
+   "fix": "2023 bar: about 15,000 (label \"~15,000\"); 2022 bar: draw it at about 13,000 with label \"13,000+\" or keep the label \"10,000+\".",
+   "fix_ja": "",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/梅毒"
+   ],
+   "id": "reference:pq_syph:1",
+   "role": "reference",
+   "lesson": "pq_syph"
+  },
+  {
+   "where": "quiz 5",
+   "claim": "How many syphilis cases did Japan report in 2023, a record? ... 14,906",
+   "verdict": "unclear",
+   "why": "The exact 2023 total was revised after the preliminary 14,906 count (later tables give about 15,000), so an exact-number quiz answer may not match up-to-date data.",
+   "fix": "Answer options: \"about 600\", \"about 15,000\", \"about 1,500\", \"about 150,000\"; correct: \"about 15,000\".",
+   "fix_ja": "",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/梅毒"
+   ],
+   "id": "reference:pq_syph:2",
+   "role": "reference",
+   "lesson": "pq_syph"
+  },
+  {
+   "where": "beat 7",
+   "claim": "Japan approved the shot in 2021, and it went on sale in 2022.",
+   "verdict": "unclear",
+   "why": "True as far as it goes (approved 27 Sep 2021, on sale 26 Jan 2022), but as of late 2026 shipments of the shot (Stelluiz) in Japan have been halted by a manufacturing/equipment problem, with restart expected in the second half of 2027, and amoxicillin supply is also restricted. Learners in Japan today may be treated with pills instead.",
+   "fix": "Japan approved the shot in 2021 and it went on sale in 2022. But a factory problem stopped supplies in 2026, so for now many people in Japan get pills again.",
+   "fix_ja": "日本で注射が承認されたのは2021年で、2022年に発売されたよ。でも2026年に工場のトラブルで出荷が止まって、今はまた飲み薬で治療することが多いんだ。",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/梅毒"
+   ],
+   "id": "reference:pq_syphrx:0",
+   "role": "reference",
+   "lesson": "pq_syphrx"
+  },
+  {
+   "where": "visual 7",
+   "claim": "2022: The shot goes on sale in Japan",
+   "verdict": "unclear",
+   "why": "Timeline ends in 2022 and omits the 2026 supply halt of the shot in Japan (restart expected late 2027).",
+   "fix": "Add a row: \"2026\" / \"Supply halted by a factory problem\".",
+   "fix_ja": "",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/梅毒"
+   ],
+   "id": "reference:pq_syphrx:1",
+   "role": "reference",
+   "lesson": "pq_syphrx"
+  },
+  {
+   "where": "beat 8",
+   "claim": "Two months later, Jenner exposed Phipps to smallpox material, and he didn't fall ill.",
+   "verdict": "unclear",
+   "why": "Jenner vaccinated Phipps on 14 May 1796 and challenged him with smallpox material on 1 July 1796, about seven weeks later, not two months.",
+   "fix": "About seven weeks later, on 1 July 1796, Jenner exposed Phipps to smallpox material, and he didn't fall ill.",
+   "fix_ja": "約7週間後の1796年7月1日、ジェンナーがフィップスに天然痘の物質を入れても、彼は病気にならなかったんだ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Edward_Jenner"
+   ],
+   "id": "reference:pq_pox:0",
+   "role": "reference",
+   "lesson": "pq_pox"
+  },
+  {
+   "where": "visual 7",
+   "claim": "James Phipps: First vaccinated",
+   "verdict": "unclear",
+   "why": "Others had already used cowpox against smallpox before Jenner, e.g. farmer Benjamin Jesty vaccinated his family in 1774. Phipps was Jenner's first vaccination, the first tested scientifically.",
+   "fix": "Jenner's first vaccination",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Edward_Jenner"
+   ],
+   "id": "reference:pq_pox:1",
+   "role": "reference",
+   "lesson": "pq_pox"
+  },
+  {
+   "where": "beat 9",
+   "claim": "Cowpox vaccine reached Japan in 1849, when the Dutch doctor Otto Mohnike vaccinated children in Nagasaki.",
+   "verdict": "unclear",
+   "why": "Nakagawa Gorōji, back from Russia, had already given cowpox vaccinations in Ezo (Hokkaido) in 1824, and Mohnike's first cowpox in 1848 failed. 1849 is when vaccine lymph from Batavia first worked in Nagasaki and then spread across Japan.",
+   "fix": "Cowpox vaccination took hold in Japan in 1849, when the Dutch doctor Otto Mohnike successfully vaccinated children in Nagasaki.",
+   "fix_ja": "牛痘の種痘が日本に広まり始めたのは1849年で、オランダ人医師のオットー・モーニッケが長崎で子どもたちへの種痘に成功したんだ。",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/種痘"
+   ],
+   "id": "reference:pq_pox:2",
+   "role": "reference",
+   "lesson": "pq_pox"
+  },
+  {
+   "where": "beat 4",
+   "claim": "In 2023 there were 14,906, the most since the current counting system began in 1999.",
+   "verdict": "wrong",
+   "why": "14,906 was the early (preliminary) count. MHLW's chart, based on the confirmed annual report figures for 2010-2024, gives 2023 as 9,710 men + 5,345 women = 15,055. It is still the highest since 1999.",
+   "fix": "In 2023 there were 15,055, the most since the current counting system began in 1999.",
+   "fix_ja": "2023年は1万5055人で、1999年に今の集計方法になってから最多になったよ。",
+   "sources": [
+    "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/seikansenshou/syphilis.html",
+    "https://www.mhlw.go.jp/content/10900000/001350776.png"
+   ],
+   "id": "official:pq_syph:0",
+   "role": "official",
+   "lesson": "pq_syph"
+  },
+  {
+   "where": "visual 4",
+   "claim": "['2022', 10000, '10,000+'], ['2023', 14906, '14,906'], ['2024 (preliminary)', 14663, '14,663']",
+   "verdict": "wrong",
+   "why": "MHLW gives confirmed figures for 2010-2024: 2010 = 621, 2022 = 13,221, 2023 = 15,055, 2024 = 14,829. The 2024 figure is no longer preliminary, and the 2022 bar drawn at 10,000 understates the real 13,221. (The preliminary figure for 2025 is about 13,530.)",
+   "fix": "Bars: 2010 = 621 (~600); 2022 = 13,221; 2023 = 15,055; 2024 = 14,829 (drop the 'preliminary' tag).",
+   "fix_ja": "",
+   "sources": [
+    "https://www.mhlw.go.jp/content/10900000/001350776.png",
+    "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/seikansenshou/syphilis.html"
+   ],
+   "id": "official:pq_syph:1",
+   "role": "official",
+   "lesson": "pq_syph"
+  },
+  {
+   "where": "quiz 5",
+   "claim": "How many syphilis cases did Japan report in 2023, a record? ... 14,906",
+   "verdict": "wrong",
+   "why": "The confirmed 2023 total is 15,055 (MHLW). 14,906 was the preliminary weekly-report count.",
+   "fix": "Correct answer '15,055'; change the distractors to fit (e.g. 'about 600', '1,505', '150,550').",
+   "fix_ja": "",
+   "sources": [
+    "https://www.mhlw.go.jp/content/10900000/001350776.png",
+    "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/seikansenshou/syphilis.html"
+   ],
+   "id": "official:pq_syph:2",
+   "role": "official",
+   "lesson": "pq_syph"
+  },
+  {
+   "where": "beat 4",
+   "claim": "In Japan, public health centres, called hokenjo, offer syphilis tests free and anonymously.",
+   "verdict": "unclear",
+   "why": "MHLW says only that in some areas, hokenjo and similar centres offer free, anonymous testing. Not every hokenjo does.",
+   "fix": "In Japan, many public health centres, called hokenjo, offer free, anonymous syphilis tests.",
+   "fix_ja": "日本では、地域によって保健所などで梅毒の検査を無料・匿名で受けられるよ。",
+   "sources": [
+    "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/syphilis_qa.html"
+   ],
+   "id": "official:pq_syphrx:0",
+   "role": "official",
+   "lesson": "pq_syphrx"
+  },
+  {
+   "where": "quiz 3",
+   "claim": "Hokenjo offer free, anonymous tests.",
+   "verdict": "unclear",
+   "why": "MHLW: free, anonymous testing is available at hokenjo and similar centres in some areas, not everywhere.",
+   "fix": "Many hokenjo offer free, anonymous tests.",
+   "fix_ja": "",
+   "sources": [
+    "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/syphilis_qa.html"
+   ],
+   "id": "official:pq_syphrx:1",
+   "role": "official",
+   "lesson": "pq_syphrx"
+  },
+  {
+   "where": "beat 6",
+   "claim": "It was called hekiso, after its blue colour, and by 1948 Japan made all it needed.",
+   "verdict": "unclear",
+   "why": "The drug was not blue; the 碧 ('blue-green') in hekiso most likely refers to the blue mould (青カビ) it came from, but I found no official source for the name's origin. I also could not confirm 'by 1948 Japan made all it needed'. Japanese sources say wartime output stayed tiny, and mass production by Japanese firms began in 1946 under occupation guidance, spreading through hospitals from 1947.",
+   "fix": "It was called hekiso ('blue-green substance'), after the blue mould. After the war, Japanese firms began mass-producing penicillin in 1946.",
+   "fix_ja": "青カビにちなんで、碧素と呼ばれたよ。戦後の1946年からは、日本の製薬会社が大量生産を始めたんだ。",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/ペニシリン"
+   ],
+   "id": "official:pq_pen:0",
+   "role": "official",
+   "lesson": "pq_pen"
+  },
+  {
+   "where": "beat 3",
+   "claim": "Estimates say it killed up to 300 million people in the 20th century alone.",
+   "verdict": "unclear",
+   "why": "WHO says smallpox killed 300 million people in the 20th century, and CDC says more than 300 million. Some estimates go up to 500 million. So 300 million is a floor, not an upper limit ('up to').",
+   "fix": "Estimates say it killed about 300 million people in the 20th century alone.",
+   "fix_ja": "20世紀だけで、およそ3億人が亡くなったと推定されているんだ。",
+   "sources": [
+    "https://www.who.int/news/item/08-05-2020-commemorating-smallpox-eradication-a-legacy-of-hope-for-covid-19-and-other-diseases",
+    "https://www.cdc.gov/smallpox/about/history.html"
+   ],
+   "id": "official:pq_pox:0",
+   "role": "official",
+   "lesson": "pq_pox"
+  },
+  {
+   "where": "visual 3",
+   "claim": "up to 300 million deaths in the 1900s",
+   "verdict": "unclear",
+   "why": "WHO gives 300 million and CDC more than 300 million for the 20th century, so 'up to' understates it.",
+   "fix": "about 300 million deaths in the 1900s",
+   "fix_ja": "",
+   "sources": [
+    "https://www.who.int/news/item/08-05-2020-commemorating-smallpox-eradication-a-legacy-of-hope-for-covid-19-and-other-diseases"
+   ],
+   "id": "official:pq_pox:1",
+   "role": "official",
+   "lesson": "pq_pox"
+  },
+  {
+   "where": "beat 5",
+   "claim": "It seems to have begun in China around the 1500s, by blowing powdered scabs into the nose.",
+   "verdict": "unclear",
+   "why": "WHO says written accounts from the mid-1500s describe insufflation in China. It adds that variolation was also practised in India and Africa, may be centuries older, and some sources date it to 200 BCE. The written record starts in the 1500s, but the practice itself may not have.",
+   "fix": "Written accounts from China in the mid-1500s describe blowing powdered scabs into the nose, and similar methods were used in India and Africa.",
+   "fix_ja": "1500年代半ばの中国の記録には、かさぶたの粉を鼻に吹きこむ方法が書かれているよ。インドやアフリカでも似た方法が使われていたんだ。",
+   "sources": [
+    "https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination"
+   ],
+   "id": "official:pq_pox:2",
+   "role": "official",
+   "lesson": "pq_pox"
+  },
+  {
+   "where": "beat 9",
+   "claim": "when the Dutch doctor Otto Mohnike vaccinated children in Nagasaki",
+   "verdict": "wrong",
+   "why": "The National Diet Library describes Mohnike as 'a German doctor who served as a Dutch factory doctor in Deshima, Nagasaki'. He was German, working for the Dutch trading post.",
+   "fix": "when Otto Mohnike, a German doctor at the Dutch trading post, vaccinated children in Nagasaki.",
+   "fix_ja": "オランダ商館のドイツ人医師オットー・モーニッケが長崎で子どもたちに種痘をしたんだ。",
+   "sources": [
+    "https://www.ndl.go.jp/kaleido/e/entry/11/1.html",
+    "https://ja.wikipedia.org/wiki/天然痘"
+   ],
+   "id": "official:pq_pox:3",
+   "role": "official",
+   "lesson": "pq_pox"
+  },
+  {
+   "where": "ja 9",
+   "claim": "オランダ人医師のオットー・モーニッケ",
+   "verdict": "wrong",
+   "why": "Mohnike was a German doctor serving the Dutch trading post at Dejima (NDL).",
+   "fix": "Otto Mohnike, a German doctor at the Dutch trading post",
+   "fix_ja": "オランダ商館のドイツ人医師オットー・モーニッケ",
+   "sources": [
+    "https://www.ndl.go.jp/kaleido/e/entry/11/1.html"
+   ],
+   "id": "official:pq_pox:4",
+   "role": "official",
+   "lesson": "pq_pox"
+  },
+  {
+   "where": "beat 1",
+   "claim": "As late as 1967, WHO estimated that 15 million people caught smallpox in a single year.",
+   "verdict": "unclear",
+   "why": "The usual estimate for 1967 (Henderson/WHO programme figures, cited in an NIH Bookshelf chapter) is a range of 10 to 15 million cases, so 15 million is the top of the range. I could not find a WHO page giving a single 15 million figure.",
+   "fix": "As late as 1967, an estimated 10 to 15 million people caught smallpox in a single year.",
+   "fix_ja": "1967年になっても、1年に1000万から1500万人が天然痘にかかっていたと推定されているんだ。",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK7294/",
+    "https://www.who.int/health-topics/smallpox"
+   ],
+   "id": "official:pq_erad:0",
+   "role": "official",
+   "lesson": "pq_erad"
+  },
+  {
+   "where": "visual 1",
+   "claim": "15M smallpox cases in 1967",
+   "verdict": "unclear",
+   "why": "The estimate is a range, 10 to 15 million (NIH Bookshelf, Henderson).",
+   "fix": "big: '10-15M', label: 'smallpox cases in 1967'",
+   "fix_ja": "",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK7294/"
+   ],
+   "id": "official:pq_erad:1",
+   "role": "official",
+   "lesson": "pq_erad"
+  }
+ ]
+}

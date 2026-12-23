@@ -1,0 +1,188 @@
+{
+ "file": "garden_2",
+ "role": "scholarly",
+ "lessons": {
+  "gd_herbs": {
+   "sources": [
+    "https://www.rhs.org.uk/herbs/basil/grow-your-own",
+    "https://www.rhs.org.uk/herbs/mint/grow-your-own",
+    "https://www.rhs.org.uk/herbs/parsley/grow-your-own",
+    "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%82%BD",
+    "https://www.city.oita.oita.jp/o143/kurashi/gomi/documents/siryo.pdf"
+   ],
+   "flags": [
+    {
+     "where": "beat 10",
+     "claim": "In Japan this is called ribobe, short for reborn vegetables.",
+     "verdict": "wrong",
+     "why": "The Japanese term is リボベジ, which romanizes as ribobeji (from リボーン・ベジタブル, reborn vegetable). 'Ribobe' drops the final syllable; the lesson's own ja line correctly says リボベジ.",
+     "fix": "In Japan this is called ribobeji, short for reborn vegetables.",
+     "fix_ja": "",
+     "sources": [
+      "https://www.city.oita.oita.jp/o143/kurashi/gomi/documents/siryo.pdf"
+     ]
+    },
+    {
+     "where": "quiz 5",
+     "claim": "What is ribobe? ... Ribobe is short for reborn vegetables.",
+     "verdict": "wrong",
+     "why": "Same romanization error: リボベジ is ribobeji.",
+     "fix": "What is ribobeji? (explanation: Ribobeji is short for reborn vegetables.)",
+     "fix_ja": "",
+     "sources": [
+      "https://www.city.oita.oita.jp/o143/kurashi/gomi/documents/siryo.pdf"
+     ]
+    }
+   ]
+  },
+  "gd_house": {
+   "sources": [
+    "https://www.rhs.org.uk/plants/epipremnum/growing-guide",
+    "https://www.rhs.org.uk/plants/sansevieria/growing-guide",
+    "https://www.rhs.org.uk/plants/calathea/growing-guide",
+    "https://en.wikipedia.org/wiki/Lilium",
+    "https://doi.org/10.2460/javma.2002.220.49"
+   ],
+   "flags": []
+  },
+  "gd_prune": {
+   "sources": [
+    "https://www.rhs.org.uk/plants/types/trees/pruning-guide",
+    "https://en.wikipedia.org/wiki/Pruning",
+    "https://en.wikipedia.org/wiki/Deadheading_(flowers)",
+    "https://ja.wikipedia.org/wiki/%E5%89%AA%E5%AE%9A"
+   ],
+   "flags": [
+    {
+     "where": "beat 9",
+     "claim": "removing more than about a quarter of a plant in one year can stress it",
+     "verdict": "unclear",
+     "why": "Guidance varies: the RHS tree pruning guide says to avoid removing more than one fifth of the canopy in any one year, while other common guidance uses about a quarter. A quarter is the upper end, not a safe target, for trees.",
+     "fix": "And don't overdo it: removing more than about a fifth to a quarter of a plant in one year can stress it.",
+     "fix_ja": "それから、やりすぎないでね。1年に株の5分の1から4分の1以上を切ると、植物に負担がかかることがあるよ。",
+     "sources": [
+      "https://www.rhs.org.uk/plants/types/trees/pruning-guide"
+     ]
+    }
+   ]
+  },
+  "gd_pests": {
+   "sources": [
+    "https://www.rhs.org.uk/biodiversity/aphids",
+    "https://www.rhs.org.uk/biodiversity/slugs-and-snails",
+    "https://www.rhs.org.uk/disease/powdery-mildews",
+    "https://en.wikipedia.org/wiki/Companion_planting",
+    "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%B3%E3%83%91%E3%83%8B%E3%82%AA%E3%83%B3%E3%83%97%E3%83%A9%E3%83%B3%E3%83%84",
+    "https://ja.wikipedia.org/wiki/%E3%81%86%E3%81%A9%E3%82%93%E3%81%93%E7%97%85"
+   ],
+   "flags": [
+    {
+     "where": "beat 6",
+     "claim": "or put up barriers",
+     "verdict": "unclear",
+     "why": "The RHS says most slug barriers lack scientific evidence, and its own garden-realistic study found no reduction in slug damage from copper tape, bark, eggshells, sharp grit or wool pellets. Hand-picking at night and beer traps are supported.",
+     "fix": "Gentle slug control: pick them off by flashlight after rain, or sink a shallow cup of beer as a trap. Barriers like grit or copper tape are popular, but tests found they don't help much. Some slug pellets harm pets and wildlife, so read labels carefully.",
+     "fix_ja": "ナメクジのやさしい対策は、雨のあとに懐中電灯で探して取ることや、ビールを入れた浅いカップを埋めてわなにすることだよ。砂利や銅テープのバリアも人気だけど、試験ではあまり効かなかったんだ。ナメクジ用の薬には、ペットや野生動物に害があるものもあるから、ラベルをよく読んでね。",
+     "sources": [
+      "https://www.rhs.org.uk/biodiversity/slugs-and-snails"
+     ]
+    },
+    {
+     "where": "visual 6",
+     "claim": "Barriers: grit, copper tape, collars",
+     "verdict": "unclear",
+     "why": "An RHS study found grit and copper tape barriers did not reduce slug damage in garden conditions; the RHS instead recommends encouraging natural predators.",
+     "fix": "Row 3: 'Welcome predators' / 'birds, frogs and beetles'",
+     "fix_ja": "",
+     "sources": [
+      "https://www.rhs.org.uk/biodiversity/slugs-and-snails"
+     ]
+    },
+    {
+     "where": "beat 8",
+     "claim": "water the soil rather than the leaves",
+     "verdict": "unclear",
+     "why": "For powdery mildew specifically, the RHS says plants under drought stress are more susceptible, and that overhead watering in mid-morning in dry weather can actually reduce powdery mildew (it dislikes direct contact with water). Watering the soil is general advice for other leaf diseases, not a key mildew preventer.",
+     "fix": "To prevent mildew, space plants well for airflow, water regularly in dry spells since thirsty plants get it more easily, and pick off infected leaves early. Put them in the trash instead of the compost.",
+     "fix_ja": "うどんこ病を防ぐには、株の間をあけて風通しをよくして、水不足の株ほどかかりやすいから乾いた時期はしっかり水やりをして、かかった葉っぱは早めに取ろう。取った葉っぱは堆肥にしないで、ごみに出してね。",
+     "sources": [
+      "https://www.rhs.org.uk/disease/powdery-mildews"
+     ]
+    }
+   ]
+  },
+  "gd_weeds": {
+   "sources": [
+    "https://www.rhs.org.uk/weeds/dandelion",
+    "https://en.wikipedia.org/wiki/Equisetum_arvense",
+    "https://en.wikipedia.org/wiki/Taraxacum",
+    "https://en.wikipedia.org/wiki/Trifolium_repens",
+    "https://en.wikipedia.org/wiki/Nanakusa-no-sekku",
+    "https://ja.wikipedia.org/wiki/%E9%9B%91%E8%8D%89"
+   ],
+   "flags": []
+  },
+  "gd_jstyle": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ry%C5%8Dan-ji",
+    "https://www.nature.com/articles/419359a",
+    "https://www.smithsonianmag.com/travel/the-tranquil-zen-garden-of-kyoto-11696765/",
+    "https://en.wikipedia.org/wiki/Kairaku-en",
+    "https://ja.wikipedia.org/wiki/%E5%81%95%E6%A5%BD%E5%9C%92",
+    "https://en.wikipedia.org/wiki/K%C5%8Draku-en",
+    "https://en.wikipedia.org/wiki/Kenroku-en",
+    "https://ja.wikipedia.org/wiki/%E9%9B%AA%E5%90%8A%E3%82%8A",
+    "https://en.wikipedia.org/wiki/Saih%C5%8D-ji"
+   ],
+   "flags": [
+    {
+     "where": "beat 6",
+     "claim": "Japan's Three Great Gardens are all stroll gardens made for Edo-period lords",
+     "verdict": "unclear",
+     "why": "All three were built by Edo-period daimyo, but Kairaku-en was not made for the lord's own use: Tokugawa Nariaki named it 'enjoy together' (偕楽) and intended it to be shared with his people, unlike the other two.",
+     "fix": "Japan's Three Great Gardens are all stroll gardens built by Edo-period lords: Kenroku-en in Kanazawa, Kōraku-en in Okayama, and Kairaku-en in Mito, famous for about 3,000 plum trees.",
+     "fix_ja": "日本三名園は、どれも江戸時代の大名が作った回遊式庭園なんだ。金沢の兼六園、岡山の後楽園、そして約3000本の梅で有名な水戸の偕楽園だよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Kairaku-en",
+      "https://ja.wikipedia.org/wiki/%E5%81%95%E6%A5%BD%E5%9C%92"
+     ]
+    }
+   ]
+  },
+  "gd_bonsai": {
+   "sources": [
+    "https://www.rhs.org.uk/plants/types/trees/bonsai",
+    "https://en.wikipedia.org/wiki/Bonsai",
+    "https://en.wikipedia.org/wiki/%C5%8Cmiya_Bonsai_Village",
+    "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%AE%AE%E7%9B%86%E6%A0%BD%E6%9D%91",
+    "https://smtrc.jp/town-archives/city/omiya/p02.html"
+   ],
+   "flags": [
+    {
+     "where": "visual 9",
+     "claim": "c.1930 | About 30 bonsai gardens",
+     "verdict": "unclear",
+     "why": "Sources say the village and its surroundings grew to about 30 (some say about 35) bonsai gardens at its pre-war peak, within 20 years of founding (after the 1929 railway opened), not specifically around 1930.",
+     "fix": "Row 3: 'Before WWII' / 'About 30 bonsai gardens at its peak'",
+     "fix_ja": "",
+     "sources": [
+      "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%AE%AE%E7%9B%86%E6%A0%BD%E6%9D%91",
+      "https://smtrc.jp/town-archives/city/omiya/p02.html"
+     ]
+    }
+   ]
+  },
+  "gd_seasons": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cherry_blossom_front",
+    "https://en.wikipedia.org/wiki/Prunus_%C3%97_yedoensis",
+    "https://www.nationalgeographic.com/environment/article/yoshino-cherry-blossoms-cloning",
+    "https://en.wikipedia.org/wiki/Lycoris_radiata",
+    "https://en.wikipedia.org/wiki/Imperial_Seal_of_Japan",
+    "https://en.wikipedia.org/wiki/Chrysanthemum",
+    "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%B5%E3%82%AC%E3%82%AA"
+   ],
+   "flags": []
+  }
+ }
+}

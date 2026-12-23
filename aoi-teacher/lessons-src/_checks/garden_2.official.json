@@ -1,0 +1,161 @@
+{
+ "file": "garden_2",
+ "role": "official",
+ "lessons": {
+  "gd_herbs": {
+   "sources": [
+    "https://www.rhs.org.uk/herbs/basil/grow-your-own",
+    "https://www.rhs.org.uk/herbs/parsley/grow-your-own",
+    "https://www.rhs.org.uk/herbs/mint/grow-your-own",
+    "https://www.city.sanjo.niigata.jp/material/files/group/17/1818.pdf",
+    "https://www.aspca.org/news/these-houseplants-can-cause-trouble-your-pets"
+   ],
+   "flags": [
+    {
+     "where": "beat 10",
+     "claim": "In Japan this is called ribobe, short for reborn vegetables.",
+     "verdict": "wrong",
+     "why": "The Japanese term is リボベジ, romanized ribobeji (from 'reborn vege(table)'). The lesson's own ja line says リボベジ; 'ribobe' drops the last syllable. Sanjo City's public material defines 「リボベジ」 as リボーンベジタブル (reborn vegetable).",
+     "fix": "In Japan this is called ribobeji, short for reborn vegetables.",
+     "fix_ja": "",
+     "sources": ["https://www.city.sanjo.niigata.jp/material/files/group/17/1818.pdf"]
+    },
+    {
+     "where": "quiz 5",
+     "claim": "What is ribobe? ... Ribobe is short for reborn vegetables.",
+     "verdict": "wrong",
+     "why": "Same romanization error as beat 10: the term is ribobeji (リボベジ).",
+     "fix": "Question: \"What is ribobeji?\" Explanation: \"Ribobeji is short for reborn vegetables.\"",
+     "fix_ja": "",
+     "sources": ["https://www.city.sanjo.niigata.jp/material/files/group/17/1818.pdf"]
+    },
+    {
+     "where": "beat 8",
+     "claim": "Its seeds are slow, often taking two to four weeks to sprout",
+     "verdict": "unclear",
+     "why": "The RHS says parsley seed is slow to germinate, 'often taking a month or more', with seedlings appearing 'within six weeks'. Two to four weeks is on the fast side of that.",
+     "fix": "Its seeds are slow, often taking several weeks, sometimes over a month, to sprout, so soaking them overnight helps.",
+     "fix_ja": "たねは芽が出るのが遅くて、数週間、ときには1か月以上かかることもあるから、ひと晩水につけておくといいんだ。",
+     "sources": ["https://www.rhs.org.uk/herbs/parsley/grow-your-own"]
+    }
+   ]
+  },
+  "gd_house": {
+   "sources": [
+    "https://www.rhs.org.uk/plants/types/houseplants/how-to-help-a-poorly-houseplant",
+    "https://www.rhs.org.uk/plants/sansevieria/growing-guide",
+    "https://www.rhs.org.uk/shows-events/rhs-urban-show/houseplant-profiles/houseplants-for-shade",
+    "https://www.rhs.org.uk/container-gardening/how-to-repot-a-plant",
+    "https://www.rhs.org.uk/plants/types/houseplants/winter-interest-houseplants-care",
+    "https://www.aspca.org/news/these-houseplants-can-cause-trouble-your-pets",
+    "https://hgic.clemson.edu/?p=37611"
+   ],
+   "flags": [
+    {
+     "where": "ja 3",
+     "claim": "and the ZZ plant, which is almost as tough. / ja: そして同じくらいタフなザミオクルカス",
+     "verdict": "wrong",
+     "why": "The English says 'almost as tough' but the Japanese says 'just as tough' (同じくらい). The Japanese should match the English.",
+     "fix": "",
+     "fix_ja": "育てやすいおすすめは、暗めの場所でも大丈夫なつる性のポトス、水をためこんで何週間も水なしでいられるサンスベリア、そしてそれに負けないくらいタフなザミオクルカスだよ。",
+     "sources": []
+    }
+   ]
+  },
+  "gd_prune": {
+   "sources": [
+    "https://www.rhs.org.uk/plants/types/trees/pruning-guide",
+    "https://www.rhs.org.uk/advice/beginners-guide/pruning-plants/pruning-shrubs",
+    "https://extension.colostate.edu/resource/pruning-cuts/",
+    "https://extension.missouri.edu/g6866",
+    "https://www.nj.gov/dep/parksandforests/forest/docs/how_to_prune_trees.pdf"
+   ],
+   "flags": [
+    {
+     "where": "beat 9",
+     "claim": "removing more than about a quarter of a plant in one year can stress it.",
+     "verdict": "unclear",
+     "why": "Official advice gives different limits. The RHS tree guide says to avoid removing more than one fifth of the canopy in a year (10-20% for fruit trees), while some US guidance uses about 25%. 'About a quarter' sits at the high end.",
+     "fix": "And don't overdo it: removing more than about a fifth to a quarter of a plant in one year can stress it.",
+     "fix_ja": "それから、やりすぎないでね。1年に株の5分の1から4分の1以上を切ると、植物に負担がかかることがあるよ。",
+     "sources": ["https://www.rhs.org.uk/plants/types/trees/pruning-guide"]
+    }
+   ]
+  },
+  "gd_pests": {
+   "sources": [
+    "https://www.rhs.org.uk/biodiversity/aphids",
+    "https://www.rhs.org.uk/disease/powdery-mildews",
+    "https://www.rhs.org.uk/biodiversity/slugs-and-snails",
+    "https://www.epa.gov/safepestcontrol/integrated-pest-management-ipm-principles"
+   ],
+   "flags": [
+    {
+     "where": "beat 6",
+     "claim": "or put up barriers. Some slug pellets harm pets and wildlife, so read labels carefully.",
+     "verdict": "unclear",
+     "why": "The RHS says many slug barriers have no scientific evidence behind them. Its own garden-realistic study found no drop in slug damage from copper tape, bark, eggshells, sharp grit or wool pellets. The RHS also advises against slug pellets of any kind, organic included, because they harm wildlife.",
+     "fix": "Gentle slug control: pick them off by flashlight after rain, or sink a shallow cup of beer as a trap. Barriers like grit or copper tape often don't help much, and slug pellets can harm pets and wildlife.",
+     "fix_ja": "ナメクジのやさしい対策は、雨のあとに懐中電灯で探して取ることや、ビールを入れた浅いカップを埋めてわなにすることだよ。砂利や銅テープのバリアはあまり効かないことが多いし、ナメクジ用の薬はペットや野生動物に害があることもあるんだ。",
+     "sources": ["https://www.rhs.org.uk/biodiversity/slugs-and-snails"]
+    },
+    {
+     "where": "visual 6",
+     "claim": "Barriers: grit, copper tape, collars",
+     "verdict": "unclear",
+     "why": "An RHS trial found barriers such as copper tape and sharp grit did not reduce slug damage. The RHS instead suggests planting out sturdy pot-grown plants rather than young seedlings, and protecting them with cloches.",
+     "fix": "Protect seedlings: plant sturdy pot-grown plants, use cloches",
+     "fix_ja": "",
+     "sources": ["https://www.rhs.org.uk/biodiversity/slugs-and-snails"]
+    }
+   ]
+  },
+  "gd_weeds": {
+   "sources": [
+    "https://www.rhs.org.uk/prevention-protection/weeds-non-chemical-control",
+    "https://www.rhs.org.uk/weeds/horsetail",
+    "https://www.maff.go.jp/hokuriku/safe/shokuiku/attach/pdf/poster_5-20.pdf",
+    "https://www.epa.gov/safepestcontrol/integrated-pest-management-ipm-principles"
+   ],
+   "flags": []
+  },
+  "gd_jstyle": {
+   "sources": [
+    "https://www.mlit.go.jp/tagengo-db/en/R1-00439.html",
+    "https://www.mlit.go.jp/tagengo-db/common/001553468.pdf",
+    "https://www.pref.ibaraki.jp/bugai/koho/kenmin/download/kairakuen.html",
+    "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202105/202105_02_jp.html",
+    "https://www.japan-guide.com/e/e3908.html"
+   ],
+   "flags": [
+    {
+     "where": "beat 6",
+     "claim": "Japan's Three Great Gardens are all stroll gardens made for Edo-period lords",
+     "verdict": "wrong",
+     "why": "Kairaku-en was built in 1842 by Tokugawa Nariaki, lord of Mito, so that he could enjoy it together with his people (偕楽 means enjoying together). It was open to the townspeople from the start, so 'made for lords' is wrong for this garden. All three gardens were made BY Edo-period lords.",
+     "fix": "Japan's Three Great Gardens are all stroll gardens created by Edo-period lords: Kenroku-en in Kanazawa, Kōraku-en in Okayama, and Kairaku-en in Mito, famous for about 3,000 plum trees.",
+     "fix_ja": "日本三名園は、どれも江戸時代の大名が作った回遊式庭園なんだ。金沢の兼六園、岡山の後楽園、そして約3000本の梅で有名な水戸の偕楽園だよ。",
+     "sources": ["https://www.pref.ibaraki.jp/bugai/koho/kenmin/download/kairakuen.html", "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202105/202105_02_jp.html"]
+    }
+   ]
+  },
+  "gd_bonsai": {
+   "sources": [
+    "https://www.rhs.org.uk/plants/types/trees/bonsai",
+    "https://www.bousai.go.jp/kohou/kouhoubousai/r05/108/bbb_01.html",
+    "https://www.mlit.go.jp/tagengo-db/en/R1-01346.html",
+    "https://smtrc.jp/town-archives/city/omiya/p02.html"
+   ],
+   "flags": []
+  },
+  "gd_seasons": {
+   "sources": [
+    "https://www.data.jma.go.jp/sakura/data/index.html",
+    "https://www.rhs.org.uk/plants/chrysanthemum/growing-guide",
+    "https://www.maff.go.jp/hokuriku/safe/shokuiku/attach/pdf/poster_5-20.pdf",
+    "https://www.aspca.org/news/do-you-know-which-flowers-and-plants-are-toxic-pets-our-experts-explain"
+   ],
+   "flags": []
+  }
+ }
+}

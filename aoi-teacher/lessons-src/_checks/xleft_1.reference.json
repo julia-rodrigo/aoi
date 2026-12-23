@@ -1,0 +1,140 @@
+{
+ "file": "xleft_1",
+ "role": "reference",
+ "lessons": {
+  "x_bugs": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lepidoptera",
+    "https://en.wikipedia.org/wiki/Insect",
+    "https://en.wikipedia.org/wiki/Spider",
+    "https://en.wikipedia.org/wiki/Comparison_of_butterflies_and_moths",
+    "https://ja.wikipedia.org/wiki/オオムラサキ",
+    "https://ja.wikipedia.org/wiki/クモ"
+   ],
+   "flags": [
+    {
+     "where": "visual 5",
+     "claim": "Butterflies & moths ... ~160,000",
+     "verdict": "unclear",
+     "why": "Wikipedia's Lepidoptera article gives about 180,000 described species (174,250 as of 2007); ~160,000 is lower than the reference figure.",
+     "fix": "Butterflies & moths: ~180,000",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Lepidoptera"
+     ]
+    }
+   ]
+  },
+  "x_jpwild": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Japanese_macaque",
+    "https://en.wikipedia.org/wiki/Nara_Park",
+    "https://en.wikipedia.org/wiki/Japanese_serow",
+    "https://en.wikipedia.org/wiki/Japanese_giant_salamander",
+    "https://en.wikipedia.org/wiki/Crested_ibis",
+    "https://ja.wikipedia.org/wiki/トキ",
+    "https://en.wikipedia.org/wiki/Japanese_raccoon_dog",
+    "https://en.wikipedia.org/wiki/Agriculture,_forestry,_and_fishing_in_Japan"
+   ],
+   "flags": [
+    {
+     "where": "beat 9",
+     "claim": "since 2008 they've been released on Sado Island",
+     "verdict": "unclear",
+     "why": "Not wrong, but out of date: ja.wikipedia (updated Nov 2026) says releases also began in the Noto area of Ishikawa in 2026, and en.wikipedia now lists reintroduced populations on Sado Island and the Noto Peninsula.",
+     "fix": "Japan's last native toki died in 2003, but a breeding program using birds from China brought them back. Releases began on Sado Island in 2008, and in 2026 on the Noto Peninsula too.",
+     "fix_ja": "日本生まれの最後のトキは2003年に死んでしまったけど、中国からきたトキで繁殖をして、2008年から佐渡島で、2026年からは能登半島でも野生にもどしているんだ。",
+     "sources": [
+      "https://ja.wikipedia.org/wiki/トキ",
+      "https://en.wikipedia.org/wiki/Crested_ibis"
+     ]
+    }
+   ]
+  },
+  "x_budget": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kakeibo",
+    "https://ja.wikipedia.org/wiki/羽仁もと子",
+    "https://en.wikipedia.org/wiki/Elizabeth_Warren"
+   ],
+   "flags": []
+  },
+  "x_xmas": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Christianity_in_Japan",
+    "https://en.wikipedia.org/wiki/Christmas",
+    "https://en.wikipedia.org/wiki/Hatsumōde",
+    "https://en.wikipedia.org/wiki/Osechi",
+    "https://ja.wikipedia.org/wiki/除夜の鐘",
+    "https://ja.wikipedia.org/wiki/鏡餅",
+    "https://ja.wikipedia.org/wiki/年賀状",
+    "https://www.smithsonianmag.com/arts-culture/why-japan-celebrates-christmas-with-kfc-1-161666960/"
+   ],
+   "flags": []
+  },
+  "x_fest": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Setsubun",
+    "https://en.wikipedia.org/wiki/Tanabata",
+    "https://ja.wikipedia.org/wiki/仙台七夕まつり",
+    "https://en.wikipedia.org/wiki/Tsukimi",
+    "https://en.wikipedia.org/wiki/Mid-Autumn_Festival"
+   ],
+   "flags": [
+    {
+     "where": "beat 7",
+     "claim": "Some places follow the old calendar instead. Sendai's famous Tanabata festival is held on August 6th to 8th",
+     "verdict": "wrong",
+     "why": "Sendai does not use the old lunisolar calendar (whose Tanabata date moves around, e.g. Aug 19 in 2026). It holds the festival one month late (tsuki-okure), centred on August 7, every year on Aug 6-8.",
+     "fix": "Some places hold it a month later instead. Sendai's famous Tanabata festival is held on August 6th to 8th, with huge, colourful paper streamers filling the shopping arcades.",
+     "fix_ja": "1か月おくれで開く場所もあるよ。仙台の有名な七夕まつりは8月6日から8日に開かれて、大きくてカラフルな吹き流しが商店街をうめつくすんだ。",
+     "sources": [
+      "https://ja.wikipedia.org/wiki/仙台七夕まつり",
+      "https://en.wikipedia.org/wiki/Tanabata"
+     ]
+    },
+    {
+     "where": "quiz 3",
+     "claim": "Sendai follows the old calendar timing.",
+     "verdict": "wrong",
+     "why": "Sendai holds Tanabata a month late (centred on August 7), not on the old lunisolar date.",
+     "fix": "Sendai holds it a month late, centred on August 7.",
+     "fix_ja": "仙台は1か月おくれの8月7日を中心に開くよ。",
+     "sources": [
+      "https://ja.wikipedia.org/wiki/仙台七夕まつり"
+     ]
+    },
+    {
+     "where": "beat 9",
+     "claim": "which falls between mid-September and early October",
+     "verdict": "wrong",
+     "why": "The 15th night of the 8th lunar month can fall anywhere from about 7 September to 8 October, so it is sometimes in early September (e.g. 2027: Sept 15, but 2014: Sept 8).",
+     "fix": "which falls between early September and early October",
+     "fix_ja": "9月の初めから10月の初めのどこかにあって、",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Mid-Autumn_Festival",
+      "https://en.wikipedia.org/wiki/Tsukimi"
+     ]
+    }
+   ]
+  },
+  "x_marathon": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Marathon",
+    "https://en.wikipedia.org/wiki/Hitting_the_wall",
+    "https://en.wikipedia.org/wiki/Tapering_(sports)"
+   ],
+   "flags": []
+  },
+  "x_firstaid": {
+   "sources": [
+    "https://www.nhs.uk/conditions/burns-and-scalds/",
+    "https://www.nhs.uk/conditions/sprains-and-strains/",
+    "https://en.wikipedia.org/wiki/Cardiopulmonary_resuscitation",
+    "https://en.wikipedia.org/wiki/Choking",
+    "https://ja.wikipedia.org/wiki/救命講習"
+   ],
+   "flags": []
+  }
+ }
+}

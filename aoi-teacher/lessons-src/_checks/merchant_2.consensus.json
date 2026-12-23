@@ -1,0 +1,471 @@
+{
+ "file": "merchant_2",
+ "agreed": [
+  {
+   "id": "reference:mc_books:0",
+   "lesson": "mc_books",
+   "where": "beat 8",
+   "claim": "Japan's consumption tax is 10%, with a reduced 8% rate for food and non-alcoholic drinks bought to take home, and for newspaper subscriptions. Eating in at a restaurant is 10%.",
+   "why": "True today (December 2026), but a law passed on 14 December 2026 cuts the rate on food and non-alcoholic drinks (takeout included) to 1% for two years, from 1 April 2027 to 31 March 2029. Eating in and alcohol stay at 10%. Without a note the lesson goes out of date in April 2027.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Japan's consumption tax is 10%, with a reduced 8% rate for food and non-alcoholic drinks bought to take home, and for newspaper subscriptions. Eating in is 10%. From April 2027, food drops to 1% for two years.",
+     "fix_ja": "日本の消費税は10%で、持ち帰りで買う食べ物やお酒以外の飲み物、それに定期購読の新聞は軽減税率の8%なんだ。お店の中で食べるときは10%だよ。2027年4月からの2年間は、食べ物の税率が1%に下がるんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Japan's consumption tax is 10%, with a reduced 8% rate for food and non-alcoholic drinks bought to take home, and for newspaper subscriptions. From April 2027, the food rate drops to 1% for two years. Eating in at a restaurant is 10%.",
+     "fix_ja": "日本の消費税は10%で、持ち帰りで買う食べ物やお酒以外の飲み物、それに定期購読の新聞は軽減税率の8%なんだ。2027年4月からは、食べ物の税率が2年間だけ1%に下がるよ。お店の中で食べるときは10%だよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Japan's consumption tax is 10%, with a reduced 8% rate for food and non-alcoholic drinks bought to take home, and for newspaper subscriptions. Eating in is 10%. A new law cuts the food rate to 1% for two years from April 2027.",
+     "fix_ja": "日本の消費税は10%で、持ち帰りで買う食べ物やお酒以外の飲み物、それに定期購読の新聞は軽減税率の8%なんだ。お店の中で食べるときは10%だよ。新しい法律で、2027年4月から2年間、食べ物の税率は1%に下がるんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:mc_books:1",
+   "lesson": "mc_books",
+   "where": "visual 8",
+   "claim": "Groceries, takeout: 8%",
+   "why": "Correct until 31 March 2027. From 1 April 2027 to 31 March 2029 the rate on food and non-alcoholic drinks (takeout included) will be 1% under the law passed in December 2026.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Keep the bars but change the foot to: '8% also for newspapers (2+ a week). Food drops to 1% from April 2027 to March 2029.'",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Japan's consumption tax is 10%, with a reduced 8% rate for food and non-alcoholic drinks bought to take home, and for newspaper subscriptions. From April 2027, the food rate drops to 1% for two years. Eating in at a restaurant is 10%.",
+     "fix_ja": "日本の消費税は10%で、持ち帰りで買う食べ物やお酒以外の飲み物、それに定期購読の新聞は軽減税率の8%なんだ。2027年4月からは、食べ物の税率が2年間だけ1%に下がるよ。お店の中で食べるときは10%だよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Japan's consumption tax is 10%, with a reduced 8% rate for food and non-alcoholic drinks bought to take home, and for newspaper subscriptions. Eating in is 10%. A new law cuts the food rate to 1% for two years from April 2027.",
+     "fix_ja": "日本の消費税は10%で、持ち帰りで買う食べ物やお酒以外の飲み物、それに定期購読の新聞は軽減税率の8%なんだ。お店の中で食べるときは10%だよ。新しい法律で、2027年4月から2年間、食べ物の税率は1%に下がるんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:mc_books:2",
+   "lesson": "mc_books",
+   "where": "quiz 4",
+   "claim": "What is Japan's reduced consumption tax rate on groceries? ... 8%",
+   "why": "8% is right now, but from April 2027 groceries will be taxed at 1% for two years, so the answer will be wrong unless the question is dated.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Question: 'Until March 2027, what is Japan's reduced consumption tax rate on groceries?' Explanation: 'Food and non-alcoholic drinks to take home are 8%; a temporary 1% rate starts in April 2027.'",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Question: 'In 2026, what is Japan's reduced consumption tax rate on groceries?' Explanation: 'Food and non-alcoholic drinks to take home are 8% (cut to 1% for two years from April 2027).'",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Question: 'Before the 2027 cut, what was Japan's reduced consumption tax rate on groceries?' Answer 8%. Explanation: 'Food and non-alcoholic drinks to take home are 8%; a 1% rate runs for two years from April 2027.'",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:mc_books:0",
+   "lesson": "mc_books",
+   "where": "beat 8",
+   "claim": "Japan's consumption tax is 10%, with a reduced 8% rate for food and non-alcoholic drinks bought to take home, and for newspaper subscriptions. Eating in at a restaurant is 10%.",
+   "why": "Correct today (Dec 2026), but a law passed on 14 Dec 2026 cuts the rate on food and non-alcoholic drinks to 1% from 1 April 2027 to 31 March 2029, then back to 8%. Newspapers stay at 8%; eating in and alcohol stay at 10%. The beat (and the 'Groceries, takeout 8%' bar in visual 8) will be out of date in a few months.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Japan's consumption tax is 10%, with a reduced 8% rate for food and non-alcoholic drinks bought to take home, and for newspaper subscriptions. Eating in is 10%. From April 2027, food drops to 1% for two years.",
+     "fix_ja": "日本の消費税は10%で、持ち帰りで買う食べ物やお酒以外の飲み物、それに定期購読の新聞は軽減税率の8%なんだ。お店の中で食べるときは10%だよ。2027年4月からの2年間は、食べ物の税率が1%に下がるんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Japan's consumption tax is 10%, with a reduced 8% rate for food and non-alcoholic drinks bought to take home, and for newspaper subscriptions. From April 2027, the food rate drops to 1% for two years. Eating in at a restaurant is 10%.",
+     "fix_ja": "日本の消費税は10%で、持ち帰りで買う食べ物やお酒以外の飲み物、それに定期購読の新聞は軽減税率の8%なんだ。2027年4月からは、食べ物の税率が2年間だけ1%に下がるよ。お店の中で食べるときは10%だよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Japan's consumption tax is 10%, with a reduced 8% rate for food and non-alcoholic drinks bought to take home, and for newspaper subscriptions. Eating in is 10%. A new law cuts the food rate to 1% for two years from April 2027.",
+     "fix_ja": "日本の消費税は10%で、持ち帰りで買う食べ物やお酒以外の飲み物、それに定期購読の新聞は軽減税率の8%なんだ。お店の中で食べるときは10%だよ。新しい法律で、2027年4月から2年間、食べ物の税率は1%に下がるんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:mc_books:1",
+   "lesson": "mc_books",
+   "where": "quiz 4",
+   "claim": "What is Japan's reduced consumption tax rate on groceries? (answer: 8%)",
+   "why": "8% is right until 31 March 2027; from 1 April 2027 to 31 March 2029 the food rate is 1% under the newly passed law, so the question needs a time frame.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Question: 'Until March 2027, what is Japan's reduced consumption tax rate on groceries?' Explanation: 'Food and non-alcoholic drinks to take home are 8%; a temporary 1% rate starts in April 2027.'",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Question: 'In 2026, what is Japan's reduced consumption tax rate on groceries?' Explanation: 'Food and non-alcoholic drinks to take home are 8% (cut to 1% for two years from April 2027).'",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Question: 'Before the 2027 cut, what was Japan's reduced consumption tax rate on groceries?' Answer 8%. Explanation: 'Food and non-alcoholic drinks to take home are 8%; a 1% rate runs for two years from April 2027.'",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:mc_books:2",
+   "lesson": "mc_books",
+   "where": "visual 9",
+   "claim": "Paid once a year",
+   "why": "The return is filed once a year, but profit tax is often paid in instalments: UK sole traders make payments on account on 31 January and 31 July, and Japanese sole traders with larger tax bills make advance payments (yotei nōzei) in July and November.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "GOV.UK: UK self-employed people usually make payments on account by 31 Jan and 31 Jul. Japanese Wikipedia (確定申告): in Japan, anyone whose 予定納税基準額 is 150,000 yen or more prepays a third in July and another third in November. So the return is filed yearly but the tax is often paid in parts."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Usually filed once a year",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Often paid in instalments",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:mc_trade:0",
+   "lesson": "mc_trade",
+   "where": "beat 3",
+   "claim": "Japan produces only about 38% of the food energy it eats, measured in calories",
+   "why": "MAFF's latest figure (FY2025, released 2026) is 37% on a calorie basis, down 1 point from 38% in FY2024.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "MAFF press release (7 Aug 2026): FY2025 calorie-based self-sufficiency is 37%, down 1 point from 38% (FY2021-24 were 38%, as Japanese Wikipedia also says). 37% is the latest figure."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Japan produces only about 37% of the food energy it eats, measured in calories, so trade really does keep dinner on the table.",
+     "fix_ja": "日本は、食べ物のカロリーで見ると、自分の国で作っているのは約37%だけなんだ。だから貿易が本当に毎日のごはんを支えているんだよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Japan produces only about 37% of the food energy it eats, measured in calories, so trade really does keep dinner on the table.",
+     "fix_ja": "日本は、食べ物のカロリーで見ると、自分の国で作っているのは約37%だけなんだ。だから貿易が本当に毎日のごはんを支えているんだよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:mc_trade:1",
+   "lesson": "mc_trade",
+   "where": "visual 3",
+   "claim": "38% / calorie basis, recent years",
+   "why": "The latest MAFF calorie-based food self-sufficiency rate is 37% (FY2025).",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The latest MAFF figure is 37% (FY2025), so the visual should match the beat."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "big: 37%; sub: calorie basis, FY2025",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Japan produces only about 37% of the food energy it eats, measured in calories, so trade really does keep dinner on the table.",
+     "fix_ja": "日本は、食べ物のカロリーで見ると、自分の国で作っているのは約37%だけなんだ。だから貿易が本当に毎日のごはんを支えているんだよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:mc_books:0",
+   "lesson": "mc_books",
+   "where": "beat 8",
+   "claim": "Japan's consumption tax is 10%, with a reduced 8% rate for food and non-alcoholic drinks bought to take home, and for newspaper subscriptions. Eating in at a restaurant is 10%.",
+   "why": "True in December 2026, but on 14 December 2026 the Diet passed a law cutting the tax on food and drinks (the items now taxed at 8%) to 1% for two years from April 2027, then returning to 8%. The lesson will be out of date from April 2027.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Japan's consumption tax is 10%, with a reduced 8% rate for food and non-alcoholic drinks bought to take home, and for newspaper subscriptions. Eating in is 10%. From April 2027, food drops to 1% for two years.",
+     "fix_ja": "日本の消費税は10%で、持ち帰りで買う食べ物やお酒以外の飲み物、それに定期購読の新聞は軽減税率の8%なんだ。お店の中で食べるときは10%だよ。2027年4月からの2年間は、食べ物の税率が1%に下がるんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Japan's consumption tax is 10%, with a reduced 8% rate for food and non-alcoholic drinks bought to take home, and for newspaper subscriptions. From April 2027, the food rate drops to 1% for two years. Eating in at a restaurant is 10%.",
+     "fix_ja": "日本の消費税は10%で、持ち帰りで買う食べ物やお酒以外の飲み物、それに定期購読の新聞は軽減税率の8%なんだ。2027年4月からは、食べ物の税率が2年間だけ1%に下がるよ。お店の中で食べるときは10%だよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Japan's consumption tax is 10%, with a reduced 8% rate for food and non-alcoholic drinks bought to take home, and for newspaper subscriptions. Eating in is 10%. A new law cuts the food rate to 1% for two years from April 2027.",
+     "fix_ja": "日本の消費税は10%で、持ち帰りで買う食べ物やお酒以外の飲み物、それに定期購読の新聞は軽減税率の8%なんだ。お店の中で食べるときは10%だよ。新しい法律で、2027年4月から2年間、食べ物の税率は1%に下がるんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:mc_books:1",
+   "lesson": "mc_books",
+   "where": "quiz 4",
+   "claim": "What is Japan's reduced consumption tax rate on groceries? (answer: 8%)",
+   "why": "Correct until March 2027 only: a law passed in December 2026 sets the food rate at 1% from April 2027 to March 2029, after which it returns to 8%.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Question: 'Until March 2027, what is Japan's reduced consumption tax rate on groceries?' Explanation: 'Food and non-alcoholic drinks to take home are 8%; a temporary 1% rate starts in April 2027.'",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Question: 'In 2026, what is Japan's reduced consumption tax rate on groceries?' Explanation: 'Food and non-alcoholic drinks to take home are 8% (cut to 1% for two years from April 2027).'",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Question: 'Before the 2027 cut, what was Japan's reduced consumption tax rate on groceries?' Answer 8%. Explanation: 'Food and non-alcoholic drinks to take home are 8%; a 1% rate runs for two years from April 2027.'",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:mc_books:2",
+   "lesson": "mc_books",
+   "where": "visual 9",
+   "claim": "Paid once a year",
+   "why": "Profit taxes are often paid in instalments, not once a year: UK sole traders make payments on account on 31 January and 31 July, Japanese sole traders with larger tax bills make advance payments (yotei nōzei) in July and November, and US businesses pay estimated tax quarterly.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Payments on account are due 31 Jan and 31 Jul in the UK (GOV.UK), and Japanese prepayments (予定納税) are due in July and November (Japanese Wikipedia 確定申告). So 'Often paid in instalments' is right."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Usually filed once a year",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Often paid in instalments",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:mc_trade:0",
+   "lesson": "mc_trade",
+   "where": "beat 3",
+   "claim": "Japan produces only about 38% of the food energy it eats, measured in calories",
+   "why": "38% was the figure for FY2021-FY2024, but the latest figure, for FY2025 (published by MAFF in August 2026), is 37%, down 1 point.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "MAFF: the FY2025 calorie-based rate is 37% (38% in FY2021-24)."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Japan produces only about 37% of the food energy it eats, measured in calories, so trade really does keep dinner on the table.",
+     "fix_ja": "日本は、食べ物のカロリーで見ると、自分の国で作っているのは約37%だけなんだ。だから貿易が本当に毎日のごはんを支えているんだよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Japan produces only about 37% of the food energy it eats, measured in calories, so trade really does keep dinner on the table.",
+     "fix_ja": "日本は、食べ物のカロリーで見ると、自分の国で作っているのは約37%だけなんだ。だから貿易が本当に毎日のごはんを支えているんだよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:mc_trade:1",
+   "lesson": "mc_trade",
+   "where": "visual 3",
+   "claim": "38% / calorie basis, recent years",
+   "why": "Latest figure (FY2025) is 37%.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The latest MAFF figure is 37% (FY2025)."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Japan produces only about 37% of the food energy it eats, measured in calories, so trade really does keep dinner on the table.",
+     "fix_ja": "日本は、食べ物のカロリーで見ると、自分の国で作っているのは約37%だけなんだ。だから貿易が本当に毎日のごはんを支えているんだよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "37% / calorie basis, FY2025",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:mc_trade:2",
+   "lesson": "mc_trade",
+   "where": "beat 9",
+   "claim": "Most trade by volume travels by sea, packed in standard steel shipping containers.",
+   "why": "Over 80% of trade by volume does go by sea, but most of it by tonnage is bulk cargo (oil, iron ore, coal, grain) carried in tankers and bulk carriers. UNCTAD puts containerised trade at only about 17% of seaborne tonnage, with dry bulk about 30-36% and crude oil about 18%. Containers carry most manufactured goods. The 1956 McLean voyage (Ideal X, Newark to Houston) is correct.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia: over 80% of international trade goes by sea (UNCTAD). Containers carry about 90% of NON-bulk cargo, and bulk cargo such as grain, coal and ore goes in bulk carriers, so it is wrong to say most sea trade is in containers. Wikipedia confirms McLean's 26 Apr 1956 Ideal X voyage from Newark, New Jersey to Houston, Texas. The fix is accurate."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "UNCTAD (a UN body), Review of Maritime Transport: containers carry only about 17% of seaborne trade by tonnage (2018 edition). Dry bulk is about 30-36% and crude oil about 18% (UNCTAD seaborne trade data for 2023). Most sea trade by volume is therefore bulk cargo, not containers. The fix is right. Small suggestion: say 'huge tankers and bulk ships' in the English so it matches the Japanese, which names tankers (タンカー)."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Most trade by volume travels by sea. Oil, ore and grain go in huge bulk ships, and most manufactured goods ride in standard steel containers. Containers spread after 1956, when Malcom McLean shipped them from New Jersey to Texas.",
+     "fix_ja": "量で見ると、貿易のほとんどは海を通るよ。石油や鉱石や穀物は大きなばら積み船やタンカーで、工業製品の多くは規格のそろった鉄のコンテナで運ばれるんだ。コンテナは1956年、マルコム・マクリーンがニュージャージーからテキサスへ運んでから広まったんだよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:mc_trade:3",
+   "lesson": "mc_trade",
+   "where": "visual 9",
+   "claim": "packed in standard shipping containers",
+   "why": "Most seaborne trade by tonnage is bulk cargo, not containers (containers are about 17% of tonnage).",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Containers carry about 90% of non-bulk cargo, while bulk goods go in bulk carriers and tankers (Wikipedia), so the sub-label should name all three kinds of ship."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "UNCTAD figures: containers carry about 17% of seaborne tonnage, and bulk carriers and tankers carry most of the rest. 'in tankers, bulk carriers and container ships' is accurate."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "in tankers, bulk carriers and container ships",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": []
+}

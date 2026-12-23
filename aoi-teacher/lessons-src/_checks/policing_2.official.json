@@ -1,0 +1,141 @@
+{
+ "file": "policing_2",
+ "role": "official",
+ "lessons": {
+  "pl_detect": {
+   "sources": [
+    "https://www.gov.uk/arrested-your-rights/print",
+    "https://assets.publishing.service.gov.uk/media/686e23d181dd8f70f5de3cbf/Interviewing_suspects.pdf",
+    "https://www.ojp.gov/ncjrs/virtual-library/abstracts/investigative-interviewing-uk-international-developments",
+    "https://www.ojp.gov/ncjrs/virtual-library/abstracts/enhancement-eyewitness-memory-empirical-evaluation-cognitive",
+    "https://www.npa.go.jp/hakusyo/r01/honbun/html/v2223000.html",
+    "https://www.npa.go.jp/hakusyo/r08/pdf/05_dai2sho.pdf",
+    "https://www.moj.go.jp/content/001329709.pdf"
+   ],
+   "flags": []
+  },
+  "pl_court": {
+   "sources": [
+    "https://www.gov.uk/arrested-your-rights/print",
+    "https://www.moj.go.jp/EN/hisho/kouhou/20200120enQandA.html",
+    "https://www.moj.go.jp/hisho/kouhou/20200120QandA.html",
+    "https://www.courts.go.jp/saiban/qa/qa_keizi/index.html",
+    "https://www.courts.go.jp/saibanin/introduction/qa/index.html"
+   ],
+   "flags": []
+  },
+  "pl_join": {
+   "sources": [
+    "https://www.npa.go.jp/hakusyo/r08/pdf/03_topics.pdf",
+    "https://www.npa.go.jp/policies/policy/20260409_5.pdf",
+    "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/katsudo/police_academy.html",
+    "https://www.college.police.uk/article/police-constable-pc-entry-routes",
+    "https://www.college.police.uk/support-forces/health-safety-welfare/job-related-fitness-standards",
+    "https://www.psni.police.uk/foi-disclosure-log/physical-competency-test",
+    "https://bjs.ojp.gov/library/publications/state-and-local-law-enforcement-training-academies-2018-statistical-tables"
+   ],
+   "flags": [
+    {
+     "where": "beat 3",
+     "claim": "New officers then live and train at a police school: about 6 months for university graduates and about 10 months for high school graduates.",
+     "verdict": "unclear",
+     "why": "The lengths are right for now: Tokyo MPD gives 6 months for university graduates and 10 months for high school graduates, and the visual notes small differences between prefectures. But the NPA's 2026 white paper (Reiwa 8 edition, topics section) says that under its April 2026 emergency recruitment plan, the time recruits spend at police school (採用時教養における入校期間) will be shortened from fiscal 2027. So these figures will soon be out of date.",
+     "fix": "New officers then live and train at a police school: currently about 6 months for university graduates and about 10 months for high school graduates, though Japan plans to shorten this from April 2027. They study law, judo or kendo, arrest techniques and firearms.",
+     "fix_ja": "採用されたら、警察学校で寮生活をしながら訓練するんだ。今は大学卒が約6か月、高校卒が約10か月だけど、2027年4月からは短くなる予定なんだ。法律や、柔道か剣道、逮捕術、拳銃のあつかいを学ぶよ。",
+     "sources": [
+      "https://www.npa.go.jp/hakusyo/r08/pdf/03_topics.pdf",
+      "https://www.npa.go.jp/policies/policy/20260409_5.pdf",
+      "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/katsudo/police_academy.html"
+     ]
+    },
+    {
+     "where": "beat 6",
+     "claim": "In the UK, recruits must pass a job-related fitness test: a shuttle run, often called the bleep test, where they must reach level 5.4.",
+     "verdict": "wrong",
+     "why": "Level 5.4 on the 15m shuttle run is the College of Policing's job-related fitness standard for forces in England and Wales. It does not apply across the whole UK: the Police Service of Northern Ireland uses a different test, the Physical Competency Assessment, which is a timed circuit rather than a shuttle run.",
+     "fix": "Fitness matters. In England and Wales, recruits must pass a job-related fitness test: a shuttle run, often called the bleep test, where they must reach level 5.4.",
+     "fix_ja": "体力も大事だよ。イングランドとウェールズでは、仕事に関係した体力テストに合格しなきゃいけないんだ。「ビープテスト」って呼ばれる往復走で、レベル5.4まで走れれば合格なんだよ。",
+     "sources": [
+      "https://www.college.police.uk/support-forces/health-safety-welfare/job-related-fitness-standards",
+      "https://www.psni.police.uk/foi-disclosure-log/physical-competency-test"
+     ]
+    },
+    {
+     "where": "visual 6",
+     "claim": "UK bleep test level to pass",
+     "verdict": "wrong",
+     "why": "The 5.4 standard is for England and Wales. The PSNI uses a circuit-based Physical Competency Assessment instead.",
+     "fix": "England & Wales bleep test pass level",
+     "fix_ja": "",
+     "sources": [
+      "https://www.college.police.uk/support-forces/health-safety-welfare/job-related-fitness-standards",
+      "https://www.psni.police.uk/foi-disclosure-log/physical-competency-test"
+     ]
+    },
+    {
+     "where": "quiz 3",
+     "claim": "What level must UK recruits reach on the bleep test?",
+     "verdict": "wrong",
+     "why": "The level 5.4 bleep-test standard is for England and Wales, not the whole UK. Northern Ireland's PSNI uses a circuit test instead.",
+     "fix": "In England and Wales, what level must police recruits reach on the bleep test?",
+     "fix_ja": "",
+     "sources": [
+      "https://www.college.police.uk/support-forces/health-safety-welfare/job-related-fitness-standards",
+      "https://www.psni.police.uk/foi-disclosure-log/physical-competency-test"
+     ]
+    }
+   ]
+  },
+  "pl_roles": {
+   "sources": [
+    "https://www.npa.go.jp/hakusyo/r08/pdf/04_dai1sho.pdf",
+    "https://www.npa.go.jp/hakusyo/r08/pdf/10_dai7sho.pdf",
+    "https://www.npa.go.jp/hakusyo/h27/honbun/html/r2210000.html",
+    "https://www.police.pref.kanagawa.jp/tetsuzuki/sonota2/mesc5005.html",
+    "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/katsudo/dog/history.html",
+    "https://www.london.gov.uk/who-we-are/what-london-assembly-does/questions-mayor/find-an-answer/met-police-mounted-branch-1",
+    "https://www.gov.uk/government/publications/from-local-to-national-a-new-model-for-policing/from-local-to-national-a-new-model-for-policing-accessible"
+   ],
+   "flags": []
+  },
+  "pl_rights": {
+   "sources": [
+    "https://www.gov.uk/police-powers-to-stop-and-search-your-rights/print",
+    "https://www.moj.go.jp/isa/applications/procedures/ryoken_00001.html",
+    "https://www.moj.go.jp/isa/publications/faq/newimmiact_4_q-and-a_page2.html",
+    "https://www.nichibenren.or.jp/legal_advice/gaiyou/arrest.html",
+    "https://www.npa.go.jp/hakusyo/r08/pdf/05_dai2sho.pdf"
+   ],
+   "flags": []
+  },
+  "pl_help": {
+   "sources": [
+    "https://www.npa.go.jp/hakusyo/r08/pdf/05_dai2sho.pdf",
+    "https://www.keishicho.metro.tokyo.lg.jp/book/shigoto/110/",
+    "https://www.police.pref.osaka.lg.jp/sogo/oshirase/110ban/6223.html",
+    "https://www.gov.uk/contact-police",
+    "https://www.policeconduct.gov.uk/our-work/key-areas-of-work/silent-solution"
+   ],
+   "flags": []
+  },
+  "pl_account": {
+   "sources": [
+    "https://www.gov.uk/government/organisations/independent-office-for-police-conduct",
+    "https://www.gov.uk/government/publications/national-partnership-agreement-right-care-right-person",
+    "https://www.gov.uk/government/publications/from-local-to-national-a-new-model-for-policing/from-local-to-national-a-new-model-for-policing-accessible",
+    "https://nij.ojp.gov/topics/articles/research-body-worn-cameras-and-law-enforcement",
+    "https://www.npa.go.jp/hakusyo/r08/pdf/04_dai1sho.pdf"
+   ],
+   "flags": []
+  },
+  "pl_words": {
+   "sources": [
+    "https://www.npa.go.jp/hakusyo/r08/pdf/05_dai2sho.pdf",
+    "https://www.keishicho.metro.tokyo.lg.jp/book/shigoto/110/",
+    "https://www.police.pref.osaka.lg.jp/sogo/oshirase/110ban/6223.html",
+    "https://www.keishicho.metro.tokyo.lg.jp/sodan/otoshimono/topix.html"
+   ],
+   "flags": []
+  }
+ }
+}

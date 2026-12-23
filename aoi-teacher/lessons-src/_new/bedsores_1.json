@@ -1,0 +1,1261 @@
+{
+ "source": "medterms.json",
+ "lessons": [
+  {
+   "id": "md_bedsore",
+   "ch": "At the clinic",
+   "title": "Pressure injuries (bedsores)",
+   "icon": "warn",
+   "blurb": "Bedsores, or pressure injuries, are skin damage from staying in one position too long. Let's learn what causes them and who gets them.",
+   "blurb_ja": "床ずれ、つまり褥瘡は、同じ姿勢が長く続くことで起きる皮膚のダメージだよ。何が原因で、どんな人にできやすいのかを学ぼう。",
+   "beats": [
+    {
+     "text": "A pressure injury is damage to the skin and the tissue underneath, usually over a bony part of the body. It happens when pressure, often together with shear, stays on the same spot for too long.",
+     "ja": "プレッシャー・インジャリー、日本語でいう褥瘡は、皮膚とその下の組織が傷つくことで、ふつうは体の骨が出っぱった場所にできるよ。圧迫が、よくずれの力といっしょに、同じ場所に長くかかり続けると起きるんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Pressure injury",
+        "e": "🛏️",
+        "jp": "褥瘡",
+        "ro": "jokusō",
+        "kana": "じょくそう",
+        "facts": [
+         "skin + tissue below",
+         "over a bony spot",
+         "pressure, often shear"
+        ],
+        "c": "#8ecae6"
+       }
+      ]
+     }
+    },
+    {
+     "text": "It goes by many names: bedsore, pressure sore, pressure ulcer, and decubitus ulcer, from the Latin for lying down. In 2016, the US panel now called NPIAP chose pressure injury, because early damage may not be an open wound.",
+     "ja": "呼び名はたくさんあるよ。ベッドソア、プレッシャー・ソア、プレッシャー・アルサー、それにラテン語の「横になる」から来たデキュビタス・アルサー。2016年に、今はNPIAPと呼ばれるアメリカの専門委員会が、プレッシャー・インジャリーという言葉を選んだんだ。初期のダメージは、まだ開いた傷じゃないことがあるからだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "One problem, many names",
+      "rows": [
+       [
+        "pressure injury",
+        "US term since 2016",
+        "#5cc8ff"
+       ],
+       [
+        "pressure ulcer",
+        "older term, still common",
+        "#ff9ecf"
+       ],
+       [
+        "bedsore, pressure sore",
+        "everyday words",
+        "#ffd166"
+       ],
+       [
+        "decubitus ulcer",
+        "Latin decubitus: lying down",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Why does pressure do harm? Skin and soft tissue get squeezed between bone and a hard surface, like a bed or chair. Tiny blood vessels are pressed shut, so the tissue gets too little oxygen and can be damaged or die.",
+     "ja": "どうして圧迫が害になるのかな？皮膚とやわらかい組織が、骨と、ベッドやいすみたいな固い面のあいだにはさまれるんだ。細い血管が押しつぶされて、組織に酸素が足りなくなり、傷ついたり死んでしまったりすることがあるよ。",
+     "visual": {
+      "type": "steps",
+      "title": "From pressure to injury",
+      "rows": [
+       [
+        "1. squeeze",
+        "tissue caught between bone and bed",
+        "#5cc8ff"
+       ],
+       [
+        "2. vessels close",
+        "tiny blood vessels pressed shut",
+        "#ffd166"
+       ],
+       [
+        "3. low oxygen",
+        "tissue starved of blood",
+        "#ff9ecf"
+       ],
+       [
+        "4. injury",
+        "tissue is damaged or dies",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "It can happen fast. If pressure isn't relieved, an injury can develop in about 3 to 4 hours. Muscle is even more sensitive to squeezing than skin, so damage can start deep and show on the surface later.",
+     "ja": "褥瘡は早くできることがあるよ。圧迫が取りのぞかれないと、3〜4時間ほどでできることもあるんだ。筋肉は皮膚よりも圧迫に弱いから、ダメージが奥から始まって、あとで表面に現れることもあるよ。",
+     "visual": {
+      "type": "stat",
+      "big": "3-4 hrs",
+      "label": "can be enough to cause an injury",
+      "sub": "muscle is more sensitive than skin",
+      "emo": "⏱️",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "Four forces work together. Pressure squeezes. Shear drags deep layers one way while the skin stays stuck, as when someone slides down in bed. Friction rubs the surface, and moisture from sweat or incontinence softens the skin.",
+     "ja": "4つの力がいっしょに働くよ。圧迫は押しつぶす力。ずれ、つまりシアーは、ベッドでずり落ちる時みたいに、皮膚はくっついたまま、奥の層だけが引っぱられる力なんだ。摩擦は表面をこすって、汗や失禁による湿気は皮膚をふやけさせるよ。",
+     "visual": {
+      "type": "steps",
+      "title": "The four forces",
+      "rows": [
+       [
+        "pressure",
+        "squeezes tissue against bone",
+        "#5cc8ff"
+       ],
+       [
+        "shear",
+        "deep layers slide, skin stays put",
+        "#b9a4ff"
+       ],
+       [
+        "friction",
+        "rubbing on sheets or clothes",
+        "#ffd166"
+       ],
+       [
+        "moisture",
+        "sweat or incontinence softens skin",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Sores form where bone sits close to the skin. The sacrum, at the base of the spine, is the most common spot, followed by the heels. Which spots are at risk depends on whether someone is lying on the back or side, or sitting.",
+     "ja": "褥瘡は、骨が皮膚の近くにある場所にできるよ。いちばん多いのは背骨の下のほうにある仙骨のあたりで、次がかかとなんだ。あお向けか、横向きか、座っているかで、危ない場所が変わるよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Bony hot spots",
+      "rows": [
+       [
+        "lying on the back",
+        "back of head, sacrum, heels",
+        "#5cc8ff"
+       ],
+       [
+        "lying on the side",
+        "ear, shoulder, hip, ankle",
+        "#ff9ecf"
+       ],
+       [
+        "sitting",
+        "tailbone, sitting bones",
+        "#ffd166"
+       ],
+       [
+        "also",
+        "elbows, shoulder blades",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "People most at risk have trouble moving or feeling: those who stay in bed or a wheelchair, people after a stroke or spinal cord injury, people in intensive care or after surgery, and adults over 65.",
+     "ja": "いちばんリスクが高いのは、動くことや感じることが難しい人だよ。ベッドや車いすで過ごす人、脳卒中や脊髄損傷のあとの人、ICUにいる人や手術のあとの人、それに65歳以上の大人なんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Hard to move",
+      "l1": [
+       "in bed or a wheelchair",
+       "after a stroke",
+       "ICU, after surgery",
+       "age over 65"
+      ],
+      "t2": "Hard to feel",
+      "l2": [
+       "spinal cord injury",
+       "reduced sensation",
+       "sedation or coma"
+      ]
+     }
+    },
+    {
+     "text": "Other risk factors include poor nutrition or being underweight, incontinence, diabetes or poor circulation, fragile skin, and having had a pressure ulcer before. Even newborn babies in intensive care can get them.",
+     "ja": "ほかのリスクには、栄養不足ややせすぎ、失禁、糖尿病や血のめぐりの悪さ、もろい皮膚、それに前に褥瘡ができたことがあるのも入るよ。集中治療を受けている赤ちゃんにもできることがあるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "More risk factors",
+      "rows": [
+       [
+        "poor nutrition",
+        "or being underweight",
+        "#ffd166"
+       ],
+       [
+        "incontinence",
+        "keeps skin wet",
+        "#5cc8ff"
+       ],
+       [
+        "diabetes, poor circulation",
+        "less blood reaches tissue",
+        "#ff9ecf"
+       ],
+       [
+        "fragile skin",
+        "common with age",
+        "#b9a4ff"
+       ],
+       [
+        "a past pressure ulcer",
+        "higher risk of another",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Watch for early signs: a patch of skin that doesn't fade when pressed, red on light skin and often purple or blue on darker skin; skin that feels warm, spongy or hard; or pain or itching there.",
+     "ja": "早めのサインに気をつけてね。押しても色が戻らない皮膚で、明るい肌では赤く、暗めの肌では紫や青っぽく見えることが多いよ。さわると温かい、ぶよぶよする、固い、それに痛みやかゆみもサインなんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Look",
+      "l1": [
+       "color won't fade",
+       "red on light skin",
+       "purple or blue on dark"
+      ],
+      "t2": "Feel",
+      "l2": [
+       "warm",
+       "spongy or hard",
+       "pain or itching"
+      ]
+     }
+    },
+    {
+     "text": "Pressure injuries matter because deep ones can become infected, spreading to nearby skin, to bone, called osteomyelitis, or into the blood. If you think someone has one, see a doctor or nurse early.",
+     "ja": "褥瘡が大事なのは、深いものは感染して、まわりの皮膚や、骨髄炎といって骨に、さらには血液にまで広がることがあるからなんだ。褥瘡かなと思ったら、早めにお医者さんや看護師さんに相談してね。",
+     "visual": {
+      "type": "stat",
+      "big": "👩‍⚕️",
+      "label": "deep sores can get infected",
+      "sub": "skin, bone (osteomyelitis) or blood",
+      "emo": "🦠",
+      "col": "#06d6a0"
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "Which spot is the most common site for a pressure injury?",
+     [
+      "the heels",
+      "the sacrum, at the base of the spine",
+      "the palms of the hands",
+      "the top of the head"
+     ],
+     1,
+     "The sacrum is most common, followed by the heels."
+    ],
+    [
+     "What is shear?",
+     [
+      "deep layers dragged while the skin stays put",
+      "sweat softening the skin",
+      "a cut from sharp scissors",
+      "skin turning pale when pressed"
+     ],
+     0,
+     "Like sliding down in bed: the skin stays, deeper tissue moves."
+    ],
+    [
+     "How does pressure injure tissue?",
+     [
+      "it causes an allergic reaction",
+      "it freezes the skin",
+      "it squeezes tiny blood vessels shut, cutting off oxygen",
+      "it makes the skin too dry"
+     ],
+     2,
+     "Without blood flow, tissue gets too little oxygen."
+    ],
+    [
+     "Why did NPIAP choose the term pressure injury in 2016?",
+     [
+      "the word ulcer was too long",
+      "they only happen to babies",
+      "they only happen in beds",
+      "early damage may not be an open wound"
+     ],
+     3,
+     "Early damage can happen under intact skin."
+    ],
+    [
+     "What is osteomyelitis?",
+     [
+      "a stomach infection",
+      "an infection of bone",
+      "a skin rash",
+      "a type of mattress"
+     ],
+     1,
+     "A deep sore's infection can spread to the bone."
+    ]
+   ]
+  },
+  {
+   "id": "md_bedsore_stages",
+   "ch": "At the clinic",
+   "title": "Pressure injury stages",
+   "icon": "layers",
+   "blurb": "Pressure injuries are described in stages, by how deep the damage goes. Let's learn stages 1 to 4 and the special types that don't fit them.",
+   "blurb_ja": "褥瘡は、ダメージがどれくらい深いかで、ステージに分けて表すよ。ステージ1から4と、そこに当てはまらない特別なタイプを学ぼう。",
+   "beats": [
+    {
+     "text": "Staging describes how deep a pressure injury goes. The NPIAP system has stages 1 to 4, plus unstageable and deep tissue pressure injury. In Europe and the UK, the same levels are often called categories.",
+     "ja": "ステージ分類は、褥瘡がどれくらい深いかを表すものだよ。NPIAPの分類には、ステージ1から4に加えて、判定不能と深部組織損傷があるんだ。ヨーロッパやイギリスでは、同じ段階をカテゴリーと呼ぶことが多いよ。",
+     "visual": {
+      "type": "bars",
+      "title": "How deep it reaches",
+      "rows": [
+       [
+        "Stage 1: skin intact",
+        20,
+        "#ffd166",
+        "surface"
+       ],
+       [
+        "Stage 2: top skin lost",
+        45,
+        "#ff9ecf",
+        "partial"
+       ],
+       [
+        "Stage 3: into the fat",
+        75,
+        "#b9a4ff",
+        "full skin"
+       ],
+       [
+        "Stage 4: muscle or bone",
+        100,
+        "#ef476f",
+        "deepest"
+       ]
+      ],
+      "foot": "Plus: unstageable and deep tissue injury"
+     }
+    },
+    {
+     "text": "First, the blanch test. Press gently on skin that's simply flushed and it turns pale, then the color returns. Skin that stays red when pressed is called non-blanchable, a warning that tissue is being damaged.",
+     "ja": "まずはブランチ・テスト。ただ赤くなっているだけの皮膚をやさしく押すと、白っぽくなって、また色が戻るよ。押しても赤いままの皮膚はノンブランチャブル、消えない赤みと呼ばれて、組織が傷ついているサインなんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Blanchable",
+      "l1": [
+       "pales when pressed",
+       "color comes back",
+       "usually harmless"
+      ],
+      "t2": "Non-blanchable",
+      "l2": [
+       "stays red when pressed",
+       "an early warning",
+       "a stage 1 sign"
+      ]
+     }
+    },
+    {
+     "text": "Stage 1: the skin is still intact, but an area stays red when pressed. It may feel warmer, cooler, firmer or softer than the skin around it. On darker skin the color change can be hard to see.",
+     "ja": "ステージ1。皮膚はまだ破れていないけど、押しても赤みが消えない場所があるよ。まわりの皮膚より温かかったり、冷たかったり、固かったり、やわらかかったりするんだ。暗めの肌では、色の変化が見えにくいこともあるよ。",
+     "visual": {
+      "type": "stat",
+      "big": "1",
+      "label": "skin intact, redness won't fade",
+      "sub": "may feel warm, cool, firm or soft",
+      "emo": "🔴",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "Stage 2: partial-thickness skin loss. The top layer is lost, leaving a shallow pink or red wound, or a blister, whole or broken. The fat layer underneath is not exposed.",
+     "ja": "ステージ2は、皮膚の一部が失われた状態だよ。いちばん上の層がなくなって、浅いピンクや赤の傷になったり、破れていても破れていなくても水ぶくれができたりするんだ。その下の脂肪の層は見えていないよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Layers, top to bottom",
+      "rows": [
+       [
+        "epidermis",
+        "thin top layer: lost in stage 2",
+        "#ffd166"
+       ],
+       [
+        "dermis",
+        "thick middle layer: shows in stage 2",
+        "#ff9ecf"
+       ],
+       [
+        "fat layer",
+        "shows in stage 3",
+        "#b9a4ff"
+       ],
+       [
+        "muscle, tendon, bone",
+        "exposed in stage 4",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Stage 3: full-thickness skin loss. The whole skin is lost and the fat layer below can be seen, so the wound looks like a crater, but muscle, tendon and bone are not exposed.",
+     "ja": "ステージ3は、皮膚が全部の厚さで失われた状態。皮膚が全部なくなって、その下の脂肪の層が見えるから、傷はクレーターみたいに見えるよ。でも、筋肉や腱や骨は見えていないんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "3",
+      "label": "full-thickness skin loss",
+      "sub": "fat may show; no muscle or bone",
+      "emo": "🕳️",
+      "col": "#b9a4ff"
+     }
+    },
+    {
+     "text": "Stage 4: full-thickness loss of skin and tissue, with muscle, tendon or bone exposed. These deepest injuries take the longest to heal and carry the highest risk of serious infection, such as in bone.",
+     "ja": "ステージ4は、皮膚と組織が全部の厚さで失われて、筋肉や腱や骨が見えている状態。いちばん深い褥瘡で、治るのにいちばん時間がかかり、骨の感染みたいな重い感染のリスクもいちばん高いんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Stage 3",
+      "l1": [
+       "all skin lost",
+       "fat can show",
+       "no muscle or bone"
+      ],
+      "t2": "Stage 4",
+      "l2": [
+       "skin and tissue lost",
+       "muscle, tendon, bone",
+       "highest infection risk"
+      ]
+     }
+    },
+    {
+     "text": "Unstageable means the wound's base is covered by dead tissue, either soft yellowish slough or dry dark eschar, so its depth can't be seen. Once that is cleared away, it turns out to be stage 3 or 4.",
+     "ja": "判定不能、アンステージャブルは、傷の底が死んだ組織でおおわれていて、深さが見えない状態だよ。死んだ組織は、やわらかくて黄色っぽいスラフか、乾いて黒っぽいエスカーなんだ。それを取りのぞくと、ステージ3か4だとわかるよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Unstageable",
+      "rows": [
+       [
+        "slough",
+        "soft, yellowish dead tissue",
+        "#ffd166"
+       ],
+       [
+        "eschar",
+        "dry, dark, hard dead tissue",
+        "#8d98b3"
+       ],
+       [
+        "the problem",
+        "depth is hidden",
+        "#5cc8ff"
+       ],
+       [
+        "once cleared",
+        "turns out to be stage 3 or 4",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "A deep tissue pressure injury is a purple or maroon area, or a blood-filled blister, caused by damage deep down where muscle meets bone. The skin may look intact, but it can quickly become a stage 3 or 4 sore.",
+     "ja": "深部組織損傷、DTIは、筋肉と骨の境目あたりの深いところが傷ついてできる、紫やえんじ色の部分、または血がたまった水ぶくれだよ。皮膚は破れていないように見えても、すぐにステージ3や4になることがあるんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "DTI",
+      "label": "deep tissue pressure injury",
+      "sub": "purple or maroon; can worsen quickly",
+      "emo": "🟣",
+      "col": "#b9a4ff"
+     }
+    },
+    {
+     "text": "Stages aren't a ladder. Damage often starts deep, so the first thing seen may already be stage 3 or 4. Healing isn't counted backward either: a healing stage 4 is still called a healing stage 4, not stage 2.",
+     "ja": "ステージははしごじゃないよ。ダメージは奥から始まることが多いから、最初に見つかった時にもうステージ3や4のこともあるんだ。治る時も逆に数えないよ。治りかけのステージ4は、ステージ2じゃなくて「治りかけのステージ4」と呼ぶんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Myth",
+      "l1": [
+       "always starts at 1",
+       "heals 4, 3, 2, 1"
+      ],
+      "t2": "Fact",
+      "l2": [
+       "can start deep",
+       "a healing stage 4"
+      ]
+     }
+    },
+    {
+     "text": "Medical devices cause pressure injuries too, such as oxygen masks, breathing tubes, casts and splints, and the sore often matches the device's shape. On skin they're staged as usual, but ones on mucous membranes, like inside the mouth, can't be staged.",
+     "ja": "医療機器も褥瘡の原因になるよ。酸素マスク、呼吸のチューブ、ギプスや副木などで、傷の形は機器の形に合っていることが多いんだ。皮膚にできたものはふつうにステージ分類するけど、口の中みたいな粘膜にできたものはステージ分類できないよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Device-related injuries",
+      "rows": [
+       [
+        "oxygen masks",
+        "bridge of the nose, ears",
+        "#5cc8ff"
+       ],
+       [
+        "breathing tubes",
+        "mouth and lips",
+        "#ffd166"
+       ],
+       [
+        "casts, splints",
+        "skin under the cast",
+        "#ff9ecf"
+       ],
+       [
+        "staging",
+        "skin: yes; mucous membrane: no",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What is the key sign of a stage 1 pressure injury?",
+     [
+      "an open crater",
+      "intact skin that stays red when pressed",
+      "exposed bone",
+      "a black, dry scab"
+     ],
+     1,
+     "Stage 1 is non-blanchable redness on intact skin."
+    ],
+    [
+     "In which stage are muscle, tendon or bone exposed?",
+     [
+      "stage 1",
+      "stage 2",
+      "stage 3",
+      "stage 4"
+     ],
+     3,
+     "Stage 4 is the deepest stage."
+    ],
+    [
+     "Why is a wound called unstageable?",
+     [
+      "dead tissue covers its base, hiding the depth",
+      "it is too small to see",
+      "it is on the ear",
+      "it has already healed"
+     ],
+     0,
+     "Once slough or eschar is cleared, it is stage 3 or 4."
+    ],
+    [
+     "What does a deep tissue pressure injury often look like?",
+     [
+      "a white, cold patch",
+      "a shallow pink scrape",
+      "a purple or maroon area or blood blister",
+      "a raised, itchy rash"
+     ],
+     2,
+     "Damage deep down shows as purple or maroon skin."
+    ],
+    [
+     "What is a healing stage 4 sore called?",
+     [
+      "stage 2",
+      "a healing stage 4",
+      "stage 1",
+      "unstageable"
+     ],
+     1,
+     "Stages aren't counted backward as a sore heals."
+    ]
+   ]
+  },
+  {
+   "id": "md_bedsore_care",
+   "ch": "At the clinic",
+   "title": "Preventing and treating bedsores",
+   "icon": "shield",
+   "blurb": "Many pressure injuries can be prevented. Let's learn how care teams prevent them, and how they're usually treated when they do happen.",
+   "blurb_ja": "褥瘡の多くは予防できるよ。ケアのチームがどうやって予防するのか、そしてできてしまった時にふつうどう治療するのかを学ぼう。",
+   "beats": [
+    {
+     "text": "Prevention starts with spotting who's at risk. Nurses use their own judgment plus scales like the Braden Scale, which scores six areas. Totals run from 6 to 23, and a lower score means a higher risk.",
+     "ja": "予防は、だれにリスクがあるかを見つけることから始まるよ。看護師さんは自分の見立てに加えて、6つの項目を点数にするブレーデン・スケールみたいな尺度を使うんだ。合計は6点から23点で、点数が低いほどリスクが高いよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Braden Scale: 6 areas",
+      "rows": [
+       [
+        "sensory perception",
+        "can they feel discomfort?",
+        "#5cc8ff"
+       ],
+       [
+        "moisture",
+        "how often is the skin damp?",
+        "#06d6a0"
+       ],
+       [
+        "activity",
+        "in bed, in a chair, walking?",
+        "#ffd166"
+       ],
+       [
+        "mobility",
+        "can they change position?",
+        "#ff9ecf"
+       ],
+       [
+        "nutrition",
+        "usual eating pattern",
+        "#b9a4ff"
+       ],
+       [
+        "friction and shear",
+        "do they slide or get dragged?",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "The most important step is moving. People in bed are often repositioned about every 2 hours, and people sitting in a chair or wheelchair should shift their weight about every 15 minutes, leaning forward or to each side.",
+     "ja": "いちばん大事なのは動くことだよ。ベッドで過ごす人は、2時間ごとくらいに体の向きを変えてもらうことが多いんだ。いすや車いすに座っている人は、15分ごとくらいに前や左右に体を傾けて、体重のかかる場所を変えるといいよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "In bed",
+      "l1": [
+       "turn about every 2 hrs",
+       "pillows for support"
+      ],
+      "t2": "In a chair",
+      "l2": [
+       "shift weight ~15 min",
+       "lean forward, sideways"
+      ]
+     }
+    },
+    {
+     "text": "Smart positioning helps: tilt about 30 degrees onto the side rather than lying straight on the hip, keep the bed's head at 30 degrees or lower to prevent sliding, float the heels, and lift people instead of dragging them.",
+     "ja": "姿勢の工夫も役立つよ。腰の骨の真上に寝るんじゃなくて、横に30度くらい傾けて寝る。ずり落ちないように、ベッドの頭側は30度以下にする。かかとは浮かせて、人を動かす時は引きずらずに持ち上げるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Positioning tips",
+      "rows": [
+       [
+        "30° side tilt",
+        "not straight on the hip bone",
+        "#5cc8ff"
+       ],
+       [
+        "bed head 30° or lower",
+        "less sliding, less shear",
+        "#ffd166"
+       ],
+       [
+        "float the heels",
+        "pillow under the calves",
+        "#06d6a0"
+       ],
+       [
+        "lift, don't drag",
+        "use a sheet or a lifting aid",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Special mattresses and cushions spread the body's weight. Static ones, made of foam, gel, air or water, need no power. Dynamic ones, like alternating-air mattresses, use a pump to shift pressure from place to place.",
+     "ja": "特別なマットレスやクッションは、体重を分散してくれるよ。フォームやジェル、空気や水でできた静止型は、電気がいらないんだ。圧切替型のエアマットレスみたいな動く型は、ポンプで圧のかかる場所を順番に変えていくよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Static",
+      "l1": [
+       "no power needed",
+       "foam, gel",
+       "air or water"
+      ],
+      "t2": "Dynamic",
+      "l2": [
+       "powered by a pump",
+       "alternating air",
+       "low air loss"
+      ]
+     }
+    },
+    {
+     "text": "Keep skin clean, dry and moisturized. Clean gently right after any incontinence, and use barrier creams. Don't rub or massage red skin over bony spots, and avoid donut-shaped ring cushions, which can reduce blood flow.",
+     "ja": "皮膚は清潔に、乾いた状態にして、保湿しておこう。失禁があったらすぐにやさしくきれいにして、保護クリームを使うよ。骨の上の赤くなった皮膚をこすったりマッサージしたりしないでね。ドーナツ型の輪のクッションも、血のめぐりを悪くすることがあるからさけようね。",
+     "visual": {
+      "type": "vs",
+      "t1": "Do",
+      "l1": [
+       "keep skin clean, dry",
+       "moisturize",
+       "use barrier cream"
+      ],
+      "t2": "Don't",
+      "l2": [
+       "massage red spots",
+       "use donut cushions",
+       "drag across sheets"
+      ]
+     }
+    },
+    {
+     "text": "Healing skin needs fuel: enough calories, protein and fluids, so a dietitian may help someone who isn't eating well. Check the skin every day, especially over bony spots, and avoid smoking.",
+     "ja": "治る皮膚にはエネルギーが必要だよ。十分なカロリー、たんぱく質、水分がいるから、あまり食べられない人には管理栄養士さんが手伝うこともあるんだ。毎日、特に骨の出っぱったところの皮膚をチェックして、たばこはさけようね。",
+     "visual": {
+      "type": "stat",
+      "big": "Daily",
+      "label": "skin check, especially bony spots",
+      "sub": "plus calories, protein and fluids",
+      "emo": "🔍",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "Treatment is planned by doctors and nurses and depends on the stage. It always starts with taking pressure off the sore, then adds cleaning, dressings, removing dead tissue, treating infection and pain, and better nutrition.",
+     "ja": "治療はお医者さんと看護師さんが計画して、ステージによって変わるよ。いつも最初は、傷にかかる圧を取りのぞくことなんだ。それから洗浄、ドレッシング材、死んだ組織の除去、感染と痛みの治療、それに栄養の改善を加えていくよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Usual treatment",
+      "rows": [
+       [
+        "relieve pressure",
+        "reposition, special surfaces",
+        "#5cc8ff"
+       ],
+       [
+        "clean and dress",
+        "saline, moist dressings",
+        "#06d6a0"
+       ],
+       [
+        "debride",
+        "remove dead tissue",
+        "#ffd166"
+       ],
+       [
+        "infection, pain",
+        "antibiotics, pain relief",
+        "#ef476f"
+       ],
+       [
+        "nutrition",
+        "calories and protein",
+        "#b9a4ff"
+       ],
+       [
+        "surgery",
+        "for large, deep sores",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Wounds are usually cleaned with saline, sterile salt water, at each dressing change. Modern dressings like films, hydrocolloids, hydrogels, foams and alginates keep the wound moist, which helps healing, and are chosen by how much fluid it leaks.",
+     "ja": "傷はふつう、ドレッシング材をかえるたびに、滅菌した塩水の生理食塩水で洗うよ。フィルム、ハイドロコロイド、ハイドロジェル、フォーム、アルギネートみたいな今のドレッシング材は、傷を湿った状態に保って治りを助けるんだ。どれを使うかは、傷から出る液の量で選ぶよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Little fluid",
+      "l1": [
+       "film",
+       "hydrocolloid",
+       "hydrogel"
+      ],
+      "t2": "Lots of fluid",
+      "l2": [
+       "alginate",
+       "gelling fiber",
+       "foam"
+      ]
+     }
+    },
+    {
+     "text": "Dead tissue slows healing and feeds bacteria, so it's removed: this is debridement. Methods include sterile instruments, dressings that let the body's own enzymes work, enzyme ointments, and even medical maggots, which eat only dead tissue.",
+     "ja": "死んだ組織は治りを遅らせて、細菌のえさにもなるから取りのぞくよ。これをデブリードマンというんだ。方法には、滅菌した器具で取る方法、体にもともとある酵素を働かせるドレッシング材、酵素の軟膏、それに死んだ組織だけを食べる医療用のウジ虫を使う方法まであるよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Debridement methods",
+      "rows": [
+       [
+        "sharp",
+        "sterile scalpel or scissors",
+        "#ef476f"
+       ],
+       [
+        "autolytic",
+        "dressings let body enzymes work",
+        "#5cc8ff"
+       ],
+       [
+        "enzymatic",
+        "enzyme ointment",
+        "#ffd166"
+       ],
+       [
+        "mechanical",
+        "rinsing, wet-to-dry gauze",
+        "#8d98b3"
+       ],
+       [
+        "biological",
+        "medical maggots",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Infected sores need antibiotics, and pain is treated too, especially around dressing changes. Large, deep sores may be closed with surgery, often a flap: nearby skin and tissue moved over the wound, keeping its own blood supply.",
+     "ja": "感染した褥瘡には抗生物質を使って、特にドレッシング材をかえる時の痛みも治療するよ。大きくて深い褥瘡は手術で閉じることがあって、よく使われるのがフラップ、皮弁なんだ。近くの皮膚や組織を、血の流れをつけたまま傷の上に移すんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "When more is needed",
+      "rows": [
+       [
+        "antibiotics",
+        "for infected sores",
+        "#ef476f"
+       ],
+       [
+        "pain relief",
+        "especially at dressing changes",
+        "#ffd166"
+       ],
+       [
+        "flap surgery",
+        "tissue moved with its blood supply",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "On the Braden Scale, what does a lower score mean?",
+     [
+      "a lower risk",
+      "a higher risk of pressure injury",
+      "the sore is healing",
+      "the person can walk"
+     ],
+     1,
+     "Scores run from 6 to 23; lower means higher risk."
+    ],
+    [
+     "About how often should a person in a wheelchair shift their weight?",
+     [
+      "about every 15 minutes",
+      "once a day",
+      "every 6 hours",
+      "only when it hurts"
+     ],
+     0,
+     "Small, frequent shifts keep blood flowing."
+    ],
+    [
+     "Which cushion should be avoided?",
+     [
+      "a foam cushion",
+      "a gel cushion",
+      "an air cushion",
+      "a donut-shaped ring cushion"
+     ],
+     3,
+     "Ring cushions can reduce blood flow."
+    ],
+    [
+     "What is debridement?",
+     [
+      "a type of mattress",
+      "a risk scale",
+      "removing dead tissue from a wound",
+      "turning a patient"
+     ],
+     2,
+     "Dead tissue slows healing and feeds bacteria."
+    ],
+    [
+     "In surgery for a deep sore, what is a flap?",
+     [
+      "a padded bandage",
+      "tissue moved over the wound with its own blood supply",
+      "a moist foam dressing",
+      "a wheelchair cushion"
+     ],
+     1,
+     "A flap brings its blood supply with it."
+    ]
+   ]
+  },
+  {
+   "id": "md_bedsore_jp",
+   "ch": "Japanese at the clinic",
+   "title": "Bedsores in Japan, and in pets",
+   "icon": "lang",
+   "blurb": "Learn the Japanese words for bedsores and their care, how Japan's hospitals track and prevent them, and how older or paralyzed dogs are protected too.",
+   "blurb_ja": "床ずれとそのケアを表す日本語、日本の病院での褥瘡の評価と予防のしかた、それに年をとった犬やまひのある犬を守る方法も学ぼう。",
+   "beats": [
+    {
+     "text": "In Japan, doctors and nurses say jokusō, and everyday speech uses tokozure, literally bed rubbing. In 褥瘡, 褥 means bedding and 瘡 means a sore. Netakiri, bedridden, is a word you'll often see nearby.",
+     "ja": "日本では、お医者さんや看護師さんは褥瘡、ふだんの会話では床ずれって言うよ。床ずれは、文字どおり「床でこすれる」という意味なんだ。褥瘡の「褥」は寝具のこと、「瘡」はできもののことだよ。寝たきりという言葉も、よくいっしょに出てくるね。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "褥瘡",
+        "jokusō",
+        "pressure ulcer (medical)",
+        "じょくそう"
+       ],
+       [
+        "床ずれ",
+        "tokozure",
+        "bedsore (everyday)",
+        "とこずれ"
+       ],
+       [
+        "寝たきり",
+        "netakiri",
+        "bedridden",
+        "ねたきり"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Care words: taii henkan is repositioning, joatsu is relieving pressure, and taiatsu bunsan means spreading body pressure. An eamatto, or air mattress, is a common taiatsu bunsan mattress in hospitals and homes.",
+     "ja": "ケアの言葉だよ。体位変換は体の向きを変えること、除圧は圧を取りのぞくこと、体圧分散は体にかかる圧を分散させることなんだ。エアマット、つまりエアマットレスは、病院や家でよく使われる体圧分散マットレスだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "体位変換",
+        "taii henkan",
+        "repositioning",
+        "たいいへんかん"
+       ],
+       [
+        "除圧",
+        "joatsu",
+        "pressure relief",
+        "じょあつ"
+       ],
+       [
+        "体圧分散",
+        "taiatsu bunsan",
+        "spreading body pressure",
+        "たいあつぶんさん"
+       ],
+       [
+        "エアマット",
+        "eamatto",
+        "air mattress",
+        "えあまっと"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Turning every 2 hours is the classic rule in Japan too. Japanese guidelines also say that on some good pressure-spreading mattresses, turns can be spaced up to about 4 hours apart.",
+     "ja": "日本でも、2時間ごとの体位変換が昔からの基本だよ。日本のガイドラインでは、一部の性能のよい体圧分散マットレスを使う場合、4時間くらいまで間隔をあけてもよいとされているんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Classic rule",
+      "l1": [
+       "turn every 2 hours",
+       "any mattress"
+      ],
+      "t2": "With a good mat",
+      "l2": [
+       "up to about 4 hours",
+       "some foam or air types"
+      ]
+     }
+    },
+    {
+     "text": "Two care habits: sanjūdo sokugai, the 30-degree side tilt, and senuki, back release. After raising the head of the bed, carers briefly lift the back away from the mattress so skin dragged by shear can settle.",
+     "ja": "ケアの習慣を2つ紹介するね。30度側臥位は、体を横に30度くらい傾ける寝方。背抜きは、ベッドの頭側を上げたあと、背中をいったんマットレスから離して、ずれで引っぱられた皮膚をもとに戻すことなんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "30度側臥位",
+        "sanjūdo sokugai",
+        "30-degree side tilt",
+        "さんじゅうどそくがい"
+       ],
+       [
+        "背抜き",
+        "senuki",
+        "back release",
+        "せぬき"
+       ],
+       [
+        "ずれ",
+        "zure",
+        "shear, slipping",
+        "ずれ"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Japan has its own tool for tracking how a sore is doing: DESIGN-R, from the Japanese Society of Pressure Ulcers. It began as DESIGN in 2002, gained weighted scores as DESIGN-R in 2008, and was updated in 2020.",
+     "ja": "日本には、褥瘡の状態を追いかけるための独自の道具があるよ。日本褥瘡学会のデザイン・アールなんだ。2002年にデザインとして生まれて、2008年に重みをつけた点数が入ってデザイン・アールになり、2020年に改定されたよ。",
+     "visual": {
+      "type": "stat",
+      "big": "DESIGN-R",
+      "label": "Japan's pressure ulcer rating tool",
+      "sub": "DESIGN 2002, DESIGN-R 2008, update 2020",
+      "emo": "📋",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "Each letter is something to check: Depth, Exudate or fluid, Size, Inflammation or infection, Granulation tissue, Necrotic or dead tissue, plus P for Pocket, a hidden space under the edge. A capital letter means severe; a small one, milder.",
+     "ja": "文字はそれぞれチェックする項目だよ。深さ、滲出液、大きさ、炎症や感染、肉芽組織、壊死組織、それに傷のふちの下に隠れたすきま、ポケットのPがあるんだ。大文字は重い、小文字は軽いという意味だよ。",
+     "visual": {
+      "type": "steps",
+      "title": "DESIGN-R letters",
+      "rows": [
+       [
+        "D: depth",
+        "how deep it reaches",
+        "#5cc8ff"
+       ],
+       [
+        "E: exudate",
+        "fluid from the wound",
+        "#06d6a0"
+       ],
+       [
+        "S: size",
+        "length times width",
+        "#ffd166"
+       ],
+       [
+        "I: inflammation/infection",
+        "redness, heat, infection",
+        "#ef476f"
+       ],
+       [
+        "G: granulation",
+        "new healing tissue",
+        "#ff9ecf"
+       ],
+       [
+        "N, P: necrosis, pocket",
+        "dead tissue; hidden space",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Japan's health insurance payment rules have pushed hospitals to fight bedsores since 2002. Since 2006, prevention has been required for basic ward fees, and wards have a pressure ulcer team with an assigned doctor and nurse.",
+     "ja": "日本の健康保険の診療報酬のルールは、2002年から病院の褥瘡対策を後押ししてきたよ。2006年からは褥瘡対策が入院基本料の条件になっていて、病院には担当の医師と看護師がいる褥瘡対策チームがあるんだ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "2002",
+        "fee cut if no bedsore measures"
+       ],
+       [
+        "2004",
+        "extra fee for high-risk care plans"
+       ],
+       [
+        "2006",
+        "prevention required for ward fees"
+       ],
+       [
+        "Today",
+        "team of doctor and nurse"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "At home, Japan's long-term care insurance, kaigo hoken, can rent out tokozure prevention gear like air mattresses and turning aids. Certified nurses in skin and excretion care, often called WOC nurses, advise on difficult wounds.",
+     "ja": "家では、介護保険で、エアマットや体位変換器みたいな床ずれ防止用具を借りられるよ。皮膚・排泄ケア認定看護師、よくWOCナースと呼ばれる看護師さんが、難しい傷のケアについてアドバイスするんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "介護保険",
+        "kaigo hoken",
+        "long-term care insurance",
+        "かいごほけん"
+       ],
+       [
+        "床ずれ防止用具",
+        "tokozure bōshi yōgu",
+        "bedsore prevention gear",
+        "とこずれぼうしようぐ"
+       ],
+       [
+        "体位変換器",
+        "taii henkanki",
+        "turning aid",
+        "たいいへんかんき"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Pets get them too. Vets call them decubital ulcers, and they're common in paralyzed dogs, older dogs that can't get up, and large, heavy dogs, often over the hips, shoulders, elbows and hocks, a dog's ankles.",
+     "ja": "ペットにもできるよ。獣医さんはデキュビタル・アルサーと呼ぶんだ。まひのある犬、立てなくなった年をとった犬、大きくて重い犬によく見られて、腰や肩、ひじ、それに犬の足首にあたる飛節にできやすいよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Older dog",
+        "e": "🐕",
+        "jp": "老犬",
+        "ro": "rōken",
+        "kana": "ろうけん",
+        "facts": [
+         "may not get up",
+         "bony spots press down"
+        ],
+        "c": "#8ecae6"
+       },
+       {
+        "name": "Paralyzed dog",
+        "e": "🐾",
+        "jp": "まひ",
+        "ro": "mahi",
+        "kana": "まひ",
+        "facts": [
+         "lies still for long",
+         "hips and hocks at risk"
+        ],
+        "c": "#ff9ecf"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Their care is much like ours: a thick padded bed, turning side to side about every 4 hours or resting on the chest, clean dry skin, and good food. Mild sores are cleaned and bandaged; severe ones may need surgery.",
+     "ja": "ケアは人とよく似ているよ。厚くてクッションのきいたベッド、4時間ごとくらいに左右の向きを変えるか、おなかを下にして休ませること、皮膚を清潔で乾いた状態に保つこと、それに栄養のある食事。軽い傷は洗って包帯をして、重いものは手術が必要なこともあるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Caring for a dog that's down",
+      "rows": [
+       [
+        "padded bed",
+        "thick, soft and clean",
+        "#5cc8ff"
+       ],
+       [
+        "turn regularly",
+        "side to side, about every 4 hrs",
+        "#ffd166"
+       ],
+       [
+        "chest-down rest",
+        "another way to shift weight",
+        "#06d6a0"
+       ],
+       [
+        "clean and dry",
+        "no urine left on the skin",
+        "#ff9ecf"
+       ],
+       [
+        "see the vet",
+        "mild: clean, bandage; severe: surgery",
+        "#ef476f"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What is the everyday Japanese word for a bedsore?",
+     [
+      "体位変換 taii henkan",
+      "会計 kaikei",
+      "床ずれ tokozure",
+      "除圧 joatsu"
+     ],
+     2,
+     "褥瘡 jokusō is the medical word; 床ずれ is everyday."
+    ],
+    [
+     "What does 体位変換 (taii henkan) mean?",
+     [
+      "repositioning the body",
+      "an air mattress",
+      "a blood test",
+      "a risk score"
+     ],
+     0,
+     "体位 body position + 変換 change."
+    ],
+    [
+     "In DESIGN-R, what does a capital letter mean?",
+     [
+      "the item was not checked",
+      "the sore has healed",
+      "the item is milder",
+      "the item is more severe"
+     ],
+     3,
+     "Capital means severe; a small letter means milder."
+    ],
+    [
+     "What is 背抜き (senuki)?",
+     [
+      "a pressure ulcer stage",
+      "briefly lifting the back off the mattress to release shear",
+      "a type of dressing",
+      "a dog's ankle"
+     ],
+     1,
+     "It lets skin dragged by shear settle back."
+    ],
+    [
+     "How is a dog that can't get up usually turned?",
+     [
+      "once a week",
+      "about every 4 hours, or rested chest-down",
+      "only after surgery",
+      "once a month"
+     ],
+     1,
+     "Turning or chest-down rest helps prevent decubital ulcers."
+    ]
+   ]
+  }
+ ]
+}

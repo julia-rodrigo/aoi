@@ -1,0 +1,348 @@
+{
+ "file": "policing_1",
+ "agreed": [
+  {
+   "id": "reference:pl_uk:0",
+   "lesson": "pl_uk",
+   "where": "beat 7",
+   "claim": "Most police areas in England and Wales have an elected Police and Crime Commissioner, who sets priorities and the budget. In London and some other areas, the mayor does this job.",
+   "why": "True today, but it is about to change: in November 2025 the UK government announced that police and crime commissioners will be abolished when the current terms end in 2028, with oversight passing to elected mayors or to policing boards run by council leaders. (In 2026 the Home Secretary also announced plans to cut the number of forces in England and Wales, though there are still 43 for now.)",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Most police areas in England and Wales have an elected Police and Crime Commissioner, who sets priorities and the budget; in London and some other areas, the mayor does this job. The government plans to scrap commissioners in 2028 and give the job to mayors or local council leaders.",
+     "fix_ja": "イングランドとウェールズの多くの地域には、選挙で選ばれる「警察・犯罪コミッショナー」がいて、優先事項や予算を決めているよ。ロンドンやほかのいくつかの地域では、市長がこの役目をしているんだ。でも政府は、2028年にコミッショナーを廃止して、この役目を市長や地元の議会のリーダーに任せる予定なんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Most police areas in England and Wales have an elected Police and Crime Commissioner, who sets priorities and the budget. In London and some other areas, the mayor does this job. The government plans to hand all these roles to mayors and council leaders in 2028.",
+     "fix_ja": "イングランドとウェールズの多くの地域には、選挙で選ばれる「警察・犯罪コミッショナー」がいて、優先事項や予算を決めているよ。ロンドンやほかのいくつかの地域では、市長がこの役目をしているんだ。政府は2028年に、この役目をすべて市長や議会のリーダーに移す予定だよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Most police areas in England and Wales have an elected Police and Crime Commissioner, who sets priorities and the budget. In London and some other areas, the mayor does this job. The government plans to scrap commissioners in 2028 and hand their job to mayors and council leaders.",
+     "fix_ja": "イングランドとウェールズの多くの地域には、選挙で選ばれる「警察・犯罪コミッショナー」がいて、優先事項や予算を決めているよ。ロンドンやほかのいくつかの地域では、市長がこの役目をしているんだ。でも政府は、2028年にコミッショナーを廃止して、その役目を市長や地方議会のリーダーに引きつぐ予定なんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:pl_uk:1",
+   "lesson": "pl_uk",
+   "where": "ja 4",
+   "claim": "銃を持たない警察官も、手錠や警棒、催涙スプレー、それにテーザー銃を持っていることが多いよ。",
+   "why": "Translation shift: the English says unarmed officers carry handcuffs, a baton and incapacitant spray, and often a Taser (only the Taser is 'often'). The Japanese makes 'often' apply to all the kit. The English itself is fine.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Unarmed officers still carry kit like handcuffs, a baton, incapacitant spray and often a Taser. Specially trained armed units are sent when there is a serious threat.",
+     "fix_ja": "銃を持たない警察官も、手錠や警棒、催涙スプレーを持っていて、テーザー銃を持っていることも多いよ。深刻な危険があるときは、特別な訓練を受けた銃器対応チームが出動するんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Translation check: in the English only the Taser is 'often'; handcuffs, baton and spray are standard kit. The current ja 'それにテーザー銃を持っていることが多いよ' can be read as 'often' applying to all items. The proposed ja (standard kit 持っていて、テーザー銃を持っていることも多いよ) matches the English, and the English stays the same."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "In the English, 'often' goes only with the Taser. In the Japanese, ending with ～を持っていることが多い makes 'often' cover all the kit. The proposed ja gets the scope right."
+    }
+   ]
+  },
+  {
+   "id": "official:pl_kinds:0",
+   "lesson": "pl_kinds",
+   "where": "ja 4",
+   "claim": "軍の警察、たとえば憲兵や自衛隊の警務隊は、軍の中のルールを守らせる仕事だよ。",
+   "why": "The Japanese adds examples (kenpei and the Self-Defense Forces' Keimutai) that are not in the English text, so the two versions do not say the same thing.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "軍の警察は、軍の中のルールを守らせる仕事だよ。一般の人じゃなくて、兵士や基地を取りしまるんだ。",
+     "why": "This is about the translation, not a fact. The ja adds examples (kenpei and the SDF keimutai) that the English does not have. The examples are not wrong, but the ja should say the same thing as the English. The fix_ja matches the English."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Military police enforce the rules within the armed forces. They police soldiers and military bases, rather than the general public.",
+     "fix_ja": "軍の警察は、軍の中のルールを守らせる仕事だよ。一般の人じゃなくて、兵士や基地を取りしまるんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Military police enforce the rules within the armed forces. They police soldiers and military bases, rather than the general public.",
+     "fix_ja": "軍の警察は、軍の中のルールを守らせる仕事だよ。一般の人じゃなくて、兵士や基地を取りしまるんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:pl_japan:0",
+   "lesson": "pl_japan",
+   "where": "visual 8",
+   "claim": "To finders ... ¥0.57 bn",
+   "why": "Handed-in (about ¥4.49 bn), returned (about ¥3.23 bn) and Tokyo government (about ¥0.66 bn) match reports of the MPD's 2024 figures, but the amount passed to finders is reported as about ¥0.59 bn; ¥0.57 bn could not be confirmed (the MPD page itself was not reachable).",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "To finders: about ¥0.6 bn",
+     "fix_ja": "",
+     "why": "I could not confirm the exact ¥0.57 bn in my sources, and reports of the MPD's 2024 figures differ. Rounding to 'about ¥0.6 bn' is right whether the true figure is 0.57 or 0.59, and it matches the bar value of 6 and the 'about' style of the other rows. I could not reach the MPD page from here."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "To finders: about ¥0.6 bn",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "I could not confirm the exact 2024 figure for cash passed to finders. The MPD and nippon.com pages were blocked here. ABEMA's report of the MPD figures gives about 5億円 to finders and about 6.6億円 to Tokyo, and other reports say about ¥0.59 bn. 'About ¥0.6 bn' is consistent with every figure I found and with the bar value of 6, so it is the safer label."
+    }
+   ]
+  },
+  {
+   "id": "official:pl_uk:0",
+   "lesson": "pl_uk",
+   "where": "beat 7",
+   "claim": "Most police areas in England and Wales have an elected Police and Crime Commissioner, who sets priorities and the budget. In London and some other areas, the mayor does this job.",
+   "why": "True today, but the Home Office announced on 13 November 2025 that PCCs will be abolished, with their roles taken over by mayors or elected council leaders at the end of the electoral cycle in 2028. The lesson should mention this upcoming change.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Most police areas in England and Wales have an elected Police and Crime Commissioner, who sets priorities and the budget; in London and some other areas, the mayor does this job. The government plans to scrap commissioners in 2028 and give the job to mayors or local council leaders.",
+     "fix_ja": "イングランドとウェールズの多くの地域には、選挙で選ばれる「警察・犯罪コミッショナー」がいて、優先事項や予算を決めているよ。ロンドンやほかのいくつかの地域では、市長がこの役目をしているんだ。でも政府は、2028年にコミッショナーを廃止して、この役目を市長や地元の議会のリーダーに任せる予定なんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Most police areas in England and Wales have an elected Police and Crime Commissioner, who sets priorities and the budget. In London and some other areas, the mayor does this job. The government plans to hand all these roles to mayors and council leaders in 2028.",
+     "fix_ja": "イングランドとウェールズの多くの地域には、選挙で選ばれる「警察・犯罪コミッショナー」がいて、優先事項や予算を決めているよ。ロンドンやほかのいくつかの地域では、市長がこの役目をしているんだ。政府は2028年に、この役目をすべて市長や議会のリーダーに移す予定だよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Most police areas in England and Wales have an elected Police and Crime Commissioner, who sets priorities and the budget. In London and some other areas, the mayor does this job. The government plans to scrap commissioners in 2028 and hand their job to mayors and council leaders.",
+     "fix_ja": "イングランドとウェールズの多くの地域には、選挙で選ばれる「警察・犯罪コミッショナー」がいて、優先事項や予算を決めているよ。ロンドンやほかのいくつかの地域では、市長がこの役目をしているんだ。でも政府は、2028年にコミッショナーを廃止して、その役目を市長や地方議会のリーダーに引きつぐ予定なんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:pl_us:0",
+   "lesson": "pl_us",
+   "where": "beat 9",
+   "claim": "Altogether, US state and local agencies employ roughly 700,000 full-time sworn officers",
+   "why": "The Bureau of Justice Statistics 2018 Census of State and Local Law Enforcement Agencies counted 17,541 agencies with about 788,000 full-time sworn officers. About 700,000 matches only general-purpose agencies (local police, sheriffs and state police), not all state and local agencies.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Altogether, US state and local agencies employ roughly 800,000 full-time sworn officers, meaning officers with full powers of arrest.",
+     "fix_ja": "全部合わせると、アメリカの州と地域の機関には、逮捕の権限を持つフルタイムの警察官が約80万人いるんだ。",
+     "why": "Wikipedia (Law enforcement in the United States) cites the BJS Census of State and Local Law Enforcement Agencies: about 765,000 full-time sworn personnel already in 2008. The 2018 census gives about 788,000. The ~700,000 figure matches the FBI's 2019 count of 697,195 sworn officers, but that covers only about 13,250 reporting agencies, not all state and local agencies. 'Roughly 800,000' fits the full census."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Altogether, US state and local agencies employ roughly 800,000 full-time sworn officers, meaning officers with full powers of arrest.",
+     "fix_ja": "全部合わせると、アメリカの州と地域の機関には、逮捕の権限を持つフルタイムの警察官が約80万人いるんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The BJS census counts all state and local agencies. It found about 765,000 full-time sworn officers in 2008 (Wikipedia, citing BJS). In 2018 it found 17,541 agencies with 1.21 million full-time staff; sworn staff were up 19% from 1996 (about 664,000), which comes to roughly 790,000. The ~700,000 figure comes from the FBI's 2019 count of 697,195, which covers only about 13,250 reporting agencies, or from BJS's count of general-purpose agencies alone. For 'altogether', roughly 800,000 is right."
+    }
+   ]
+  },
+  {
+   "id": "official:pl_us:1",
+   "lesson": "pl_us",
+   "where": "visual 9",
+   "claim": "USA, state and local ... ~700,000",
+   "why": "BJS 2018 census: about 788,000 full-time sworn officers in state and local agencies.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "USA, state and local: ~790,000 (bar value 79)",
+     "fix_ja": "",
+     "why": "Same reason as the beat 9 flag. The full BJS census counts are about 765,000 (2008) and about 788,000 (2018), as cited on Wikipedia. ~700,000 is the FBI count for reporting agencies only. ~790,000 fits, and stays consistent with 'roughly 800,000' in the text."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "USA, state and local: ~790,000 (bar value 79)",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "This is the same point as official:pl_us:0: the BJS 2018 census gives roughly 790,000 to 800,000 full-time sworn state and local officers. The label should match whatever the beat says (~790,000 or ~800,000, bar 79 or 80)."
+    }
+   ]
+  },
+  {
+   "id": "scholarly:pl_kinds:0",
+   "lesson": "pl_kinds",
+   "where": "ja 4",
+   "claim": "軍の警察、たとえば憲兵や自衛隊の警務隊は、軍の中のルールを守らせる仕事だよ。",
+   "why": "The Japanese adds examples (kenpei and the SDF's keimutai) that are not in the English beat, so the two versions do not say the same thing. The examples themselves are not wrong, but the ja should match the English or the English should add them.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "軍の警察は、軍の中のルールを守らせる仕事だよ。一般の人じゃなくて、兵士や基地を取りしまるんだ。",
+     "why": "Same as official:pl_kinds:0. The ja adds kenpei and keimutai examples that are not in the English. The examples are correct, but the two versions should match. The fix_ja matches the English."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Military police enforce the rules within the armed forces. They police soldiers and military bases, rather than the general public.",
+     "fix_ja": "軍の警察は、軍の中のルールを守らせる仕事だよ。一般の人じゃなくて、兵士や基地を取りしまるんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Military police enforce the rules within the armed forces. They police soldiers and military bases, rather than the general public.",
+     "fix_ja": "軍の警察は、軍の中のルールを守らせる仕事だよ。一般の人じゃなくて、兵士や基地を取りしまるんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:pl_uk:0",
+   "lesson": "pl_uk",
+   "where": "beat 7",
+   "claim": "Most police areas in England and Wales have an elected Police and Crime Commissioner, who sets priorities and the budget. In London and some other areas, the mayor does this job.",
+   "why": "This is still true in December 2026. But on 13 November 2025 the Home Office announced that PCCs will be abolished at the end of the current term in 2028. Their job will go to regional mayors, or to elected council leaders where there is no mayor. A January 2026 police reform white paper also plans to cut the number of forces. Without a mention of this, the beat will soon be out of date.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Most police areas in England and Wales have an elected Police and Crime Commissioner, who sets priorities and the budget; in London and some other areas, the mayor does this job. The government plans to scrap commissioners in 2028 and give the job to mayors or local council leaders.",
+     "fix_ja": "イングランドとウェールズの多くの地域には、選挙で選ばれる「警察・犯罪コミッショナー」がいて、優先事項や予算を決めているよ。ロンドンやほかのいくつかの地域では、市長がこの役目をしているんだ。でも政府は、2028年にコミッショナーを廃止して、この役目を市長や地元の議会のリーダーに任せる予定なんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Most police areas in England and Wales have an elected Police and Crime Commissioner, who sets priorities and the budget. In London and some other areas, the mayor does this job. The government plans to hand all these roles to mayors and council leaders in 2028.",
+     "fix_ja": "イングランドとウェールズの多くの地域には、選挙で選ばれる「警察・犯罪コミッショナー」がいて、優先事項や予算を決めているよ。ロンドンやほかのいくつかの地域では、市長がこの役目をしているんだ。政府は2028年に、この役目をすべて市長や議会のリーダーに移す予定だよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Most police areas in England and Wales have an elected Police and Crime Commissioner, who sets priorities and the budget. In London and some other areas, the mayor does this job. The government plans to scrap commissioners in 2028 and hand their job to mayors and council leaders.",
+     "fix_ja": "イングランドとウェールズの多くの地域には、選挙で選ばれる「警察・犯罪コミッショナー」がいて、優先事項や予算を決めているよ。ロンドンやほかのいくつかの地域では、市長がこの役目をしているんだ。でも政府は、2028年にコミッショナーを廃止して、その役目を市長や地方議会のリーダーに引きつぐ予定なんだ。",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "id": "official:pl_history:0",
+   "lesson": "pl_history",
+   "where": "beat 4",
+   "claim": "Under them were roughly 50 yoriki officials and 200 dōshin officers",
+   "why": "The 50 yoriki (25 per office) is consistent across sources, but the dōshin count varies by period: an NDL reference answer citing Kōda Shigetomo gives 50 per office early on, while the Tokyo Metropolitan Archives gives about 240 dōshin in the 1740s, rising later. 'Roughly 200' is not clearly supported.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Reference works give the standard count as 25 yoriki and 100 doshin per office (South and North), so 50 yoriki and 200 doshin, about 250 in all. Japanese Wikipedia's 町奉行 and 同心 articles both say this, and imidas says 100 to 120 per office. The number did go up at times (for example about 240 in the 1740s, and 280 by the Ansei era), but 'roughly 200' is the usual textbook figure and is fine for a friendly lesson."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Under them were about 50 yoriki officials and a few hundred dōshin officers (about 240 in the 1740s), very few for a city of around a million people. Dōshin relied on okappiki, unofficial helpers who were often former criminals.",
+     "fix_ja": "その下には、与力が約50人、同心が数百人（1740年代で約240人）しかいなかったんだ。人口100万人くらいの町にしては、とても少ないよね。だから同心は「岡っ引き」っていう非公式の手伝いにたよっていて、元犯罪者のことも多かったんだよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The standard figure is 25 yoriki and 100 doshin in each of the North and South offices, so 50 and 200 in total, about 250 people. Japanese Wikipedia (町奉行 and 同心) says 南北合わせて250人程度. Minato City's local-history text gives 50 yoriki and 200 doshin. Doshin numbers did rise later (about 20 more per office from 1745, hence about 240), but 'roughly 200' is the usual textbook figure and fine for a lesson."
+    }
+   ]
+  },
+  {
+   "id": "official:pl_history:1",
+   "lesson": "pl_history",
+   "where": "visual 4",
+   "claim": "~250 / Edo: about 50 yoriki and 200 dōshin",
+   "why": "Tokyo Metropolitan Archives gives 50 yoriki and about 240 dōshin (1740s), i.e. roughly 290 officials.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Japanese Wikipedia (町奉行) says: 与力は南北奉行所に25名ずつ、同心は100名ずつ ... 南北合わせて250人程度. That matches the visual's '~250 / about 50 yoriki and 200 doshin' exactly. The 1740s figure of about 240 doshin is one point in time, not the standard count."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "big: ~290; sub: Edo in the 1740s: 50 yoriki and about 240 dōshin",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "'~250 / about 50 yoriki and 200 doshin' matches the standard staffing of 25 yoriki and 100 doshin per office. Japanese Wikipedia gives the same total (南北合わせて250人程度). The 1740s figure of about 240 doshin is one later point in time, not a correction."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "file": "vet_2",
+ "role": "reference",
+ "lessons": {
+  "vt_dogs": {
+   "sources": [
+    "https://www.merckvetmanual.com/ear-disorders/otitis-externa/otitis-externa-in-animals",
+    "https://www.merckvetmanual.com/integumentary-system/fleas-and-flea-allergy-dermatitis/flea-allergy-dermatitis-in-dogs-and-cats",
+    "https://www.merckvetmanual.com/integumentary-system/atopic-skin-conditions-in-dogs-and-cats/atopic-dermatitis-in-dogs",
+    "https://www.merckvetmanual.com/integumentary-system/food-allergy/cutaneous-food-allergy-in-animals",
+    "https://www.merckvetmanual.com/digestive-system/diseases-of-the-stomach-and-intestines-in-small-animals/gastric-dilation-and-volvulus-in-small-animals",
+    "https://www.merckvetmanual.com/dog-owners/hormonal-disorders-of-dogs/disorders-of-the-pancreas-in-dogs",
+    "https://en.wikipedia.org/wiki/Bedinvetmab",
+    "https://en.wikipedia.org/wiki/Canine_parvovirus",
+    "https://en.wikipedia.org/wiki/Gastric_dilatation_volvulus",
+    "https://www.merriam-webster.com/dictionary/gastropexy"
+   ],
+   "flags": []
+  },
+  "vt_cats": {
+   "sources": [
+    "https://www.merckvetmanual.com/endocrine-system/the-thyroid-gland/hyperthyroidism-in-animals",
+    "https://www.merckvetmanual.com/cat-owners/hormonal-disorders-of-cats/disorders-of-the-thyroid-gland-in-cats",
+    "https://en.wikipedia.org/wiki/Feline_lower_urinary_tract_disease",
+    "https://en.wikipedia.org/wiki/Feline_odontoclastic_resorptive_lesion",
+    "https://www.merckvetmanual.com/cat-owners/digestive-disorders-of-cats/dental-disorders-of-cats",
+    "https://en.wikipedia.org/wiki/Diabetes_in_cats",
+    "https://www.merriam-webster.com/dictionary/hyperthyroidism"
+   ],
+   "flags": [
+    {
+     "where": "beat 9",
+     "claim": "tooth resorption, where a tooth slowly dissolves from the inside, often below the gumline",
+     "verdict": "wrong",
+     "why": "Reference works describe feline tooth resorption as the body's own cells (odontoclasts) eating away the tooth from its outer surface at or below the gumline (cementum and dentin of the root/neck first), only later reaching the pulp inside. It does not start from the inside.",
+     "fix": "tooth resorption, where the body's own cells slowly eat away a tooth, usually starting at or below the gumline",
+     "fix_ja": "猫は歯周病や、歯の吸収病巣にもなるの。歯の吸収病巣は、体の細胞が歯を少しずつこわしていく病気で、歯ぐきのきわや、その下から始まることが多いよ。痛くて、とても多い病気で、ふつうは麻酔をかけて、その歯を抜いて治療するんだ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Feline_odontoclastic_resorptive_lesion",
+      "https://www.merckvetmanual.com/cat-owners/digestive-disorders-of-cats/dental-disorders-of-cats"
+     ]
+    },
+    {
+     "where": "quiz 4",
+     "claim": "A tooth slowly dissolving from the inside",
+     "verdict": "wrong",
+     "why": "Same issue as beat 9: resorption begins on the outer surface of the tooth at the gum line (cervical line lesions) and works inward, not from the inside.",
+     "fix": "A tooth slowly being eaten away by the body's own cells",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Feline_odontoclastic_resorptive_lesion",
+      "https://www.merckvetmanual.com/cat-owners/digestive-disorders-of-cats/dental-disorders-of-cats"
+     ]
+    }
+   ]
+  },
+  "vt_small": {
+   "sources": [
+    "https://www.merckvetmanual.com/all-other-pets/rabbits/dental-care-of-rabbits",
+    "https://www.merckvetmanual.com/all-other-pets/rabbits/digestive-disorders-of-rabbits",
+    "https://www.merckvetmanual.com/all-other-pets/rabbits/diet-for-rabbits",
+    "https://www.merckvetmanual.com/all-other-pets/guinea-pigs/nutritional-problems-of-guinea-pigs",
+    "https://www.merckvetmanual.com/bird-owners/routine-care-and-safety-of-birds/illness-in-pet-birds",
+    "https://en.wikipedia.org/wiki/Polytetrafluoroethylene",
+    "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%AB%E3%83%A2%E3%83%83%E3%83%88",
+    "https://www.merriam-webster.com/dictionary/scurvy"
+   ],
+   "flags": []
+  },
+  "vt_farm": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mastitis_in_dairy_cattle",
+    "https://www.merckvetmanual.com/musculoskeletal-system/lameness-in-cattle/digital-dermatitis-in-cattle",
+    "https://www.merckvetmanual.com/generalized-conditions/foot-and-mouth-disease/foot-and-mouth-disease-in-animals",
+    "https://en.wikipedia.org/wiki/Foot-and-mouth_disease",
+    "https://en.wikipedia.org/wiki/2001_United_Kingdom_foot-and-mouth_outbreak",
+    "https://ja.wikipedia.org/wiki/2010%E5%B9%B4%E6%97%A5%E6%9C%AC%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E5%8F%A3%E8%B9%84%E7%96%AB%E3%81%AE%E6%B5%81%E8%A1%8C",
+    "https://ja.wikipedia.org/wiki/%E8%B9%84%E8%91%89%E7%82%8E",
+    "https://www.maff.go.jp/j/syouan/douei/eisei/fmd/"
+   ],
+   "flags": []
+  },
+  "vt_exam": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Complete_blood_count",
+    "https://en.wikipedia.org/wiki/Veterinary_anesthesia",
+    "https://www.merriam-webster.com/dictionary/radiograph",
+    "https://www.merckvetmanual.com/digestive-system/diseases-of-the-stomach-and-intestines-in-small-animals/gastric-dilation-and-volvulus-in-small-animals",
+    "https://www.merckvetmanual.com/cat-owners/digestive-disorders-of-cats/dental-disorders-of-cats"
+   ],
+   "flags": []
+  },
+  "vt_urgent": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Grimace_scale",
+    "https://www.avma.org/News/JAVMANews/Pages/191001c.aspx",
+    "https://en.wikipedia.org/wiki/Paracetamol_poisoning",
+    "https://en.wikipedia.org/wiki/Triage",
+    "https://www.merriam-webster.com/dictionary/triage",
+    "https://en.wikipedia.org/wiki/Feline_lower_urinary_tract_disease",
+    "https://www.merckvetmanual.com/digestive-system/diseases-of-the-stomach-and-intestines-in-small-animals/gastric-dilation-and-volvulus-in-small-animals"
+   ],
+   "flags": []
+  },
+  "vt_bye": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Animal_euthanasia",
+    "https://www.merriam-webster.com/dictionary/euthanasia",
+    "https://ja.wikipedia.org/wiki/%E5%AE%89%E6%A5%BD%E6%AD%BB",
+    "https://en.wikipedia.org/wiki/Palliative_care"
+   ],
+   "flags": []
+  },
+  "vt_jp": {
+   "sources": [
+    "https://ja.wikipedia.org/wiki/%E5%8B%95%E7%89%A9%E7%97%85%E9%99%A2",
+    "https://ja.wikipedia.org/wiki/%E3%83%9A%E3%83%83%E3%83%88%E4%BF%9D%E9%99%BA",
+    "https://ja.wikipedia.org/wiki/%E7%8A%AC%E7%B3%B8%E7%8A%B6%E8%99%AB",
+    "https://en.wikipedia.org/wiki/Dirofilaria_immitis",
+    "https://www.merckvetmanual.com/dog-owners/heart-and-blood-vessel-disorders-of-dogs/heartworm-disease-in-dogs"
+   ],
+   "flags": []
+  }
+ }
+}

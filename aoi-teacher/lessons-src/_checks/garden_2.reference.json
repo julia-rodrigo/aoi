@@ -1,0 +1,212 @@
+{
+ "file": "garden_2",
+ "role": "reference",
+ "lessons": {
+  "gd_herbs": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Parsley",
+    "https://en.wikipedia.org/wiki/Perilla_frutescens",
+    "https://en.wikipedia.org/wiki/Umeboshi",
+    "https://en.wikipedia.org/wiki/Basil",
+    "https://ja.wikipedia.org/wiki/シソ",
+    "https://ja.wikipedia.org/wiki/パセリ",
+    "https://www.rhs.org.uk/herbs/parsley/grow-your-own",
+    "https://www.rhs.org.uk/herbs/mint/grow-your-own",
+    "https://www.rhs.org.uk/herbs/basil/grow-your-own",
+    "https://news.mynavi.jp/article/20230807-2739189/"
+   ],
+   "flags": [
+    {
+     "where": "beat 8",
+     "claim": "Its seeds are slow, often taking two to four weeks to sprout, so soaking them overnight helps.",
+     "verdict": "wrong",
+     "why": "Wikipedia (Parsley, Cultivation) says germination 'is slow, taking four to six weeks'; the RHS says parsley seeds 'often take a month or more' and seedlings should appear within six weeks. Two to four weeks is too short.",
+     "fix": "Its seeds are slow, often taking four to six weeks to sprout, so soaking them overnight helps.",
+     "fix_ja": "たねは芽が出るのが遅くて、4〜6週間かかることも多いから、ひと晩水につけておくといいんだ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Parsley",
+      "https://www.rhs.org.uk/herbs/parsley/grow-your-own",
+      "https://ja.wikipedia.org/wiki/パセリ"
+     ]
+    },
+    {
+     "where": "beat 10",
+     "claim": "In Japan this is called ribobe, short for reborn vegetables.",
+     "verdict": "wrong",
+     "why": "The Japanese term is リボベジ, romanized ribobeji (from リボーンベジタブル, reborn vegetable). 'Ribobe' drops the final syllable and does not match the ja line, which correctly says リボベジ.",
+     "fix": "In Japan this is called ribobeji, short for reborn vegetables.",
+     "fix_ja": "",
+     "sources": [
+      "https://news.mynavi.jp/article/20230807-2739189/",
+      "https://www.city.oita.oita.jp/o143/kurashi/gomi/documents/siryo.pdf"
+     ]
+    },
+    {
+     "where": "quiz 5",
+     "claim": "What is ribobe? / Ribobe is short for reborn vegetables.",
+     "verdict": "wrong",
+     "why": "Same romanization error: リボベジ is ribobeji.",
+     "fix": "What is ribobeji? / Ribobeji is short for reborn vegetables.",
+     "fix_ja": "",
+     "sources": [
+      "https://news.mynavi.jp/article/20230807-2739189/",
+      "https://www.city.oita.oita.jp/o143/kurashi/gomi/documents/siryo.pdf"
+     ]
+    }
+   ]
+  },
+  "gd_house": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Houseplant",
+    "https://en.wikipedia.org/wiki/Lilium",
+    "https://en.wikipedia.org/wiki/Chlorophytum_comosum",
+    "https://en.wikipedia.org/wiki/Epipremnum_aureum",
+    "https://en.wikipedia.org/wiki/Dracaena_trifasciata",
+    "https://en.wikipedia.org/wiki/Zamioculcas",
+    "https://en.wikipedia.org/wiki/Nephrolepis_exaltata",
+    "https://ja.wikipedia.org/wiki/観葉植物",
+    "https://www.rhs.org.uk/plants/types/houseplants"
+   ],
+   "flags": []
+  },
+  "gd_prune": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pruning",
+    "https://en.wikipedia.org/wiki/Deadheading_(flowers)",
+    "https://en.wikipedia.org/wiki/Azalea",
+    "https://ja.wikipedia.org/wiki/剪定",
+    "https://www.rhs.org.uk/plants/rhododendron/growing-guide"
+   ],
+   "flags": []
+  },
+  "gd_pests": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aphid",
+    "https://en.wikipedia.org/wiki/Powdery_mildew",
+    "https://en.wikipedia.org/wiki/Companion_planting",
+    "https://en.wikipedia.org/wiki/Hoverfly",
+    "https://ja.wikipedia.org/wiki/うどんこ病",
+    "https://ja.wikipedia.org/wiki/小麦粉",
+    "https://ja.wikipedia.org/wiki/コンパニオンプランツ",
+    "https://www.rhs.org.uk/biodiversity/aphids",
+    "https://www.rhs.org.uk/disease/powdery-mildews",
+    "https://www.rhs.org.uk/biodiversity/slugs-and-snails"
+   ],
+   "flags": [
+    {
+     "where": "beat 6",
+     "claim": "pick them off by flashlight after rain, sink a shallow cup of beer as a trap, or put up barriers.",
+     "verdict": "unclear",
+     "why": "The RHS says barriers (grit, copper tape, eggshells, bark, wool pellets) lack scientific evidence and an RHS garden study found no reduction in slug damage from copper tape and grit barriers. It recommends torchlight searches, beer traps, and protecting young plants with cloches or planting sturdier pot-grown transplants.",
+     "fix": "Gentle slug control: pick them off by flashlight after rain, sink a shallow cup of beer as a trap, or cover young seedlings with cloches.",
+     "fix_ja": "ナメクジのやさしい対策は、雨のあとに懐中電灯で探して取ること、ビールを入れた浅いカップを埋めてわなにすること、若い苗にカバーをかぶせて守ることだよ。ナメクジ用の薬には、ペットや野生動物に害があるものもあるから、ラベルをよく読んでね。",
+     "sources": [
+      "https://www.rhs.org.uk/biodiversity/slugs-and-snails"
+     ]
+    },
+    {
+     "where": "visual 6",
+     "claim": "Barriers: grit, copper tape, collars",
+     "verdict": "unclear",
+     "why": "RHS: 'A recent RHS study in a garden-realistic scenario found no reduction in slug damage from barriers made of copper tape, bark, ... eggshells, sharp grit or wool pellets.' Cloches for young plants are what the RHS suggests instead.",
+     "fix": "Cover seedlings: cloches shield young plants",
+     "fix_ja": "",
+     "sources": [
+      "https://www.rhs.org.uk/biodiversity/slugs-and-snails"
+     ]
+    },
+    {
+     "where": "ja 4",
+     "claim": "強いスプレーは、この味方まで殺しちゃうんだ。",
+     "verdict": "unclear",
+     "why": "The English says 'Broad sprays' (broad-spectrum insecticides that kill many kinds of insects); the ja says 強いスプレー ('strong sprays'), which changes the meaning. Wikipedia/RHS describe the problem as non-selective sprays killing natural enemies.",
+     "fix": "Broad sprays kill these helpers too.",
+     "fix_ja": "いろんな虫をまとめて殺すスプレーは、この味方まで殺しちゃうんだ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Aphid",
+      "https://www.rhs.org.uk/biodiversity/aphids"
+     ]
+    }
+   ]
+  },
+  "gd_weeds": {
+   "sources": [
+    "https://www.merriam-webster.com/dictionary/weed",
+    "https://en.wikipedia.org/wiki/Weed",
+    "https://en.wikipedia.org/wiki/Taraxacum",
+    "https://en.wikipedia.org/wiki/Equisetum_arvense",
+    "https://en.wikipedia.org/wiki/Trifolium_repens",
+    "https://en.wikipedia.org/wiki/Nanakusa-no-sekku",
+    "https://en.wikipedia.org/wiki/Hoe_(tool)",
+    "https://ja.wikipedia.org/wiki/雑草"
+   ],
+   "flags": []
+  },
+  "gd_jstyle": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ryōan-ji",
+    "https://en.wikipedia.org/wiki/Japanese_rock_garden",
+    "https://en.wikipedia.org/wiki/Kenroku-en",
+    "https://en.wikipedia.org/wiki/Kairaku-en",
+    "https://en.wikipedia.org/wiki/Kōraku-en",
+    "https://en.wikipedia.org/wiki/Saihō-ji_(Kyoto)",
+    "https://en.wikipedia.org/wiki/Roji",
+    "https://en.wikipedia.org/wiki/Tsukubai",
+    "https://en.wikipedia.org/wiki/Shakkei",
+    "https://ja.wikipedia.org/wiki/龍安寺",
+    "https://ja.wikipedia.org/wiki/偕楽園",
+    "https://ja.wikipedia.org/wiki/雪吊り",
+    "https://www.japan-guide.com/e/e3909.html",
+    "https://www.japan-guide.com/e/e4200.html",
+    "https://www.japan-guide.com/e/e5701.html",
+    "https://www.japan-guide.com/e/e3937.html",
+    "https://www.japan-guide.com/e/e2099.html"
+   ],
+   "flags": []
+  },
+  "gd_bonsai": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bonsai",
+    "https://en.wikipedia.org/wiki/Bonsai_cultivation_and_care",
+    "https://en.wikipedia.org/wiki/Penjing",
+    "https://en.wikipedia.org/wiki/Ōmiya_Bonsai_Village",
+    "https://ja.wikipedia.org/wiki/大宮盆栽村",
+    "https://www.rhs.org.uk/plants/types/trees/bonsai",
+    "https://www.japan-guide.com/e/e2097.html",
+    "https://www.merriam-webster.com/dictionary/bonsai"
+   ],
+   "flags": [
+    {
+     "where": "visual 9",
+     "claim": "c.1930 | About 30 bonsai gardens",
+     "verdict": "unclear",
+     "why": "Japanese Wikipedia says the first few growers arrived around 1925 and that about 30 bonsai gardens had opened in and around the village 'within less than 20 years' of its founding (peak about 35), i.e. by around the early 1940s, not c.1930. English Wikipedia gives no 1930 figure.",
+     "fix": "c.1940 | About 30 bonsai gardens",
+     "fix_ja": "",
+     "sources": [
+      "https://ja.wikipedia.org/wiki/大宮盆栽村",
+      "https://en.wikipedia.org/wiki/Ōmiya_Bonsai_Village"
+     ]
+    }
+   ]
+  },
+  "gd_seasons": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hanami",
+    "https://en.wikipedia.org/wiki/Prunus_mume",
+    "https://en.wikipedia.org/wiki/Prunus_×_yedoensis",
+    "https://en.wikipedia.org/wiki/Hydrangea_macrophylla",
+    "https://en.wikipedia.org/wiki/Ipomoea_nil",
+    "https://en.wikipedia.org/wiki/Lycoris_radiata",
+    "https://en.wikipedia.org/wiki/Imperial_Seal_of_Japan",
+    "https://en.wikipedia.org/wiki/Nandina",
+    "https://en.wikipedia.org/wiki/Wisteria_floribunda",
+    "https://ja.wikipedia.org/wiki/桜前線",
+    "https://ja.wikipedia.org/wiki/アサガオ",
+    "https://ja.wikipedia.org/wiki/植木",
+    "https://www.japan-guide.com/e/e2423.html"
+   ],
+   "flags": []
+  }
+ }
+}

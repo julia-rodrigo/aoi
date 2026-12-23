@@ -1,0 +1,110 @@
+{
+ "file": "politics_2",
+ "role": "reference",
+ "flags": [
+  {
+   "where": "visual 8",
+   "claim": "Japan's towns: Elected governor, Elected assembly",
+   "verdict": "wrong",
+   "why": "Under Article 93 of Japan's Constitution, the heads of local public bodies and their assemblies are directly elected by residents, but towns and cities are led by mayors; governors (知事) lead prefectures. The beat 9 text itself correctly says 'governors and mayors'. A card titled 'Japan's towns' with 'Elected governor' is inaccurate.",
+   "fix": "Card name \"Japan's local gov'ts\", facts: \"Elected governor or mayor\", \"Elected assembly\"",
+   "fix_ja": "",
+   "sources": [
+    "https://www.ndl.go.jp/constitution/etc/j01.html"
+   ],
+   "id": "official:po_parlpres:0",
+   "role": "official",
+   "lesson": "po_parlpres"
+  },
+  {
+   "where": "beat 7",
+   "claim": "289 members are elected in single-seat districts and 176 by proportional representation in 11 regional blocks.",
+   "verdict": "unclear",
+   "why": "Correct under current law (the House of Representatives' own guide lists 465 = 289 single-seat + 176 PR; membership was 465 as of Sept 2026). But a bill to revise the lower-house system (現行の衆議院選挙制度の見直しのための公職選挙法の一部を改正する等の法律案, 222nd Diet bill no. 3) passed the House of Representatives on 1 December 2026 and was referred to the Senate on 15 December 2026; press reports describe it as cutting 31 PR seats and merging the Chugoku and Shikoku blocks. It is not yet enacted, but if it passes, these numbers (also in visual 7 and quiz 3) will be outdated. Tying the figures to the 2026 election keeps the text true either way.",
+   "fix": "Mixed systems combine both. In Japan's House of Representatives, voters get two ballots. At the 2026 general election, 289 members were elected in single-seat districts and 176 by proportional representation in 11 regional blocks.",
+   "fix_ja": "混合制は両方を組み合わせたものだよ。日本の衆議院では、有権者は2枚の投票用紙をもらうんだ。2026年の総選挙では、289人が小選挙区で、176人が11のブロックの比例代表で選ばれたよ。",
+   "sources": [
+    "https://www.shugiin.go.jp/internet/itdb_english.nsf/html/statics/guide/structure.htm",
+    "https://www.shugiin.go.jp/internet/itdb_english.nsf/html/statics/english/strength.htm",
+    "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE378A.htm",
+    "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/kaiji222.htm"
+   ],
+   "id": "official:po_voting:0",
+   "role": "official",
+   "lesson": "po_voting"
+  },
+  {
+   "where": "beat 2",
+   "claim": "the first national election under the new rule was the House of Councillors election that July",
+   "verdict": "unclear",
+   "why": "The July 2016 upper-house election was indeed the first national election with 18-year-old voters. However, the upper house's own English site now states: 'The Sangiin (参議院), which had been known as the House of Councillors, is called the Senate in English as of August 2026.' The old name is not false for 2016, but learners should meet the current official English name too. The Japanese 参議院 is unchanged.",
+   "fix": "Japan lowered its voting age from 20 to 18 in 2016; the first national election under the new rule was that July's election for the upper house, the House of Councillors (called the Senate in English since 2026). Many other countries also use 18.",
+   "fix_ja": "",
+   "sources": [
+    "https://www.sangiin.go.jp/eng/index.htm",
+    "https://www.shugiin.go.jp/internet/itdb_english.nsf/html/statics/guide/structure.htm"
+   ],
+   "id": "official:po_ballot:0",
+   "role": "official",
+   "lesson": "po_ballot"
+  },
+  {
+   "where": "beat 9",
+   "claim": "became the first UN treaty ratified by every member state",
+   "verdict": "unclear",
+   "why": "The UN says: 'On 16th September 2009, the Vienna Convention and the Montreal Protocol became the first treaties in the history of the United Nations to achieve universal ratification.' The Montreal Protocol shares that 'first' with the Vienna Convention for the Protection of the Ozone Layer, so calling it 'the first UN treaty' alone is slightly off. The same wording is in visual 9's sub-label.",
+   "fix": "Some treaties succeed spectacularly. The 1987 Montreal Protocol, which phases out chemicals that damage the ozone layer, and the Vienna Convention on the ozone layer became the first UN treaties ratified by every member state, and the ozone layer is slowly recovering.",
+   "fix_ja": "大成功した条約もあるんだ。オゾン層を壊す化学物質を減らしていく1987年のモントリオール議定書は、オゾン層を守るウィーン条約といっしょに、国連の全加盟国が批准した初めての条約になって、オゾン層はゆっくり回復しているんだよ。",
+   "sources": [
+    "https://www.un.org/en/observances/ozone-day"
+   ],
+   "id": "official:po_global:0",
+   "role": "official",
+   "lesson": "po_global"
+  },
+  {
+   "where": "visual 9",
+   "claim": "first UN treaty ratified by every member state",
+   "verdict": "unclear",
+   "why": "Per the UN, the Vienna Convention and the Montreal Protocol jointly became the first treaties in UN history to achieve universal ratification (16 September 2009).",
+   "fix": "with the Vienna Convention, the first UN treaties ratified by all",
+   "fix_ja": "",
+   "sources": [
+    "https://www.un.org/en/observances/ozone-day"
+   ],
+   "id": "official:po_global:1",
+   "role": "official",
+   "lesson": "po_global"
+  },
+  {
+   "where": "visual 8",
+   "claim": "Japan's towns: Elected governor, Elected assembly",
+   "verdict": "wrong",
+   "why": "In Japan a governor (知事) heads a prefecture; towns and cities are headed by mayors (町長/市長). Both prefectures and municipalities have a directly elected chief executive and a separately elected assembly, so the card's label mixes the two levels.",
+   "fix": "Card name \"Japan's local gov'ts\" with facts [\"Elected governor or mayor\", \"Elected assembly\"]",
+   "fix_ja": "",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/%E9%A6%96%E9%95%B7",
+    "https://doras.dcu.ie/20739/1/Three_waves_of_semipresidentialism_Democratization_final_clean.pdf"
+   ],
+   "id": "scholarly:po_parlpres:0",
+   "role": "scholarly",
+   "lesson": "po_parlpres"
+  },
+  {
+   "where": "beat 2",
+   "claim": "the first national election under the new rule was the House of Councillors election that July",
+   "verdict": "unclear",
+   "why": "The fact is right (the July 2016 upper-house election was the first national election with 18-year-old voters), but the chamber's official English name changed: since August 2026 the Sangiin calls itself the Senate in English, so the old name alone may confuse learners.",
+   "fix": "Japan lowered its voting age from 20 to 18 in 2016; the first national election under the new rule was that July's upper-house election (the House of Councillors, now called the Senate in English). Many other countries also use 18.",
+   "fix_ja": "",
+   "sources": [
+    "https://www.sangiin.go.jp/eng/index.htm",
+    "https://www.nippon.com/ja/currents/d00231/"
+   ],
+   "id": "scholarly:po_ballot:0",
+   "role": "scholarly",
+   "lesson": "po_ballot"
+  }
+ ]
+}

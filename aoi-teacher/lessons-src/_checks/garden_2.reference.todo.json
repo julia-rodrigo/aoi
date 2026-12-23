@@ -1,0 +1,231 @@
+{
+ "file": "garden_2",
+ "role": "reference",
+ "flags": [
+  {
+   "where": "beat 10",
+   "claim": "In Japan this is called ribobe, short for reborn vegetables.",
+   "verdict": "wrong",
+   "why": "The Japanese term is リボベジ, romanized ribobeji (from 'reborn vege(table)'). The lesson's own ja line says リボベジ; 'ribobe' drops the last syllable. Sanjo City's public material defines 「リボベジ」 as リボーンベジタブル (reborn vegetable).",
+   "fix": "In Japan this is called ribobeji, short for reborn vegetables.",
+   "fix_ja": "",
+   "sources": [
+    "https://www.city.sanjo.niigata.jp/material/files/group/17/1818.pdf"
+   ],
+   "id": "official:gd_herbs:0",
+   "role": "official",
+   "lesson": "gd_herbs"
+  },
+  {
+   "where": "quiz 5",
+   "claim": "What is ribobe? ... Ribobe is short for reborn vegetables.",
+   "verdict": "wrong",
+   "why": "Same romanization error as beat 10: the term is ribobeji (リボベジ).",
+   "fix": "Question: \"What is ribobeji?\" Explanation: \"Ribobeji is short for reborn vegetables.\"",
+   "fix_ja": "",
+   "sources": [
+    "https://www.city.sanjo.niigata.jp/material/files/group/17/1818.pdf"
+   ],
+   "id": "official:gd_herbs:1",
+   "role": "official",
+   "lesson": "gd_herbs"
+  },
+  {
+   "where": "beat 8",
+   "claim": "Its seeds are slow, often taking two to four weeks to sprout",
+   "verdict": "unclear",
+   "why": "The RHS says parsley seed is slow to germinate, 'often taking a month or more', with seedlings appearing 'within six weeks'. Two to four weeks is on the fast side of that.",
+   "fix": "Its seeds are slow, often taking several weeks, sometimes over a month, to sprout, so soaking them overnight helps.",
+   "fix_ja": "たねは芽が出るのが遅くて、数週間、ときには1か月以上かかることもあるから、ひと晩水につけておくといいんだ。",
+   "sources": [
+    "https://www.rhs.org.uk/herbs/parsley/grow-your-own"
+   ],
+   "id": "official:gd_herbs:2",
+   "role": "official",
+   "lesson": "gd_herbs"
+  },
+  {
+   "where": "ja 3",
+   "claim": "and the ZZ plant, which is almost as tough. / ja: そして同じくらいタフなザミオクルカス",
+   "verdict": "wrong",
+   "why": "The English says 'almost as tough' but the Japanese says 'just as tough' (同じくらい). The Japanese should match the English.",
+   "fix": "",
+   "fix_ja": "育てやすいおすすめは、暗めの場所でも大丈夫なつる性のポトス、水をためこんで何週間も水なしでいられるサンスベリア、そしてそれに負けないくらいタフなザミオクルカスだよ。",
+   "sources": [],
+   "id": "official:gd_house:0",
+   "role": "official",
+   "lesson": "gd_house"
+  },
+  {
+   "where": "beat 9",
+   "claim": "removing more than about a quarter of a plant in one year can stress it.",
+   "verdict": "unclear",
+   "why": "Official advice gives different limits. The RHS tree guide says to avoid removing more than one fifth of the canopy in a year (10-20% for fruit trees), while some US guidance uses about 25%. 'About a quarter' sits at the high end.",
+   "fix": "And don't overdo it: removing more than about a fifth to a quarter of a plant in one year can stress it.",
+   "fix_ja": "それから、やりすぎないでね。1年に株の5分の1から4分の1以上を切ると、植物に負担がかかることがあるよ。",
+   "sources": [
+    "https://www.rhs.org.uk/plants/types/trees/pruning-guide"
+   ],
+   "id": "official:gd_prune:0",
+   "role": "official",
+   "lesson": "gd_prune"
+  },
+  {
+   "where": "beat 6",
+   "claim": "or put up barriers. Some slug pellets harm pets and wildlife, so read labels carefully.",
+   "verdict": "unclear",
+   "why": "The RHS says many slug barriers have no scientific evidence behind them. Its own garden-realistic study found no drop in slug damage from copper tape, bark, eggshells, sharp grit or wool pellets. The RHS also advises against slug pellets of any kind, organic included, because they harm wildlife.",
+   "fix": "Gentle slug control: pick them off by flashlight after rain, or sink a shallow cup of beer as a trap. Barriers like grit or copper tape often don't help much, and slug pellets can harm pets and wildlife.",
+   "fix_ja": "ナメクジのやさしい対策は、雨のあとに懐中電灯で探して取ることや、ビールを入れた浅いカップを埋めてわなにすることだよ。砂利や銅テープのバリアはあまり効かないことが多いし、ナメクジ用の薬はペットや野生動物に害があることもあるんだ。",
+   "sources": [
+    "https://www.rhs.org.uk/biodiversity/slugs-and-snails"
+   ],
+   "id": "official:gd_pests:0",
+   "role": "official",
+   "lesson": "gd_pests"
+  },
+  {
+   "where": "visual 6",
+   "claim": "Barriers: grit, copper tape, collars",
+   "verdict": "unclear",
+   "why": "An RHS trial found barriers such as copper tape and sharp grit did not reduce slug damage. The RHS instead suggests planting out sturdy pot-grown plants rather than young seedlings, and protecting them with cloches.",
+   "fix": "Protect seedlings: plant sturdy pot-grown plants, use cloches",
+   "fix_ja": "",
+   "sources": [
+    "https://www.rhs.org.uk/biodiversity/slugs-and-snails"
+   ],
+   "id": "official:gd_pests:1",
+   "role": "official",
+   "lesson": "gd_pests"
+  },
+  {
+   "where": "beat 6",
+   "claim": "Japan's Three Great Gardens are all stroll gardens made for Edo-period lords",
+   "verdict": "wrong",
+   "why": "Kairaku-en was built in 1842 by Tokugawa Nariaki, lord of Mito, so that he could enjoy it together with his people (偕楽 means enjoying together). It was open to the townspeople from the start, so 'made for lords' is wrong for this garden. All three gardens were made BY Edo-period lords.",
+   "fix": "Japan's Three Great Gardens are all stroll gardens created by Edo-period lords: Kenroku-en in Kanazawa, Kōraku-en in Okayama, and Kairaku-en in Mito, famous for about 3,000 plum trees.",
+   "fix_ja": "日本三名園は、どれも江戸時代の大名が作った回遊式庭園なんだ。金沢の兼六園、岡山の後楽園、そして約3000本の梅で有名な水戸の偕楽園だよ。",
+   "sources": [
+    "https://www.pref.ibaraki.jp/bugai/koho/kenmin/download/kairakuen.html",
+    "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202105/202105_02_jp.html"
+   ],
+   "id": "official:gd_jstyle:0",
+   "role": "official",
+   "lesson": "gd_jstyle"
+  },
+  {
+   "where": "beat 10",
+   "claim": "In Japan this is called ribobe, short for reborn vegetables.",
+   "verdict": "wrong",
+   "why": "The Japanese term is リボベジ, which romanizes as ribobeji (from リボーン・ベジタブル, reborn vegetable). 'Ribobe' drops the final syllable; the lesson's own ja line correctly says リボベジ.",
+   "fix": "In Japan this is called ribobeji, short for reborn vegetables.",
+   "fix_ja": "",
+   "sources": [
+    "https://www.city.oita.oita.jp/o143/kurashi/gomi/documents/siryo.pdf"
+   ],
+   "id": "scholarly:gd_herbs:0",
+   "role": "scholarly",
+   "lesson": "gd_herbs"
+  },
+  {
+   "where": "quiz 5",
+   "claim": "What is ribobe? ... Ribobe is short for reborn vegetables.",
+   "verdict": "wrong",
+   "why": "Same romanization error: リボベジ is ribobeji.",
+   "fix": "What is ribobeji? (explanation: Ribobeji is short for reborn vegetables.)",
+   "fix_ja": "",
+   "sources": [
+    "https://www.city.oita.oita.jp/o143/kurashi/gomi/documents/siryo.pdf"
+   ],
+   "id": "scholarly:gd_herbs:1",
+   "role": "scholarly",
+   "lesson": "gd_herbs"
+  },
+  {
+   "where": "beat 9",
+   "claim": "removing more than about a quarter of a plant in one year can stress it",
+   "verdict": "unclear",
+   "why": "Guidance varies: the RHS tree pruning guide says to avoid removing more than one fifth of the canopy in any one year, while other common guidance uses about a quarter. A quarter is the upper end, not a safe target, for trees.",
+   "fix": "And don't overdo it: removing more than about a fifth to a quarter of a plant in one year can stress it.",
+   "fix_ja": "それから、やりすぎないでね。1年に株の5分の1から4分の1以上を切ると、植物に負担がかかることがあるよ。",
+   "sources": [
+    "https://www.rhs.org.uk/plants/types/trees/pruning-guide"
+   ],
+   "id": "scholarly:gd_prune:0",
+   "role": "scholarly",
+   "lesson": "gd_prune"
+  },
+  {
+   "where": "beat 6",
+   "claim": "or put up barriers",
+   "verdict": "unclear",
+   "why": "The RHS says most slug barriers lack scientific evidence, and its own garden-realistic study found no reduction in slug damage from copper tape, bark, eggshells, sharp grit or wool pellets. Hand-picking at night and beer traps are supported.",
+   "fix": "Gentle slug control: pick them off by flashlight after rain, or sink a shallow cup of beer as a trap. Barriers like grit or copper tape are popular, but tests found they don't help much. Some slug pellets harm pets and wildlife, so read labels carefully.",
+   "fix_ja": "ナメクジのやさしい対策は、雨のあとに懐中電灯で探して取ることや、ビールを入れた浅いカップを埋めてわなにすることだよ。砂利や銅テープのバリアも人気だけど、試験ではあまり効かなかったんだ。ナメクジ用の薬には、ペットや野生動物に害があるものもあるから、ラベルをよく読んでね。",
+   "sources": [
+    "https://www.rhs.org.uk/biodiversity/slugs-and-snails"
+   ],
+   "id": "scholarly:gd_pests:0",
+   "role": "scholarly",
+   "lesson": "gd_pests"
+  },
+  {
+   "where": "visual 6",
+   "claim": "Barriers: grit, copper tape, collars",
+   "verdict": "unclear",
+   "why": "An RHS study found grit and copper tape barriers did not reduce slug damage in garden conditions; the RHS instead recommends encouraging natural predators.",
+   "fix": "Row 3: 'Welcome predators' / 'birds, frogs and beetles'",
+   "fix_ja": "",
+   "sources": [
+    "https://www.rhs.org.uk/biodiversity/slugs-and-snails"
+   ],
+   "id": "scholarly:gd_pests:1",
+   "role": "scholarly",
+   "lesson": "gd_pests"
+  },
+  {
+   "where": "beat 8",
+   "claim": "water the soil rather than the leaves",
+   "verdict": "unclear",
+   "why": "For powdery mildew specifically, the RHS says plants under drought stress are more susceptible, and that overhead watering in mid-morning in dry weather can actually reduce powdery mildew (it dislikes direct contact with water). Watering the soil is general advice for other leaf diseases, not a key mildew preventer.",
+   "fix": "To prevent mildew, space plants well for airflow, water regularly in dry spells since thirsty plants get it more easily, and pick off infected leaves early. Put them in the trash instead of the compost.",
+   "fix_ja": "うどんこ病を防ぐには、株の間をあけて風通しをよくして、水不足の株ほどかかりやすいから乾いた時期はしっかり水やりをして、かかった葉っぱは早めに取ろう。取った葉っぱは堆肥にしないで、ごみに出してね。",
+   "sources": [
+    "https://www.rhs.org.uk/disease/powdery-mildews"
+   ],
+   "id": "scholarly:gd_pests:2",
+   "role": "scholarly",
+   "lesson": "gd_pests"
+  },
+  {
+   "where": "beat 6",
+   "claim": "Japan's Three Great Gardens are all stroll gardens made for Edo-period lords",
+   "verdict": "unclear",
+   "why": "All three were built by Edo-period daimyo, but Kairaku-en was not made for the lord's own use: Tokugawa Nariaki named it 'enjoy together' (偕楽) and intended it to be shared with his people, unlike the other two.",
+   "fix": "Japan's Three Great Gardens are all stroll gardens built by Edo-period lords: Kenroku-en in Kanazawa, Kōraku-en in Okayama, and Kairaku-en in Mito, famous for about 3,000 plum trees.",
+   "fix_ja": "日本三名園は、どれも江戸時代の大名が作った回遊式庭園なんだ。金沢の兼六園、岡山の後楽園、そして約3000本の梅で有名な水戸の偕楽園だよ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kairaku-en",
+    "https://ja.wikipedia.org/wiki/%E5%81%95%E6%A5%BD%E5%9C%92"
+   ],
+   "id": "scholarly:gd_jstyle:0",
+   "role": "scholarly",
+   "lesson": "gd_jstyle"
+  },
+  {
+   "where": "visual 9",
+   "claim": "c.1930 | About 30 bonsai gardens",
+   "verdict": "unclear",
+   "why": "Sources say the village and its surroundings grew to about 30 (some say about 35) bonsai gardens at its pre-war peak, within 20 years of founding (after the 1929 railway opened), not specifically around 1930.",
+   "fix": "Row 3: 'Before WWII' / 'About 30 bonsai gardens at its peak'",
+   "fix_ja": "",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%AE%AE%E7%9B%86%E6%A0%BD%E6%9D%91",
+    "https://smtrc.jp/town-archives/city/omiya/p02.html"
+   ],
+   "id": "scholarly:gd_bonsai:0",
+   "role": "scholarly",
+   "lesson": "gd_bonsai"
+  }
+ ]
+}

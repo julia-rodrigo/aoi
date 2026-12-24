@@ -1,0 +1,70 @@
+{
+ "file": "xleft_15",
+ "role": "scholarly",
+ "answers": [
+  {
+   "id": "reference:x_heian:0",
+   "vote": "agree",
+   "fix": "The Heian period, from 794 to 1185, is named after Japan's new capital, Heian-kyō.",
+   "fix_ja": "794年から1185年までの平安時代は、新しい都、平安京から名前がついたんだ。摂政や歌人、すばらしい女性作家たち、そして時代を終わらせた武士たちに会いに行こうね。",
+   "why": "The emperor's court stayed in Heian-kyō until 1869, as beat 1 and its timeline visual say. 1185 ends the Heian period, not the court's time in the city. I flagged the same claim. Of the two fixes (reference and mine), the reference one is shorter and correct, so use it. Keep the blurb's second sentence as it is. Nothing else needs to change.",
+   "sources": ["https://en.wikipedia.org/wiki/Heian-ky%C5%8D", "https://www.metmuseum.org/exhibitions/listings/2019/tale-of-genji"]
+  },
+  {
+   "id": "reference:x_heian:1",
+   "vote": "agree",
+   "fix": "The most powerful was Fujiwara no Michinaga, who died in 1028.",
+   "fix_ja": "なかでもいちばん力を持っていたのが、1028年に亡くなった藤原道長だよ。3人の娘が天皇のきさきになったんだ。1018年のお祝いの席で、「この世は自分のもの。欠けたところのない満月のようだ」という、有名な歌をよんだんだよ。",
+   "why": "He died on Manju 4, 12th month, 4th day, which is 3 January 1028 in the Western calendar (Wikipedia: 'On 3 January 1028, Michinaga died'; 966-1028). The lesson uses Western dates elsewhere. The official checker flagged the same claim. Of the two fixes, the reference one ('who died in 1028') is shorter and correct, so use it. The official fix, which also names the old-calendar year, is accurate but longer. No visual or quiz uses this date: the card only says 'Full moon poem, 1018'.",
+   "sources": ["https://en.wikipedia.org/wiki/Fujiwara_no_Michinaga", "https://www.ndl.go.jp/koyomi/chapter1/s1.html"]
+  },
+  {
+   "id": "reference:x_heian:2",
+   "vote": "agree",
+   "fix": "Murasaki Shikibu wrote The Tale of Genji in the early 1000s, and kept writing it while serving Empress Shōshi, Michinaga's daughter.",
+   "fix_ja": "紫式部は、1000年代のはじめに『源氏物語』を書いたんだ。道長の娘の中宮彰子に仕えながらも、書きつづけたよ。54の巻に、およそ400人もの人物が出てきて、光り輝く光源氏と、そのあとの人たちをえがいているんだ。世界で最初の長編小説の1つ、とよくいわれるよ。",
+   "why": "She probably began Genji before she joined Shōshi's court in about 1005-06, then went on writing it there. The Met says Shōshi was among its first readers while it was still in progress. I flagged the same claim. The reference fix is shorter than mine and correct, so use it. The card label 'Served Empress Shōshi' is still true and can stay.",
+   "sources": ["https://en.wikipedia.org/wiki/Murasaki_Shikibu", "https://www.metmuseum.org/exhibitions/listings/2019/tale-of-genji"]
+  },
+  {
+   "id": "reference:x_heian:3",
+   "vote": "agree",
+   "fix": "She wrote it in the early 1000s, partly while serving Empress Shōshi.",
+   "fix_ja": "",
+   "why": "This is the same point as beat 6. I flagged it too. 'Partly while serving' (reference) is the shortest correct wording. Mine, 'much of it while serving', is also fine, but the sources do not say how much she wrote at court, so 'partly' is safer.",
+   "sources": ["https://en.wikipedia.org/wiki/Murasaki_Shikibu", "https://www.metmuseum.org/exhibitions/listings/2019/tale-of-genji"]
+  },
+  {
+   "id": "reference:x_edo:0",
+   "vote": "agree",
+   "fix": "Fires were so common a saying called them, along with quarrels, the flowers of Edo.",
+   "fix_ja": "火事があまりに多くて、「火事とけんかは江戸の華」ということわざがあるほどだよ。",
+   "why": "The saying is 火事と喧嘩は江戸の華 ('fires and quarrels are the flowers of Edo'). The Japanese line names only '江戸の華' and never says the saying is about fires, so it does not match the English. The fix_ja is the key change. The English change is optional, because the current English is not wrong. If you want it shortest, keep the English as it is and change only the ja.",
+   "sources": ["https://en.wikipedia.org/wiki/Fires_in_Edo", "https://ja.wikipedia.org/wiki/%E6%B1%9F%E6%88%B8%E3%81%AE%E5%A4%A7%E7%81%AB"]
+  },
+  {
+   "id": "reference:x_meiji:0",
+   "vote": "disagree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "The visual sums up what the 1889 constitution set up. Wikipedia: 'The Meiji Constitution provided for an imperial cabinet consisting of Ministers of State who answered to the Emperor', and its Chapter V puts judicial power in courts of law (Arts. 57-58). The cabinet dates from 1885, but courts also existed before 1889 (Great Court of Cassation, 1875). So the proposed 'Courts set by law' would be no more 'new' than the current label. 'Cabinet and courts' is a fair short summary of the constitution's structure. If editors want to be strict about 'new', change the column title rather than this label.",
+   "sources": ["https://en.wikipedia.org/wiki/Meiji_Constitution"]
+  },
+  {
+   "id": "official:x_heian:0",
+   "vote": "agree",
+   "fix": "The most powerful was Fujiwara no Michinaga, who died in 1028.",
+   "fix_ja": "なかでもいちばん力を持っていたのが、1028年に亡くなった藤原道長だよ。",
+   "why": "This duplicates reference:x_heian:1. He died on 3 January 1028 (Western calendar), Manju 4 in the old calendar. The official fix ('at the start of 1028 (late 1027 in the old calendar)') is correct but long for children. The shortest correct fix is the reference one, 'who died in 1028'. No visual or quiz uses the year.",
+   "sources": ["https://en.wikipedia.org/wiki/Fujiwara_no_Michinaga", "https://www.ndl.go.jp/koyomi/chapter1/s1.html"]
+  },
+  {
+   "id": "official:x_edo:0",
+   "vote": "agree",
+   "fix": "Over 15,000 are on record, and there were likely many more.",
+   "fix_ja": "記録に残っているだけでも1万5,000以上あって、本当はもっと多かったと考えられているよ。",
+   "why": "The Ministry of Education's Nihon Kyōikushi Shiryō (1890-92), built from an 1883 survey, records 15,560 terakoya nationwide. A Hiroshima University paper describes it as incomplete, the only systematic list, and says the real number was higher. Tokyo's education board says 'over 15,000'. MEXT says they numbered in the tens of thousands by the end of the Edo period. The 16,560 on ja.wikipedia looks like a slip for 15,560. I flagged this too. My fix ('well over 10,000') was too low, so I now prefer the official fix: it is short and correct. No visual or quiz in x_edo uses this figure.",
+   "sources": ["https://ir.lib.hiroshima-u.ac.jp/34410/files/22782", "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1317590.htm", "https://www.kyoiku.metro.tokyo.lg.jp/documents/d/kyoiku/dentou_suishinsiryo047"]
+  }
+ ]
+}

@@ -73,7 +73,7 @@ TOPICS = [
            ["What does a Japanese dog say?", ["ワンワン", "ニャー", "モー", "コンコン"], 0, "ワンワン (wan wan)."],
            ["Which animal says コンコン?", ["狐 (fox)", "牛 (cow)", "猿 (monkey)", "熊 (bear)"], 0, "In Japanese, foxes say kon kon."],
            ["猿は木に登ります means…", ["Monkeys climb trees.", "Monkeys eat fruit.", "Monkeys sleep in trees.", "Monkeys run fast."], 0, "登る = to climb."],
-           ["鳴きます is used for…", ["animal calls and cries", "running", "sleeping", "eating"], 0, "鳴く = to make an animal sound (dogs use ほえる, bark)."]]},
+           ["鳴きます is used for…", ["animal calls and cries", "running", "sleeping", "eating"], 0, "鳴く = to make an animal sound (for a dog's bark you can also say ほえる)."]]},
 
  {"id": "jw_birds", "title": "Birds", "icon": "plane",
   "blurb": "Birds you'll see and hear in Japan, and their sounds.",
@@ -107,7 +107,7 @@ TOPICS = [
             S("ホタルは 夜に[よるに]/time 光ります。[ひかります]", "hotaru wa yoru ni hikarimasu", "Fireflies glow at night."),
             S("トンボは 虫を[むしを] 食べます。[たべます]", "tonbo wa mushi o tabemasu", "Dragonflies eat other insects."),
             S("テントウムシは アブラムシを 食べます。[たべます]", "tentōmushi wa aburamushi o tabemasu", "Ladybirds eat aphids."),
-            S("蚊は[かは] 血を[ちを] 吸います。[すいます]", "ka wa chi o suimasu", "Mosquitoes suck blood.")],
+            S("メスの 蚊が[かが] 血を[ちを] 吸います。[すいます]", "mesu no ka ga chi o suimasu", "Female mosquitoes suck blood.")],
   "rhyme": S("チョウは ひらひら、 ハチは ブンブン、 ホタル ピカピカ、 セミは ミンミン！",
              "chō wa hira hira, hachi wa bun bun, hotaru pika pika, semi wa min min!", "Butterflies flutter, bees buzz, fireflies glow, cicadas sing min min!"),
   "quiz": [["ホタル is…", ["a firefly", "a bee", "an ant", "a cicada"], 0, "ホタルは夜に光ります: fireflies glow at night."],

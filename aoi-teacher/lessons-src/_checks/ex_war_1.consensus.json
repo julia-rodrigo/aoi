@@ -1,0 +1,100 @@
+{
+ "file": "ex_war_1",
+ "agreed": [
+  {
+   "id": "reference:wa_jpform:0",
+   "lesson": "wa_jpform",
+   "where": "beat 6",
+   "claim": "chōda, the long snake, for marching",
+   "why": "Japanese Wikipedia (陣形) describes 長蛇 as units lined up in an almost single long column, strong for breaking straight through and used in narrow ground such as valleys, often formed because of the terrain. It does not call it a marching formation.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "chōda, the long snake, a long column for narrow valleys and roads",
+     "fix_ja": "ほかにも、谷や細い道で使う長い列の長蛇、すばやく突撃する鋒矢、四方を守る方円などがあるよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "fix-wrong",
+     "fix": "chōda, the long snake, a long single column for narrow ground like valleys",
+     "fix_ja": "ほかにも、谷のようなせまい場所で使う一列の長蛇、すばやく突撃する鋒矢、四方を守る方円などがあるよ。",
+     "why": "Agree the claim needs changing: ja.wikipedia 陣形 describes 長蛇 as units lined up in almost a single column, strong for breaking straight through, weak to flank attacks, used only on special ground such as valleys, and often forced by terrain rather than chosen. It is not described as a marching formation. The proposed fix adds 'roads' / 細い道, which this source does not mention, so the narrower wording 'narrow ground like valleys' is safer."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "chōda, the long snake, a long single column for narrow ground like valleys",
+     "fix_ja": "ほかにも、谷のようなせまい場所で使う一列の長蛇、すばやく突撃する鋒矢、四方を守る方円などがあるよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:wa_jpform:0",
+   "lesson": "wa_jpform",
+   "where": "beat 6",
+   "claim": "chōda, the long snake, for marching",
+   "why": "Reference descriptions (Japanese encyclopedia entries on the eight formations, which draw on the Nihon Daihyakka 八陣 article) describe 長蛇 as units lined up in an almost single long column. It was strong for breaking through head-on, weak against attacks from the side, and used mainly on narrow ground such as valleys, often because the terrain forced it. None of these sources calls it a marching formation. A marching column is the general drill column (縦隊), not this named battle formation.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "chōda, the long snake, a long column for narrow valleys and roads",
+     "fix_ja": "ほかにも、谷や細い道で使う長い列の長蛇、すばやく突撃する鋒矢、四方を守る方円などがあるよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "ja.wikipedia 陣形 says 長蛇 is 兵を隊ごとにほぼ一列に並べる陣形, strong for breaking through head-on, unable to handle side attacks, so used only on special ground such as valleys, and often formed because of the terrain. Nothing calls it a marching formation. Wiktionary also glosses 長蛇陣 as a single-line battle array. The fix and fix_ja match this."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "chōda, the long snake, a long single column for narrow ground like valleys",
+     "fix_ja": "ほかにも、谷のようなせまい場所で使う一列の長蛇、すばやく突撃する鋒矢、四方を守る方円などがあるよ。",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "id": "official:wa_jpform:0",
+   "lesson": "wa_jpform",
+   "where": "beat 5",
+   "claim": "At Mikatagahara in 1573",
+   "why": "The battle was fought on Genki 3, 12th month, 22nd day. That is 25 January 1573 on the Western calendar, but Japanese official sources such as Hamamatsu City date it to 1572 (元亀3年). The English is fine, but the Japanese \"1573年\" will not match what Japanese readers usually see.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "English and Japanese Wikipedia both date the battle to 25 January 1573. Japanese Wikipedia writes it as 元亀3年12月22日（1573年1月25日）, so the Western year 1573 is the standard encyclopedia form in Japanese too. The English and the ja \"1573年\" are correct and match each other. Adding 元亀3年 would be an optional extra, not a correction."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "At Mikatagahara in early 1573 (late 1572 on the old Japanese calendar), accounts say Takeda Shingen's fish scales crushed Tokugawa Ieyasu's crane's wings.",
+     "fix_ja": "1573年のはじめ(日本のこよみでは1572年、元亀3年の12月)の三方ヶ原の戦いでは、武田信玄の魚鱗が、徳川家康の鶴翼を打ちやぶったと伝えられているの。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The battle was fought on Genki 3, 12th month, 22nd day, which is 25 January 1573 on the Western calendar. English Wikipedia (citing Hubbard and Turnbull) dates it to January 25, 1573. Japanese Wikipedia gives 元亀3年12月22日（1573年1月25日） and files it under 1573年の日本. Written with Western years, both 'in 1573' and '1573年' are correct and match each other. The longer wording with both calendars is not needed. If the editors want, they could add the era name, e.g. '1573年（元亀3年）', but nothing here is wrong."
+    }
+   ]
+  }
+ ]
+}

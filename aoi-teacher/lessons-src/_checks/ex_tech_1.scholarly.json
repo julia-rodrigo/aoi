@@ -1,0 +1,35 @@
+{"file":"ex_tech_1","role":"scholarly","lessons":{
+"tc_gpu":{"sources":[
+ "https://openstax.org/books/introduction-computer-science/pages/4-3-parallel-programming-models",
+ "https://openstax.org/books/introduction-computer-science/pages/5-6-processor-architectures",
+ "https://carleton.ca/scs/2025/unified-memory/",
+ "https://www.computer.org/publications/tech-news/chasing-pixels/the-integrated-graphics-controller"],
+ "flags":[{"where":"beat 6","claim":"GPUs have their own fast memory, VRAM, so textures and models sit right next to the cores that need them.","verdict":"unclear","why":"Only discrete graphics cards have their own VRAM. Integrated GPUs, including the phone GPUs this lesson mentions later ('your phone's GPU'), have no separate VRAM. They share system memory with the CPU (unified memory, as on Apple chips).","fix":"Graphics cards have their own fast memory, VRAM, right next to the GPU, so textures and models are close at hand. Phone GPUs share the main memory with the CPU instead.","fix_ja":"パソコンのグラフィックボードには、VRAM という専用の速いメモリーが GPU のすぐそばにあって、テクスチャーやモデルをすぐ使えるの。スマホの GPU は、そのかわりに CPU とメインのメモリーを分け合っているよ。","sources":["https://carleton.ca/scs/2025/unified-memory/","https://www.computer.org/publications/tech-news/chasing-pixels/the-integrated-graphics-controller"]}]},
+"tc_soc":{"sources":[
+ "https://openstax.org/books/introduction-computer-science/pages/5-6-processor-architectures",
+ "https://openstax.org/books/introduction-computer-science/pages/5-2-computer-levels-of-abstraction",
+ "https://www.tomshardware.com/news/apple-a17-pro-3nm-iphone-15-pro",
+ "https://en.wikipedia.org/wiki/3_nm_process"],
+ "flags":[]},
+"tc_tools":{"sources":[
+ "https://openstax.org/books/introduction-computer-science/pages/7-4-programming-language-implementation",
+ "https://openstax.org/books/introduction-computer-science/pages/9-1-software-engineering-fundamentals",
+ "https://missing.csail.mit.edu/2020/version-control/",
+ "https://ece.umd.edu/undergrad/courses/400-level/enee408c",
+ "https://www.mccormick.northwestern.edu/electrical-computer/academics/courses/descriptions/355.html"],
+ "flags":[]},
+"tc_ddns":{"sources":[
+ "https://openstax.org/books/foundations-information-systems/pages/5-1-the-importance-of-network-security",
+ "https://datatracker.ietf.org/doc/html/rfc6598",
+ "https://isc.sans.edu/diary/RFC+6598+Carrier+Grade+NAT/20777",
+ "https://www.noip.com/support/?p=2887"],
+ "flags":[]},
+"tc_chip":{"sources":[
+ "https://openstax.org/books/introduction-computer-science/pages/5-2-computer-levels-of-abstraction",
+ "https://openstax.org/books/introduction-computer-science/pages/5-1-computer-systems-organization",
+ "https://www.cs.unc.edu/~kakiryan/teaching/311-fa25/slides/lecture04.pdf",
+ "https://homepage.divms.uiowa.edu/~ghosh/02-21-08.pdf",
+ "https://www.uvm.edu/~cbcafier/cs2210/content/04_logic_gates/logic_gates.html",
+ "https://tinytapeout.com/news/tt-published-ieee-sscm/"],
+ "flags":[]}
+}}

@@ -1,0 +1,57 @@
+{
+ "file": "ex_sales_1",
+ "role": "official",
+ "lessons": {
+  "sales_The Skeptical Small Business Owner": {
+   "sources": [
+    "https://www.gov.uk/government/publications/what-businesses-need-to-know-about-unfair-commercial-practices/what-businesses-need-to-know-about-unfair-commercial-practices",
+    "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-251",
+    "https://www.ftc.gov/system/files/ftc_gov/pdf/NegOptions-1page.pdf"
+   ],
+   "flags": []
+  },
+  "sales_Locked Into a Competitor's Contract": {
+   "sources": [
+    "https://www.gov.uk/guidance/writing-a-fair-contract-for-customers",
+    "https://www.gov.uk/government/publications/what-businesses-need-to-know-about-unfair-commercial-practices/what-businesses-need-to-know-about-unfair-commercial-practices",
+    "https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/"
+   ],
+   "flags": []
+  },
+  "sales_“My Old One Works Fine”": {
+   "sources": [
+    "https://www.gov.uk/government/publications/what-businesses-need-to-know-about-unfair-commercial-practices/what-businesses-need-to-know-about-unfair-commercial-practices",
+    "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-251",
+    "https://www.caa.go.jp/policies/policy/consumer_transaction/specified_commercial_transactions/"
+   ],
+   "flags": []
+  },
+  "sales_Budget's Frozen This Quarter": {
+   "sources": [
+    "https://www.gov.uk/government/publications/what-businesses-need-to-know-about-unfair-commercial-practices/what-businesses-need-to-know-about-unfair-commercial-practices",
+    "https://www.ftc.gov/system/files/ftc_gov/pdf/NegOptions-1page.pdf",
+    "https://www.gov.uk/guidance/writing-a-fair-contract-for-customers"
+   ],
+   "flags": [
+    {
+     "where": "ja 2",
+     "claim": "Going in, Priya is genuinely budget-constrained, not necessarily uninterested.",
+     "verdict": "unclear",
+     "why": "Translation nuance, not a fact error. The English hedges ('not necessarily uninterested') and says budget approval is frozen. The ja says she 'just doesn't have enough budget' and 'definitely isn't uninterested', which drops the hedge and changes frozen approval into a budget shortfall.",
+     "fix": "Going in, Priya is genuinely budget-constrained, not necessarily uninterested.",
+     "fix_ja": "プリヤさんは本当に予算の事情で動けないだけで、必ずしも興味がないわけじゃないの。これが本当の反論だよ。あなたの仕事は、そこをかわすんじゃなくて、ちゃんと答えること。",
+     "sources": []
+    }
+   ]
+  },
+  "sales_The Privacy-Concerned Parent": {
+   "sources": [
+    "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-312/section-312.2",
+    "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-312/section-312.4",
+    "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-312/section-312.6",
+    "https://www.gov.uk/government/publications/what-businesses-need-to-know-about-unfair-commercial-practices/what-businesses-need-to-know-about-unfair-commercial-practices"
+   ],
+   "flags": []
+  }
+ }
+}

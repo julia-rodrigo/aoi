@@ -1,0 +1,70 @@
+{
+ "file": "xleft_11",
+ "role": "scholarly",
+ "lessons": {
+  "x_jtransit": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Suica",
+    "https://en.wikipedia.org/wiki/Japan_Rail_Pass",
+    "https://en.wikipedia.org/wiki/Yamanote_Line",
+    "https://en.wikipedia.org/wiki/Tokyo_Metro_Ginza_Line",
+    "https://www.jreast.co.jp/multi/en/wsmlp/",
+    "https://www.city.kyoto.lg.jp/kotsu/cmsfiles/contents/0000349/349533/houdou_maenori2.pdf",
+    "https://www.city.kyoto.lg.jp/sogo/cmsfiles/contents/0000349/349669/siryou2.pdf"
+   ],
+   "flags": [
+    {
+     "where": "ja 1",
+     "claim": "ふつうのカードは500円の預かり金があとで返ってきて、最大2万円までチャージできるよ。",
+     "verdict": "unclear",
+     "why": "The facts are right (500 yen deposit, 20,000 yen maximum, per Suica article/JR East). But the Japanese reads as if the deposit simply comes back later by itself; it is refunded only when you return the card. 「預かり金があとで返ってきて」 is also a little clumsy. English is fine.",
+     "fix": "A normal card has a 500 yen deposit, which you get back when you return the card. It holds up to 20,000 yen, and each person needs their own.",
+     "fix_ja": "ふつうのカードには500円の預かり金（デポジット）があって、カードを返すと戻ってくるよ。チャージは最大2万円までで、1人1枚ずつ必要だからね。",
+     "sources": ["https://en.wikipedia.org/wiki/Suica"]
+    },
+    {
+     "where": "ja 9",
+     "claim": "番号の書いた整理券を取って",
+     "verdict": "unclear",
+     "why": "Japanese grammar: 「番号の書いた整理券」 is unnatural (the ticket does not write the number). Natural forms are 「番号が書いてある整理券」 or 「番号の書かれた整理券」. The English facts check out: Toei buses are flat-fare, board at the front; Kyoto City Bus still boards at the back and pays at the front on exit (Kyoto plans to switch its 60 flat-fare routes to front boarding only by the end of FY2028; so far only the sightseeing express buses use it).",
+     "fix": "In many other places, including Kyoto, board at the back, tap your IC card or take a numbered ticket, then pay beside the driver as you get off.",
+     "fix_ja": "京都など多くの地域では、後ろから乗って、ICカードをタッチするか、番号が書いてある整理券を取って、降りるときに運転手さんの横で払うんだ。",
+     "sources": ["https://www.city.kyoto.lg.jp/kotsu/cmsfiles/contents/0000349/349533/houdou_maenori2.pdf"]
+    }
+   ]
+  },
+  "x_jtravel": {
+   "sources": [
+    "https://www.mlit.go.jp/kankocho/seisaku_seido/kihonkeikaku/inbound_kaifuku/ryokakuzei.html",
+    "https://www.customs.go.jp/kaigairyoko/ryokakuzei.htm",
+    "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00021.html",
+    "https://www.customs.go.jp/kaigairyoko/taxrefund/jpn.htm",
+    "https://www.mof.go.jp/tax_policy/publication/brochure/zeisei2025_pdf/zeisei25_03.pdf",
+    "https://en.wikipedia.org/wiki/Capsule_hotel",
+    "https://en.wikipedia.org/wiki/Seven_Bank"
+   ],
+   "flags": [
+    {
+     "where": "beat 5",
+     "claim": "since 1 July 2026, everyone leaving Japan pays a 3,000 yen departure tax, usually built into the ticket price",
+     "verdict": "unclear",
+     "why": "The rise from 1,000 to 3,000 yen from 1 July 2026 and collection through the fare are confirmed by the Japan Tourism Agency and Customs. But 'everyone' overstates it: children under 2 and transit passengers leaving within 24 hours are exempt, and tickets issued by 30 June 2026 kept the old 1,000 yen rate. Same issue in the Japanese 「みんな」.",
+     "fix": "Also, since 1 July 2026, almost everyone leaving Japan, except babies under 2 and short transits, pays a 3,000 yen departure tax, usually built into the ticket price.",
+     "fix_ja": "それから2026年7月1日から、日本を出国する人は、2歳未満の赤ちゃんや短い乗り継ぎの人をのぞいて、3,000円の出国税を払うんだ。たいていは航空券の値段に入っているよ。",
+     "sources": ["https://www.mlit.go.jp/kankocho/seisaku_seido/kihonkeikaku/inbound_kaifuku/ryokakuzei.html", "https://www.customs.go.jp/kaigairyoko/ryokakuzei.htm"]
+    }
+   ]
+  },
+  "x_photos": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Golden_hour_(photography)",
+    "https://en.wikipedia.org/wiki/Rule_of_thirds",
+    "https://en.wikipedia.org/wiki/Robert_Capa",
+    "https://en.wikipedia.org/wiki/Fujikawaguchiko",
+    "https://hyperallergic.com/526754/kyoto-tourists-face-fines-for-unauthorized-photos-of-geisha/",
+    "https://www.afar.com/magazine/kyotos-gion-district-bans-photographing-geisha-on-private-streets"
+   ],
+   "flags": []
+  }
+ }
+}

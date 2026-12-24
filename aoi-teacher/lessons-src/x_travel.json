@@ -1,437 +1,986 @@
 {
-  "append_to": "LIFE",
-  "append_sec": "life",
-  "lessons": [
+ "append_to": "LIFE",
+ "append_sec": "life",
+ "lessons": [
+  {
+   "id": "x_jtransit",
+   "ch": "",
+   "title": "Getting around Japan",
+   "icon": "compass",
+   "blurb": "Japan's trains and buses are clean, busy and famously on time. Let's learn the cards, maps, trains, buses and taxis that can take you almost anywhere.",
+   "blurb_ja": "日本の電車やバスはきれいで、とっても時間に正確なことで有名なんだ。カード、路線図、電車、バス、タクシーの使い方を覚えて、どこへでも行けるようになろうね。",
+   "beats": [
     {
-      "id": "x_jtransit",
-      "ch": "",
-      "title": "Getting around Japan",
-      "icon": "compass",
-      "blurb": "Japan's trains and buses are clean, busy and famously on time. Let's learn the cards, maps, trains, buses and taxis that can take you almost anywhere.",
-      "blurb_ja": "日本の電車やバスはきれいで、とっても時間に正確なことで有名なんだ。カード、路線図、電車、バス、タクシーの使い方を覚えて、どこへでも行けるようになろうね。",
-      "beats": [
-        {
-          "text": "An IC card is a rechargeable travel card that you tap on the gate reader. Suica, PASMO and ICOCA all work across Japan's big cities. A normal card has a 500 yen refundable deposit, holds up to 20,000 yen, and each person needs their own.",
-          "ja": "ICカードは、改札の読み取り機にタッチして使う、チャージできる交通カードだよ。スイカもパスモもイコカも、日本の大きな都市ならどこでも使えるんだ。ふつうのカードは500円の預かり金があとで返ってきて、最大2万円までチャージできるよ。1人1枚ずつ必要だからね。",
-          "visual": {
-            "type": "cards",
-            "list": [
-              {"name": "Suica", "e": "🐧", "facts": ["JR East, Tokyo area", "Also Welcome Suica"], "c": "#06d6a0"},
-              {"name": "PASMO", "e": "🚇", "facts": ["Tokyo metro, buses", "Tourist PASMO too"], "c": "#ff9ecf"},
-              {"name": "ICOCA", "e": "🦆", "facts": ["JR West: Osaka, Kyoto", "Works in Tokyo too"], "c": "#5cc8ff"}
-            ]
-          }
-        },
-        {
-          "text": "In June 2023, a global chip shortage stopped most sales of plastic Suica and PASMO cards. Visitors could still buy Welcome Suica, and ordinary cards went fully back on sale in March 2025. Welcome Suica has no deposit, but no refunds, and lasts 28 days.",
-          "ja": "2023年6月、世界的な半導体不足で、スイカとパスモのカードがほとんど買えなくなったんだ。それでも旅行者は「ウェルカムスイカ」を買えたし、ふつうのカードも2025年3月に、また自由に買えるようになったよ。ウェルカムスイカは預かり金がいらないけど、払い戻しはできなくて、使えるのは28日間なんだ。",
-          "visual": {
-            "type": "time",
-            "rows": [
-              ["2023", "Chip shortage: card sales paused"],
-              ["2023", "Welcome Suica still sold"],
-              ["2024", "My Suica back in ticket machines"],
-              ["2025", "Plain cards back on sale, 1 March"],
-              ["Now", "Cards and phone versions both easy"]
-            ]
-          }
-        },
-        {
-          "text": "On an iPhone you can add Suica, PASMO or ICOCA to Apple Wallet, or use the Welcome Suica Mobile app, which lasts 180 days. Many subways and private railways also take tap-to-pay credit cards now, but most JR lines still don't.",
-          "ja": "アイフォーンなら、スイカやパスモやイコカをアップルウォレットに入れられるし、180日使える「ウェルカムスイカ・モバイル」というアプリもあるよ。最近は地下鉄や私鉄の多くで、クレジットカードのタッチ決済も使えるんだ。でも、JRの路線はまだほとんど使えないから気をつけてね。",
-          "visual": {
-            "type": "vs",
-            "t1": "IC card on phone",
-            "l1": ["iPhone: Apple Wallet", "Welcome Suica Mobile", "Lasts 180 days", "Works on JR too"],
-            "t2": "Tap credit card",
-            "l2": ["Tokyo Metro, Toei", "Osaka Metro, Hankyu", "Not most JR lines", "Check the gate sign"]
-          }
-        },
-        {
-          "text": "On a train map, each line has a colour and a letter, and each station has a number. Tokyo Metro's orange Ginza Line is G, from Shibuya, G01, to Asakusa, G19. JR's yellow-green Yamanote Line, JY, is a loop of 30 stations.",
-          "ja": "路線図では、それぞれの線に色とアルファベットがあって、駅には番号がついているんだ。東京メトロのオレンジ色の銀座線は「G」で、渋谷がG01、浅草がG19だよ。JRの黄緑色の山手線は「JY」で、30の駅をぐるっと回る環状線なんだ。",
-          "visual": {
-            "type": "steps",
-            "title": "Reading a Tokyo train map",
-            "rows": [
-              ["G: Ginza Line", "orange; Shibuya G01 to Asakusa G19", "#ffd166"],
-              ["JY: Yamanote Line", "yellow-green loop, 30 stations", "#06d6a0"],
-              ["Station number", "line letter plus a number", "#5cc8ff"],
-              ["Which way?", "check the last stop on the sign", "#ff9ecf"]
-            ]
-          }
-        },
-        {
-          "text": "Check the train type before you board. A local train stops at every station. Rapid and express trains skip some stations, usually for the same fare. A limited express stops only at big stations, and on JR it needs an extra ticket.",
-          "ja": "乗る前に、電車の種類を確認しよう。各駅停車は、すべての駅にとまるよ。快速や急行はいくつかの駅をとばすけど、たいていは料金は同じなんだ。特急は大きな駅にしかとまらなくて、JRでは別に特急券が必要だよ。",
-          "visual": {
-            "type": "words",
-            "list": [
-              ["各駅停車", "kakueki teisha", "local: every station", "かくえきていしゃ"],
-              ["快速", "kaisoku", "rapid: skips some", "かいそく"],
-              ["急行", "kyūkō", "express: skips more", "きゅうこう"],
-              ["特急", "tokkyū", "limited express", "とっきゅう"]
-            ]
-          }
-        },
-        {
-          "text": "Most Shinkansen, or bullet trains, have non-reserved cars, jiyūseki, and reserved cars, shiteiseki. Some trains, like the Hayabusa, are all reserved. Line up at the marked spot on the platform, and take phone calls on the deck between cars.",
-          "ja": "新幹線のほとんどには、自由席の車両と指定席の車両があるよ。「はやぶさ」みたいに、全部が指定席の列車もあるんだ。ホームでは決められた場所に並んで、電話をするときは車両のあいだのデッキに出ようね。",
-          "visual": {
-            "type": "vs",
-            "t1": "自由席 Non-reserved",
-            "l1": ["jiyūseki", "No booking needed", "You may have to stand", "Car numbers on signs"],
-            "t2": "指定席 Reserved",
-            "l2": ["shiteiseki", "Your own seat", "Small extra fee", "Hayabusa: all reserved"]
-          }
-        },
-        {
-          "text": "Big suitcase? On the Tokaido, Sanyo and Kyushu Shinkansen, a bag over 160 cm, adding height, width and depth, up to 250 cm, needs a seat with an oversized baggage area, booked ahead. Without one, you pay 1,000 yen, and staff decide where it goes.",
-          "ja": "大きなスーツケースがあるときは注意だよ。東海道・山陽・九州新幹線では、高さと幅と奥行きを足して160センチをこえて250センチまでの荷物は、「特大荷物スペースつき座席」を前もって予約しないといけないんだ。予約がないと1,000円かかって、置く場所も乗務員さんが決めるよ。",
-          "visual": {
-            "type": "stat",
-            "big": "160 cm",
-            "label": "height + width + depth limit",
-            "sub": "over it: book a luggage seat, or pay ¥1,000",
-            "emo": "🧳",
-            "col": "#ffd166"
-          }
-        },
-        {
-          "text": "The Japan Rail Pass gives foreign tourists unlimited JR rides. In October 2023, the 7-day pass jumped from 29,650 to 50,000 yen, and it still costs that. It now pays off only with lots of long trips, so compare it with single tickets first.",
-          "ja": "ジャパン・レール・パスは、外国からの旅行者がJRに乗り放題になるパスだよ。2023年10月に、7日間のパスが2万9,650円から5万円に大きく値上がりして、今もその値段なんだ。長い距離をたくさん乗らないと元が取れないから、まずはふつうの切符と比べてみてね。",
-          "visual": {
-            "type": "bars",
-            "title": "Japan Rail Pass, ordinary",
-            "rows": [
-              ["7 days", 50, "#5cc8ff", "¥50,000"],
-              ["14 days", 80, "#b9a4ff", "¥80,000"],
-              ["21 days", 100, "#ff9ecf", "¥100,000"]
-            ],
-            "foot": "Official site price; 7 days was ¥29,650 before"
-          }
-        },
-        {
-          "text": "Buses differ by area. Tokyo city buses: board at the front and pay a flat fare first. In many other places, including Kyoto, board at the back, tap your IC card or take a numbered ticket, then pay beside the driver as you get off.",
-          "ja": "バスの乗り方は、地域によってちがうんだ。東京の都営バスは、前から乗って、先に決まった料金を払うよ。京都など多くの地域では、後ろから乗って、ICカードをタッチするか番号の書いた整理券を取って、降りるときに運転手さんの横で払うんだ。",
-          "visual": {
-            "type": "vs",
-            "t1": "Tokyo city bus",
-            "l1": ["Board at the front", "Pay a flat fare first", "Get off at the back"],
-            "t2": "Kyoto and more",
-            "l2": ["Board at the back", "Tap IC or take ticket", "Pay by the driver", "Get off at the front"]
-          }
-        },
-        {
-          "text": "In a taxi, the driver opens and closes the left rear door for you, so don't touch it, and there's no tipping. Plan your night too: city trains stop around midnight or a little after, and then a taxi is often your only choice.",
-          "ja": "タクシーでは、運転手さんが左後ろのドアを開け閉めしてくれるから、自分でさわらないでね。チップもいらないよ。夜の予定も考えておこう。街の電車は夜中の12時ごろか少しあとに終わっちゃうから、そのあとはタクシーしかないことも多いんだ。",
-          "visual": {
-            "type": "steps",
-            "title": "Taxis and late nights",
-            "rows": [
-              ["Automatic door", "the driver opens it: hands off", "#5cc8ff"],
-              ["Show the address", "a map pin helps a lot", "#06d6a0"],
-              ["No tipping", "pay the meter, by card or IC", "#ffd166"],
-              ["Last trains", "around midnight: check the time", "#ef476f"]
-            ]
-          }
-        }
-      ],
-      "quiz": [
-        ["Which IC card comes from JR West, for Osaka and Kyoto?", ["Suica", "PASMO", "ICOCA", "Kitaca"], 2, "ICOCA is JR West's card, but it also works in Tokyo and other big cities."],
-        ["On the Tokaido Shinkansen, what happens if your 200 cm bag has no luggage-seat booking?", ["You pay 1,000 yen and staff decide where it goes", "Nothing, it's fine", "You must get off at the next station", "It goes free in the non-reserved car"], 0, "Bags over 160 cm need a seat with an oversized baggage area, booked ahead."],
-        ["Which kind of train stops at every station?", ["Rapid", "Limited express", "Express", "Local"], 3, "A local train, kakueki teisha, stops at every station."],
-        ["How much is the 7-day ordinary Japan Rail Pass on the official site now?", ["29,650 yen", "50,000 yen", "35,000 yen", "100,000 yen"], 1, "It jumped from 29,650 to 50,000 yen in October 2023."],
-        ["What should you do with a Japanese taxi's rear door?", ["Open it yourself and tip 10%", "Slam it shut firmly", "Let the driver open and close it, with no tip", "Always use the right-hand door"], 2, "The driver works the left rear door automatically, and tipping isn't done."]
+     "text": "An IC card is a rechargeable travel card that you tap on the gate reader. Suica, PASMO and ICOCA all work across Japan's big cities. A normal card has a 500 yen refundable deposit, holds up to 20,000 yen, and each person needs their own.",
+     "ja": "ICカードは、改札の読み取り機にタッチして使う、チャージできる交通カードだよ。スイカもパスモもイコカも、日本の大きな都市ならどこでも使えるんだ。ふつうのカードには500円の預かり金（デポジット）があって、カードを返すと戻ってくるよ。チャージは最大2万円までだよ。1人1枚ずつ必要だからね。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Suica",
+        "e": "🐧",
+        "facts": [
+         "JR East, Tokyo area",
+         "Also Welcome Suica"
+        ],
+        "c": "#06d6a0"
+       },
+       {
+        "name": "PASMO",
+        "e": "🚇",
+        "facts": [
+         "Tokyo metro, buses",
+         "Tourist PASMO too"
+        ],
+        "c": "#ff9ecf"
+       },
+       {
+        "name": "ICOCA",
+        "e": "🦆",
+        "facts": [
+         "JR West: Osaka, Kyoto",
+         "Works in Tokyo too"
+        ],
+        "c": "#5cc8ff"
+       }
       ]
+     }
     },
     {
-      "id": "x_jtravel",
-      "ch": "",
-      "title": "Travelling in Japan: money, phones and stays",
-      "icon": "coin",
-      "blurb": "Cash or card? Which ATM? Where to sleep, and how do tax-free shopping and emergencies work? Let's pack the practical know-how for a smooth trip to Japan.",
-      "blurb_ja": "現金かカードか、どのATMを使うか、どこに泊まるか、それに免税の買い物や緊急のときはどうするか。日本の旅をスムーズにする知恵を、いっしょに荷物に入れていこうね。",
-      "beats": [
-        {
-          "text": "Cards are now widely accepted in Japan's cities: hotels, department stores, convenience stores, chain restaurants and many stations. But small restaurants, temples, shrines, country shops and coin lockers often want cash, so keep some coins and 1,000 yen notes.",
-          "ja": "今では日本の都市なら、ホテルやデパート、コンビニ、チェーンのお店、多くの駅でカードが使えるよ。でも、小さな食堂やお寺、神社、田舎のお店、コインロッカーは現金だけのことが多いんだ。だから、小銭と1,000円札を少し持っておこうね。",
-          "visual": {
-            "type": "vs",
-            "t1": "Card usually OK",
-            "l1": ["Hotels", "Department stores", "Convenience stores", "Chain restaurants"],
-            "t2": "Bring cash",
-            "l2": ["Small restaurants", "Temples and shrines", "Country shops", "Lockers, some buses"]
-          }
-        },
-        {
-          "text": "Many Japanese bank ATMs reject foreign cards. The easy ones are Seven Bank ATMs in 7-Eleven stores, usually open 24 hours, and Japan Post ATMs in post offices, with shorter hours. Before you go, tell your bank and remember your PIN.",
-          "ja": "日本の銀行のATMは、外国のカードが使えないことも多いんだ。使いやすいのは、セブンイレブンにあるセブン銀行のATMで、たいてい24時間使えるよ。郵便局のゆうちょATMも使えるけど、時間が短めなんだ。出発前に銀行に知らせて、暗証番号も覚えておいてね。",
-          "visual": {
-            "type": "cards",
-            "list": [
-              {"name": "7-Eleven", "e": "🏪", "facts": ["Seven Bank ATMs", "Usually open 24 hours"], "c": "#06d6a0"},
-              {"name": "Post office", "e": "📮", "facts": ["Japan Post ATMs", "Shorter opening hours"], "c": "#ef476f"},
-              {"name": "Before you fly", "e": "💳", "facts": ["Tell your bank", "Know your 4-digit PIN"], "c": "#ffd166"}
-            ]
-          }
-        },
-        {
-          "text": "Tax-free shopping changed on 1 November 2026. Now you pay the full price, with consumption tax, at the shop. Spend at least 5,000 yen before tax in one shop on one day, show your passport, and claim the tax back when you leave.",
-          "ja": "免税の買い物は、2026年11月1日から変わったよ。今はお店で、消費税をふくめた値段を全部払うんだ。1つのお店で1日に税抜き5,000円以上買って、パスポートを見せて、日本を出るときに税金を返してもらうしくみだよ。",
-          "visual": {
-            "type": "steps",
-            "title": "Tax-free since Nov 2026",
-            "rows": [
-              ["At the shop", "pay full price, show passport", "#5cc8ff"],
-              ["Minimum spend", "5,000 yen before tax, one shop, one day", "#ffd166"],
-              ["At departure", "customs confirms you have the goods", "#ff9ecf"],
-              ["Refund", "paid by the shop's chosen method", "#06d6a0"]
-            ]
-          }
-        },
-        {
-          "text": "Leave Japan within 90 days of buying, and let customs confirm your goods at a kiosk or with Visit Japan Web, before check-in if they're in your checked bag. Bring every item on the receipt, or you lose that whole refund.",
-          "ja": "買ってから90日以内に日本を出て、端末かビジット・ジャパン・ウェブで、税関に品物を確認してもらおう。預ける荷物に入れたなら、チェックインの前にね。レシートにある品物は全部持っていこう。1つでも足りないと、そのレシート分の払い戻しが全部なくなっちゃうんだ。",
-          "visual": {
-            "type": "stat",
-            "big": "90 days",
-            "label": "to take tax-free goods out",
-            "sub": "no customs check, no refund",
-            "emo": "🛍️",
-            "col": "#ff9ecf"
-          }
-        },
-        {
-          "text": "There's no tipping in Japan: good service is part of the price, though some hotels and restaurants add a service charge. Also, since 1 July 2026, everyone leaving Japan pays a 3,000 yen departure tax, usually built into the ticket price.",
-          "ja": "日本にはチップの習慣がないよ。いいサービスは値段にふくまれているんだ。ただ、ホテルやレストランによっては、サービス料が足されていることもあるよ。それから2026年7月1日から、日本を出国する人はみんな3,000円の出国税を払うんだ。たいていは航空券の値段に入っているよ。",
-          "visual": {
-            "type": "stat",
-            "big": "¥3,000",
-            "label": "departure tax, from 1 July 2026",
-            "sub": "was ¥1,000; usually in your ticket price",
-            "emo": "✈️",
-            "col": "#b9a4ff"
-          }
-        },
-        {
-          "text": "To stay online, buy an eSIM or SIM before you fly, which needs an unlocked phone, or rent a pocket Wi-Fi router at the airport. Free Wi-Fi is common at airports, big stations and many convenience stores and cafes.",
-          "ja": "ネットにつなぐなら、出発前にイーシムかシムカードを買おう。ロックのかかっていないスマホが必要だよ。空港でポケットワイファイを借りる方法もあるんだ。空港や大きな駅、コンビニやカフェの多くでは、無料のワイファイも使えるよ。",
-          "visual": {
-            "type": "steps",
-            "title": "Staying online",
-            "rows": [
-              ["eSIM", "buy online, scan a QR code", "#5cc8ff"],
-              ["SIM card", "phone must be unlocked", "#b9a4ff"],
-              ["Pocket Wi-Fi", "rent at the airport, share it", "#ffd166"],
-              ["Free Wi-Fi", "airports, big stations, cafes", "#06d6a0"]
-            ]
-          }
-        },
-        {
-          "text": "Business hotels are small, clean and good value. A ryokan is a traditional inn with tatami rooms, futon beds and a yukata to wear, and dinner and breakfast are usually included. A capsule hotel, first opened in Osaka in 1979, gives you a bed-sized pod.",
-          "ja": "ビジネスホテルは小さいけど、きれいでお得だよ。旅館は昔ながらの宿で、たたみの部屋にふとんを敷いて、ゆかたを着て過ごすんだ。夕食と朝食がついていることが多いよ。カプセルホテルは、1979年に大阪で生まれたもので、ベッドくらいの大きさのカプセルに泊まるんだ。",
-          "visual": {
-            "type": "cards",
-            "list": [
-              {"name": "Business hotel", "e": "🏨", "facts": ["Small, clean rooms", "Good value in cities"], "c": "#5cc8ff"},
-              {"name": "Ryokan", "e": "🏯", "jp": "旅館", "ro": "ryokan", "kana": "りょかん", "facts": ["Tatami, futon, yukata", "Dinner and breakfast"], "c": "#ff9ecf"},
-              {"name": "Capsule hotel", "e": "🛏️", "facts": ["First: Osaka, 1979", "Bed-sized pods"], "c": "#ffd166"}
-            ]
-          }
-        },
-        {
-          "text": "At an onsen or your ryokan's bath, wash first and bathe without a swimsuit. Tattoo rules vary, so check before you go. And public rubbish bins are rare, so carry a small bag and take your rubbish back with you.",
-          "ja": "温泉や旅館のお風呂では、まず体を洗ってから、水着なしで入ろうね。タトゥーのルールは場所によってちがうから、行く前に確かめてね。それから、町にはごみ箱が少ないんだ。小さな袋を持って、ごみは持ち帰ろうね。",
-          "visual": {
-            "type": "steps",
-            "title": "Quick reminders",
-            "rows": [
-              ["Wash first", "then soak, no swimsuit", "#5cc8ff"],
-              ["Tattoos", "rules vary: check ahead", "#b9a4ff"],
-              ["Rubbish", "few bins: carry a small bag", "#06d6a0"]
-            ]
-          }
-        },
-        {
-          "text": "Before you fly, fill in Visit Japan Web, the government's online service for immigration and customs. It gives you QR codes to show when you arrive, so you skip the paper forms, and it can also make a QR code for tax-free shopping.",
-          "ja": "飛行機に乗る前に、ビジット・ジャパン・ウェブに入力しておこう。入国審査と税関の手続きができる、政府のオンラインサービスだよ。着いたときに見せるQRコードがもらえるから、紙の書類はいらないんだ。免税の買い物に使うQRコードも作れるよ。",
-          "visual": {
-            "type": "steps",
-            "title": "Visit Japan Web",
-            "rows": [
-              ["Before you fly", "register, enter trip details", "#5cc8ff"],
-              ["Immigration", "show your QR code", "#ffd166"],
-              ["Customs", "QR code instead of paper", "#06d6a0"],
-              ["Shopping", "tax-free QR code too", "#ff9ecf"]
-            ]
-          }
-        },
-        {
-          "text": "Remember two numbers: 110 for the police, and 119 for fire or an ambulance. For help in English, Chinese or Korean, call the Japan Visitor Hotline run by JNTO, the national tourism office, on 050-3816-2787, open 24 hours a day.",
-          "ja": "2つの番号を覚えておこう。警察は110番、火事や救急車は119番だよ。英語や中国語、韓国語で助けてほしいときは、日本政府観光局の「ジャパン・ビジター・ホットライン」、050-3816-2787に電話してね。24時間いつでもつながるよ。",
-          "visual": {
-            "type": "words",
-            "list": [
-              ["110番", "hyakutōban", "police: call 110", "ひゃくとおばん"],
-              ["119番", "hyakujūkyūban", "fire, ambulance: 119", "ひゃくじゅうきゅうばん"],
-              ["助けて", "tasukete", "Help!", "たすけて"]
-            ]
-          }
-        }
-      ],
-      "quiz": [
-        ["Which ATMs most reliably take cards issued outside Japan?", ["Every bank's ATM", "Seven Bank ATMs at 7-Eleven, and Japan Post ATMs", "Only ATMs inside hotels", "None: you must bring all your cash"], 1, "7-Eleven's Seven Bank ATMs and post office ATMs accept foreign cards."],
-        ["How does tax-free shopping work since 1 November 2026?", ["Tax is taken off at the till", "Tax-free shopping has ended", "Refunds are posted to your home later, with no checks", "You pay full price, and get the tax back after customs confirms your goods"], 3, "It's now a refund system: pay at the shop, then customs confirms at departure."],
-        ["What is the minimum spend for tax-free shopping?", ["1,000 yen in total for the trip", "3,000 yen including tax", "5,000 yen before tax, in one shop on one day", "50,000 yen per item"], 2, "You need at least 5,000 yen before tax at the same shop on the same day."],
-        ["Which number do you call in Japan for an ambulance?", ["119", "110", "911", "999"], 0, "119 is for fire and ambulance; 110 is the police."],
-        ["What usually comes with a stay at a ryokan?", ["A bed-sized pod and a locker", "Tatami room, futon, yukata, and dinner and breakfast", "Only a key, no meals ever", "A swimsuit for the bath"], 1, "A ryokan is a traditional inn, and meals are usually included."]
+     "text": "In June 2023, a global chip shortage stopped most sales of plastic Suica and PASMO cards. Visitors could still buy Welcome Suica, and ordinary cards went fully back on sale in March 2025. Welcome Suica has no deposit, but no refunds, and lasts 28 days.",
+     "ja": "2023年6月、世界的な半導体不足で、スイカとパスモのカードがほとんど買えなくなったんだ。それでも旅行者は「ウェルカムスイカ」を買えたし、ふつうのカードも2025年3月に、また自由に買えるようになったよ。ウェルカムスイカは預かり金がいらないけど、払い戻しはできなくて、使えるのは28日間なんだ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "2023",
+        "Chip shortage: card sales paused"
+       ],
+       [
+        "2023",
+        "Welcome Suica still sold"
+       ],
+       [
+        "2024",
+        "My Suica back in ticket machines"
+       ],
+       [
+        "2025",
+        "Plain cards back on sale, 1 March"
+       ],
+       [
+        "Now",
+        "Cards and phone versions both easy"
+       ]
       ]
+     }
     },
     {
-      "id": "x_photos",
-      "ch": "",
-      "title": "Taking better photos",
-      "icon": "star",
-      "blurb": "You don't need a fancy camera for great photos: your phone is enough. Let's learn about light, composition and steady hands, and the manners that keep photography kind.",
-      "blurb_ja": "すてきな写真に、高いカメラはいらないよ。スマホで十分なんだ。光、構図、手ぶれを防ぐコツ、それに、みんなが気持ちよくいられる撮影のマナーをいっしょに学ぼうね。",
-      "beats": [
-        {
-          "text": "Photography means drawing with light, so light comes first. The golden hour, just after sunrise and just before sunset, gives soft, warm light and long shadows. Harsh midday sun makes dark shadows and squinting faces.",
-          "ja": "写真は「光で描く」ものだから、まず大事なのは光なんだ。日の出のすぐあとと、日の入りのすぐ前の「ゴールデンアワー」は、やわらかくて温かい光と、長い影がきれいだよ。お昼の強い日ざしだと、影が濃くなって、顔もまぶしそうになっちゃうんだ。",
-          "visual": {
-            "type": "time",
-            "rows": [
-              ["Sunrise", "golden hour: soft, warm light"],
-              ["Midday", "harsh: hard shadows, squints"],
-              ["Sunset", "golden hour again"],
-              ["Dusk", "blue hour: city lights glow"]
-            ]
-          }
-        },
-        {
-          "text": "Keep the light behind you or to one side, so it falls on your subject's face. Shooting straight into the sun makes faces dark. In strong sun, move into open shade; on cloudy days, the clouds soften the light for you.",
-          "ja": "光は自分の後ろか横に来るようにして、撮りたい人の顔に光が当たるようにしよう。太陽に向かってまっすぐ撮ると、顔が暗くなっちゃうよ。日ざしが強いときは日かげに入ろう。くもりの日は、雲が光をやわらかくしてくれるんだ。",
-          "visual": {
-            "type": "steps",
-            "title": "Where's the light?",
-            "rows": [
-              ["Behind you", "light falls on the face", "#06d6a0"],
-              ["To one side", "adds shape and depth", "#5cc8ff"],
-              ["Into the sun", "faces go dark", "#ef476f"],
-              ["Cloudy day", "soft light, no harsh shadow", "#8d98b3"]
-            ]
-          }
-        },
-        {
-          "text": "Try the rule of thirds. Imagine two lines across and two lines down, making nine boxes; most phones can show this grid. Put your subject on a line or where lines cross, and the horizon on the top or bottom line, not the middle.",
-          "ja": "「三分割法」をためしてみよう。横に2本、縦に2本の線で、9つのマスに分けるイメージだよ。スマホのほとんどは、このグリッドを画面に出せるんだ。撮りたいものは線の上か、線が交わるところに置こう。地平線は真ん中じゃなくて、上か下の線に合わせてね。",
-          "visual": {
-            "type": "steps",
-            "title": "The rule of thirds",
-            "rows": [
-              ["Turn on the grid", "in your camera settings", "#5cc8ff"],
-              ["Nine boxes", "2 lines across, 2 lines down", "#b9a4ff"],
-              ["Subject", "on a line or where lines cross", "#ffd166"],
-              ["Horizon", "top or bottom line, not middle", "#06d6a0"]
-            ]
-          }
-        },
-        {
-          "text": "Look for leading lines: roads, railway tracks, rivers, fences or a long row of torii gates that pull the eye into the picture toward your subject. Natural frames help too, like a doorway or branches around a temple roof.",
-          "ja": "「導線」を探してみよう。道や線路、川、さく、ずらっと並んだ鳥居なんかは、見る人の目を写真の奥へ、主役のほうへ引っぱってくれるんだ。入り口やお寺の屋根を囲む枝みたいな、自然のフレームも使えるよ。",
-          "visual": {
-            "type": "cards",
-            "list": [
-              {"name": "Leading lines", "e": "🛤️", "facts": ["Roads, rails, rivers", "Pull the eye inward"], "c": "#5cc8ff"},
-              {"name": "Torii rows", "e": "⛩️", "jp": "鳥居", "ro": "torii", "kana": "とりい", "facts": ["A tunnel of gates", "Lines lead to you"], "c": "#ef476f"},
-              {"name": "Natural frames", "e": "🚪", "facts": ["Doorways, windows", "Branches, arches"], "c": "#06d6a0"}
-            ]
-          }
-        },
-        {
-          "text": "Blur often comes from shaky hands. Hold your phone with both hands, tuck your elbows in, and lean on a wall in dim light. Tap your subject on the screen to set focus and brightness; many phones then let you slide to adjust it.",
-          "ja": "写真のぶれは、手のゆれから起きることが多いんだ。スマホは両手で持って、ひじを体につけよう。暗いところでは、かべに寄りかかるといいよ。画面で撮りたいものをタップすると、ピントと明るさがそこに合うんだ。多くのスマホは、そのあと指をすべらせて明るさを調整できるよ。",
-          "visual": {
-            "type": "steps",
-            "title": "Sharp, well-lit shots",
-            "rows": [
-              ["Both hands", "elbows tucked in", "#5cc8ff"],
-              ["Lean on something", "a wall or rail in dim light", "#b9a4ff"],
-              ["Tap to focus", "focus and brightness go there", "#ffd166"],
-              ["Slide to adjust", "brighter or darker", "#06d6a0"],
-              ["Clean lens", "fingerprints make photos hazy", "#ff9ecf"]
-            ]
-          }
-        },
-        {
-          "text": "The war photographer Robert Capa said, 'If your pictures aren't good enough, you're not close enough.' Fill the frame with your subject and cut out busy background. Walk closer instead of zooming far in, because heavy digital zoom loses detail.",
-          "ja": "戦場カメラマンのロバート・キャパは、「いい写真が撮れないのは、近づきかたが足りないからだ」と言ったんだ。主役で画面をいっぱいにして、ごちゃごちゃした背景はカットしよう。デジタルズームをたくさん使うと細かいところがぼやけるから、ズームより自分の足で近づいてね。",
-          "visual": {
-            "type": "stat",
-            "big": "Closer!",
-            "label": "walk in, don't zoom far",
-            "sub": "heavy digital zoom loses detail",
-            "emo": "📷",
-            "col": "#ffd166"
-          }
-        },
-        {
-          "text": "Keep the horizon straight; the grid helps, and editing apps can fix small tilts. Then edit gently: crop, straighten and adjust brightness a little. Strong filters and too much colour make photos look fake.",
-          "ja": "地平線はまっすぐにしよう。グリッドが役に立つし、少しのかたむきなら編集アプリで直せるよ。編集はひかえめにね。トリミングして、まっすぐにして、明るさを少し調整するくらいがいいんだ。強いフィルターや色の盛りすぎは、写真を不自然に見せちゃうよ。",
-          "visual": {
-            "type": "vs",
-            "t1": "Gentle edits",
-            "l1": ["Crop the edges", "Straighten horizon", "A little brightness", "Keep colours true"],
-            "t2": "Overdone",
-            "l2": ["Heavy filters", "Neon-bright colours", "Tilted horizons", "Fake-looking skin"]
-          }
-        },
-        {
-          "text": "Ask before photographing people, especially close up; a smile and a nod at your camera works. Many temples, shrines, museums and shops forbid photos, so check the signs. Never use flash toward a train driver, because it can dazzle them.",
-          "ja": "人を撮るときは、とくに近くから撮るなら、先に聞こうね。笑顔でカメラを指してうなずくだけでも伝わるよ。お寺や神社、博物館、お店では撮影禁止のところも多いから、看板を確認してね。電車の運転士さんに向けてフラッシュを使うのは絶対にだめだよ。目がくらんで危ないんだ。",
-          "visual": {
-            "type": "words",
-            "list": [
-              ["撮影禁止", "satsuei kinshi", "no photos", "さつえいきんし"],
-              ["フラッシュ禁止", "furasshu kinshi", "no flash", "ふらっしゅきんし"],
-              ["撮ってもいいですか", "totte mo ii desu ka", "May I take a photo?", "とってもいいですか"]
-            ]
-          }
-        },
-        {
-          "text": "In Kyoto's Gion district, residents put up signs in 2019 banning photos on its private lanes, warning of a 10,000 yen fine, and since April 2024 some lanes are closed to tourists. Never chase or block geiko and maiko for a picture.",
-          "ja": "京都の祇園では、2019年に住民の人たちが、私道での撮影を禁止する看板を立てて、1万円の罰金があると注意したんだ。2024年4月からは、観光客が入れない私道もあるよ。芸妓さんや舞妓さんを追いかけたり、道をふさいだりして写真を撮るのは絶対にやめようね。",
-          "visual": {
-            "type": "time",
-            "rows": [
-              ["2019", "Gion: no photos on private lanes"],
-              ["2019", "Signs warn of a ¥10,000 fine"],
-              ["2024", "April: some lanes shut to tourists"],
-              ["Always", "Never chase geiko or maiko"]
-            ]
-          }
-        },
-        {
-          "text": "Don't block streets, stations or train doors for a shot. In 2024, Fujikawaguchiko town put up a big screen at a famous Mount Fuji view after crowds caused trouble. Drones of 100 g or more must be registered, and flying over towns needs permission.",
-          "ja": "写真のために道や駅、電車のドアの前をふさがないでね。2024年には、富士河口湖町が、有名な富士山の撮影スポットに大きな幕を立てたんだ。人が集まりすぎてトラブルになったからだよ。それから、100グラム以上のドローンは登録が必要で、町の上を飛ばすには許可がいるんだ。",
-          "visual": {
-            "type": "stat",
-            "big": "100 g",
-            "label": "drones this heavy must register",
-            "sub": "over towns or near airports: need permission",
-            "emo": "🚁",
-            "col": "#ef476f"
-          }
-        }
+     "text": "On an iPhone you can add Suica, PASMO or ICOCA to Apple Wallet, or use the Welcome Suica Mobile app, which lasts 180 days. Many subways and private railways also take tap-to-pay credit cards now, but most JR lines still don't.",
+     "ja": "アイフォーンなら、スイカやパスモやイコカをアップルウォレットに入れられるし、180日使える「ウェルカムスイカ・モバイル」というアプリもあるよ。最近は地下鉄や私鉄の多くで、クレジットカードのタッチ決済も使えるんだ。でも、JRの路線はまだほとんど使えないから気をつけてね。",
+     "visual": {
+      "type": "vs",
+      "t1": "IC card on phone",
+      "l1": [
+       "iPhone: Apple Wallet",
+       "Welcome Suica Mobile",
+       "Lasts 180 days",
+       "Works on JR too"
       ],
-      "quiz": [
-        ["When is the golden hour?", ["Exactly at noon", "Just after sunrise and just before sunset", "Only at midnight", "Any time it's cloudy"], 1, "The low sun gives soft, warm light and long shadows."],
-        ["Using the rule of thirds, where should the horizon usually go?", ["Right through the middle", "Diagonally across the frame", "On the top or bottom grid line", "Out of the picture always"], 2, "Put it on the top or bottom line, not splitting the photo in half."],
-        ["What's better than heavy digital zoom?", ["Shaking the phone", "Adding a strong filter", "Shooting into the sun", "Walking closer to your subject"], 3, "Heavy digital zoom loses detail, so walk closer instead."],
-        ["What rule did Gion residents set for private lanes in 2019?", ["No photos, with signs warning of a 10,000 yen fine", "Photos only with flash", "Selfie sticks required", "Photos allowed only at night"], 0, "Signs ban photos on Gion's private lanes; some lanes closed to tourists from April 2024."],
-        ["In Japan, drones from what weight must be registered?", ["1 kg", "100 g", "500 g", "10 g"], 1, "Drones of 100 g or more must be registered, and flying over towns needs permission."]
+      "t2": "Tap credit card",
+      "l2": [
+       "Tokyo Metro, Toei",
+       "Osaka Metro, Hankyu",
+       "Not most JR lines",
+       "Check the gate sign"
       ]
+     }
+    },
+    {
+     "text": "On a train map, each line has a colour and a letter, and each station has a number. Tokyo Metro's orange Ginza Line is G, from Shibuya, G01, to Asakusa, G19. JR's yellow-green Yamanote Line, JY, is a loop of 30 stations.",
+     "ja": "路線図では、それぞれの線に色とアルファベットがあって、駅には番号がついているんだ。東京メトロのオレンジ色の銀座線は「G」で、渋谷がG01、浅草がG19だよ。JRの黄緑色の山手線は「JY」で、30の駅をぐるっと回る環状線なんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Reading a Tokyo train map",
+      "rows": [
+       [
+        "G: Ginza Line",
+        "orange; Shibuya G01 to Asakusa G19",
+        "#ffd166"
+       ],
+       [
+        "JY: Yamanote Line",
+        "yellow-green loop, 30 stations",
+        "#06d6a0"
+       ],
+       [
+        "Station number",
+        "line letter plus a number",
+        "#5cc8ff"
+       ],
+       [
+        "Which way?",
+        "check the last stop on the sign",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Check the train type before you board. A local train stops at every station. Rapid and express trains skip some stations, usually for the same fare. A limited express stops only at big stations, and on JR it needs an extra ticket.",
+     "ja": "乗る前に、電車の種類を確認しよう。各駅停車は、すべての駅にとまるよ。快速や急行はいくつかの駅をとばすけど、たいていは料金は同じなんだ。特急は大きな駅にしかとまらなくて、JRでは別に特急券が必要だよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "各駅停車",
+        "kakueki teisha",
+        "local: every station",
+        "かくえきていしゃ"
+       ],
+       [
+        "快速",
+        "kaisoku",
+        "rapid: skips some",
+        "かいそく"
+       ],
+       [
+        "急行",
+        "kyūkō",
+        "express: skips more",
+        "きゅうこう"
+       ],
+       [
+        "特急",
+        "tokkyū",
+        "limited express",
+        "とっきゅう"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Most Shinkansen, or bullet trains, have non-reserved cars, jiyūseki, and reserved cars, shiteiseki. Some trains, like the Hayabusa, are all reserved. Line up at the marked spot on the platform, and take phone calls on the deck between cars.",
+     "ja": "新幹線のほとんどには、自由席の車両と指定席の車両があるよ。「はやぶさ」みたいに、全部が指定席の列車もあるんだ。ホームでは決められた場所に並んで、電話をするときは車両のあいだのデッキに出ようね。",
+     "visual": {
+      "type": "vs",
+      "t1": "自由席 Non-reserved",
+      "l1": [
+       "jiyūseki",
+       "No booking needed",
+       "You may have to stand",
+       "Car numbers on signs"
+      ],
+      "t2": "指定席 Reserved",
+      "l2": [
+       "shiteiseki",
+       "Your own seat",
+       "Small extra fee",
+       "Hayabusa: all reserved"
+      ]
+     }
+    },
+    {
+     "text": "Big suitcase? On the Tokaido, Sanyo and Kyushu Shinkansen, a bag over 160 cm, adding height, width and depth, up to 250 cm, needs a seat with an oversized baggage area, booked ahead. Without one, you pay 1,000 yen, and staff decide where it goes.",
+     "ja": "大きなスーツケースがあるときは注意だよ。東海道・山陽・九州新幹線では、高さと幅と奥行きを足して160センチをこえて250センチまでの荷物は、「特大荷物スペースつき座席」を前もって予約しないといけないんだ。予約がないと1,000円かかって、置く場所も乗務員さんが決めるよ。",
+     "visual": {
+      "type": "stat",
+      "big": "160 cm",
+      "label": "height + width + depth limit",
+      "sub": "over it: book a luggage seat, or pay ¥1,000",
+      "emo": "🧳",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "The Japan Rail Pass gives foreign tourists unlimited JR rides. In October 2023 the 7-day pass jumped from 29,650 to 50,000 yen, still the official-site price; overseas agents charge 53,000 since October 2026. It pays off only with lots of long trips, so compare it with single tickets first.",
+     "ja": "ジャパン・レール・パスは、外国からの旅行者がJRに乗り放題になるパスだよ。2023年10月に、7日間のパスが2万9,650円から5万円に大きく値上がりしたんだ。公式サイトでは今も5万円だけど、2026年10月からは海外の代理店だと5万3,000円だよ。長い距離をたくさん乗らないと元が取れないから、まずはふつうの切符と比べてみてね。",
+     "visual": {
+      "type": "bars",
+      "title": "Japan Rail Pass, ordinary",
+      "rows": [
+       [
+        "7 days",
+        50,
+        "#5cc8ff",
+        "¥50,000"
+       ],
+       [
+        "14 days",
+        80,
+        "#b9a4ff",
+        "¥80,000"
+       ],
+       [
+        "21 days",
+        100,
+        "#ff9ecf",
+        "¥100,000"
+       ]
+      ],
+      "foot": "Official site price; 7 days was ¥29,650 before"
+     }
+    },
+    {
+     "text": "Buses differ by area. Tokyo city buses: board at the front and pay a flat fare first. In many other places, including Kyoto, board at the back, tap your IC card or take a numbered ticket, then pay beside the driver as you get off.",
+     "ja": "バスの乗り方は、地域によってちがうんだ。東京の都営バスは、前から乗って、先に決まった料金を払うよ。京都など多くの地域では、後ろから乗って、ICカードをタッチするか番号が書いてある整理券を取って、降りるときに運転手さんの横で払うんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Tokyo city bus",
+      "l1": [
+       "Board at the front",
+       "Pay a flat fare first",
+       "Get off at the back"
+      ],
+      "t2": "Kyoto and more",
+      "l2": [
+       "Board at the back",
+       "Tap IC or take ticket",
+       "Pay by the driver",
+       "Get off at the front"
+      ]
+     }
+    },
+    {
+     "text": "In a taxi, the driver opens and closes the left rear door for you, so don't touch it, and there's no tipping. Plan your night too: city trains stop around midnight or a little after, and then a taxi is often your only choice.",
+     "ja": "タクシーでは、運転手さんが左後ろのドアを開け閉めしてくれるから、自分でさわらないでね。チップもいらないよ。夜の予定も考えておこう。街の電車は夜中の12時ごろか少しあとに終わっちゃうから、そのあとはタクシーしかないことも多いんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Taxis and late nights",
+      "rows": [
+       [
+        "Automatic door",
+        "the driver opens it: hands off",
+        "#5cc8ff"
+       ],
+       [
+        "Show the address",
+        "a map pin helps a lot",
+        "#06d6a0"
+       ],
+       [
+        "No tipping",
+        "pay the meter, by card or IC",
+        "#ffd166"
+       ],
+       [
+        "Last trains",
+        "around midnight: check the time",
+        "#ef476f"
+       ]
+      ]
+     }
     }
-  ]
+   ],
+   "quiz": [
+    [
+     "Which IC card comes from JR West, for Osaka and Kyoto?",
+     [
+      "Suica",
+      "PASMO",
+      "ICOCA",
+      "Kitaca"
+     ],
+     2,
+     "ICOCA is JR West's card, but it also works in Tokyo and other big cities."
+    ],
+    [
+     "On the Tokaido Shinkansen, what happens if your 200 cm bag has no luggage-seat booking?",
+     [
+      "You pay 1,000 yen and staff decide where it goes",
+      "Nothing, it's fine",
+      "You must get off at the next station",
+      "It goes free in the non-reserved car"
+     ],
+     0,
+     "Bags over 160 cm need a seat with an oversized baggage area, booked ahead."
+    ],
+    [
+     "Which kind of train stops at every station?",
+     [
+      "Rapid",
+      "Limited express",
+      "Express",
+      "Local"
+     ],
+     3,
+     "A local train, kakueki teisha, stops at every station."
+    ],
+    [
+     "How much is the 7-day ordinary Japan Rail Pass on the official site now?",
+     [
+      "29,650 yen",
+      "50,000 yen",
+      "35,000 yen",
+      "100,000 yen"
+     ],
+     1,
+     "It jumped from 29,650 to 50,000 yen in October 2023."
+    ],
+    [
+     "What should you do with a Japanese taxi's rear door?",
+     [
+      "Open it yourself and tip 10%",
+      "Slam it shut firmly",
+      "Let the driver open and close it, with no tip",
+      "Always use the right-hand door"
+     ],
+     2,
+     "The driver works the left rear door automatically, and tipping isn't done."
+    ]
+   ]
+  },
+  {
+   "id": "x_jtravel",
+   "ch": "",
+   "title": "Travelling in Japan: money, phones and stays",
+   "icon": "coin",
+   "blurb": "Cash or card? Which ATM? Where to sleep, and how do tax-free shopping and emergencies work? Let's pack the practical know-how for a smooth trip to Japan.",
+   "blurb_ja": "現金かカードか、どのATMを使うか、どこに泊まるか、それに免税の買い物や緊急のときはどうするか。日本の旅をスムーズにする知恵を、いっしょに荷物に入れていこうね。",
+   "beats": [
+    {
+     "text": "Cards are now widely accepted in Japan's cities: hotels, department stores, convenience stores, chain restaurants and many stations. But small restaurants, temples, shrines, country shops and coin lockers often want cash, so keep some coins and 1,000 yen notes.",
+     "ja": "今では日本の都市なら、ホテルやデパート、コンビニ、チェーンのお店、多くの駅でカードが使えるよ。でも、小さな食堂やお寺、神社、田舎のお店、コインロッカーは現金だけのことが多いんだ。だから、小銭と1,000円札を少し持っておこうね。",
+     "visual": {
+      "type": "vs",
+      "t1": "Card usually OK",
+      "l1": [
+       "Hotels",
+       "Department stores",
+       "Convenience stores",
+       "Chain restaurants"
+      ],
+      "t2": "Bring cash",
+      "l2": [
+       "Small restaurants",
+       "Temples and shrines",
+       "Country shops",
+       "Lockers, some buses"
+      ]
+     }
+    },
+    {
+     "text": "Many Japanese bank ATMs reject foreign cards. The easy ones are Seven Bank ATMs in 7-Eleven stores, usually open 24 hours, and Japan Post ATMs in post offices, with shorter hours. Before you go, tell your bank and remember your PIN.",
+     "ja": "日本の銀行のATMは、外国のカードが使えないことも多いんだ。使いやすいのは、セブンイレブンにあるセブン銀行のATMで、たいてい24時間使えるよ。郵便局のゆうちょATMも使えるけど、時間が短めなんだ。出発前に銀行に知らせて、暗証番号も覚えておいてね。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "7-Eleven",
+        "e": "🏪",
+        "facts": [
+         "Seven Bank ATMs",
+         "Usually open 24 hours"
+        ],
+        "c": "#06d6a0"
+       },
+       {
+        "name": "Post office",
+        "e": "📮",
+        "facts": [
+         "Japan Post ATMs",
+         "Shorter opening hours"
+        ],
+        "c": "#ef476f"
+       },
+       {
+        "name": "Before you fly",
+        "e": "💳",
+        "facts": [
+         "Tell your bank",
+         "Know your 4-digit PIN"
+        ],
+        "c": "#ffd166"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Tax-free shopping changed on 1 November 2026. Now you pay the full price, with consumption tax, at the shop. Spend at least 5,000 yen before tax in one shop on one day, show your passport, and claim the tax back when you leave.",
+     "ja": "免税の買い物は、2026年11月1日から変わったよ。今はお店で、消費税をふくめた値段を全部払うんだ。1つのお店で1日に税抜き5,000円以上買って、パスポートを見せて、日本を出るときに税金を返してもらうしくみだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Tax-free since Nov 2026",
+      "rows": [
+       [
+        "At the shop",
+        "pay full price, show passport",
+        "#5cc8ff"
+       ],
+       [
+        "Minimum spend",
+        "5,000 yen before tax, one shop, one day",
+        "#ffd166"
+       ],
+       [
+        "At departure",
+        "customs confirms you have the goods",
+        "#ff9ecf"
+       ],
+       [
+        "Refund",
+        "paid by the shop's chosen method",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Leave Japan within 90 days of buying, and let customs confirm your goods at a kiosk or with Visit Japan Web, before check-in if they're in your checked bag. Bring every item on the receipt, or you lose that whole refund.",
+     "ja": "買ってから90日以内に日本を出て、端末かビジット・ジャパン・ウェブで、税関に品物を確認してもらおう。預ける荷物に入れたなら、チェックインの前にね。レシートにある品物は全部持っていこう。1つでも足りないと、そのレシート分の払い戻しが全部なくなっちゃうんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "90 days",
+      "label": "to take tax-free goods out",
+      "sub": "no customs check, no refund",
+      "emo": "🛍️",
+      "col": "#ff9ecf"
+     }
+    },
+    {
+     "text": "There's no tipping in Japan: good service is part of the price, though some hotels and restaurants add a service charge. Also, since 1 July 2026, most people leaving Japan pay a 3,000 yen departure tax, usually built into the ticket price. Babies under 2 don't pay it.",
+     "ja": "日本にはチップの習慣がないよ。いいサービスは値段にふくまれているんだ。ただ、ホテルやレストランによっては、サービス料が足されていることもあるよ。それから2026年7月1日から、日本を出国するほとんどの人が3,000円の出国税を払うんだ。たいていは航空券の値段に入っているよ。2歳未満の赤ちゃんは払わなくていいんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "¥3,000",
+      "label": "departure tax, from 1 July 2026",
+      "sub": "was ¥1,000; usually in your ticket price",
+      "emo": "✈️",
+      "col": "#b9a4ff"
+     }
+    },
+    {
+     "text": "To stay online, buy an eSIM or SIM before you fly, which needs an unlocked phone, or rent a pocket Wi-Fi router at the airport. Free Wi-Fi is common at airports, big stations and many convenience stores and cafes.",
+     "ja": "ネットにつなぐなら、出発前にイーシムかシムカードを買おう。ロックのかかっていないスマホが必要だよ。空港でポケットワイファイを借りる方法もあるんだ。空港や大きな駅、コンビニやカフェの多くでは、無料のワイファイも使えるよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Staying online",
+      "rows": [
+       [
+        "eSIM",
+        "buy online, scan a QR code",
+        "#5cc8ff"
+       ],
+       [
+        "SIM card",
+        "phone must be unlocked",
+        "#b9a4ff"
+       ],
+       [
+        "Pocket Wi-Fi",
+        "rent at the airport, share it",
+        "#ffd166"
+       ],
+       [
+        "Free Wi-Fi",
+        "airports, big stations, cafes",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Business hotels are small, clean and good value. A ryokan is a traditional inn with tatami rooms, futon beds and a yukata to wear, and dinner and breakfast are usually included. A capsule hotel, first opened in Osaka in 1979, gives you a bed-sized pod.",
+     "ja": "ビジネスホテルは小さいけど、きれいでお得だよ。旅館は昔ながらの宿で、たたみの部屋にふとんを敷いて、ゆかたを着て過ごすんだ。夕食と朝食がついていることが多いよ。カプセルホテルは、1979年に大阪で生まれたもので、ベッドくらいの大きさのカプセルに泊まるんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Business hotel",
+        "e": "🏨",
+        "facts": [
+         "Small, clean rooms",
+         "Good value in cities"
+        ],
+        "c": "#5cc8ff"
+       },
+       {
+        "name": "Ryokan",
+        "e": "🏯",
+        "jp": "旅館",
+        "ro": "ryokan",
+        "kana": "りょかん",
+        "facts": [
+         "Tatami, futon, yukata",
+         "Dinner and breakfast"
+        ],
+        "c": "#ff9ecf"
+       },
+       {
+        "name": "Capsule hotel",
+        "e": "🛏️",
+        "facts": [
+         "First: Osaka, 1979",
+         "Bed-sized pods"
+        ],
+        "c": "#ffd166"
+       }
+      ]
+     }
+    },
+    {
+     "text": "At an onsen or your ryokan's bath, wash first and bathe without a swimsuit. Tattoo rules vary, so check before you go. And public rubbish bins are rare, so carry a small bag and take your rubbish back with you.",
+     "ja": "温泉や旅館のお風呂では、まず体を洗ってから、水着なしで入ろうね。タトゥーのルールは場所によってちがうから、行く前に確かめてね。それから、町にはごみ箱が少ないんだ。小さな袋を持って、ごみは持ち帰ろうね。",
+     "visual": {
+      "type": "steps",
+      "title": "Quick reminders",
+      "rows": [
+       [
+        "Wash first",
+        "then soak, no swimsuit",
+        "#5cc8ff"
+       ],
+       [
+        "Tattoos",
+        "rules vary: check ahead",
+        "#b9a4ff"
+       ],
+       [
+        "Rubbish",
+        "few bins: carry a small bag",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Before you fly, fill in Visit Japan Web, the government's online service for immigration and customs. It gives you QR codes to show when you arrive, so you skip the paper forms, and it can also make a QR code for tax-free shopping.",
+     "ja": "飛行機に乗る前に、ビジット・ジャパン・ウェブに入力しておこう。入国審査と税関の手続きができる、政府のオンラインサービスだよ。着いたときに見せるQRコードがもらえるから、紙の書類はいらないんだ。免税の買い物に使うQRコードも作れるよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Visit Japan Web",
+      "rows": [
+       [
+        "Before you fly",
+        "register, enter trip details",
+        "#5cc8ff"
+       ],
+       [
+        "Immigration",
+        "show your QR code",
+        "#ffd166"
+       ],
+       [
+        "Customs",
+        "QR code instead of paper",
+        "#06d6a0"
+       ],
+       [
+        "Shopping",
+        "tax-free QR code too",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Remember two numbers: 110 for the police, and 119 for fire or an ambulance. For help in English, Chinese or Korean, call the Japan Visitor Hotline run by JNTO, the national tourism office, on 050-3816-2787, open 24 hours a day.",
+     "ja": "2つの番号を覚えておこう。警察は110番、火事や救急車は119番だよ。英語や中国語、韓国語で助けてほしいときは、日本政府観光局の「ジャパン・ビジター・ホットライン」、050-3816-2787に電話してね。24時間いつでもつながるよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "110番",
+        "hyakutōban",
+        "police: call 110",
+        "ひゃくとおばん"
+       ],
+       [
+        "119番",
+        "hyakujūkyūban",
+        "fire, ambulance: 119",
+        "ひゃくじゅうきゅうばん"
+       ],
+       [
+        "助けて",
+        "tasukete",
+        "Help!",
+        "たすけて"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "Which ATMs most reliably take cards issued outside Japan?",
+     [
+      "Every bank's ATM",
+      "Seven Bank ATMs at 7-Eleven, and Japan Post ATMs",
+      "Only ATMs inside hotels",
+      "None: you must bring all your cash"
+     ],
+     1,
+     "7-Eleven's Seven Bank ATMs and post office ATMs accept foreign cards."
+    ],
+    [
+     "How does tax-free shopping work since 1 November 2026?",
+     [
+      "Tax is taken off at the till",
+      "Tax-free shopping has ended",
+      "Refunds are posted to your home later, with no checks",
+      "You pay full price, and get the tax back after customs confirms your goods"
+     ],
+     3,
+     "It's now a refund system: pay at the shop, then customs confirms at departure."
+    ],
+    [
+     "What is the minimum spend for tax-free shopping?",
+     [
+      "1,000 yen in total for the trip",
+      "3,000 yen including tax",
+      "5,000 yen before tax, in one shop on one day",
+      "50,000 yen per item"
+     ],
+     2,
+     "You need at least 5,000 yen before tax at the same shop on the same day."
+    ],
+    [
+     "Which number do you call in Japan for an ambulance?",
+     [
+      "119",
+      "110",
+      "911",
+      "999"
+     ],
+     0,
+     "119 is for fire and ambulance; 110 is the police."
+    ],
+    [
+     "What usually comes with a stay at a ryokan?",
+     [
+      "A bed-sized pod and a locker",
+      "Tatami room, futon, yukata, and dinner and breakfast",
+      "Only a key, no meals ever",
+      "A swimsuit for the bath"
+     ],
+     1,
+     "A ryokan is a traditional inn, and meals are usually included."
+    ]
+   ]
+  },
+  {
+   "id": "x_photos",
+   "ch": "",
+   "title": "Taking better photos",
+   "icon": "star",
+   "blurb": "You don't need a fancy camera for great photos: your phone is enough. Let's learn about light, composition and steady hands, and the manners that keep photography kind.",
+   "blurb_ja": "すてきな写真に、高いカメラはいらないよ。スマホで十分なんだ。光、構図、手ぶれを防ぐコツ、それに、みんなが気持ちよくいられる撮影のマナーをいっしょに学ぼうね。",
+   "beats": [
+    {
+     "text": "Photography means drawing with light, so light comes first. The golden hour, just after sunrise and just before sunset, gives soft, warm light and long shadows. Harsh midday sun makes dark shadows and squinting faces.",
+     "ja": "写真は「光で描く」ものだから、まず大事なのは光なんだ。日の出のすぐあとと、日の入りのすぐ前の「ゴールデンアワー」は、やわらかくて温かい光と、長い影がきれいだよ。お昼の強い日ざしだと、影が濃くなって、顔もまぶしそうになっちゃうんだ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "Sunrise",
+        "golden hour: soft, warm light"
+       ],
+       [
+        "Midday",
+        "harsh: hard shadows, squints"
+       ],
+       [
+        "Sunset",
+        "golden hour again"
+       ],
+       [
+        "Dusk",
+        "blue hour: city lights glow"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Keep the light behind you or to one side, so it falls on your subject's face. Shooting straight into the sun makes faces dark. In strong sun, move into open shade; on cloudy days, the clouds soften the light for you.",
+     "ja": "光は自分の後ろか横に来るようにして、撮りたい人の顔に光が当たるようにしよう。太陽に向かってまっすぐ撮ると、顔が暗くなっちゃうよ。日ざしが強いときは日かげに入ろう。くもりの日は、雲が光をやわらかくしてくれるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Where's the light?",
+      "rows": [
+       [
+        "Behind you",
+        "light falls on the face",
+        "#06d6a0"
+       ],
+       [
+        "To one side",
+        "adds shape and depth",
+        "#5cc8ff"
+       ],
+       [
+        "Into the sun",
+        "faces go dark",
+        "#ef476f"
+       ],
+       [
+        "Cloudy day",
+        "soft light, no harsh shadow",
+        "#8d98b3"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Try the rule of thirds. Imagine two lines across and two lines down, making nine boxes; most phones can show this grid. Put your subject on a line or where lines cross, and the horizon on the top or bottom line, not the middle.",
+     "ja": "「三分割法」をためしてみよう。横に2本、縦に2本の線で、9つのマスに分けるイメージだよ。スマホのほとんどは、このグリッドを画面に出せるんだ。撮りたいものは線の上か、線が交わるところに置こう。地平線は真ん中じゃなくて、上か下の線に合わせてね。",
+     "visual": {
+      "type": "steps",
+      "title": "The rule of thirds",
+      "rows": [
+       [
+        "Turn on the grid",
+        "in your camera settings",
+        "#5cc8ff"
+       ],
+       [
+        "Nine boxes",
+        "2 lines across, 2 lines down",
+        "#b9a4ff"
+       ],
+       [
+        "Subject",
+        "on a line or where lines cross",
+        "#ffd166"
+       ],
+       [
+        "Horizon",
+        "top or bottom line, not middle",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Look for leading lines: roads, railway tracks, rivers, fences or a long row of torii gates that pull the eye into the picture toward your subject. Natural frames help too, like a doorway or branches around a temple roof.",
+     "ja": "「導線」を探してみよう。道や線路、川、さく、ずらっと並んだ鳥居なんかは、見る人の目を写真の奥へ、主役のほうへ引っぱってくれるんだ。入り口やお寺の屋根を囲む枝みたいな、自然のフレームも使えるよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Leading lines",
+        "e": "🛤️",
+        "facts": [
+         "Roads, rails, rivers",
+         "Pull the eye inward"
+        ],
+        "c": "#5cc8ff"
+       },
+       {
+        "name": "Torii rows",
+        "e": "⛩️",
+        "jp": "鳥居",
+        "ro": "torii",
+        "kana": "とりい",
+        "facts": [
+         "A tunnel of gates",
+         "Lines lead to you"
+        ],
+        "c": "#ef476f"
+       },
+       {
+        "name": "Natural frames",
+        "e": "🚪",
+        "facts": [
+         "Doorways, windows",
+         "Branches, arches"
+        ],
+        "c": "#06d6a0"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Blur often comes from shaky hands. Hold your phone with both hands, tuck your elbows in, and lean on a wall in dim light. Tap your subject on the screen to set focus and brightness; many phones then let you slide to adjust it.",
+     "ja": "写真のぶれは、手のゆれから起きることが多いんだ。スマホは両手で持って、ひじを体につけよう。暗いところでは、かべに寄りかかるといいよ。画面で撮りたいものをタップすると、ピントと明るさがそこに合うんだ。多くのスマホは、そのあと指をすべらせて明るさを調整できるよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Sharp, well-lit shots",
+      "rows": [
+       [
+        "Both hands",
+        "elbows tucked in",
+        "#5cc8ff"
+       ],
+       [
+        "Lean on something",
+        "a wall or rail in dim light",
+        "#b9a4ff"
+       ],
+       [
+        "Tap to focus",
+        "focus and brightness go there",
+        "#ffd166"
+       ],
+       [
+        "Slide to adjust",
+        "brighter or darker",
+        "#06d6a0"
+       ],
+       [
+        "Clean lens",
+        "fingerprints make photos hazy",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "The war photographer Robert Capa said, 'If your pictures aren't good enough, you're not close enough.' Fill the frame with your subject and cut out busy background. Walk closer instead of zooming far in, because heavy digital zoom loses detail.",
+     "ja": "戦場カメラマンのロバート・キャパは、「いい写真が撮れないのは、近づきかたが足りないからだ」と言ったんだ。主役で画面をいっぱいにして、ごちゃごちゃした背景はカットしよう。デジタルズームをたくさん使うと細かいところがぼやけるから、ズームより自分の足で近づいてね。",
+     "visual": {
+      "type": "stat",
+      "big": "Closer!",
+      "label": "walk in, don't zoom far",
+      "sub": "heavy digital zoom loses detail",
+      "emo": "📷",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "Keep the horizon straight; the grid helps, and editing apps can fix small tilts. Then edit gently: crop, straighten and adjust brightness a little. Strong filters and too much colour make photos look fake.",
+     "ja": "地平線はまっすぐにしよう。グリッドが役に立つし、少しのかたむきなら編集アプリで直せるよ。編集はひかえめにね。トリミングして、まっすぐにして、明るさを少し調整するくらいがいいんだ。強いフィルターや色の盛りすぎは、写真を不自然に見せちゃうよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Gentle edits",
+      "l1": [
+       "Crop the edges",
+       "Straighten horizon",
+       "A little brightness",
+       "Keep colours true"
+      ],
+      "t2": "Overdone",
+      "l2": [
+       "Heavy filters",
+       "Neon-bright colours",
+       "Tilted horizons",
+       "Fake-looking skin"
+      ]
+     }
+    },
+    {
+     "text": "Ask before photographing people, especially close up; a smile and a nod at your camera works. Many temples, shrines, museums and shops forbid photos, so check the signs. Never use flash toward a train driver, because it can dazzle them.",
+     "ja": "人を撮るときは、とくに近くから撮るなら、先に聞こうね。笑顔でカメラを指してうなずくだけでも伝わるよ。お寺や神社、博物館、お店では撮影禁止のところも多いから、看板を確認してね。電車の運転士さんに向けてフラッシュを使うのは絶対にだめだよ。目がくらんで危ないんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "撮影禁止",
+        "satsuei kinshi",
+        "no photos",
+        "さつえいきんし"
+       ],
+       [
+        "フラッシュ禁止",
+        "furasshu kinshi",
+        "no flash",
+        "ふらっしゅきんし"
+       ],
+       [
+        "撮ってもいいですか",
+        "totte mo ii desu ka",
+        "May I take a photo?",
+        "とってもいいですか"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "In Kyoto's Gion district, residents put up signs in 2019 banning photos on its private lanes, warning of a 10,000 yen fine, and since April 2024 some lanes are closed to tourists. Never chase or block geiko and maiko for a picture.",
+     "ja": "京都の祇園では、2019年に住民の人たちが、私道での撮影を禁止する看板を立てて、1万円の罰金があると注意したんだ。2024年4月からは、観光客が入れない私道もあるよ。芸妓さんや舞妓さんを追いかけたり、道をふさいだりして写真を撮るのは絶対にやめようね。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "2019",
+        "Gion: no photos on private lanes"
+       ],
+       [
+        "2019",
+        "Signs warn of a ¥10,000 fine"
+       ],
+       [
+        "2024",
+        "April: some lanes shut to tourists"
+       ],
+       [
+        "Always",
+        "Never chase geiko or maiko"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Don't block streets, stations or train doors for a shot. In 2024, Fujikawaguchiko town put up a big screen at a famous Mount Fuji view after crowds caused trouble. Drones of 100 g or more must be registered, and flying over towns needs permission.",
+     "ja": "写真のために道や駅、電車のドアの前をふさがないでね。2024年には、富士河口湖町が、有名な富士山の撮影スポットに大きな幕を立てたんだ。人が集まりすぎてトラブルになったからだよ。それから、100グラム以上のドローンは登録が必要で、町の上を飛ばすには許可がいるんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "100 g",
+      "label": "drones this heavy must register",
+      "sub": "over towns or near airports: need permission",
+      "emo": "🚁",
+      "col": "#ef476f"
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "When is the golden hour?",
+     [
+      "Exactly at noon",
+      "Just after sunrise and just before sunset",
+      "Only at midnight",
+      "Any time it's cloudy"
+     ],
+     1,
+     "The low sun gives soft, warm light and long shadows."
+    ],
+    [
+     "Using the rule of thirds, where should the horizon usually go?",
+     [
+      "Right through the middle",
+      "Diagonally across the frame",
+      "On the top or bottom grid line",
+      "Out of the picture always"
+     ],
+     2,
+     "Put it on the top or bottom line, not splitting the photo in half."
+    ],
+    [
+     "What's better than heavy digital zoom?",
+     [
+      "Shaking the phone",
+      "Adding a strong filter",
+      "Shooting into the sun",
+      "Walking closer to your subject"
+     ],
+     3,
+     "Heavy digital zoom loses detail, so walk closer instead."
+    ],
+    [
+     "What rule did Gion residents set for private lanes in 2019?",
+     [
+      "No photos, with signs warning of a 10,000 yen fine",
+      "Photos only with flash",
+      "Selfie sticks required",
+      "Photos allowed only at night"
+     ],
+     0,
+     "Signs ban photos on Gion's private lanes; some lanes closed to tourists from April 2024."
+    ],
+    [
+     "In Japan, drones from what weight must be registered?",
+     [
+      "1 kg",
+      "100 g",
+      "500 g",
+      "10 g"
+     ],
+     1,
+     "Drones of 100 g or more must be registered, and flying over towns needs permission."
+    ]
+   ]
+  }
+ ]
 }

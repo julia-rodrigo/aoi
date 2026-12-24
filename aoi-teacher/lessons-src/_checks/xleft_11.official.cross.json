@@ -1,0 +1,52 @@
+{
+ "file": "xleft_11",
+ "role": "official",
+ "answers": [
+  {
+   "id": "reference:x_jtravel:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "Agree. My own check flagged the same claim: the 3,000 yen rate from 1 July 2026 is right (Japan Tourism Agency notice), but children under 2 and transit passengers leaving within 24 hours are exempt, so 'everyone'/「みんな」 overstates it. Three checkers flagged this beat. Shortest correct fix is the scholarly one (166 chars vs 175 for this one): 'Also, since 1 July 2026, almost everyone leaving Japan, except babies under 2 and short transits, pays a 3,000 yen departure tax, usually built into the ticket price.' This reference fix is also correct; its ja is natural.",
+   "sources": [
+    "https://www.mlit.go.jp/kankocho/content/001996466.pdf",
+    "https://www.nta.go.jp/english/taxes/indirect/pdf/leaflet5.pdf",
+    "https://www.mlit.go.jp/kankocho/seisaku_seido/kihonkeikaku/inbound_kaifuku/ryokakuzei.html"
+   ]
+  },
+  {
+   "id": "scholarly:x_jtravel:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "Agree. Same claim as reference:x_jtravel:0 and my own flag. Exemptions for under-2s and transit passengers leaving within 24 hours are in the JTA/NTA notices. This is the shortest correct fix of the three (166 chars; reference 175; my own fix omitted transit passengers). Its ja 「2歳未満の赤ちゃんや短い乗り継ぎの人をのぞいて」 is natural.",
+   "sources": [
+    "https://www.mlit.go.jp/kankocho/content/001996466.pdf",
+    "https://www.nta.go.jp/english/taxes/indirect/pdf/leaflet5.pdf"
+   ]
+  },
+  {
+   "id": "scholarly:x_jtransit:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "Agree. JR East confirms the 500 yen deposit (returned when the card is handed back) and the 20,000 yen cap, so the facts are right. The original ja 「500円の預かり金があとで返ってきて、最大2万円まで」 is clumsy and suggests the money comes back by itself; the proposed ja 「ふつうのカードには500円の預かり金（デポジット）があって、カードを返すと戻ってくるよ。」 is natural and matches the English 'refundable deposit'. The English beat itself is fine, so the English fix is optional.",
+   "sources": [
+    "https://www.jreast.co.jp/multi/en/welcomesuica/purchase.html",
+    "https://www.jreast.co.jp/multi/wsmlp/index.html",
+    "https://ja.wikipedia.org/wiki/Suica"
+   ]
+  },
+  {
+   "id": "scholarly:x_jtransit:1",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "Agree. 「番号の書いた整理券」 is ungrammatical: in a relative clause の can stand in for が, giving 'the ticket that the number wrote'. 「番号が書いてある整理券」 (or 「番号の書かれた整理券」) is the natural form. The English is fine: Kyoto City Bus still boards at the back and pays at the front on exit on its regular routes, and front boarding is only planned for flat-fare routes (Kyoto City plan document). Only the ja needs the change; the English stays as is.",
+   "sources": [
+    "https://www.city.kyoto.lg.jp/sogo/cmsfiles/contents/0000349/349669/siryou2.pdf",
+    "https://www.city.kyoto.lg.jp/kotsu/cmsfiles/contents/0000349/349533/houdou_maenori2.pdf"
+   ]
+  }
+ ]
+}

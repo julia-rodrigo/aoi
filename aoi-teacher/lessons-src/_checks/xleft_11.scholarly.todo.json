@@ -1,0 +1,52 @@
+{
+ "file": "xleft_11",
+ "role": "scholarly",
+ "flags": [
+  {
+   "where": "beat 5",
+   "claim": "since 1 July 2026, everyone leaving Japan pays a 3,000 yen departure tax",
+   "verdict": "unclear",
+   "why": "The rise from 1,000 to 3,000 yen on 1 July 2026 is right, but not everyone pays: children under 2 and transit passengers leaving within 24 hours of arriving are exempt (and tickets issued by 30 June 2026 kept the old rate). Minor wording point.",
+   "fix": "Also, since 1 July 2026, almost everyone leaving Japan pays a 3,000 yen departure tax (babies under 2 and quick transit passengers don't), usually built into the ticket price.",
+   "fix_ja": "それから2026年7月1日から、日本を出国する人のほとんどが3,000円の出国税を払うんだ（2歳未満の赤ちゃんや、乗りつぎだけの人は払わないよ）。たいていは航空券の値段に入っているよ。",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/国際観光旅客税",
+    "https://www.mlit.go.jp/kankocho/content/001996466.pdf"
+   ],
+   "id": "reference:x_jtravel:0",
+   "role": "reference",
+   "lesson": "x_jtravel"
+  },
+  {
+   "where": "beat 8",
+   "claim": "In October 2023, the 7-day pass jumped from 29,650 to 50,000 yen, and it still costs that.",
+   "verdict": "unclear",
+   "why": "The JR Group announced on 9 April 2026 that passes bought from overseas agents on or after 1 October 2026 cost more (7-day ordinary 53,000 yen, 14-day 84,000 yen). The official online site kept 50,000 / 80,000 / 100,000 yen, but only 'for a limited time'. So 'it still costs that' is true only on the official website. The visual foot and quiz 4 already say 'official site' and are fine. japanrailpass.net, jr-central.co.jp and japan.travel were blocked from here, so this is based on search-result text of the JR Group release and the JNTO news page.",
+   "fix": "In October 2023, the 7-day pass jumped from 29,650 to 50,000 yen. It's still 50,000 yen on the official website, but overseas agents have charged 53,000 yen since October 2026.",
+   "fix_ja": "2023年10月に、7日間のパスが2万9,650円から5万円に大きく値上がりしたんだ。公式サイトでは今も5万円だけど、2026年10月からは海外の代理店で買うと5万3,000円になったよ。",
+   "sources": [
+    "https://global.jr-central.co.jp/en/news/_pdf/2026/0001.pdf",
+    "https://www.japan.travel/en/ca/news/price-increases-are-coming-to-the-nationwide-japan-rail-pass-2026/"
+   ],
+   "id": "official:x_jtransit:0",
+   "role": "official",
+   "lesson": "x_jtransit"
+  },
+  {
+   "where": "beat 5",
+   "claim": "since 1 July 2026, everyone leaving Japan pays a 3,000 yen departure tax",
+   "verdict": "unclear",
+   "why": "The 3,000 yen rate from 1 July 2026 is confirmed by the Japan Tourism Agency notice, but not everyone pays it. Children under 2 and passengers in transit who leave within 24 hours of arriving are exempt. Also, tickets issued on or before 30 June 2026 still pay the old 1,000 yen. mlit.go.jp and nta.go.jp were blocked from here, so this is based on search-result text of the JTA/NTA notices.",
+   "fix": "Also, since 1 July 2026, most people leaving Japan pay a 3,000 yen departure tax, usually built into the ticket price. Babies under 2 don't pay it.",
+   "fix_ja": "それから2026年7月1日から、日本を出国するほとんどの人が3,000円の出国税を払うんだ。たいていは航空券の値段に入っているよ。2歳未満の赤ちゃんは払わなくていいんだ。",
+   "sources": [
+    "https://www.mlit.go.jp/kankocho/content/001996466.pdf",
+    "https://www.nta.go.jp/english/taxes/indirect/pdf/leaflet5.pdf",
+    "https://www.japan.travel/en/ca/news/japans-international-tourist-tax-is-increasing/"
+   ],
+   "id": "official:x_jtravel:0",
+   "role": "official",
+   "lesson": "x_jtravel"
+  }
+ ]
+}

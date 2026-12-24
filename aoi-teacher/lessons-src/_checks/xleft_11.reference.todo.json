@@ -1,0 +1,80 @@
+{
+ "file": "xleft_11",
+ "role": "reference",
+ "flags": [
+  {
+   "where": "beat 8",
+   "claim": "In October 2023, the 7-day pass jumped from 29,650 to 50,000 yen, and it still costs that.",
+   "verdict": "unclear",
+   "why": "The JR Group announced on 9 April 2026 that passes bought from overseas agents on or after 1 October 2026 cost more (7-day ordinary 53,000 yen, 14-day 84,000 yen). The official online site kept 50,000 / 80,000 / 100,000 yen, but only 'for a limited time'. So 'it still costs that' is true only on the official website. The visual foot and quiz 4 already say 'official site' and are fine. japanrailpass.net, jr-central.co.jp and japan.travel were blocked from here, so this is based on search-result text of the JR Group release and the JNTO news page.",
+   "fix": "In October 2023, the 7-day pass jumped from 29,650 to 50,000 yen. It's still 50,000 yen on the official website, but overseas agents have charged 53,000 yen since October 2026.",
+   "fix_ja": "2023年10月に、7日間のパスが2万9,650円から5万円に大きく値上がりしたんだ。公式サイトでは今も5万円だけど、2026年10月からは海外の代理店で買うと5万3,000円になったよ。",
+   "sources": [
+    "https://global.jr-central.co.jp/en/news/_pdf/2026/0001.pdf",
+    "https://www.japan.travel/en/ca/news/price-increases-are-coming-to-the-nationwide-japan-rail-pass-2026/"
+   ],
+   "id": "official:x_jtransit:0",
+   "role": "official",
+   "lesson": "x_jtransit"
+  },
+  {
+   "where": "beat 5",
+   "claim": "since 1 July 2026, everyone leaving Japan pays a 3,000 yen departure tax",
+   "verdict": "unclear",
+   "why": "The 3,000 yen rate from 1 July 2026 is confirmed by the Japan Tourism Agency notice, but not everyone pays it. Children under 2 and passengers in transit who leave within 24 hours of arriving are exempt. Also, tickets issued on or before 30 June 2026 still pay the old 1,000 yen. mlit.go.jp and nta.go.jp were blocked from here, so this is based on search-result text of the JTA/NTA notices.",
+   "fix": "Also, since 1 July 2026, most people leaving Japan pay a 3,000 yen departure tax, usually built into the ticket price. Babies under 2 don't pay it.",
+   "fix_ja": "それから2026年7月1日から、日本を出国するほとんどの人が3,000円の出国税を払うんだ。たいていは航空券の値段に入っているよ。2歳未満の赤ちゃんは払わなくていいんだ。",
+   "sources": [
+    "https://www.mlit.go.jp/kankocho/content/001996466.pdf",
+    "https://www.nta.go.jp/english/taxes/indirect/pdf/leaflet5.pdf",
+    "https://www.japan.travel/en/ca/news/japans-international-tourist-tax-is-increasing/"
+   ],
+   "id": "official:x_jtravel:0",
+   "role": "official",
+   "lesson": "x_jtravel"
+  },
+  {
+   "where": "ja 1",
+   "claim": "ふつうのカードは500円の預かり金があとで返ってきて、最大2万円までチャージできるよ。",
+   "verdict": "unclear",
+   "why": "The facts are right (500 yen deposit, 20,000 yen maximum, per Suica article/JR East). But the Japanese reads as if the deposit simply comes back later by itself; it is refunded only when you return the card. 「預かり金があとで返ってきて」 is also a little clumsy. English is fine.",
+   "fix": "A normal card has a 500 yen deposit, which you get back when you return the card. It holds up to 20,000 yen, and each person needs their own.",
+   "fix_ja": "ふつうのカードには500円の預かり金（デポジット）があって、カードを返すと戻ってくるよ。チャージは最大2万円までで、1人1枚ずつ必要だからね。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Suica"
+   ],
+   "id": "scholarly:x_jtransit:0",
+   "role": "scholarly",
+   "lesson": "x_jtransit"
+  },
+  {
+   "where": "ja 9",
+   "claim": "番号の書いた整理券を取って",
+   "verdict": "unclear",
+   "why": "Japanese grammar: 「番号の書いた整理券」 is unnatural (the ticket does not write the number). Natural forms are 「番号が書いてある整理券」 or 「番号の書かれた整理券」. The English facts check out: Toei buses are flat-fare, board at the front; Kyoto City Bus still boards at the back and pays at the front on exit (Kyoto plans to switch its 60 flat-fare routes to front boarding only by the end of FY2028; so far only the sightseeing express buses use it).",
+   "fix": "In many other places, including Kyoto, board at the back, tap your IC card or take a numbered ticket, then pay beside the driver as you get off.",
+   "fix_ja": "京都など多くの地域では、後ろから乗って、ICカードをタッチするか、番号が書いてある整理券を取って、降りるときに運転手さんの横で払うんだ。",
+   "sources": [
+    "https://www.city.kyoto.lg.jp/kotsu/cmsfiles/contents/0000349/349533/houdou_maenori2.pdf"
+   ],
+   "id": "scholarly:x_jtransit:1",
+   "role": "scholarly",
+   "lesson": "x_jtransit"
+  },
+  {
+   "where": "beat 5",
+   "claim": "since 1 July 2026, everyone leaving Japan pays a 3,000 yen departure tax, usually built into the ticket price",
+   "verdict": "unclear",
+   "why": "The rise from 1,000 to 3,000 yen from 1 July 2026 and collection through the fare are confirmed by the Japan Tourism Agency and Customs. But 'everyone' overstates it: children under 2 and transit passengers leaving within 24 hours are exempt, and tickets issued by 30 June 2026 kept the old 1,000 yen rate. Same issue in the Japanese 「みんな」.",
+   "fix": "Also, since 1 July 2026, almost everyone leaving Japan, except babies under 2 and short transits, pays a 3,000 yen departure tax, usually built into the ticket price.",
+   "fix_ja": "それから2026年7月1日から、日本を出国する人は、2歳未満の赤ちゃんや短い乗り継ぎの人をのぞいて、3,000円の出国税を払うんだ。たいていは航空券の値段に入っているよ。",
+   "sources": [
+    "https://www.mlit.go.jp/kankocho/seisaku_seido/kihonkeikaku/inbound_kaifuku/ryokakuzei.html",
+    "https://www.customs.go.jp/kaigairyoko/ryokakuzei.htm"
+   ],
+   "id": "scholarly:x_jtravel:0",
+   "role": "scholarly",
+   "lesson": "x_jtravel"
+  }
+ ]
+}

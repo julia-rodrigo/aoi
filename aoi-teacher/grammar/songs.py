@@ -71,7 +71,7 @@ SONGS = [
    SL("かわいい 七つの[ななつの]", "kawaii nanatsu no", "has seven lovely…",
       [("かわいい", "", "cute, lovely"), ("七つ", "ななつ", "seven (things), or seven years old")],
       "七つ can mean 'seven' or 'seven years old'. People still argue about which one the song means!"),
-   SL("子が[こが] あるからよ", "ko ga aru kara yo", "…little ones waiting, that's why!",
+   SL("子が[こが] あるからよ", "ko ga aru kara yo", "…little ones there, that's why!",
       [("子", "こ", "child, little one"), ("ある", "", "to have (old use here)"), ("から", "", "because")],
       "から means 'because'. Today you'd say 子がいる for living things; the song uses the older ある.")],
   "quiz": [["なぜ means…", ["why", "where", "when", "who"], 0, "Same as どうして."],

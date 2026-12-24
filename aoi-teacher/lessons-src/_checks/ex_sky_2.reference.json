@@ -1,0 +1,202 @@
+{
+ "file": "ex_sky_2",
+ "role": "reference",
+ "lessons": {
+  "sky_winter": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rigel",
+    "https://en.wikipedia.org/wiki/Canis_Major",
+    "https://en.wikipedia.org/wiki/Monoceros",
+    "https://ja.wikipedia.org/wiki/オリオン座",
+    "https://www.merriam-webster.com/dictionary/Procyon",
+    "https://www.merriam-webster.com/dictionary/Capella",
+    "https://www.merriam-webster.com/dictionary/Rigel"
+   ],
+   "flags": [
+    {
+     "where": "quiz 1",
+     "claim": "Rigel, magnitude 0.2.",
+     "verdict": "wrong",
+     "why": "Wikipedia gives Rigel's apparent magnitude as 0.13 (varying 0.05-0.18); ja.wikipedia also lists 0.13, which rounds to 0.1, not 0.2.",
+     "fix": "Rigel, magnitude about 0.1.",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Rigel",
+      "https://ja.wikipedia.org/wiki/オリオン座"
+     ]
+    },
+    {
+     "where": "beat 7",
+     "claim": "with Sirius, the brightest star in the whole night sky, as its nose",
+     "verdict": "unclear",
+     "why": "Wikipedia's Canis Major article says Sirius marked the Great Dog's mouth on Bayer's star atlas; we could not find a reference work that puts it at the nose.",
+     "fix": "Orion's big hunting dog, with Sirius, the brightest star in the whole night sky, in its mouth.",
+     "fix_ja": "オリオンの大きな猟犬。口もとのシリウスは、夜空でいちばん明るい星だよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Canis_Major"
+     ]
+    }
+   ]
+  },
+  "sky_south": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Crux",
+    "https://en.wikipedia.org/wiki/Alpha_Lupi",
+    "https://en.wikipedia.org/wiki/Alpha_Indi",
+    "https://en.wikipedia.org/wiki/Alpha_Centauri",
+    "https://en.wikipedia.org/wiki/Telescopium",
+    "https://en.wikipedia.org/wiki/Norma_(constellation)",
+    "https://en.wikipedia.org/wiki/Indus_(constellation)",
+    "https://ja.wikipedia.org/wiki/みなみじゅうじ座",
+    "https://ja.wikipedia.org/wiki/りゅうこつ座",
+    "https://ja.wikipedia.org/wiki/カノープス",
+    "https://ja.wikipedia.org/wiki/さいだん座",
+    "https://www.merriam-webster.com/dictionary/Canopus",
+    "https://www.merriam-webster.com/dictionary/Alpha%20Centauri"
+   ],
+   "flags": [
+    {
+     "where": "beat 3",
+     "claim": "but you need to be in the Southern Hemisphere to see it",
+     "verdict": "wrong",
+     "why": "Wikipedia: Crux is visible near the horizon from places at 25°N or less; ja.wikipedia: in Japan it can be seen from Okinawa and the Ogasawara Islands.",
+     "fix": "but from Japan you can only see it low in the south from Okinawa or the Ogasawara Islands.",
+     "fix_ja": "でも日本では、沖縄や小笠原諸島まで行かないと見えないの。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Crux",
+      "https://ja.wikipedia.org/wiki/みなみじゅうじ座"
+     ]
+    },
+    {
+     "where": "beat 4",
+     "claim": "about 4.4 light years away",
+     "verdict": "unclear",
+     "why": "Wikipedia gives 4.344 light years for Alpha Centauri AB (Proxima is about 4.25); ja.wikipedia says about 4.3 light years. That rounds to 4.3, not 4.4.",
+     "fix": "about 4.3 light years away.",
+     "fix_ja": "およそ4.3光年先だよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Alpha_Centauri",
+      "https://ja.wikipedia.org/wiki/カノープス"
+     ]
+    },
+    {
+     "where": "beat 5",
+     "claim": "but you need to be in the Southern Hemisphere to see it",
+     "verdict": "wrong",
+     "why": "Merriam-Webster: Canopus is not visible north of 37° latitude, so it can be seen further south. ja.wikipedia: from Japan Canopus can be seen south of southern Tohoku, and the northern edge of Carina is visible from mid-northern latitudes such as Japan.",
+     "fix": "but from Japan you only see its northern edge, with Canopus just above the southern horizon.",
+     "fix_ja": "でも日本では北のはしだけ。カノープスが南の地平線すれすれに見えるよ。",
+     "sources": [
+      "https://www.merriam-webster.com/dictionary/Canopus",
+      "https://ja.wikipedia.org/wiki/カノープス",
+      "https://ja.wikipedia.org/wiki/りゅうこつ座"
+     ]
+    },
+    {
+     "where": "beat 9",
+     "claim": "but you need to be in the Southern Hemisphere to see it",
+     "verdict": "wrong",
+     "why": "Wikipedia: Norma's borders reach north to -42°, and the whole constellation is visible from south of 29°N. So it rises low in the south from Japan, and you can see all of it from Okinawa.",
+     "fix": "but from Japan it stays very low in the south.",
+     "fix_ja": "でも日本からは、南の空のとても低いところにしか見えないの。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Norma_(constellation)"
+     ]
+    },
+    {
+     "where": "beat 10",
+     "claim": "but you need to be in the Southern Hemisphere to see it",
+     "verdict": "wrong",
+     "why": "Wikipedia: Ara lies between -45.5° and -67.7°, with its brightest stars about -50° to -55°. ja.wikipedia says it is hard to see the whole of it from mid-latitudes such as Japan, which means part of it can be seen.",
+     "fix": "but from Japan only its northern part rises low in the south.",
+     "fix_ja": "でも日本からは、北の部分が南の低い空に見えるだけなの。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Ara_(constellation)",
+      "https://ja.wikipedia.org/wiki/さいだん座"
+     ]
+    },
+    {
+     "where": "beat 11",
+     "claim": "Its brightest star is Men.",
+     "verdict": "wrong",
+     "why": "Wikipedia: in 2024 the IAU Working Group on Star Names approved the name Uridim for Alpha Lupi. 'Men' is only an old transliteration of a Chinese name given by R. H. Allen.",
+     "fix": "Lupus, the wolf. Its brightest star is Uridim.",
+     "fix_ja": "おおかみ座、オオカミの星座だよ。いちばん明るい星はウリディム。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Alpha_Lupi"
+     ]
+    },
+    {
+     "where": "beat 12",
+     "claim": "but you need to be in the Southern Hemisphere to see it",
+     "verdict": "wrong",
+     "why": "Wikipedia: Telescopium lies between -45° and -57° and the whole constellation is visible to observers south of 33°N. Its northern part rises above the southern horizon from most of Japan.",
+     "fix": "but from Japan it only rises low in the southern sky.",
+     "fix_ja": "でも日本からは、南の低い空にしか見えないの。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Telescopium"
+     ]
+    },
+    {
+     "where": "beat 14",
+     "claim": "Its brightest star is Persian.",
+     "verdict": "unclear",
+     "why": "Wikipedia: Alpha Indi is only 'occasionally called the Persian', after the Chinese name for the constellation. It has no IAU-approved proper name.",
+     "fix": "Indus, the Indian. Its brightest star is Alpha Indi, sometimes called 'the Persian'.",
+     "fix_ja": "インディアン座、インディアンの星座だよ。いちばん明るい星はインディアン座アルファ星（「ペルシャ人」とよばれることもあるよ）。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Alpha_Indi"
+     ]
+    },
+    {
+     "where": "beat 14",
+     "claim": "but you need to be in the Southern Hemisphere to see it",
+     "verdict": "wrong",
+     "why": "Wikipedia: Alpha Indi is at declination -47°, so it rises above the southern horizon from almost all of Japan (south of about 43°N). The constellation is wholly visible south of 15°N.",
+     "fix": "but from Japan only its northern part rises low in the south.",
+     "fix_ja": "でも日本からは、北の部分が南の低い空に見えるだけなの。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Alpha_Indi",
+      "https://en.wikipedia.org/wiki/Indus_(constellation)"
+     ]
+    },
+    {
+     "where": "quiz 2",
+     "claim": "Rigil Kentaurus, magnitude -0.0.",
+     "verdict": "wrong",
+     "why": "Wikipedia: Rigil Kentaurus (Alpha Centauri A) is magnitude +0.01; to the naked eye it blends with Toliman, and the pair shines at -0.27. '-0.0' fits neither.",
+     "fix": "Rigil Kentaurus, magnitude about 0.0 (with its partner Toliman, -0.3).",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Alpha_Centauri",
+      "https://www.merriam-webster.com/dictionary/Alpha%20Centauri"
+     ]
+    }
+   ]
+  },
+  "sky_pole": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Horologium_(constellation)",
+    "https://en.wikipedia.org/wiki/Hydrus",
+    "https://en.wikipedia.org/wiki/Pavo_(constellation)",
+    "https://en.wikipedia.org/wiki/Dorado",
+    "https://ja.wikipedia.org/wiki/かじき座",
+    "https://ja.wikipedia.org/wiki/きょしちょう座",
+    "https://www.merriam-webster.com/dictionary/Hydrus"
+   ],
+   "flags": [
+    {
+     "where": "beat 10",
+     "claim": "but you need to be in the Southern Hemisphere to see it",
+     "verdict": "wrong",
+     "why": "Wikipedia: Horologium's borders reach north to -39.6°, its brightest star Alpha Horologii is at about -42°, and the whole constellation is visible south of 23°N. So its northern part rises low in the south from Japan.",
+     "fix": "but from Japan only its northern part rises low in the south.",
+     "fix_ja": "でも日本からは、北の部分が南の低い空に見えるだけなの。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Horologium_(constellation)"
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "file": "ex_sales_1",
+ "role": "reference",
+ "flags": [
+  {
+   "where": "ja 2",
+   "claim": "Going in, Priya is genuinely budget-constrained, not necessarily uninterested.",
+   "verdict": "unclear",
+   "why": "Translation nuance, not a fact error. The English hedges ('not necessarily uninterested') and says budget approval is frozen. The ja says she 'just doesn't have enough budget' and 'definitely isn't uninterested', which drops the hedge and changes frozen approval into a budget shortfall.",
+   "fix": "Going in, Priya is genuinely budget-constrained, not necessarily uninterested.",
+   "fix_ja": "プリヤさんは本当に予算の事情で動けないだけで、必ずしも興味がないわけじゃないの。これが本当の反論だよ。あなたの仕事は、そこをかわすんじゃなくて、ちゃんと答えること。",
+   "sources": [],
+   "id": "official:sales_Budget's Frozen This Quarter:0",
+   "role": "official",
+   "lesson": "sales_Budget's Frozen This Quarter"
+  },
+  {
+   "where": "ja 2",
+   "claim": "Going in, Priya is genuinely budget-constrained, not necessarily uninterested.",
+   "verdict": "unclear",
+   "why": "Not a factual error; a translation nuance. The Japanese 「本当に予算が足りないだけで、興味がないわけじゃないの」 adds 'only' (だけ) and drops 'necessarily', so it states as certain that she is interested, which the English deliberately leaves open. Research on customer-oriented selling (Saxe & Weitz SOCO) supports checking the buyer's real need rather than assuming it.",
+   "fix": "Going in, Priya is genuinely budget-constrained, not necessarily uninterested.",
+   "fix_ja": "プリヤさんは本当に予算が厳しいの。だからといって、興味がないとは限らないよ。これが本当の反論だよ。あなたの仕事は、そこをかわすんじゃなくて、ちゃんと答えること。",
+   "sources": [
+    "https://journals.sagepub.com/doi/10.1177/002224378201900307"
+   ],
+   "id": "scholarly:sales_Budget's Frozen This Quarter:0",
+   "role": "scholarly",
+   "lesson": "sales_Budget's Frozen This Quarter"
+  }
+ ]
+}

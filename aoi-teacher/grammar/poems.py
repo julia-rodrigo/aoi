@@ -85,7 +85,7 @@ POEMS = [
         ("スズメの 子、[こ] どいて どいて。 お馬さんが[おうまさんが] 通らはるえ。[とおらはるえ]", "suzume no ko, doite doite. ouma-san ga tōraharu e"),
         {"kc": "通らはる: はる even for a horse, the Kyoto way."}))],
   "quiz": [["How many sounds does a haiku have?", ["5-7-5", "7-7-7", "5-5-5", "3-5-3"], 0, "Seventeen sounds in three parts."],
-           ["季語 (kigo) is…", ["the season word", "the poet's name", "the title", "the last line"], 0, "Every haiku has one."],
+           ["季語 (kigo) is…", ["the season word", "the poet's name", "the title", "the last line"], 0, "Traditional haiku usually have one."],
            ["Who wrote 古池や…?", ["Matsuo Bashō", "Kobayashi Issa", "Masaoka Shiki", "Yosa Buson"], 0, "1686."],
            ["In old haiku, 蛙 is often read…", ["かわず", "かえる only", "かめ", "がま"], 0, "かわず is the old poetic reading."],
            ["柿 tells you the season is…", ["autumn", "spring", "summer", "winter"], 0, "Persimmons ripen in autumn."],

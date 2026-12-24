@@ -1,0 +1,37 @@
+{
+ "file": "ex_jpsongs_2",
+ "role": "official",
+ "flags": [
+  {
+   "where": "quiz 2",
+   "claim": "Every haiku has one.",
+   "verdict": "wrong",
+   "why": "Traditional haiku contain a kigo, but not every haiku does: modern free-form haiku and the Shinko haiku movement accept haiku with no season word (無季俳句). English Wikipedia says kigo are 'not always included' by modern Japanese writers; Japanese Wikipedia's 季語 article covers 無季俳句.",
+   "fix": "Traditional haiku have one.",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Haiku",
+    "https://ja.wikipedia.org/wiki/季語"
+   ],
+   "id": "reference:js_haiku:0",
+   "role": "reference",
+   "lesson": "js_haiku"
+  },
+  {
+   "where": "quiz 2",
+   "claim": "Every haiku has one.",
+   "verdict": "wrong",
+   "why": "A season word is the traditional rule, but not every haiku has one: seasonless (muki) haiku and free-verse haiku are recognized forms, and haiku groups disagree on whether a kigo is required.",
+   "fix": "Traditional haiku usually have one.",
+   "fix_ja": "",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/俳句",
+    "https://ja.wikipedia.org/wiki/季語",
+    "https://www.sg.emb-japan.go.jp/JCC/E-Magazine-Apr-2021-Kigo.html"
+   ],
+   "id": "scholarly:js_haiku:0",
+   "role": "scholarly",
+   "lesson": "js_haiku"
+  }
+ ]
+}

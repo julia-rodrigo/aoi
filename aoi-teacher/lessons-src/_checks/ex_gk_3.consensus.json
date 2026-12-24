@@ -1,0 +1,255 @@
+{
+ "file": "ex_gk_3",
+ "agreed": [
+  {
+   "id": "reference:skin:0",
+   "lesson": "skin",
+   "where": "beat 2",
+   "claim": "Skin is generally considered the largest organ of the human body, both by surface area and total weight",
+   "why": "Skin is the largest organ by weight (about 12-16% of body mass), but not by surface area: skin covers about 1.5-2 square metres, while the lungs' internal surface is about 50-75 square metres and Wikipedia says skin has the second largest surface area in the body, after the intestinal lining.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Skin is generally considered the largest organ of the human body by weight, serving many important protective and regulatory functions.",
+     "fix_ja": "皮膚は、ふつう重さで体で一番大きな器官と考えられていて、体を守ったり調節したりする大事な役目をたくさん持っているよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "OpenStax Anatomy & Physiology says the lungs exchange gases across an epithelial surface of about 70 square metres, and OpenStax Biology gives about 75 square metres for the alveoli. That is far more than the skin's area (about 2 square metres). MedlinePlus only says skin is the body's largest organ and gives no measure. 'By weight' is the safe wording, and the fix and fix_ja are correct."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "OpenStax Anatomy and Physiology says the small intestine's lining has a surface area of about 200 m2, more than 100 times the surface area of the skin. The lungs' alveoli also give a very large gas-exchange surface. So skin is not the largest organ by surface area. Dropping 'surface area' and keeping 'by weight' is supported."
+    }
+   ]
+  },
+  {
+   "id": "reference:skin:1",
+   "lesson": "skin",
+   "where": "quiz 1",
+   "claim": "The body's largest organ, by surface area and weight",
+   "why": "Same problem as beat 2: skin is the largest organ by weight, but internal surfaces such as the lungs (about 50-75 square metres) and the gut lining are larger in area than skin (about 1.5-2 square metres). The explanation repeats the claim.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Correct option: \"The body's largest organ, by weight\". Explanation: \"Skin is generally considered the largest organ of the human body by weight, serving many important protective and regulatory functions.\"",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same reason as beat 2: the lungs' gas-exchange surface (about 70-75 square metres, OpenStax) is larger than the skin's area. The fixed option 'The body's largest organ, by weight' and the fixed explanation are correct and still clearly the right answer."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "This is the same claim as beat 2, repeated in the quiz option and explanation. OpenStax gives the small intestine's surface as about 200 m2, more than 100 times the skin's, so 'by surface area' is wrong. The option 'The body's largest organ, by weight' and the matching explanation are correct."
+    }
+   ]
+  },
+  {
+   "id": "reference:skin:2",
+   "lesson": "skin",
+   "where": "beat 6",
+   "claim": "Melanin is a pigment produced by specialized cells in the epidermis that gives skin, hair, and eyes their color",
+   "why": "Melanin comes from melanocytes. Skin melanocytes sit in the epidermis, but the melanin that colors the eyes comes from melanocytes in the uvea, and hair melanin comes from melanocytes in the hair follicles. So it is not all made in the epidermis.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Melanin is a pigment made by special cells called melanocytes. It gives skin, hair, and eyes their color and offers some protection against damage from ultraviolet radiation.",
+     "fix_ja": "メラニンはメラノサイトっていう特別な細胞が作る色素で、皮膚、髪、目に色をつけて、紫外線のダメージから少し守ってくれるよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Melanin is a pigment made by special cells called melanocytes, found in the skin, hair follicles and eyes. It gives skin, hair, and eyes their color and offers some protection against damage from ultraviolet radiation.",
+     "fix_ja": "メラニンは、皮膚や毛包、目にあるメラノサイトっていう特別な細胞が作る色素で、皮膚、髪、目に色をつけて、紫外線のダメージから少し守ってくれるよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Melanin is a pigment made by special cells called melanocytes, found in the epidermis and also in hair follicles and the eyes. It gives skin, hair, and eyes their color, and offers some protection against damage from ultraviolet radiation.",
+     "fix_ja": "メラニンは、メラノサイトっていう特別な細胞が作る色素。メラノサイトは表皮のほか、毛包や目にもあるよ。皮膚、髪、目に色をつけて、紫外線のダメージから少し守ってくれるの。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:skin:3",
+   "lesson": "skin",
+   "where": "quiz 5",
+   "claim": "Melanin is a pigment produced by specialized cells in the epidermis that gives skin, hair, and eyes their color",
+   "why": "The explanation repeats beat 6. Eye and hair melanin is made by melanocytes in the uvea and in the hair follicles, not in the epidermis.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Explanation: \"Melanin is a pigment made by special cells called melanocytes. It gives skin, hair, and eyes their color and offers some protection against damage from ultraviolet radiation.\"",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Melanin is a pigment made by special cells called melanocytes, found in the skin, hair follicles and eyes. It gives skin, hair, and eyes their color and offers some protection against damage from ultraviolet radiation.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "This is the same as beat 6. Hair melanin is made by melanocytes in the hair papilla (OpenStax 5.2), and eye color comes from melanin in the iris (MedlinePlus). The fixed explanation is accurate."
+    }
+   ]
+  },
+  {
+   "id": "official:skin:0",
+   "lesson": "skin",
+   "where": "beat 6",
+   "claim": "Melanin is a pigment produced by specialized cells in the epidermis that gives skin, hair, and eyes their color",
+   "why": "Melanin is made by melanocytes, but only skin melanin comes from epidermal melanocytes. Hair melanin is made by melanocytes in the hair follicle (hair papilla), and eye color comes from melanin in the iris, not the epidermis.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Melanin is a pigment made by special cells called melanocytes. It gives skin, hair, and eyes their color and offers some protection against damage from ultraviolet radiation.",
+     "fix_ja": "メラニンはメラノサイトっていう特別な細胞が作る色素で、皮膚、髪、目に色をつけて、紫外線のダメージから少し守ってくれるよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Melanin is a pigment made by special cells called melanocytes, found in the skin, hair follicles and eyes. It gives skin, hair, and eyes their color and offers some protection against damage from ultraviolet radiation.",
+     "fix_ja": "メラニンは、皮膚や毛包、目にあるメラノサイトっていう特別な細胞が作る色素で、皮膚、髪、目に色をつけて、紫外線のダメージから少し守ってくれるよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Melanin is a pigment made by special cells called melanocytes, found in the epidermis and also in hair follicles and the eyes. It gives skin, hair, and eyes their color, and offers some protection against damage from ultraviolet radiation.",
+     "fix_ja": "メラニンは、メラノサイトっていう特別な細胞が作る色素。メラノサイトは表皮のほか、毛包や目にもあるよ。皮膚、髪、目に色をつけて、紫外線のダメージから少し守ってくれるの。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:skin:1",
+   "lesson": "skin",
+   "where": "quiz 5",
+   "claim": "Melanin is a pigment produced by specialized cells in the epidermis that gives skin, hair, and eyes their color",
+   "why": "Same as beat 6: the explanation says all melanin comes from epidermal cells, but hair melanin is made in the hair follicle and eye melanin is in the iris.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Explanation: \"Melanin is a pigment made by special cells called melanocytes. It gives skin, hair, and eyes their color and offers some protection against damage from ultraviolet radiation.\"",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Melanin is a pigment made by special cells called melanocytes, found in the skin, hair follicles and eyes. It gives skin, hair, and eyes their color and offers some protection against damage from ultraviolet radiation.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "This is the same as beat 6: the quiz explanation says melanin is made only in the epidermis, but hair melanin comes from melanocytes in the hair papilla and eye color from melanin in the iris. The fix is accurate."
+    }
+   ]
+  },
+  {
+   "id": "scholarly:skin:0",
+   "lesson": "skin",
+   "where": "beat 6",
+   "claim": "Melanin is a pigment produced by specialized cells in the epidermis that gives skin, hair, and eyes their color",
+   "why": "Melanocytes in the epidermis (stratum basale) make skin melanin, but hair melanin is made in the hair bulb deep in the dermis and eye color comes from melanin in the iris, not the epidermis. Saying all of it comes from epidermal cells is imprecise.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Melanin is a pigment made by special cells called melanocytes. It gives skin, hair, and eyes their color and offers some protection against damage from ultraviolet radiation.",
+     "fix_ja": "メラニンはメラノサイトっていう特別な細胞が作る色素で、皮膚、髪、目に色をつけて、紫外線のダメージから少し守ってくれるよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Melanin is a pigment made by special cells called melanocytes, found in the skin, hair follicles and eyes. It gives skin, hair, and eyes their color and offers some protection against damage from ultraviolet radiation.",
+     "fix_ja": "メラニンは、皮膚や毛包、目にあるメラノサイトっていう特別な細胞が作る色素で、皮膚、髪、目に色をつけて、紫外線のダメージから少し守ってくれるよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Melanin is a pigment made by special cells called melanocytes, found in the epidermis and also in hair follicles and the eyes. It gives skin, hair, and eyes their color, and offers some protection against damage from ultraviolet radiation.",
+     "fix_ja": "メラニンは、メラノサイトっていう特別な細胞が作る色素。メラノサイトは表皮のほか、毛包や目にもあるよ。皮膚、髪、目に色をつけて、紫外線のダメージから少し守ってくれるの。",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "id": "scholarly:skin:1",
+   "lesson": "skin",
+   "where": "quiz 4",
+   "claim": "The deepest layer of skin, composed largely of fat, is called the:",
+   "why": "OpenStax Anatomy & Physiology says the hypodermis lies directly below the dermis and 'is not strictly a part of the skin'. Some sources call it the third skin layer, so calling it 'the deepest layer of skin' is debatable. Beat 5 words it safely ('lies beneath the dermis').",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Reference works treat the hypodermis as the third and deepest layer of skin. MSD Manual: 'The skin has 3 layers: the epidermis, the dermis, and the hypodermis (primarily made up of a subcutaneous fat layer)'. Wikipedia calls it 'the lowermost layer of the integumentary system' and 'the lower layer of skin'. MedlinePlus calls it 'the inner layer under the dermis' and says it contains fat. Merriam-Webster's usage examples also list epidermis, dermis and hypodermis as the skin's three layers. Some textbooks note it is not strictly part of the skin, but the quiz wording is standard and fine."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "OpenStax says the skin has two main layers plus 'a closely associated layer', and that the hypodermis 'is not strictly a part of the skin'. Some sources still count it as the third layer, so the original is only arguable, not plainly false. The fixed question ('The fatty layer just beneath the dermis') is accurate either way, matches beat 5, and keeps the same correct answer."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "The fatty layer just beneath the dermis is called the:",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  }
+ ]
+}

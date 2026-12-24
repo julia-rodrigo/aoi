@@ -1,0 +1,67 @@
+{
+ "file": "ex_gk_3",
+ "role": "reference",
+ "flags": [
+  {
+   "where": "beat 6",
+   "claim": "Melanin is a pigment produced by specialized cells in the epidermis that gives skin, hair, and eyes their color",
+   "verdict": "unclear",
+   "why": "Melanin is made by melanocytes, but only skin melanin comes from epidermal melanocytes. Hair melanin is made by melanocytes in the hair follicle (hair papilla), and eye color comes from melanin in the iris, not the epidermis.",
+   "fix": "Melanin is a pigment made by special cells called melanocytes, found in the skin, hair follicles and eyes. It gives skin, hair, and eyes their color and offers some protection against damage from ultraviolet radiation.",
+   "fix_ja": "メラニンは、皮膚や毛包、目にあるメラノサイトっていう特別な細胞が作る色素で、皮膚、髪、目に色をつけて、紫外線のダメージから少し守ってくれるよ。",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+    "https://medlineplus.gov/genetics/understanding/traits/eyecolor/",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin"
+   ],
+   "id": "official:skin:0",
+   "role": "official",
+   "lesson": "skin"
+  },
+  {
+   "where": "quiz 5",
+   "claim": "Melanin is a pigment produced by specialized cells in the epidermis that gives skin, hair, and eyes their color",
+   "verdict": "unclear",
+   "why": "Same as beat 6: the explanation says all melanin comes from epidermal cells, but hair melanin is made in the hair follicle and eye melanin is in the iris.",
+   "fix": "Melanin is a pigment made by special cells called melanocytes, found in the skin, hair follicles and eyes. It gives skin, hair, and eyes their color and offers some protection against damage from ultraviolet radiation.",
+   "fix_ja": "",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+    "https://medlineplus.gov/genetics/understanding/traits/eyecolor/"
+   ],
+   "id": "official:skin:1",
+   "role": "official",
+   "lesson": "skin"
+  },
+  {
+   "where": "beat 6",
+   "claim": "Melanin is a pigment produced by specialized cells in the epidermis that gives skin, hair, and eyes their color",
+   "verdict": "unclear",
+   "why": "Melanocytes in the epidermis (stratum basale) make skin melanin, but hair melanin is made in the hair bulb deep in the dermis and eye color comes from melanin in the iris, not the epidermis. Saying all of it comes from epidermal cells is imprecise.",
+   "fix": "Melanin is a pigment made by special cells called melanocytes, found in the epidermis and also in hair follicles and the eyes. It gives skin, hair, and eyes their color, and offers some protection against damage from ultraviolet radiation.",
+   "fix_ja": "メラニンは、メラノサイトっていう特別な細胞が作る色素。メラノサイトは表皮のほか、毛包や目にもあるよ。皮膚、髪、目に色をつけて、紫外線のダメージから少し守ってくれるの。",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+    "https://medlineplus.gov/genetics/understanding/traits/eyecolor/"
+   ],
+   "id": "scholarly:skin:0",
+   "role": "scholarly",
+   "lesson": "skin"
+  },
+  {
+   "where": "quiz 4",
+   "claim": "The deepest layer of skin, composed largely of fat, is called the:",
+   "verdict": "unclear",
+   "why": "OpenStax Anatomy & Physiology says the hypodermis lies directly below the dermis and 'is not strictly a part of the skin'. Some sources call it the third skin layer, so calling it 'the deepest layer of skin' is debatable. Beat 5 words it safely ('lies beneath the dermis').",
+   "fix": "The fatty layer just beneath the dermis is called the:",
+   "fix_ja": "",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin"
+   ],
+   "id": "scholarly:skin:1",
+   "role": "scholarly",
+   "lesson": "skin"
+  }
+ ]
+}

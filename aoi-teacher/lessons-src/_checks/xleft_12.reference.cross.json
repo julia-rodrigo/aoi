@@ -1,0 +1,75 @@
+{
+ "file": "xleft_12",
+ "role": "reference",
+ "answers": [
+  {
+   "id": "official:x_origami:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "Japanese Wikipedia's article on Miura says he is 日本の航空宇宙工学者 (a Japanese aerospace engineer) who specialised in designing space structures. He was a professor at the University of Tokyo's Institute of Space and Aeronautical Science and later at ISAS. The ja ミウラ折り article also places his invention of the fold (1970) at the Institute of Space and Aeronautical Science. Only English Wikipedia calls him an 'astrophysicist', and that is not his field. 'Space engineer' / 宇宙工学者 is correct and natural. The rest of the beat (launched in 1995, solar array tested in orbit) is fine.",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/三浦公亮",
+    "https://ja.wikipedia.org/wiki/ミウラ折り",
+    "https://en.wikipedia.org/wiki/Miura_fold"
+   ]
+  },
+  {
+   "id": "official:x_jpcook:0",
+   "vote": "disagree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "Japanese Wikipedia's 炊飯 article gives the standard ratio as water 20% more than the rice by volume (体積比で20%増量), which is 1.2 times. 'About 1.2 times by volume' is the usual textbook figure. MAFF's 200 ml per 180 ml gō (about 1.1) is close enough to fit 'about'. This is not a safety issue, so the line can stay as it is.",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/炊飯",
+    "https://www.maff.go.jp/j/keikaku/syokubunka/culture/wagohan/articles/2111/spe3_01.html"
+   ]
+  },
+  {
+   "id": "official:x_jpcook:1",
+   "vote": "disagree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "Same as the beat 2 flag: reference works give about 20% more water than rice by volume (about 1.2 times), so the visual label 'water ~1.2× the rice' is fine.",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/炊飯"
+   ]
+  },
+  {
+   "id": "scholarly:x_origami:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "Japanese Wikipedia's 折り紙 article calls the technique of folding thick paper while it is slightly damp 「ウェットフォールディング」. 'ぬれ折り' is not the standard name. The proposed ja uses the usual term, adds a short explanation (紙を少ししめらせて), reads naturally and matches the English.",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/折り紙",
+    "https://ja.wikipedia.org/wiki/吉澤章",
+    "https://en.wikipedia.org/wiki/Wet-folding"
+   ]
+  },
+  {
+   "id": "official:x_jpcook:2",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "The NHS says British Lion / Laid in Britain hen eggs can be eaten raw or runny by pregnant women, babies and children. So the blanket 'should skip raw egg' does not hold in the UK, and it clashes with the lesson's own visual. This fix is correct and safe ('cook eggs well when unsure'). Three checkers flagged this same claim. The shortest correct fix is the scholarly one (scholarly:x_jpcook:0, 109 characters): 'Small children, pregnant people and older adults are often told to skip raw egg, so check local advice first.' This one is 122 characters and the reference fix is 137.",
+   "sources": [
+    "https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/",
+    "https://www.nhs.uk/baby/weaning-and-feeding/childrens-food-safety-and-hygiene/",
+    "https://en.wikipedia.org/wiki/Tamago_kake_gohan"
+   ]
+  },
+  {
+   "id": "scholarly:x_jpcook:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "This is the same claim as official:x_jpcook:2 and my own flag. The NHS allows Lion-stamped eggs raw for pregnant women and children, so the rule is not universal. This is the shortest correct fix of the three (109 characters, against 122 and 137). It stays food-safe: it still tells these groups that they are often advised to skip raw egg, and the beat already says 'Outside Japan, follow local advice'. The ja 「生卵をひかえるように言われることが多いから、まずその土地のルールをたしかめようね」 reads naturally. Recommended fix.",
+   "sources": [
+    "https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/",
+    "https://www.nhs.uk/baby/weaning-and-feeding/childrens-food-safety-and-hygiene/",
+    "https://ja.wikipedia.org/wiki/卵かけご飯"
+   ]
+  }
+ ]
+}

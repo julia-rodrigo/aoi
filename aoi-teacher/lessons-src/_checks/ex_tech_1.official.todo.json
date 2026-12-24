@@ -1,0 +1,36 @@
+{
+ "file": "ex_tech_1",
+ "role": "official",
+ "flags": [
+  {
+   "where": "beat 3",
+   "claim": "Its CPU has two kinds of cores: big fast ones for heavy work, and small efficient ones that handle light jobs and save battery. Arm calls this idea big.LITTLE.",
+   "verdict": "unclear",
+   "why": "Many current phone chips mix three tiers of core. Wikipedia lists Google Tensor as two large, two medium and four small cores, and the Tensor G5 as 1x Cortex-X4, 5x A725 and 2x A520. So 'two kinds' is no longer a general rule. Arm also announced DynamIQ in 2017 as the successor to big.LITTLE, so 'Arm calls' should be past tense: Arm first used the big.LITTLE name, and it is still the common name for the idea.",
+   "fix": "Its CPU mixes different kinds of cores: big fast ones for heavy work, and small efficient ones that handle light jobs and save battery. Arm first called this idea big.LITTLE.",
+   "fix_ja": "CPU には、いろんな種類のコアがまざっているの。重い仕事のための大きくて速いコアと、軽い仕事をこなしてバッテリーを節約する小さくて効率のいいコア。Arm はこの考え方を、最初に big.LITTLE と名づけたよ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Google_Tensor",
+    "https://en.wikipedia.org/wiki/ARM_big.LITTLE"
+   ],
+   "id": "reference:tc_soc:0",
+   "role": "reference",
+   "lesson": "tc_soc"
+  },
+  {
+   "where": "beat 6",
+   "claim": "GPUs have their own fast memory, VRAM, so textures and models sit right next to the cores that need them.",
+   "verdict": "unclear",
+   "why": "Only discrete graphics cards have their own VRAM. Integrated GPUs, including the phone GPUs this lesson mentions later ('your phone's GPU'), have no separate VRAM. They share system memory with the CPU (unified memory, as on Apple chips).",
+   "fix": "Graphics cards have their own fast memory, VRAM, right next to the GPU, so textures and models are close at hand. Phone GPUs share the main memory with the CPU instead.",
+   "fix_ja": "パソコンのグラフィックボードには、VRAM という専用の速いメモリーが GPU のすぐそばにあって、テクスチャーやモデルをすぐ使えるの。スマホの GPU は、そのかわりに CPU とメインのメモリーを分け合っているよ。",
+   "sources": [
+    "https://carleton.ca/scs/2025/unified-memory/",
+    "https://www.computer.org/publications/tech-news/chasing-pixels/the-integrated-graphics-controller"
+   ],
+   "id": "scholarly:tc_gpu:0",
+   "role": "scholarly",
+   "lesson": "tc_gpu"
+  }
+ ]
+}

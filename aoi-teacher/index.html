@@ -8661,7 +8661,7 @@ var TECH = [
     visual:function(){ return gpanel(pixelSvg()); }},
    {text:"The graphics pipeline: 3D models are made of triangles. A vertex shader moves and turns the triangles, rasterizing turns them into pixels, and a pixel shader colours each pixel with light and textures.",
     visual:function(){ return gpanel(pipelineSvgPro()); }},
-   {text:"GPUs have their own fast memory, VRAM, so textures and models sit right next to the cores that need them.",
+   {text:"Graphics cards have their own fast memory, VRAM, so textures and models sit right next to the cores that need them. Phone GPUs share the phone's main memory instead.",
     visual:function(){ return gpanel(boardSvg()); }},
    {text:"AI runs on GPUs because neural networks are mostly giant matrix multiplications: the same multiply and add, millions of times over. Modern GPUs even have special matrix units, like NVIDIA's Tensor Cores, just for this.",
     visual:function(){ return gpanel(matrixSvg()) + statRow([["Tensor Cores", "matrix units in NVIDIA GPUs"], ["multiply + add", "over and over"]]); }},
@@ -8677,7 +8677,7 @@ var TECH = [
   beats:[
    {text:"A phone chip is a system on a chip, an SoC: a whole computer squeezed onto one piece of silicon about the size of a fingernail.",
     visual:function(){ return socSvg(); }},
-   {text:"Its CPU has two kinds of cores: big fast ones for heavy work, and small efficient ones that handle light jobs and save battery. Arm calls this idea big.LITTLE.",
+   {text:"Its CPU mixes different kinds of cores: big fast ones for heavy work, and small efficient ones that handle light jobs and save battery. Arm first called this idea big.LITTLE.",
     visual:function(){ return socSvg(["CPU"]); }},
    {text:"There's a GPU for graphics, an NPU or neural engine for AI features like face unlock and photo tricks, and an ISP, image signal processor, that turns the camera sensor's data into photos.",
     visual:function(){ return socSvg(["GPU", "NPU", "ISP"]); }},

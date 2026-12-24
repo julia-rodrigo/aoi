@@ -1,0 +1,130 @@
+{
+ "file": "ex_tech_1",
+ "agreed": [
+  {
+   "id": "reference:tc_soc:0",
+   "lesson": "tc_soc",
+   "where": "beat 3",
+   "claim": "Its CPU has two kinds of cores: big fast ones for heavy work, and small efficient ones that handle light jobs and save battery. Arm calls this idea big.LITTLE.",
+   "why": "Many current phone chips mix three tiers of core. Wikipedia lists Google Tensor as two large, two medium and four small cores, and the Tensor G5 as 1x Cortex-X4, 5x A725 and 2x A520. So 'two kinds' is no longer a general rule. Arm also announced DynamIQ in 2017 as the successor to big.LITTLE, so 'Arm calls' should be past tense: Arm first used the big.LITTLE name, and it is still the common name for the idea.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Its CPU mixes different kinds of cores: big fast ones for heavy work, and small efficient ones that handle light jobs and save battery. Arm first called this idea big.LITTLE.",
+     "fix_ja": "CPU には、いろんな種類のコアがまざっているの。重い仕事のための大きくて速いコアと、軽い仕事をこなしてバッテリーを節約する小さくて効率のいいコア。Arm はこの考え方を、最初に big.LITTLE と名づけたよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Its CPU usually mixes big fast cores for heavy work with smaller, efficient ones that handle light jobs and save battery. Arm named this idea big.LITTLE.",
+     "fix_ja": "CPU には、ふつう、重い仕事のための大きくて速いコアと、軽い仕事をこなしてバッテリーを節約する小さくて効率のいいコアがまざっているの。Arm はこの考え方を big.LITTLE と名づけたよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Many phone chips have three tiers of core, not two. Google Tensor, for example, uses 2x Cortex-X1, 2x Cortex-A76 and 4x Cortex-A55, so 'two kinds' is not a general rule. Arm announced DynamIQ in May 2017 as the successor to big.LITTLE, so 'first called' fits better than 'calls'. The fix keeps the big-plus-small idea, which is correct, and the Japanese matches it."
+    }
+   ]
+  },
+  {
+   "id": "official:tc_gpu:0",
+   "lesson": "tc_gpu",
+   "where": "beat 6",
+   "claim": "GPUs have their own fast memory, VRAM, so textures and models sit right next to the cores that need them.",
+   "why": "True for graphics cards (discrete GPUs), which have their own VRAM. But the GPU in a phone (which the lesson mentions in beat 8) and other built-in GPUs have no separate VRAM. Apple's Metal documentation says all Apple chips use a unified memory architecture, where the CPU, GPU and Neural Engine share the same system memory, and says a GPU with unified memory is typically an integrated GPU. The sentence reads as if every GPU has its own VRAM.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia (Graphics processing unit) says dedicated GPUs use on-board VRAM, while integrated GPUs (also called shared graphics or unified memory architecture) use part of the system RAM instead of dedicated graphics memory. A phone's GPU is built into the SoC, and Apple's chips use unified RAM. So 'GPUs have their own VRAM' only holds for graphics cards, and the fix is right."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Graphics cards have their own fast memory, VRAM, so textures and models sit right next to the cores that need them. Phone GPUs share the phone's main memory instead.",
+     "fix_ja": "グラフィックスカードには、VRAM という専用の速いメモリーがあって、テクスチャーやモデルを、それを使うコアのすぐ近くに置いておけるの。スマホの GPU は、かわりにスマホのメインのメモリーをみんなで使うんだよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Graphics cards have their own fast memory, VRAM, right next to the GPU, so textures and models are close at hand. Phone GPUs share the main memory with the CPU instead.",
+     "fix_ja": "パソコンのグラフィックボードには、VRAM という専用の速いメモリーが GPU のすぐそばにあって、テクスチャーやモデルをすぐ使えるの。スマホの GPU は、そのかわりに CPU とメインのメモリーを分け合っているよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:tc_soc:0",
+   "lesson": "tc_soc",
+   "where": "beat 3",
+   "claim": "Its CPU has two kinds of cores: big fast ones for heavy work, and small efficient ones that handle light jobs and save battery. Arm calls this idea big.LITTLE.",
+   "why": "The big-plus-small idea is right, but two parts are dated. Arm introduced big.LITTLE in 2011 and announced DynamIQ as its successor in May 2017, so 'Arm calls' should be past tense. Also, many current flagship chips do not have exactly two kinds of cores. Qualcomm's Snapdragon 8 Elite Gen 5 uses 2 prime cores plus 6 performance cores, and other chips use three tiers. So 'usually mixes' is safer than 'has two kinds'.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Its CPU mixes different kinds of cores: big fast ones for heavy work, and small efficient ones that handle light jobs and save battery. Arm first called this idea big.LITTLE.",
+     "fix_ja": "CPU には、いろんな種類のコアがまざっているの。重い仕事のための大きくて速いコアと、軽い仕事をこなしてバッテリーを節約する小さくて効率のいいコア。Arm はこの考え方を、最初に big.LITTLE と名づけたよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Its CPU usually mixes big fast cores for heavy work with smaller, efficient ones that handle light jobs and save battery. Arm named this idea big.LITTLE.",
+     "fix_ja": "CPU には、ふつう、重い仕事のための大きくて速いコアと、軽い仕事をこなしてバッテリーを節約する小さくて効率のいいコアがまざっているの。Arm はこの考え方を big.LITTLE と名づけたよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "This is the same problem as reference:tc_soc:0. Current chips mix two or three tiers of core (for example Tensor's X1/A76/A55), and big.LITTLE was the name Arm introduced in 2011 before DynamIQ took over in 2017. 'Usually mixes' and 'named' are both accurate, and the Japanese matches. Either this fix or the reference fix would work."
+    }
+   ]
+  },
+  {
+   "id": "scholarly:tc_gpu:0",
+   "lesson": "tc_gpu",
+   "where": "beat 6",
+   "claim": "GPUs have their own fast memory, VRAM, so textures and models sit right next to the cores that need them.",
+   "why": "Only discrete graphics cards have their own VRAM. Integrated GPUs, including the phone GPUs this lesson mentions later ('your phone's GPU'), have no separate VRAM. They share system memory with the CPU (unified memory, as on Apple chips).",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same point as official:tc_gpu:0. Wikipedia says only dedicated (discrete) GPUs have their own VRAM. Integrated GPUs, which include phone SoC GPUs, share the system RAM with the CPU (unified memory architecture). The fix is right and matches the other checker's fix."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Graphics cards have their own fast memory, VRAM, so textures and models sit right next to the cores that need them. Phone GPUs share the phone's main memory instead.",
+     "fix_ja": "グラフィックスカードには、VRAM という専用の速いメモリーがあって、テクスチャーやモデルを、それを使うコアのすぐ近くに置いておけるの。スマホの GPU は、かわりにスマホのメインのメモリーをみんなで使うんだよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Graphics cards have their own fast memory, VRAM, right next to the GPU, so textures and models are close at hand. Phone GPUs share the main memory with the CPU instead.",
+     "fix_ja": "パソコンのグラフィックボードには、VRAM という専用の速いメモリーが GPU のすぐそばにあって、テクスチャーやモデルをすぐ使えるの。スマホの GPU は、そのかわりに CPU とメインのメモリーを分け合っているよ。",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": []
+}

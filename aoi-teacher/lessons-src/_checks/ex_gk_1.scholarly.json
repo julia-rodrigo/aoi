@@ -1,0 +1,120 @@
+{
+ "file": "ex_gk_1",
+ "role": "scholarly",
+ "lessons": {
+  "organs": {
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-2-structural-organization-of-the-human-body",
+    "https://en.wikipedia.org/wiki/Organ_system",
+    "https://www.nationalgeographic.com/science/article/human-body"
+   ],
+   "flags": []
+  },
+  "anatdir": {
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology",
+    "https://en.wikipedia.org/wiki/Anatomical_terms_of_location",
+    "https://www.merriam-webster.com/dictionary/dorsum"
+   ],
+   "flags": [
+    {
+     "where": "quiz 10",
+     "claim": "Dorsal is largely synonymous with posterior, referring to the back of the body, particularly for the hand and foot in human anatomical terminology.",
+     "verdict": "wrong",
+     "why": "Dorsal does mean posterior for the human trunk (OpenStax: 'Posterior (or dorsal)'). But on the foot, the dorsum is the top (upper) surface, not the back, so saying this holds 'particularly for the foot' is wrong. On the hand, dorsal means the back of the hand.",
+     "fix": "Dorsal is largely synonymous with posterior, meaning toward the back of the body. On the hand it means the back of the hand, and on the foot it means the top of the foot.",
+     "fix_ja": "",
+     "sources": [
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology",
+      "https://en.wikipedia.org/wiki/Anatomical_terms_of_location",
+      "https://www.merriam-webster.com/dictionary/dorsum"
+     ]
+    }
+   ]
+  },
+  "contocean": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Continent",
+    "https://www.nationalgeographic.com/environment/article/pacific-ocean",
+    "https://www.nationalgeographic.com/environment/article/arctic-ocean",
+    "https://en.wikipedia.org/wiki/South_America",
+    "https://en.wikipedia.org/wiki/Dead_Sea"
+   ],
+   "flags": [
+    {
+     "where": "ja 2",
+     "claim": "日本の学校では、六大陸って習うことが多いね。",
+     "verdict": "unclear",
+     "why": "The Japanese adds a sentence that the English does not have (Japanese schools usually teach six continents). The fact itself is fine (Japan's six-continent model joins Europe and Asia into Eurasia), but the two versions do not say the same thing.",
+     "fix": "The model commonly taught in English-speaking countries lists 7 continents: Africa, Antarctica, Asia, Australia, Europe, North America and South America. Other models combine Europe and Asia into Eurasia, or North and South America, giving 6. Schools in Japan usually teach six continents.",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Continent"
+     ]
+    },
+    {
+     "where": "quiz 11",
+     "claim": "Which continent is located almost entirely in the Southern Hemisphere, between the Atlantic and Pacific Oceans?",
+     "verdict": "unclear",
+     "why": "South America lies mostly, not almost entirely, in the Southern Hemisphere; a sizable part (Colombia, Venezuela, the Guianas, northern Brazil and Ecuador) is north of the equator. The explanation already says 'mostly'.",
+     "fix": "Which continent lies mostly in the Southern Hemisphere, between the Atlantic and Pacific Oceans?",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/South_America"
+     ]
+    },
+    {
+     "where": "quiz 22",
+     "claim": "The Dead Sea lies on the border between Israel and Jordan",
+     "verdict": "unclear",
+     "why": "The Dead Sea is bordered by Jordan to the east and by the West Bank and Israel to the west, so 'between Israel and Jordan' leaves out the West Bank shore. 'Israel and Jordan' still works as the best answer choice. Also, the Dead Sea's shore is the lowest land point on Earth, not just 'one of the lowest'.",
+     "fix": "The Dead Sea lies between Jordan to the east and Israel and the West Bank to the west. Its shore is the lowest land on Earth, and it is one of the saltiest bodies of water in the world.",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Dead_Sea"
+     ]
+    }
+   ]
+  },
+  "skeleton": {
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-1-divisions-of-the-skeletal-system",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-1-the-functions-of-the-skeletal-system",
+    "https://en.wikipedia.org/wiki/Femur",
+    "https://www.nationalgeographic.com/science/article/human-body"
+   ],
+   "flags": []
+  },
+  "countries": {
+   "sources": [
+    "https://www.un.org/en/desa/india-overtake-china-world-most-populous-country-april-2023-united-nations-projects",
+    "https://en.wikipedia.org/wiki/Canada%E2%80%93United_States_border",
+    "https://en.wikipedia.org/wiki/Indian_subcontinent",
+    "https://en.wikipedia.org/wiki/Indonesia",
+    "https://en.wikipedia.org/wiki/Brazil"
+   ],
+   "flags": [
+    {
+     "where": "quiz 15",
+     "claim": "India is often referred to as a subcontinent because of its large landmass and the distinct Indian Plate it sits on, somewhat separate from the rest of Asia.",
+     "verdict": "unclear",
+     "why": "The 'Indian subcontinent' is a region of South Asia shared by several countries (India, Pakistan, Bangladesh, Nepal, Bhutan, Sri Lanka and others), sitting mainly on the Indian Plate. India makes up most of it and is loosely called 'the subcontinent', but the term is not for India alone.",
+     "fix": "India makes up most of the Indian subcontinent, a large region of South Asia that it shares with countries like Pakistan and Bangladesh. The region sits mainly on its own tectonic plate, the Indian Plate.",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Indian_subcontinent"
+     ]
+    }
+   ]
+  },
+  "muscles": {
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-1-overview-of-muscle-tissues",
+    "https://en.wikipedia.org/wiki/Gluteus_maximus",
+    "https://en.wikipedia.org/wiki/Delayed_onset_muscle_soreness",
+    "https://www.nationalgeographic.com/science/article/human-body"
+   ],
+   "flags": []
+  }
+ }
+}

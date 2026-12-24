@@ -1,0 +1,77 @@
+{
+ "file": "ex_fantasy_2",
+ "role": "scholarly",
+ "flags": [
+  {
+   "where": "beat 7",
+   "claim": "The full title ends with a line in hiragana",
+   "verdict": "wrong",
+   "why": "The official title is \"I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。\". The line is mostly hiragana, but マリン is written in katakana, so it is not all hiragana. That matters in a lesson about reading kana.",
+   "fix": "The full title ends with a line written mostly in hiragana that reads just like a message in an old video game: you found Captain Marine in the treasure box. You open the chest, and the treasure is her!",
+   "fix_ja": "タイトルの最後は、ほとんどひらがなの一文。むかしのゲームのメッセージみたいなの。「あなたは マリンせんちょうを たからばこからみつけた。」宝箱を開けたら、お宝は船長だった！",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/宝鐘マリン",
+    "https://en.wikipedia.org/wiki/Houshou_Marine"
+   ],
+   "id": "reference:fa_marine:0",
+   "role": "reference",
+   "lesson": "fa_marine"
+  },
+  {
+   "where": "beat 6",
+   "claim": "Mecha, メカ, are giant robots piloted from inside.",
+   "verdict": "unclear",
+   "why": "Most mecha are piloted from a cockpit, but not all: the founding giant-robot series Tetsujin 28-go has a remote-controlled robot, and the genre also has sentient and remote-controlled robots. 'Piloted from inside' is true of most mecha but not all of them.",
+   "fix": "Mecha, メカ, are giant robots, often piloted from inside.",
+   "fix_ja": "メカは、中に乗って操縦することが多い巨大ロボットだよ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mecha_anime_and_manga"
+   ],
+   "id": "official:fa_anime:0",
+   "role": "official",
+   "lesson": "fa_anime"
+  },
+  {
+   "where": "quiz 4",
+   "claim": "Piloted from inside.",
+   "verdict": "unclear",
+   "why": "Same as beat 6: some mecha are remote-controlled (e.g. Tetsujin 28-go) or sentient.",
+   "fix": "Often piloted from inside.",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mecha_anime_and_manga"
+   ],
+   "id": "official:fa_anime:1",
+   "role": "official",
+   "lesson": "fa_anime"
+  },
+  {
+   "where": "ja 5",
+   "claim": "滝を登りきった鯉は龍になるという伝説があって",
+   "verdict": "unclear",
+   "why": "The Japanese drops 'called the Dragon Gate' (竜門), which is the link between the legend and the word 登竜門. In the original story (Book of the Later Han, biography of Li Ying), a carp that climbs the fast-flowing 龍門 becomes a dragon.",
+   "fix": "",
+   "fix_ja": "竜門という滝を登りきった鯉は龍になるという伝説があって、だから登竜門は、成功への入り口という意味なんだよ。",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/%E7%99%BB%E7%AB%9C%E9%96%80"
+   ],
+   "id": "official:fa_days:0",
+   "role": "official",
+   "lesson": "fa_days"
+  },
+  {
+   "where": "beat 7",
+   "claim": "The full title ends with a line in hiragana",
+   "verdict": "unclear",
+   "why": "The subtitle is 'あなたは マリンせんちょうを たからばこからみつけた。'. It is mostly hiragana, but マリン is in katakana.",
+   "fix": "The full title ends with a line written mostly in hiragana that reads just like a message in an old video game: you found Captain Marine in the treasure box. You open the chest, and the treasure is her!",
+   "fix_ja": "タイトルの最後は、ほとんどひらがなの一文。むかしのゲームのメッセージみたいなの。「あなたは マリンせんちょうを たからばこからみつけた。」宝箱を開けたら、お宝は船長だった！",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/%E5%AE%9D%E9%90%98%E3%83%9E%E3%83%AA%E3%83%B3"
+   ],
+   "id": "official:fa_marine:0",
+   "role": "official",
+   "lesson": "fa_marine"
+  }
+ ]
+}

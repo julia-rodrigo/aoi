@@ -1,0 +1,49 @@
+{
+ "file": "ex_fantasy_2",
+ "role": "official",
+ "flags": [
+  {
+   "where": "beat 7",
+   "claim": "The full title ends with a line in hiragana",
+   "verdict": "wrong",
+   "why": "The official title is \"I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。\". The line is mostly hiragana, but マリン is written in katakana, so it is not all hiragana. That matters in a lesson about reading kana.",
+   "fix": "The full title ends with a line written mostly in hiragana that reads just like a message in an old video game: you found Captain Marine in the treasure box. You open the chest, and the treasure is her!",
+   "fix_ja": "タイトルの最後は、ほとんどひらがなの一文。むかしのゲームのメッセージみたいなの。「あなたは マリンせんちょうを たからばこからみつけた。」宝箱を開けたら、お宝は船長だった！",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/宝鐘マリン",
+    "https://en.wikipedia.org/wiki/Houshou_Marine"
+   ],
+   "id": "reference:fa_marine:0",
+   "role": "reference",
+   "lesson": "fa_marine"
+  },
+  {
+   "where": "beat 6",
+   "claim": "Mecha, メカ, are giant robots piloted from inside.",
+   "verdict": "unclear",
+   "why": "Most mecha are piloted from a cockpit (the type started with Mazinger Z, 1972), but the genre also has remote-controlled robots (Tetsujin 28-go, the first giant-robot manga, is steered by a remote control) and robots that think for themselves. 'Piloted from inside' is too absolute.",
+   "fix": "Mecha, メカ, are giant robots, often piloted from inside.",
+   "fix_ja": "メカは巨大ロボットのこと。中に乗って操縦するものが多いよ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mecha_anime_and_manga"
+   ],
+   "id": "scholarly:fa_anime:0",
+   "role": "scholarly",
+   "lesson": "fa_anime"
+  },
+  {
+   "where": "quiz 4",
+   "claim": "Piloted from inside.",
+   "verdict": "unclear",
+   "why": "Same as beat 6: many mecha are remote-controlled (Tetsujin 28-go) or sentient, so not all are piloted from inside.",
+   "fix": "Often piloted from inside.",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mecha_anime_and_manga"
+   ],
+   "id": "scholarly:fa_anime:1",
+   "role": "scholarly",
+   "lesson": "fa_anime"
+  }
+ ]
+}

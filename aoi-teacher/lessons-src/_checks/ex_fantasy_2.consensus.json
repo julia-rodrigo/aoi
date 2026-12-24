@@ -1,0 +1,223 @@
+{
+ "file": "ex_fantasy_2",
+ "agreed": [
+  {
+   "id": "reference:fa_marine:0",
+   "lesson": "fa_marine",
+   "where": "beat 7",
+   "claim": "The full title ends with a line in hiragana",
+   "why": "The official title is \"I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。\". The line is mostly hiragana, but マリン is written in katakana, so it is not all hiragana. That matters in a lesson about reading kana.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "The full title ends with a line written mostly in hiragana that reads just like a message in an old video game: you found Captain Marine in the treasure box. You open the chest, and the treasure is her!",
+     "fix_ja": "タイトルの最後は、ほとんどひらがなの一文。むかしのゲームのメッセージみたいなの。「あなたは マリンせんちょうを たからばこからみつけた。」宝箱を開けたら、お宝は船長だった！",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "The full title ends with a line written mostly in hiragana that reads just like a message in an old video game: you found Captain Marine in the treasure box. You open the chest, and the treasure is her!",
+     "fix_ja": "タイトルの最後は、ほとんどひらがなの一文。むかしのゲームのメッセージみたいなの。「あなたは マリンせんちょうを たからばこからみつけた。」宝箱を開けたら、お宝は船長だった！",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The official title is \"I'm Your Treasure Box ＊あなたは マリンせんちょうを たからばこからみつけた。\". The line has マリン in katakana, so saying it is 'in hiragana' is not exact. 'Mostly in hiragana' is accurate, and the suggested fix and fix_ja are correct."
+    }
+   ]
+  },
+  {
+   "id": "official:fa_anime:0",
+   "lesson": "fa_anime",
+   "where": "beat 6",
+   "claim": "Mecha, メカ, are giant robots piloted from inside.",
+   "why": "Most mecha are piloted from a cockpit, but not all: the founding giant-robot series Tetsujin 28-go has a remote-controlled robot, and the genre also has sentient and remote-controlled robots. 'Piloted from inside' is true of most mecha but not all of them.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia's mecha article lists piloted, sentient, remote-controlled and wearable types, and says the first mecha anime, Tetsujin 28-go, is controlled from outside. Japanese Wikipedia's robot anime article also lists 遠隔操作型 next to 搭乗型. 'Often piloted from inside' is accurate."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Mecha, メカ, are giant robots, often piloted from inside.",
+     "fix_ja": "メカは、中に乗って操縦することが多い巨大ロボットだよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Mecha, メカ, are giant robots, often piloted from inside.",
+     "fix_ja": "メカは巨大ロボットのこと。中に乗って操縦するものが多いよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:fa_anime:1",
+   "lesson": "fa_anime",
+   "where": "quiz 4",
+   "claim": "Piloted from inside.",
+   "why": "Same as beat 6: some mecha are remote-controlled (e.g. Tetsujin 28-go) or sentient.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same as beat 6: remote-controlled (Tetsujin 28-go, Giant Robo) and sentient mecha are well-known types, so the explanation should say 'often'."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Often piloted from inside.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Often piloted from inside.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:fa_days:0",
+   "lesson": "fa_days",
+   "where": "ja 5",
+   "claim": "滝を登りきった鯉は龍になるという伝説があって",
+   "why": "The Japanese drops 'called the Dragon Gate' (竜門), which is the link between the legend and the word 登竜門. In the original story (Book of the Later Han, biography of Li Ying), a carp that climbs the fast-flowing 龍門 becomes a dragon.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Japanese Wikipedia (登龍門 and 龍門) gives the legend as a carp that climbs the fast-flowing 龍門 and becomes a dragon. That is where the word comes from, so the Japanese should name 竜門 as the English does. The suggested ja fixes this."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "",
+     "fix_ja": "竜門という滝を登りきった鯉は龍になるという伝説があって、だから登竜門は、成功への入り口という意味なんだよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The English names the waterfall as the Dragon Gate (龍門), and that name is what links the legend to the word 登竜門. The Japanese leaves it out, so the two do not match. The legend in the Book of the Later Han (Li Ying biography) tells of a carp that climbs the 龍門 falls and becomes a dragon. The suggested fix_ja restores the link."
+    }
+   ]
+  },
+  {
+   "id": "official:fa_marine:0",
+   "lesson": "fa_marine",
+   "where": "beat 7",
+   "claim": "The full title ends with a line in hiragana",
+   "why": "The subtitle is 'あなたは マリンせんちょうを たからばこからみつけた。'. It is mostly hiragana, but マリン is in katakana.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "The full title ends with a line written mostly in hiragana that reads just like a message in an old video game: you found Captain Marine in the treasure box. You open the chest, and the treasure is her!",
+     "fix_ja": "タイトルの最後は、ほとんどひらがなの一文。むかしのゲームのメッセージみたいなの。「あなたは マリンせんちょうを たからばこからみつけた。」宝箱を開けたら、お宝は船長だった！",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "The full title ends with a line written mostly in hiragana that reads just like a message in an old video game: you found Captain Marine in the treasure box. You open the chest, and the treasure is her!",
+     "fix_ja": "タイトルの最後は、ほとんどひらがなの一文。むかしのゲームのメッセージみたいなの。「あなたは マリンせんちょうを たからばこからみつけた。」宝箱を開けたら、お宝は船長だった！",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The verdict should be 'wrong' rather than 'unclear', because マリン in the subtitle is plainly katakana. The fix ('written mostly in hiragana') and fix_ja are correct."
+    }
+   ]
+  },
+  {
+   "id": "scholarly:fa_anime:0",
+   "lesson": "fa_anime",
+   "where": "beat 6",
+   "claim": "Mecha, メカ, are giant robots piloted from inside.",
+   "why": "Most mecha are piloted from a cockpit (the type started with Mazinger Z, 1972), but the genre also has remote-controlled robots (Tetsujin 28-go, the first giant-robot manga, is steered by a remote control) and robots that think for themselves. 'Piloted from inside' is too absolute.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same finding as official:fa_anime:0. Wikipedia: Mazinger Z (1972) was the first piloted mecha, and Tetsujin 28-go is remote-controlled. Either ja wording works."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Mecha, メカ, are giant robots, often piloted from inside.",
+     "fix_ja": "メカは、中に乗って操縦することが多い巨大ロボットだよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Mecha, メカ, are giant robots, often piloted from inside.",
+     "fix_ja": "メカは巨大ロボットのこと。中に乗って操縦するものが多いよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:fa_anime:1",
+   "lesson": "fa_anime",
+   "where": "quiz 4",
+   "claim": "Piloted from inside.",
+   "why": "Same as beat 6: many mecha are remote-controlled (Tetsujin 28-go) or sentient, so not all are piloted from inside.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same as beat 6. Mecha also include remote-controlled and sentient robots, so 'Often piloted from inside' is right."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Often piloted from inside.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Often piloted from inside.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": []
+}

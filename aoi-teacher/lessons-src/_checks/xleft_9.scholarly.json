@@ -1,0 +1,137 @@
+{
+ "file": "xleft_9",
+ "role": "scholarly",
+ "lessons": {
+  "x_cmdline": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Z_shell",
+    "https://en.wikipedia.org/wiki/Cd_(command)",
+    "https://en.wikipedia.org/wiki/Rm_(Unix)",
+    "https://en.wikipedia.org/wiki/Ls",
+    "https://en.wikipedia.org/wiki/PowerShell",
+    "https://ja.wikipedia.org/wiki/Z_Shell",
+    "https://www.theverge.com/2019/6/4/18651872/apple-macos-catalina-zsh-bash-shell-replacement-features",
+    "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/rm.html"
+   ],
+   "flags": [
+    {
+     "where": "visual 9",
+     "claim": "clear",
+     "verdict": "unclear",
+     "why": "The panel is titled 'Handy keys', but clear is a command you type and then press Enter. It is not a key. In bash and zsh the matching shortcut is Ctrl+L, and PowerShell's Clear-Host has the aliases cls and clear. Everything else in the lesson matches its sources: zsh became the macOS default in Catalina (2019), cd with nothing after it goes home, rm cannot be undone, and PowerShell has the aliases ls, dir, cat, pwd, cp, copy and so on.",
+     "fix": "Row label: \"clear or Ctrl+L\" | \"wipes the screen\"",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/PowerShell"
+     ]
+    }
+   ]
+  },
+  "x_gitbasics": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Git",
+    "https://ja.wikipedia.org/wiki/Git",
+    "https://en.wikipedia.org/wiki/GitHub",
+    "https://github.blog/changelog/2021-08-12-git-password-authentication-is-shutting-down/",
+    "https://github.blog/security/application-security/token-authentication-requirements-for-git-operations"
+   ],
+   "flags": [
+    {
+     "where": "visual 4",
+     "claim": "On branch main",
+     "verdict": "wrong",
+     "why": "In Git 2.x a plain git init with no settings creates a branch named master and prints a hint. The coordinator's test with Git 2.43 showed 'On branch master' and '[master (root-commit) ...]'. Git plans to switch the default to main in Git 3.0. Wikipedia says that release is 'expected by the end of 2026', and the stable line is still 2.x. GitHub and GitLab already use main for repos made on their sites. So beats 4 and 6 (and 'main' in beat 8) only show main if the learner sets init.defaultBranch, and the lesson never shows that step.",
+     "fix": "Keep the output, but add a line to the beat 2 visual: $ git config --global init.defaultBranch main, with the note # call your first branch main. (See the beat 2 fix.)",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Git"
+     ]
+    },
+    {
+     "where": "beat 2",
+     "claim": "Before your first commit, tell Git who you are. It stamps your name and email on every snapshot you save. You only need to do this once on each computer.",
+     "verdict": "unclear",
+     "why": "This is the setup step the later 'main' examples depend on. Without init.defaultBranch, Git 2.x names the first branch master.",
+     "fix": "Before your first commit, tell Git who you are. It stamps your name and email on every snapshot you save. Also tell it to call your first branch main. You only need to do this once on each computer.",
+     "fix_ja": "最初のコミットの前に、ギットにきみがだれなのかを教えてあげよう。保存するスナップショットの1つ1つに、名前とメールアドレスがつくんだ。最初のブランチの名前をメインにする設定もしておこうね。これはパソコンごとに1回だけでいいよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Git"
+     ]
+    }
+   ]
+  },
+  "x_internet": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/User_Datagram_Protocol",
+    "https://en.wikipedia.org/wiki/HTTP/3",
+    "https://en.wikipedia.org/wiki/HTTPS",
+    "https://en.wikipedia.org/wiki/Autonomous_system_(Internet)",
+    "https://en.wikipedia.org/wiki/Submarine_communications_cable",
+    "https://ja.wikipedia.org/wiki/User_Datagram_Protocol",
+    "https://www.scientificamerican.com/article/undersea-cable-network-operates-in-a-state-of-alarm-excerpt/",
+    "https://blog.telegeography.com/how-many-submarine-cables-are-there-anyway",
+    "https://www2.telegeography.com/submarine-cable-faqs-frequently-asked-questions"
+   ],
+   "flags": [
+    {
+     "where": "beat 5",
+     "claim": "UDP just sends without checking, so it's quicker for games and video calls.",
+     "verdict": "unclear",
+     "why": "UDP does carry a checksum, so damaged data can be spotted. What it skips is the handshake, confirming that packets arrived, putting them in order, and resending lost ones. Real-time apps pick it because waiting for resent packets would add delay. The TCP half of the beat is correct.",
+     "fix": "UDP just sends, without making sure packets arrive or resending lost ones, so it has less delay for games and video calls.",
+     "fix_ja": "UDPは、届いたか確かめたり送り直したりしないでただ送るから、遅れが少なくて、ゲームやビデオ通話に向いているよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/User_Datagram_Protocol",
+      "https://ja.wikipedia.org/wiki/User_Datagram_Protocol"
+     ]
+    },
+    {
+     "where": "visual 5",
+     "claim": "email, downloads, web | no checking",
+     "verdict": "unclear",
+     "why": "HTTP/3 runs over QUIC, which is built on UDP and adds its own resending. As of July 2026 about 40% of the top 10 million websites support it, so 'web' is no longer TCP only. 'no checking' has the same checksum problem as beat 5.",
+     "fix": "TCP: \"email, downloads, most web\"; UDP: \"no delivery check\" (UDP could also list \"HTTP/3 via QUIC\")",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/HTTP/3",
+      "https://en.wikipedia.org/wiki/User_Datagram_Protocol"
+     ]
+    },
+    {
+     "where": "quiz 3",
+     "claim": "UDP: it's quicker because it doesn't check",
+     "verdict": "unclear",
+     "why": "Same as beat 5: UDP has a checksum. The real reason it suits calls is that it doesn't wait to resend lost packets.",
+     "fix": "UDP: it doesn't wait to resend lost packets",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/User_Datagram_Protocol"
+     ]
+    },
+    {
+     "where": "beat 8",
+     "claim": "HTTPS is HTTP with encryption, so nobody in between can read or change what you send.",
+     "verdict": "unclear",
+     "why": "HTTPS hides and protects the content of the page, the URL path, headers and cookies, and it exposes any tampering. Onlookers can still see the server's IP address and often its domain name, so they can tell which site you visit. 'The padlock... It doesn't prove the site is honest' is correct. (The certificate shows the site controls that domain name.)",
+     "fix": "HTTPS is HTTP with encryption, so nobody in between can read or secretly change what you send, though they can still see which site you visit. The padlock means the connection is private and the site controls that name. It doesn't prove the site is honest!",
+     "fix_ja": "HTTPSは、暗号化されたHTTPだよ。だから途中でだれかが、送った内容を読んだり、こっそり変えたりできないんだ。でも、どのサイトを見ているかはわかっちゃうよ。かぎのマークは、通信が守られていて、サイトがその名前を管理しているっていう意味。でも、サイトが正直だという証明じゃないよ!",
+     "sources": [
+      "https://en.wikipedia.org/wiki/HTTPS"
+     ]
+    },
+    {
+     "where": "beat 9",
+     "claim": "together over 1.5 million kilometres long",
+     "verdict": "unclear",
+     "why": "TeleGeography's count of about 570 in-service cables (February 2025) is confirmed. For length, its FAQ gave nearly 1.4 million km in service as of early 2024, and a reported mid-2025 TeleGeography estimate is about 1.48 million km. Neither reaches 'over 1.5 million'. Other bodies (ICPC) give higher totals, but the beat credits TeleGeography. The 99% figure is fine: Scientific American and Wikipedia give 99% of data across the oceans.",
+     "fix": "Over 99% runs through undersea fibre-optic cables, as pulses of light. TeleGeography counted about 570 cables in service in early 2025, together nearly 1.5 million kilometres long.",
+     "fix_ja": "99パーセント以上が、海の底の光ファイバーケーブルを、光の点滅として通っているよ。テレジオグラフィーによると、2025年のはじめには約570本のケーブルが使われていて、全部合わせると150万キロメートル近くもあるんだ。",
+     "sources": [
+      "https://blog.telegeography.com/how-many-submarine-cables-are-there-anyway",
+      "https://www2.telegeography.com/submarine-cable-faqs-frequently-asked-questions"
+     ]
+    }
+   ]
+  }
+ }
+}

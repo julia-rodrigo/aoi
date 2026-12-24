@@ -1,0 +1,78 @@
+{
+ "file": "xleft_9",
+ "role": "reference",
+ "lessons": {
+  "x_cmdline": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Z_shell",
+    "https://ja.wikipedia.org/wiki/Zsh",
+    "https://en.wikipedia.org/wiki/Bash_(Unix_shell)",
+    "https://en.wikipedia.org/wiki/Ls",
+    "https://en.wikipedia.org/wiki/Cd_(command)",
+    "https://en.wikipedia.org/wiki/Touch_(command)",
+    "https://en.wikipedia.org/wiki/Rm_(Unix)",
+    "https://en.wikipedia.org/wiki/Less_(Unix)",
+    "https://en.wikipedia.org/wiki/PowerShell",
+    "https://en.wikipedia.org/wiki/Cmd.exe",
+    "https://www.merriam-webster.com/dictionary/terminal"
+   ],
+   "flags": []
+  },
+  "x_gitbasics": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Git",
+    "https://ja.wikipedia.org/wiki/Git",
+    "https://www.weblio.jp/content/Git",
+    "https://github.blog/2020-12-15-token-authentication-requirements-for-git-operations/",
+    "https://thoughtbot.com/blog/git-3-0-will-use-main-as-the-default-branch"
+   ],
+   "flags": [
+    {
+     "where": "visual 4",
+     "claim": "On branch main",
+     "verdict": "wrong",
+     "why": "Wikipedia's Git article: running git init creates a branch named \"master\"; GitHub and GitLab use \"main\", and Git itself only switches to main from the 3.0 release (expected around the end of 2026, no release found as of Dec 2026). So after the plain git init in beat 3, git status says \"On branch master\" and the first commit prints \"[master (root-commit) ...]\" (visual 6); git push -u origin main in visual 10 would then fail. The coordinator's test run (Git 2.43, clean config) shows the same. Easiest fix is a config line in beat 2, not a change to visuals 4/6/10.",
+     "fix": "Keep visuals 4, 6 and 10 as they are, and add to the beat 2 visual: $ git config --global init.defaultBranch main  (# name your first branch main, like GitHub). Beat 2 text can add: \"Also tell Git to call your first branch main, like GitHub does.\"",
+     "fix_ja": "それから、最初のブランチの名前をメインにするよう、ギットに教えておこう。ギットハブと同じだよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Git",
+      "https://thoughtbot.com/blog/git-3-0-will-use-main-as-the-default-branch"
+     ]
+    }
+   ]
+  },
+  "x_internet": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Internet",
+    "https://en.wikipedia.org/wiki/Autonomous_system_(Internet)",
+    "https://en.wikipedia.org/wiki/IPv4",
+    "https://en.wikipedia.org/wiki/IPv6",
+    "https://en.wikipedia.org/wiki/Domain_Name_System",
+    "https://en.wikipedia.org/wiki/User_Datagram_Protocol",
+    "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes",
+    "https://en.wikipedia.org/wiki/HTTPS",
+    "https://en.wikipedia.org/wiki/Submarine_communications_cable",
+    "https://ja.wikipedia.org/wiki/海底ケーブル",
+    "https://www.merriam-webster.com/dictionary/packet",
+    "https://www.merriam-webster.com/dictionary/router",
+    "https://www.merriam-webster.com/dictionary/protocol",
+    "https://www.merriam-webster.com/dictionary/IP%20address",
+    "https://www.suboptic.org/news/how-many-submarine-cables-are-there-anyway"
+   ],
+   "flags": [
+    {
+     "where": "beat 9",
+     "claim": "together over 1.5 million kilometres long",
+     "verdict": "unclear",
+     "why": "The 570 in-service cables (TeleGeography, February 2025) checks out, but TeleGeography's own length figures are nearly 1.4 million km (early 2024) and just over 1.48 million km (early 2025), so \"over 1.5 million\" overstates it slightly. (TeleGeography pages are blocked here; figures come from search-result text.) \"About 1.5 million\" is safe.",
+     "fix": "TeleGeography counted about 570 cables in service in 2025, together about 1.5 million kilometres long.",
+     "fix_ja": "テレジオグラフィーによると、2025年には約570本のケーブルが使われていて、全部合わせると約150万キロメートルもあるんだ。",
+     "sources": [
+      "https://www.suboptic.org/news/how-many-submarine-cables-are-there-anyway",
+      "https://en.wikipedia.org/wiki/Submarine_communications_cable"
+     ]
+    }
+   ]
+  }
+ }
+}

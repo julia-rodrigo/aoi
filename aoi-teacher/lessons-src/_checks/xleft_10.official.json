@@ -1,0 +1,64 @@
+{
+ "file": "xleft_10",
+ "role": "official",
+ "lessons": {
+  "x_compound": {
+   "sources": [
+    "https://www.boj.or.jp/mopo/mpmdeci/index.htm",
+    "https://www.boj.or.jp/mopo/mpmsche_minu/minu_2025/g251219.htm",
+    "https://www.fsa.go.jp/policy/payoff/01.pdf",
+    "https://www.dic.go.jp/yokinsha/page_000105.html",
+    "https://www.soumu.go.jp/menu_news/s-news/01toukei08_01000359.html",
+    "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html"
+   ],
+   "flags": []
+  },
+  "x_invest": {
+   "sources": [
+    "https://www.npa.go.jp/bureau/safetylife/sos47/new-topics/260605/01.html",
+    "https://www.fsa.go.jp/policy/nisa2/about/nisa2024/index.html",
+    "https://www.investor.gov/introduction-investing/getting-started/asset-allocation",
+    "https://www.investor.gov/additional-resources/general-resources/publications-research/info-sheets/beginners-guide-asset"
+   ],
+   "flags": [
+    {
+     "where": "beat 4",
+     "claim": "stocks can grow most over the long run but drop the hardest",
+     "verdict": "unclear",
+     "why": "Money-education wording check: this reads as a forward-looking promise that stocks will grow most. The SEC's Investor.gov puts it as a historical pattern only ('stocks have historically had the greatest risk and highest returns among the three major asset categories') and says past performance does not guarantee future results. Adding 'historically' and 'no guarantee' keeps the point without promising returns. (investor.gov could not be fetched directly from here; its wording was confirmed through search results.)",
+     "fix": "Cash is steady but grows slowly, bonds sit in the middle, and stocks have historically grown most over the long run but can drop the hardest. There's no guarantee.",
+     "fix_ja": "現金は安定してるけどふえにくい、債券はその中間、株はこれまで長い目で見ると一番ふえてきたけど、下がるときも一番大きくなりうるんだ。かならずふえるという保証はないよ。",
+     "sources": [
+      "https://www.investor.gov/introduction-investing/getting-started/asset-allocation",
+      "https://www.investor.gov/additional-resources/general-resources/publications-research/info-sheets/beginners-guide-asset"
+     ]
+    }
+   ]
+  },
+  "x_credit": {
+   "sources": [
+    "https://www.consumerfinance.gov/ask-cfpb/what-is-a-grace-period-en-47/",
+    "https://www.consumerfinance.gov/ask-cfpb/what-is-apr-en-47/",
+    "https://www.federalreserve.gov/releases/g19/Current/",
+    "https://www.pref.osaka.lg.jp/o110080/kashikin/kashikin_riyousha/riyou.html",
+    "https://www.pref.shizuoka.jp/kurashikankyo/shohiseikatsu/kashikin/1028425.html",
+    "https://www.fsa.go.jp/policy/kashikin/poster2026.pdf",
+    "https://www.pref.gifu.lg.jp/uploaded/attachment/489005.pdf"
+   ],
+   "flags": [
+    {
+     "where": "visual 10",
+     "claim": "legal aid line: 0570-078374",
+     "verdict": "unclear",
+     "why": "0570-078374 is the Hō Terasu Support Dial (法テラス・サポートダイヤル), listed on the FSA's 2026 multiple-debt campaign poster. Prefectural guides describe it as an operator line that gives information about the legal system and where to get advice; the free legal consultation itself (民事法律扶助) is income-tested and booked separately. Calling it a 'legal aid line' suggests it gives legal aid directly. (fsa.go.jp could not be fetched directly from here; confirmed through search-result text of the FSA poster and the Gifu prefecture guide.)",
+     "fix": "info line: 0570-078374",
+     "fix_ja": "",
+     "sources": [
+      "https://www.fsa.go.jp/policy/kashikin/poster2026.pdf",
+      "https://www.pref.gifu.lg.jp/uploaded/attachment/489005.pdf"
+     ]
+    }
+   ]
+  }
+ }
+}

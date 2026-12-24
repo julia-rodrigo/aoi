@@ -1,0 +1,49 @@
+{
+ "file": "xleft_9",
+ "role": "scholarly",
+ "answers": [
+  {
+   "id": "reference:x_gitbasics:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "I flagged this too. Wikipedia's Git article (checked Dec 2026) says git init creates a branch named master, and that Git will switch to main only from 3.0. The stable release it lists is still 2.x (December 2026), so 3.0 has not shipped. Adding one config line to the beat 2 visual is the smallest fix. It keeps visuals 4 and 6 and the main commands in beats 8 and 9 working. This is the shortest correct fix of the two: one terminal line, a short comment, and one optional short sentence. One small slip: the push command is in visual 9, not visual 10.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Git"
+   ]
+  },
+  {
+   "id": "official:x_gitbasics:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "Same problem, same fix: set init.defaultBranch main in beat 2, before git init in beat 3. Wikipedia's Git article confirms that a plain git init uses master and that 3.0 has not been released (stable release is still 2.x as of Dec 2026). This fix is correct but longer, because it rewrites the whole beat 2 text. The reference fix is shorter. Its comment '# name your first branch main, like GitHub' is enough, and it can be merged with this fix's opening sentence if wanted.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Git"
+   ]
+  },
+  {
+   "id": "reference:x_internet:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "TeleGeography's 2025 count of 570 in-service systems is confirmed. Its length figures are nearly 1.4 million km (early 2024) and just over 1.48 million km (2025), so 'over 1.5 million' overstates it a little. Other counters (ICPC, ITU) give about 1.7 million km, so a hedged 'about 1.5 million' fits all the sources. This is the shortest correct fix, since it changes one word. ('nearly' in the other fix is also correct.)",
+   "sources": [
+    "https://blog.telegeography.com/how-many-submarine-cables-are-there-anyway",
+    "https://www2.telegeography.com/submarine-cable-faqs-frequently-asked-questions",
+    "https://en.wikipedia.org/wiki/Submarine_communications_cable"
+   ]
+  },
+  {
+   "id": "official:x_internet:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "Correct: TeleGeography's 2025 total is just over 1.48 million km, which is slightly under 1.5 million. 'nearly 1.5 million' is accurate. The reference fix ('about 1.5 million', no 'early') is shorter, and it also holds up against the ICPC/ITU figure of about 1.7 million, so I prefer it. Either one is acceptable.",
+   "sources": [
+    "https://blog.telegeography.com/how-many-submarine-cables-are-there-anyway",
+    "https://www2.telegeography.com/submarine-cable-faqs-frequently-asked-questions"
+   ]
+  }
+ ]
+}

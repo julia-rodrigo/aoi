@@ -1,0 +1,37 @@
+{"file":"xleft_10","role":"scholarly","lessons":{
+ "x_compound":{
+  "sources":[
+   "https://en.wikipedia.org/wiki/Rule_of_72",
+   "https://news.web.nhk/newsweb/na/nd-20261218de93478",
+   "https://www.sangiin.go.jp/jpn/shiryo/chousa/rippou_chousa/backnumber/2026pdf/20261201144.pdf",
+   "https://aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995",
+   "https://ja.wikipedia.org/wiki/預金保険制度",
+   "https://www.watch.impress.co.jp/docs/news/2166191.html"
+  ],
+  "flags":[
+   {"where":"beat 6","claim":"By the rule of 72, that takes about 144 years to double.","verdict":"unclear","why":"72 / 0.5 = 144 is what the rule gives, but the rule is known to be less accurate away from typical 6-10% rates. At 0.5% the exact doubling time is ln2/ln1.005, about 139 years. Japanese ordinary deposit interest is worked out daily, which is close to continuous compounding, where 69-70 is the better numerator. As written, the sentence and the visual read as if 144 were the real answer.","fix":"By the rule of 72, that's roughly 144 years to double (the exact answer is about 139). Either way, it's a very long wait.","fix_ja":"72の法則だと、2倍になるまでだいたい144年(正確に計算すると約139年)。どちらにしても、とても長い時間がかかるんだ。","sources":["https://en.wikipedia.org/wiki/Rule_of_72"]},
+   {"where":"visual 6","claim":"144 / years to double at 0.5%","verdict":"unclear","why":"The stat card gives the rule-of-72 estimate as if it were the exact figure. With annual compounding the exact doubling time at 0.5% is about 139 years.","fix":"big: \"~140\", label: \"years to double at 0.5%\"","fix_ja":"","sources":["https://en.wikipedia.org/wiki/Rule_of_72"]}
+  ]},
+ "x_invest":{
+  "sources":[
+   "https://en.wikipedia.org/wiki/Index_fund",
+   "https://en.wikipedia.org/wiki/Nikkei_225",
+   "https://en.wikipedia.org/wiki/Dollar_cost_averaging",
+   "https://ja.wikipedia.org/wiki/少額投資非課税制度",
+   "https://www.dir.co.jp/report/research/law-research/tax/20260526_025774.html",
+   "https://www.npa.go.jp/bureau/safetylife/sos47/new-topics/260605/01.html"
+  ],
+  "flags":[
+   {"where":"visual 3","claim":"first for public: 1976","verdict":"unclear","why":"Bogle's First Index Investment Trust (later Vanguard 500) was set up on 31 December 1975 and offered to the public in 1976. It is widely called the first index fund for ordinary investors. But the Wikipedia history (citing its sources) names the Qualidex Fund (1970, tracking the Dow) as the first open-end index mutual fund open to retail investors. 'First' is disputed, while 'made index funds popular' is not.","fix":"Vanguard's 1976 fund made them popular","fix_ja":"","sources":["https://en.wikipedia.org/wiki/Index_fund"]},
+   {"where":"beat 5","claim":"Diversify: don't put all your eggs in one basket. Spread money across many companies, countries and types of assets. Spread it over time, too: investing a fixed amount every month buys more units when prices are low and fewer when high.","verdict":"unclear","why":"Each fact is right, but the beat never says what diversification cannot do. Finance textbooks note that spreading across many companies cuts company-specific risk but not market-wide risk, so a diversified portfolio still falls in a crash (see beat 7). Investing the same amount each month (dollar-cost averaging) smooths your average buying price, but research cited on the DCA page finds it does not reliably raise returns or remove risk compared with investing a lump sum. Since this is money education, the limit should be stated so it doesn't read as a safety promise.","fix":"Diversify: don't put all your eggs in one basket. Spread money across many companies, countries and types of assets. Spread it over time, too: investing a fixed amount every month buys more units when prices are low and fewer when high. Spreading out lowers the damage one bad choice can do, but it can't stop the whole market from falling.","fix_ja":"分散しよう。卵を1つのかごに盛らない、ってことだよ。たくさんの会社や国、いろいろな種類の資産にお金を分けるんだ。時間も分けよう。毎月同じ額を投資すると、安いときには多く、高いときには少なく買えるんだよ。分散すると1つの失敗のダメージは小さくなるけど、市場全体が下がるのはふせげないんだ。","sources":["https://en.wikipedia.org/wiki/Dollar_cost_averaging","https://en.wikipedia.org/wiki/Index_fund"]}
+  ]},
+ "x_credit":{
+  "sources":[
+   "https://ja.wikipedia.org/wiki/貸金業法",
+   "https://en.wikipedia.org/wiki/Credit_score_in_the_United_States",
+   "https://www.federalreserve.gov/releases/g19/HIST/cc_hist_tc_levels.html",
+   "https://www.gov.uk/options-for-paying-off-your-debts"
+  ],
+  "flags":[]
+ }
+}}

@@ -39442,5 +39442,203 @@
 "sec": "tech",
 "mod": "Make a game: how games work",
 "text": "Start small: a Pong or catch-the-coin game teaches loops, input and collisions. Godot's official docs include a free, step-by-step first 2D game. Finish one tiny game before dreaming big!"
+},
+{
+"key": "1e1e7599",
+"sec": "tech",
+"mod": "The command line: your first commands",
+"text": "Typing commands looks like movie hacker stuff, but it's really just a few short words. Let's learn the ones you'll use every day, and how to stay safe."
+},
+{
+"key": "bc04c127",
+"sec": "tech",
+"mod": "The command line: your first commands",
+"text": "A terminal is the window where you type. Inside it runs a shell, the program that reads each command and runs it. Most Linux systems use bash, Macs have used zsh since 2019, and Windows has PowerShell."
+},
+{
+"key": "56a5a76a",
+"sec": "tech",
+"mod": "The command line: your first commands",
+"text": "You are always inside one folder, called the working directory. Type pwd, short for print working directory, and press Enter to see where you are. You start in your home folder."
+},
+{
+"key": "fe8920ac",
+"sec": "tech",
+"mod": "The command line: your first commands",
+"text": "ls lists what's in the folder. Add -l for details like size and date, or -a to also show hidden files, whose names start with a dot. Extra options like these are called flags."
+},
+{
+"key": "9d2dfc5d",
+"sec": "tech",
+"mod": "The command line: your first commands",
+"text": "cd means change directory. cd Documents goes into a folder, cd .. goes up one level, and cd ~ (or just cd on its own) takes you home. A single dot means this folder."
+},
+{
+"key": "f3fc8719",
+"sec": "tech",
+"mod": "The command line: your first commands",
+"text": "mkdir makes a new folder, and mkdir -p builds a whole path of folders at once. touch creates an empty file, or just updates the time on a file that already exists."
+},
+{
+"key": "f02995d9",
+"sec": "tech",
+"mod": "The command line: your first commands",
+"text": "cp copies a file and mv moves it; mv is also how you rename. Use cp -r to copy a whole folder. Careful: both quietly replace a file with the same name, unless you add -i to be asked first."
+},
+{
+"key": "d24a810c",
+"sec": "tech",
+"mod": "The command line: your first commands",
+"text": "rm deletes files, and rm -r deletes a folder with everything inside. There's no recycle bin and no undo. So never run a command you don't understand, especially one copied from the internet."
+},
+{
+"key": "667b1a68",
+"sec": "tech",
+"mod": "The command line: your first commands",
+"text": "cat prints a whole file on the screen, which is great for short files. For long ones, use less: press Space for the next page, / to search, and q to quit."
+},
+{
+"key": "ab07a1d0",
+"sec": "tech",
+"mod": "The command line: your first commands",
+"text": "A few keys save tons of typing. Tab finishes a file or folder name, and pressing it twice shows the choices. The up arrow brings back earlier commands, and Ctrl+C stops a command that's running."
+},
+{
+"key": "78ab7e21",
+"sec": "tech",
+"mod": "The command line: your first commands",
+"text": "On Windows, PowerShell understands cd, dir, ls, cat and pwd too, as nicknames for its own commands like Get-ChildItem. The older Command Prompt uses dir, cd, copy, move and del instead."
+},
+{
+"key": "6f788875",
+"sec": "tech",
+"mod": "Git basics: saving your work",
+"text": "Git is like a save button with a time machine built in. Let's save snapshots, try ideas on branches and share your work on GitHub."
+},
+{
+"key": "1886666c",
+"sec": "tech",
+"mod": "Git basics: saving your work",
+"text": "Version control saves snapshots of your project as you go, so you can see what changed, go back to any earlier version, and work with others. Git is the most popular tool, created by Linus Torvalds in 2005."
+},
+{
+"key": "0ab4eaf7",
+"sec": "tech",
+"mod": "Git basics: saving your work",
+"text": "Before your first commit, tell Git who you are. It stamps your name and email on every snapshot you save. Also tell it to call your first branch main. You only need to do this once on each computer."
+},
+{
+"key": "09e8adfc",
+"sec": "tech",
+"mod": "Git basics: saving your work",
+"text": "A repository, or repo, is a project folder that Git watches. Run git init inside a folder to start one. Git makes a hidden .git folder, where the whole history is stored."
+},
+{
+"key": "a9310b9b",
+"sec": "tech",
+"mod": "Git basics: saving your work",
+"text": "git status is your best friend. It tells you which branch you're on, which files are new or changed, and what's ready to save. Run it whenever you're not sure."
+},
+{
+"key": "93ea9a93",
+"sec": "tech",
+"mod": "Git basics: saving your work",
+"text": "Saving takes two steps. First, git add puts changes in the staging area, like packing a box. Then git commit seals the box as a snapshot. git add . adds everything in the folder."
+},
+{
+"key": "48b1b1ea",
+"sec": "tech",
+"mod": "Git basics: saving your work",
+"text": "Commit with -m and a clear message that says what changed, like Add contact form. Future you and your teammates will read these, and messages like stuff or fix don't help anyone."
+},
+{
+"key": "db9eca2e",
+"sec": "tech",
+"mod": "Git basics: saving your work",
+"text": "git log shows your history, newest first: each commit's ID, author, date and message. Add --oneline for a short list. The ID is a long code called a hash, and its first few characters are enough."
+},
+{
+"key": "a7d3ead6",
+"sec": "tech",
+"mod": "Git basics: saving your work",
+"text": "A branch is a separate line of work, so you can try an idea while main stays safe. git switch -c makes a branch and moves you onto it. Older guides use git checkout -b, which does the same."
+},
+{
+"key": "f996ee0b",
+"sec": "tech",
+"mod": "Git basics: saving your work",
+"text": "A remote is a copy of your repo on a server, such as GitHub. git push uploads your commits there, and git pull brings down your teammates' changes. GitHub wants a token or SSH key, not your account password."
+},
+{
+"key": "d788facf",
+"sec": "tech",
+"mod": "Git basics: saving your work",
+"text": "List files Git should skip in a file called .gitignore, like logs or a .env file. Never commit passwords or API keys: old commits keep them even after you delete the file. If one slips out, change that key right away."
+},
+{
+"key": "e1e54001",
+"sec": "tech",
+"mod": "How the internet works",
+"text": "What really happens when you open a web page? Let's follow your request from your device, through routers and under the sea, and all the way back."
+},
+{
+"key": "90ad7e95",
+"sec": "tech",
+"mod": "How the internet works",
+"text": "The internet is a network of networks. Tens of thousands of networks, run by internet providers, companies and universities, link up and follow shared rules called protocols, so any device can reach any other."
+},
+{
+"key": "e8f17722",
+"sec": "tech",
+"mod": "How the internet works",
+"text": "Every device online has an IP address, a bit like a postal address. IPv4 addresses are four numbers from 0 to 255, about 4.3 billion in all. That's not enough, so newer IPv6 uses much longer ones."
+},
+{
+"key": "e8818280",
+"sec": "tech",
+"mod": "How the internet works",
+"text": "People prefer names to numbers, so DNS turns a name like example.com into an IP address. Your device asks a DNS resolver, often run by your provider, and remembers the answer for a while."
+},
+{
+"key": "717570b8",
+"sec": "tech",
+"mod": "How the internet works",
+"text": "Data travels in small pieces called packets, each labelled with where it's from and where it's going. Routers pass every packet along, hop by hop, toward its address. Packets can take different routes and get put back together at the end."
+},
+{
+"key": "ba41da8f",
+"sec": "tech",
+"mod": "How the internet works",
+"text": "Two delivery styles ride on top of IP. TCP checks that every packet arrives, in order, and resends lost ones: good for email and downloads. UDP just sends, without making sure packets arrive or resending lost ones, so it has less delay for games and video calls."
+},
+{
+"key": "d4d6adf4",
+"sec": "tech",
+"mod": "How the internet works",
+"text": "The web speaks HTTP. Your browser sends a request, like get me this page, and the web server answers with a status code and the page. 200 means OK, and 404 means not found."
+},
+{
+"key": "a559f4b5",
+"sec": "tech",
+"mod": "How the internet works",
+"text": "A web server is a computer that's always on, running software such as nginx or Apache that waits for requests. Big sites use thousands of servers in data centres, and CDNs keep copies near you so pages load faster."
+},
+{
+"key": "cec52a17",
+"sec": "tech",
+"mod": "How the internet works",
+"text": "HTTPS is HTTP with encryption, so nobody in between can read or change what you send. The padlock means the connection is private and the site owns that name. It doesn't prove the site is honest!"
+},
+{
+"key": "883a7f6a",
+"sec": "tech",
+"mod": "How the internet works",
+"text": "Most traffic between continents doesn't go by satellite. Over 99% runs through undersea fibre-optic cables, as pulses of light. TeleGeography counted about 570 cables in service in early 2025, together nearly 1.5 million kilometres long."
+},
+{
+"key": "f225be81",
+"sec": "tech",
+"mod": "How the internet works",
+"text": "Wi-Fi is a short-range radio link to a router, which connects to your provider by cable or fibre. Mobile data, like 4G and 5G, uses radio to reach your carrier's cell towers, so it works on the move."
 }
 ]

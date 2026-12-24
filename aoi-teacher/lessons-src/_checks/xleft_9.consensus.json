@@ -1,0 +1,379 @@
+{
+ "file": "xleft_9",
+ "agreed": [
+  {
+   "id": "reference:x_gitbasics:0",
+   "lesson": "x_gitbasics",
+   "where": "visual 4",
+   "claim": "On branch main",
+   "why": "Wikipedia's Git article: running git init creates a branch named \"master\"; GitHub and GitLab use \"main\", and Git itself only switches to main from the 3.0 release (expected around the end of 2026, no release found as of Dec 2026). So after the plain git init in beat 3, git status says \"On branch master\" and the first commit prints \"[master (root-commit) ...]\" (visual 6); git push -u origin main in visual 10 would then fail. The coordinator's test run (Git 2.43, clean config) shows the same. Easiest fix is a config line in beat 2, not a change to visuals 4/6/10.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Keep visuals 4, 6 and 10 as they are, and add to the beat 2 visual: $ git config --global init.defaultBranch main  (# name your first branch main, like GitHub). Beat 2 text can add: \"Also tell Git to call your first branch main, like GitHub does.\"",
+     "fix_ja": "それから、最初のブランチの名前をメインにするよう、ギットに教えておこう。ギットハブと同じだよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Add one line to the beat 2 visual, after the two user settings: $ git config --global init.defaultBranch main, with the comment # new repos start on main (Git's own default is still master). Beat 2 text: Before your first commit, tell Git who you are, and ask new projects to start on a branch called main. It stamps your name and email on every snapshot you save. You only need to do this once on each computer.",
+     "fix_ja": "最初のコミットの前に、ギットにきみがだれなのかを教えて、新しいプロジェクトがメインというブランチで始まるように設定しよう。保存するスナップショットの1つ1つに、名前とメールアドレスがつくんだ。これはパソコンごとに1回だけでいいよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Keep the output, but add a line to the beat 2 visual: $ git config --global init.defaultBranch main, with the note # call your first branch main. (See the beat 2 fix.)",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:x_internet:0",
+   "lesson": "x_internet",
+   "where": "beat 9",
+   "claim": "together over 1.5 million kilometres long",
+   "why": "The 570 in-service cables (TeleGeography, February 2025) checks out, but TeleGeography's own length figures are nearly 1.4 million km (early 2024) and just over 1.48 million km (early 2025), so \"over 1.5 million\" overstates it slightly. (TeleGeography pages are blocked here; figures come from search-result text.) \"About 1.5 million\" is safe.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "TeleGeography counted about 570 cables in service in 2025, together about 1.5 million kilometres long.",
+     "fix_ja": "テレジオグラフィーによると、2025年には約570本のケーブルが使われていて、全部合わせると約150万キロメートルもあるんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "TeleGeography counted about 570 cables in service in early 2025, together nearly 1.5 million kilometres long.",
+     "fix_ja": "テレジオグラフィーによると、2025年のはじめには約570本のケーブルが使われていて、全部合わせると150万キロメートル近くもあるんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Over 99% runs through undersea fibre-optic cables, as pulses of light. TeleGeography counted about 570 cables in service in early 2025, together nearly 1.5 million kilometres long.",
+     "fix_ja": "99パーセント以上が、海の底の光ファイバーケーブルを、光の点滅として通っているよ。テレジオグラフィーによると、2025年のはじめには約570本のケーブルが使われていて、全部合わせると150万キロメートル近くもあるんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:x_gitbasics:0",
+   "lesson": "x_gitbasics",
+   "where": "visual 4",
+   "claim": "On branch main",
+   "why": "Git's own documentation (git-init, init.defaultBranch) says a new repository starts on a branch named 'master' unless init.defaultBranch is set; the switch to 'main' is listed on git-scm's BreakingChanges page for Git 3.0, which has no release date and has not shipped. A test run in this container (Git 2.43.0, clean config) printed a hint, then 'On branch master' and '[master (root-commit) ...]', and 'git switch main' failed with 'invalid reference: main'. Only GitHub/GitLab create 'main' for repos made on their sites. So the outputs in visuals 4 and 6 ('[main (root-commit) 3f2a1c9]'), and the commands 'git switch main' (visual 8) and 'git push -u origin main' (visual 9), do not work as shown unless the learner sets the default first. Note the 'Initialized empty Git repository' line in visual 3 is right.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Keep visuals 4, 6 and 10 as they are, and add to the beat 2 visual: $ git config --global init.defaultBranch main  (# name your first branch main, like GitHub). Beat 2 text can add: \"Also tell Git to call your first branch main, like GitHub does.\"",
+     "fix_ja": "それから、最初のブランチの名前をメインにするよう、ギットに教えておこう。ギットハブと同じだよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Add one line to the beat 2 visual, after the two user settings: $ git config --global init.defaultBranch main, with the comment # new repos start on main (Git's own default is still master). Beat 2 text: Before your first commit, tell Git who you are, and ask new projects to start on a branch called main. It stamps your name and email on every snapshot you save. You only need to do this once on each computer.",
+     "fix_ja": "最初のコミットの前に、ギットにきみがだれなのかを教えて、新しいプロジェクトがメインというブランチで始まるように設定しよう。保存するスナップショットの1つ1つに、名前とメールアドレスがつくんだ。これはパソコンごとに1回だけでいいよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Keep the output, but add a line to the beat 2 visual: $ git config --global init.defaultBranch main, with the note # call your first branch main. (See the beat 2 fix.)",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:x_internet:0",
+   "lesson": "x_internet",
+   "where": "beat 9",
+   "claim": "TeleGeography counted about 570 cables in service in 2025, together over 1.5 million kilometres long.",
+   "why": "TeleGeography's own early-2025 count is 570 cables in service, but it puts their total length at 'over 1.48 million kilometers', which is just under 1.5 million, not over it. (The ITU, a UN agency, gives a different methodology: about 500 cables over 1.7 million km, so the figures depend on who counts; the 'over 99%' share is confirmed by ITU and the ICPC.) The fetch of TeleGeography and ITU pages was blocked here; their wording was confirmed through search-result text.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "TeleGeography counted about 570 cables in service in 2025, together about 1.5 million kilometres long.",
+     "fix_ja": "テレジオグラフィーによると、2025年には約570本のケーブルが使われていて、全部合わせると約150万キロメートルもあるんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "TeleGeography counted about 570 cables in service in early 2025, together nearly 1.5 million kilometres long.",
+     "fix_ja": "テレジオグラフィーによると、2025年のはじめには約570本のケーブルが使われていて、全部合わせると150万キロメートル近くもあるんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Over 99% runs through undersea fibre-optic cables, as pulses of light. TeleGeography counted about 570 cables in service in early 2025, together nearly 1.5 million kilometres long.",
+     "fix_ja": "99パーセント以上が、海の底の光ファイバーケーブルを、光の点滅として通っているよ。テレジオグラフィーによると、2025年のはじめには約570本のケーブルが使われていて、全部合わせると150万キロメートル近くもあるんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:x_cmdline:0",
+   "lesson": "x_cmdline",
+   "where": "visual 9",
+   "claim": "clear",
+   "why": "The panel is titled 'Handy keys', but clear is a command you type and then press Enter. It is not a key. In bash and zsh the matching shortcut is Ctrl+L, and PowerShell's Clear-Host has the aliases cls and clear. Everything else in the lesson matches its sources: zsh became the macOS default in Catalina (2019), cd with nothing after it goes home, rm cannot be undone, and PowerShell has the aliases ls, dir, cat, pwd, cp, copy and so on.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "clear is a command, not a key. Wikipedia's GNU Readline article lists 'Ctrl+l: Clears the screen content (equivalent to the command clear)'. 'clear or Ctrl+L' is short and fits the 'Handy keys' panel."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "'clear wipes the screen' is true, but the panel is titled 'Handy keys' and clear is a typed command. GNU Readline (used by bash) binds Ctrl+L to clear the screen, 'equivalent to the command clear'. zsh and PowerShell's PSReadLine do the same. 'clear or Ctrl+L' is short, correct and fits the panel. This is a minor fix."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Row label: \"clear or Ctrl+L\" | \"wipes the screen\"",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:x_gitbasics:0",
+   "lesson": "x_gitbasics",
+   "where": "visual 4",
+   "claim": "On branch main",
+   "why": "In Git 2.x a plain git init with no settings creates a branch named master and prints a hint. The coordinator's test with Git 2.43 showed 'On branch master' and '[master (root-commit) ...]'. Git plans to switch the default to main in Git 3.0. Wikipedia says that release is 'expected by the end of 2026', and the stable line is still 2.x. GitHub and GitLab already use main for repos made on their sites. So beats 4 and 6 (and 'main' in beat 8) only show main if the learner sets init.defaultBranch, and the lesson never shows that step.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Keep visuals 4, 6 and 10 as they are, and add to the beat 2 visual: $ git config --global init.defaultBranch main  (# name your first branch main, like GitHub). Beat 2 text can add: \"Also tell Git to call your first branch main, like GitHub does.\"",
+     "fix_ja": "それから、最初のブランチの名前をメインにするよう、ギットに教えておこう。ギットハブと同じだよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Add one line to the beat 2 visual, after the two user settings: $ git config --global init.defaultBranch main, with the comment # new repos start on main (Git's own default is still master). Beat 2 text: Before your first commit, tell Git who you are, and ask new projects to start on a branch called main. It stamps your name and email on every snapshot you save. You only need to do this once on each computer.",
+     "fix_ja": "最初のコミットの前に、ギットにきみがだれなのかを教えて、新しいプロジェクトがメインというブランチで始まるように設定しよう。保存するスナップショットの1つ1つに、名前とメールアドレスがつくんだ。これはパソコンごとに1回だけでいいよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Keep the output, but add a line to the beat 2 visual: $ git config --global init.defaultBranch main, with the note # call your first branch main. (See the beat 2 fix.)",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:x_gitbasics:1",
+   "lesson": "x_gitbasics",
+   "where": "beat 2",
+   "claim": "Before your first commit, tell Git who you are. It stamps your name and email on every snapshot you save. You only need to do this once on each computer.",
+   "why": "This is the setup step the later 'main' examples depend on. Without init.defaultBranch, Git 2.x names the first branch master.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same basis as the two flags above (Wikipedia Git: git init creates master unless configured). This beat 2 text is shorter and changes less than the official version, and its ja matches the English. Prefer this one."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The beat 2 text needs the matching sentence for the new config line. This fix is correct and comes with a complete ja; it is shorter than mine and about the same length as reference's ('Also tell Git to call your first branch main, like GitHub does'), which is also correct. Prefer this one because its ja replaces the whole beat."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Before your first commit, tell Git who you are. It stamps your name and email on every snapshot you save. Also tell it to call your first branch main. You only need to do this once on each computer.",
+     "fix_ja": "最初のコミットの前に、ギットにきみがだれなのかを教えてあげよう。保存するスナップショットの1つ1つに、名前とメールアドレスがつくんだ。最初のブランチの名前をメインにする設定もしておこうね。これはパソコンごとに1回だけでいいよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:x_internet:0",
+   "lesson": "x_internet",
+   "where": "beat 5",
+   "claim": "UDP just sends without checking, so it's quicker for games and video calls.",
+   "why": "UDP does carry a checksum, so damaged data can be spotted. What it skips is the handshake, confirming that packets arrived, putting them in order, and resending lost ones. Real-time apps pick it because waiting for resent packets would add delay. The TCP half of the beat is correct.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia's UDP article says 'UDP provides integrity verification (via checksum)' but 'no guarantees ... for message delivery'. Real-time apps use it because 'dropping packets is preferable to waiting for packets delayed due to retransmission'. So 'without checking' is wrong in a small way, and the fix and its ja are correct."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "RFC 768 UDP has a checksum for data integrity (optional in IPv4, mandatory in most IPv6 cases). What it does not do is guarantee delivery, keep order or resend. So 'without checking' is misleading. The proposed wording and ja are accurate."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "UDP just sends, without making sure packets arrive or resending lost ones, so it has less delay for games and video calls.",
+     "fix_ja": "UDPは、届いたか確かめたり送り直したりしないでただ送るから、遅れが少なくて、ゲームやビデオ通話に向いているよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:x_internet:1",
+   "lesson": "x_internet",
+   "where": "visual 5",
+   "claim": "email, downloads, web | no checking",
+   "why": "HTTP/3 runs over QUIC, which is built on UDP and adds its own resending. As of July 2026 about 40% of the top 10 million websites support it, so 'web' is no longer TCP only. 'no checking' has the same checksum problem as beat 5.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia's HTTP/3 article says that as of July 2026 about 40% of the top 10 million websites support HTTP/3, which runs over QUIC on UDP. So 'web' is not TCP-only. UDP also has a checksum. 'most web' and 'no delivery check' are short and correct. Skip the optional extra 'HTTP/3 via QUIC' to keep the labels short."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "HTTP/3 (RFC 9114) runs over QUIC on UDP and is supported by about 40% of the top 10 million websites (July 2026), so the web is no longer TCP-only. Most web traffic still uses HTTP/1.1 and HTTP/2 over TCP, so 'most web' is right. 'no delivery check' avoids the checksum problem. Both labels stay short. Skip the optional 'HTTP/3 via QUIC' row to keep the panel short."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "TCP: \"email, downloads, most web\"; UDP: \"no delivery check\" (UDP could also list \"HTTP/3 via QUIC\")",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:x_internet:2",
+   "lesson": "x_internet",
+   "where": "quiz 3",
+   "claim": "UDP: it's quicker because it doesn't check",
+   "why": "Same as beat 5: UDP has a checksum. The real reason it suits calls is that it doesn't wait to resend lost packets.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia's UDP article says UDP has a checksum and is used in real-time apps because it has no retransmission delays. 'UDP: it doesn't wait to resend lost packets' is short, correct, and still contrasts with the TCP option."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same checksum issue as beat 5. The real reason UDP suits live calls is that it does not wait for lost packets to be resent. 'UDP: it doesn't wait to resend lost packets' is accurate and short."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "UDP: it doesn't wait to resend lost packets",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:x_internet:4",
+   "lesson": "x_internet",
+   "where": "beat 9",
+   "claim": "together over 1.5 million kilometres long",
+   "why": "TeleGeography's count of about 570 in-service cables (February 2025) is confirmed. For length, its FAQ gave nearly 1.4 million km in service as of early 2024, and a reported mid-2025 TeleGeography estimate is about 1.48 million km. Neither reaches 'over 1.5 million'. Other bodies (ICPC) give higher totals, but the beat credits TeleGeography. The 99% figure is fine: Scientific American and Wikipedia give 99% of data across the oceans.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "TeleGeography counted about 570 cables in service in 2025, together about 1.5 million kilometres long.",
+     "fix_ja": "テレジオグラフィーによると、2025年には約570本のケーブルが使われていて、全部合わせると約150万キロメートルもあるんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "TeleGeography counted about 570 cables in service in early 2025, together nearly 1.5 million kilometres long.",
+     "fix_ja": "テレジオグラフィーによると、2025年のはじめには約570本のケーブルが使われていて、全部合わせると150万キロメートル近くもあるんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Over 99% runs through undersea fibre-optic cables, as pulses of light. TeleGeography counted about 570 cables in service in early 2025, together nearly 1.5 million kilometres long.",
+     "fix_ja": "99パーセント以上が、海の底の光ファイバーケーブルを、光の点滅として通っているよ。テレジオグラフィーによると、2025年のはじめには約570本のケーブルが使われていて、全部合わせると150万キロメートル近くもあるんだ。",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "id": "scholarly:x_internet:3",
+   "lesson": "x_internet",
+   "where": "beat 8",
+   "claim": "HTTPS is HTTP with encryption, so nobody in between can read or change what you send.",
+   "why": "HTTPS hides and protects the content of the page, the URL path, headers and cookies, and it exposes any tampering. Onlookers can still see the server's IP address and often its domain name, so they can tell which site you visit. 'The padlock... It doesn't prove the site is honest' is correct. (The certificate shows the site controls that domain name.)",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia's HTTPS article says eavesdroppers 'can infer the IP address and port number of the web server, and sometimes even the domain name ... but not the rest of the URL'. So 'nobody in between can read ... what you send' needs the caveat. The fix and its ja are correct, and 'controls that name' fits what a certificate shows."
+    },
+    {
+     "role": "official",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The claim is about 'what you send', meaning the content. TLS really does stop eavesdroppers from reading it, and any change in transit is detected and rejected. Wikipedia's HTTPS article (citing the TLS RFCs) says it protects 'against eavesdropping and tampering'. It is true that onlookers can still see the server's IP address and often the domain name (SNI), but the beat never claims that is hidden. The original is right for this level. Changing 'owns that name' to 'controls that name' would be slightly more precise (DV certificates prove control of the domain), but that is optional and the proposed fix makes the beat much longer."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "HTTPS is HTTP with encryption, so nobody in between can read or secretly change what you send, though they can still see which site you visit. The padlock means the connection is private and the site controls that name. It doesn't prove the site is honest!",
+     "fix_ja": "HTTPSは、暗号化されたHTTPだよ。だから途中でだれかが、送った内容を読んだり、こっそり変えたりできないんだ。でも、どのサイトを見ているかはわかっちゃうよ。かぎのマークは、通信が守られていて、サイトがその名前を管理しているっていう意味。でも、サイトが正直だという証明じゃないよ!",
+     "why": ""
+    }
+   ]
+  }
+ ]
+}

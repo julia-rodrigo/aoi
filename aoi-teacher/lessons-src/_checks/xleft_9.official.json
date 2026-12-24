@@ -1,0 +1,71 @@
+{
+ "file": "xleft_9",
+ "role": "official",
+ "lessons": {
+  "x_cmdline": {
+   "sources": [
+    "https://support.apple.com/fr-afri/102360",
+    "https://support.apple.com/zh-hk/102360",
+    "https://www.gnu.org/software/coreutils/manual/html_node/cp-invocation.html",
+    "https://www.gnu.org/software/coreutils/manual/html_node/touch-invocation.html",
+    "https://www.gnu.org/software/bash/manual/html_node/Bourne-Shell-Builtins.html",
+    "https://learn.microsoft.com/en-us/powershell/scripting/learn/shell/using-aliases",
+    "https://learn.microsoft.com/powershell/module/microsoft.powershell.core/about/about_aliases"
+   ],
+   "flags": []
+  },
+  "x_gitbasics": {
+   "sources": [
+    "https://git-scm.com/docs/git-init",
+    "https://git-scm.com/docs/BreakingChanges.html",
+    "https://en.wikipedia.org/wiki/Git",
+    "https://github.com/git/git/commit/e83c5163316f89bfbde7d9ab23ca2e25604af290",
+    "https://github.blog/2020-12-15-token-authentication-requirements-for-git-operations/",
+    "https://github.blog/changelog/2021-08-12-git-password-authentication-is-shutting-down/"
+   ],
+   "flags": [
+    {
+     "where": "visual 4",
+     "claim": "On branch main",
+     "verdict": "wrong",
+     "why": "Git's own documentation (git-init, init.defaultBranch) says a new repository starts on a branch named 'master' unless init.defaultBranch is set; the switch to 'main' is listed on git-scm's BreakingChanges page for Git 3.0, which has no release date and has not shipped. A test run in this container (Git 2.43.0, clean config) printed a hint, then 'On branch master' and '[master (root-commit) ...]', and 'git switch main' failed with 'invalid reference: main'. Only GitHub/GitLab create 'main' for repos made on their sites. So the outputs in visuals 4 and 6 ('[main (root-commit) 3f2a1c9]'), and the commands 'git switch main' (visual 8) and 'git push -u origin main' (visual 9), do not work as shown unless the learner sets the default first. Note the 'Initialized empty Git repository' line in visual 3 is right.",
+     "fix": "Add one line to the beat 2 visual, after the two user settings: $ git config --global init.defaultBranch main, with the comment # new repos start on main (Git's own default is still master). Beat 2 text: Before your first commit, tell Git who you are, and ask new projects to start on a branch called main. It stamps your name and email on every snapshot you save. You only need to do this once on each computer.",
+     "fix_ja": "最初のコミットの前に、ギットにきみがだれなのかを教えて、新しいプロジェクトがメインというブランチで始まるように設定しよう。保存するスナップショットの1つ1つに、名前とメールアドレスがつくんだ。これはパソコンごとに1回だけでいいよ。",
+     "sources": [
+      "https://git-scm.com/docs/git-init",
+      "https://git-scm.com/docs/BreakingChanges.html",
+      "https://en.wikipedia.org/wiki/Git"
+     ]
+    }
+   ]
+  },
+  "x_internet": {
+   "sources": [
+    "https://www.itu.int/en/mediacentre/backgrounders/pages/submarine-cable-resilience.aspx",
+    "https://www.itu.int/en/mediacentre/Pages/PR-2024-11-29-advisory-body-submarine-cable-resilience.aspx",
+    "https://blog.telegeography.com/how-many-submarine-cables-are-there-anyway",
+    "https://blog.chromium.org/2023/05/an-update-on-lock-icon.html",
+    "https://www.rfc-editor.org/rfc/rfc5737",
+    "https://www.rfc-editor.org/rfc/rfc3849",
+    "https://en.wikipedia.org/wiki/IPv4",
+    "https://en.wikipedia.org/wiki/IPv6",
+    "https://en.wikipedia.org/wiki/Reserved_IP_addresses",
+    "https://en.wikipedia.org/wiki/Autonomous_system_(Internet)"
+   ],
+   "flags": [
+    {
+     "where": "beat 9",
+     "claim": "TeleGeography counted about 570 cables in service in 2025, together over 1.5 million kilometres long.",
+     "verdict": "wrong",
+     "why": "TeleGeography's own early-2025 count is 570 cables in service, but it puts their total length at 'over 1.48 million kilometers', which is just under 1.5 million, not over it. (The ITU, a UN agency, gives a different methodology: about 500 cables over 1.7 million km, so the figures depend on who counts; the 'over 99%' share is confirmed by ITU and the ICPC.) The fetch of TeleGeography and ITU pages was blocked here; their wording was confirmed through search-result text.",
+     "fix": "TeleGeography counted about 570 cables in service in early 2025, together nearly 1.5 million kilometres long.",
+     "fix_ja": "テレジオグラフィーによると、2025年のはじめには約570本のケーブルが使われていて、全部合わせると150万キロメートル近くもあるんだ。",
+     "sources": [
+      "https://blog.telegeography.com/how-many-submarine-cables-are-there-anyway",
+      "https://www.itu.int/en/mediacentre/backgrounders/pages/submarine-cable-resilience.aspx"
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "file": "xleft_8",
+ "role": "reference",
+ "lessons": {
+  "x_quakes": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ring_of_Fire",
+    "https://ja.wikipedia.org/wiki/環太平洋火山帯",
+    "https://ja.wikipedia.org/wiki/地震",
+    "https://en.wikipedia.org/wiki/Plate_tectonics",
+    "https://en.wikipedia.org/wiki/2011_Tōhoku_earthquake_and_tsunami",
+    "https://ja.wikipedia.org/wiki/東北地方太平洋沖地震",
+    "https://ja.wikipedia.org/wiki/東日本大震災",
+    "https://en.wikipedia.org/wiki/Japan_Meteorological_Agency_seismic_intensity_scale",
+    "https://en.wikipedia.org/wiki/Moment_magnitude_scale",
+    "https://en.wikipedia.org/wiki/Tsunami",
+    "https://ja.wikipedia.org/wiki/津波警報"
+   ],
+   "flags": [
+    {
+     "where": "visual 8",
+     "claim": "≤30 min — huge waves reach the coast",
+     "verdict": "unclear",
+     "why": "The 14:49 first major tsunami warning and the 22,000+ figure (22,332 dead or missing incl. disaster-related deaths) check out. But the earliest recorded tsunami maxima were 15:12 to 15:21, 26 to 35 minutes after the quake (Ofunato 15:18, Kamaishi 15:21, Miyako 15:26), and the Sendai plain was hit later still. 'Within 30 minutes' is not supported and could suggest a fixed safe window.",
+     "fix": "~30 min — the first huge waves hit Iwate and Miyagi",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/2011_Tōhoku_earthquake_and_tsunami",
+      "https://ja.wikipedia.org/wiki/東北地方太平洋沖地震"
+     ]
+    }
+   ]
+  },
+  "x_volcano": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Magma",
+    "https://en.wikipedia.org/wiki/Lava",
+    "https://en.wikipedia.org/wiki/Ring_of_Fire",
+    "https://en.wikipedia.org/wiki/Mauna_Loa",
+    "https://en.wikipedia.org/wiki/Shield_volcano",
+    "https://en.wikipedia.org/wiki/Stratovolcano",
+    "https://en.wikipedia.org/wiki/Mount_Aso",
+    "https://en.wikipedia.org/wiki/Hōei_eruption",
+    "https://ja.wikipedia.org/wiki/宝永大噴火",
+    "https://ja.wikipedia.org/wiki/活火山",
+    "https://ja.wikipedia.org/wiki/噴火警戒レベル",
+    "https://en.wikipedia.org/wiki/Pyroclastic_flow",
+    "https://en.wikipedia.org/wiki/Mount_Unzen",
+    "https://en.wikipedia.org/wiki/2014_Mount_Ontake_eruption",
+    "https://en.wikipedia.org/wiki/Volcanic_ash",
+    "https://ja.wikipedia.org/wiki/温泉",
+    "https://en.wikipedia.org/wiki/Onsen",
+    "https://www.env.go.jp/nature/onsen/pdf/6-7_p_1.pdf"
+   ],
+   "flags": [
+    {
+     "where": "beat 2",
+     "claim": "Japan's magma comes from water. The Pacific Plate carries seawater down as it sinks.",
+     "verdict": "unclear",
+     "why": "Japan's volcanoes form from the subduction of both the Pacific Plate and the Philippine Sea Plate. Kyushu volcanoes in this lesson, such as Aso and Unzen, sit above the Philippine Sea Plate, so naming only the Pacific Plate is incomplete. The ~100 km depth is fine (Wikipedia's Magma article gives wet mantle melting at about 100 km).",
+     "fix": "Japan's magma comes from water. The ocean plates, the Pacific and Philippine Sea plates, carry seawater down as they sink.",
+     "fix_ja": "日本のマグマは、水のおかげでできるんだ。海のプレートの太平洋プレートとフィリピン海プレートは、海の水をつれて沈んでいくよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Ring_of_Fire",
+      "https://en.wikipedia.org/wiki/Magma"
+     ]
+    },
+    {
+     "where": "visual 2",
+     "claim": "1  Plate sinks — the Pacific Plate carries seawater down",
+     "verdict": "unclear",
+     "why": "Same point as beat 2: the Philippine Sea Plate also feeds Japan's volcanoes (Kyushu).",
+     "fix": "1  Plates sink — ocean plates carry seawater down",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Ring_of_Fire"
+     ]
+    }
+   ]
+  },
+  "x_weather": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Water_distribution_on_Earth",
+    "https://en.wikipedia.org/wiki/Cloud",
+    "https://ja.wikipedia.org/wiki/積乱雲",
+    "https://en.wikipedia.org/wiki/Weather_front",
+    "https://ja.wikipedia.org/wiki/前線_(気象)",
+    "https://ja.wikipedia.org/wiki/梅雨",
+    "https://ja.wikipedia.org/wiki/台風",
+    "https://ja.wikipedia.org/wiki/等圧線"
+   ],
+   "flags": [
+    {
+     "where": "visual 2",
+     "claim": "Low (strato-) — stratus, stratocumulus",
+     "verdict": "unclear",
+     "why": "In cloud names strato- means layered, not low (the beat itself says so correctly). Wikipedia's Cloud article notes low-level clouds have no height prefix, and 'stratus' also appears in cirrostratus, altostratus and nimbostratus, so this heading teaches the wrong meaning.",
+     "fix": "Low — stratus, stratocumulus",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Cloud"
+     ]
+    },
+    {
+     "where": "beat 7",
+     "claim": "Most of Japan gets it from early June to mid-July",
+     "verdict": "unclear",
+     "why": "JMA normals (1991-2020) quoted in Wikipedia: the rainy season ends around 15 July in southern Kyushu, around 19 July from northern Kyushu to Kantō, 23 July in Hokuriku, 24 July in southern Tōhoku and 28 July in northern Tōhoku. For much of Honshu that is mid-to-late July. (Okinawa ~10 May, about a month earlier, and no tsuyu in Hokkaido and Ogasawara are correct.)",
+     "fix": "Most of Japan gets it from early June to mid or late July, and Okinawa about a month earlier.",
+     "fix_ja": "日本の多くの地域では6月上旬から7月中旬〜下旬ごろ、沖縄はそれより1か月ほど早いんだ。",
+     "sources": [
+      "https://ja.wikipedia.org/wiki/梅雨"
+     ]
+    },
+    {
+     "where": "visual 7",
+     "claim": "Mid-Jul — most of Honshu: tsuyu ends",
+     "verdict": "unclear",
+     "why": "Normal end dates are about 19 July for Kantō to Chūgoku and 23 to 28 July for Hokuriku and Tōhoku, so mid-to-late July.",
+     "fix": "Late Jul — most of Honshu: tsuyu ends (about 19-28 July)",
+     "fix_ja": "",
+     "sources": [
+      "https://ja.wikipedia.org/wiki/梅雨"
+     ]
+    }
+   ]
+  }
+ }
+}

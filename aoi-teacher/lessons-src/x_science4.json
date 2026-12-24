@@ -1,0 +1,955 @@
+{
+ "append_to": "SCIENCE",
+ "append_sec": "science",
+ "lessons": [
+  {
+   "id": "x_climate",
+   "ch": "",
+   "title": "Climate change: what the science says",
+   "icon": "globe",
+   "blurb": "Let's look calmly at what scientists actually know about climate change: why it happens, what it is doing, and what helps.",
+   "blurb_ja": "気候変動について、科学者がほんとうにわかっていることを、落ち着いて見ていこうね。なぜ起きるのか、何が起きているのか、そして何が役に立つのかだよ。",
+   "beats": [
+    {
+     "text": "Sunlight warms the ground, and the ground gives off heat. Gases like water vapour, carbon dioxide and methane hold some of that heat in. Without this natural greenhouse effect, Earth would average about minus 18 °C instead of about 15 °C.",
+     "ja": "太陽の光が地面をあたため、地面は熱を出すよ。水蒸気や二酸化炭素、メタンといったガスが、その熱の一部をつかまえておくんだ。この自然の温室効果がなかったら、地球の平均気温は約15度じゃなくて、約マイナス18度になってしまうんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "33 °C",
+      "label": "warmth from the greenhouse effect",
+      "sub": "about -18 °C without it, about 15 °C with it",
+      "emo": "🌍",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "So the greenhouse effect itself is good for life. The problem is the extra part. Burning coal, oil and gas adds more carbon dioxide, which thickens the blanket, so a little more heat stays near the surface every year.",
+     "ja": "だから、温室効果そのものは生き物にとって大切なんだ。問題は「上乗せ」の分だよ。石炭や石油、ガスを燃やすと二酸化炭素がふえて、毛布が厚くなるみたいに、毎年少しずつ多くの熱が地表の近くに残るんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Natural",
+      "l1": [
+       "keeps Earth livable",
+       "about 15 °C average",
+       "balanced for ages"
+      ],
+      "t2": "Enhanced",
+      "l2": [
+       "extra CO2 from fuels",
+       "thicker heat blanket",
+       "slow, steady warming"
+      ]
+     }
+    },
+    {
+     "text": "Before the Industrial Revolution, the air held about 280 parts per million of carbon dioxide. At Mauna Loa in Hawaii, the 2024 yearly average was about 425 ppm, and in May 2025 the monthly reading passed 430 ppm for the first time.",
+     "ja": "産業革命の前、空気中の二酸化炭素は約280ppmだったよ。ハワイのマウナロア観測所では、2024年の年平均が約425ppmになったんだ。そして2025年5月には、月平均がはじめて430ppmをこえたんだよ。",
+     "visual": {
+      "type": "bars",
+      "title": "CO2 in the air (ppm)",
+      "rows": [
+       [
+        "Before 1750",
+        280,
+        "#8d98b3",
+        "about 280"
+       ],
+       [
+        "1958, Mauna Loa",
+        315,
+        "#5cc8ff",
+        "about 315"
+       ],
+       [
+        "2024 average",
+        425,
+        "#ffd166",
+        "about 425"
+       ],
+       [
+        "May 2025 peak",
+        430,
+        "#ef476f",
+        "over 430"
+       ]
+      ],
+      "foot": "NOAA; Mauna Loa Observatory, Hawaii"
+     }
+    },
+    {
+     "text": "That is about 50 percent more than before industry. Air bubbles trapped in ancient ice show that through the ice age cycles of the last 800,000 years, carbon dioxide stayed below about 300 ppm. Today's level is far outside that range.",
+     "ja": "これは産業革命の前より約50パーセントも多いんだ。古い氷の中に閉じこめられた空気の泡を調べると、過去80万年の氷期のくり返しのあいだ、二酸化炭素は約300ppmより下だったことがわかるよ。今の量は、その範囲を大きくこえているんだ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "800k yr",
+        "ice ages: CO2 under about 300"
+       ],
+       [
+        "1750s",
+        "industry begins, about 280"
+       ],
+       [
+        "1958",
+        "Keeling starts Mauna Loa record"
+       ],
+       [
+        "2024",
+        "yearly average about 425"
+       ],
+       [
+        "2025",
+        "May monthly passes 430"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "How much warmer is Earth? The IPCC, the UN's climate science panel, reported in 2021 that 2011 to 2020 averaged about 1.1 °C above 1850 to 1900. It said human activity has clearly caused this warming.",
+     "ja": "地球はどれくらいあたたかくなったのかな？国連の気候科学の会議、IPCCは2021年に、2011年から2020年の平均気温が、1850年から1900年より約1.1度高かったと報告したよ。そして、この温暖化は人間の活動が原因だと、はっきり述べたんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "1.1 °C",
+      "label": "warming, 2011-2020 vs 1850-1900",
+      "sub": "IPCC Sixth Assessment Report, 2021",
+      "emo": "🌡️",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "The WMO found that 2024 was about 1.55 °C above pre-industrial times, the first calendar year above 1.5 °C. The Paris goal is about the long-term average over decades, so one hot year does not mean it has failed. It is a warning sign.",
+     "ja": "世界気象機関は、2024年が産業革命前より約1.55度高く、はじめて1.5度をこえた年だったと発表したよ。パリ協定の目標は何十年もの長い平均のことだから、1年暑かっただけで失敗というわけじゃないんだ。でも、注意のサインなんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "2024 alone",
+      "l1": [
+       "about 1.55 °C",
+       "first year over 1.5",
+       "a single year"
+      ],
+      "t2": "Paris 1.5 goal",
+      "l2": [
+       "long-term average",
+       "measured over decades",
+       "still a warning"
+      ]
+     }
+    },
+    {
+     "text": "Where does the extra carbon come from? Mostly from burning coal, oil and gas for power, cars, factories and heating. Cutting down forests adds more, because trees store carbon. Farming and gas leaks add methane, another heat-trapping gas.",
+     "ja": "上乗せされた炭素はどこから来るのかな？いちばん多いのは、電気や車、工場、暖房のために石炭や石油、ガスを燃やすことだよ。木は炭素をためこんでいるから、森を切るとさらにふえるんだ。農業やガスもれからは、熱をためるもう1つのガス、メタンも出るよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Main sources",
+      "rows": [
+       [
+        "Fossil fuels",
+        "coal, oil, gas: the biggest share",
+        "#ef476f"
+       ],
+       [
+        "Deforestation",
+        "stored carbon released from trees",
+        "#06d6a0"
+       ],
+       [
+        "Methane",
+        "farming, landfill, gas leaks",
+        "#ffd166"
+       ],
+       [
+        "Industry",
+        "cement, steel, chemicals",
+        "#8d98b3"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "We can already see the effects. Heatwaves are hotter and more frequent. Glaciers and Arctic sea ice are shrinking, and sea level has risen about 20 cm since 1900. Warmer air holds more water vapour, so heavy downpours get heavier.",
+     "ja": "影響はもう目に見えているよ。熱波はより暑く、より多くなっているんだ。氷河や北極の海氷は小さくなり、海面は1900年ごろから約20センチ上がったよ。あたたかい空気はより多くの水蒸気をふくめるから、大雨はもっと激しくなるんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Heat",
+        "e": "🔥",
+        "facts": [
+         "hotter heatwaves",
+         "more frequent too"
+        ],
+        "c": "#ef476f"
+       },
+       {
+        "name": "Sea and ice",
+        "e": "🧊",
+        "facts": [
+         "glaciers shrinking",
+         "seas up about 20 cm"
+        ],
+        "c": "#5cc8ff"
+       },
+       {
+        "name": "Rain",
+        "e": "🌧️",
+        "facts": [
+         "warm air holds more",
+         "heavier downpours"
+        ],
+        "c": "#b9a4ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Japan feels this too. The Japan Meteorological Agency reported that summer 2025 was the hottest since records began in 1898, beating 2023 and 2024. On 5 August 2025, Isesaki in Gunma reached 41.8 °C, Japan's highest ever.",
+     "ja": "日本でも感じられているよ。気象庁によると、2025年の夏は1898年に統計を始めてからいちばん暑く、2023年と2024年の記録をこえたんだ。2025年8月5日には、群馬県の伊勢崎で41.8度を観測して、日本の最高気温になったよ。",
+     "visual": {
+      "type": "stat",
+      "big": "41.8 °C",
+      "label": "Japan's record high temperature",
+      "sub": "Isesaki, Gunma, 5 August 2025 (JMA)",
+      "emo": "☀️",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "Here is the hopeful part: every bit of warming we avoid makes a real difference. Clean energy like solar and wind, using energy more efficiently, and protecting forests all help. Many countries, including Japan, aim for net zero emissions by 2050.",
+     "ja": "ここからは希望の話だよ。温暖化を少しでもおさえれば、それだけちゃんと違いが出るんだ。太陽光や風力のようなクリーンなエネルギー、エネルギーをむだなく使うこと、森を守ることが、どれも役に立つよ。日本をふくむ多くの国が、2050年までに排出を実質ゼロにすることをめざしているんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "What helps",
+      "rows": [
+       [
+        "Clean energy",
+        "solar, wind and other low-carbon power",
+        "#06d6a0"
+       ],
+       [
+        "Efficiency",
+        "insulation, LEDs, good appliances",
+        "#5cc8ff"
+       ],
+       [
+        "Protect forests",
+        "trees keep carbon locked away",
+        "#06d6a0"
+       ],
+       [
+        "Smarter travel",
+        "trains, buses, cycling, EVs",
+        "#ffd166"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "Without the natural greenhouse effect, Earth's average temperature would be about...",
+     [
+      "15 °C",
+      "minus 18 °C",
+      "30 °C",
+      "0 °C"
+     ],
+     1,
+     "Greenhouse gases keep Earth about 33 °C warmer than it would be."
+    ],
+    [
+     "About how much carbon dioxide was in the air before the Industrial Revolution?",
+     [
+      "150 ppm",
+      "425 ppm",
+      "280 ppm",
+      "1,000 ppm"
+     ],
+     2,
+     "About 280 ppm then; the 2024 average at Mauna Loa was about 425 ppm."
+    ],
+    [
+     "2024 was the first calendar year above 1.5 °C. What does that mean for the Paris goal?",
+     [
+      "The goal is officially over",
+      "Nothing, it was a cold year",
+      "Warming has stopped",
+      "It is a warning, but the goal is a long-term average"
+     ],
+     3,
+     "The Paris 1.5 °C goal refers to warming averaged over decades."
+    ],
+    [
+     "Why does climate change make heavy downpours heavier?",
+     [
+      "Warmer air holds more water vapour",
+      "The Moon pulls more rain",
+      "Clouds get colder",
+      "Oceans get smaller"
+     ],
+     0,
+     "Warmer air can hold more moisture, so more can fall at once."
+    ],
+    [
+     "Where did Japan record its highest-ever temperature of 41.8 °C in August 2025?",
+     [
+      "Naha, Okinawa",
+      "Sapporo, Hokkaido",
+      "Isesaki, Gunma",
+      "Tokyo"
+     ],
+     2,
+     "Isesaki in Gunma reached 41.8 °C on 5 August 2025."
+    ]
+   ]
+  },
+  {
+   "id": "x_humanev",
+   "ch": "",
+   "title": "Human evolution: our family tree",
+   "icon": "person",
+   "blurb": "Where do we come from? Let's walk through our family tree, from Lucy to Neanderthals, and see how people finally reached Japan.",
+   "blurb_ja": "わたしたちはどこから来たのかな？ルーシーからネアンデルタール人まで、人類の家系図をたどって、人がどうやって日本にたどり着いたのかも見ていこうね。",
+   "beats": [
+    {
+     "text": "Evolution means living things slowly change over many generations. Humans did not come from today's chimpanzees. Instead, we share a common ancestor with them that lived roughly 6 to 7 million years ago. Chimps are our cousins, not our grandparents.",
+     "ja": "進化というのは、生き物が何世代もかけて少しずつ変わっていくことだよ。人間は今のチンパンジーから生まれたわけじゃないんだ。およそ600万年から700万年前に生きていた共通の祖先がいて、そこから分かれたんだよ。チンパンジーはおじいちゃんじゃなくて、いとこなんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Myth",
+      "l1": [
+       "we came from chimps",
+       "evolution has a goal",
+       "one straight line"
+      ],
+      "t2": "Science",
+      "l2": [
+       "shared ancestor",
+       "about 6-7 million yr",
+       "chimps are cousins"
+      ]
+     }
+    },
+    {
+     "text": "Hominins are humans and our extinct relatives on our side of the split. The famous one is Lucy, found in Hadar, Ethiopia, in 1974. She was an Australopithecus afarensis who lived about 3.2 million years ago and walked upright.",
+     "ja": "ホミニンというのは、人間と、分かれ道の人間側にいる絶滅した仲間たちのことだよ。有名なのがルーシーで、1974年にエチオピアのハダールで見つかったんだ。約320万年前に生きていたアウストラロピテクス・アファレンシスで、2本足で歩いていたよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Lucy",
+        "e": "🦴",
+        "facts": [
+         "about 3.2 million yr",
+         "found 1974, Ethiopia"
+        ],
+        "c": "#ffd166"
+       },
+       {
+        "name": "A. afarensis",
+        "e": "🚶",
+        "facts": [
+         "walked on two legs",
+         "small, ape-sized brain"
+        ],
+        "c": "#ff9ecf"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Homo erectus appeared in Africa almost 2 million years ago. It had a body shaped much like ours, made stone hand axes, and was the first known human to spread beyond Africa, reaching as far as China and Java.",
+     "ja": "ホモ・エレクトスは、およそ200万年前にアフリカで現れたよ。体つきはわたしたちとよく似ていて、石の握斧を作っていたんだ。アフリカの外に広がった、知られているかぎり最初の人類で、中国やジャワ島まで行ったんだよ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "6-7 Ma",
+        "split from chimp line"
+       ],
+       [
+        "3.2 Ma",
+        "Lucy walks upright"
+       ],
+       [
+        "~1.9 Ma",
+        "Homo erectus appears"
+       ],
+       [
+        "300 ka",
+        "early Homo sapiens"
+       ],
+       [
+        "40 ka",
+        "Neanderthals vanish"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Our own species, Homo sapiens, is older than once thought. Fossils from Jebel Irhoud in Morocco, published in Nature in 2017, are about 300,000 years old. They suggest our species took shape across much of Africa.",
+     "ja": "わたしたちの種、ホモ・サピエンスは、昔考えられていたより古いんだ。モロッコのジェベル・イルードの化石は、2017年に科学雑誌ネイチャーで発表されて、約30万年前のものとわかったよ。わたしたちの種は、アフリカの広い地域で形づくられたと考えられているんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "300,000",
+      "label": "years: oldest known Homo sapiens",
+      "sub": "Jebel Irhoud, Morocco (Nature, 2017)",
+      "emo": "💀",
+      "col": "#ff9ecf"
+     }
+    },
+    {
+     "text": "We had close relatives. Neanderthals lived in Europe and western Asia until about 40,000 years ago, with big brains, tools and fire. Denisovans were first known from a finger bone in a Siberian cave, identified by its DNA in 2010.",
+     "ja": "わたしたちには近い親せきがいたよ。ネアンデルタール人は約4万年前まで、ヨーロッパと西アジアに住んでいて、大きな脳を持ち、道具や火を使っていたんだ。デニソワ人は、シベリアの洞窟で見つかった指の骨のDNAから、2010年にはじめて知られたんだよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Neanderthals",
+        "e": "🔥",
+        "facts": [
+         "Europe, west Asia",
+         "gone ~40,000 yr ago"
+        ],
+        "c": "#ffd166"
+       },
+       {
+        "name": "Denisovans",
+        "e": "🧬",
+        "facts": [
+         "Siberian finger bone",
+         "found by DNA, 2010"
+        ],
+        "c": "#b9a4ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Swedish scientist Svante Pääbo learned to read DNA from ancient bones and helped decode the Neanderthal genome. He won the 2022 Nobel Prize in Physiology or Medicine. His work showed our ancestors had children with these other humans.",
+     "ja": "スウェーデンの科学者スヴァンテ・ペーボは、古い骨からDNAを読む方法を開発して、ネアンデルタール人のゲノム解読に力をつくしたよ。2022年にノーベル生理学・医学賞を受けたんだ。彼の研究で、わたしたちの祖先がほかの人類と子どもをもうけていたことがわかったんだよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Svante Pääbo",
+        "e": "🧬",
+        "facts": [
+         "ancient DNA pioneer",
+         "Nobel Prize, 2022"
+        ],
+        "c": "#06d6a0"
+       },
+       {
+        "name": "Neanderthal genome",
+        "e": "📖",
+        "facts": [
+         "read from old bones",
+         "draft published 2010"
+        ],
+        "c": "#ffd166"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Small parts of that DNA still live in us. People outside Africa carry roughly 1 to 4 percent Neanderthal DNA. Some people in Melanesia have around 5 percent Denisovan DNA, and a Denisovan gene helps Tibetans live high in the mountains.",
+     "ja": "そのDNAの一部は、今もわたしたちの中に生きているよ。アフリカの外の人たちは、およそ1から4パーセントのネアンデルタール人のDNAを持っているんだ。メラネシアの人たちには約5パーセントのデニソワ人のDNAがあって、チベットの人たちが高い山で暮らせるのも、デニソワ人の遺伝子のおかげなんだよ。",
+     "visual": {
+      "type": "bars",
+      "title": "Archaic DNA in people today",
+      "rows": [
+       [
+        "Neanderthal, non-African",
+        2,
+        "#ffd166",
+        "about 1-4%"
+       ],
+       [
+        "Denisovan, Melanesians",
+        5,
+        "#b9a4ff",
+        "about 5%"
+       ],
+       [
+        "Denisovan, mainland Asia",
+        0.2,
+        "#5cc8ff",
+        "about 0.2%"
+       ]
+      ],
+      "foot": "Small shares, but some genes matter"
+     }
+    },
+    {
+     "text": "Homo sapiens spread out of Africa in a big wave between about 70,000 and 50,000 years ago. People reached the Japanese islands around 38,000 years ago, in the Paleolithic. Some arrived by sea, crossing straits in simple boats.",
+     "ja": "ホモ・サピエンスは、約7万年前から5万年前に、大きな波のようにアフリカの外へ広がったよ。日本列島には、約3万8000年前の旧石器時代に人がやってきたんだ。シンプルな舟で海峡を渡って来た人たちもいたんだよ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "300 ka",
+        "Homo sapiens in Africa"
+       ],
+       [
+        "70-50ka",
+        "big spread out of Africa"
+       ],
+       [
+        "38 ka",
+        "first people reach Japan"
+       ],
+       [
+        "~16 ka",
+        "Jōmon pottery begins"
+       ],
+       [
+        "~3 ka",
+        "Yayoi rice farming arrives"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Later, the Jōmon people made some of the world's oldest pottery, starting about 16,000 years ago. About 3,000 to 2,500 years ago, newcomers from the Asian mainland brought wet-rice farming, starting the Yayoi period. Most Japanese people today carry ancestry from both.",
+     "ja": "そのあと、縄文の人たちが約1万6000年前から、世界でもとても古い土器を作り始めたよ。約3000年から2500年前には、アジア大陸から来た人たちが水田の稲作を伝えて、弥生時代が始まったんだ。今の日本の人たちの多くは、両方の祖先を受けついでいるんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "旧石器時代",
+        "kyūsekki jidai",
+        "Paleolithic period",
+        "きゅうせっきじだい"
+       ],
+       [
+        "縄文",
+        "Jōmon",
+        "cord-marked (pottery)",
+        "じょうもん"
+       ],
+       [
+        "弥生",
+        "Yayoi",
+        "Yayoi period",
+        "やよい"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "So evolution is a bush, not a ladder. Many branches grew, and most died out. Within the last 100,000 years, several kinds of humans shared the planet, including tiny Homo floresiensis in Indonesia. We are the last branch still standing.",
+     "ja": "つまり、進化ははしごじゃなくて、しげみなんだ。たくさんの枝がのびて、そのほとんどが絶えてしまったよ。この10万年のあいだにも、インドネシアの小さなホモ・フローレシエンシスなど、何種類もの人類が地球にいたんだ。今も残っているのは、わたしたちの枝だけなんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Ladder (wrong)",
+      "l1": [
+       "one line of steps",
+       "each turns into next",
+       "we are the goal"
+      ],
+      "t2": "Bush (right)",
+      "l2": [
+       "many side branches",
+       "species overlapped",
+       "most died out"
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "How are humans related to today's chimpanzees?",
+     [
+      "We evolved from them",
+      "We share a common ancestor",
+      "They evolved from us",
+      "We are not related"
+     ],
+     1,
+     "Our lines split from a shared ancestor about 6 to 7 million years ago."
+    ],
+    [
+     "Lucy, found in Ethiopia in 1974, lived about how long ago?",
+     [
+      "30,000 years",
+      "300,000 years",
+      "65 million years",
+      "3.2 million years"
+     ],
+     3,
+     "Lucy was an Australopithecus afarensis from about 3.2 million years ago."
+    ],
+    [
+     "The Jebel Irhoud fossils in Morocco showed that Homo sapiens is about...",
+     [
+      "300,000 years old",
+      "10,000 years old",
+      "2 million years old",
+      "40,000 years old"
+     ],
+     0,
+     "They were dated to about 300,000 years, published in 2017."
+    ],
+    [
+     "What did Svante Pääbo's Nobel-winning work show?",
+     [
+      "Dinosaurs lived with humans",
+      "Neanderthals came from Japan",
+      "Our ancestors mixed with Neanderthals and Denisovans",
+      "Lucy was a chimpanzee"
+     ],
+     2,
+     "Ancient DNA shows people outside Africa carry about 1 to 4 percent Neanderthal DNA."
+    ],
+    [
+     "About when did people first reach the Japanese islands?",
+     [
+      "About 3,000 years ago",
+      "About 38,000 years ago",
+      "About 1 million years ago",
+      "About 500 years ago"
+     ],
+     1,
+     "They arrived in the Paleolithic, around 38,000 years ago."
+    ]
+   ]
+  },
+  {
+   "id": "x_light",
+   "ch": "",
+   "title": "Light, colour and rainbows",
+   "icon": "bulb",
+   "blurb": "Why is the sky blue, and where do rainbows come from? Let's follow a beam of sunlight and see how it turns into colour.",
+   "blurb_ja": "空はどうして青いのかな？虹はどこから来るのかな？太陽の光を追いかけて、それがどうやって色になるのか見ていこうね。",
+   "beats": [
+    {
+     "text": "Light is a wave of electric and magnetic energy that zips along at about 300,000 km per second. The part our eyes can see runs from violet, at about 380 nanometres, to red, at about 700 nanometres.",
+     "ja": "光は、電気と磁気のエネルギーの波で、1秒に約30万キロメートルも進むんだ。わたしたちの目に見える部分は、約380ナノメートルの紫から、約700ナノメートルの赤までだよ。",
+     "visual": {
+      "type": "bars",
+      "title": "Visible light (nanometres)",
+      "rows": [
+       [
+        "Violet",
+        380,
+        "#b9a4ff",
+        "~380 nm"
+       ],
+       [
+        "Blue",
+        470,
+        "#5cc8ff",
+        "~470 nm"
+       ],
+       [
+        "Green",
+        530,
+        "#06d6a0",
+        "~530 nm"
+       ],
+       [
+        "Yellow",
+        580,
+        "#ffd166",
+        "~580 nm"
+       ],
+       [
+        "Red",
+        700,
+        "#ef476f",
+        "~700 nm"
+       ]
+      ],
+      "foot": "Shorter: ultraviolet. Longer: infrared."
+     }
+    },
+    {
+     "text": "Around 1666, Isaac Newton let sunlight pass through a glass prism and saw it spread into a band of colours. He showed white light is a mix of all colours, and he named seven, partly to match the seven notes of a musical scale.",
+     "ja": "1666年ごろ、アイザック・ニュートンは太陽の光をガラスのプリズムに通して、色の帯に広がるのを見たんだ。白い光はすべての色がまざったものだと示したよ。音楽の7つの音に合わせる意味もあって、色を7つに名づけたんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Isaac Newton",
+        "e": "🔺",
+        "facts": [
+         "prism tests, ~1666",
+         "white = all colours"
+        ],
+        "c": "#eef3ff"
+       },
+       {
+        "name": "Seven colours",
+        "e": "🌈",
+        "facts": [
+         "red to violet",
+         "like 7 music notes"
+        ],
+        "c": "#ffd166"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Why does a prism split light? Light slows down when it enters glass or water and bends, which is called refraction. Each colour bends by a slightly different amount: violet bends most and red bends least, so the colours fan apart.",
+     "ja": "プリズムはどうして光を分けるのかな？光はガラスや水に入るとおそくなって曲がるんだ。これを屈折というよ。色ごとに曲がり方が少しずつちがって、紫がいちばん大きく、赤がいちばん小さく曲がるから、色が扇みたいに広がるんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "屈折",
+        "kussetsu",
+        "refraction",
+        "くっせつ"
+       ],
+       [
+        "虹",
+        "niji",
+        "rainbow",
+        "にじ"
+       ],
+       [
+        "光",
+        "hikari",
+        "light",
+        "ひかり"
+       ],
+       [
+        "色",
+        "iro",
+        "colour",
+        "いろ"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "A rainbow happens when sunlight meets millions of raindrops. Light enters each drop and bends, reflects off the back, then bends again as it leaves. Each drop acts like a tiny prism. That is why the sun must be behind you.",
+     "ja": "虹は、太陽の光がたくさんの雨つぶに出会うとできるよ。光は雨つぶに入るときに曲がり、うしろ側で反射して、出るときにまた曲がるんだ。雨つぶの1つ1つが小さなプリズムになるんだよ。だから、太陽は自分のうしろにないといけないんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Inside one raindrop",
+      "rows": [
+       [
+        "1. Enter",
+        "light bends going into the drop",
+        "#5cc8ff"
+       ],
+       [
+        "2. Reflect",
+        "bounces off the back of the drop",
+        "#b9a4ff"
+       ],
+       [
+        "3. Exit",
+        "bends again, colours spread out",
+        "#06d6a0"
+       ],
+       [
+        "4. To you",
+        "sun behind, rain in front",
+        "#ffd166"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "The bright light comes back at about 42 degrees from the point directly opposite the sun, the shadow of your head. Red comes out at the widest angle, so it sits on the outside of the bow, with violet on the inside.",
+     "ja": "明るい光は、太陽のちょうど反対側の点、つまり自分の頭の影から、約42度の角度でもどってくるよ。赤がいちばん大きな角度で出るから、虹のいちばん外側にくるんだ。紫は内側だよ。",
+     "visual": {
+      "type": "stat",
+      "big": "42°",
+      "label": "angle of the main rainbow",
+      "sub": "red outside, violet inside",
+      "emo": "🌈",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "Because the angle is fixed, everyone sees their own rainbow from their own drops. Sometimes a fainter second bow appears at about 51 degrees. Light reflects twice inside those drops, so its colours are reversed, with red on the inside.",
+     "ja": "角度が決まっているから、1人1人が自分だけの雨つぶから、自分だけの虹を見ているんだ。ときどき、約51度のところに、うすい2本目の虹が出るよ。雨つぶの中で2回反射するから、色の順番が逆になって、赤が内側になるんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Main bow",
+      "l1": [
+       "about 42 degrees",
+       "one reflection",
+       "red on the outside",
+       "brighter"
+      ],
+      "t2": "Second bow",
+      "l2": [
+       "about 51 degrees",
+       "two reflections",
+       "red on the inside",
+       "fainter"
+      ]
+     }
+    },
+    {
+     "text": "Why is the sky blue? Tiny air molecules scatter short blue waves much more than long red ones, called Rayleigh scattering. At sunset, light crosses far more air, so most blue is scattered away and reds and oranges are left.",
+     "ja": "空はどうして青いのかな？空気の小さな分子は、波の短い青い光を、波の長い赤い光よりずっと多く散らすんだ。これをレイリー散乱というよ。夕方は光がずっと長く空気の中を通るから、青はほとんど散らされて、赤やオレンジが残るんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Midday",
+      "l1": [
+       "short path in air",
+       "blue scattered widely",
+       "sky looks blue"
+      ],
+      "t2": "Sunset",
+      "l2": [
+       "long path in air",
+       "blue scattered away",
+       "reds and oranges"
+      ]
+     }
+    },
+    {
+     "text": "Your eyes see colour with cone cells in the retina. There are three kinds, most sensitive to short, medium and long waves, roughly blue, green and red. Your brain compares their signals to build every colour you see.",
+     "ja": "目は、網膜にある錐体細胞で色を見ているよ。錐体には3種類あって、それぞれ短い波、中くらいの波、長い波、だいたい青、緑、赤に強く反応するんだ。脳がその信号をくらべて、見えるすべての色を作っているんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Three cone types",
+      "rows": [
+       [
+        "S cones",
+        "short waves: blue",
+        "#5cc8ff"
+       ],
+       [
+        "M cones",
+        "medium waves: green",
+        "#06d6a0"
+       ],
+       [
+        "L cones",
+        "long waves: red",
+        "#ef476f"
+       ],
+       [
+        "Brain",
+        "compares all three signals",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "If one cone type works differently, red and green can look alike. This affects about 1 in 12 men of Northern European descent and about 5 percent of men in Japan. A common test was made by Japanese doctor Shinobu Ishihara.",
+     "ja": "錐体の1種類のはたらきがちがうと、赤と緑が似て見えることがあるよ。北ヨーロッパ系の男性では約12人に1人、日本の男性では約5パーセントがそうなんだ。よく使われる検査は、日本の医師、石原忍が作ったものなんだよ。",
+     "visual": {
+      "type": "bars",
+      "title": "Red-green colour deficiency",
+      "rows": [
+       [
+        "Men, N. European",
+        8,
+        "#ef476f",
+        "about 8%"
+       ],
+       [
+        "Men, Japan",
+        5,
+        "#ff9ecf",
+        "about 5%"
+       ],
+       [
+        "Women, N. European",
+        0.5,
+        "#5cc8ff",
+        "about 0.5%"
+       ],
+       [
+        "Women, Japan",
+        0.2,
+        "#b9a4ff",
+        "about 0.2%"
+       ]
+      ],
+      "foot": "MedlinePlus; Japanese figures from eye societies"
+     }
+    },
+    {
+     "text": "Mixing light and mixing paint work in opposite ways. Screens add red, green and blue light, and all three make white. Inks take light away: cyan, magenta and yellow together make a dark colour, so printers add black ink too.",
+     "ja": "光をまぜるのと絵の具をまぜるのは、反対のしくみなんだ。画面は赤、緑、青の光を足していって、3つ全部で白になるよ。インクは光を引いていくから、シアン、マゼンタ、イエローを全部まぜると暗い色になるんだ。だからプリンターには黒いインクもあるんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Light (RGB)",
+      "l1": [
+       "red, green, blue",
+       "adds light",
+       "all three = white",
+       "screens, stage lights"
+      ],
+      "t2": "Ink (CMY)",
+      "l2": [
+       "cyan, magenta, yellow",
+       "takes light away",
+       "all three = dark",
+       "printers add black"
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "When white light passes through a prism, which colour bends the most?",
+     [
+      "Red",
+      "Yellow",
+      "Violet",
+      "Green"
+     ],
+     2,
+     "Shorter waves like violet bend most; red bends least."
+    ],
+    [
+     "Where should the sun be when you look at a rainbow?",
+     [
+      "Behind you",
+      "Straight ahead",
+      "Directly overhead",
+      "It doesn't matter"
+     ],
+     0,
+     "Light reflects back from drops in front of you, so the sun is behind you."
+    ],
+    [
+     "In a double rainbow, how is the second, fainter bow different?",
+     [
+      "It has no red",
+      "It is always smaller",
+      "It only appears at night",
+      "Its colours are reversed"
+     ],
+     3,
+     "Light reflects twice in those drops, so red is on the inside."
+    ],
+    [
+     "Why is the daytime sky blue?",
+     [
+      "The ocean reflects onto it",
+      "Air scatters short blue waves more than red ones",
+      "The Sun only gives off blue light",
+      "Ozone is blue paint"
+     ],
+     1,
+     "This is Rayleigh scattering."
+    ],
+    [
+     "What do you get when you mix red, green and blue light?",
+     [
+      "Black",
+      "Brown",
+      "White",
+      "Purple"
+     ],
+     2,
+     "Light mixing adds colours together, and all three make white."
+    ]
+   ]
+  }
+ ]
+}

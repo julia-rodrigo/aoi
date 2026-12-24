@@ -1,0 +1,92 @@
+{
+ "file": "ex_life_1",
+ "role": "reference",
+ "flags": [
+  {
+   "where": "beat 9",
+   "claim": "In Japan, personal cheques are rare; people use bank transfers, called 振込 (furikomi), and cheques, 小切手 (kogitte), are mostly for businesses.",
+   "verdict": "unclear",
+   "why": "Out of date. The Japanese Bankers Association (Zenginkyo) and the FSA are phasing out paper promissory notes and cheques. Zenginkyo set 31 March 2027 as the date that cheque and note clearing at the electronic clearing house ends, and some banks had already stopped issuing chequebooks in 2025. 'Mostly for businesses' was true in the past, but even business cheques are disappearing now.",
+   "fix": "In Japan, people pay by bank transfer, called 振込 (furikomi). Cheques, 小切手 (kogitte), were mostly for businesses, and banks are phasing out paper cheques by the end of March 2027.",
+   "fix_ja": "日本では、みんな「振込」でお金を払うよ。「小切手」はおもに会社が使っていたけど、紙の小切手は2027年3月末までに銀行で使えなくなる予定なんだ。",
+   "sources": [
+    "https://www.zenginkyo.or.jp/tegata-kogitte-haishi/",
+    "https://www.zenginkyo.or.jp/news/2026/n061802/",
+    "https://www.fsa.go.jp/policy/tegatakogitte/tegatakogitte.html"
+   ],
+   "id": "official:lf_check:0",
+   "role": "official",
+   "lesson": "lf_check"
+  },
+  {
+   "where": "beat 4",
+   "claim": "Ginger, shōga 生姜, has good evidence for easing nausea, including morning sickness, though pregnant people should check with their doctor.",
+   "verdict": "unclear",
+   "why": "The NHS says only that there is 'some evidence ginger may help reduce nausea and vomiting' in pregnancy, and advises checking with a pharmacist before taking ginger supplements. Calling it 'good evidence' goes further than the official sources do.",
+   "fix": "Ginger, shōga 生姜, has some evidence for easing nausea, including morning sickness, though pregnant people should check with a doctor or pharmacist before taking ginger supplements.",
+   "fix_ja": "生姜には、つわりをふくめて、吐き気をやわらげるかもしれないという研究があるの。でも妊娠中の人は、生姜のサプリをとる前に、お医者さんや薬剤師さんに確認してね。",
+   "sources": [
+    "https://www.nhs.uk/pregnancy/related-conditions/common-symptoms/vomiting-and-morning-sickness/"
+   ],
+   "id": "official:lf_herbs:0",
+   "role": "official",
+   "lesson": "lf_herbs"
+  },
+  {
+   "where": "quiz 2",
+   "claim": "Ginger has good evidence for easing…",
+   "verdict": "unclear",
+   "why": "Same as beat 4: the NHS describes 'some evidence', not good evidence.",
+   "fix": "Ginger has some evidence for easing…",
+   "fix_ja": "",
+   "sources": [
+    "https://www.nhs.uk/pregnancy/related-conditions/common-symptoms/vomiting-and-morning-sickness/"
+   ],
+   "id": "official:lf_herbs:1",
+   "role": "official",
+   "lesson": "lf_herbs"
+  },
+  {
+   "where": "beat 7",
+   "claim": "The memo line is optional: a note to yourself, like an invoice number.",
+   "verdict": "unclear",
+   "why": "The memo line is printed on the cheque and seen by the payee and bank; it notes what the payment is for (e.g. an invoice or account number for the payee), not a private note to yourself. It does not affect the legal parts of the cheque.",
+   "fix": "The memo line is optional: a short note about what the payment is for, like an invoice number. Then sign it the way your bank knows.",
+   "fix_ja": "メモの欄は書いても書かなくてもいいの。請求書の番号みたいな、何のための支払いかを書くメモだよ。最後に、銀行に登録しているのと同じサインをしてね。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cheque"
+   ],
+   "id": "scholarly:lf_check:0",
+   "role": "scholarly",
+   "lesson": "lf_check"
+  },
+  {
+   "where": "beat 4",
+   "claim": "Ginger, shōga 生姜, has good evidence for easing nausea, including morning sickness",
+   "verdict": "unclear",
+   "why": "NHS describes the evidence as 'some evidence ginger may help reduce nausea and vomiting' in pregnancy; evidence for other kinds of nausea (e.g. chemotherapy, after surgery) is mixed. 'Good evidence' overstates it.",
+   "fix": "Ginger, shōga 生姜, has some evidence for easing nausea, including morning sickness, though pregnant people should check with their doctor or pharmacist first. In Japan, pickled ginger, gari, comes with sushi.",
+   "fix_ja": "生姜には、つわりをふくめて、吐き気をやわらげるかもしれないという研究があるの。でも妊娠中の人は、お医者さんや薬剤師さんに確認してね。日本では、お寿司と一緒に、甘酢漬けの生姜、ガリが出てくるよね。",
+   "sources": [
+    "https://www.nhs.uk/pregnancy/related-conditions/common-symptoms/vomiting-and-morning-sickness/"
+   ],
+   "id": "scholarly:lf_herbs:0",
+   "role": "scholarly",
+   "lesson": "lf_herbs"
+  },
+  {
+   "where": "quiz 2",
+   "claim": "Ginger has good evidence for easing…",
+   "verdict": "unclear",
+   "why": "Same as beat 4: expert sources say there is some evidence, not strong evidence.",
+   "fix": "Ginger has some evidence for easing…",
+   "fix_ja": "",
+   "sources": [
+    "https://www.nhs.uk/pregnancy/related-conditions/common-symptoms/vomiting-and-morning-sickness/"
+   ],
+   "id": "scholarly:lf_herbs:1",
+   "role": "scholarly",
+   "lesson": "lf_herbs"
+  }
+ ]
+}

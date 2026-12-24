@@ -1,0 +1,91 @@
+{
+ "file": "ex_life_1",
+ "role": "reference",
+ "lessons": {
+  "lf_waltz": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Waltz",
+    "https://en.wikipedia.org/wiki/Box_step",
+    "https://en.wikipedia.org/wiki/Slow_waltz",
+    "https://ja.wikipedia.org/wiki/ワルツ_(ダンス)"
+   ],
+   "flags": []
+  },
+  "lf_check": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cheque",
+    "https://en.wikipedia.org/wiki/Magnetic_ink_character_recognition",
+    "https://ja.wikipedia.org/wiki/小切手",
+    "https://ja.wikipedia.org/wiki/約束手形",
+    "https://www.law.cornell.edu/ucc/3/3-114"
+   ],
+   "flags": [
+    {
+     "where": "beat 9",
+     "claim": "In Japan, personal cheques are rare; people use bank transfers, called 振込 (furikomi), and cheques, 小切手 (kogitte), are mostly for businesses.",
+     "verdict": "unclear",
+     "why": "Not wrong, but out of date for December 2026. Japanese Wikipedia (小切手) says Japan plans to end paper cheques, along with paper promissory notes, in March 2027 (end of fiscal 2026) and move to electronic payments such as densai electronic records and internet banking. A lesson in the app now should mention this.",
+     "fix": "In Japan, personal cheques are rare; people use bank transfers, called 振込 (furikomi). Cheques, 小切手 (kogitte), are mostly for businesses, and paper ones are being phased out around 2027 in favour of electronic payments.",
+     "fix_ja": "日本では、個人で小切手を使うことはほとんどないの。みんな「振込」を使うよ。「小切手」は、ほとんど会社で使うもので、紙の小切手は2027年ごろに廃止されて、電子的な支払いにかわる予定なんだ。",
+     "sources": [
+      "https://ja.wikipedia.org/wiki/小切手",
+      "https://ja.wikipedia.org/wiki/約束手形"
+     ]
+    }
+   ]
+  },
+  "lf_move": {
+   "sources": [
+    "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7719906/",
+    "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/",
+    "https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/",
+    "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+    "https://medlineplus.gov/ency/patientinstructions/000859.htm",
+    "https://en.wikipedia.org/wiki/Warming_up"
+   ],
+   "flags": []
+  },
+  "lf_herbs": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kampo",
+    "https://en.wikipedia.org/wiki/Ginger",
+    "https://en.wikipedia.org/wiki/Chamomile",
+    "https://en.wikipedia.org/wiki/Peppermint",
+    "https://en.wikipedia.org/wiki/Digoxin",
+    "https://en.wikipedia.org/wiki/Perilla_frutescens_var._crispa",
+    "https://ja.wikipedia.org/wiki/漢方医学",
+    "https://www.msdmanuals.com/home/special-subjects/dietary-supplements-and-vitamins/ginger",
+    "https://www.msdmanuals.com/home/special-subjects/dietary-supplements-and-vitamins/chamomile",
+    "https://www.msdmanuals.com/home/special-subjects/dietary-supplements-and-vitamins/st-john-s-wort",
+    "https://medlineplus.gov/druginfo/natural/752.html"
+   ],
+   "flags": [
+    {
+     "where": "beat 4",
+     "claim": "Ginger, shōga 生姜, has good evidence for easing nausea, including morning sickness",
+     "verdict": "unclear",
+     "why": "Sources disagree on how strong the evidence is. MSD Manuals says studies suggest ginger works for pregnancy-related and post-surgery nausea. Wikipedia says only that ginger 'may offer benefits over placebo' for pregnancy nausea, that there is no good evidence for chemotherapy nausea, and that 'it remains uncertain whether ginger is effective for treating any disease'. 'Good evidence for nausea' in general claims too much.",
+     "fix": "Ginger, shōga 生姜, may help ease some kinds of nausea, such as morning sickness, though pregnant people should check with their doctor. In Japan, pickled ginger, gari, comes with sushi.",
+     "fix_ja": "生姜は、つわりなど、ある種の吐き気をやわらげるのに役立つかもしれないと言われているの。でも妊娠中の人は、お医者さんに確認してね。日本では、お寿司と一緒に、甘酢漬けの生姜、ガリが出てくるよね。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Ginger",
+      "https://www.msdmanuals.com/home/special-subjects/dietary-supplements-and-vitamins/ginger"
+     ]
+    },
+    {
+     "where": "quiz 2",
+     "claim": "Ginger has good evidence for easing…",
+     "verdict": "unclear",
+     "why": "Same problem as beat 4. The evidence supports some kinds of nausea, such as pregnancy and post-surgery nausea, and is weak or inconsistent for others, such as nausea from chemotherapy.",
+     "fix": "Ginger may help ease some kinds of…",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Ginger",
+      "https://www.msdmanuals.com/home/special-subjects/dietary-supplements-and-vitamins/ginger"
+     ]
+    }
+   ]
+  }
+ }
+}

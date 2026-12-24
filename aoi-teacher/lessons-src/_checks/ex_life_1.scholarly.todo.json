@@ -1,0 +1,95 @@
+{
+ "file": "ex_life_1",
+ "role": "scholarly",
+ "flags": [
+  {
+   "where": "beat 9",
+   "claim": "In Japan, personal cheques are rare; people use bank transfers, called 振込 (furikomi), and cheques, 小切手 (kogitte), are mostly for businesses.",
+   "verdict": "unclear",
+   "why": "Not wrong, but out of date for December 2026. Japanese Wikipedia (小切手) says Japan plans to end paper cheques, along with paper promissory notes, in March 2027 (end of fiscal 2026) and move to electronic payments such as densai electronic records and internet banking. A lesson in the app now should mention this.",
+   "fix": "In Japan, personal cheques are rare; people use bank transfers, called 振込 (furikomi). Cheques, 小切手 (kogitte), are mostly for businesses, and paper ones are being phased out around 2027 in favour of electronic payments.",
+   "fix_ja": "日本では、個人で小切手を使うことはほとんどないの。みんな「振込」を使うよ。「小切手」は、ほとんど会社で使うもので、紙の小切手は2027年ごろに廃止されて、電子的な支払いにかわる予定なんだ。",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/小切手",
+    "https://ja.wikipedia.org/wiki/約束手形"
+   ],
+   "id": "reference:lf_check:0",
+   "role": "reference",
+   "lesson": "lf_check"
+  },
+  {
+   "where": "beat 4",
+   "claim": "Ginger, shōga 生姜, has good evidence for easing nausea, including morning sickness",
+   "verdict": "unclear",
+   "why": "Sources disagree on how strong the evidence is. MSD Manuals says studies suggest ginger works for pregnancy-related and post-surgery nausea. Wikipedia says only that ginger 'may offer benefits over placebo' for pregnancy nausea, that there is no good evidence for chemotherapy nausea, and that 'it remains uncertain whether ginger is effective for treating any disease'. 'Good evidence for nausea' in general claims too much.",
+   "fix": "Ginger, shōga 生姜, may help ease some kinds of nausea, such as morning sickness, though pregnant people should check with their doctor. In Japan, pickled ginger, gari, comes with sushi.",
+   "fix_ja": "生姜は、つわりなど、ある種の吐き気をやわらげるのに役立つかもしれないと言われているの。でも妊娠中の人は、お医者さんに確認してね。日本では、お寿司と一緒に、甘酢漬けの生姜、ガリが出てくるよね。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ginger",
+    "https://www.msdmanuals.com/home/special-subjects/dietary-supplements-and-vitamins/ginger"
+   ],
+   "id": "reference:lf_herbs:0",
+   "role": "reference",
+   "lesson": "lf_herbs"
+  },
+  {
+   "where": "quiz 2",
+   "claim": "Ginger has good evidence for easing…",
+   "verdict": "unclear",
+   "why": "Same problem as beat 4. The evidence supports some kinds of nausea, such as pregnancy and post-surgery nausea, and is weak or inconsistent for others, such as nausea from chemotherapy.",
+   "fix": "Ginger may help ease some kinds of…",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ginger",
+    "https://www.msdmanuals.com/home/special-subjects/dietary-supplements-and-vitamins/ginger"
+   ],
+   "id": "reference:lf_herbs:1",
+   "role": "reference",
+   "lesson": "lf_herbs"
+  },
+  {
+   "where": "beat 9",
+   "claim": "In Japan, personal cheques are rare; people use bank transfers, called 振込 (furikomi), and cheques, 小切手 (kogitte), are mostly for businesses.",
+   "verdict": "unclear",
+   "why": "Out of date. The Japanese Bankers Association (Zenginkyo) and the FSA are phasing out paper promissory notes and cheques. Zenginkyo set 31 March 2027 as the date that cheque and note clearing at the electronic clearing house ends, and some banks had already stopped issuing chequebooks in 2025. 'Mostly for businesses' was true in the past, but even business cheques are disappearing now.",
+   "fix": "In Japan, people pay by bank transfer, called 振込 (furikomi). Cheques, 小切手 (kogitte), were mostly for businesses, and banks are phasing out paper cheques by the end of March 2027.",
+   "fix_ja": "日本では、みんな「振込」でお金を払うよ。「小切手」はおもに会社が使っていたけど、紙の小切手は2027年3月末までに銀行で使えなくなる予定なんだ。",
+   "sources": [
+    "https://www.zenginkyo.or.jp/tegata-kogitte-haishi/",
+    "https://www.zenginkyo.or.jp/news/2026/n061802/",
+    "https://www.fsa.go.jp/policy/tegatakogitte/tegatakogitte.html"
+   ],
+   "id": "official:lf_check:0",
+   "role": "official",
+   "lesson": "lf_check"
+  },
+  {
+   "where": "beat 4",
+   "claim": "Ginger, shōga 生姜, has good evidence for easing nausea, including morning sickness, though pregnant people should check with their doctor.",
+   "verdict": "unclear",
+   "why": "The NHS says only that there is 'some evidence ginger may help reduce nausea and vomiting' in pregnancy, and advises checking with a pharmacist before taking ginger supplements. Calling it 'good evidence' goes further than the official sources do.",
+   "fix": "Ginger, shōga 生姜, has some evidence for easing nausea, including morning sickness, though pregnant people should check with a doctor or pharmacist before taking ginger supplements.",
+   "fix_ja": "生姜には、つわりをふくめて、吐き気をやわらげるかもしれないという研究があるの。でも妊娠中の人は、生姜のサプリをとる前に、お医者さんや薬剤師さんに確認してね。",
+   "sources": [
+    "https://www.nhs.uk/pregnancy/related-conditions/common-symptoms/vomiting-and-morning-sickness/"
+   ],
+   "id": "official:lf_herbs:0",
+   "role": "official",
+   "lesson": "lf_herbs"
+  },
+  {
+   "where": "quiz 2",
+   "claim": "Ginger has good evidence for easing…",
+   "verdict": "unclear",
+   "why": "Same as beat 4: the NHS describes 'some evidence', not good evidence.",
+   "fix": "Ginger has some evidence for easing…",
+   "fix_ja": "",
+   "sources": [
+    "https://www.nhs.uk/pregnancy/related-conditions/common-symptoms/vomiting-and-morning-sickness/"
+   ],
+   "id": "official:lf_herbs:1",
+   "role": "official",
+   "lesson": "lf_herbs"
+  }
+ ]
+}

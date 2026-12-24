@@ -1,0 +1,77 @@
+{
+ "file": "ex_life_1",
+ "role": "scholarly",
+ "answers": [
+  {
+   "id": "reference:lf_check:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "The current wording is not false, but it leaves out something important for December 2026. Japanese Wikipedia (小切手) says paper cheques are due to be abolished along with paper promissory notes in March 2027 and replaced by electronic records. The Zenginkyo (Japanese Bankers Association) notices say cheque and note clearing at the electronic clearing house ends at the end of March 2027. 'Being phased out around 2027' is an accurate, careful way to say this.",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/小切手",
+    "https://www.zenginkyo.or.jp/tegata-kogitte-haishi/",
+    "https://www.zenginkyo.or.jp/news/2026/n061802/"
+   ]
+  },
+  {
+   "id": "official:lf_check:0",
+   "vote": "fix-wrong",
+   "fix": "In Japan, personal cheques are rare; people use bank transfers, called 振込 (furikomi). Cheques, 小切手 (kogitte), are mostly for businesses, and paper ones are being phased out by around March 2027 in favour of electronic payments.",
+   "fix_ja": "日本では、個人で小切手を使うことはほとんどないの。みんな「振込」を使うよ。「小切手」は、ほとんど会社で使うもので、紙の小切手は2027年3月ごろまでに廃止されて、電子的な支払いにかわる予定なんだ。",
+   "why": "Adding the phase-out is right, but the proposed fix goes too far. Zenginkyo's June 2026 notice says what ends at the end of March 2027 is cheque and note clearing at the electronic clearing house. It says cheques do not become unusable on 1 April 2027; each bank decides whether to keep handling them, and many banks have set their own final issuing dates. So the Japanese '2027年3月末までに銀行で使えなくなる' (they can no longer be used at banks) is too strong. Also, 'were mostly for businesses' (past tense) is premature, because businesses still use cheques in December 2026.",
+   "sources": [
+    "https://www.zenginkyo.or.jp/news/2026/n061802/",
+    "https://www.zenginkyo.or.jp/tegata-kogitte-haishi/",
+    "https://www.tsr-net.co.jp/data/detail/1203449_1527.html",
+    "https://ja.wikipedia.org/wiki/小切手"
+   ]
+  },
+  {
+   "id": "reference:lf_herbs:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "The Viljoen et al. 2014 meta-analysis found ginger improved nausea in pregnancy but not vomiting, and its authors call the evidence low-quality and stress how few studies there are. MSD Manuals says studies suggest ginger works for pregnancy and post-surgery nausea but not for nausea from chemotherapy. So 'good evidence' claims too much, and 'may help ease some kinds of nausea, such as morning sickness' matches the literature. The Japanese fix matches the English.",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/24642205/",
+    "https://www.msdmanuals.com/home/special-subjects/dietary-supplements-and-vitamins/ginger",
+    "https://pubmed.ncbi.nlm.nih.gov/15802416/"
+   ]
+  },
+  {
+   "id": "reference:lf_herbs:1",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "Same evidence as beat 4. The reviews describe possible benefit backed by small, low-quality studies, which is not 'good evidence'. 'May help ease some kinds of…' with the answer 'nausea' is accurate.",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/24642205/",
+    "https://www.msdmanuals.com/home/special-subjects/dietary-supplements-and-vitamins/ginger"
+   ]
+  },
+  {
+   "id": "official:lf_herbs:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "The scholarly reviews back 'some evidence': Viljoen 2014 reports potential benefit for nausea but low-quality evidence and no clear effect on vomiting, and older reviews from 2005 and 2013 found benefit in small trials. Advising pregnant people to check with a doctor or pharmacist before taking supplements fits MSD's note on interactions and bleeding risk. The Japanese fix is accurate.",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/24642205/",
+    "https://pubmed.ncbi.nlm.nih.gov/22951628/",
+    "https://www.msdmanuals.com/home/special-subjects/dietary-supplements-and-vitamins/ginger"
+   ]
+  },
+  {
+   "id": "official:lf_herbs:1",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "'Has some evidence for easing…' with the answer 'nausea' matches the cautious conclusions of the systematic reviews.",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/24642205/",
+    "https://www.msdmanuals.com/home/special-subjects/dietary-supplements-and-vitamins/ginger"
+   ]
+  }
+ ]
+}

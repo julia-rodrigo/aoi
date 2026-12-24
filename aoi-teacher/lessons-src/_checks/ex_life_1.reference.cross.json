@@ -1,0 +1,70 @@
+{
+ "file": "ex_life_1",
+ "role": "reference",
+ "answers": [
+  {
+   "id": "official:lf_check:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "Japanese Wikipedia (小切手, 約束手形) says Japan plans to abolish paper cheques together with paper promissory notes in March 2027, moving to electronically recorded claims (でんさい). English Wikipedia (Cheque) says consumer cheque use in Japan was already negligible by 2009. So the fix (transfers are normal; cheques were mostly business; paper cheques being phased out by end of March 2027) matches reference sources.",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%88%87%E6%89%8B",
+    "https://ja.wikipedia.org/wiki/%E7%B4%84%E6%9D%9F%E6%89%8B%E5%BD%A2",
+    "https://en.wikipedia.org/wiki/Cheque"
+   ]
+  },
+  {
+   "id": "official:lf_herbs:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "English Wikipedia (Ginger) says ginger 'may offer benefits over placebo' for pregnancy nausea, that the evidence is 'of low quality', and that there is no good evidence for chemotherapy nausea. 'Good evidence' overstates it; 'some evidence' plus checking with a doctor or pharmacist is right. Note: when applying, keep the beat's second sentence about gari in both English and Japanese (this fix_ja leaves it out; the scholarly fix_ja keeps it).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ginger",
+    "https://www.nhs.uk/pregnancy/related-conditions/common-symptoms/vomiting-and-morning-sickness/"
+   ]
+  },
+  {
+   "id": "official:lf_herbs:1",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "Wikipedia (Ginger) calls the evidence for pregnancy nausea low quality and says it is uncertain whether ginger works for any condition, so 'some evidence' fits better than 'good evidence'. Nausea is still the right answer.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ginger"
+   ]
+  },
+  {
+   "id": "scholarly:lf_check:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "English Wikipedia (Cheque) says that in the US and Canada the memo line is where 'the purpose of the cheque can be indicated as a convenience without affecting the official parts of the cheque'. The payee and the bank can see it, so it is not just a private note to yourself. The fix is correct.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cheque"
+   ]
+  },
+  {
+   "id": "scholarly:lf_herbs:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "Wikipedia (Ginger): ginger may help with nausea in pregnancy, but the evidence is low quality, there is no good evidence for chemotherapy nausea, and there is no clear evidence that it is safe in pregnancy. 'Some evidence' plus checking with a doctor or pharmacist is accurate, and this fix keeps the gari sentence.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ginger",
+    "https://www.nhs.uk/pregnancy/related-conditions/common-symptoms/vomiting-and-morning-sickness/"
+   ]
+  },
+  {
+   "id": "scholarly:lf_herbs:1",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "Same as beat 4. Reference sources describe the evidence as limited or low quality, not good.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ginger"
+   ]
+  }
+ ]
+}

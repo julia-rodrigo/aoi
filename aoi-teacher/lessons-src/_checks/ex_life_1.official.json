@@ -1,0 +1,86 @@
+{
+ "file": "ex_life_1",
+ "role": "official",
+ "lessons": {
+  "lf_waltz": {
+   "sources": [
+    "https://home.csulb.edu/~kwest/wido/articles/box-component.pdf",
+    "https://people.bethel.edu/~shenkel/PhysicalActivities/Rhythms/SocialDance/Box_Step.html",
+    "https://ncstate.pressbooks.pub/socialdance/?p=48",
+    "https://open.online.uga.edu/ballroomdance/?p=29"
+   ],
+   "flags": []
+  },
+  "lf_check": {
+   "sources": [
+    "https://www.law.cornell.edu/ucc/3/3-114",
+    "https://codes.ohio.gov/ohio-revised-code/section-1303.17",
+    "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter106/Article3/Section3-114",
+    "https://www.zenginkyo.or.jp/tegata-kogitte-haishi/",
+    "https://www.zenginkyo.or.jp/news/2026/n061802/",
+    "https://www.fsa.go.jp/policy/tegatakogitte/tegatakogitte.html"
+   ],
+   "flags": [
+    {
+     "where": "beat 9",
+     "claim": "In Japan, personal cheques are rare; people use bank transfers, called 振込 (furikomi), and cheques, 小切手 (kogitte), are mostly for businesses.",
+     "verdict": "unclear",
+     "why": "Out of date. The Japanese Bankers Association (Zenginkyo) and the FSA are phasing out paper promissory notes and cheques. Zenginkyo set 31 March 2027 as the date that cheque and note clearing at the electronic clearing house ends, and some banks had already stopped issuing chequebooks in 2025. 'Mostly for businesses' was true in the past, but even business cheques are disappearing now.",
+     "fix": "In Japan, people pay by bank transfer, called 振込 (furikomi). Cheques, 小切手 (kogitte), were mostly for businesses, and banks are phasing out paper cheques by the end of March 2027.",
+     "fix_ja": "日本では、みんな「振込」でお金を払うよ。「小切手」はおもに会社が使っていたけど、紙の小切手は2027年3月末までに銀行で使えなくなる予定なんだ。",
+     "sources": [
+      "https://www.zenginkyo.or.jp/tegata-kogitte-haishi/",
+      "https://www.zenginkyo.or.jp/news/2026/n061802/",
+      "https://www.fsa.go.jp/policy/tegatakogitte/tegatakogitte.html"
+     ]
+    }
+   ]
+  },
+  "lf_move": {
+   "sources": [
+    "https://www.who.int/initiatives/behealthy/physical-activity",
+    "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/",
+    "https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/",
+    "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+    "https://medlineplus.gov/ency/patientinstructions/000094.htm"
+   ],
+   "flags": []
+  },
+  "lf_herbs": {
+   "sources": [
+    "https://www.nhs.uk/pregnancy/related-conditions/common-symptoms/vomiting-and-morning-sickness/",
+    "https://www.nhs.uk/conditions/irritable-bowel-syndrome-ibs/treatment/",
+    "https://medlineplus.gov/druginfo/natural/752.html",
+    "https://www.nhs.uk/medicines/digoxin/",
+    "https://www.gov.uk/drug-safety-update/st-john-s-wort-interaction-with-hormonal-contraceptives-including-implants",
+    "https://medlineplus.gov/ency/article/002878.htm",
+    "https://medlineplus.gov/herbalmedicine.html",
+    "https://mhlw-grants.niph.go.jp/system/files/2018/183041/201824024A_upload/201824024A0007.pdf"
+   ],
+   "flags": [
+    {
+     "where": "beat 4",
+     "claim": "Ginger, shōga 生姜, has good evidence for easing nausea, including morning sickness, though pregnant people should check with their doctor.",
+     "verdict": "unclear",
+     "why": "The NHS says only that there is 'some evidence ginger may help reduce nausea and vomiting' in pregnancy, and advises checking with a pharmacist before taking ginger supplements. Calling it 'good evidence' goes further than the official sources do.",
+     "fix": "Ginger, shōga 生姜, has some evidence for easing nausea, including morning sickness, though pregnant people should check with a doctor or pharmacist before taking ginger supplements.",
+     "fix_ja": "生姜には、つわりをふくめて、吐き気をやわらげるかもしれないという研究があるの。でも妊娠中の人は、生姜のサプリをとる前に、お医者さんや薬剤師さんに確認してね。",
+     "sources": [
+      "https://www.nhs.uk/pregnancy/related-conditions/common-symptoms/vomiting-and-morning-sickness/"
+     ]
+    },
+    {
+     "where": "quiz 2",
+     "claim": "Ginger has good evidence for easing…",
+     "verdict": "unclear",
+     "why": "Same as beat 4: the NHS describes 'some evidence', not good evidence.",
+     "fix": "Ginger has some evidence for easing…",
+     "fix_ja": "",
+     "sources": [
+      "https://www.nhs.uk/pregnancy/related-conditions/common-symptoms/vomiting-and-morning-sickness/"
+     ]
+    }
+   ]
+  }
+ }
+}

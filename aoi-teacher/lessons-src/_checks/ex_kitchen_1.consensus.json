@@ -1,0 +1,37 @@
+{
+ "file": "ex_kitchen_1",
+ "agreed": [],
+ "disputed": [
+  {
+   "id": "official:kitchen_Roasted Sheet-Pan Vegetables:0",
+   "lesson": "kitchen_Roasted Sheet-Pan Vegetables",
+   "where": "beat 4",
+   "claim": "Roast for 20-30 minutes, flipping halfway, until tender and browned at the edges. Denser vegetables (potatoes, carrots) may need the full time",
+   "why": "At 425°F the University of Kentucky extension roasting guide and the Idaho state health roasting chart give 30-45 minutes for root vegetables (potatoes, carrots, beets), and 15-25 minutes for broccoli and other crucifers. So 'the full time' of 30 minutes may leave potatoes and carrots underdone. The idea that broccoli can go in partway through is supported.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "I couldn't find exact cooking times in encyclopedias. Wikipedia's roasting article was rate-limited, and the potato article gives no times. So this check relies on search-result text from roasting charts. Those charts give about 30-45 minutes at 425°F for potatoes and other root vegetables in roughly 1-inch pieces (UK extension 30-45; Misfits Market 30-40). Carrots range from 15-25 to 35-39 minutes. Broccoli takes about 15-25 minutes. So 'the full time' of 30 minutes can leave potatoes underdone. The suggested fix (20-45 minutes, dense vegetables about 30-45, broccoli added partway through) matches the charts. All the charts also say the right time depends on piece size, so checking with a fork is more reliable than the clock."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Roast for 20-45 minutes, flipping halfway, until tender and browned at the edges. Denser vegetables (potatoes, carrots) take the longest, about 30-45 minutes; quicker ones (broccoli) can go in partway through.",
+     "fix_ja": "20〜45分ほど焼き、途中で一度ひっくり返して、やわらかくなり、ふちに焼き色がつくまで焼こう。じゃがいもやにんじんのようなかたい野菜はいちばん時間がかかって30〜45分くらい。ブロッコリーのように早く火が通るものは途中から入れてもいいよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Roasting time depends mostly on piece size. For bite-size (about 1-inch) pieces at 425°F, several university extension recipes give about 20-30 minutes: Utah State gives 10-15 minutes, a stir, then 10-15 more for 1-inch potato pieces, and Mississippi State gives about 25-30 minutes for red and sweet potatoes. So '20-30 minutes, with dense vegetables needing the full time' is supported. The UK extension chart's 30-45 minutes is for larger root-vegetable chunks. The sources vary rather than clearly contradict the claim, and the beat already says to roast 'until tender'. If an editor wants extra safety, a light tweak would be: '...denser vegetables (potatoes, carrots) may need the full time, or a bit longer for big chunks. Poke with a fork to check.' The proposed 20-45 minutes is not needed."
+    }
+   ]
+  }
+ ]
+}

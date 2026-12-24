@@ -1,0 +1,36 @@
+{
+ "file": "ex_guitar_1",
+ "role": "scholarly",
+ "flags": [
+  {
+   "where": "beat 8",
+   "claim": "Sakura Sakura uses it.",
+   "verdict": "unclear",
+   "why": "Reference sources describe Sakura Sakura only as a melody in the pentatonic in (miyako-bushi) scale, E F A B C (nominally A minor). They say nothing about chords, and the note D is not in that scale. Whether a guitar version uses Dm depends on the arrangement and key, so we cannot confirm the claim.",
+   "fix": "D minor: top four strings, a gentle, wistful sound. Its shape is x x 0 2 3 1.",
+   "fix_ja": "D マイナー。上の四本で、やさしくて切ない響き。形は、バツ、バツ、0、2、3、1。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sakura_Sakura",
+    "https://ja.wikipedia.org/wiki/さくらさくら"
+   ],
+   "id": "reference:gu_chords:0",
+   "role": "reference",
+   "lesson": "gu_chords"
+  },
+  {
+   "where": "beat 9",
+   "claim": "Try switching between C, G, Am and Em: that's the chords of countless pop songs.",
+   "verdict": "unclear",
+   "why": "The chords themselves are all common, but the well-known 'four chords of countless pop songs' progression in key of C given by Fender is C-G-Am-F (I-V-vi-IV), not C-G-Am-Em. Saying C, G, Am and Em ARE 'the chords' of countless pop songs suggests it is the famous progression. (C-G-Am-Em does occur, e.g. the start of Pachelbel's Canon pattern, but I could not confirm it as the standard pop set.)",
+   "fix": "Try switching between C, G, Am and Em: you'll find these chords in countless pop songs. Swap Em for Fmaj7 and you get the famous four-chord pop progression.",
+   "fix_ja": "C、G、Am、Em を切り替えてみて。数えきれないほどのポップスに出てくるコードだよ。Em を Fmaj7 に替えると、有名な四つのコードのポップス進行になるよ。",
+   "sources": [
+    "https://fender.com/articles/chords/3-common-guitar-chord-progressions",
+    "https://fender.com/articles/chords/guitar-chords-that-sound-good-together"
+   ],
+   "id": "official:gu_chords:0",
+   "role": "official",
+   "lesson": "gu_chords"
+  }
+ ]
+}

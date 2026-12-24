@@ -1,0 +1,36 @@
+{
+ "file": "ex_guitar_1",
+ "role": "reference",
+ "flags": [
+  {
+   "where": "beat 9",
+   "claim": "Try switching between C, G, Am and Em: that's the chords of countless pop songs.",
+   "verdict": "unclear",
+   "why": "The chords themselves are all common, but the well-known 'four chords of countless pop songs' progression in key of C given by Fender is C-G-Am-F (I-V-vi-IV), not C-G-Am-Em. Saying C, G, Am and Em ARE 'the chords' of countless pop songs suggests it is the famous progression. (C-G-Am-Em does occur, e.g. the start of Pachelbel's Canon pattern, but I could not confirm it as the standard pop set.)",
+   "fix": "Try switching between C, G, Am and Em: you'll find these chords in countless pop songs. Swap Em for Fmaj7 and you get the famous four-chord pop progression.",
+   "fix_ja": "C、G、Am、Em を切り替えてみて。数えきれないほどのポップスに出てくるコードだよ。Em を Fmaj7 に替えると、有名な四つのコードのポップス進行になるよ。",
+   "sources": [
+    "https://fender.com/articles/chords/3-common-guitar-chord-progressions",
+    "https://fender.com/articles/chords/guitar-chords-that-sound-good-together"
+   ],
+   "id": "official:gu_chords:0",
+   "role": "official",
+   "lesson": "gu_chords"
+  },
+  {
+   "where": "beat 8",
+   "claim": "Sakura Sakura uses it.",
+   "verdict": "unclear",
+   "why": "Sakura Sakura is a traditional melody in the Japanese in (miyako-bushi) pentatonic scale (E F A B C); it has no fixed chords of its own. Dm (D F A) fits it and turns up in Western-style guitar accompaniments, but that depends on the arrangement, and the sources do not say the song itself 'uses' Dm.",
+   "fix": "D minor: top four strings, a gentle, wistful sound. Many guitar arrangements of Sakura Sakura use it. Its shape is x x 0 2 3 1.",
+   "fix_ja": "D マイナー。上の四本で、やさしくて切ない響き。さくらさくらのギター伴奏でもよく使われるよ。形は、バツ、バツ、0、2、3、1。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sakura_Sakura",
+    "https://ja.wikipedia.org/wiki/さくらさくら"
+   ],
+   "id": "scholarly:gu_chords:0",
+   "role": "scholarly",
+   "lesson": "gu_chords"
+  }
+ ]
+}

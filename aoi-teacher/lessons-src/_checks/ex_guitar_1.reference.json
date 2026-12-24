@@ -1,0 +1,57 @@
+{
+ "file": "ex_guitar_1",
+ "role": "reference",
+ "lessons": {
+  "gu_chords": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Guitar_chord",
+    "https://en.wikipedia.org/wiki/Open_chord",
+    "https://en.wikipedia.org/wiki/Sakura_Sakura",
+    "https://ja.wikipedia.org/wiki/さくらさくら",
+    "https://www.merriam-webster.com/dictionary/minor",
+    "https://en.wikipedia.org/wiki/I%E2%80%93V%E2%80%93vi%E2%80%93IV_progression"
+   ],
+   "flags": [
+    {
+     "where": "beat 8",
+     "claim": "Sakura Sakura uses it.",
+     "verdict": "unclear",
+     "why": "Reference sources describe Sakura Sakura only as a melody in the pentatonic in (miyako-bushi) scale, E F A B C (nominally A minor). They say nothing about chords, and the note D is not in that scale. Whether a guitar version uses Dm depends on the arrangement and key, so we cannot confirm the claim.",
+     "fix": "D minor: top four strings, a gentle, wistful sound. Its shape is x x 0 2 3 1.",
+     "fix_ja": "D マイナー。上の四本で、やさしくて切ない響き。形は、バツ、バツ、0、2、3、1。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Sakura_Sakura",
+      "https://ja.wikipedia.org/wiki/さくらさくら"
+     ]
+    }
+   ]
+  },
+  "guitar_Chord library": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Open_chord",
+    "https://en.wikipedia.org/wiki/Barre_chord",
+    "https://en.wikipedia.org/wiki/Power_chord",
+    "https://en.wikipedia.org/wiki/Royal_road_progression"
+   ],
+   "flags": []
+  },
+  "gu_barre": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Barre_chord",
+    "https://ja.wikipedia.org/wiki/セーハ",
+    "https://en.wikipedia.org/wiki/Guitar_chord",
+    "https://www.merriam-webster.com/dictionary/capo"
+   ],
+   "flags": []
+  },
+  "gu_power": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Power_chord",
+    "https://ja.wikipedia.org/wiki/パワーコード",
+    "https://www.merriam-webster.com/dictionary/power%20chord",
+    "https://en.wikipedia.org/wiki/Palm_mute"
+   ],
+   "flags": []
+  }
+ }
+}

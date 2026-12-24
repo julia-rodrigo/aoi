@@ -1,0 +1,114 @@
+{
+ "file": "ex_gk_3",
+ "role": "reference",
+ "lessons": {
+  "endocrine": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pituitary_gland",
+    "https://medlineplus.gov/ency/article/002351.htm",
+    "https://www.nhs.uk/conditions/diabetes/"
+   ],
+   "flags": []
+  },
+  "immune": {
+   "sources": [
+    "https://medlineplus.gov/ency/article/000821.htm",
+    "https://en.wikipedia.org/wiki/Thymus",
+    "https://en.wikipedia.org/wiki/Inflammation",
+    "https://en.wikipedia.org/wiki/White_blood_cell",
+    "https://www.nhs.uk/conditions/vaccinations/how-vaccines-work/"
+   ],
+   "flags": []
+  },
+  "skin": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Human_skin",
+    "https://en.wikipedia.org/wiki/Integumentary_system",
+    "https://en.wikipedia.org/wiki/Lung",
+    "https://medlineplus.gov/skinconditions.html",
+    "https://en.wikipedia.org/wiki/Melanocyte",
+    "https://en.wikipedia.org/wiki/Nail_(anatomy)"
+   ],
+   "flags": [
+    {
+     "where": "beat 2",
+     "claim": "Skin is generally considered the largest organ of the human body, both by surface area and total weight",
+     "verdict": "wrong",
+     "why": "Skin is the largest organ by weight (about 12-16% of body mass), but not by surface area: skin covers about 1.5-2 square metres, while the lungs' internal surface is about 50-75 square metres and Wikipedia says skin has the second largest surface area in the body, after the intestinal lining.",
+     "fix": "Skin is generally considered the largest organ of the human body by weight, serving many important protective and regulatory functions.",
+     "fix_ja": "皮膚は、ふつう重さで体で一番大きな器官と考えられていて、体を守ったり調節したりする大事な役目をたくさん持っているよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Human_skin",
+      "https://en.wikipedia.org/wiki/Integumentary_system",
+      "https://en.wikipedia.org/wiki/Lung"
+     ]
+    },
+    {
+     "where": "quiz 1",
+     "claim": "The body's largest organ, by surface area and weight",
+     "verdict": "wrong",
+     "why": "Same problem as beat 2: skin is the largest organ by weight, but internal surfaces such as the lungs (about 50-75 square metres) and the gut lining are larger in area than skin (about 1.5-2 square metres). The explanation repeats the claim.",
+     "fix": "Correct option: \"The body's largest organ, by weight\". Explanation: \"Skin is generally considered the largest organ of the human body by weight, serving many important protective and regulatory functions.\"",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Human_skin",
+      "https://en.wikipedia.org/wiki/Integumentary_system",
+      "https://en.wikipedia.org/wiki/Lung"
+     ]
+    },
+    {
+     "where": "beat 6",
+     "claim": "Melanin is a pigment produced by specialized cells in the epidermis that gives skin, hair, and eyes their color",
+     "verdict": "unclear",
+     "why": "Melanin comes from melanocytes. Skin melanocytes sit in the epidermis, but the melanin that colors the eyes comes from melanocytes in the uvea, and hair melanin comes from melanocytes in the hair follicles. So it is not all made in the epidermis.",
+     "fix": "Melanin is a pigment made by special cells called melanocytes. It gives skin, hair, and eyes their color and offers some protection against damage from ultraviolet radiation.",
+     "fix_ja": "メラニンはメラノサイトっていう特別な細胞が作る色素で、皮膚、髪、目に色をつけて、紫外線のダメージから少し守ってくれるよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Melanocyte",
+      "https://en.wikipedia.org/wiki/Human_skin"
+     ]
+    },
+    {
+     "where": "quiz 5",
+     "claim": "Melanin is a pigment produced by specialized cells in the epidermis that gives skin, hair, and eyes their color",
+     "verdict": "unclear",
+     "why": "The explanation repeats beat 6. Eye and hair melanin is made by melanocytes in the uvea and in the hair follicles, not in the epidermis.",
+     "fix": "Explanation: \"Melanin is a pigment made by special cells called melanocytes. It gives skin, hair, and eyes their color and offers some protection against damage from ultraviolet radiation.\"",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Melanocyte",
+      "https://en.wikipedia.org/wiki/Human_skin"
+     ]
+    }
+   ]
+  },
+  "repro": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fertilisation",
+    "https://en.wikipedia.org/wiki/Pregnancy",
+    "https://www.merriam-webster.com/dictionary/gestation",
+    "https://www.who.int/health-topics/sexual-and-reproductive-health-and-rights"
+   ],
+   "flags": []
+  },
+  "senses": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Color_blindness",
+    "https://medlineplus.gov/ency/article/003052.htm",
+    "https://en.wikipedia.org/wiki/Olfactory_epithelium",
+    "https://en.wikipedia.org/wiki/Photoreceptor_cell",
+    "https://www.merriam-webster.com/dictionary/proprioception",
+    "https://kotobank.jp/word/%E5%8C%82%E3%81%86-592999"
+   ],
+   "flags": []
+  },
+  "cells": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cell_(biology)",
+    "https://en.wikipedia.org/wiki/Tissue_(biology)",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-2-structural-organization-of-the-human-body"
+   ],
+   "flags": []
+  }
+ }
+}

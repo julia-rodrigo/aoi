@@ -1,0 +1,94 @@
+{
+ "file": "ex_gk_3",
+ "role": "scholarly",
+ "lessons": {
+  "endocrine": {
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-1-an-overview-of-the-endocrine-system",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
+    "https://medlineplus.gov/ency/article/002351.htm",
+    "https://www.nhs.uk/conditions/underactive-thyroid-hypothyroidism/"
+   ],
+   "flags": []
+  },
+  "immune": {
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-3-the-adaptive-immune-response-t-lymphocytes-and-their-functional-types",
+    "https://medlineplus.gov/ency/article/000821.htm",
+    "https://www.who.int/news-room/questions-and-answers/item/vaccines-and-immunization-what-is-vaccination",
+    "https://www.nhs.uk/conditions/fever-in-adults/"
+   ],
+   "flags": []
+  },
+  "skin": {
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-introduction",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-3-functions-of-the-integumentary-system",
+    "https://medlineplus.gov/genetics/understanding/traits/eyecolor/",
+    "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/"
+   ],
+   "flags": [
+    {
+     "where": "beat 6",
+     "claim": "Melanin is a pigment produced by specialized cells in the epidermis that gives skin, hair, and eyes their color",
+     "verdict": "unclear",
+     "why": "Melanocytes in the epidermis (stratum basale) make skin melanin, but hair melanin is made in the hair bulb deep in the dermis and eye color comes from melanin in the iris, not the epidermis. Saying all of it comes from epidermal cells is imprecise.",
+     "fix": "Melanin is a pigment made by special cells called melanocytes, found in the epidermis and also in hair follicles and the eyes. It gives skin, hair, and eyes their color, and offers some protection against damage from ultraviolet radiation.",
+     "fix_ja": "メラニンは、メラノサイトっていう特別な細胞が作る色素。メラノサイトは表皮のほか、毛包や目にもあるよ。皮膚、髪、目に色をつけて、紫外線のダメージから少し守ってくれるの。",
+     "sources": [
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+      "https://medlineplus.gov/genetics/understanding/traits/eyecolor/"
+     ]
+    },
+    {
+     "where": "quiz 4",
+     "claim": "The deepest layer of skin, composed largely of fat, is called the:",
+     "verdict": "unclear",
+     "why": "OpenStax Anatomy & Physiology says the hypodermis lies directly below the dermis and 'is not strictly a part of the skin'. Some sources call it the third skin layer, so calling it 'the deepest layer of skin' is debatable. Beat 5 words it safely ('lies beneath the dermis').",
+     "fix": "The fatty layer just beneath the dermis is called the:",
+     "fix_ja": "",
+     "sources": [
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin"
+     ]
+    }
+   ]
+  },
+  "repro": {
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development",
+    "https://www.nhs.uk/pregnancy/finding-out/due-date-calculator/",
+    "https://www.nhs.uk/conditions/ectopic-pregnancy/",
+    "https://medlineplus.gov/ency/article/002351.htm"
+   ],
+   "flags": []
+  },
+  "senses": {
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+    "https://medlineplus.gov/ency/article/001002.htm",
+    "https://www.nhs.uk/conditions/colour-vision-deficiency/",
+    "https://medlineplus.gov/genetics/understanding/traits/eyecolor/"
+   ],
+   "flags": []
+  },
+  "cells": {
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-1-the-cell-membrane",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-2-the-cytoplasm-and-cellular-organelles",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-1-types-of-tissues",
+    "https://medlineplus.gov/genetics/understanding/basics/cell/",
+    "https://medlineplus.gov/genetics/understanding/basics/gene/",
+    "https://www.nhs.uk/tests-and-treatments/stem-cell-transplant/"
+   ],
+   "flags": []
+  }
+ }
+}

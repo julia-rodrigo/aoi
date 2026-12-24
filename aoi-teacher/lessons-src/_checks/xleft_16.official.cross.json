@@ -1,0 +1,29 @@
+{
+ "file": "xleft_16",
+ "role": "official",
+ "answers": [
+  {
+   "id": "reference:x_deepsea:0",
+   "vote": "agree",
+   "fix": "Below the sunlight zone, many animals make their own light.",
+   "fix_ja": "太陽の光の層より下では、自分で光を作る生き物がたくさんいるよ。",
+   "why": "NOAA (JetStream 'Layers of the Ocean'; Ocean Explorer 'How far does light travel in the ocean?') says faint light still reaches 200-1,000 m (the twilight zone) and only below about 1,000 m is there no sunlight. So the ja 'where sunlight does not reach' does not match the English 'Below the sunlight zone' and clashes with beat 1's zone list. The English is fine and needs no change; only the ja changes. The proposed fix_ja is right; my wording ('より下では') is just a slightly shorter, equally correct variant. Only one checker flagged this. No visual or quiz depends on it.",
+   "sources": [
+    "https://www.noaa.gov/jetstream/ocean/layers-of-ocean",
+    "https://oceanexplorer.noaa.gov/facts/light-distributed.html"
+   ]
+  },
+  {
+   "id": "scholarly:x_deepsea:0",
+   "vote": "agree",
+   "fix": "The ocean is about 3,700 metres deep on average. Scientists divide it into zones by light and depth: the sunlight zone to 200 m, the twilight zone to 1,000 m, the dark midnight zone, the abyss below 4,000 m, and the trenches below 6,000 m.",
+   "fix_ja": "海の深さは、平均すると約3700メートルあるんだ。科学者は光の量と深さで海を分けているよ。200メートルまでが太陽の光の層、1000メートルまでがうす明かりの層、その下がまっ暗な真夜中の層、4000メートルより下が深淵の層、そして6000メートルより下が海溝の層なんだ。",
+   "why": "NOAA JetStream gives the same numbers (sunlight 0-200 m, twilight 200-1,000 m, midnight 1,000-4,000 m, then abyss and trenches) and says no sunlight reaches below about 1,000 m, so the 4,000 m and 6,000 m boundaries cannot be light boundaries; they are set by depth. All depth figures in the beat, visual rows and quiz 1 are right. The only change needed is 'by light' -> 'by light and depth' (ja: '光の量で' -> '光の量と深さで'); the proposed fix does exactly that (the words 'into zones' are optional). Only one checker flagged this. Same change needed in visual 1 title: 'Ocean zones by light' -> 'Ocean zones' (short) or 'Ocean zones by depth'. No figure changes, so no quiz explanation needs editing.",
+   "sources": [
+    "https://www.noaa.gov/jetstream/ocean/layers-of-ocean",
+    "https://oceanexplorer.noaa.gov/facts/light-distributed.html",
+    "https://en.wikipedia.org/wiki/Pelagic_zone"
+   ]
+  }
+ ]
+}

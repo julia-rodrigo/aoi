@@ -1,0 +1,36 @@
+{
+ "file": "xleft_16",
+ "role": "official",
+ "flags": [
+  {
+   "where": "ja 5",
+   "claim": "太陽の光がとどかない深さでは、自分で光を作る生き物がたくさんいるよ。",
+   "verdict": "unclear",
+   "why": "The English says 'Below the sunlight zone'. The twilight zone just below it (200-1,000 m) still gets faint sunlight (NOAA, Wikipedia 'Pelagic zone'), so 'where sunlight does not reach' says something different from the English and from the lesson's own zone list.",
+   "fix": "Below the sunlight zone, many animals make their own light.",
+   "fix_ja": "太陽の光の層より深いところでは、自分で光を作る生き物がたくさんいるよ。",
+   "sources": [
+    "https://www.noaa.gov/jetstream/ocean/layers-of-ocean",
+    "https://en.wikipedia.org/wiki/Pelagic_zone"
+   ],
+   "id": "reference:x_deepsea:0",
+   "role": "reference",
+   "lesson": "x_deepsea"
+  },
+  {
+   "where": "beat 1",
+   "claim": "Scientists divide it by light: the sunlight zone to 200 m, the twilight zone to 1,000 m, the dark midnight zone, the abyss below 4,000 m, and the trenches below 6,000 m.",
+   "verdict": "unclear",
+   "why": "The depth numbers are right (epipelagic 0-200 m, mesopelagic 200-1,000 m, bathypelagic 1,000-4,000 m, abyssopelagic 4,000-6,000 m, hadal 6,000 m+). But only the top boundaries are about light: everything below about 1,000 m is completely dark, so the 4,000 m and 6,000 m boundaries are set by depth (the abyss and trenches), not by light. The visual title 'Ocean zones by light' has the same small slip.",
+   "fix": "The ocean is about 3,700 metres deep on average. Scientists divide it into zones by light and depth: the sunlight zone to 200 m, the twilight zone to 1,000 m, the dark midnight zone, the abyss below 4,000 m, and the trenches below 6,000 m.",
+   "fix_ja": "海の深さは、平均すると約3700メートルあるんだ。科学者は光の量と深さで海を分けているよ。200メートルまでが太陽の光の層、1000メートルまでがうす明かりの層、その下がまっ暗な真夜中の層、4000メートルより下が深淵の層、そして6000メートルより下が海溝の層なんだ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pelagic_zone",
+    "https://en.wikipedia.org/wiki/Deep_sea"
+   ],
+   "id": "scholarly:x_deepsea:0",
+   "role": "scholarly",
+   "lesson": "x_deepsea"
+  }
+ ]
+}

@@ -13,79 +13,296 @@
     {
      "text": "Earth has five named oceans: the Pacific, Atlantic, Indian, Southern and Arctic. They all join into one world ocean that covers about 71 percent of the planet, and its water is never really still.",
      "ja": "地球には名前のついた海洋が5つあるよ。太平洋、大西洋、インド洋、南極海、それに北極海だね。全部つながってひとつの大きな海になっていて、地球の表面の約71パーセントをおおっているんだ。その水は、いつも動いているんだよ。",
-     "visual": {"type": "steps", "title": "Five oceans, one sea", "rows": [
-      ["Pacific", "biggest; home of the deepest trench", "#5cc8ff"],
-      ["Atlantic", "second biggest; has the Gulf Stream", "#06d6a0"],
-      ["Indian", "between Africa, Asia and Australia", "#ffd166"],
-      ["Southern", "circles Antarctica", "#b9a4ff"],
-      ["Arctic", "smallest; around the North Pole", "#eef3ff"]]}
+     "visual": {
+      "type": "steps",
+      "title": "Five oceans, one sea",
+      "rows": [
+       [
+        "Pacific",
+        "biggest; home of the deepest trench",
+        "#5cc8ff"
+       ],
+       [
+        "Atlantic",
+        "second biggest; has the Gulf Stream",
+        "#06d6a0"
+       ],
+       [
+        "Indian",
+        "between Africa, Asia and Australia",
+        "#ffd166"
+       ],
+       [
+        "Southern",
+        "circles Antarctica",
+        "#b9a4ff"
+       ],
+       [
+        "Arctic",
+        "smallest; around the North Pole",
+        "#eef3ff"
+       ]
+      ]
+     }
     },
     {
      "text": "Steady winds, like the trade winds, push surface water along in great currents. Because Earth spins, moving water also gets nudged sideways. This Coriolis effect bends currents to the right in the Northern Hemisphere and to the left in the Southern.",
      "ja": "貿易風のように、いつも同じ向きにふく風が、海の表面の水を押して大きな流れを作るよ。それに地球は回っているから、動く水は横へずらされるんだ。これをコリオリの効果といって、北半球では流れが右へ、南半球では左へ曲がるんだよ。",
-     "visual": {"type": "vs", "t1": "North hemisphere", "l1": ["bends to the right", "loops go clockwise"], "t2": "South hemisphere", "l2": ["bends to the left", "loops go anticlockwise"]}
+     "visual": {
+      "type": "vs",
+      "t1": "North hemisphere",
+      "l1": [
+       "bends to the right",
+       "loops go clockwise"
+      ],
+      "t2": "South hemisphere",
+      "l2": [
+       "bends to the left",
+       "loops go anticlockwise"
+      ]
+     }
     },
     {
      "text": "Wind and the Coriolis effect together steer currents into giant loops called gyres. There are five big ones: in the North and South Pacific, the North and South Atlantic, and the Indian Ocean. Floating litter can gather in their calm centres.",
      "ja": "風とコリオリの効果がいっしょになって、海流を大きな輪にしていくよ。これを環流、ジャイアっていうんだ。大きいものは5つあって、北太平洋、南太平洋、北大西洋、南大西洋、それにインド洋にあるよ。浮かんだごみは、その静かなまん中に集まりやすいんだ。",
-     "visual": {"type": "stat", "big": "5", "label": "great ocean gyres", "sub": "clockwise in the north, anticlockwise south", "emo": "🌀", "col": "#5cc8ff"}
+     "visual": {
+      "type": "stat",
+      "big": "5",
+      "label": "great ocean gyres",
+      "sub": "clockwise in the north, anticlockwise south",
+      "emo": "🌀",
+      "col": "#5cc8ff"
+     }
     },
     {
      "text": "Japan's great warm current is the Kuroshio, the 'black current'. It carries so little plankton that its clear water looks deep blue-black. It flows from the East China Sea along Japan's Pacific coast, at up to about 7 km an hour.",
      "ja": "日本の大きな暖流は黒潮、つまり「黒い潮」だよ。プランクトンが少なくて水がすきとおっているから、深い藍色で黒っぽく見えるんだ。東シナ海から日本の太平洋側にそって流れていて、速いところでは時速約7キロにもなるんだよ。",
-     "visual": {"type": "cards", "list": [
-      {"name": "Kuroshio", "e": "🌊", "jp": "黒潮", "ro": "Kuroshio", "kana": "くろしお", "facts": ["warm, clear and salty", "up to about 7 km/h", "about 100 km wide"], "c": "#5cc8ff"},
-      {"name": "Oyashio", "e": "🐟", "jp": "親潮", "ro": "Oyashio", "kana": "おやしお", "facts": ["cold, from the north", "rich in nutrients"], "c": "#06d6a0"}]}
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Kuroshio",
+        "e": "🌊",
+        "jp": "黒潮",
+        "ro": "Kuroshio",
+        "kana": "くろしお",
+        "facts": [
+         "warm, clear and salty",
+         "up to about 7 km/h",
+         "about 100 km wide"
+        ],
+        "c": "#5cc8ff"
+       },
+       {
+        "name": "Oyashio",
+        "e": "🐟",
+        "jp": "親潮",
+        "ro": "Oyashio",
+        "kana": "おやしお",
+        "facts": [
+         "cold, from the north",
+         "rich in nutrients"
+        ],
+        "c": "#06d6a0"
+       }
+      ]
+     }
     },
     {
      "text": "From the north flows the cold Oyashio, the 'parent current'. Its nutrient-rich water feeds plankton and fish, like a parent. Where it meets the Kuroshio off Tohoku's Sanriku coast lies one of the world's richest fishing grounds.",
      "ja": "北からは冷たい親潮が流れてくるよ。栄養たっぷりの水がプランクトンや魚を育てるから、親のような潮、親潮って呼ばれているんだ。東北の三陸沖で黒潮とぶつかるところは、世界でもとくに豊かな漁場のひとつなんだよ。",
-     "visual": {"type": "vs", "t1": "Kuroshio", "l1": ["warm, from the south", "clear, few nutrients", "deep blue-black"], "t2": "Oyashio", "l2": ["cold, from the north", "rich in nutrients", "feeds plankton, fish"]}
+     "visual": {
+      "type": "vs",
+      "t1": "Kuroshio",
+      "l1": [
+       "warm, from the south",
+       "clear, few nutrients",
+       "deep blue-black"
+      ],
+      "t2": "Oyashio",
+      "l2": [
+       "cold, from the north",
+       "rich in nutrients",
+       "feeds plankton, fish"
+      ]
+     }
     },
     {
      "text": "Deep down, a slower loop moves water around the whole planet: the thermohaline circulation, or global conveyor belt. Near Greenland and Antarctica, cold, salty water is heavy, so it sinks and creeps along the sea floor. One full trip takes about 1,000 years.",
      "ja": "深いところでは、もっとゆっくりした流れが地球全体をめぐっているよ。熱塩循環、または海のベルトコンベアって呼ばれるんだ。グリーンランドや南極の近くでは、冷たくてしょっぱい水が重くなって沈み、海の底をはうように進むんだ。ひとめぐりするのに、約1000年もかかるんだよ。",
-     "visual": {"type": "steps", "title": "The global conveyor belt", "rows": [
-      ["1  Cold and salty", "sea ice leaves salt behind; water gets heavy", "#5cc8ff"],
-      ["2  It sinks", "near Greenland and Antarctica", "#b9a4ff"],
-      ["3  Deep flow", "creeps slowly along the sea floor", "#8d98b3"],
-      ["4  Back up", "rises, warms and flows on at the top", "#ffd166"]]}
+     "visual": {
+      "type": "steps",
+      "title": "The global conveyor belt",
+      "rows": [
+       [
+        "1  Cold and salty",
+        "sea ice leaves salt behind; water gets heavy",
+        "#5cc8ff"
+       ],
+       [
+        "2  It sinks",
+        "near Greenland and Antarctica",
+        "#b9a4ff"
+       ],
+       [
+        "3  Deep flow",
+        "creeps slowly along the sea floor",
+        "#8d98b3"
+       ],
+       [
+        "4  Back up",
+        "rises, warms and flows on at the top",
+        "#ffd166"
+       ]
+      ]
+     }
     },
     {
      "text": "The Atlantic part of this loop, which includes the Gulf Stream, is called the AMOC. The IPCC says it will very likely weaken this century as the planet warms. A sudden collapse before 2100 is not expected, but scientists are watching it closely.",
      "ja": "このループの大西洋の部分は、メキシコ湾流もふくめて、大西洋子午面循環って呼ばれているよ。IPCCによると、地球が温まるにつれて、今世紀のうちに弱まる可能性がとても高いんだって。でも2100年より前に急に止まることは予想されていないよ。科学者たちが、しっかり見守っているんだ。",
-     "visual": {"type": "vs", "t1": "Fairly sure", "l1": ["it carries heat north", "likely to weaken", "no sudden stop by 2100"], "t2": "Still unsure", "l2": ["how much it weakens", "its past trend", "any tipping point"]}
+     "visual": {
+      "type": "vs",
+      "t1": "Fairly sure",
+      "l1": [
+       "it carries heat north",
+       "likely to weaken",
+       "no sudden stop by 2100"
+      ],
+      "t2": "Still unsure",
+      "l2": [
+       "how much it weakens",
+       "its past trend",
+       "any tipping point"
+      ]
+     }
     },
     {
      "text": "Tides are the sea's slow rise and fall, caused mainly by the Moon's gravity. It stretches the ocean into two bulges, one facing the Moon and one on the far side. As Earth spins through them, most coasts get two high tides a day.",
      "ja": "潮の満ち引きは、おもに月の引力で起きるんだ。月は海を引っぱって、月のある側とその反対側に、2つのふくらみを作るよ。地球が回ってそのふくらみを通りぬけるから、ほとんどの海岸では1日に2回、満潮が来るんだよ。",
-     "visual": {"type": "stat", "big": "2", "label": "high tides a day on most coasts", "sub": "about 12 h 25 min apart; some coasts get one", "emo": "🌙", "col": "#b9a4ff"}
+     "visual": {
+      "type": "stat",
+      "big": "2",
+      "label": "high tides a day on most coasts",
+      "sub": "about 12 h 25 min apart; some coasts get one",
+      "emo": "🌙",
+      "col": "#b9a4ff"
+     }
     },
     {
      "text": "The Sun pulls on the sea too, a little under half as strongly as the Moon. At new and full moon they line up and make big spring tides. At half moons they pull at right angles, giving small neap tides.",
      "ja": "太陽も海を引っぱっているよ。その力は、月の半分より少し弱いくらいなんだ。新月と満月のときは太陽と月が一直線にならんで、大きな大潮になるよ。半月のころは引っぱる向きが直角になって、差の小さい小潮になるんだ。",
-     "visual": {"type": "words", "list": [
-      ["満潮", "manchō", "high tide", "まんちょう"],
-      ["干潮", "kanchō", "low tide", "かんちょう"],
-      ["大潮", "ōshio", "spring tide", "おおしお"],
-      ["小潮", "koshio", "neap tide", "こしお"]]}
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "満潮",
+        "manchō",
+        "high tide",
+        "まんちょう"
+       ],
+       [
+        "干潮",
+        "kanchō",
+        "low tide",
+        "かんちょう"
+       ],
+       [
+        "大潮",
+        "ōshio",
+        "spring tide",
+        "おおしお"
+       ],
+       [
+        "小潮",
+        "koshio",
+        "neap tide",
+        "こしお"
+       ]
+      ]
+     }
     },
     {
      "text": "In January 1992, a storm in the North Pacific washed a container of 28,800 bath toys, including yellow ducks, off a ship. Beachcombers' finds, starting in Alaska ten months later, helped scientists test their models of the currents.",
      "ja": "1992年1月、北太平洋の嵐で、黄色いアヒルをふくむお風呂のおもちゃ2万8800個が入ったコンテナが、船から海に落ちたんだ。10か月後のアラスカから始まって、浜でおもちゃを見つけた人たちの報告が、科学者の海流モデルのチェックに役立ったんだよ。",
-     "visual": {"type": "time", "rows": [
-      ["Jan 92", "Storm frees 28,800 bath toys"],
-      ["Nov 92", "First toys found in Sitka, Alaska"],
-      ["1996", "Washington State, as predicted"],
-      ["Later", "Some likely froze in Arctic ice"]]}
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "Jan 92",
+        "Storm frees 28,800 bath toys"
+       ],
+       [
+        "Nov 92",
+        "First toys found in Sitka, Alaska"
+       ],
+       [
+        "1996",
+        "Washington State, as predicted"
+       ],
+       [
+        "Later",
+        "Some likely froze in Arctic ice"
+       ]
+      ]
+     }
     }
    ],
    "quiz": [
-    ["Because Earth spins, currents in the Northern Hemisphere bend…", ["to the left", "to the right", "straight down", "not at all"], 1, "That's the Coriolis effect; in the south they bend left."],
-    ["Why is the Oyashio called the 'parent current'?", ["It is the oldest current", "It is warm like a parent's hug", "Its nutrient-rich water feeds plankton and fish", "It flows out of the Kuroshio"], 2, "Where it meets the Kuroshio off Sanriku is a rich fishing ground."],
-    ["Big spring tides happen…", ["only in spring", "at half moons", "during typhoons", "at new and full moon"], 3, "The Sun and Moon line up; half moons bring neap tides."],
-    ["About how long does one trip of the global conveyor belt take?", ["About 1,000 years", "About 1 year", "About 10 years", "About 1 million years"], 0, "Cold, salty water sinks and creeps slowly along the deep sea floor."],
-    ["How did the 1992 bath toy spill help science?", ["It proved the Moon causes tides", "Beach finds helped test models of the currents", "It cleaned up a gyre", "It slowed the Kuroshio"], 1, "The first toys reached Alaska ten months later."]
+    [
+     "Because Earth spins, currents in the Northern Hemisphere bend…",
+     [
+      "to the left",
+      "to the right",
+      "straight down",
+      "not at all"
+     ],
+     1,
+     "That's the Coriolis effect; in the south they bend left."
+    ],
+    [
+     "Why is the Oyashio called the 'parent current'?",
+     [
+      "It is the oldest current",
+      "It is warm like a parent's hug",
+      "Its nutrient-rich water feeds plankton and fish",
+      "It flows out of the Kuroshio"
+     ],
+     2,
+     "Where it meets the Kuroshio off Sanriku is a rich fishing ground."
+    ],
+    [
+     "Big spring tides happen…",
+     [
+      "only in spring",
+      "at half moons",
+      "during typhoons",
+      "at new and full moon"
+     ],
+     3,
+     "The Sun and Moon line up; half moons bring neap tides."
+    ],
+    [
+     "About how long does one trip of the global conveyor belt take?",
+     [
+      "About 1,000 years",
+      "About 1 year",
+      "About 10 years",
+      "About 1 million years"
+     ],
+     0,
+     "Cold, salty water sinks and creeps slowly along the deep sea floor."
+    ],
+    [
+     "How did the 1992 bath toy spill help science?",
+     [
+      "It proved the Moon causes tides",
+      "Beach finds helped test models of the currents",
+      "It cleaned up a gyre",
+      "It slowed the Kuroshio"
+     ],
+     1,
+     "The first toys reached Alaska ten months later."
+    ]
    ]
   },
   {
@@ -97,94 +314,345 @@
    "blurb_ja": "暗い深海へもぐってみよう。海の層、ものすごい水圧、マリアナ海溝、光る生き物、熱い噴き出し口、それに深海を探る日本のチームも紹介するね。",
    "beats": [
     {
-     "text": "The ocean is about 3,700 metres deep on average. Scientists divide it by light: the sunlight zone to 200 m, the twilight zone to 1,000 m, the dark midnight zone, the abyss below 4,000 m, and the trenches below 6,000 m.",
-     "ja": "海の深さは、平均すると約3700メートルあるんだ。科学者は光の量で海を分けているよ。200メートルまでが太陽の光の層、1000メートルまでがうす明かりの層、その下がまっ暗な真夜中の層、4000メートルより下が深淵の層、そして6000メートルより下が海溝の層なんだ。",
-     "visual": {"type": "steps", "title": "Ocean zones by light", "rows": [
-      ["Sunlight 0-200 m", "enough light for plankton to grow", "#ffd166"],
-      ["Twilight 200-1,000 m", "dim blue; too dark for plants", "#5cc8ff"],
-      ["Midnight 1,000-4,000 m", "no sunlight; many glowing animals", "#b9a4ff"],
-      ["Abyss 4,000-6,000 m", "cold, wide plains of mud", "#8d98b3"],
-      ["Trenches 6,000 m+", "deep cracks where plates sink", "#ef476f"]]}
+     "text": "The ocean is about 3,700 metres deep on average. Scientists divide it into zones by light and depth: the sunlight zone to 200 m, the twilight zone to 1,000 m, the dark midnight zone, the abyss below 4,000 m, and the trenches below 6,000 m.",
+     "ja": "海の深さは、平均すると約3700メートルあるんだ。科学者は光の量と深さで海を分けているよ。200メートルまでが太陽の光の層、1000メートルまでがうす明かりの層、その下がまっ暗な真夜中の層、4000メートルより下が深淵の層、そして6000メートルより下が海溝の層なんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Ocean zones by depth",
+      "rows": [
+       [
+        "Sunlight 0-200 m",
+        "enough light for plankton to grow",
+        "#ffd166"
+       ],
+       [
+        "Twilight 200-1,000 m",
+        "dim blue; too dark for plants",
+        "#5cc8ff"
+       ],
+       [
+        "Midnight 1,000-4,000 m",
+        "no sunlight; many glowing animals",
+        "#b9a4ff"
+       ],
+       [
+        "Abyss 4,000-6,000 m",
+        "cold, wide plains of mud",
+        "#8d98b3"
+       ],
+       [
+        "Trenches 6,000 m+",
+        "deep cracks where plates sink",
+        "#ef476f"
+       ]
+      ]
+     }
     },
     {
      "text": "Water is heavy. Every 10 metres you go down adds about one more atmosphere of pressure. At the bottom of the deepest trench it is over 1,000 times the pressure at the surface, like a small car pressing on your thumbnail.",
      "ja": "水ってじつは重いんだ。10メートルもぐるごとに、だいたい1気圧ずつ水圧がふえていくよ。いちばん深い海溝の底では、海面の1000倍以上の圧力になるんだ。親指のつめの上に、小さな車がのっているくらいなんだよ。",
-     "visual": {"type": "bars", "title": "Pressure in atmospheres", "rows": [
-      ["Surface", 1, "#eef3ff", "1"],
-      ["1,000 m", 100, "#5cc8ff", "about 100"],
-      ["4,000 m", 400, "#b9a4ff", "about 400"],
-      ["6,500 m", 650, "#ffd166", "about 650"],
-      ["10,900 m", 1100, "#ef476f", "over 1,000"]], "foot": "about one more atmosphere every 10 m down"}
+     "visual": {
+      "type": "bars",
+      "title": "Pressure in atmospheres",
+      "rows": [
+       [
+        "Surface",
+        1,
+        "#eef3ff",
+        "1"
+       ],
+       [
+        "1,000 m",
+        100,
+        "#5cc8ff",
+        "about 100"
+       ],
+       [
+        "4,000 m",
+        400,
+        "#b9a4ff",
+        "about 400"
+       ],
+       [
+        "6,500 m",
+        650,
+        "#ffd166",
+        "about 650"
+       ],
+       [
+        "10,900 m",
+        1100,
+        "#ef476f",
+        "over 1,000"
+       ]
+      ],
+      "foot": "about one more atmosphere every 10 m down"
+     }
     },
     {
      "text": "The deepest known place is the Challenger Deep, at the south end of the Mariana Trench in the western Pacific. It is about 10,900 metres deep. Drop Mount Everest in, and its peak would still be about 2 kilometres under water.",
      "ja": "知られている中でいちばん深い場所は、太平洋の西、マリアナ海溝の南のはしにあるチャレンジャー海淵だよ。深さは約1万900メートル。エベレストをしずめても、頂上はまだ水面の約2キロ下にあるんだ。",
-     "visual": {"type": "stat", "big": "10.9 km", "label": "depth of the Challenger Deep", "sub": "Mount Everest is 8,849 m tall", "emo": "🌊", "col": "#5cc8ff"}
+     "visual": {
+      "type": "stat",
+      "big": "10.9 km",
+      "label": "depth of the Challenger Deep",
+      "sub": "Mount Everest is 8,849 m tall",
+      "emo": "🌊",
+      "col": "#5cc8ff"
+     }
     },
     {
      "text": "In 1960, Jacques Piccard and Don Walsh first reached the bottom in the bathyscaphe Trieste. Japan's robot Kaikō got there in 1995. James Cameron dived alone in 2012, and from 2019 Victor Vescovo's sub made many dives.",
      "ja": "1960年、ジャック・ピカールとドン・ウォルシュが、潜水艇トリエステではじめて底に着いたよ。1995年には、日本の無人探査機「かいこう」もたどり着いたんだ。2012年にはジェームズ・キャメロンがひとりでもぐって、2019年からはビクター・ベスコボの潜水艇が何度ももぐったんだよ。",
-     "visual": {"type": "time", "rows": [
-      ["1960", "Trieste: Piccard and Walsh"],
-      ["1995", "Japan's robot Kaikō: 10,911 m"],
-      ["2012", "James Cameron dives solo"],
-      ["2019", "Vescovo's sub Limiting Factor"],
-      ["2022", "22 people have been down by July"]]}
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "1960",
+        "Trieste: Piccard and Walsh"
+       ],
+       [
+        "1995",
+        "Japan's robot Kaikō: 10,911 m"
+       ],
+       [
+        "2012",
+        "James Cameron dives solo"
+       ],
+       [
+        "2019",
+        "Vescovo's sub Limiting Factor"
+       ],
+       [
+        "2022",
+        "22 people have been down by July"
+       ]
+      ]
+     }
     },
     {
      "text": "Below the sunlight zone, many animals make their own light. This is bioluminescence. In one study off California, about three-quarters of deep-sea animals could glow. They use light to find food, lure prey, hide their shadows and signal to mates.",
-     "ja": "太陽の光がとどかない深さでは、自分で光を作る生き物がたくさんいるよ。これを生物発光っていうんだ。カリフォルニア沖のある調査では、深海の動物の約4分の3が光ることができたんだって。光でえさをさがしたり、えものをさそったり、影をかくしたり、仲間に合図したりするんだよ。",
-     "visual": {"type": "words", "list": [
-      ["深海", "shinkai", "the deep sea", "しんかい"],
-      ["生物発光", "seibutsu hakkō", "bioluminescence", "せいぶつはっこう"],
-      ["光る", "hikaru", "to glow, to shine", "ひかる"]]}
+     "ja": "太陽の光の層より深いところでは、自分で光を作る生き物がたくさんいるよ。これを生物発光っていうんだ。カリフォルニア沖のある調査では、深海の動物の約4分の3が光ることができたんだって。光でえさをさがしたり、えものをさそったり、影をかくしたり、仲間に合図したりするんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "深海",
+        "shinkai",
+        "the deep sea",
+        "しんかい"
+       ],
+       [
+        "生物発光",
+        "seibutsu hakkō",
+        "bioluminescence",
+        "せいぶつはっこう"
+       ],
+       [
+        "光る",
+        "hikaru",
+        "to glow, to shine",
+        "ひかる"
+       ]
+      ]
+     }
     },
     {
      "text": "Female anglerfish dangle a glowing lure, lit by bacteria, to tempt prey close to their huge mouths. The deepest fish ever filmed are snailfish: in 2023, scientists reported one at 8,336 metres in the Izu-Ogasawara Trench, south of Tokyo.",
      "ja": "チョウチンアンコウのなかまのメスは、バクテリアの光でかがやくルアーをぶらさげて、えものを大きな口の近くまでさそうよ。これまで撮影された中でいちばん深くにいた魚は、クサウオのなかまなんだ。2023年、東京の南の伊豆・小笠原海溝の8336メートルで撮られたって発表されたよ。",
-     "visual": {"type": "cards", "list": [
-      {"name": "Anglerfish", "e": "🐟", "jp": "チョウチンアンコウ", "ro": "chōchin-ankō", "kana": "ちょうちんあんこう", "facts": ["glowing lure", "light made by bacteria"], "c": "#b9a4ff"},
-      {"name": "Snailfish", "e": "🐠", "jp": "クサウオ", "ro": "kusauo", "kana": "くさうお", "facts": ["filmed at 8,336 m", "Izu-Ogasawara Trench"], "c": "#5cc8ff"}]}
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Anglerfish",
+        "e": "🐟",
+        "jp": "チョウチンアンコウ",
+        "ro": "chōchin-ankō",
+        "kana": "ちょうちんあんこう",
+        "facts": [
+         "glowing lure",
+         "light made by bacteria"
+        ],
+        "c": "#b9a4ff"
+       },
+       {
+        "name": "Snailfish",
+        "e": "🐠",
+        "jp": "クサウオ",
+        "ro": "kusauo",
+        "kana": "くさうお",
+        "facts": [
+         "filmed at 8,336 m",
+         "Izu-Ogasawara Trench"
+        ],
+        "c": "#5cc8ff"
+       }
+      ]
+     }
     },
     {
      "text": "The giant squid can reach about 12 metres with its long tentacles, and its eyes are as big as plates. In 2004, Tsunemi Kubodera and Kyoichi Mori took the first photos of a live one in the wild, near the Ogasawara Islands.",
      "ja": "ダイオウイカは、長い腕までふくめると約12メートルにもなって、目はお皿くらい大きいんだ。2004年、窪寺恒己さんと森恭一さんが、小笠原諸島の近くで、生きている野生のダイオウイカの写真をはじめて撮ったよ。",
-     "visual": {"type": "time", "rows": [
-      ["2004", "First photos of a live one, ~900 m"],
-      ["2005", "Photos shared with the world"],
-      ["2012", "Filmed in its deep home, Ogasawara"],
-      ["2013", "That video shown on NHK in January"]]}
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "2004",
+        "First photos of a live one, ~900 m"
+       ],
+       [
+        "2005",
+        "Photos shared with the world"
+       ],
+       [
+        "2012",
+        "Filmed in its deep home, Ogasawara"
+       ],
+       [
+        "2013",
+        "That video shown on NHK in January"
+       ]
+      ]
+     }
     },
     {
      "text": "In 1977, scientists in the sub Alvin found hot springs on the sea floor near the Galápagos Islands, full of life. There, bacteria make food from chemicals like hydrogen sulfide instead of sunlight. This is chemosynthesis, and giant tube worms live on it.",
      "ja": "1977年、潜水艇アルビンに乗った科学者たちが、ガラパゴス諸島の近くの海底で、生き物でいっぱいの熱水の噴き出し口を見つけたよ。そこではバクテリアが、太陽の光のかわりに、硫化水素のような化学物質から栄養を作っているんだ。これを化学合成といって、大きなチューブワームはそのおかげで生きているんだよ。",
-     "visual": {"type": "steps", "title": "Life without sunlight", "rows": [
-      ["Hot vent water", "can pass 400 °C; pressure stops boiling", "#ef476f"],
-      ["Bacteria", "turn chemicals into food", "#ffd166"],
-      ["Tube worms, clams", "carry the bacteria inside them", "#06d6a0"],
-      ["Crabs, shrimp, fish", "feed on the others", "#5cc8ff"]]}
+     "visual": {
+      "type": "steps",
+      "title": "Life without sunlight",
+      "rows": [
+       [
+        "Hot vent water",
+        "can pass 400 °C; pressure stops boiling",
+        "#ef476f"
+       ],
+       [
+        "Bacteria",
+        "turn chemicals into food",
+        "#ffd166"
+       ],
+       [
+        "Tube worms, clams",
+        "carry the bacteria inside them",
+        "#06d6a0"
+       ],
+       [
+        "Crabs, shrimp, fish",
+        "feed on the others",
+        "#5cc8ff"
+       ]
+      ]
+     }
     },
     {
-     "text": "Japan's ocean agency, JAMSTEC, runs the crewed sub Shinkai 6500, finished in 1990. Two pilots and one scientist squeeze into a titanium sphere 2 metres wide and can dive to 6,500 metres. It has made well over 1,000 dives.",
-     "ja": "日本の海洋研究開発機構、ジャムステックは、有人潜水調査船「しんかい6500」を運用しているよ。1990年に完成したんだ。パイロット2人と研究者1人が、内側の直径2メートルのチタンの球に乗りこんで、深さ6500メートルまでもぐれるよ。これまでに1000回をはるかにこえる潜航をしているんだ。",
-     "visual": {"type": "cards", "list": [
-      {"name": "Shinkai 6500", "e": "🤿", "jp": "しんかい6500", "ro": "Shinkai rokusen-gohyaku", "kana": "しんかいろくせんごひゃく", "facts": ["dives to 6,500 m", "2 pilots, 1 scientist", "well over 1,000 dives"], "c": "#ffd166"}]}
+     "text": "Japan's ocean agency, JAMSTEC, runs the crewed sub Shinkai 6500, in use since 1990. Two pilots and one scientist squeeze into a titanium sphere 2 metres wide and can dive to 6,500 metres. It has made well over 1,000 dives.",
+     "ja": "日本の海洋研究開発機構、ジャムステックは、有人潜水調査船「しんかい6500」を運用しているよ。1990年から活やくしているんだ。パイロット2人と研究者1人が、内側の直径2メートルのチタンの球に乗りこんで、深さ6500メートルまでもぐれるよ。これまでに1000回をはるかにこえる潜航をしているんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Shinkai 6500",
+        "e": "🤿",
+        "jp": "しんかい6500",
+        "ro": "Shinkai rokusen-gohyaku",
+        "kana": "しんかいろくせんごひゃく",
+        "facts": [
+         "dives to 6,500 m",
+         "2 pilots, 1 scientist",
+         "well over 1,000 dives"
+        ],
+        "c": "#ffd166"
+       }
+      ]
+     }
     },
     {
      "text": "We still know the deep sea floor poorly. The Nippon Foundation-GEBCO Seabed 2030 project, started in 2017, aims to map all of it in detail. About 6 percent was mapped then; by April 2026 it had reached about 28.7 percent.",
      "ja": "深い海の底のことは、まだよくわかっていないんだ。日本財団とジェブコの「シーベッド2030」プロジェクトは2017年に始まって、海底を全部くわしく地図にしようとしているよ。始まったときは約6パーセントだったけど、2026年4月には約28.7パーセントまで進んだんだ。",
-     "visual": {"type": "bars", "title": "Seafloor mapped in detail", "rows": [
-      ["2017", 6, "#8d98b3", "about 6%"],
-      ["April 2026", 28.7, "#06d6a0", "28.7%"],
-      ["Goal for 2030", 100, "#ffd166", "100%"]], "foot": "Nippon Foundation-GEBCO Seabed 2030"}
+     "visual": {
+      "type": "bars",
+      "title": "Seafloor mapped in detail",
+      "rows": [
+       [
+        "2017",
+        6,
+        "#8d98b3",
+        "about 6%"
+       ],
+       [
+        "April 2026",
+        28.7,
+        "#06d6a0",
+        "28.7%"
+       ],
+       [
+        "Goal for 2030",
+        100,
+        "#ffd166",
+        "100%"
+       ]
+      ],
+      "foot": "Nippon Foundation-GEBCO Seabed 2030"
+     }
     }
    ],
    "quiz": [
-    ["The twilight zone is found at about…", ["0-200 m", "200-1,000 m", "4,000-6,000 m", "below 10,000 m"], 1, "Some dim light reaches it, but too little for plants."],
-    ["Who took the first photos of a live giant squid in the wild, in 2004?", ["James Cameron", "Jacques Piccard", "Tsunemi Kubodera and Kyoichi Mori", "Victor Vescovo"], 2, "They worked near the Ogasawara Islands."],
-    ["Life at deep-sea hot vents gets its energy from…", ["sunlight", "floating plastic", "lava eaten by worms", "bacteria turning chemicals into food"], 3, "This is chemosynthesis; the vents were found in 1977."],
-    ["How deep can Japan's Shinkai 6500 dive?", ["6,500 m", "650 m", "10,900 m", "65,000 m"], 0, "JAMSTEC has run it since 1990."],
-    ["About how much of the seafloor had Seabed 2030 mapped in detail by April 2026?", ["all of it", "about 6%", "about 28.7%", "about 90%"], 2, "Up from about 6% when the project began in 2017."]
+    [
+     "The twilight zone is found at about…",
+     [
+      "0-200 m",
+      "200-1,000 m",
+      "4,000-6,000 m",
+      "below 10,000 m"
+     ],
+     1,
+     "Some dim light reaches it, but too little for plants."
+    ],
+    [
+     "Who took the first photos of a live giant squid in the wild, in 2004?",
+     [
+      "James Cameron",
+      "Jacques Piccard",
+      "Tsunemi Kubodera and Kyoichi Mori",
+      "Victor Vescovo"
+     ],
+     2,
+     "They worked near the Ogasawara Islands."
+    ],
+    [
+     "Life at deep-sea hot vents gets its energy from…",
+     [
+      "sunlight",
+      "floating plastic",
+      "lava eaten by worms",
+      "bacteria turning chemicals into food"
+     ],
+     3,
+     "This is chemosynthesis; the vents were found in 1977."
+    ],
+    [
+     "How deep can Japan's Shinkai 6500 dive?",
+     [
+      "6,500 m",
+      "650 m",
+      "10,900 m",
+      "65,000 m"
+     ],
+     0,
+     "JAMSTEC has run it since 1990."
+    ],
+    [
+     "About how much of the seafloor had Seabed 2030 mapped in detail by April 2026?",
+     [
+      "all of it",
+      "about 6%",
+      "about 28.7%",
+      "about 90%"
+     ],
+     2,
+     "Up from about 6% when the project began in 2017."
+    ]
    ]
   },
   {
@@ -198,86 +666,301 @@
     {
      "text": "The ocean is a quiet helper. It has soaked up about 30 percent of the carbon dioxide people release and more than 90 percent of the extra heat from global warming. Its plankton also make much of the oxygen we breathe.",
      "ja": "海は、そっと助けてくれる存在なんだ。人が出した二酸化炭素の約30パーセント、それに温暖化でふえた熱の90パーセント以上を吸いこんできたんだよ。海のプランクトンは、わたしたちが吸う酸素の多くも作っているんだ。",
-     "visual": {"type": "stat", "big": "90%+", "label": "of the extra heat taken up by sea", "sub": "and about 30% of our CO2 (IPCC, NOAA)", "emo": "🌏", "col": "#06d6a0"}
+     "visual": {
+      "type": "stat",
+      "big": "90%+",
+      "label": "of the extra heat taken up by sea",
+      "sub": "and about 30% of our CO2 (IPCC, NOAA)",
+      "emo": "🌏",
+      "col": "#06d6a0"
+     }
     },
     {
      "text": "Plastic is a big worry. The UN Environment Programme estimates that 19 to 23 million tonnes of plastic waste leak into rivers, lakes and seas every year. Plastic lasts a very long time, and turtles, seabirds and whales can swallow it or get tangled.",
      "ja": "プラスチックは大きな心配ごとなんだ。国連環境計画の見積もりでは、毎年1900万から2300万トンのプラスチックごみが、川や湖や海にもれ出しているよ。プラスチックはとても長く残るから、ウミガメや海鳥、クジラが飲みこんだり、からまったりしてしまうんだ。",
-     "visual": {"type": "stat", "big": "19-23 Mt", "label": "plastic into waters each year", "sub": "UNEP estimate: rivers, lakes and seas", "emo": "🧴", "col": "#ef476f"}
+     "visual": {
+      "type": "stat",
+      "big": "19-23 Mt",
+      "label": "plastic into waters each year",
+      "sub": "UNEP estimate: rivers, lakes and seas",
+      "emo": "🧴",
+      "col": "#ef476f"
+     }
     },
     {
      "text": "Over time, sunlight and waves break plastic into smaller and smaller bits. Pieces under 5 millimetres are called microplastics. They also come from synthetic clothing fibres and tyre dust, and they have been found from beaches to the deep sea floor.",
      "ja": "プラスチックは、太陽の光や波で、だんだん小さなかけらにくだけていくよ。5ミリより小さいものを、マイクロプラスチックっていうんだ。化学せんいの服から出る糸くずや、タイヤがすりへった粉からも生まれて、砂浜から深い海の底まで見つかっているんだよ。",
-     "visual": {"type": "steps", "title": "Where microplastics come from", "rows": [
-      ["Broken litter", "bottles and bags crumble in sun and waves", "#ef476f"],
-      ["Clothes fibres", "shed by synthetic fabrics in the wash", "#b9a4ff"],
-      ["Tyre dust", "worn off as cars drive", "#8d98b3"],
-      ["Found where?", "from beaches to the deep sea floor", "#5cc8ff"]]}
+     "visual": {
+      "type": "steps",
+      "title": "Where microplastics come from",
+      "rows": [
+       [
+        "Broken litter",
+        "bottles and bags crumble in sun and waves",
+        "#ef476f"
+       ],
+       [
+        "Clothes fibres",
+        "shed by synthetic fabrics in the wash",
+        "#b9a4ff"
+       ],
+       [
+        "Tyre dust",
+        "worn off as cars drive",
+        "#8d98b3"
+       ],
+       [
+        "Found where?",
+        "from beaches to the deep sea floor",
+        "#5cc8ff"
+       ]
+      ]
+     }
     },
     {
      "text": "Overfishing means catching fish faster than they can breed. FAO, the UN food agency, reported in 2026 that about 6 in 10 assessed fish stocks are fished sustainably and nearly 4 in 10 overfished. Yet over 70 percent of the catch comes from sustainable stocks.",
      "ja": "魚のとりすぎっていうのは、魚がふえるより速くとってしまうことだよ。国連食糧農業機関、FAOの2026年の報告では、調べた魚の群れのうち約6割は持続可能なレベルでとられていて、4割近くはとりすぎなんだ。それでも、水あげされる魚の70パーセント以上は、持続可能な群れから来ているよ。",
-     "visual": {"type": "bars", "title": "Fish stocks (FAO, 2026)", "rows": [
-      ["Fished sustainably", 62, "#06d6a0", "about 62%"],
-      ["Overfished", 38, "#ef476f", "about 38%"],
-      ["Catch from sound stocks", 72, "#5cc8ff", "over 70%"]], "foot": "share of stocks assessed; catch counted by weight"}
+     "visual": {
+      "type": "bars",
+      "title": "Fish stocks (FAO, 2026)",
+      "rows": [
+       [
+        "Fished sustainably",
+        62,
+        "#06d6a0",
+        "about 62%"
+       ],
+       [
+        "Overfished",
+        38,
+        "#ef476f",
+        "about 38%"
+       ],
+       [
+        "Catch from sound stocks",
+        72,
+        "#5cc8ff",
+        "over 70%"
+       ]
+      ],
+      "foot": "share of stocks assessed; catch counted by weight"
+     }
     },
     {
      "text": "Coral reefs cover under 1 percent of the sea floor, yet shelter an estimated quarter of all sea species. Corals get food and colour from tiny algae living inside them. When water stays too hot, corals push out the algae and bleach white.",
      "ja": "サンゴ礁は海底の1パーセントもないのに、海の生き物の種類の約4分の1のすみかになっていると考えられているよ。サンゴは、体の中にすむ小さな藻から栄養と色をもらっているんだ。海の水が熱い状態が続くと、サンゴは藻を追い出して、白くなってしまうよ。これが白化なんだ。",
-     "visual": {"type": "steps", "title": "How bleaching happens", "rows": [
-      ["Healthy coral", "algae inside share food and colour", "#06d6a0"],
-      ["Water too hot", "for weeks, and the coral gets stressed", "#ffd166"],
-      ["Algae pushed out", "the coral turns white: bleaching", "#eef3ff"],
-      ["Then?", "cools soon: can recover; if not, may die", "#ef476f"]]}
+     "visual": {
+      "type": "steps",
+      "title": "How bleaching happens",
+      "rows": [
+       [
+        "Healthy coral",
+        "algae inside share food and colour",
+        "#06d6a0"
+       ],
+       [
+        "Water too hot",
+        "for weeks, and the coral gets stressed",
+        "#ffd166"
+       ],
+       [
+        "Algae pushed out",
+        "the coral turns white: bleaching",
+        "#eef3ff"
+       ],
+       [
+        "Then?",
+        "cools soon: can recover; if not, may die",
+        "#ef476f"
+       ]
+      ]
+     }
     },
     {
      "text": "In April 2024, NOAA and the International Coral Reef Initiative confirmed the fourth global bleaching event. From 2023 to 2025, bleaching-level heat reached about 84 percent of the world's reef area. Corals can recover if the water cools in time.",
      "ja": "2024年4月、アメリカ海洋大気庁と国際サンゴ礁イニシアティブが、4回目の世界規模の白化が起きていると発表したよ。2023年から2025年にかけて、白化を起こすほどの熱が、世界のサンゴ礁の約84パーセントにとどいたんだ。でも水が早めに冷えれば、サンゴは回復できるんだよ。",
-     "visual": {"type": "time", "rows": [
-      ["1998", "1st global bleaching event"],
-      ["2010", "2nd global event"],
-      ["2014-17", "3rd global event"],
-      ["2023-25", "4th: about 84% of reef area"]]}
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "1998",
+        "1st global bleaching event"
+       ],
+       [
+        "2010",
+        "2nd global event"
+       ],
+       [
+        "2014-17",
+        "3rd global event"
+       ],
+       [
+        "2023-25",
+        "4th: about 84% of reef area"
+       ]
+      ]
+     }
     },
     {
      "text": "Carbon dioxide in seawater forms a weak acid. Since before industry, surface pH has dropped about 0.1, from roughly 8.2 to 8.1. That means about 30 percent more acidity, so oysters, corals and tiny sea snails find it harder to build shells.",
      "ja": "二酸化炭素が海水にとけると、弱い酸ができるよ。産業が始まる前とくらべて、海面近くのpHは約0.1下がって、だいたい8.2から8.1になったんだ。これは酸性度が約30パーセント上がったということで、カキやサンゴ、小さな巻き貝のなかまが、からを作りにくくなっているんだよ。",
-     "visual": {"type": "vs", "t1": "Before industry", "l1": ["pH about 8.2", "more carbonate", "shells easier to build"], "t2": "Today", "l2": ["pH about 8.1", "~30% more acidity", "still basic (above 7)"]}
+     "visual": {
+      "type": "vs",
+      "t1": "Before industry",
+      "l1": [
+       "pH about 8.2",
+       "more carbonate",
+       "shells easier to build"
+      ],
+      "t2": "Today",
+      "l2": [
+       "pH about 8.1",
+       "~30% more acidity",
+       "still basic (above 7)"
+      ]
+     }
     },
     {
      "text": "Marine protected areas limit harmful fishing and mining so sea life can recover. A 2022 global goal aims to protect 30 percent of land and sea by 2030. By April 2026, about 10 percent of the ocean was protected, and about 3 percent strongly.",
      "ja": "海洋保護区は、害のある漁や採掘を制限して、海の生き物が回復できるようにする場所だよ。2022年に決まった世界の目標では、2030年までに陸と海の30パーセントを守ることになっているんだ。2026年4月の時点で、海の約10パーセントが保護されていて、しっかり守られているのは海全体の約3パーセントなんだ。",
-     "visual": {"type": "bars", "title": "Ocean protection", "rows": [
-      ["Protected (Apr 2026)", 10, "#5cc8ff", "about 10%"],
-      ["Fully/highly protected", 3, "#06d6a0", "about 3%"],
-      ["Goal for 2030", 30, "#ffd166", "30%"]], "foot": "the 30 by 30 goal was agreed in 2022"}
+     "visual": {
+      "type": "bars",
+      "title": "Ocean protection",
+      "rows": [
+       [
+        "Protected (Apr 2026)",
+        10,
+        "#5cc8ff",
+        "about 10%"
+       ],
+       [
+        "Fully/highly protected",
+        3,
+        "#06d6a0",
+        "about 3%"
+       ],
+       [
+        "Goal for 2030",
+        30,
+        "#ffd166",
+        "30%"
+       ]
+      ],
+      "foot": "the 30 by 30 goal was agreed in 2022"
+     }
     },
     {
      "text": "About two-thirds of the ocean lies beyond any country's waters: the high seas. The High Seas Treaty, adopted in 2023, lets countries set up protected areas there and check big projects for harm. It came into force on 17 January 2026.",
      "ja": "海の約3分の2は、どの国のものでもない「公海」なんだ。2023年に採択された公海条約で、公海にも保護区を作ったり、大きな開発が海を傷つけないか調べたりできるようになるよ。この条約は、2026年1月17日に発効したんだ。",
-     "visual": {"type": "time", "rows": [
-      ["1982", "UN Law of the Sea treaty"],
-      ["2023", "High Seas Treaty adopted in June"],
-      ["2025", "60th country ratifies, September"],
-      ["2026", "In force from 17 January"]]}
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "1982",
+        "UN Law of the Sea treaty"
+       ],
+       [
+        "2023",
+        "High Seas Treaty adopted in June"
+       ],
+       [
+        "2025",
+        "60th country ratifies, September"
+       ],
+       [
+        "2026",
+        "In force from 17 January"
+       ]
+      ]
+     }
     },
     {
      "text": "You can help too. Carry a reusable bottle and bag; Japan has charged for plastic shop bags since July 2020. Look for sustainable seafood labels like the blue MSC fish. Join a beach clean-up, and keep litter out of rivers and drains.",
      "ja": "あなたにもできることがあるよ。マイボトルとエコバッグを持ち歩こう。日本では2020年7月から、お店のレジ袋が有料になったよね。MSCの青い魚のマークのような、持続可能な水産物のラベルをさがしてみてね。それから海岸のごみ拾いに参加して、川や側溝にごみが入らないようにしよう。",
-     "visual": {"type": "steps", "title": "Small things that help", "rows": [
-      ["Reuse", "bottle, bag, less single-use plastic", "#06d6a0"],
-      ["Choose labels", "MSC (wild) or ASC (farmed) seafood", "#5cc8ff"],
-      ["Clean up", "join a beach or river clean-up", "#ffd166"],
-      ["Save energy", "less CO2: less warming and acid", "#b9a4ff"]]}
+     "visual": {
+      "type": "steps",
+      "title": "Small things that help",
+      "rows": [
+       [
+        "Reuse",
+        "bottle, bag, less single-use plastic",
+        "#06d6a0"
+       ],
+       [
+        "Choose labels",
+        "MSC (wild) or ASC (farmed) seafood",
+        "#5cc8ff"
+       ],
+       [
+        "Clean up",
+        "join a beach or river clean-up",
+        "#ffd166"
+       ],
+       [
+        "Save energy",
+        "less CO2: less warming and acid",
+        "#b9a4ff"
+       ]
+      ]
+     }
     }
    ],
    "quiz": [
-    ["Microplastics are plastic pieces smaller than…", ["5 millimetres", "5 centimetres", "50 centimetres", "1 metre"], 0, "They come from broken litter, clothing fibres and tyre dust."],
-    ["Since before industry, surface ocean pH has dropped by about…", ["1", "3", "0.1", "0.001"], 2, "From about 8.2 to 8.1: roughly 30% more acidity."],
-    ["What happens when a coral bleaches?", ["It grows a white shell for winter", "Hot water makes it push out the algae living inside it", "Plastic covers it", "Sand buries it"], 1, "It can recover if the water cools in time."],
-    ["When did the High Seas Treaty come into force?", ["1982", "2000", "2010", "17 January 2026"], 3, "It was adopted in 2023 and protects waters beyond any country."],
-    ["The blue MSC fish label on seafood helps you…", ["find the cheapest fish", "choose seafood from sustainable fisheries", "find fish caught only in Japan", "check how fresh it is"], 1, "Labels like this help keep fish stocks healthy."]
+    [
+     "Microplastics are plastic pieces smaller than…",
+     [
+      "5 millimetres",
+      "5 centimetres",
+      "50 centimetres",
+      "1 metre"
+     ],
+     0,
+     "They come from broken litter, clothing fibres and tyre dust."
+    ],
+    [
+     "Since before industry, surface ocean pH has dropped by about…",
+     [
+      "1",
+      "3",
+      "0.1",
+      "0.001"
+     ],
+     2,
+     "From about 8.2 to 8.1: roughly 30% more acidity."
+    ],
+    [
+     "What happens when a coral bleaches?",
+     [
+      "It grows a white shell for winter",
+      "Hot water makes it push out the algae living inside it",
+      "Plastic covers it",
+      "Sand buries it"
+     ],
+     1,
+     "It can recover if the water cools in time."
+    ],
+    [
+     "When did the High Seas Treaty come into force?",
+     [
+      "1982",
+      "2000",
+      "2010",
+      "17 January 2026"
+     ],
+     3,
+     "It was adopted in 2023 and protects waters beyond any country."
+    ],
+    [
+     "The blue MSC fish label on seafood helps you…",
+     [
+      "find the cheapest fish",
+      "choose seafood from sustainable fisheries",
+      "find fish caught only in Japan",
+      "check how fresh it is"
+     ],
+     1,
+     "Labels like this help keep fish stocks healthy."
+    ]
    ]
   }
  ]

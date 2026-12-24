@@ -1,0 +1,51 @@
+{
+ "file": "xleft_16",
+ "role": "reference",
+ "flags": [
+  {
+   "where": "beat 9",
+   "claim": "runs the crewed sub Shinkai 6500, finished in 1990",
+   "verdict": "unclear",
+   "why": "JAMSTEC's own papers disagree on the build year: its 500-dive commemorative booklet says the sub was built in 1989 (平成元年), while a 2007 JAMSTEC press release says it was built and began operating in 1990 (first dive June 1990). Japanese Wikipedia gives sub completed 1989, whole system with the mother ship 1990, research dives from 1991. 'In use since 1990' fits every source. (jamstec.go.jp is blocked from here; the JAMSTEC wording was read from search-result text.) The rest of the beat (2 pilots + 1 scientist, titanium sphere with 2 m inner diameter, 6,500 m, 1,000th dive in 2007 and 1,500th in 2017) checks out.",
+   "fix": "Japan's ocean agency, JAMSTEC, runs the crewed sub Shinkai 6500, in use since 1990.",
+   "fix_ja": "日本の海洋研究開発機構、ジャムステックは、有人潜水調査船「しんかい6500」を運用しているよ。1990年から活やくしているんだ。",
+   "sources": [
+    "https://www.jamstec.go.jp/j/about/press_release/archive/2007/20070309.pdf",
+    "https://www.godac.jamstec.go.jp/doc_catalog/external/metadata/Cpub_6K-500_all/file/Cpub_6K-500_all.pdf",
+    "https://ja.wikipedia.org/wiki/%E3%81%97%E3%82%93%E3%81%8B%E3%81%846500"
+   ],
+   "id": "official:x_deepsea:0",
+   "role": "official",
+   "lesson": "x_deepsea"
+  },
+  {
+   "where": "ja 5",
+   "claim": "太陽の光がとどかない深さでは",
+   "verdict": "unclear",
+   "why": "The English says 'Below the sunlight zone', which starts at 200 m and includes the twilight zone where faint sunlight still reaches (as beat 1 and quiz 1 of this lesson say; NOAA: 'sunlight this deep is very faint'). The Japanese says 'at depths sunlight does not reach', which skips the twilight zone and slightly contradicts beat 1.",
+   "fix": "",
+   "fix_ja": "太陽の光の層より深いところでは、自分で光を作る生き物がたくさんいるよ。",
+   "sources": [
+    "https://www.noaa.gov/jetstream/ocean/layers-of-ocean"
+   ],
+   "id": "official:x_deepsea:1",
+   "role": "official",
+   "lesson": "x_deepsea"
+  },
+  {
+   "where": "beat 1",
+   "claim": "Scientists divide it by light: the sunlight zone to 200 m, the twilight zone to 1,000 m, the dark midnight zone, the abyss below 4,000 m, and the trenches below 6,000 m.",
+   "verdict": "unclear",
+   "why": "The depth numbers are right (epipelagic 0-200 m, mesopelagic 200-1,000 m, bathypelagic 1,000-4,000 m, abyssopelagic 4,000-6,000 m, hadal 6,000 m+). But only the top boundaries are about light: everything below about 1,000 m is completely dark, so the 4,000 m and 6,000 m boundaries are set by depth (the abyss and trenches), not by light. The visual title 'Ocean zones by light' has the same small slip.",
+   "fix": "The ocean is about 3,700 metres deep on average. Scientists divide it into zones by light and depth: the sunlight zone to 200 m, the twilight zone to 1,000 m, the dark midnight zone, the abyss below 4,000 m, and the trenches below 6,000 m.",
+   "fix_ja": "海の深さは、平均すると約3700メートルあるんだ。科学者は光の量と深さで海を分けているよ。200メートルまでが太陽の光の層、1000メートルまでがうす明かりの層、その下がまっ暗な真夜中の層、4000メートルより下が深淵の層、そして6000メートルより下が海溝の層なんだ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pelagic_zone",
+    "https://en.wikipedia.org/wiki/Deep_sea"
+   ],
+   "id": "scholarly:x_deepsea:0",
+   "role": "scholarly",
+   "lesson": "x_deepsea"
+  }
+ ]
+}

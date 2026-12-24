@@ -13,60 +13,323 @@
     {
      "text": "Earth's rocky outer shell is cracked into giant pieces called tectonic plates. They ride on the hot, slowly flowing mantle below and creep a few centimetres a year, about as fast as your fingernails grow.",
      "ja": "地球の外側の岩のからは、プレートと呼ばれる大きなかけらに割れているんだ。プレートは下にある熱くてゆっくり動くマントルの上にのっていて、1年に数センチずつ動くよ。だいたい爪がのびるくらいの速さなんだ。",
-     "visual": {"type": "stat", "big": "few cm", "label": "how far plates move each year", "sub": "about as fast as your fingernails grow", "emo": "🌏", "col": "#5cc8ff"}
+     "visual": {
+      "type": "stat",
+      "big": "few cm",
+      "label": "how far plates move each year",
+      "sub": "about as fast as your fingernails grow",
+      "emo": "🌏",
+      "col": "#5cc8ff"
+     }
     },
     {
      "text": "Plates meet in three ways. They pull apart, as along the middle of the Atlantic; push together, where one plate dives under another; or slide past each other, like California's San Andreas Fault. Most big earthquakes happen at these edges.",
      "ja": "プレートの境目には3つのタイプがあるよ。大西洋のまん中みたいに離れていく境目、片方がもう片方の下にもぐりこむ、ぶつかる境目、それにカリフォルニアのサンアンドレアス断層みたいに、横にすれちがう境目だね。大きな地震のほとんどは、こういう境目で起きるんだ。",
-     "visual": {"type": "steps", "title": "Where plates meet", "rows": [["Pulling apart", "new sea floor, like the mid-Atlantic", "#06d6a0"], ["Pushing together", "one dives under: trenches, volcanoes", "#ef476f"], ["Sliding past", "like the San Andreas Fault", "#ffd166"]]}
+     "visual": {
+      "type": "steps",
+      "title": "Where plates meet",
+      "rows": [
+       [
+        "Pulling apart",
+        "new sea floor, like the mid-Atlantic",
+        "#06d6a0"
+       ],
+       [
+        "Pushing together",
+        "one dives under: trenches, volcanoes",
+        "#ef476f"
+       ],
+       [
+        "Sliding past",
+        "like the San Andreas Fault",
+        "#ffd166"
+       ]
+      ]
+     }
     },
     {
      "text": "Around the Pacific runs the Ring of Fire, a belt about 40,000 kilometres long. About 90 percent of the world's earthquakes happen along it, and it holds about two-thirds of all volcanoes. Japan alone gets around a tenth of the world's quakes.",
      "ja": "太平洋のまわりには、長さ約4万キロの環太平洋火山帯、リング・オブ・ファイアがあるよ。世界の地震の約90パーセントがここで起きて、世界の火山の約3分の2もここにあるんだ。日本だけで、世界の地震の約10分の1が起きているんだよ。",
-     "visual": {"type": "bars", "title": "The Ring of Fire's share", "rows": [["World's earthquakes", 90, "#ef476f", "about 90%"], ["World's volcanoes", 67, "#ffd166", "about 2/3"], ["Quakes in and near Japan", 10, "#ff9ecf", "about 10%"]], "foot": "the belt is about 40,000 km long"}
+     "visual": {
+      "type": "bars",
+      "title": "The Ring of Fire's share",
+      "rows": [
+       [
+        "World's earthquakes",
+        90,
+        "#ef476f",
+        "about 90%"
+       ],
+       [
+        "World's volcanoes",
+        67,
+        "#ffd166",
+        "about 2/3"
+       ],
+       [
+        "Quakes in and near Japan",
+        10,
+        "#ff9ecf",
+        "about 10%"
+       ]
+      ],
+      "foot": "the belt is about 40,000 km long"
+     }
     },
     {
      "text": "Japan sits where four plates meet. The Pacific and Philippine Sea plates are ocean plates, and they sink under the North American and Eurasian plates that carry Japan. The Pacific Plate dives in at about 8 to 9 centimetres a year.",
      "ja": "日本は4つのプレートが集まる場所にあるんだ。海のプレートの太平洋プレートとフィリピン海プレートが、日本をのせている北アメリカプレートとユーラシアプレートの下にもぐりこんでいるよ。太平洋プレートは、1年に約8から9センチの速さでもぐっているんだ。",
-     "visual": {"type": "steps", "title": "Japan's four plates", "rows": [["Pacific Plate", "ocean plate; sinks 8-9 cm a year", "#5cc8ff"], ["Philippine Sea Plate", "ocean plate; sinks under SW Japan", "#06d6a0"], ["North American Plate", "land plate under north-east Japan", "#ffd166"], ["Eurasian Plate", "land plate under south-west Japan", "#ef476f"]]}
+     "visual": {
+      "type": "steps",
+      "title": "Japan's four plates",
+      "rows": [
+       [
+        "Pacific Plate",
+        "ocean plate; sinks 8-9 cm a year",
+        "#5cc8ff"
+       ],
+       [
+        "Philippine Sea Plate",
+        "ocean plate; sinks under SW Japan",
+        "#06d6a0"
+       ],
+       [
+        "North American Plate",
+        "land plate under north-east Japan",
+        "#ffd166"
+       ],
+       [
+        "Eurasian Plate",
+        "land plate under south-west Japan",
+        "#ef476f"
+       ]
+      ]
+     }
     },
     {
      "text": "Two numbers describe a quake. Magnitude is its energy, one number per quake, and each step up is about 32 times more. Shindo, Japan's intensity scale, is how hard the ground shakes where you are, so it changes from place to place.",
      "ja": "地震を表す数字は2つあるよ。マグニチュードは地震そのもののエネルギーで、1つの地震に1つだけ。1増えるとエネルギーは約32倍になるんだ。震度は、自分のいる場所でどれくらい強く揺れたかで、場所によって変わるんだよ。",
-     "visual": {"type": "vs", "t1": "Magnitude (M)", "l1": ["energy of the quake", "one value per quake", "+1 = about 32x energy", "+2 = about 1,000x"], "t2": "Shindo 震度", "l2": ["shaking where you are", "many values per quake", "0 to 7, in 10 levels", "by intensity meters"]}
+     "visual": {
+      "type": "vs",
+      "t1": "Magnitude (M)",
+      "l1": [
+       "energy of the quake",
+       "one value per quake",
+       "+1 = about 32x energy",
+       "+2 = about 1,000x"
+      ],
+      "t2": "Shindo 震度",
+      "l2": [
+       "shaking where you are",
+       "many values per quake",
+       "0 to 7, in 10 levels",
+       "by intensity meters"
+      ]
+     }
     },
     {
      "text": "The shindo scale has 10 levels, because 5 and 6 are split into lower and upper. At 4 most people are startled. At 5 lower many grab something stable. At 6 lower it's hard to stand; at 6 upper you can only crawl.",
      "ja": "震度は10段階あるよ。5と6が「弱」と「強」に分かれているからなんだ。震度4ではほとんどの人がおどろいて、5弱では多くの人が何かにつかまりたくなるよ。6弱では立っているのがむずかしくて、6強ではもう、はわないと動けないんだ。",
-     "visual": {"type": "steps", "title": "What shindo feels like", "rows": [["0 to 2", "unfelt, or felt when keeping still", "#8d98b3"], ["3 and 4", "dishes rattle; 4 startles most people", "#5cc8ff"], ["5 lower, 5 upper", "hold on; things fall, walking is hard", "#ffd166"], ["6 lower", "hard to stay standing", "#ff9ecf"], ["6 upper", "you can only crawl", "#ef476f"], ["7", "furniture topples or even flies", "#b9a4ff"]]}
+     "visual": {
+      "type": "steps",
+      "title": "What shindo feels like",
+      "rows": [
+       [
+        "0 to 2",
+        "unfelt, or felt when keeping still",
+        "#8d98b3"
+       ],
+       [
+        "3 and 4",
+        "dishes rattle; 4 startles most people",
+        "#5cc8ff"
+       ],
+       [
+        "5 lower, 5 upper",
+        "hold on; things fall, walking is hard",
+        "#ffd166"
+       ],
+       [
+        "6 lower",
+        "hard to stay standing",
+        "#ff9ecf"
+       ],
+       [
+        "6 upper",
+        "you can only crawl",
+        "#ef476f"
+       ],
+       [
+        "7",
+        "furniture topples or even flies",
+        "#b9a4ff"
+       ]
+      ]
+     }
     },
     {
      "text": "On 11 March 2011 at 2:46 in the afternoon, a magnitude 9.0 earthquake struck under the sea off Tōhoku. It was the strongest ever recorded in Japan, shook for about six minutes, and reached shindo 7 in Kurihara, Miyagi.",
      "ja": "2011年3月11日の午後2時46分、東北の沖の海の下で、マグニチュード9.0の地震が起きたんだ。日本で観測された中でいちばん大きな地震で、揺れは約6分も続いて、宮城県栗原市では震度7になったよ。",
-     "visual": {"type": "stat", "big": "M9.0", "label": "Great East Japan Earthquake", "sub": "11 March 2011, 14:46 · shindo 7 in Miyagi", "emo": "⚠️", "col": "#ef476f"}
+     "visual": {
+      "type": "stat",
+      "big": "M9.0",
+      "label": "Great East Japan Earthquake",
+      "sub": "11 March 2011, 14:46 · shindo 7 in Miyagi",
+      "emo": "⚠️",
+      "col": "#ef476f"
+     }
     },
     {
-     "text": "Its tsunami climbed as high as about 40 metres in Miyako, Iwate, and near Sendai it rushed up to 10 kilometres inland. Counting later disaster-related deaths, over 22,000 people died or are still missing. It also caused the Fukushima Daiichi nuclear accident.",
-     "ja": "津波は、岩手県宮古市で高さ約40メートルの所までかけ上がって、仙台の近くでは内陸10キロまで入りこんだんだ。あとから亡くなった災害関連死も合わせると、2万2000人以上が亡くなったり、今も行方がわからなかったりしているよ。福島第一原子力発電所の事故も、この津波が原因なんだ。",
-     "visual": {"type": "time", "rows": [["14:46", "M9.0 quake; shaking about 6 min"], ["14:49", "JMA's first tsunami warnings"], ["≤30 min", "huge waves reach the coast"], ["40 m", "highest run-up, Miyako, Iwate"], ["22,000+", "dead or missing, with later deaths"]]}
+     "text": "Its tsunami climbed as high as about 40 metres in Miyako, Iwate, and on the flat plain near Sendai it rushed about 5 kilometres inland. Counting later disaster-related deaths, over 22,000 people died or are still missing. It also caused the Fukushima Daiichi nuclear accident.",
+     "ja": "津波は、岩手県宮古市で高さ約40メートルの所までかけ上がって、仙台の近くの平野では内陸約5キロまで入りこんだんだ。あとから亡くなった災害関連死も合わせると、2万2000人以上が亡くなったり、今も行方がわからなかったりしているよ。福島第一原子力発電所の事故も、この津波が原因なんだ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "14:46",
+        "M9.0 quake; shaking about 6 min"
+       ],
+       [
+        "14:49",
+        "JMA's first tsunami warnings"
+       ],
+       [
+        "15:10-16:00",
+        "huge waves hit the coast"
+       ],
+       [
+        "40 m",
+        "highest run-up, Miyako, Iwate"
+       ],
+       [
+        "22,000+",
+        "dead or missing, with later deaths"
+       ]
+      ]
+     }
     },
     {
      "text": "A tsunami is not one wave but a series, and later waves can be bigger. In deep ocean it races at about 800 km/h, like a jet. Near land it slows and piles up higher, and even knee-high water can sweep you away.",
      "ja": "津波は1つの波じゃなくて、何回もくり返しやって来るんだ。あとの波の方が大きいこともあるよ。深い海ではジェット機みたいに時速約800キロで進んで、陸に近づくと遅くなるかわりに高くなるの。ひざくらいの高さでも、人は流されてしまうんだよ。",
-     "visual": {"type": "bars", "title": "Tsunami speed by sea depth", "rows": [["5,000 m deep", 800, "#5cc8ff", "800 km/h"], ["500 m deep", 250, "#06d6a0", "250 km/h"], ["100 m deep", 110, "#ffd166", "110 km/h"], ["10 m deep", 36, "#ef476f", "36 km/h"]], "foot": "slower near land, but much taller"}
+     "visual": {
+      "type": "bars",
+      "title": "Tsunami speed by sea depth",
+      "rows": [
+       [
+        "5,000 m deep",
+        800,
+        "#5cc8ff",
+        "800 km/h"
+       ],
+       [
+        "500 m deep",
+        250,
+        "#06d6a0",
+        "250 km/h"
+       ],
+       [
+        "100 m deep",
+        110,
+        "#ffd166",
+        "110 km/h"
+       ],
+       [
+        "10 m deep",
+        36,
+        "#ef476f",
+        "36 km/h"
+       ]
+      ],
+      "foot": "slower near land, but much taller"
+     }
     },
     {
      "text": "Warning signs at the coast are strong shaking or long, slow shaking. The sea may pull back first, but not always, so never wait to see. Go high at once, to a hill or tall concrete building, and stay until the warning is lifted.",
      "ja": "海の近くでの合図は、強い揺れや、ゆっくりした長い揺れだよ。海の水が先に引くこともあるけど、いつもじゃないから、様子を見に行っちゃだめ。すぐに高台や、高くてじょうぶなコンクリートの建物へ逃げて、警報が解除されるまでもどらないでね。",
-     "visual": {"type": "steps", "title": "JMA tsunami alerts", "rows": [["Major Tsunami Warning", "over 3 m expected: evacuate now", "#ef476f"], ["Tsunami Warning", "1 to 3 m expected: evacuate now", "#ffd166"], ["Tsunami Advisory", "up to 1 m: leave the sea and coast", "#5cc8ff"], ["Go high, don't wait", "stay until the warning is lifted", "#06d6a0"]]}
+     "visual": {
+      "type": "steps",
+      "title": "JMA tsunami alerts",
+      "rows": [
+       [
+        "Major Tsunami Warning",
+        "over 3 m expected: evacuate now",
+        "#ef476f"
+       ],
+       [
+        "Tsunami Warning",
+        "1 to 3 m expected: evacuate now",
+        "#ffd166"
+       ],
+       [
+        "Tsunami Advisory",
+        "up to 1 m: leave the sea and coast",
+        "#5cc8ff"
+       ],
+       [
+        "Go high, don't wait",
+        "stay until the warning is lifted",
+        "#06d6a0"
+       ]
+      ]
+     }
     }
    ],
    "quiz": [
-    ["Which plate is NOT one of the four that meet at Japan?", ["Pacific Plate", "Philippine Sea Plate", "African Plate", "Eurasian Plate"], 2, "Japan's four: Pacific, Philippine Sea, North American and Eurasian."],
-    ["Each step up in magnitude means about how much more energy?", ["2 times", "10 times", "100 times", "32 times"], 3, "So two steps is about 1,000 times."],
-    ["How many levels does Japan's shindo scale have?", ["10", "7", "8", "12"], 0, "0 to 7, with 5 and 6 split into lower and upper."],
-    ["The 2011 Great East Japan Earthquake had a magnitude of…", ["7.3", "9.0", "8.0", "6.8"], 1, "The strongest ever recorded in Japan."],
-    ["Which is true about a tsunami?", ["The first wave is always the biggest", "The sea always pulls back first", "Later waves can be bigger than the first", "Knee-high water is safe to walk in"], 2, "It comes as a series, so stay high until the warning is lifted."]
+    [
+     "Which plate is NOT one of the four that meet at Japan?",
+     [
+      "Pacific Plate",
+      "Philippine Sea Plate",
+      "African Plate",
+      "Eurasian Plate"
+     ],
+     2,
+     "Japan's four: Pacific, Philippine Sea, North American and Eurasian."
+    ],
+    [
+     "Each step up in magnitude means about how much more energy?",
+     [
+      "2 times",
+      "10 times",
+      "100 times",
+      "32 times"
+     ],
+     3,
+     "So two steps is about 1,000 times."
+    ],
+    [
+     "How many levels does Japan's shindo scale have?",
+     [
+      "10",
+      "7",
+      "8",
+      "12"
+     ],
+     0,
+     "0 to 7, with 5 and 6 split into lower and upper."
+    ],
+    [
+     "The 2011 Great East Japan Earthquake had a magnitude of…",
+     [
+      "7.3",
+      "9.0",
+      "8.0",
+      "6.8"
+     ],
+     1,
+     "The strongest ever recorded in Japan."
+    ],
+    [
+     "Which is true about a tsunami?",
+     [
+      "The first wave is always the biggest",
+      "The sea always pulls back first",
+      "Later waves can be bigger than the first",
+      "Knee-high water is safe to walk in"
+     ],
+     2,
+     "It comes as a series, so stay high until the warning is lifted."
+    ]
    ]
   },
   {
@@ -80,60 +343,322 @@
     {
      "text": "Magma is melted rock underground; once it erupts, we call it lava. Mantle rock is very hot but stays mostly solid under huge pressure. It melts when the pressure drops as rock rises, or when water is added, which lowers its melting point.",
      "ja": "マグマは地下でとけた岩のことで、外にふき出すと溶岩と呼ぶよ。マントルの岩はとても熱いけど、すごい圧力のせいで、ほとんどかたいままなんだ。岩が上がってきて圧力が下がったときや、水が加わってとける温度が下がったときに、とけるんだよ。",
-     "visual": {"type": "steps", "title": "Two ways rock melts", "rows": [["Pressure drops", "rising rock melts: ocean ridges, Hawaii", "#ffd166"], ["Water is added", "melting point falls: Japan, the Andes", "#5cc8ff"], ["Result: magma", "roughly 800 to 1,200 °C", "#ef476f"]]}
+     "visual": {
+      "type": "steps",
+      "title": "Two ways rock melts",
+      "rows": [
+       [
+        "Pressure drops",
+        "rising rock melts: ocean ridges, Hawaii",
+        "#ffd166"
+       ],
+       [
+        "Water is added",
+        "melting point falls: Japan, the Andes",
+        "#5cc8ff"
+       ],
+       [
+        "Result: magma",
+        "roughly 800 to 1,200 °C",
+        "#ef476f"
+       ]
+      ]
+     }
     },
     {
-     "text": "Japan's magma comes from water. The Pacific Plate carries seawater down as it sinks. Around 100 kilometres deep, the water is squeezed out into the hot mantle above, which melts. The magma is lighter than the rock around it, so it rises.",
-     "ja": "日本のマグマは、水のおかげでできるんだ。太平洋プレートは、海の水をつれて沈んでいくよ。深さ約100キロのあたりで、その水がしぼり出されて上の熱いマントルに入ると、岩がとけるの。マグマはまわりの岩より軽いから、上がってくるんだよ。",
-     "visual": {"type": "steps", "title": "How Japan's magma forms", "rows": [["1  Plate sinks", "the Pacific Plate carries seawater down", "#5cc8ff"], ["2  Water squeezed out", "around 100 km deep", "#06d6a0"], ["3  Mantle melts", "water lowers the melting point", "#ffd166"], ["4  Magma rises", "lighter than rock; gas pushes it up", "#ef476f"]]}
+     "text": "Japan's magma comes from water. The Pacific and Philippine Sea plates carry seawater down as they sink. Around 100 kilometres deep, the water is squeezed out into the hot mantle above, which melts. The magma is lighter than the rock around it, so it rises.",
+     "ja": "日本のマグマは、水のおかげでできるんだ。太平洋プレートやフィリピン海プレートは、海の水をつれて沈んでいくよ。深さ約100キロのあたりで、その水がしぼり出されて上の熱いマントルに入ると、岩がとけるの。マグマはまわりの岩より軽いから、上がってくるんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "How Japan's magma forms",
+      "rows": [
+       [
+        "1  Plates sink",
+        "ocean plates carry seawater down",
+        "#5cc8ff"
+       ],
+       [
+        "2  Water squeezed out",
+        "around 100 km deep",
+        "#06d6a0"
+       ],
+       [
+        "3  Mantle melts",
+        "water lowers the melting point",
+        "#ffd166"
+       ],
+       [
+        "4  Magma rises",
+        "lighter than rock; gas pushes it up",
+        "#ef476f"
+       ]
+      ]
+     }
     },
     {
      "text": "Shield volcanoes are built from runny lava that spreads far, so they have gentle slopes, like a warrior's shield lying flat. Hawaii's Mauna Loa is the biggest active volcano on Earth, covering over half of Hawaii's Big Island.",
      "ja": "楯状火山は、さらさら流れる溶岩が遠くまで広がってできるから、坂がゆるやかなんだ。戦士の楯を地面にふせたような形だよ。ハワイのマウナロアは地球でいちばん大きな活火山で、ハワイ島の半分以上をおおっているんだ。",
-     "visual": {"type": "cards", "list": [{"name": "Shield volcano", "e": "🛡️", "jp": "楯状火山", "ro": "tatejō kazan", "kana": "たてじょうかざん", "facts": ["runny basalt lava", "gentle, wide slopes"], "c": "#ffd166"}, {"name": "Mauna Loa", "e": "🌺", "jp": "マウナロア", "ro": "mauna roa", "kana": "まうなろあ", "facts": ["Hawaii, USA", "Earth's largest active"], "c": "#ef476f"}]}
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Shield volcano",
+        "e": "🛡️",
+        "jp": "楯状火山",
+        "ro": "tatejō kazan",
+        "kana": "たてじょうかざん",
+        "facts": [
+         "runny basalt lava",
+         "gentle, wide slopes"
+        ],
+        "c": "#ffd166"
+       },
+       {
+        "name": "Mauna Loa",
+        "e": "🌺",
+        "jp": "マウナロア",
+        "ro": "mauna roa",
+        "kana": "まうなろあ",
+        "facts": [
+         "Hawaii, USA",
+         "Earth's largest active"
+        ],
+        "c": "#ef476f"
+       }
+      ]
+     }
     },
     {
      "text": "Stratovolcanoes, also called composite volcanoes, are steep cones built from layer upon layer of lava and ash. Their magma is often thick and sticky, so gas gets trapped and eruptions can be explosive. Mount Fuji, 3,776 metres, is a classic one.",
      "ja": "成層火山は、溶岩と火山灰が何層にも重なってできた、けわしい円すい形の火山だよ。マグマがねばねばしていることが多くて、ガスが閉じこめられやすいから、爆発的な噴火になることがあるんだ。高さ3776メートルの富士山が、その代表だね。",
-     "visual": {"type": "vs", "t1": "Shield", "l1": ["runny lava", "gentle, wide slopes", "mostly calm flows", "e.g. Mauna Loa"], "t2": "Stratovolcano", "l2": ["layers of lava + ash", "steep cone", "can be explosive", "e.g. Mount Fuji"]}
+     "visual": {
+      "type": "vs",
+      "t1": "Shield",
+      "l1": [
+       "runny lava",
+       "gentle, wide slopes",
+       "mostly calm flows",
+       "e.g. Mauna Loa"
+      ],
+      "t2": "Stratovolcano",
+      "l2": [
+       "layers of lava + ash",
+       "steep cone",
+       "can be explosive",
+       "e.g. Mount Fuji"
+      ]
+     }
     },
     {
      "text": "A caldera forms when a huge eruption empties the magma chamber and the ground above collapses into a giant bowl. Mount Aso's caldera in Kumamoto is about 25 by 18 kilometres, with towns inside. Some calderas fill with water, like Lake Towada.",
      "ja": "カルデラは、大きな噴火でマグマだまりが空っぽになって、上の地面がくずれ落ちてできる、巨大なおわんのような地形だよ。熊本の阿蘇山のカルデラは、南北約25キロ、東西約18キロもあって、中に町があるんだ。十和田湖みたいに、水がたまって湖になったカルデラもあるよ。",
-     "visual": {"type": "stat", "big": "25×18", "label": "km: Mount Aso's caldera, Kumamoto", "sub": "one of the world's largest, with towns inside", "emo": "🥣", "col": "#06d6a0"}
+     "visual": {
+      "type": "stat",
+      "big": "25×18",
+      "label": "km: Mount Aso's caldera, Kumamoto",
+      "sub": "one of the world's largest, with towns inside",
+      "emo": "🥣",
+      "col": "#06d6a0"
+     }
     },
     {
      "text": "Mount Fuji last erupted in 1707, in the Hōei eruption. It began on 16 December, 49 days after a huge earthquake. Ash several centimetres thick fell on Edo, today's Tokyo, about 100 kilometres away, and crops failed east of the mountain.",
      "ja": "富士山が最後に噴火したのは、1707年の宝永噴火だよ。大きな地震の49日後、12月16日に始まったんだ。約100キロはなれた江戸、今の東京にも数センチの灰が積もって、富士山の東側では作物がとれなくなったんだよ。",
-     "visual": {"type": "time", "rows": [["28 Oct", "1707: the huge Hōei earthquake"], ["16 Dec", "Fuji erupts on its south-east side"], ["Days", "ash falls on Edo, several cm deep"], ["After", "rivers clog with ash, crops fail"], ["Today", "300+ years quiet, but still active"]]}
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "28 Oct",
+        "1707: the huge Hōei earthquake"
+       ],
+       [
+        "16 Dec",
+        "Fuji erupts on its south-east side"
+       ],
+       [
+        "Days",
+        "ash falls on Edo, several cm deep"
+       ],
+       [
+        "After",
+        "rivers clog with ash, crops fail"
+       ],
+       [
+        "Today",
+        "300+ years quiet, but still active"
+       ]
+      ]
+     }
     },
     {
      "text": "Japan has 111 active volcanoes, about 7 percent of the world's roughly 1,500. JMA counts a volcano as active if it erupted within about the last 10,000 years or is steaming now. It watches about 50 of them around the clock.",
      "ja": "日本には111の活火山があって、世界の約1500のうち約7パーセントなんだ。気象庁は、だいたい1万年以内に噴火した火山や、今も活発に噴気を出している火山を活火山としているよ。そのうち約50の火山を、24時間ずっと見守っているんだ。",
-     "visual": {"type": "steps", "title": "JMA Volcanic Alert Levels", "rows": [["5  Evacuate", "everyone in danger areas leaves", "#ef476f"], ["4  Elderly evacuate", "older people leave, others get ready", "#ff9ecf"], ["3  Do not approach", "entry to the mountain is limited", "#ffd166"], ["2  Crater area closed", "keep away from the crater", "#5cc8ff"], ["1  Stay alert", "remember it is an active volcano", "#06d6a0"]]}
+     "visual": {
+      "type": "steps",
+      "title": "JMA Volcanic Alert Levels",
+      "rows": [
+       [
+        "5  Evacuate",
+        "everyone in danger areas leaves",
+        "#ef476f"
+       ],
+       [
+        "4  Elderly evacuate",
+        "older people leave, others get ready",
+        "#ff9ecf"
+       ],
+       [
+        "3  Do not approach",
+        "entry to the mountain is limited",
+        "#ffd166"
+       ],
+       [
+        "2  Crater area closed",
+        "keep away from the crater",
+        "#5cc8ff"
+       ],
+       [
+        "1  Stay alert",
+        "remember it is an active volcano",
+        "#06d6a0"
+       ]
+      ]
+     }
     },
     {
      "text": "Lava usually moves slowly enough to walk away from, though it burns everything. Pyroclastic flows are the killers: avalanches of hot ash and gas, hundreds of degrees, faster than 100 km/h. One killed 43 people at Unzen in 1991.",
      "ja": "溶岩は通ったものを全部焼いてしまうけど、たいていは歩いて逃げられるくらいゆっくりなんだ。本当にこわいのは火砕流だよ。何百度もある熱い灰とガスのなだれで、時速100キロ以上で流れ下るの。1991年の雲仙普賢岳では、火砕流で43人が亡くなったんだ。",
-     "visual": {"type": "vs", "t1": "Lava flow", "l1": ["usually slow", "you can walk away", "burns all it touches"], "t2": "Pyroclastic flow", "l2": ["over 100 km/h", "hundreds of °C", "you can't outrun it"]}
+     "visual": {
+      "type": "vs",
+      "t1": "Lava flow",
+      "l1": [
+       "usually slow",
+       "you can walk away",
+       "burns all it touches"
+      ],
+      "t2": "Pyroclastic flow",
+      "l2": [
+       "over 100 km/h",
+       "hundreds of °C",
+       "you can't outrun it"
+      ]
+     }
     },
     {
      "text": "Flying rocks are another danger. In 2014 Mount Ontake erupted with little warning while hikers were at the top, and 63 people died or went missing. Ash, bits under 2 millimetres, can spread far, hurting eyes and lungs and stopping planes and trains.",
      "ja": "飛んでくる岩もあぶないよ。2014年の御嶽山では、登山者が山頂にいるときに、ほとんど前ぶれなく噴火して、63人が亡くなったり行方不明になったりしたんだ。火山灰は2ミリより小さなつぶで、遠くまで広がって、目や肺をいためたり、飛行機や電車を止めたりするんだよ。",
-     "visual": {"type": "steps", "title": "Volcanic ash", "rows": [["Tiny and sharp", "bits under 2 mm, rock and glass", "#8d98b3"], ["Your body", "sore eyes, coughing: wear a mask", "#ff9ecf"], ["Travel", "slippery roads; planes, trains stop", "#ffd166"], ["Homes", "wet ash is heavy on roofs", "#5cc8ff"], ["After rain", "mudflows can rush down slopes", "#ef476f"]]}
+     "visual": {
+      "type": "steps",
+      "title": "Volcanic ash",
+      "rows": [
+       [
+        "Tiny and sharp",
+        "bits under 2 mm, rock and glass",
+        "#8d98b3"
+       ],
+       [
+        "Your body",
+        "sore eyes, coughing: wear a mask",
+        "#ff9ecf"
+       ],
+       [
+        "Travel",
+        "slippery roads; planes, trains stop",
+        "#ffd166"
+       ],
+       [
+        "Homes",
+        "wet ash is heavy on roofs",
+        "#5cc8ff"
+       ],
+       [
+        "After rain",
+        "mudflows can rush down slopes",
+        "#ef476f"
+       ]
+      ]
+     }
     },
     {
      "text": "Volcanoes also give gifts: rich soil, beautiful lakes, and hot springs, often heated by magma below. Under Japan's Hot Spring Act, onsen water must be at least 25 °C or hold certain minerals. Japan has about 27,900 hot spring sources, the most in Ōita.",
      "ja": "火山はめぐみもくれるよ。豊かな土、きれいな湖、そして温泉だね。温泉の多くは、地下のマグマの熱であたためられているんだ。日本の温泉法では、25度以上か、決まった成分をふくむ水が温泉なんだよ。日本の源泉は約2万7900か所で、いちばん多いのは大分県だよ。",
-     "visual": {"type": "bars", "title": "Hot spring sources, FY2024", "rows": [["All of Japan", 27899, "#5cc8ff", "27,899"], ["Ōita (Beppu, Yufuin)", 5094, "#ff9ecf", "5,094"]], "foot": "about 2,800 onsen areas have places to stay"}
+     "visual": {
+      "type": "bars",
+      "title": "Hot spring sources, FY2024",
+      "rows": [
+       [
+        "All of Japan",
+        27899,
+        "#5cc8ff",
+        "27,899"
+       ],
+       [
+        "Ōita (Beppu, Yufuin)",
+        5094,
+        "#ff9ecf",
+        "5,094"
+       ]
+      ],
+      "foot": "about 2,800 onsen areas have places to stay"
+     }
     }
    ],
    "quiz": [
-    ["When did Mount Fuji last erupt?", ["1923", "1707", "2014", "1854"], 1, "The Hōei eruption, starting 16 December 1707."],
-    ["About how many active volcanoes does Japan have?", ["About 30", "About 1,500", "111", "About 500"], 2, "About 1,500 is the whole world's count."],
-    ["Which volcanic danger is fastest and deadliest?", ["A slow lava flow", "Steam from a vent", "Light ash fall", "A pyroclastic flow"], 3, "Hot ash and gas, faster than 100 km/h."],
-    ["A caldera forms when…", ["the ground collapses after a huge eruption empties the magma chamber", "runny lava builds a wide, gentle slope", "two plates slide past each other", "ash and lava stack into a steep cone"], 0, "Like Mount Aso's giant bowl."],
-    ["What mainly makes the mantle melt under Japan?", ["Pressure dropping at an ocean ridge", "Water carried down by the sinking plate", "Heat from the Sun", "Meteorite impacts"], 1, "Water lowers the rock's melting point."]
+    [
+     "When did Mount Fuji last erupt?",
+     [
+      "1923",
+      "1707",
+      "2014",
+      "1854"
+     ],
+     1,
+     "The Hōei eruption, starting 16 December 1707."
+    ],
+    [
+     "About how many active volcanoes does Japan have?",
+     [
+      "About 30",
+      "About 1,500",
+      "111",
+      "About 500"
+     ],
+     2,
+     "About 1,500 is the whole world's count."
+    ],
+    [
+     "Which volcanic danger is fastest and deadliest?",
+     [
+      "A slow lava flow",
+      "Steam from a vent",
+      "Light ash fall",
+      "A pyroclastic flow"
+     ],
+     3,
+     "Hot ash and gas, faster than 100 km/h."
+    ],
+    [
+     "A caldera forms when…",
+     [
+      "the ground collapses after a huge eruption empties the magma chamber",
+      "runny lava builds a wide, gentle slope",
+      "two plates slide past each other",
+      "ash and lava stack into a steep cone"
+     ],
+     0,
+     "Like Mount Aso's giant bowl."
+    ],
+    [
+     "What mainly makes the mantle melt under Japan?",
+     [
+      "Pressure dropping at an ocean ridge",
+      "Water carried down by the sinking plate",
+      "Heat from the Sun",
+      "Meteorite impacts"
+     ],
+     1,
+     "Water lowers the rock's melting point."
+    ]
    ]
   },
   {
@@ -147,60 +672,356 @@
     {
      "text": "Water travels in a loop. The Sun warms seas and lakes, and water evaporates into invisible vapour. As it rises, it cools and condenses on specks of dust or salt into tiny droplets: a cloud. Rain or snow falls, and rivers carry it home.",
      "ja": "水はぐるぐる旅をしているんだ。太陽が海や湖をあたためると、水は目に見えない水蒸気になるよ。空に上がって冷えると、ちりや塩の小さなつぶのまわりで、小さな水のつぶになるの。それが雲だよ。雨や雪になって落ちて、川が海へ運んでいくんだ。",
-     "visual": {"type": "steps", "title": "The water cycle", "rows": [["Evaporation", "the Sun turns water into vapour", "#ffd166"], ["Condensation", "vapour cools into cloud droplets", "#eef3ff"], ["Precipitation", "rain, snow or hail falls", "#5cc8ff"], ["Collection", "rivers, ground water and the sea", "#06d6a0"], ["The oceans", "hold over 96% of Earth's water", "#b9a4ff"]]}
+     "visual": {
+      "type": "steps",
+      "title": "The water cycle",
+      "rows": [
+       [
+        "Evaporation",
+        "the Sun turns water into vapour",
+        "#ffd166"
+       ],
+       [
+        "Condensation",
+        "vapour cools into cloud droplets",
+        "#eef3ff"
+       ],
+       [
+        "Precipitation",
+        "rain, snow or hail falls",
+        "#5cc8ff"
+       ],
+       [
+        "Collection",
+        "rivers, ground water and the sea",
+        "#06d6a0"
+       ],
+       [
+        "The oceans",
+        "hold over 96% of Earth's water",
+        "#b9a4ff"
+       ]
+      ]
+     }
     },
     {
      "text": "The World Meteorological Organization sorts clouds into 10 main types by height and shape. Cirro means high and wispy, alto means middle height, and strato means flat layers. Cumulus means heaped up, and nimbo means it brings rain.",
      "ja": "世界気象機関は、雲を高さと形で10種類に分けているよ。名前のヒントを覚えてね。「シーロ」は高い所のすじっぽい雲、「アルト」は中くらいの高さ、「ストラト」は平らな層だよ。「キュムラス」はもくもく積み上がった雲、「ニンボ」は雨をふらせる雲という意味なんだ。",
-     "visual": {"type": "steps", "title": "10 cloud types by height", "rows": [["High (cirro-)", "cirrus, cirrocumulus, cirrostratus", "#eef3ff"], ["Middle (alto-)", "altocumulus, altostratus", "#5cc8ff"], ["Low (strato-)", "stratus, stratocumulus", "#8d98b3"], ["Deep or tall", "nimbostratus, cumulus, cumulonimbus", "#ffd166"]]}
+     "visual": {
+      "type": "steps",
+      "title": "10 cloud types by height",
+      "rows": [
+       [
+        "High (cirro-)",
+        "cirrus, cirrocumulus, cirrostratus",
+        "#eef3ff"
+       ],
+       [
+        "Middle (alto-)",
+        "altocumulus, altostratus",
+        "#5cc8ff"
+       ],
+       [
+        "Low",
+        "stratus, stratocumulus",
+        "#8d98b3"
+       ],
+       [
+        "Deep or tall",
+        "nimbostratus, cumulus, cumulonimbus",
+        "#ffd166"
+       ]
+      ]
+     }
     },
     {
      "text": "Japanese has cute nicknames: cirrus is sujigumo, streak cloud, and altocumulus is hitsujigumo, sheep cloud. Summer's towering cumulonimbus is nyūdōgumo. It can grow about 12 kilometres high and bring thunder, hail and sudden downpours, so head indoors.",
      "ja": "日本語には、かわいいあだ名があるよ。巻雲は「すじ雲」、高積雲は「ひつじ雲」だね。夏にもくもく高くのびる積乱雲は「入道雲」。高さ12キロくらいまで育って、雷やひょう、急などしゃぶりを連れてくるから、見えたら建物の中に入ろうね。",
-     "visual": {"type": "words", "list": [["すじ雲", "sujigumo", "cirrus: streak cloud", "すじぐも"], ["うろこ雲", "urokogumo", "cirrocumulus: scales", "うろこぐも"], ["ひつじ雲", "hitsujigumo", "altocumulus: sheep cloud", "ひつじぐも"], ["入道雲", "nyūdōgumo", "cumulonimbus: storms", "にゅうどうぐも"]]}
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "すじ雲",
+        "sujigumo",
+        "cirrus: streak cloud",
+        "すじぐも"
+       ],
+       [
+        "うろこ雲",
+        "urokogumo",
+        "cirrocumulus: scales",
+        "うろこぐも"
+       ],
+       [
+        "ひつじ雲",
+        "hitsujigumo",
+        "altocumulus: sheep cloud",
+        "ひつじぐも"
+       ],
+       [
+        "入道雲",
+        "nyūdōgumo",
+        "cumulonimbus: storms",
+        "にゅうどうぐも"
+       ]
+      ]
+     }
     },
     {
      "text": "Air presses down on us; at sea level it averages about 1013 hectopascals. In a high, air sinks and warms, clouds fade, and the weather is usually fine. In a low, air rises and cools into clouds and rain.",
      "ja": "空気は上から私たちをおしているよ。海面での平均は約1013ヘクトパスカルなんだ。高気圧では空気が下りてきてあたたまるから、雲が消えて、たいてい晴れるよ。低気圧では空気が上がって冷えて、雲や雨になるんだ。",
-     "visual": {"type": "vs", "t1": "High 高気圧", "l1": ["air sinks", "clouds fade", "usually fine", "clockwise in Japan"], "t2": "Low 低気圧", "l2": ["air rises", "clouds form", "rain and wind", "anticlockwise in Japan"]}
+     "visual": {
+      "type": "vs",
+      "t1": "High 高気圧",
+      "l1": [
+       "air sinks",
+       "clouds fade",
+       "usually fine",
+       "clockwise in Japan"
+      ],
+      "t2": "Low 低気圧",
+      "l2": [
+       "air rises",
+       "clouds form",
+       "rain and wind",
+       "anticlockwise in Japan"
+      ]
+     }
     },
     {
      "text": "Fronts are where air masses meet. At a cold front, cold air shoves under warm air and forces it up fast: tall clouds, short heavy rain, thunder, then cooler air. At a warm front, warm air slides gently over cold air, bringing long, steady rain.",
      "ja": "前線は、ちがう空気のかたまりがぶつかる境目だよ。寒冷前線では、冷たい空気が暖かい空気の下にもぐりこんで、いっきに持ち上げるの。だから背の高い雲ができて、短く強い雨や雷のあと、涼しくなるよ。温暖前線では、暖かい空気が冷たい空気の上をゆっくりはい上がって、長くしとしと雨をふらせるんだ。",
-     "visual": {"type": "vs", "t1": "Cold front", "l1": ["cold air digs under", "tall cumulonimbus", "short, heavy rain", "cooler afterwards"], "t2": "Warm front", "l2": ["warm air slides over", "wide layer clouds", "long, steady rain", "warmer afterwards"]}
+     "visual": {
+      "type": "vs",
+      "t1": "Cold front",
+      "l1": [
+       "cold air digs under",
+       "tall cumulonimbus",
+       "short, heavy rain",
+       "cooler afterwards"
+      ],
+      "t2": "Warm front",
+      "l2": [
+       "warm air slides over",
+       "wide layer clouds",
+       "long, steady rain",
+       "warmer afterwards"
+      ]
+     }
     },
     {
      "text": "On weather maps, a cold front is a line of triangles, often blue, and a warm front has semicircles, often red. A stationary front, where neither side wins, mixes both. An occluded front, where a cold front catches a warm one, is usually purple.",
      "ja": "天気図では、寒冷前線は三角のついた線で、青で描かれることが多いよ。温暖前線は半円のついた線で、よく赤で描かれるんだ。どちらも動かない停滞前線は、その両方がまざった線。寒冷前線が温暖前線に追いついた閉塞前線は、たいていむらさき色だよ。",
-     "visual": {"type": "steps", "title": "Front symbols", "rows": [["Cold front", "triangles, often blue", "#5cc8ff"], ["Warm front", "semicircles, often red", "#ef476f"], ["Stationary front", "both, on opposite sides; stuck", "#06d6a0"], ["Occluded front", "both, usually purple", "#b9a4ff"]]}
+     "visual": {
+      "type": "steps",
+      "title": "Front symbols",
+      "rows": [
+       [
+        "Cold front",
+        "triangles, often blue",
+        "#5cc8ff"
+       ],
+       [
+        "Warm front",
+        "semicircles, often red",
+        "#ef476f"
+       ],
+       [
+        "Stationary front",
+        "both, on opposite sides; stuck",
+        "#06d6a0"
+       ],
+       [
+        "Occluded front",
+        "both, usually purple",
+        "#b9a4ff"
+       ]
+      ]
+     }
     },
     {
      "text": "Tsuyu, the plum rain, comes when a stationary front stalls between cool northern air and the warm Pacific High. Most of Japan gets it from early June to mid-July, and Okinawa about a month earlier. Hokkaido and the Ogasawara Islands have no tsuyu.",
      "ja": "梅雨（つゆ）は、北の冷たい空気と南の暖かい太平洋高気圧のあいだで、停滞前線が止まるとやってくるよ。日本の多くの地域では6月上旬から7月中旬ごろ、沖縄はそれより1か月ほど早いんだ。北海道と小笠原諸島には、梅雨がないんだよ。",
-     "visual": {"type": "time", "rows": [["May", "Okinawa: tsuyu from early May"], ["June", "Kyushu to Kantō: from early June"], ["Mid-Jul", "most of Honshu: tsuyu ends"], ["Summer", "the Pacific High: hot and humid"], ["Sep", "an autumn rain front, akisame"]]}
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "May",
+        "Okinawa: tsuyu from early May"
+       ],
+       [
+        "June",
+        "Kyushu to Kantō: from early June"
+       ],
+       [
+        "Mid-Jul",
+        "most of Honshu: tsuyu ends"
+       ],
+       [
+        "Summer",
+        "the Pacific High: hot and humid"
+       ],
+       [
+        "Sep",
+        "an autumn rain front, akisame"
+       ]
+      ]
+     }
     },
     {
      "text": "A typhoon is a tropical low over the north-west Pacific with top winds of about 17 metres a second or more. In an average year about 25 form, about 12 come within 300 km of Japan, and about 3 make landfall, mostly July to October.",
      "ja": "台風は、北西太平洋にある熱帯低気圧のうち、最大風速が約17メートル毎秒以上のものだよ。平均すると1年に約25個できて、約12個が日本から300キロ以内に近づき、約3個が上陸するんだ。多いのは7月から10月だよ。",
-     "visual": {"type": "bars", "title": "Typhoons in an average year", "rows": [["Form", 25, "#5cc8ff", "about 25"], ["Come within 300 km", 12, "#ffd166", "about 12"], ["Make landfall", 3, "#ef476f", "about 3"]], "foot": "JMA averages for 1991 to 2020"}
+     "visual": {
+      "type": "bars",
+      "title": "Typhoons in an average year",
+      "rows": [
+       [
+        "Form",
+        25,
+        "#5cc8ff",
+        "about 25"
+       ],
+       [
+        "Come within 300 km",
+        12,
+        "#ffd166",
+        "about 12"
+       ],
+       [
+        "Make landfall",
+        3,
+        "#ef476f",
+        "about 3"
+       ]
+      ],
+      "foot": "JMA averages for 1991 to 2020"
+     }
     },
     {
      "text": "On a Japanese weather map, 高 marks a high and 低 a low. Isobars join places with equal pressure, drawn every 4 hectopascals, with a thick line every 20. Where isobars crowd close together, expect strong wind.",
      "ja": "日本の天気図では、「高」が高気圧、「低」が低気圧のしるしだよ。等圧線は気圧が同じ場所を結んだ線で、4ヘクトパスカルごとに引いて、20ごとに太い線にするんだ。等圧線がぎゅっとつまっているところは、風が強くなるよ。",
-     "visual": {"type": "words", "list": [["天気図", "tenkizu", "weather map", "てんきず"], ["等圧線", "tōatsusen", "isobar", "とうあつせん"], ["高気圧", "kōkiatsu", "high pressure", "こうきあつ"], ["低気圧", "teikiatsu", "low pressure", "ていきあつ"]]}
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "天気図",
+        "tenkizu",
+        "weather map",
+        "てんきず"
+       ],
+       [
+        "等圧線",
+        "tōatsusen",
+        "isobar",
+        "とうあつせん"
+       ],
+       [
+        "高気圧",
+        "kōkiatsu",
+        "high pressure",
+        "こうきあつ"
+       ],
+       [
+        "低気圧",
+        "teikiatsu",
+        "low pressure",
+        "ていきあつ"
+       ]
+      ]
+     }
     },
     {
      "text": "In winter, look for 西高東低, seikō tōtei: high to the west, low to the east. Its cold north-west winds bring heavy snow to the Sea of Japan side and dry, sunny days to the Pacific side, like Tokyo.",
      "ja": "冬は「西高東低（せいこうとうてい）」を探してね。西に高気圧、東に低気圧がある形だよ。冷たい北西の風が吹いて、日本海側には大雪、東京みたいな太平洋側には、乾いた晴れの日をもたらすんだ。",
-     "visual": {"type": "steps", "title": "Map patterns to know", "rows": [["Winter: 西高東低", "Siberian High west, a low to the east", "#5cc8ff"], ["Sea of Japan side", "heavy snow", "#eef3ff"], ["Pacific side", "dry, sunny and cold", "#ffd166"], ["Summer: Pacific High", "hot, humid, sunny days", "#ef476f"], ["Typhoon forecast circle", "about 70% chance the centre is inside", "#b9a4ff"]]}
+     "visual": {
+      "type": "steps",
+      "title": "Map patterns to know",
+      "rows": [
+       [
+        "Winter: 西高東低",
+        "Siberian High west, a low to the east",
+        "#5cc8ff"
+       ],
+       [
+        "Sea of Japan side",
+        "heavy snow",
+        "#eef3ff"
+       ],
+       [
+        "Pacific side",
+        "dry, sunny and cold",
+        "#ffd166"
+       ],
+       [
+        "Summer: Pacific High",
+        "hot, humid, sunny days",
+        "#ef476f"
+       ],
+       [
+        "Typhoon forecast circle",
+        "about 70% chance the centre is inside",
+        "#b9a4ff"
+       ]
+      ]
+     }
     }
    ],
    "quiz": [
-    ["On a weather map, a line with triangles, often blue, is a…", ["warm front", "stationary front", "cold front", "isobar"], 2, "A warm front has semicircles."],
-    ["What weather does a high pressure area usually bring?", ["Mostly fine weather", "Thunderstorms", "Heavy rain all day", "A typhoon"], 0, "Sinking air makes clouds fade."],
-    ["Where isobars crowd close together, you can expect…", ["calm air", "strong wind", "fog", "a heat wave"], 1, "Isobars are drawn every 4 hPa."],
-    ["Which part of Japan has no tsuyu rainy season?", ["Kyushu", "Okinawa", "Kantō", "Hokkaido"], 3, "Nor do the Ogasawara Islands."],
-    ["About how many typhoons make landfall in Japan in an average year?", ["About 12", "About 25", "About 3", "About 40"], 2, "About 25 form and about 12 come close."]
+    [
+     "On a weather map, a line with triangles, often blue, is a…",
+     [
+      "warm front",
+      "stationary front",
+      "cold front",
+      "isobar"
+     ],
+     2,
+     "A warm front has semicircles."
+    ],
+    [
+     "What weather does a high pressure area usually bring?",
+     [
+      "Mostly fine weather",
+      "Thunderstorms",
+      "Heavy rain all day",
+      "A typhoon"
+     ],
+     0,
+     "Sinking air makes clouds fade."
+    ],
+    [
+     "Where isobars crowd close together, you can expect…",
+     [
+      "calm air",
+      "strong wind",
+      "fog",
+      "a heat wave"
+     ],
+     1,
+     "Isobars are drawn every 4 hPa."
+    ],
+    [
+     "Which part of Japan has no tsuyu rainy season?",
+     [
+      "Kyushu",
+      "Okinawa",
+      "Kantō",
+      "Hokkaido"
+     ],
+     3,
+     "Nor do the Ogasawara Islands."
+    ],
+    [
+     "About how many typhoons make landfall in Japan in an average year?",
+     [
+      "About 12",
+      "About 25",
+      "About 3",
+      "About 40"
+     ],
+     2,
+     "About 25 form and about 12 come close."
+    ]
    ]
   }
  ]

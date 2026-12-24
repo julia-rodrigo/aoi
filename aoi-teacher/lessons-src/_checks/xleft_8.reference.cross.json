@@ -1,0 +1,139 @@
+{
+ "file": "xleft_8",
+ "role": "reference",
+ "answers": [
+  {
+   "id": "official:x_quakes:0",
+   "vote": "disagree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "Reference works give different shares depending on what is counted: Wikipedia (citing the Smithsonian Global Volcanism Program) says the Ring of Fire holds 750-915 active or dormant volcanoes, 'around two-thirds of the world total'; Kotobank/ja.wikipedia give about 60% of active volcanoes; National Geographic (cited on ja.wikipedia) gives 75% of active volcanoes. 'About two-thirds of all volcanoes' matches the GVP count of all (active plus dormant) volcanoes, and it sits between the 60% and 75% figures, so the original is fine. Switching to 'three-quarters' would just pick one source over the others.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ring_of_Fire",
+    "https://ja.wikipedia.org/wiki/環太平洋火山帯",
+    "https://kotobank.jp/word/環太平洋火山帯-49184"
+   ]
+  },
+  {
+   "id": "official:x_quakes:1",
+   "vote": "disagree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "Same as beat 3: Wikipedia/GVP gives about two-thirds of the world's active or dormant volcanoes, so the label 'World's volcanoes | 67 | about 2/3' is supported. Changing it to 75 would also put it out of line with the beat text.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ring_of_Fire",
+    "https://ja.wikipedia.org/wiki/環太平洋火山帯"
+   ]
+  },
+  {
+   "id": "official:x_quakes:2",
+   "vote": "disagree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "en.wikipedia says the quake 'lasted approximately six minutes' (citing USGS and the University of Tokyo Earthquake Research Institute, Asahi 17 Mar 2011: '震災の揺れは6分間'). ja.wikipedia says the ground motion 'continued for more than 6 minutes across eastern Japan' (東日本全域で6分間以上継続). JMA's 160-190 s figure is for shindo 4 or more only. The beat says 'shook', not 'shook hard', so six minutes is correct.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2011_T%C5%8Dhoku_earthquake_and_tsunami",
+    "https://ja.wikipedia.org/wiki/東北地方太平洋沖地震"
+   ]
+  },
+  {
+   "id": "official:x_quakes:3",
+   "vote": "disagree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "Same as beat 7: en and ja Wikipedia both give about six minutes of shaking (strong shaking of shindo 4+ lasted about 160-170 s, as the ja infobox notes). 'shaking about 6 min' is accurate as worded.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2011_T%C5%8Dhoku_earthquake_and_tsunami",
+    "https://ja.wikipedia.org/wiki/東北地方太平洋沖地震"
+   ]
+  },
+  {
+   "id": "official:x_quakes:4",
+   "vote": "agree",
+   "fix": "15:15-15:50 | the biggest waves strike the coast",
+   "fix_ja": "",
+   "why": "en.wikipedia (citing JMA bulletins) says the earliest tsunami maximum readings came at 15:12-15:21, 26-35 minutes after the quake, and ja.wikipedia notes the Sendai plain flooded later, so '≤30 min' is too early for most of the coast. scholarly:x_quakes:0 flags the same claim. Its fix '30-60 min — huge waves hit the coast' is the shortest correct one. This official fix is about as short, uses clock times like the other rows, and cannot be read as 'you have 30 minutes'. Since this is a historical timeline and safety lines must not suggest a waiting window, I prefer this clock-time fix ('15:12' would match Wikipedia's earliest maximum even more closely).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2011_T%C5%8Dhoku_earthquake_and_tsunami",
+    "https://ja.wikipedia.org/wiki/東北地方太平洋沖地震"
+   ]
+  },
+  {
+   "id": "official:x_quakes:5",
+   "vote": "agree",
+   "fix": "Its tsunami climbed as high as about 40 metres in Miyako, Iwate, and on the flat plain near Sendai it rushed about 5 kilometres inland.",
+   "fix_ja": "津波は、岩手県宮古市で高さ約40メートルの所までかけ上がって、仙台の近くの平野では内陸約5キロまで入りこんだんだ。",
+   "why": "ja.wikipedia (citing GSI) says the Sendai plain flooded 4-6 km inland, and that the maximum inland flooding was 6 km from the coast. en.wikipedia's 'up to 10 km inland' rests only on a BBC news report from the first day. About 5 km is right.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2011_T%C5%8Dhoku_earthquake_and_tsunami",
+    "https://ja.wikipedia.org/wiki/東北地方太平洋沖地震"
+   ]
+  },
+  {
+   "id": "official:x_volcano:0",
+   "vote": "agree",
+   "fix": "Ocean plates like the Pacific Plate carry seawater down as they sink.",
+   "fix_ja": "太平洋プレートなどの海のプレートは、海の水をつれて沈んでいくよ。",
+   "why": "Wikipedia's Ryukyu Arc article says the Philippine Sea Plate subducts beneath the Eurasian Plate from Kyushu to Taiwan, and this plate feeds Kyushu's volcanoes such as Aso, Unzen and Sakurajima. So 'the Pacific Plate' alone is incomplete. scholarly:x_volcano:0 flags the same claim. Its fix (naming the Pacific and Philippine Sea plates) is also correct and matches beat 4, but this fix is the shortest correct one.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ryukyu_Arc",
+    "https://en.wikipedia.org/wiki/Philippine_Sea_plate",
+    "https://en.wikipedia.org/wiki/Volcanic_arc"
+   ]
+  },
+  {
+   "id": "official:x_volcano:1",
+   "vote": "agree",
+   "fix": "1  Plate sinks | ocean plates carry seawater down",
+   "fix_ja": "",
+   "why": "The claim is wrong for the same reason as beat 2. Both fixes are correct, but scholarly:x_volcano:1's wording 'ocean plates carry seawater down' is the shortest and matches the beat-2 fix, so I use it here.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ryukyu_Arc"
+   ]
+  },
+  {
+   "id": "official:x_volcano:2",
+   "vote": "disagree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "en.wikipedia (Mount Unzen) says the 1991 pyroclastic flow 'killed 43 people, including three volcanologists', and ja.wikipedia (雲仙岳) gives '死者43名' and '43人...が死亡'. The JMA tally of 43 includes 3 missing, but reference works count all 43 as killed, so the original is fine. The fix would also be acceptable.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mount_Unzen",
+    "https://ja.wikipedia.org/wiki/雲仙岳"
+   ]
+  },
+  {
+   "id": "scholarly:x_quakes:0",
+   "vote": "agree",
+   "fix": "30-60 min — huge waves hit the coast",
+   "fix_ja": "",
+   "why": "en.wikipedia says the earliest tsunami maximum readings came 26-35 minutes after the quake (15:12-15:21), and the Sendai plain was hit later still, so '≤30 min' is too early. This is the shortest correct fix. official:x_quakes:4 gives the same correction as clock times ('15:15-15:50 | the biggest waves strike the coast'). That version matches the other time rows and cannot be read as a waiting window, so I prefer it, but either is acceptable.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2011_T%C5%8Dhoku_earthquake_and_tsunami",
+    "https://ja.wikipedia.org/wiki/東北地方太平洋沖地震"
+   ]
+  },
+  {
+   "id": "scholarly:x_volcano:0",
+   "vote": "agree",
+   "fix": "Japan's magma comes from water. The Pacific and Philippine Sea plates carry seawater down as they sink.",
+   "fix_ja": "日本のマグマは、水のおかげでできるんだ。太平洋プレートやフィリピン海プレートは、海の水をつれて沈んでいくよ。",
+   "why": "Right: the Philippine Sea Plate subducts under south-west Japan and the Ryukyu Arc (Wikipedia, Ryukyu Arc), and it feeds the Kyushu volcanoes. This fix is correct and matches beat 4. The official fix ('Ocean plates like the Pacific Plate carry seawater down as they sink.') is slightly shorter and also correct.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ryukyu_Arc",
+    "https://en.wikipedia.org/wiki/Philippine_Sea_plate",
+    "https://en.wikipedia.org/wiki/Volcanic_arc"
+   ]
+  },
+  {
+   "id": "scholarly:x_volcano:1",
+   "vote": "agree",
+   "fix": "1  Plate sinks — ocean plates carry seawater down",
+   "fix_ja": "",
+   "why": "The claim is wrong for the same reason as beat 2. This is the shortest correct label (shorter than the official 'an ocean plate carries seawater down'), so it is the one to use.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ryukyu_Arc"
+   ]
+  }
+ ]
+}

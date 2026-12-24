@@ -1,0 +1,136 @@
+{
+ "file": "xleft_8",
+ "role": "official",
+ "flags": [
+  {
+   "where": "visual 8",
+   "claim": "≤30 min — huge waves reach the coast",
+   "verdict": "unclear",
+   "why": "The 14:49 first major tsunami warning and the 22,000+ figure (22,332 dead or missing incl. disaster-related deaths) check out. But the earliest recorded tsunami maxima were 15:12 to 15:21, 26 to 35 minutes after the quake (Ofunato 15:18, Kamaishi 15:21, Miyako 15:26), and the Sendai plain was hit later still. 'Within 30 minutes' is not supported and could suggest a fixed safe window.",
+   "fix": "~30 min — the first huge waves hit Iwate and Miyagi",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2011_Tōhoku_earthquake_and_tsunami",
+    "https://ja.wikipedia.org/wiki/東北地方太平洋沖地震"
+   ],
+   "id": "reference:x_quakes:0",
+   "role": "reference",
+   "lesson": "x_quakes"
+  },
+  {
+   "where": "beat 2",
+   "claim": "Japan's magma comes from water. The Pacific Plate carries seawater down as it sinks.",
+   "verdict": "unclear",
+   "why": "Japan's volcanoes form from the subduction of both the Pacific Plate and the Philippine Sea Plate. Kyushu volcanoes in this lesson, such as Aso and Unzen, sit above the Philippine Sea Plate, so naming only the Pacific Plate is incomplete. The ~100 km depth is fine (Wikipedia's Magma article gives wet mantle melting at about 100 km).",
+   "fix": "Japan's magma comes from water. The ocean plates, the Pacific and Philippine Sea plates, carry seawater down as they sink.",
+   "fix_ja": "日本のマグマは、水のおかげでできるんだ。海のプレートの太平洋プレートとフィリピン海プレートは、海の水をつれて沈んでいくよ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ring_of_Fire",
+    "https://en.wikipedia.org/wiki/Magma"
+   ],
+   "id": "reference:x_volcano:0",
+   "role": "reference",
+   "lesson": "x_volcano"
+  },
+  {
+   "where": "visual 2",
+   "claim": "1  Plate sinks — the Pacific Plate carries seawater down",
+   "verdict": "unclear",
+   "why": "Same point as beat 2: the Philippine Sea Plate also feeds Japan's volcanoes (Kyushu).",
+   "fix": "1  Plates sink — ocean plates carry seawater down",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ring_of_Fire"
+   ],
+   "id": "reference:x_volcano:1",
+   "role": "reference",
+   "lesson": "x_volcano"
+  },
+  {
+   "where": "visual 2",
+   "claim": "Low (strato-) — stratus, stratocumulus",
+   "verdict": "unclear",
+   "why": "In cloud names strato- means layered, not low (the beat itself says so correctly). Wikipedia's Cloud article notes low-level clouds have no height prefix, and 'stratus' also appears in cirrostratus, altostratus and nimbostratus, so this heading teaches the wrong meaning.",
+   "fix": "Low — stratus, stratocumulus",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cloud"
+   ],
+   "id": "reference:x_weather:0",
+   "role": "reference",
+   "lesson": "x_weather"
+  },
+  {
+   "where": "beat 7",
+   "claim": "Most of Japan gets it from early June to mid-July",
+   "verdict": "unclear",
+   "why": "JMA normals (1991-2020) quoted in Wikipedia: the rainy season ends around 15 July in southern Kyushu, around 19 July from northern Kyushu to Kantō, 23 July in Hokuriku, 24 July in southern Tōhoku and 28 July in northern Tōhoku. For much of Honshu that is mid-to-late July. (Okinawa ~10 May, about a month earlier, and no tsuyu in Hokkaido and Ogasawara are correct.)",
+   "fix": "Most of Japan gets it from early June to mid or late July, and Okinawa about a month earlier.",
+   "fix_ja": "日本の多くの地域では6月上旬から7月中旬〜下旬ごろ、沖縄はそれより1か月ほど早いんだ。",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/梅雨"
+   ],
+   "id": "reference:x_weather:1",
+   "role": "reference",
+   "lesson": "x_weather"
+  },
+  {
+   "where": "visual 7",
+   "claim": "Mid-Jul — most of Honshu: tsuyu ends",
+   "verdict": "unclear",
+   "why": "Normal end dates are about 19 July for Kantō to Chūgoku and 23 to 28 July for Hokuriku and Tōhoku, so mid-to-late July.",
+   "fix": "Late Jul — most of Honshu: tsuyu ends (about 19-28 July)",
+   "fix_ja": "",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/梅雨"
+   ],
+   "id": "reference:x_weather:2",
+   "role": "reference",
+   "lesson": "x_weather"
+  },
+  {
+   "where": "visual 8",
+   "claim": "≤30 min — huge waves reach the coast",
+   "verdict": "unclear",
+   "why": "The 14:49 warning and the 22,000+ total (19,765 dead incl. disaster-related deaths + 2,553 missing = 22,318) check out. But the earliest tsunami maximum readings on the Sanriku coast came at 15:12-15:26 (about 26-40 minutes after the quake), and the waves reached Sōma and the Sendai plain around an hour after the quake. So '≤30 min' makes the arrival sound too early and the same everywhere.",
+   "fix": "30-60 min — huge waves hit the coast",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2011_T%C5%8Dhoku_earthquake_and_tsunami",
+    "https://ja.wikipedia.org/wiki/東北地方太平洋沖地震"
+   ],
+   "id": "scholarly:x_quakes:0",
+   "role": "scholarly",
+   "lesson": "x_quakes"
+  },
+  {
+   "where": "beat 2",
+   "claim": "Japan's magma comes from water. The Pacific Plate carries seawater down as it sinks.",
+   "verdict": "unclear",
+   "why": "Water from a sinking plate is the right idea, but the Pacific Plate only feeds the volcanoes of eastern Japan. The West Japan volcanic belt (Kyushu volcanoes such as Aso, Unzen and Sakurajima, plus Chūgoku) forms because the Philippine Sea Plate sinks under Japan. The lesson itself uses Aso and Unzen as examples.",
+   "fix": "Japan's magma comes from water. The Pacific and Philippine Sea plates carry seawater down as they sink.",
+   "fix_ja": "日本のマグマは、水のおかげでできるんだ。太平洋プレートやフィリピン海プレートは、海の水をつれて沈んでいくよ。",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/西日本火山帯",
+    "https://en.wikipedia.org/wiki/Volcanic_arc"
+   ],
+   "id": "scholarly:x_volcano:0",
+   "role": "scholarly",
+   "lesson": "x_volcano"
+  },
+  {
+   "where": "visual 2",
+   "claim": "1  Plate sinks — the Pacific Plate carries seawater down",
+   "verdict": "unclear",
+   "why": "Same point as beat 2: in western Japan it is the Philippine Sea Plate that carries the water down.",
+   "fix": "1  Plate sinks — ocean plates carry seawater down",
+   "fix_ja": "",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/西日本火山帯"
+   ],
+   "id": "scholarly:x_volcano:1",
+   "role": "scholarly",
+   "lesson": "x_volcano"
+  }
+ ]
+}

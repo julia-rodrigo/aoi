@@ -1,0 +1,12 @@
+{"file":"ex_forecast_1","role":"scholarly","lessons":{
+"fc_make":{"sources":["https://en.wikipedia.org/wiki/Radiosonde","https://en.wikipedia.org/wiki/Numerical_weather_prediction","https://en.wikipedia.org/wiki/Integrated_Forecast_System","https://en.wikipedia.org/wiki/Weather_forecasting","https://www.aoml.noaa.gov/upper-air-observations/","https://www.nssl.noaa.gov/education/svrwx101/thunderstorms/forecasting/"],
+ "flags":[
+  {"where":"beat 5","claim":"stacked in dozens of layers","verdict":"unclear","why":"Regional models use several dozen levels, but leading global models use more than a hundred: ECMWF's IFS uses 137 vertical layers (JMA's global model uses 128). 'Dozens' undersells the big global models.","fix":"Next, the computer slices the whole atmosphere into a 3D grid of boxes, a few kilometres to a few tens of kilometres wide, stacked in dozens to over a hundred layers.","fix_ja":"次に、コンピューターは大気全体を、立体のマス目に分けるの。一辺が数キロから数十キロの箱を、何十層から百層以上も積み重ねるんだ。","sources":["https://en.wikipedia.org/wiki/Integrated_Forecast_System"]}
+ ]},
+"fc_chance":{"sources":["https://en.wikipedia.org/wiki/Edward_Norton_Lorenz","https://en.wikipedia.org/wiki/Ensemble_forecasting","https://www.jma.go.jp/jma/kishou/know/yougo_hp/yoho.html","https://www.doi.org/10.1038/NATURE14956","https://arxiv.org/abs/2406.01465","https://www.cam.ac.uk/research/news/fully-ai-driven-weather-prediction-system-could-start-revolution-in-forecasting"],
+ "flags":[
+  {"where":"beat 5","claim":"If 14 out of 20 runs bring rain to your town, that's a 70% chance of rain.","verdict":"unclear","why":"Counting ensemble members is a fair way to picture a probability, but raw ensemble fractions usually need calibration against past results before they become reliable probabilities, and JMA's published chance of rain comes from statistical guidance on its model output rather than a straight member count. Saying the count 'is' the chance oversimplifies.","fix":"If 14 out of 20 runs bring rain to your town, that points to about a 70% chance of rain.","fix_ja":"二十回のうち十四回、あなたの町に雨が降れば、降水確率はだいたい七十パーセントくらい、という目安になるの。","sources":["https://en.wikipedia.org/wiki/Ensemble_forecasting","https://en.wikipedia.org/wiki/Numerical_weather_prediction"]}
+ ]},
+"fc_recipe":{"sources":["https://www.jma.go.jp/jma/kishou/know/typhoon/7-1.html","https://www.usgs.gov/faqs/can-you-predict-earthquakes","https://en.wikipedia.org/wiki/Earthquake_Early_Warning_(Japan)","https://en.wikipedia.org/wiki/Fan_chart_(time_series)"],
+ "flags":[]}
+}}

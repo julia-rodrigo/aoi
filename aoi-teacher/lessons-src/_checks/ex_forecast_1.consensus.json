@@ -1,0 +1,223 @@
+{
+ "file": "ex_forecast_1",
+ "agreed": [
+  {
+   "id": "reference:fc_make:0",
+   "lesson": "fc_make",
+   "where": "beat 5",
+   "claim": "stacked in dozens of layers",
+   "why": "Regional models use dozens of layers (JMA LFM 58, MSM 76), but global models use around a hundred or more (JMA GSM 100 per ja.wikipedia; NOAA GFS 127 vertical levels). 'Dozens' undersells the global models.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Next, the computer slices the whole atmosphere into a 3D grid of boxes, a few kilometres to a few tens of kilometres wide, stacked in dozens to over a hundred layers.",
+     "fix_ja": "次に、コンピューターは大気全体を、立体のマス目に分けるの。一辺が数キロから数十キロの箱を、何十層から百層以上にも積み重ねるんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Next, the computer slices the whole atmosphere into a 3D grid of boxes, from about 1 kilometre to a few tens of kilometres wide, stacked in dozens to over a hundred layers.",
+     "fix_ja": "次に、コンピューターは大気全体を、立体のマス目に分けるの。一辺が約1キロから数十キロの箱を、何十層から百層以上も積み重ねるんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Next, the computer slices the whole atmosphere into a 3D grid of boxes, a few kilometres to a few tens of kilometres wide, stacked in dozens to over a hundred layers.",
+     "fix_ja": "次に、コンピューターは大気全体を、立体のマス目に分けるの。一辺が数キロから数十キロの箱を、何十層から百層以上も積み重ねるんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:fc_make:1",
+   "lesson": "fc_make",
+   "where": "beat 6",
+   "claim": "It steps forward a few minutes at a time, out to ten days or more.",
+   "why": "Wikipedia's NWP article says time steps for global models are on the order of tens of minutes and for regional models one to four minutes, so 'a few minutes' fits regional models but not clearly global ones. Also the ja says only '十日先くらいまで' and drops 'or more' (GFS runs to 16 days).",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "It steps forward a few minutes to tens of minutes at a time, out to ten days or more.",
+     "fix_ja": "数分から数十分ずつ先へ進めて、十日先かそれ以上まで計算するよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "fix-wrong",
+     "fix": "It steps forward a few minutes at a time, out to ten days or more.",
+     "fix_ja": "数分ずつ先へ進めて、十日先かそれ以上まで計算するよ。",
+     "why": "Today's global models do step 'a few minutes' at a time. JMA's GSM (13 km) uses a 300-second (5-minute) time step and its global ensemble 600 to 720 seconds. Regional models use even shorter steps (MSM 33 s, LFM 12 s). 'Tens of minutes' is a figure from older, coarser models and current official specs do not support it, so the English is fine. The flag is right about the Japanese, though: it drops 'or more'. GSM runs go out to 264 hours (11 days), so the ja should say 十日先かそれ以上まで."
+    },
+    {
+     "role": "scholarly",
+     "vote": "fix-wrong",
+     "fix": "It steps forward a few minutes at a time, out to ten days or more.",
+     "fix_ja": "数分ずつ先へ進めて、十日先かそれ以上まで計算するよ。",
+     "why": "The 'tens of minutes' figure in Wikipedia comes from older, coarser global models. Today's high-resolution global models use much shorter steps: the ECMWF IFS at 9 km (TCo1279) normally runs with a 450-second step, about 7.5 minutes, and older ECMWF guidance gave a 10-minute maximum. Regional models use 1 to 4 minutes. So 'a few minutes at a time' is fine and the English should stay as it is. The real problem is the Japanese, which drops 'or more' (GFS runs to 16 days, and the ECMWF ensemble to 15 days). Only the ja needs fixing."
+    }
+   ]
+  },
+  {
+   "id": "reference:fc_make:2",
+   "lesson": "fc_make",
+   "where": "ja 7",
+   "claim": "このNASAのような、世界でもトップクラスのスーパーコンピューターが必要なの。",
+   "why": "The ja reads as 'like this NASA', not 'like this one at NASA'; the English means a supercomputer located at NASA.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "That takes some of the biggest supercomputers on Earth, like this one at NASA.",
+     "fix_ja": "そのためには、NASAにあるこのスーパーコンピューターのような、世界でもトップクラスのコンピューターが必要なの。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "That takes some of the biggest supercomputers on Earth, like this one at NASA.",
+     "fix_ja": "そのためには、NASAにあるこのスーパーコンピューターのような、世界でもトップクラスのコンピューターが必要なの。",
+     "why": "This is a translation problem, not a fact problem. 「このNASAのような」 reads as 'like this NASA', but the English means a supercomputer located at NASA. The proposed ja says the same thing as the English."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "'このNASAのような' reads as 'like this NASA', which compares the computer to NASA itself. The English means a supercomputer located at NASA. The proposed ja 'NASAにあるこのスーパーコンピューターのような' gives the right meaning. This is a translation fix, so no factual source is needed."
+    }
+   ]
+  },
+  {
+   "id": "official:fc_make:0",
+   "lesson": "fc_make",
+   "where": "beat 5",
+   "claim": "a 3D grid of boxes, a few kilometres to a few tens of kilometres wide, stacked in dozens of layers",
+   "why": "JMA's own models range from 1 km (local model) to about 13-27 km (global model and global ensemble), and its global model has 128 vertical layers and its meso model 96. So 'dozens' undersells it and 'a few kilometres' misses the 1 km model. Not badly wrong, but the official figures are about 1 km to a few tens of km, with roughly 100 or more layers.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Next, the computer slices the whole atmosphere into a 3D grid of boxes, a few kilometres to a few tens of kilometres wide, stacked in dozens to over a hundred layers.",
+     "fix_ja": "次に、コンピューターは大気全体を、立体のマス目に分けるの。一辺が数キロから数十キロの箱を、何十層から百層以上にも積み重ねるんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Next, the computer slices the whole atmosphere into a 3D grid of boxes, from about 1 kilometre to a few tens of kilometres wide, stacked in dozens to over a hundred layers.",
+     "fix_ja": "次に、コンピューターは大気全体を、立体のマス目に分けるの。一辺が約1キロから数十キロの箱を、何十層から百層以上も積み重ねるんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Next, the computer slices the whole atmosphere into a 3D grid of boxes, a few kilometres to a few tens of kilometres wide, stacked in dozens to over a hundred layers.",
+     "fix_ja": "次に、コンピューターは大気全体を、立体のマス目に分けるの。一辺が数キロから数十キロの箱を、何十層から百層以上も積み重ねるんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:fc_make:1",
+   "lesson": "fc_make",
+   "where": "ja 6",
+   "claim": "十日先くらいまで計算するよ",
+   "why": "The English says 'out to ten days or more', but the Japanese says only 'up to about ten days', dropping 'or more'. JMA's global model runs to 11 days and its global ensemble to 18 days.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "It steps forward a few minutes at a time, out to ten days or more.",
+     "fix_ja": "数分ずつ先へ進めて、十日先かそれ以上まで計算するよ。",
+     "why": "The Japanese leaves out 'or more'. Global runs go past ten days: ECMWF's ensemble runs to 15 days, GFS to 16 days, and JMA's global model to 11 days. The English is right and the Japanese should match it."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "It steps forward a few minutes at a time, out to ten days or more.",
+     "fix_ja": "数分ずつ先へ進めて、十日先かそれ以上まで計算するよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The ja '十日先くらいまで' drops the English 'or more'. Medium-range global runs go past ten days: GFS to 16 days and the ECMWF ensemble to 15 days. The fix keeps the correct English and restores 'or more' in the ja."
+    }
+   ]
+  },
+  {
+   "id": "scholarly:fc_make:0",
+   "lesson": "fc_make",
+   "where": "beat 5",
+   "claim": "stacked in dozens of layers",
+   "why": "Regional models use several dozen levels, but leading global models use more than a hundred: ECMWF's IFS uses 137 vertical layers (JMA's global model uses 128). 'Dozens' undersells the big global models.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Next, the computer slices the whole atmosphere into a 3D grid of boxes, a few kilometres to a few tens of kilometres wide, stacked in dozens to over a hundred layers.",
+     "fix_ja": "次に、コンピューターは大気全体を、立体のマス目に分けるの。一辺が数キロから数十キロの箱を、何十層から百層以上にも積み重ねるんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Next, the computer slices the whole atmosphere into a 3D grid of boxes, from about 1 kilometre to a few tens of kilometres wide, stacked in dozens to over a hundred layers.",
+     "fix_ja": "次に、コンピューターは大気全体を、立体のマス目に分けるの。一辺が約1キロから数十キロの箱を、何十層から百層以上も積み重ねるんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Next, the computer slices the whole atmosphere into a 3D grid of boxes, a few kilometres to a few tens of kilometres wide, stacked in dozens to over a hundred layers.",
+     "fix_ja": "次に、コンピューターは大気全体を、立体のマス目に分けるの。一辺が数キロから数十キロの箱を、何十層から百層以上も積み重ねるんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:fc_chance:0",
+   "lesson": "fc_chance",
+   "where": "beat 5",
+   "claim": "If 14 out of 20 runs bring rain to your town, that's a 70% chance of rain.",
+   "why": "Counting ensemble members is a fair way to picture a probability, but raw ensemble fractions usually need calibration against past results before they become reliable probabilities, and JMA's published chance of rain comes from statistical guidance on its model output rather than a straight member count. Saying the count 'is' the chance oversimplifies.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "If 14 out of 20 runs bring rain to your town, that points to about a 70% chance of rain.",
+     "fix_ja": "二十回のうち十四回、あなたの町に雨が降れば、降水確率はだいたい七十パーセントくらい、という目安になるの。",
+     "why": "Wikipedia's Ensemble forecasting article gives the same example: if 30 of 50 members show more than 1 cm of rain, the probability 'could be estimated to be 60%'. It adds that in practice raw ensemble probabilities are not highly reliable and are adjusted using past forecasts. So 'points to about 70%' is more accurate than 'is 70%'."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "If 14 out of 20 runs bring rain to your town, that points to about a 70% chance of rain.",
+     "fix_ja": "二十回のうち十四回、あなたの町に雨が降れば、降水確率はだいたい七十パーセントくらい、という目安になるの。",
+     "why": "JMA's guidance table shows that its probability of precipitation (more than 1 mm in 6 hours) is made by Kalman-filter statistical guidance applied to GSM and MSM model output. It is not a straight count of ensemble members. Counting members works as a picture of the idea, but saying the count 'is' the chance overstates it. The softened wording fits the sources."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "If 14 out of 20 runs bring rain to your town, that points to about a 70% chance of rain.",
+     "fix_ja": "二十回のうち十四回、あなたの町に雨が降れば、降水確率はだいたい七十パーセントくらい、という目安になるの。",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": []
+}

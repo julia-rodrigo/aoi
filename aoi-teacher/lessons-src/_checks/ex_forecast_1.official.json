@@ -1,0 +1,26 @@
+{"file":"ex_forecast_1","role":"official","lessons":{
+"fc_make":{"sources":[
+"https://www.jma.go.jp/jma/kishou/know/whitep/1-3-1.html",
+"https://www.jma.go.jp/jma/kishou/know/whitep/1-3-4.html",
+"https://www.jma.go.jp/jma/kishou/know/upper/kaisetsu.html",
+"https://www.noaa.gov/jetstream/upperair/radiosondes",
+"https://www.jma.go.jp/jma/jma-eng/jma-center/nwp/outline2024-nwp/pdf/outline2024_03.pdf"],
+"flags":[
+{"where":"beat 5","claim":"a 3D grid of boxes, a few kilometres to a few tens of kilometres wide, stacked in dozens of layers","verdict":"unclear","why":"JMA's own models range from 1 km (local model) to about 13-27 km (global model and global ensemble), and its global model has 128 vertical layers and its meso model 96. So 'dozens' undersells it and 'a few kilometres' misses the 1 km model. Not badly wrong, but the official figures are about 1 km to a few tens of km, with roughly 100 or more layers.","fix":"Next, the computer slices the whole atmosphere into a 3D grid of boxes, from about 1 kilometre to a few tens of kilometres wide, stacked in dozens to over a hundred layers.","fix_ja":"次に、コンピューターは大気全体を、立体のマス目に分けるの。一辺が約1キロから数十キロの箱を、何十層から百層以上も積み重ねるんだ。","sources":["https://www.jma.go.jp/jma/kishou/know/whitep/1-3-4.html","https://www.jma.go.jp/jma/jma-eng/jma-center/nwp/outline2024-nwp/pdf/outline2024_03.pdf"]},
+{"where":"ja 6","claim":"十日先くらいまで計算するよ","verdict":"unclear","why":"The English says 'out to ten days or more', but the Japanese says only 'up to about ten days', dropping 'or more'. JMA's global model runs to 11 days and its global ensemble to 18 days.","fix":"It steps forward a few minutes at a time, out to ten days or more.","fix_ja":"数分ずつ先へ進めて、十日先かそれ以上まで計算するよ。","sources":["https://www.jma.go.jp/jma/kishou/know/whitep/1-3-4.html"]}
+]},
+"fc_chance":{"sources":[
+"https://www.jma.go.jp/jma/kishou/know/yougo_hp/yoho.html",
+"https://www.jma.go.jp/jma/kishou/know/whitep/1-3-8.html",
+"https://www.jma.go.jp/jma/kishou/know/whitep/1-3-9.html",
+"https://www.noaa.gov/news-release/noaa-deploys-new-generation-of-ai-driven-global-weather-models",
+"https://en.wikipedia.org/wiki/Edward_Norton_Lorenz"],
+"flags":[]},
+"fc_recipe":{"sources":[
+"https://www.jma.go.jp/jma/kishou/know/typhoon/7-1.html",
+"https://www.jma.go.jp/jma/kishou/know/jishin/eew/shikumi/shikumi.html",
+"https://www.jma.go.jp/jma/kishou/know/jishin/eew/shikumi/tokusei.html",
+"https://www.usgs.gov/faqs/can-you-predict-earthquakes",
+"https://www.jma.go.jp/jma/kishou/know/faq/faq7.html"],
+"flags":[]}
+}}

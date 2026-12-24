@@ -1,0 +1,79 @@
+{
+ "file": "ex_forecast_1",
+ "role": "official",
+ "flags": [
+  {
+   "where": "beat 5",
+   "claim": "stacked in dozens of layers",
+   "verdict": "unclear",
+   "why": "Regional models use dozens of layers (JMA LFM 58, MSM 76), but global models use around a hundred or more (JMA GSM 100 per ja.wikipedia; NOAA GFS 127 vertical levels). 'Dozens' undersells the global models.",
+   "fix": "Next, the computer slices the whole atmosphere into a 3D grid of boxes, a few kilometres to a few tens of kilometres wide, stacked in dozens to over a hundred layers.",
+   "fix_ja": "次に、コンピューターは大気全体を、立体のマス目に分けるの。一辺が数キロから数十キロの箱を、何十層から百層以上にも積み重ねるんだ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Global_Forecast_System",
+    "https://ja.wikipedia.org/wiki/%E6%95%B0%E5%80%A4%E4%BA%88%E5%A0%B1"
+   ],
+   "id": "reference:fc_make:0",
+   "role": "reference",
+   "lesson": "fc_make"
+  },
+  {
+   "where": "beat 6",
+   "claim": "It steps forward a few minutes at a time, out to ten days or more.",
+   "verdict": "unclear",
+   "why": "Wikipedia's NWP article says time steps for global models are on the order of tens of minutes and for regional models one to four minutes, so 'a few minutes' fits regional models but not clearly global ones. Also the ja says only '十日先くらいまで' and drops 'or more' (GFS runs to 16 days).",
+   "fix": "It steps forward a few minutes to tens of minutes at a time, out to ten days or more.",
+   "fix_ja": "数分から数十分ずつ先へ進めて、十日先かそれ以上まで計算するよ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Numerical_weather_prediction",
+    "https://en.wikipedia.org/wiki/Global_Forecast_System"
+   ],
+   "id": "reference:fc_make:1",
+   "role": "reference",
+   "lesson": "fc_make"
+  },
+  {
+   "where": "ja 7",
+   "claim": "このNASAのような、世界でもトップクラスのスーパーコンピューターが必要なの。",
+   "verdict": "unclear",
+   "why": "The ja reads as 'like this NASA', not 'like this one at NASA'; the English means a supercomputer located at NASA.",
+   "fix": "That takes some of the biggest supercomputers on Earth, like this one at NASA.",
+   "fix_ja": "そのためには、NASAにあるこのスーパーコンピューターのような、世界でもトップクラスのコンピューターが必要なの。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Numerical_weather_prediction"
+   ],
+   "id": "reference:fc_make:2",
+   "role": "reference",
+   "lesson": "fc_make"
+  },
+  {
+   "where": "beat 5",
+   "claim": "stacked in dozens of layers",
+   "verdict": "unclear",
+   "why": "Regional models use several dozen levels, but leading global models use more than a hundred: ECMWF's IFS uses 137 vertical layers (JMA's global model uses 128). 'Dozens' undersells the big global models.",
+   "fix": "Next, the computer slices the whole atmosphere into a 3D grid of boxes, a few kilometres to a few tens of kilometres wide, stacked in dozens to over a hundred layers.",
+   "fix_ja": "次に、コンピューターは大気全体を、立体のマス目に分けるの。一辺が数キロから数十キロの箱を、何十層から百層以上も積み重ねるんだ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Integrated_Forecast_System"
+   ],
+   "id": "scholarly:fc_make:0",
+   "role": "scholarly",
+   "lesson": "fc_make"
+  },
+  {
+   "where": "beat 5",
+   "claim": "If 14 out of 20 runs bring rain to your town, that's a 70% chance of rain.",
+   "verdict": "unclear",
+   "why": "Counting ensemble members is a fair way to picture a probability, but raw ensemble fractions usually need calibration against past results before they become reliable probabilities, and JMA's published chance of rain comes from statistical guidance on its model output rather than a straight member count. Saying the count 'is' the chance oversimplifies.",
+   "fix": "If 14 out of 20 runs bring rain to your town, that points to about a 70% chance of rain.",
+   "fix_ja": "二十回のうち十四回、あなたの町に雨が降れば、降水確率はだいたい七十パーセントくらい、という目安になるの。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ensemble_forecasting",
+    "https://en.wikipedia.org/wiki/Numerical_weather_prediction"
+   ],
+   "id": "scholarly:fc_chance:0",
+   "role": "scholarly",
+   "lesson": "fc_chance"
+  }
+ ]
+}

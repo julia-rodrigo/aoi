@@ -1,0 +1,658 @@
+{
+ "file": "ex_mahjong_1",
+ "agreed": [
+  {
+   "id": "reference:mj_tiles:0",
+   "lesson": "mj_tiles",
+   "where": "beat 6",
+   "claim": "A set is three in a row in one suit, called a chii, or three the same, called a pon.",
+   "why": "In the reference works a run is a shuntsu (順子) and a triplet a koutsu (刻子). Chii and pon are the calls for taking a discard to finish one of these sets, and chii only works on the discard of the player on your left. They are not the names of the sets themselves. The Japanese line has the same mix-up.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "A winning hand is usually four sets and a pair. A set is a run, three in a row in one suit, or a triplet, three the same. Grabbing a discard to finish a run is chii, and to finish a triplet is pon.",
+     "fix_ja": "あがりの形は、ふつう四つの面子と一つの雀頭。面子は、同じ種類の三つの連番の順子か、同じ牌三枚の刻子。捨て牌をもらって順子を作るのがチー、刻子を作るのがポンだよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "A set is three in a row in one suit, a run, or three the same, a triplet. Taking a discard to finish a run is called chii; to finish a triplet, pon.",
+     "fix_ja": "面子は、同じ種類の三つの連番の順子か、同じ牌三枚の刻子。人の捨て牌で順子を作るのがチー、刻子を作るのがポンだよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "A set is three in a row in one suit, a run, or three the same, a triplet. Taking someone's discard to finish a run is called chii; to finish a triplet, pon.",
+     "fix_ja": "面子は、同じ種類の三つの連番の順子か、同じ牌三枚の刻子。人の捨て牌で順子を作るのがチー、刻子を作るのがポンだよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:mj_tiles:1",
+   "lesson": "mj_tiles",
+   "where": "quiz 3",
+   "claim": "What is a pon? / Three of the same tile / A run is a chii.",
+   "why": "Pon and chii are calls on a discard that make a triplet or a run. They are not the sets themselves.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Q: What does calling pon make? A: Three of the same tile. Explanation: Calling chii makes a run, using a discard from the player on your left.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "What is a pon? / Taking a discard to make three of the same tile / Taking one to make a run is chii.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "What is a pon? Answer: Calling a discard to make three of the same tile. Explanation: Calling a discard to make a run is chii.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:mj_round:0",
+   "lesson": "mj_round",
+   "where": "beat 9",
+   "claim": "Calling chii, pon or kan opens your hand.",
+   "why": "A closed kan (ankan) made from four tiles you drew yourself does not open your hand (門前を崩したことにはならず). Only a kan that uses another player's discard does. The Japanese line has the same problem.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Calling chii, pon or kan on someone's discard opens your hand. A kan of four tiles you drew yourself keeps it closed. Open hands are faster, but you can't riichi, and some yaku need a closed hand.",
+     "fix_ja": "人の捨て牌でチーやポンやカンをすると、手が開くの。自分で四枚そろえた暗槓なら門前のまま。鳴くと早くなるけど、リーチはできないし、門前じゃないとつかない役もあるよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Calling chii, pon or kan on someone's discard opens your hand. It's faster, but you can't riichi, and some yaku need a closed hand. A kan made only from your own four tiles keeps it closed.",
+     "fix_ja": "人の捨て牌でチーやポンやカンをすると、手が開くの。早くなるけど、リーチはできないし、門前じゃないとつかない役もあるよ。自分の四枚だけでする暗槓なら、門前のままだよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Calling chii, pon or an open kan opens your hand. A closed kan of four tiles you drew yourself keeps it closed. Opening is faster, but you can't riichi, and some yaku need a closed hand.",
+     "fix_ja": "チーやポン、明槓で鳴くと、手が開くの。自分で四枚そろえた暗槓なら門前のまま。鳴くと早くなるけど、リーチはできないし、門前じゃないとつかない役もあるよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:mj_yaku:0",
+   "lesson": "mj_yaku",
+   "where": "beat 8",
+   "claim": "Honitsu, one suit plus honours, is three. And chinitsu, a single suit only, is a big six!",
+   "why": "Three and six are the values for a closed hand. With called tiles, honitsu drops to two han and chinitsu to five (食い下がり). Beat 7 points out this drop for sanshoku and ittsu, but this beat leaves it out. (Kotobank's older dictionary entry gives chinitsu as four han under older rules. Current riichi rules give six.)",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Toitoi, all triplets, is two han. Honitsu, one suit plus honours, is three, or two if you've called. And chinitsu, a single suit only, is a big six, or five if you've called!",
+     "fix_ja": "対々和、全部が刻子で二翻。混一色、ひとつの種類と字牌だけで三翻、鳴くと二翻。清一色、ひとつの種類だけで、なんと六翻、鳴くと五翻！",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Chinitsu is 6 han closed and drops to 5 when called. Honitsu is 3 han closed and drops to 2 when called (kuisagari). The fix and fix_ja are right."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia's yaku list gives half flush 3 han and full flush 6 han, each '-1 han if opened'. The M.League yaku list also has honitsu at 3 and chinitsu at 6. Adding the open values is correct."
+    }
+   ]
+  },
+  {
+   "id": "reference:mj_yaku:1",
+   "lesson": "mj_yaku",
+   "where": "beat 9",
+   "claim": "Lucky last-tile yaku: haitei, winning on the very last tile; rinshan kaihou, winning on the replacement tile after a kan; and chankan, robbing someone's kan.",
+   "why": "Only haitei is a last-tile yaku. Rinshan kaihou and chankan have nothing to do with the last tile. Haitei also means drawing the last wall tile yourself; winning on the last discard is a separate yaku, houtei. The Japanese just says 'lucky yaku'.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Lucky yaku: haitei, winning by drawing the very last tile of the wall; rinshan kaihou, winning on the replacement tile after a kan; and chankan, robbing the tile someone adds to make a kan. One han each.",
+     "fix_ja": "ラッキーな役もあるの。山の最後の牌をツモってあがる海底、カンのあとの嶺上牌であがる嶺上開花、人がカンするために足した牌であがる槍槓。どれも一翻だよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Haitei raoyue is winning by drawing the last live-wall tile yourself. Winning on the last discard is a separate yaku, houtei raoyui. Rinshan kaihou and chankan are not last-tile yaku. Chankan is winning on the tile another player adds to make a kan. All are 1 han. The fix and fix_ja are right (搶槓 is the standard spelling and 槍槓 a common variant)."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Lucky situation yaku: haitei, winning on the very last tile; rinshan kaihou, winning on the replacement tile after a kan; and chankan, robbing someone's kan. One han each.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:mj_yakuman:0",
+   "lesson": "mj_yakuman",
+   "where": "ja 2",
+   "claim": "役満は大当たりの手。ひとつで32000点、親なら48000点なの。",
+   "why": "The Japanese leaves out the English clause 'no matter what else is in the hand'. The points themselves (32,000 and 48,000) match the current standard tables.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Yakuman are the jackpot hands. Each one is worth 32,000 points, or 48,000 for the dealer, no matter what else is in the hand.",
+     "fix_ja": "役満は大当たりの手。ほかに何がついていても、ひとつで32000点、親なら48000点なの。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "A single yakuman is 32,000 for a non-dealer and 48,000 for the dealer. Han and fu do not matter at the yakuman limit. The Japanese leaves out 'no matter what else is in the hand', and the fix_ja puts it back."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The Japanese leaves out the clause about ignoring the other yaku. Japanese Wikipedia says that when a hand has a yakuman, all non-yakuman yaku are ignored, and gives 32,000 for a non-dealer and 48,000 for the dealer. The fix_ja restores the clause."
+    }
+   ]
+  },
+  {
+   "id": "official:mj_tiles:0",
+   "lesson": "mj_tiles",
+   "where": "beat 6",
+   "claim": "A set is three in a row in one suit, called a chii, or three the same, called a pon.",
+   "why": "In the WRC and EMA rules a run is a sequence (shuntsu) and three the same is a triplet (koutsu). Chii and pon are the calls you make to claim a discard and complete one of those sets. A run or triplet you build from your own draws is not a chii or a pon.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "A winning hand is usually four sets and a pair. A set is a run, three in a row in one suit, or a triplet, three the same. Grabbing a discard to finish a run is chii, and to finish a triplet is pon.",
+     "fix_ja": "あがりの形は、ふつう四つの面子と一つの雀頭。面子は、同じ種類の三つの連番の順子か、同じ牌三枚の刻子。捨て牌をもらって順子を作るのがチー、刻子を作るのがポンだよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "A set is three in a row in one suit, a run, or three the same, a triplet. Taking a discard to finish a run is called chii; to finish a triplet, pon.",
+     "fix_ja": "面子は、同じ種類の三つの連番の順子か、同じ牌三枚の刻子。人の捨て牌で順子を作るのがチー、刻子を作るのがポンだよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "A set is three in a row in one suit, a run, or three the same, a triplet. Taking someone's discard to finish a run is called chii; to finish a triplet, pon.",
+     "fix_ja": "面子は、同じ種類の三つの連番の順子か、同じ牌三枚の刻子。人の捨て牌で順子を作るのがチー、刻子を作るのがポンだよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:mj_tiles:1",
+   "lesson": "mj_tiles",
+   "where": "quiz 3",
+   "claim": "What is a pon? / Three of the same tile / A run is a chii.",
+   "why": "In official rule sets, pon is the call that claims a discard to make a triplet, and chii is the call that claims one to make a run. The triplet itself is a koutsu and the run is a shuntsu.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Q: What does calling pon make? A: Three of the same tile. Explanation: Calling chii makes a run, using a discard from the player on your left.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "What is a pon? / Taking a discard to make three of the same tile / Taking one to make a run is chii.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "What is a pon? Answer: Calling a discard to make three of the same tile. Explanation: Calling a discard to make a run is chii.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:mj_round:0",
+   "lesson": "mj_round",
+   "where": "beat 2",
+   "claim": "Everyone starts with 25,000 points.",
+   "why": "Starting points depend on the rules. The M.League starts at 25,000 (with 30,000 as the return line). WRC, EMA and the JPML WRC rules start everyone at 30,000.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Japanese Wikipedia (麻雀のルール) says the starting score (配給原点) is generally between 25,000 and 30,000 and is agreed by the players, so 25,000 is common but not universal. The hedged wording is supported."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "In most games everyone starts with 25,000 points, though tournament rules often use 30,000. The dealer sits in the east seat, and the deal moves round the table.",
+     "fix_ja": "多くのルールでは、みんな25000点からスタート（大会では30000点のことも多いよ）。親は東の席にすわって、親は順番に回っていくの。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Everyone usually starts with 25,000 points (some tournament rules use 30,000).",
+     "fix_ja": "ふつうは、みんな25000点からスタート（30000点で始める大会ルールもあるよ）。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:mj_round:2",
+   "lesson": "mj_round",
+   "where": "beat 9",
+   "claim": "Calling chii, pon or kan opens your hand.",
+   "why": "An open kan made with someone's discard opens your hand. A closed kan (ankan) made from four of your own tiles does not; you stay closed and can still riichi.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Calling chii, pon or kan on someone's discard opens your hand. A kan of four tiles you drew yourself keeps it closed. Open hands are faster, but you can't riichi, and some yaku need a closed hand.",
+     "fix_ja": "人の捨て牌でチーやポンやカンをすると、手が開くの。自分で四枚そろえた暗槓なら門前のまま。鳴くと早くなるけど、リーチはできないし、門前じゃないとつかない役もあるよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Calling chii, pon or kan on someone's discard opens your hand. It's faster, but you can't riichi, and some yaku need a closed hand. A kan made only from your own four tiles keeps it closed.",
+     "fix_ja": "人の捨て牌でチーやポンやカンをすると、手が開くの。早くなるけど、リーチはできないし、門前じゃないとつかない役もあるよ。自分の四枚だけでする暗槓なら、門前のままだよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Calling chii, pon or an open kan opens your hand. A closed kan of four tiles you drew yourself keeps it closed. Opening is faster, but you can't riichi, and some yaku need a closed hand.",
+     "fix_ja": "チーやポン、明槓で鳴くと、手が開くの。自分で四枚そろえた暗槓なら門前のまま。鳴くと早くなるけど、リーチはできないし、門前じゃないとつかない役もあるよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:mj_yakuman:0",
+   "lesson": "mj_yakuman",
+   "where": "beat 6",
+   "claim": "daisuushii, all four winds as triplets, often a double yakuman",
+   "why": "The M.League gives a double yakuman only when two yakuman combine, and the EMA 2016 rules score daisuushii as a single yakuman. Only some rule sets, mostly online and house rules, make it a double yakuman on its own. The Japanese line already says 'sometimes'.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Japanese Wikipedia (四喜和) says shousuushii and daisuushii are normally both single yakuman, and only some (local) rules make daisuushii a double. So 'often' overstates it, and 'some rules' is right."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "and daisuushii, all four winds as triplets, which some rules count as a double yakuman.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Japanese Wikipedia (役満貫) says rules that make daisuushii a double yakuman on its own are rare ('ほとんどない'), found mainly in Kansai home games. The M.League allows double yakuman only when two yakuman combine. English Wikipedia says 'depending on ruleset'. 'Often' overstates it, and 'some rules' is right."
+    }
+   ]
+  },
+  {
+   "id": "official:mj_score:0",
+   "lesson": "mj_score",
+   "where": "beat 6",
+   "claim": "Pile up thirteen han or more and it's a counted yakuman, worth as much as the real rare hands.",
+   "why": "Counted yakuman (kazoe yakuman) depends on the rules. The JPML official rule and most online play use it. The M.League (11 han or more is always sanbaiman), the WRC and the EMA rules do not; there, 13 han or more scores as sanbaiman.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Japanese Wikipedia (役満貫) says competitive leagues such as the M.League often do not use counted yakuman, and there 13+ han is sanbaiman. English Wikipedia says it is disallowed in some rules. My sources confirm the M.League part. The world-championship part comes from the official checker's WRC sources and does not conflict with mine."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "In many games, piling up thirteen han or more makes a counted yakuman, worth as much as the real rare hands. Some rules, like the M.League's and the world championship's, stop at sanbaiman.",
+     "fix_ja": "多くのルールでは、十三翻以上つみ重なると数え役満。めずらしい役満と同じ点数になるの。Mリーグや世界大会のルールでは、三倍満までだよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "In most rules, pile up thirteen han or more and it's a counted yakuman, worth as much as the real rare hands.",
+     "fix_ja": "多くのルールでは、十三翻以上つみ重なると数え役満。めずらしい役満と同じ点数になるの。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:mj_score:1",
+   "lesson": "mj_score",
+   "where": "quiz 4",
+   "claim": "What happens at 13 han or more? / It's a counted yakuman",
+   "why": "This is true only where counted yakuman is used. The M.League, WRC and EMA rules score 13 or more han as sanbaiman.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Japanese Wikipedia (麻雀の得点計算) says that if counted yakuman is not used, 13+ han is also sanbaiman. The conditional question is accurate."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "In rules with counted yakuman, what happens at 13 han or more? / It's a counted yakuman",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Counted yakuman only exists in some rule sets. English Wikipedia: 'if the ruleset disables this, then it is treated as a sanbaiman instead'. The M.League does not use it. Qualifying the question is correct."
+    }
+   ]
+  },
+  {
+   "id": "scholarly:mj_tiles:0",
+   "lesson": "mj_tiles",
+   "where": "beat 6",
+   "claim": "A set is three in a row in one suit, called a chii, or three the same, called a pon.",
+   "why": "Chii and pon are the names of calls (claiming another player's discard to make an open sequence or an open triplet), not the names of the sets themselves. A run is a shuntsu and a triplet is a koutsu; a closed run or triplet made from your own draws is never a chii or pon.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "A winning hand is usually four sets and a pair. A set is a run, three in a row in one suit, or a triplet, three the same. Grabbing a discard to finish a run is chii, and to finish a triplet is pon.",
+     "fix_ja": "あがりの形は、ふつう四つの面子と一つの雀頭。面子は、同じ種類の三つの連番の順子か、同じ牌三枚の刻子。捨て牌をもらって順子を作るのがチー、刻子を作るのがポンだよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "A set is three in a row in one suit, a run, or three the same, a triplet. Taking a discard to finish a run is called chii; to finish a triplet, pon.",
+     "fix_ja": "面子は、同じ種類の三つの連番の順子か、同じ牌三枚の刻子。人の捨て牌で順子を作るのがチー、刻子を作るのがポンだよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "A set is three in a row in one suit, a run, or three the same, a triplet. Taking someone's discard to finish a run is called chii; to finish a triplet, pon.",
+     "fix_ja": "面子は、同じ種類の三つの連番の順子か、同じ牌三枚の刻子。人の捨て牌で順子を作るのがチー、刻子を作るのがポンだよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:mj_tiles:1",
+   "lesson": "mj_tiles",
+   "where": "quiz 3",
+   "claim": "What is a pon? / Three of the same tile / A run is a chii.",
+   "why": "A pon is the call that claims a discard to complete a triplet; the triplet itself is a koutsu. Likewise chii is the call for a run, not the run.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Q: What does calling pon make? A: Three of the same tile. Explanation: Calling chii makes a run, using a discard from the player on your left.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "What is a pon? / Taking a discard to make three of the same tile / Taking one to make a run is chii.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "What is a pon? Answer: Calling a discard to make three of the same tile. Explanation: Calling a discard to make a run is chii.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:mj_round:0",
+   "lesson": "mj_round",
+   "where": "beat 9",
+   "claim": "Calling chii, pon or kan opens your hand.",
+   "why": "Only kans made with another player's discard (or added to an open pon) are open. A closed kan (ankan) of four tiles you drew yourself does not open the hand, and a riichi hand can even make one if it does not change the wait.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Calling chii, pon or kan on someone's discard opens your hand. A kan of four tiles you drew yourself keeps it closed. Open hands are faster, but you can't riichi, and some yaku need a closed hand.",
+     "fix_ja": "人の捨て牌でチーやポンやカンをすると、手が開くの。自分で四枚そろえた暗槓なら門前のまま。鳴くと早くなるけど、リーチはできないし、門前じゃないとつかない役もあるよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Calling chii, pon or kan on someone's discard opens your hand. It's faster, but you can't riichi, and some yaku need a closed hand. A kan made only from your own four tiles keeps it closed.",
+     "fix_ja": "人の捨て牌でチーやポンやカンをすると、手が開くの。早くなるけど、リーチはできないし、門前じゃないとつかない役もあるよ。自分の四枚だけでする暗槓なら、門前のままだよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Calling chii, pon or an open kan opens your hand. A closed kan of four tiles you drew yourself keeps it closed. Opening is faster, but you can't riichi, and some yaku need a closed hand.",
+     "fix_ja": "チーやポン、明槓で鳴くと、手が開くの。自分で四枚そろえた暗槓なら門前のまま。鳴くと早くなるけど、リーチはできないし、門前じゃないとつかない役もあるよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:mj_round:1",
+   "lesson": "mj_round",
+   "where": "beat 2",
+   "claim": "Everyone starts with 25,000 points.",
+   "why": "25,000 is the common Japanese/online setting, but start scores vary by ruleset (usually 20,000 to 30,000); EMA and WRC tournament rules start at 30,000.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Japanese Wikipedia (麻雀のルール) says the starting score is generally 25,000 to 30,000, so 'usually 25,000, sometimes 30,000' is supported."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "In most games everyone starts with 25,000 points, though tournament rules often use 30,000. The dealer sits in the east seat, and the deal moves round the table.",
+     "fix_ja": "多くのルールでは、みんな25000点からスタート（大会では30000点のことも多いよ）。親は東の席にすわって、親は順番に回っていくの。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Everyone usually starts with 25,000 points (some tournament rules use 30,000).",
+     "fix_ja": "ふつうは、みんな25000点からスタート（30000点で始める大会ルールもあるよ）。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:mj_yaku:0",
+   "lesson": "mj_yaku",
+   "where": "beat 9",
+   "claim": "Lucky last-tile yaku:",
+   "why": "Only haitei is a last-tile yaku; rinshan kaihou (replacement tile after a kan) and chankan (robbing a kan) are not about the last tile. The Japanese line just says lucky yaku, so the two languages also differ.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Lucky yaku: haitei, winning by drawing the very last tile of the wall; rinshan kaihou, winning on the replacement tile after a kan; and chankan, robbing the tile someone adds to make a kan. One han each.",
+     "fix_ja": "ラッキーな役もあるの。山の最後の牌をツモってあがる海底、カンのあとの嶺上牌であがる嶺上開花、人がカンするために足した牌であがる槍槓。どれも一翻だよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "fix-wrong",
+     "fix": "Lucky yaku: haitei, winning by drawing the very last tile of the wall; rinshan kaihou, winning on the replacement tile after a kan; and chankan, robbing the tile someone adds to make a kan. One han each.",
+     "fix_ja": "ラッキーな役もあるの。山の最後の牌をツモってあがる海底、カンのあとの嶺上牌であがる嶺上開花、人がカンするために足した牌であがる槍槓。どれも一翻だよ。",
+     "why": "Calling these 'situation' yaku is right, but 'winning on the very last tile' still blurs haitei (drawing the last wall tile yourself) with houtei (ron on the last discard). Chankan is robbing the tile someone adds to make a kan."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Lucky situation yaku: haitei, winning on the very last tile; rinshan kaihou, winning on the replacement tile after a kan; and chankan, robbing someone's kan. One han each.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:mj_score:1",
+   "lesson": "mj_score",
+   "where": "beat 6",
+   "claim": "Pile up thirteen han or more and it's a counted yakuman",
+   "why": "Counted (kazoe) yakuman is used in most Japanese and online rules, but some rulesets turn it off and score 13+ han as sanbaiman instead.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "English Wikipedia says counted yakuman is disallowed in some rules, which score it as sanbaiman. Japanese Wikipedia (役満貫) says competitive leagues like the M.League often do not use it."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "In many games, piling up thirteen han or more makes a counted yakuman, worth as much as the real rare hands. Some rules, like the M.League's and the world championship's, stop at sanbaiman.",
+     "fix_ja": "多くのルールでは、十三翻以上つみ重なると数え役満。めずらしい役満と同じ点数になるの。Mリーグや世界大会のルールでは、三倍満までだよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "In most rules, pile up thirteen han or more and it's a counted yakuman, worth as much as the real rare hands.",
+     "fix_ja": "多くのルールでは、十三翻以上つみ重なると数え役満。めずらしい役満と同じ点数になるの。",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "id": "official:mj_round:1",
+   "lesson": "mj_round",
+   "where": "beat 7",
+   "claim": "Most games also count red fives as dora.",
+   "why": "The M.League and most online play use one red five in each suit. The WRC 2022 rules, the EMA 2016 rules and the JPML's own official rule do not use red fives.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Japanese Wikipedia (赤ドラ) says red fives spread through mahjong parlours and computer games, and that in recent years the rules using them are the majority (近年では採用する方が多数派). So 'most games' is supported. English Wikipedia also lists red fives as a common variation, one per suit. The Japanese line already says 'many rules'."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Many games, like the M.League and online play, also count red fives as dora.",
+     "fix_ja": "Mリーグやネット麻雀など、赤い五もドラにするルールも多いよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "English Wikipedia calls red fives 'a variation'. The M.League uses one red five in each suit. The JPML's official rule and some other pro rules (per the M.League page's comparison table) do not use red dora; the JPML adds them only in its WRC-R rule. 'Many games' is the safer wording."
+    }
+   ]
+  },
+  {
+   "id": "scholarly:mj_score:0",
+   "lesson": "mj_score",
+   "where": "beat 4",
+   "claim": "At five han you reach mangan",
+   "why": "Five han is always mangan, but a hand can also reach mangan below five han: three han with 70 fu or more and four han with 40 fu or more are capped at mangan too. So mangan is not only five han.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Japanese Wikipedia (麻雀の得点計算) says five han is always mangan, four han with 40+ fu is mangan, and three han with 70+ fu is mangan. English Wikipedia says a hand under five han is capped at mangan when its basic points pass 2,000. The fix is accurate."
+    },
+    {
+     "role": "official",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The scoring article says that at 5 han mangan comes with no conditions (5飜では無条件で), so 'At five han you reach mangan' is true as written. Mangan at 4 han with 40+ fu, 3 han with 70+ fu, or by kiriage mangan is extra detail and does not make the beat wrong. The added sentence is accurate if the editors want it."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "At five han you always reach mangan: 8,000 points, or 12,000 for the dealer. Three or four han with lots of fu can reach it too. From here on, the fu no longer matter.",
+     "fix_ja": "五翻なら必ず満貫。8000点、親なら12000点。符が多ければ三翻や四翻でも満貫になるよ。ここから先は、符は関係なくなるの。",
+     "why": ""
+    }
+   ]
+  }
+ ]
+}

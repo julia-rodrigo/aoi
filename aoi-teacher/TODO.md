@@ -81,11 +81,11 @@ Next rounds:
 - [x] Animals: butterflies vs moths, insects vs spiders, dog and cat breeds (needs real photos for pictures)
 - [x] Christmas and Japanese festivals (お正月, 節分, ひな祭り, 七夕, お盆, 七五三)
 - [x] Housework, productivity and "best maid" skills; budgeting tips for parents; raising kids
-- [ ] Survival basics; self-defence basics and handstand progressions (safety first)
+- [x] Survival basics; self-defence basics and handstand progressions (safety first)
 - [x] Marathon training plan with a run timer
 - [x] Make a game in Godot; simple Python; using Claude Code to build an app like Aoi
 - [x] Dragons, magical creatures, witches and wizards across world folklore
-- [ ] World map names, how crystals form, magic tricks
+- [x] World map names, how crystals form, magic tricks
 - [ ] Let's draw Aoi (step-by-step, tracing her real sprite)
 - [ ] Every new module bilingual: Japanese words voiced by Aoi, in the chosen dialect where it applies
 
@@ -109,7 +109,7 @@ subjects. Time flies, so each area needs a timeline: what was done, and when.
 ### Claude Space
 - [ ] Projects
 - [ ] Money
-- [ ] Mech
+- [x] Mech
 - [ ] Flight
 - [ ] Develop something
 - [ ] Discover something new
@@ -122,21 +122,21 @@ subjects. Time flies, so each area needs a timeline: what was done, and when.
 - [ ] New clothes
 
 ### Learnings
-- [ ] Survival
-- [ ] Bio
-- [ ] Chem
+- [x] Survival
+- [x] Bio
+- [x] Chem
 - [ ] Mech
-- [ ] Herb
-- [ ] Adventure
-- [ ] Map
-- [ ] Geo
-- [ ] Cmmd
-- [ ] Kn
+- [x] Herb
+- [x] Adventure
+- [x] Map
+- [x] Geo
+- [x] Cmmd
+- [x] Kn
 - [ ] Lad
-- [ ] Et
-- [ ] Maid
-- [ ] Garden
-- [ ] Perform
+- [x] Et
+- [x] Maid
+- [x] Garden
+- [x] Perform
 
 ## What building the tracker will take
 

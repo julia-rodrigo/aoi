@@ -1,0 +1,101 @@
+{
+ "file": "ex_fantasy_1",
+ "role": "reference",
+ "lessons": {
+  "fa_dragons": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chinese_dragon",
+    "https://en.wikipedia.org/wiki/Ry%C5%ABjin",
+    "https://en.wikipedia.org/wiki/Dragon_(zodiac)",
+    "https://en.wikipedia.org/wiki/Saint_George_and_the_Dragon",
+    "https://www.worldhistory.org/article/1125/the-dragon-in-ancient-china/",
+    "https://www.metmuseum.org/art/collection/search/40229",
+    "https://www.smithsonianmag.com/history/why-is-the-year-of-the-dragon-considered-so-lucky-180983764/"
+   ],
+   "flags": []
+  },
+  "fa_yokai": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tengu",
+    "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%8B%97",
+    "https://en.wikipedia.org/wiki/Kappa_(folklore)",
+    "https://en.wikipedia.org/wiki/Kitsune",
+    "https://en.wikipedia.org/wiki/Inari_%C5%8Ckami",
+    "https://en.wikipedia.org/wiki/Japanese_raccoon_dog",
+    "https://en.wikipedia.org/wiki/Setsubun",
+    "https://en.wikipedia.org/wiki/Toriyama_Sekien",
+    "https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%B1%B1%E7%9F%B3%E7%87%95",
+    "https://www.metmuseum.org/art/collection/search/78693",
+    "https://www.newworldencyclopedia.org/entry/Tengu"
+   ],
+   "flags": [
+    {
+     "where": "beat 6",
+     "claim": "They're masters of martial arts and fly with feathered fans.",
+     "verdict": "unclear",
+     "why": "Reference works say tengu fly with their wings; their magic feather fan (hauchiwa) is usually said to stir up great winds (or change nose length), not to be what they fly with. Japanese Wikipedia mentions the popular image of holding a feather fan and flying freely, so sources are mixed.",
+     "fix": "They're masters of martial arts, fly on their wings, and carry magic feather fans that whip up great winds.",
+     "fix_ja": "武術の達人で、翼で空を飛び、大風を起こす魔法の羽うちわを持っているよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Tengu",
+      "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%8B%97",
+      "https://www.newworldencyclopedia.org/entry/Tengu"
+     ]
+    }
+   ]
+  },
+  "fa_isekai": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Slime_(Dragon_Quest)",
+    "https://en.wikipedia.org/wiki/Elf",
+    "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%AB%E3%83%95",
+    "https://en.wikipedia.org/wiki/Brokkr",
+    "https://en.wikipedia.org/wiki/Ningyo",
+    "https://ja.wikipedia.org/wiki/%E5%85%AB%E7%99%BE%E6%AF%94%E4%B8%98%E5%B0%BC",
+    "https://en.wikipedia.org/wiki/Griffin",
+    "https://en.wikipedia.org/wiki/Phoenix_(mythology)",
+    "https://www.metmuseum.org/art/collection/search/472849",
+    "https://www.nationalgeographic.com/history/article/medieval-bestiaries-christian-middle-ages"
+   ],
+   "flags": []
+  },
+  "fa_witches": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Halloween",
+    "https://en.wikipedia.org/wiki/Samhain",
+    "https://en.wikipedia.org/wiki/Baba_Yaga",
+    "https://www.worldhistory.org/Baba_Yaga/",
+    "https://en.wikipedia.org/wiki/Abe_no_Seimei",
+    "https://en.wikipedia.org/wiki/Onmy%C5%8Dji",
+    "https://en.wikipedia.org/wiki/Magical_girl",
+    "https://www.nationalgeographic.com/history/article/scariest-witches-from-around-the-world"
+   ],
+   "flags": [
+    {
+     "where": "beat 4",
+     "claim": "Halloween, on October 31st, comes from Samhain, an old Celtic festival marking the end of the harvest, when spirits were believed to come close.",
+     "verdict": "unclear",
+     "why": "Wikipedia says Halloween is the eve of the Christian All Hallows' Day and that Samhain influenced many of its customs, but notes some scholars dispute a direct Samhain origin. 'Comes from' states a debated origin as settled fact.",
+     "fix": "Halloween, on October 31st, is linked to Samhain, an old Celtic festival marking the end of the harvest, when spirits were believed to come close.",
+     "fix_ja": "10月31日のハロウィンは、サウィンという昔のケルトのお祭りと深いつながりがあるの。収穫の終わりのお祭りで、精霊が近くに来ると信じられていたんだ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Halloween",
+      "https://en.wikipedia.org/wiki/Samhain"
+     ]
+    },
+    {
+     "where": "quiz 2",
+     "claim": "Halloween grew out of… Samhain, a Celtic harvest festival",
+     "verdict": "unclear",
+     "why": "Same issue: Samhain influenced Halloween customs, alongside the Christian All Hallows' Eve, and a direct origin is debated by scholars.",
+     "fix": "Halloween is linked to… Samhain, a Celtic harvest festival",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Halloween",
+      "https://en.wikipedia.org/wiki/Samhain"
+     ]
+    }
+   ]
+  }
+ }
+}

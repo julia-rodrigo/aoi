@@ -1,0 +1,50 @@
+{
+ "file": "ex_music_1",
+ "role": "scholarly",
+ "flags": [
+  {
+   "where": "ja 3",
+   "claim": "その線が G、つまりソの音なんだ。",
+   "verdict": "unclear",
+   "why": "The English says only that the line is G. The Japanese adds that G is ソ. MEXT's Course of Study commentary treats ドレミ in school as 階名 (movable-do syllables that show position in the key), which it separates from 音名 (fixed pitch names, ハニホ). So G is ソ only in C major (ハ長調). The Japanese name for G is ト, which is where ト音記号 gets its name.",
+   "fix": "This curly sign is the treble clef. It wraps around the second line from the bottom, and that line is G.",
+   "fix_ja": "このくるっとした記号が、ト音記号。下から二本目の線に巻きついていて、その線が G、日本の音名でいうトの音なんだ。",
+   "sources": [
+    "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2019/03/18/1387017_007.pdf"
+   ],
+   "id": "official:mu_staff:0",
+   "role": "official",
+   "lesson": "mu_staff"
+  },
+  {
+   "where": "quiz 2",
+   "claim": "In Japanese ドレミ, ソ is…",
+   "verdict": "unclear",
+   "why": "MEXT's elementary and junior-high Course of Study commentaries define school ドレミ as 階名. These are syllables that show a note's place in the key (ド is the tonic in major), unlike 音名, which are fixed pitch names. The commentaries also tell teachers to use movable-do (移動ド唱法). So ソ = G is only true in C major (ハ長調), the key the lesson uses. The answer is right if the question says which key.",
+   "fix": "In C major (ハ長調), ソ is…",
+   "fix_ja": "",
+   "sources": [
+    "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2019/03/18/1387017_007.pdf",
+    "https://www.mext.go.jp/content/20220419-mxt_kyoiku02-100002608_06.pdf"
+   ],
+   "id": "official:mu_names:0",
+   "role": "official",
+   "lesson": "mu_names"
+  },
+  {
+   "where": "quiz 2",
+   "claim": "A filled note with a stem is a…",
+   "verdict": "unclear",
+   "why": "An eighth note is also a filled note with a stem; it just has a flag as well. The lesson itself (beat 5) describes the eighth note this way. None of the answer options is an eighth note, so the keyed answer still works, but the question as worded fits more than one kind of note.",
+   "fix": "A filled note with a stem and no flag is a…",
+   "fix_ja": "",
+   "sources": [
+    "https://education.nsw.gov.au/teaching-and-learning/curriculum/creative-arts/creative-arts-curriculum-resources-k-12/7-10-curriculum-resources/concepts-of-music-duration-simple-note-values",
+    "https://pressbooks.nebraska.edu/openmusictheory/?p=77"
+   ],
+   "id": "official:mu_rhythm:0",
+   "role": "official",
+   "lesson": "mu_rhythm"
+  }
+ ]
+}

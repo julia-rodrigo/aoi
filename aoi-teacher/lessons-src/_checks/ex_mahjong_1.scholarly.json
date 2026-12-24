@@ -1,0 +1,148 @@
+{
+ "file": "ex_mahjong_1",
+ "role": "scholarly",
+ "lessons": {
+  "mj_tiles": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Japanese_mahjong",
+    "https://www.microsoft.com/en-us/research/publication/suphx-mastering-mahjong-with-deep-reinforcement-learning/",
+    "https://mahjong.dk/hubfs/Mahjong%20documents/Riichi/Riichi_Rulebook_2025_v1.1.pdf",
+    "https://blogs.tuni.fi/playlab/features/basic-introduction-to-japanese-mahjong/"
+   ],
+   "flags": [
+    {
+     "where": "beat 6",
+     "claim": "A set is three in a row in one suit, called a chii, or three the same, called a pon.",
+     "verdict": "wrong",
+     "why": "Chii and pon are the names of calls (claiming another player's discard to make an open sequence or an open triplet), not the names of the sets themselves. A run is a shuntsu and a triplet is a koutsu; a closed run or triplet made from your own draws is never a chii or pon.",
+     "fix": "A set is three in a row in one suit, a run, or three the same, a triplet. Taking someone's discard to finish a run is called chii; to finish a triplet, pon.",
+     "fix_ja": "面子は、同じ種類の三つの連番の順子か、同じ牌三枚の刻子。人の捨て牌で順子を作るのがチー、刻子を作るのがポンだよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Japanese_mahjong"
+     ]
+    },
+    {
+     "where": "quiz 3",
+     "claim": "What is a pon? / Three of the same tile / A run is a chii.",
+     "verdict": "unclear",
+     "why": "A pon is the call that claims a discard to complete a triplet; the triplet itself is a koutsu. Likewise chii is the call for a run, not the run.",
+     "fix": "What is a pon? Answer: Calling a discard to make three of the same tile. Explanation: Calling a discard to make a run is chii.",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Japanese_mahjong"
+     ]
+    }
+   ]
+  },
+  "mj_round": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Japanese_mahjong",
+    "https://en.wikipedia.org/wiki/Japanese_mahjong_scoring_rules",
+    "https://en.wikipedia.org/wiki/Japanese_mahjong_yaku",
+    "https://www.microsoft.com/en-us/research/publication/suphx-mastering-mahjong-with-deep-reinforcement-learning/",
+    "https://mahjong.dk/hubfs/Mahjong%20documents/Riichi/Riichi_Rulebook_2025_v1.1.pdf"
+   ],
+   "flags": [
+    {
+     "where": "beat 9",
+     "claim": "Calling chii, pon or kan opens your hand.",
+     "verdict": "wrong",
+     "why": "Only kans made with another player's discard (or added to an open pon) are open. A closed kan (ankan) of four tiles you drew yourself does not open the hand, and a riichi hand can even make one if it does not change the wait.",
+     "fix": "Calling chii, pon or an open kan opens your hand. A closed kan of four tiles you drew yourself keeps it closed. Opening is faster, but you can't riichi, and some yaku need a closed hand.",
+     "fix_ja": "チーやポン、明槓で鳴くと、手が開くの。自分で四枚そろえた暗槓なら門前のまま。鳴くと早くなるけど、リーチはできないし、門前じゃないとつかない役もあるよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Japanese_mahjong",
+      "https://en.wikipedia.org/wiki/Japanese_mahjong_yaku"
+     ]
+    },
+    {
+     "where": "beat 2",
+     "claim": "Everyone starts with 25,000 points.",
+     "verdict": "unclear",
+     "why": "25,000 is the common Japanese/online setting, but start scores vary by ruleset (usually 20,000 to 30,000); EMA and WRC tournament rules start at 30,000.",
+     "fix": "Everyone usually starts with 25,000 points (some tournament rules use 30,000).",
+     "fix_ja": "ふつうは、みんな25000点からスタート（30000点で始める大会ルールもあるよ）。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Japanese_mahjong_scoring_rules",
+      "https://mahjong.dk/hubfs/Mahjong%20documents/Riichi/Riichi_Rulebook_2025_v1.1.pdf",
+      "https://static1.squarespace.com/static/634a7884c297a25f06589b79/t/636136c78306ca6579c03fd0/1667315409318/WRC_Rules_2022_20220708_site.pdf"
+     ]
+    }
+   ]
+  },
+  "mj_yaku": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Japanese_mahjong_yaku",
+    "https://ja.wikipedia.org/wiki/%E5%B6%BA%E4%B8%8A%E9%96%8B%E8%8A%B1",
+    "https://en.wikipedia.org/wiki/Japanese_mahjong",
+    "https://mahjong.dk/hubfs/Mahjong%20documents/Riichi/Riichi_Rulebook_2025_v1.1.pdf"
+   ],
+   "flags": [
+    {
+     "where": "beat 9",
+     "claim": "Lucky last-tile yaku:",
+     "verdict": "unclear",
+     "why": "Only haitei is a last-tile yaku; rinshan kaihou (replacement tile after a kan) and chankan (robbing a kan) are not about the last tile. The Japanese line just says lucky yaku, so the two languages also differ.",
+     "fix": "Lucky situation yaku: haitei, winning on the very last tile; rinshan kaihou, winning on the replacement tile after a kan; and chankan, robbing someone's kan. One han each.",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Japanese_mahjong_yaku",
+      "https://ja.wikipedia.org/wiki/%E5%B6%BA%E4%B8%8A%E9%96%8B%E8%8A%B1"
+     ]
+    }
+   ]
+  },
+  "mj_yakuman": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Japanese_mahjong_yaku",
+    "https://en.wikipedia.org/wiki/Japanese_mahjong",
+    "https://mahjong.dk/hubfs/Mahjong%20documents/Riichi/Riichi_Rulebook_2025_v1.1.pdf",
+    "https://www.microsoft.com/en-us/research/publication/suphx-mastering-mahjong-with-deep-reinforcement-learning/"
+   ],
+   "flags": []
+  },
+  "mj_score": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Japanese_mahjong_scoring_rules",
+    "https://en.wikipedia.org/wiki/Japanese_mahjong_yaku",
+    "https://mahjong.dk/hubfs/Mahjong%20documents/Riichi/Riichi_Rulebook_2025_v1.1.pdf",
+    "https://static1.squarespace.com/static/634a7884c297a25f06589b79/t/636136c78306ca6579c03fd0/1667315409318/WRC_Rules_2022_20220708_site.pdf"
+   ],
+   "flags": [
+    {
+     "where": "beat 4",
+     "claim": "At five han you reach mangan",
+     "verdict": "unclear",
+     "why": "Five han is always mangan, but a hand can also reach mangan below five han: three han with 70 fu or more and four han with 40 fu or more are capped at mangan too. So mangan is not only five han.",
+     "fix": "At five han you always reach mangan: 8,000 points, or 12,000 for the dealer. Three or four han with lots of fu can reach it too. From here on, the fu no longer matter.",
+     "fix_ja": "五翻なら必ず満貫。8000点、親なら12000点。符が多ければ三翻や四翻でも満貫になるよ。ここから先は、符は関係なくなるの。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Japanese_mahjong_scoring_rules"
+     ]
+    },
+    {
+     "where": "beat 6",
+     "claim": "Pile up thirteen han or more and it's a counted yakuman",
+     "verdict": "unclear",
+     "why": "Counted (kazoe) yakuman is used in most Japanese and online rules, but some rulesets turn it off and score 13+ han as sanbaiman instead.",
+     "fix": "In most rules, pile up thirteen han or more and it's a counted yakuman, worth as much as the real rare hands.",
+     "fix_ja": "多くのルールでは、十三翻以上つみ重なると数え役満。めずらしい役満と同じ点数になるの。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Japanese_mahjong_yaku",
+      "https://en.wikipedia.org/wiki/Japanese_mahjong_scoring_rules"
+     ]
+    }
+   ]
+  },
+  "mj_saki": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Saki_(manga)",
+    "https://ja.wikipedia.org/wiki/%E5%92%B2-Saki-",
+    "https://ja.wikipedia.org/wiki/%E5%92%B2-Saki-%E3%81%AE%E7%99%BB%E5%A0%B4%E4%BA%BA%E7%89%A9",
+    "https://www.animenewsnetwork.com/news/2009-01-31/saki-high-school-mahjong-anime-promo-video-streamed",
+    "https://ja.wikipedia.org/wiki/%E5%B6%BA%E4%B8%8A%E9%96%8B%E8%8A%B1"
+   ],
+   "flags": []
+  }
+ }
+}

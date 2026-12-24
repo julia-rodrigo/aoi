@@ -1,0 +1,142 @@
+{
+ "file": "ex_mahjong_1",
+ "role": "reference",
+ "lessons": {
+  "mj_tiles": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Japanese_mahjong",
+    "https://kotobank.jp/word/%E9%BA%BB%E9%9B%80",
+    "https://ja.wikipedia.org/wiki/%E9%BA%BB%E9%9B%80%E7%89%8C",
+    "https://ja.wikipedia.org/wiki/%E6%A7%93"
+   ],
+   "flags": [
+    {
+     "where": "beat 6",
+     "claim": "A set is three in a row in one suit, called a chii, or three the same, called a pon.",
+     "verdict": "unclear",
+     "why": "In the reference works a run is a shuntsu (順子) and a triplet a koutsu (刻子). Chii and pon are the calls for taking a discard to finish one of these sets, and chii only works on the discard of the player on your left. They are not the names of the sets themselves. The Japanese line has the same mix-up.",
+     "fix": "A winning hand is usually four sets and a pair. A set is a run, three in a row in one suit, or a triplet, three the same. Grabbing a discard to finish a run is chii, and to finish a triplet is pon.",
+     "fix_ja": "あがりの形は、ふつう四つの面子と一つの雀頭。面子は、同じ種類の三つの連番の順子か、同じ牌三枚の刻子。捨て牌をもらって順子を作るのがチー、刻子を作るのがポンだよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Japanese_mahjong",
+      "https://kotobank.jp/word/%E9%BA%BB%E9%9B%80"
+     ]
+    },
+    {
+     "where": "quiz 3",
+     "claim": "What is a pon? / Three of the same tile / A run is a chii.",
+     "verdict": "unclear",
+     "why": "Pon and chii are calls on a discard that make a triplet or a run. They are not the sets themselves.",
+     "fix": "Q: What does calling pon make? A: Three of the same tile. Explanation: Calling chii makes a run, using a discard from the player on your left.",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Japanese_mahjong",
+      "https://kotobank.jp/word/%E9%BA%BB%E9%9B%80"
+     ]
+    }
+   ]
+  },
+  "mj_round": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Japanese_mahjong",
+    "https://en.wikipedia.org/wiki/Japanese_Mahjong_yaku",
+    "https://kotobank.jp/word/%E9%BA%BB%E9%9B%80",
+    "https://kotobank.jp/word/%E7%AB%8B%E7%9B%B4",
+    "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%AA%E3%83%86%E3%83%B3",
+    "https://ja.wikipedia.org/wiki/%E6%A7%93"
+   ],
+   "flags": [
+    {
+     "where": "beat 9",
+     "claim": "Calling chii, pon or kan opens your hand.",
+     "verdict": "wrong",
+     "why": "A closed kan (ankan) made from four tiles you drew yourself does not open your hand (門前を崩したことにはならず). Only a kan that uses another player's discard does. The Japanese line has the same problem.",
+     "fix": "Calling chii, pon or kan on someone's discard opens your hand. A kan of four tiles you drew yourself keeps it closed. Open hands are faster, but you can't riichi, and some yaku need a closed hand.",
+     "fix_ja": "人の捨て牌でチーやポンやカンをすると、手が開くの。自分で四枚そろえた暗槓なら門前のまま。鳴くと早くなるけど、リーチはできないし、門前じゃないとつかない役もあるよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Japanese_mahjong",
+      "https://ja.wikipedia.org/wiki/%E6%A7%93"
+     ]
+    }
+   ]
+  },
+  "mj_yaku": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Japanese_Mahjong_yaku",
+    "https://ja.wikipedia.org/wiki/%E9%BA%BB%E9%9B%80%E3%81%AE%E5%BD%B9%E4%B8%80%E8%A6%A7",
+    "https://ja.wikipedia.org/wiki/%E9%BA%BB%E9%9B%80%E3%81%AE%E5%BE%97%E7%82%B9%E8%A8%88%E7%AE%97",
+    "https://kotobank.jp/word/%E6%B8%85%E4%B8%80%E8%89%B2",
+    "https://kotobank.jp/word/%E5%B6%BA%E4%B8%8A%E9%96%8B%E8%8A%B1-1712165"
+   ],
+   "flags": [
+    {
+     "where": "beat 8",
+     "claim": "Honitsu, one suit plus honours, is three. And chinitsu, a single suit only, is a big six!",
+     "verdict": "unclear",
+     "why": "Three and six are the values for a closed hand. With called tiles, honitsu drops to two han and chinitsu to five (食い下がり). Beat 7 points out this drop for sanshoku and ittsu, but this beat leaves it out. (Kotobank's older dictionary entry gives chinitsu as four han under older rules. Current riichi rules give six.)",
+     "fix": "Toitoi, all triplets, is two han. Honitsu, one suit plus honours, is three, or two if you've called. And chinitsu, a single suit only, is a big six, or five if you've called!",
+     "fix_ja": "対々和、全部が刻子で二翻。混一色、ひとつの種類と字牌だけで三翻、鳴くと二翻。清一色、ひとつの種類だけで、なんと六翻、鳴くと五翻！",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Japanese_Mahjong_yaku",
+      "https://ja.wikipedia.org/wiki/%E9%BA%BB%E9%9B%80%E3%81%AE%E5%BE%97%E7%82%B9%E8%A8%88%E7%AE%97",
+      "https://kotobank.jp/word/%E6%B8%85%E4%B8%80%E8%89%B2"
+     ]
+    },
+    {
+     "where": "beat 9",
+     "claim": "Lucky last-tile yaku: haitei, winning on the very last tile; rinshan kaihou, winning on the replacement tile after a kan; and chankan, robbing someone's kan.",
+     "verdict": "unclear",
+     "why": "Only haitei is a last-tile yaku. Rinshan kaihou and chankan have nothing to do with the last tile. Haitei also means drawing the last wall tile yourself; winning on the last discard is a separate yaku, houtei. The Japanese just says 'lucky yaku'.",
+     "fix": "Lucky yaku: haitei, winning by drawing the very last tile of the wall; rinshan kaihou, winning on the replacement tile after a kan; and chankan, robbing the tile someone adds to make a kan. One han each.",
+     "fix_ja": "ラッキーな役もあるの。山の最後の牌をツモってあがる海底、カンのあとの嶺上牌であがる嶺上開花、人がカンするために足した牌であがる槍槓。どれも一翻だよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Japanese_Mahjong_yaku",
+      "https://ja.wikipedia.org/wiki/%E9%BA%BB%E9%9B%80%E3%81%AE%E5%BD%B9%E4%B8%80%E8%A6%A7"
+     ]
+    }
+   ]
+  },
+  "mj_yakuman": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Japanese_Mahjong_yaku",
+    "https://en.wikipedia.org/wiki/Japanese_mahjong_scoring_rules",
+    "https://ja.wikipedia.org/wiki/%E4%B9%9D%E8%93%AE%E5%AE%9D%E7%87%88",
+    "https://ja.wikipedia.org/wiki/%E9%BA%BB%E9%9B%80%E3%81%AE%E5%BE%97%E7%82%B9%E8%A8%88%E7%AE%97",
+    "https://kotobank.jp/word/%E5%A4%A9%E5%92%8C",
+    "https://kotobank.jp/word/%E5%BD%B9%E6%BA%80"
+   ],
+   "flags": [
+    {
+     "where": "ja 2",
+     "claim": "役満は大当たりの手。ひとつで32000点、親なら48000点なの。",
+     "verdict": "unclear",
+     "why": "The Japanese leaves out the English clause 'no matter what else is in the hand'. The points themselves (32,000 and 48,000) match the current standard tables.",
+     "fix": "Yakuman are the jackpot hands. Each one is worth 32,000 points, or 48,000 for the dealer, no matter what else is in the hand.",
+     "fix_ja": "役満は大当たりの手。ほかに何がついていても、ひとつで32000点、親なら48000点なの。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Japanese_Mahjong_yaku",
+      "https://ja.wikipedia.org/wiki/%E9%BA%BB%E9%9B%80%E3%81%AE%E5%BE%97%E7%82%B9%E8%A8%88%E7%AE%97"
+     ]
+    }
+   ]
+  },
+  "mj_score": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Japanese_mahjong_scoring_rules",
+    "https://ja.wikipedia.org/wiki/%E9%BA%BB%E9%9B%80%E3%81%AE%E5%BE%97%E7%82%B9%E8%A8%88%E7%AE%97",
+    "https://kotobank.jp/word/%E9%BA%BB%E9%9B%80",
+    "https://kotobank.jp/word/%E6%BA%80%E8%B2%AB"
+   ],
+   "flags": []
+  },
+  "mj_saki": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Saki_(manga)",
+    "https://ja.wikipedia.org/wiki/%E5%92%B2-Saki-",
+    "https://ja.wikipedia.org/wiki/%E5%92%B2-Saki-%E3%81%AE%E7%99%BB%E5%A0%B4%E4%BA%BA%E7%89%A9",
+    "https://kotobank.jp/word/%E5%B6%BA%E4%B8%8A%E9%96%8B%E8%8A%B1-1712165"
+   ],
+   "flags": []
+  }
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "file": "ex_music_1",
+ "agreed": [
+  {
+   "id": "official:mu_rhythm:0",
+   "lesson": "mu_rhythm",
+   "where": "quiz 2",
+   "claim": "A filled note with a stem is a…",
+   "why": "An eighth note is also a filled note with a stem; it just has a flag as well. The lesson itself (beat 5) describes the eighth note this way. None of the answer options is an eighth note, so the keyed answer still works, but the question as worded fits more than one kind of note.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "A filled note with a stem and no flag is a…",
+     "fix_ja": "",
+     "why": "English Wikipedia defines a quarter note as 'a filled-in oval note head and a straight, flagless stem'. It describes an eighth note as a filled-in note head with a stem and one flag. So 'a filled note with a stem' also fits eighth notes, which the lesson teaches in beat 5. Adding 'and no flag' matches the reference definition. Merriam-Webster defines a quarter note only by its length (1/4 of a whole note), so nothing contradicts the fix."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "A filled note with a stem and no flag is a…",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "A filled note with a stem and no flag is a…",
+     "fix_ja": "",
+     "why": "Wikipedia's Eighth note article (en and ja) describes an eighth note as a filled-in notehead with a stem and one flag. The Quarter note article describes a quarter note as a filled-in notehead with a straight, flagless stem. So 'filled with a stem' fits both notes, and 'no flag' is what tells them apart. The keyed answer is the only matching option, but the suggested wording is more precise and matches the standard definition."
+    }
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "id": "official:mu_staff:0",
+   "lesson": "mu_staff",
+   "where": "ja 3",
+   "claim": "その線が G、つまりソの音なんだ。",
+   "why": "The English says only that the line is G. The Japanese adds that G is ソ. MEXT's Course of Study commentary treats ドレミ in school as 階名 (movable-do syllables that show position in the key), which it separates from 音名 (fixed pitch names, ハニホ). So G is ソ only in C major (ハ長調). The Japanese name for G is ト, which is where ト音記号 gets its name.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Japanese Wikipedia (固定ド, 移動ド, 音名と階名) says Japan uses ドレミ both as 階名 (movable do) and as Italian-style 音名 (fixed do, where C is ド). Fixed do is the usual way to read music when playing an instrument in Japan. In that common usage G is ソ, so 'その線が G、つまりソの音' is correct. It also matches the C-major setting the lesson uses. The Japanese adds a gloss to the English but does not contradict it. The suggested ト wording is also correct (Japanese Wikipedia 音部記号: ト音記号 marks ト (G)), but no change is needed."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "This curly sign is the treble clef. It wraps around the second line from the bottom, and that line is G.",
+     "fix_ja": "このくるっとした記号が、ト音記号。下から二本目の線に巻きついていて、その線が G、日本の音名でいうトの音なんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "This curly sign is the treble clef. It wraps around the second line from the bottom, and that line is G.",
+     "fix_ja": "このくるっとした記号が、ト音記号。下から二本目の線に巻きついていて、その線が G、日本の音名でいうトの音なんだ。",
+     "why": "The English says only that the line is G. The Japanese adds 'つまりソ', which mixes up 音名 and 階名. Japanese Wikipedia's 階名 article says that when ドレミ is used as 階名 (movable do), ド moves with the key, and that Japanese solfege generally uses movable do. English Wikipedia's Solfège article also lists Japan among movable-do countries. So G is ソ only in C major. The treble clef marks the pitch G, which is ト in Japanese pitch names (the source of the name ト音記号, per the Japanese Wikipedia 音部記号 article). The suggested fix_ja is accurate and fits the English better."
+    }
+   ]
+  },
+  {
+   "id": "official:mu_names:0",
+   "lesson": "mu_names",
+   "where": "quiz 2",
+   "claim": "In Japanese ドレミ, ソ is…",
+   "why": "MEXT's elementary and junior-high Course of Study commentaries define school ドレミ as 階名. These are syllables that show a note's place in the key (ド is the tonic in major), unlike 音名, which are fixed pitch names. The commentaries also tell teachers to use movable-do (移動ド唱法). So ソ = G is only true in C major (ハ長調), the key the lesson uses. The answer is right if the question says which key.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Japanese Wikipedia (固定ド) says Japan is said to be the only country that uses ドレミ both as 音名 and as 階名. In fixed do, ド is always C, so ソ is G whatever the key. That makes the keyed answer G correct under a widely used Japanese convention. The lesson's own beat 3 also sings ド to ド from C. The Course of Study does ask schools to use movable do 'as appropriate', and English Wikipedia (Solfège) lists Japan among countries that use movable do. So adding 'In C major (ハ長調)' would be a harmless clarification, but the claim is not wrong."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "In C major (ハ長調), ソ is…",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "In C major (ハ長調), ソ is…",
+     "fix_ja": "",
+     "why": "Japanese Wikipedia's 階名 article says ドレミ used as 階名 is movable do (ド follows the key), and that this is the general practice in Japanese solfege. English Wikipedia's Solfège article lists Japan as a movable-do country, with so as the 5th degree. So ソ = G holds only in C major. Naming the key, as the lesson's own ハ長調 example does, makes the keyed answer G correct without ambiguity."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "file": "ex_forecast_1",
+ "role": "reference",
+ "lessons": {
+  "fc_make": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Radiosonde",
+    "https://en.wikipedia.org/wiki/Numerical_weather_prediction",
+    "https://en.wikipedia.org/wiki/Global_Forecast_System",
+    "https://ja.wikipedia.org/wiki/%E6%95%B0%E5%80%A4%E4%BA%88%E5%A0%B1",
+    "https://en.wikipedia.org/wiki/Weather_forecasting"
+   ],
+   "flags": [
+    {
+     "where": "beat 5",
+     "claim": "stacked in dozens of layers",
+     "verdict": "unclear",
+     "why": "Regional models use dozens of layers (JMA LFM 58, MSM 76), but global models use around a hundred or more (JMA GSM 100 per ja.wikipedia; NOAA GFS 127 vertical levels). 'Dozens' undersells the global models.",
+     "fix": "Next, the computer slices the whole atmosphere into a 3D grid of boxes, a few kilometres to a few tens of kilometres wide, stacked in dozens to over a hundred layers.",
+     "fix_ja": "次に、コンピューターは大気全体を、立体のマス目に分けるの。一辺が数キロから数十キロの箱を、何十層から百層以上にも積み重ねるんだ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Global_Forecast_System",
+      "https://ja.wikipedia.org/wiki/%E6%95%B0%E5%80%A4%E4%BA%88%E5%A0%B1"
+     ]
+    },
+    {
+     "where": "beat 6",
+     "claim": "It steps forward a few minutes at a time, out to ten days or more.",
+     "verdict": "unclear",
+     "why": "Wikipedia's NWP article says time steps for global models are on the order of tens of minutes and for regional models one to four minutes, so 'a few minutes' fits regional models but not clearly global ones. Also the ja says only '十日先くらいまで' and drops 'or more' (GFS runs to 16 days).",
+     "fix": "It steps forward a few minutes to tens of minutes at a time, out to ten days or more.",
+     "fix_ja": "数分から数十分ずつ先へ進めて、十日先かそれ以上まで計算するよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Numerical_weather_prediction",
+      "https://en.wikipedia.org/wiki/Global_Forecast_System"
+     ]
+    },
+    {
+     "where": "ja 7",
+     "claim": "このNASAのような、世界でもトップクラスのスーパーコンピューターが必要なの。",
+     "verdict": "unclear",
+     "why": "The ja reads as 'like this NASA', not 'like this one at NASA'; the English means a supercomputer located at NASA.",
+     "fix": "That takes some of the biggest supercomputers on Earth, like this one at NASA.",
+     "fix_ja": "そのためには、NASAにあるこのスーパーコンピューターのような、世界でもトップクラスのコンピューターが必要なの。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Numerical_weather_prediction"
+     ]
+    }
+   ]
+  },
+  "fc_chance": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Butterfly_effect",
+    "https://en.wikipedia.org/wiki/Probability_of_precipitation",
+    "https://ja.wikipedia.org/wiki/%E9%99%8D%E6%B0%B4%E7%A2%BA%E7%8E%87",
+    "https://en.wikipedia.org/wiki/Ensemble_forecasting",
+    "https://en.wikipedia.org/wiki/European_Centre_for_Medium-Range_Weather_Forecasts",
+    "https://en.wikipedia.org/wiki/Weather_forecasting"
+   ],
+   "flags": []
+  },
+  "fc_recipe": {
+   "sources": [
+    "https://ja.wikipedia.org/wiki/%E4%BA%88%E5%A0%B1%E5%86%86",
+    "https://en.wikipedia.org/wiki/Earthquake_Early_Warning_(Japan)",
+    "https://ja.wikipedia.org/wiki/%E7%B7%8A%E6%80%A5%E5%9C%B0%E9%9C%87%E9%80%9F%E5%A0%B1",
+    "https://en.wikipedia.org/wiki/Earthquake_prediction",
+    "https://ja.wikipedia.org/wiki/%E5%9C%B0%E9%9C%87%E4%BA%88%E7%9F%A5",
+    "https://en.wikipedia.org/wiki/Fan_chart_(time_series)",
+    "https://en.wikipedia.org/wiki/Margin_of_error"
+   ],
+   "flags": []
+  }
+ }
+}

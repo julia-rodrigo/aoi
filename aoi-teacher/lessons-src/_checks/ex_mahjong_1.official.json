@@ -1,0 +1,173 @@
+{
+ "file": "ex_mahjong_1",
+ "role": "official",
+ "lessons": {
+  "mj_tiles": {
+   "sources": [
+    "https://static1.squarespace.com/static/634a7884c297a25f06589b79/t/636136c78306ca6579c03fd0/1667315409318/WRC_Rules_2022_20220708_site.pdf",
+    "https://mahjong-mil.org/wp-content/uploads/2024/08/riichirules2016.pdf",
+    "https://web.archive.org/web/20120417101307/http://mahjong-europe.org/docs/riichi_EN.pdf",
+    "https://en.wikipedia.org/wiki/Japanese_mahjong"
+   ],
+   "flags": [
+    {
+     "where": "beat 6",
+     "claim": "A set is three in a row in one suit, called a chii, or three the same, called a pon.",
+     "verdict": "wrong",
+     "why": "In the WRC and EMA rules a run is a sequence (shuntsu) and three the same is a triplet (koutsu). Chii and pon are the calls you make to claim a discard and complete one of those sets. A run or triplet you build from your own draws is not a chii or a pon.",
+     "fix": "A set is three in a row in one suit, a run, or three the same, a triplet. Taking a discard to finish a run is called chii; to finish a triplet, pon.",
+     "fix_ja": "面子は、同じ種類の三つの連番の順子か、同じ牌三枚の刻子。人の捨て牌で順子を作るのがチー、刻子を作るのがポンだよ。",
+     "sources": [
+      "https://mahjong-mil.org/wp-content/uploads/2024/08/riichirules2016.pdf",
+      "https://static1.squarespace.com/static/634a7884c297a25f06589b79/t/636136c78306ca6579c03fd0/1667315409318/WRC_Rules_2022_20220708_site.pdf",
+      "https://en.wikipedia.org/wiki/Japanese_mahjong"
+     ]
+    },
+    {
+     "where": "quiz 3",
+     "claim": "What is a pon? / Three of the same tile / A run is a chii.",
+     "verdict": "unclear",
+     "why": "In official rule sets, pon is the call that claims a discard to make a triplet, and chii is the call that claims one to make a run. The triplet itself is a koutsu and the run is a shuntsu.",
+     "fix": "What is a pon? / Taking a discard to make three of the same tile / Taking one to make a run is chii.",
+     "fix_ja": "",
+     "sources": [
+      "https://mahjong-mil.org/wp-content/uploads/2024/08/riichirules2016.pdf",
+      "https://en.wikipedia.org/wiki/Japanese_mahjong"
+     ]
+    }
+   ]
+  },
+  "mj_round": {
+   "sources": [
+    "https://static1.squarespace.com/static/634a7884c297a25f06589b79/t/636136c78306ca6579c03fd0/1667315409318/WRC_Rules_2022_20220708_site.pdf",
+    "https://www.worldriichi.org/s/WRC2022MajorRuleChangesSummary.pdf",
+    "https://mahjong-mil.org/wp-content/uploads/2024/08/riichirules2016.pdf",
+    "https://www.ma-jan.or.jp/guide/game_rule.html",
+    "https://ja.wikipedia.org/wiki/M%E3%83%AA%E3%83%BC%E3%82%B0",
+    "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%BA%BB%E9%9B%80%E9%80%A3%E7%9B%9F",
+    "https://en.wikipedia.org/wiki/Japanese_mahjong"
+   ],
+   "flags": [
+    {
+     "where": "beat 2",
+     "claim": "Everyone starts with 25,000 points.",
+     "verdict": "unclear",
+     "why": "Starting points depend on the rules. The M.League starts at 25,000 (with 30,000 as the return line). WRC, EMA and the JPML WRC rules start everyone at 30,000.",
+     "fix": "In most games everyone starts with 25,000 points, though tournament rules often use 30,000. The dealer sits in the east seat, and the deal moves round the table.",
+     "fix_ja": "多くのルールでは、みんな25000点からスタート（大会では30000点のことも多いよ）。親は東の席にすわって、親は順番に回っていくの。",
+     "sources": [
+      "https://ja.wikipedia.org/wiki/M%E3%83%AA%E3%83%BC%E3%82%B0",
+      "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%BA%BB%E9%9B%80%E9%80%A3%E7%9B%9F",
+      "https://www.worldriichi.org/s/WRC2022MajorRuleChangesSummary.pdf"
+     ]
+    },
+    {
+     "where": "beat 7",
+     "claim": "Most games also count red fives as dora.",
+     "verdict": "unclear",
+     "why": "The M.League and most online play use one red five in each suit. The WRC 2022 rules, the EMA 2016 rules and the JPML's own official rule do not use red fives.",
+     "fix": "Many games, like the M.League and online play, also count red fives as dora.",
+     "fix_ja": "Mリーグやネット麻雀など、赤い五もドラにするルールも多いよ。",
+     "sources": [
+      "https://static1.squarespace.com/static/634a7884c297a25f06589b79/t/636136c78306ca6579c03fd0/1667315409318/WRC_Rules_2022_20220708_site.pdf",
+      "https://mahjong-mil.org/wp-content/uploads/2024/08/riichirules2016.pdf",
+      "https://ja.wikipedia.org/wiki/M%E3%83%AA%E3%83%BC%E3%82%B0",
+      "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%BA%BB%E9%9B%80%E9%80%A3%E7%9B%9F"
+     ]
+    },
+    {
+     "where": "beat 9",
+     "claim": "Calling chii, pon or kan opens your hand.",
+     "verdict": "unclear",
+     "why": "An open kan made with someone's discard opens your hand. A closed kan (ankan) made from four of your own tiles does not; you stay closed and can still riichi.",
+     "fix": "Calling chii, pon or kan on someone's discard opens your hand. It's faster, but you can't riichi, and some yaku need a closed hand. A kan made only from your own four tiles keeps it closed.",
+     "fix_ja": "人の捨て牌でチーやポンやカンをすると、手が開くの。早くなるけど、リーチはできないし、門前じゃないとつかない役もあるよ。自分の四枚だけでする暗槓なら、門前のままだよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Japanese_mahjong",
+      "https://mahjong-mil.org/wp-content/uploads/2024/08/riichirules2016.pdf"
+     ]
+    }
+   ]
+  },
+  "mj_yaku": {
+   "sources": [
+    "https://static1.squarespace.com/static/634a7884c297a25f06589b79/t/636136c78306ca6579c03fd0/1667315409318/WRC_Rules_2022_20220708_site.pdf",
+    "https://mahjong-mil.org/wp-content/uploads/2024/08/riichirules2016.pdf",
+    "https://ja.wikipedia.org/wiki/M%E3%83%AA%E3%83%BC%E3%82%B0",
+    "https://en.wikipedia.org/wiki/Yaku_(Japanese_mahjong)"
+   ],
+   "flags": []
+  },
+  "mj_yakuman": {
+   "sources": [
+    "https://mahjong-mil.org/wp-content/uploads/2024/08/riichirules2016.pdf",
+    "https://www.worldriichi.org/s/WRC2022MajorRuleChangesSummary.pdf",
+    "https://ja.wikipedia.org/wiki/M%E3%83%AA%E3%83%BC%E3%82%B0",
+    "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%BA%BB%E9%9B%80%E9%80%A3%E7%9B%9F",
+    "https://en.wikipedia.org/wiki/Japanese_mahjong_scoring_rules"
+   ],
+   "flags": [
+    {
+     "where": "beat 6",
+     "claim": "daisuushii, all four winds as triplets, often a double yakuman",
+     "verdict": "unclear",
+     "why": "The M.League gives a double yakuman only when two yakuman combine, and the EMA 2016 rules score daisuushii as a single yakuman. Only some rule sets, mostly online and house rules, make it a double yakuman on its own. The Japanese line already says 'sometimes'.",
+     "fix": "and daisuushii, all four winds as triplets, which some rules count as a double yakuman.",
+     "fix_ja": "",
+     "sources": [
+      "https://ja.wikipedia.org/wiki/M%E3%83%AA%E3%83%BC%E3%82%B0",
+      "https://mahjong-mil.org/wp-content/uploads/2024/08/riichirules2016.pdf",
+      "https://en.wikipedia.org/wiki/Japanese_mahjong_scoring_rules"
+     ]
+    }
+   ]
+  },
+  "mj_score": {
+   "sources": [
+    "https://www.worldriichi.org/s/WRC2022MajorRuleChangesSummary.pdf",
+    "https://mahjong-mil.org/wp-content/uploads/2024/08/riichirules2016.pdf",
+    "https://ja.wikipedia.org/wiki/M%E3%83%AA%E3%83%BC%E3%82%B0",
+    "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%BA%BB%E9%9B%80%E9%80%A3%E7%9B%9F",
+    "https://en.wikipedia.org/wiki/Japanese_mahjong_scoring_rules"
+   ],
+   "flags": [
+    {
+     "where": "beat 6",
+     "claim": "Pile up thirteen han or more and it's a counted yakuman, worth as much as the real rare hands.",
+     "verdict": "unclear",
+     "why": "Counted yakuman (kazoe yakuman) depends on the rules. The JPML official rule and most online play use it. The M.League (11 han or more is always sanbaiman), the WRC and the EMA rules do not; there, 13 han or more scores as sanbaiman.",
+     "fix": "In many games, piling up thirteen han or more makes a counted yakuman, worth as much as the real rare hands. Some rules, like the M.League's and the world championship's, stop at sanbaiman.",
+     "fix_ja": "多くのルールでは、十三翻以上つみ重なると数え役満。めずらしい役満と同じ点数になるの。Mリーグや世界大会のルールでは、三倍満までだよ。",
+     "sources": [
+      "https://ja.wikipedia.org/wiki/M%E3%83%AA%E3%83%BC%E3%82%B0",
+      "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%BA%BB%E9%9B%80%E9%80%A3%E7%9B%9F",
+      "https://mahjong-mil.org/wp-content/uploads/2024/08/riichirules2016.pdf",
+      "https://www.worldriichi.org/s/WRC2022MajorRuleChangesSummary.pdf"
+     ]
+    },
+    {
+     "where": "quiz 4",
+     "claim": "What happens at 13 han or more? / It's a counted yakuman",
+     "verdict": "unclear",
+     "why": "This is true only where counted yakuman is used. The M.League, WRC and EMA rules score 13 or more han as sanbaiman.",
+     "fix": "In rules with counted yakuman, what happens at 13 han or more? / It's a counted yakuman",
+     "fix_ja": "",
+     "sources": [
+      "https://ja.wikipedia.org/wiki/M%E3%83%AA%E3%83%BC%E3%82%B0",
+      "https://mahjong-mil.org/wp-content/uploads/2024/08/riichirules2016.pdf",
+      "https://www.worldriichi.org/s/WRC2022MajorRuleChangesSummary.pdf"
+     ]
+    }
+   ]
+  },
+  "mj_saki": {
+   "sources": [
+    "http://www.square-enix.co.jp/magazine/yg/introduction/saki/",
+    "http://www.saki-anime.com/",
+    "https://ja.wikipedia.org/wiki/%E5%92%B2-Saki-%E3%81%AE%E7%99%BB%E5%A0%B4%E4%BA%BA%E7%89%A9",
+    "https://en.wikipedia.org/wiki/Saki_(manga)"
+   ],
+   "flags": []
+  }
+ }
+}

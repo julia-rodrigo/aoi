@@ -1,0 +1,100 @@
+{
+ "file": "ex_guitar_1",
+ "agreed": [
+  {
+   "id": "reference:gu_chords:0",
+   "lesson": "gu_chords",
+   "where": "beat 8",
+   "claim": "Sakura Sakura uses it.",
+   "why": "Reference sources describe Sakura Sakura only as a melody in the pentatonic in (miyako-bushi) scale, E F A B C (nominally A minor). They say nothing about chords, and the note D is not in that scale. Whether a guitar version uses Dm depends on the arrangement and key, so we cannot confirm the claim.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "D minor: top four strings, a gentle, wistful sound. Its shape is x x 0 2 3 1.",
+     "fix_ja": "D マイナー。上の四本で、やさしくて切ない響き。形は、バツ、バツ、0、2、3、1。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Sakura Sakura is a traditional melody in the in (miyako-bushi) pentatonic scale (E F A B C). It was first published by the Ministry of Education's music office in the 1888 koto collection (Sōkyokushū, held at the National Diet Library) and was chosen by the Agency for Cultural Affairs for its 100 Japanese songs list. None of these sources give the song any chords, so 'Sakura Sakura uses it' cannot be confirmed. Dropping the sentence is the safe fix, and the Japanese fix matches."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "D minor: top four strings, a gentle, wistful sound. Many guitar arrangements of Sakura Sakura use it. Its shape is x x 0 2 3 1.",
+     "fix_ja": "D マイナー。上の四本で、やさしくて切ない響き。さくらさくらのギター伴奏でもよく使われるよ。形は、バツ、バツ、0、2、3、1。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:gu_chords:0",
+   "lesson": "gu_chords",
+   "where": "beat 8",
+   "claim": "Sakura Sakura uses it.",
+   "why": "Sakura Sakura is a traditional melody in the Japanese in (miyako-bushi) pentatonic scale (E F A B C); it has no fixed chords of its own. Dm (D F A) fits it and turns up in Western-style guitar accompaniments, but that depends on the arrangement, and the sources do not say the song itself 'uses' Dm.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "D minor: top four strings, a gentle, wistful sound. Its shape is x x 0 2 3 1.",
+     "fix_ja": "D マイナー。上の四本で、やさしくて切ない響き。形は、バツ、バツ、0、2、3、1。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "fix-wrong",
+     "fix": "D minor: top four strings, a gentle, wistful sound. Its shape is x x 0 2 3 1.",
+     "fix_ja": "D マイナー。上の四本で、やさしくて切ない響き。形は、バツ、バツ、0、2、3、1。",
+     "why": "I agree the claim cannot be confirmed: the song is a pentatonic melody with no chords of its own (1888 Ministry of Education koto collection at the NDL; Agency for Cultural Affairs song list). But the replacement 'Many guitar arrangements of Sakura Sakura use it' is a new claim that no official or primary source supports. It is better to drop the reference to the song altogether."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "D minor: top four strings, a gentle, wistful sound. Many guitar arrangements of Sakura Sakura use it. Its shape is x x 0 2 3 1.",
+     "fix_ja": "D マイナー。上の四本で、やさしくて切ない響き。さくらさくらのギター伴奏でもよく使われるよ。形は、バツ、バツ、0、2、3、1。",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "id": "official:gu_chords:0",
+   "lesson": "gu_chords",
+   "where": "beat 9",
+   "claim": "Try switching between C, G, Am and Em: that's the chords of countless pop songs.",
+   "why": "The chords themselves are all common, but the well-known 'four chords of countless pop songs' progression in key of C given by Fender is C-G-Am-F (I-V-vi-IV), not C-G-Am-Em. Saying C, G, Am and Em ARE 'the chords' of countless pop songs suggests it is the famous progression. (C-G-Am-Em does occur, e.g. the start of Pachelbel's Canon pattern, but I could not confirm it as the standard pop set.)",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "C-G-Am-Em (I-V-vi-iii) is the opening of the Pachelbel/Canon progression (C-G-Am-Em-F-C-F-G). Japanese Wikipedia calls 'C - G - Am - Em' the typical canon progression and lists dozens of pop/J-pop songs that use it (e.g. Tsubasa wo Kudasai, GLAY 'HOWEVER'), and English Wikipedia notes the Canon's progression was used in a variety of pop songs. So 'the chords of countless pop songs' is fair. The proposed fix also adds a new claim (Fmaj7 making 'the famous' progression) when the I-V-vi-IV progression is C-G-Am-F."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Try switching between C, G, Am and Em: you'll find these chords in countless pop songs. Swap Em for Fmaj7 and you get the famous four-chord pop progression.",
+     "fix_ja": "C、G、Am、Em を切り替えてみて。数えきれないほどのポップスに出てくるコードだよ。Em を Fmaj7 に替えると、有名な四つのコードのポップス進行になるよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The beat doesn't claim these chords are the famous I-V-vi-IV (C-G-Am-F) progression. It only says they are the chords of countless pop songs, and that is supported. C-G-Am-Em is I-V-vi-iii, the first half of the Pachelbel's Canon progression, which turns up in many pop songs (Basket Case, Don't Look Back in Anger, Maroon 5's Memories, I Should Be So Lucky, per BBC and CBC). All four chords are also basic diatonic chords in C. The proposed fix also brings in a risk: the axis progression in the literature (Richards 2017, Music Theory Online) uses F, not Fmaj7, so calling C-G-Am-Fmaj7 'the famous four-chord pop progression' is a little off. If the wording is touched at all, a light grammar tweak is enough: 'Try switching between C, G, Am and Em: you'll hear these chords in countless pop songs.' The ja already says this."
+    }
+   ]
+  }
+ ]
+}

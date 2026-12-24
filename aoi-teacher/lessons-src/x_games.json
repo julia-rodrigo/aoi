@@ -1,0 +1,207 @@
+{
+ "append_to": "LIFE",
+ "append_sec": "life",
+ "lessons": [
+  {
+   "id": "x_chess",
+   "ch": "",
+   "title": "Chess: how the pieces move",
+   "icon": "shield",
+   "blurb": "Chess is a battle between two small armies on a checkered board. Let's learn how every piece moves, how to win, and a few smart habits for your first games.",
+   "blurb_ja": "チェスは、白と黒のマスの盤の上で、2つの小さな軍が戦うゲームだよ。駒の動かし方や勝ち方、それに最初の対局で役立つコツを、いっしょに覚えようね。",
+   "beats": [
+    {
+     "text": "A chess board has 64 squares, eight by eight. Turn it so each player has a light square in the bottom right corner: 'white on right'. Each side has 16 pieces, and White always moves first.",
+     "ja": "チェス盤は縦8マス、横8マスで、全部で64マスあるよ。それぞれの人から見て、右下のすみが明るいマスになるように置いてね。英語では「ホワイト・オン・ライト」、白は右、って覚えるんだ。駒はそれぞれ16個で、最初の1手はいつも白が指すよ。",
+     "visual": {"type": "bars", "title": "Each side's 16 pieces", "rows": [["Pawns", 8, "#06d6a0", "8"], ["Rooks", 2, "#5cc8ff", "2"], ["Knights", 2, "#b9a4ff", "2"], ["Bishops", 2, "#ff9ecf", "2"], ["Queen", 1, "#ffd166", "1"], ["King", 1, "#ef476f", "1"]], "foot": "Light square in your bottom right; White starts"}
+    },
+    {
+     "text": "The rook slides any distance straight along a row or column. The bishop slides diagonally, so it stays on one colour all game. The queen can do both. None of them can jump over other pieces.",
+     "ja": "ルークは、縦か横にまっすぐ、何マスでも進めるよ。ビショップはななめに進むから、ゲームの間ずっと同じ色のマスにいるんだ。クイーンはその両方ができるよ。でも、この3つは、ほかの駒を飛びこえることはできないんだ。",
+     "visual": {"type": "steps", "title": "Long-range pieces", "rows": [["Rook", "straight: up, down, left, right", "#5cc8ff"], ["Bishop", "diagonal only: stays on one colour", "#ff9ecf"], ["Queen", "rook and bishop moves together", "#ffd166"], ["No jumping", "they stop before a piece in the way", "#8d98b3"]]}
+    },
+    {
+     "text": "The king steps one square in any direction. The knight moves in an L shape: two squares one way, then one square to the side. It is the only piece that can jump over others.",
+     "ja": "キングは、どの方向にも1マスだけ動けるよ。ナイトはアルファベットのエルの形に動くんだ。ある方向に2マス進んで、そこから横に1マスだね。ほかの駒を飛びこえられるのは、ナイトだけなんだよ。",
+     "visual": {"type": "cards", "list": [{"name": "King", "e": "♚", "facts": ["1 square, any way", "never into check"], "c": "#ffd166"}, {"name": "Knight", "e": "♞", "facts": ["L shape: 2, then 1", "jumps over pieces"], "c": "#b9a4ff"}]}
+    },
+    {
+     "text": "To capture, move onto a square held by an enemy piece and take it off the board. Pawns are different. They move straight forward one square, or two on their first move, but capture one square diagonally forward.",
+     "ja": "駒を取るときは、相手の駒がいるマスに動いて、その駒を盤から取りのぞくよ。ポーンだけはちょっと特別なんだ。まっすぐ前に1マス進んで、最初の1手だけは2マス進めるよ。でも、取るときは、ななめ前に1マスなんだ。",
+     "visual": {"type": "steps", "title": "The pawn", "rows": [["Moves", "1 square straight forward", "#06d6a0"], ["First move", "may go 2 squares instead", "#5cc8ff"], ["Captures", "1 square diagonally forward", "#ef476f"], ["Never", "moves backwards", "#8d98b3"]]}
+    },
+    {
+     "text": "When your king is attacked, it is in check, and you must fix it at once: move the king, block the attack, or capture the attacker. If none of these works, it is checkmate, and the game is over.",
+     "ja": "キングが攻撃されている状態を「チェック」というよ。すぐに何とかしなきゃいけないんだ。キングを動かすか、間に駒を置いてふさぐか、攻撃している駒を取るか、だね。どれもできなければ「チェックメイト」で、ゲームは終わりだよ。",
+     "visual": {"type": "steps", "title": "Getting out of check", "rows": [["Move the king", "to a square that isn't attacked", "#5cc8ff"], ["Block", "put a piece in the way", "#ffd166"], ["Capture", "take the attacking piece", "#06d6a0"], ["None works?", "checkmate: the game is over", "#ef476f"]]}
+    },
+    {
+     "text": "Stalemate is different. If it is your turn and your king is not in check, but you have no legal move, the game is a draw. Games can also be drawn by agreement, by repeating a position three times, or by the fifty-move rule.",
+     "ja": "「ステイルメイト」はちょっとちがうよ。自分の番で、キングはチェックされていないのに、指せる手がひとつもないとき、ゲームは引き分けになるんだ。おたがいの合意や、同じ局面が3回出たときや、50手ルールでも引き分けになるよ。",
+     "visual": {"type": "vs", "t1": "Checkmate", "l1": ["king is in check", "no way out", "the attacker wins"], "t2": "Stalemate", "l2": ["king NOT in check", "no legal move", "the game is a draw"]}
+    },
+    {
+     "text": "Castling tucks your king away safely. Once per game, the king moves two squares toward a rook, and the rook hops over to its other side. Neither may have moved yet, and the king can't castle out of, through, or into check.",
+     "ja": "「キャスリング」は、キングを安全な場所にしまう特別な手だよ。1ゲームに1回だけ、キングがルークの方へ2マス動いて、ルークがキングの反対側へ飛びうつるんだ。キングもルークもまだ動いていないことが条件で、チェックされているときや、チェックされるマスを通るとき、チェックされるマスに入るときはできないよ。",
+     "visual": {"type": "steps", "title": "Castling", "rows": [["King", "moves 2 squares toward a rook", "#ffd166"], ["Rook", "hops to the king's other side", "#5cc8ff"], ["Must be true", "neither moved, squares between empty", "#06d6a0"], ["Not allowed", "out of, through or into check", "#ef476f"]]}
+    },
+    {
+     "text": "En passant: if an enemy pawn moves two squares and lands beside your pawn, you may capture it as if it moved only one, but only straight away. Promotion: a pawn reaching the far end becomes a queen, rook, bishop or knight.",
+     "ja": "「アンパッサン」は、相手のポーンが2マス進んで自分のポーンのとなりに来たとき、1マスだけ進んだものとして取れる特別な取り方だよ。ただし、すぐ次の手でしかできないんだ。「プロモーション」は、ポーンが一番奥まで進むと、クイーン、ルーク、ビショップ、ナイトのどれかに変われるルールだよ。",
+     "visual": {"type": "cards", "list": [{"name": "En passant", "e": "↗️", "facts": ["take a pawn that", "just moved 2 squares"], "c": "#ff9ecf"}, {"name": "Promotion", "e": "👑", "facts": ["pawn reaches far end", "most pick a queen"], "c": "#06d6a0"}]}
+    },
+    {
+     "text": "Good opening habits: fight for the centre with a pawn or two, bring out your knights and bishops early, and castle to keep your king safe. Try not to bring your queen out too soon or move one piece again and again.",
+     "ja": "序盤のよい習慣を覚えよう。ポーンを1つか2つ使って中央を取りに行って、ナイトとビショップを早めに出して、キャスリングでキングを守るんだ。クイーンを早く出しすぎたり、同じ駒を何度も動かしたりするのは、なるべくやめようね。",
+     "visual": {"type": "steps", "title": "Opening habits", "rows": [["1. Centre", "pawns to the middle squares", "#5cc8ff"], ["2. Develop", "knights and bishops out early", "#06d6a0"], ["3. King safety", "castle in the first moves", "#ffd166"], ["Avoid", "early queen trips, one piece twice", "#ef476f"]]}
+    },
+    {
+     "text": "Chess began in India as chaturanga, known by the 6th century. It spread to Persia, the Arab world and Europe. In the late 1400s the queen and bishop gained their long moves, and by about 1500 the game was much like today's.",
+     "ja": "チェスのはじまりは、インドの「チャトランガ」というゲームだよ。6世紀にはもう知られていたんだ。そこからペルシャ、アラブの国々、ヨーロッパへと広がったよ。1400年代の終わりに、クイーンとビショップが遠くまで動けるようになって、1500年ごろには、今のチェスにかなり近くなったんだ。",
+     "visual": {"type": "time", "rows": [["500s", "chaturanga known in north India"], ["Then", "shatranj in Persia, Arab world"], ["900s", "chess reaches Spain and Sicily"], ["1400s", "queen and bishop get long moves"], ["c.1500", "rules close to modern chess"]]}
+    }
+   ],
+   "quiz": [
+    ["When you set up a chess board, which corner should be a light square?", ["your top left", "your bottom right", "your bottom left", "any corner is fine"], 1, "'White on right': each player has a light square in the bottom right corner."],
+    ["Which chess piece can jump over other pieces?", ["the bishop", "the queen", "the rook", "the knight"], 3, "The knight moves in an L shape and is the only piece that jumps."],
+    ["How does a pawn capture?", ["one square diagonally forward", "one square straight forward", "any distance diagonally", "one square backwards"], 0, "Pawns move straight but capture diagonally forward."],
+    ["On your turn, your king is not in check but you have no legal move. What happens?", ["you skip your turn", "you lose by checkmate", "it's stalemate, a draw", "your pawn promotes"], 2, "Stalemate: no legal move and not in check means a draw."],
+    ["Where did chaturanga, the ancestor of chess, come from?", ["Persia", "China", "Spain", "India"], 3, "Chaturanga was known in India by the 6th century."]
+   ]
+  },
+  {
+   "id": "x_shogi",
+   "ch": "",
+   "title": "Shōgi: Japanese chess",
+   "icon": "torii",
+   "blurb": "Shōgi is Japan's own chess, and its big twist is that captured pieces come back to fight for you. Let's learn the board, the moves, drops and a modern star.",
+   "blurb_ja": "将棋は日本のチェスだよ。いちばんの特ちょうは、取った駒が自分の味方としてもどってくることなんだ。盤、駒の動き、持ち駒、それに今のスター棋士まで、いっしょに見ていこうね。",
+   "beats": [
+    {
+     "text": "Shōgi is played on a 9 by 9 board of 81 plain squares. Each player has 20 pieces. Both sides use the same flat, five-sided tiles, and you tell them apart by direction: each one points toward the opponent.",
+     "ja": "将棋は、縦9マス、横9マスの、81マスの盤でさすよ。マスに色はついていないんだ。それぞれ20枚の駒を持つよ。駒はどちらも同じ、平たい五角形で、向きで見分けるんだ。とがった方が相手を向いているよ。",
+     "visual": {"type": "stat", "big": "81", "label": "squares on a 9×9 board", "sub": "20 each; the tip points at your opponent", "emo": "🏯", "col": "#ffd166"}
+    },
+    {
+     "text": "Your army: one king, one rook, one bishop, two golds, two silvers, two knights, two lances and nine pawns. The player who moves first is called sente. As in chess, you win by checkmating the king.",
+     "ja": "持っている駒は、玉が1枚、飛車が1枚、角が1枚、金が2枚、銀が2枚、桂馬が2枚、香車が2枚、歩が9枚だよ。先にさす人を「先手」というんだ。チェスと同じで、相手の玉を詰ませたら勝ちだよ。",
+     "visual": {"type": "bars", "title": "Each side's 20 pieces", "rows": [["Pawns 歩", 9, "#06d6a0", "9"], ["Lances 香", 2, "#5cc8ff", "2"], ["Knights 桂", 2, "#b9a4ff", "2"], ["Silvers 銀", 2, "#8d98b3", "2"], ["Golds 金", 2, "#ffd166", "2"], ["King, rook, bishop", 1, "#ef476f", "1 each"]], "foot": "9 + 8 + 3 = 20 pieces"}
+    },
+    {
+     "text": "The king steps one square any way. The rook and bishop slide like their chess cousins. A gold moves one square in any direction except diagonally back. A silver moves one square diagonally, or straight forward.",
+     "ja": "玉は、どの方向にも1マス動けるよ。飛車と角は、チェスのルークとビショップと同じように、まっすぐ、またはななめに何マスでも進めるんだ。金は、ななめ後ろ以外の6方向に1マス。銀は、ななめ4方向と、まっすぐ前に1マス動けるよ。",
+     "visual": {"type": "cards", "list": [{"name": "Rook", "e": "🏯", "jp": "飛車", "ro": "hisha", "kana": "ひしゃ", "facts": ["any distance straight", "promotes to dragon"], "c": "#ef476f"}, {"name": "Gold", "e": "🥇", "jp": "金将", "ro": "kinshō", "kana": "きんしょう", "facts": ["1 square, 6 ways", "not diagonally back"], "c": "#ffd166"}, {"name": "Silver", "e": "🥈", "jp": "銀将", "ro": "ginshō", "kana": "ぎんしょう", "facts": ["1 square, 5 ways", "diagonals + forward"], "c": "#8d98b3"}]}
+    },
+    {
+     "text": "The smaller pieces only go forward. The knight jumps two squares ahead and one to the side, so it has just two choices. The lance runs any distance straight ahead. The pawn steps one square forward, and captures that way too.",
+     "ja": "小さい駒は、前にしか進めないよ。桂馬は、2マス前の1つ横に跳ぶんだ。だから行き先は2か所だけだよ。香車は、まっすぐ前に何マスでも進めるよ。歩は前に1マス進んで、取るときも同じく前の1マスなんだ。",
+     "visual": {"type": "steps", "title": "Forward-only pieces", "rows": [["Knight 桂馬", "2 ahead + 1 sideways; it jumps", "#b9a4ff"], ["Lance 香車", "any distance straight ahead", "#5cc8ff"], ["Pawn 歩", "1 square forward, captures forward", "#06d6a0"], ["Unlike chess", "shogi pawns never capture diagonally", "#ffd166"]]}
+    },
+    {
+     "text": "The three rows farthest from you are the promotion zone. When a piece moves into, inside or out of it, you may flip it over. A rook becomes a dragon, a bishop a horse, and silvers, knights, lances and pawns move like a gold.",
+     "ja": "相手側の3段を「敵陣」というよ。駒が敵陣に入るとき、敵陣の中で動くとき、敵陣から出るときに、駒をうら返して「成る」ことができるんだ。飛車は竜王、角は竜馬になるよ。銀、桂馬、香車、歩は、成ると金と同じ動きになるんだ。",
+     "visual": {"type": "steps", "title": "Promotion: flip it over", "rows": [["The zone", "the 3 rows nearest your opponent", "#ffd166"], ["Rook → dragon 竜", "rook moves + 1 step diagonally", "#ef476f"], ["Bishop → horse 馬", "bishop moves + 1 step straight", "#ff9ecf"], ["Silver/knight/lance/pawn", "now move like a gold", "#06d6a0"], ["King and gold", "never promote", "#8d98b3"]]}
+    },
+    {
+     "text": "Here is the big difference from chess. A piece you capture goes into your hand. Later, instead of moving, you may drop it on an empty square as your own piece, unpromoted and facing forward. A drop uses up your turn.",
+     "ja": "ここがチェスとの一番大きなちがいだよ。取った駒は「持ち駒」になるんだ。あとで、駒を動かすかわりに、その駒を空いているマスに打って、自分の駒として使えるよ。成っていない表の面で、前向きに置くんだ。打つだけで1手になるよ。",
+     "visual": {"type": "vs", "t1": "Chess", "l1": ["captured = gone", "armies shrink"], "t2": "Shōgi", "l2": ["captured = in hand", "drop it back as yours", "a drop is your turn"]}
+    },
+    {
+     "text": "Drops have a few rules. You can't drop a pawn into a column that already has one of your unpromoted pawns. You can't drop a pawn to give instant checkmate. And no drop may leave a piece with no possible move.",
+     "ja": "持ち駒を打つときにはルールがあるよ。自分の成っていない歩がある筋に、もう1枚歩を打つのは「二歩」で反則なんだ。歩を打って、すぐに詰ませる「打ち歩詰め」も反則だよ。それから、もう動けない場所に駒を打つこともできないんだ。",
+     "visual": {"type": "words", "list": [["二歩", "nifu", "two pawns in one column", "にふ"], ["打ち歩詰め", "uchifuzume", "pawn-drop checkmate", "うちふづめ"], ["持ち駒", "mochigoma", "pieces in hand", "もちごま"]]}
+    },
+    {
+     "text": "Shōgi grew from the same Indian family of games as chess. A text from the mid 1000s is the earliest generally accepted mention. Today's game took shape around the 1400s and 1500s, though nobody knows exactly when drops began.",
+     "ja": "将棋は、チェスと同じインド生まれのゲームの仲間から育ったんだ。一般に認められている一番古い記録は、1000年代半ばの書物だよ。今の将棋の形ができたのは1400年代から1500年代ごろだけど、持ち駒のルールがいつ始まったのかは、はっきり分かっていないんだ。",
+     "visual": {"type": "time", "rows": [["500s", "chaturanga begins in India"], ["1000s", "oldest mention and pieces (Nara)"], ["1400s", "today's game takes shape"], ["1937", "first title match: Meijin"], ["2023", "Fujii holds all 8 titles"]]}
+    },
+    {
+     "text": "Sōta Fujii, born in 2002 in Seto, Aichi, turned pro at 14 and won his first 29 official games. In October 2023 he became the first player to hold all eight major titles. As of December 2026 he holds six, including Ryūō and Meijin.",
+     "ja": "藤井聡太さんは2002年に愛知県瀬戸市で生まれて、14歳でプロになり、デビューから公式戦で29連勝したんだ。2023年10月には、史上初めて8つのタイトルを全部持つ「八冠」になったよ。2026年12月現在は、竜王と名人をふくむ6つのタイトルを持っているんだ。",
+     "visual": {"type": "cards", "list": [{"name": "Sōta Fujii", "e": "🏆", "jp": "藤井聡太", "ro": "Fujii Sōta", "kana": "ふじいそうた", "facts": ["pro at 14, in 2016", "all 8 titles, Oct 2023"], "c": "#ffd166"}]}
+    },
+    {
+     "text": "Saying the names: hisha is the rook, meaning 'flying chariot', and kaku is the bishop. Keima is the knight, kyōsha the lance, and fu the pawn. A promoted pawn is a tokin, and check is called ōte.",
+     "ja": "駒の名前の読み方も覚えよう。飛車は「ひしゃ」で、「飛ぶ車」という意味だよ。角は「かく」。桂馬は「けいま」、香車は「きょうしゃ」、歩は「ふ」だよ。成った歩は「と金」、チェックのことは「王手」っていうんだ。",
+     "visual": {"type": "words", "list": [["飛車", "hisha", "rook ('flying chariot')", "ひしゃ"], ["桂馬", "keima", "knight", "けいま"], ["香車", "kyōsha", "lance", "きょうしゃ"], ["と金", "tokin", "promoted pawn", "ときん"]]}
+    }
+   ],
+   "quiz": [
+    ["How many squares does a shōgi board have?", ["64", "100", "81", "361"], 2, "It's 9 by 9, so 81 squares."],
+    ["How can you tell whose shōgi piece is whose?", ["by its colour", "by the way it points", "by its size alone", "by a coloured sticker"], 1, "Each piece's tip points toward the opponent."],
+    ["What can you do with a piece you capture in shōgi?", ["drop it back in later as your own", "nothing: it leaves the game", "give it back to its owner", "swap it for your king"], 0, "Captured pieces go into your hand and can be dropped as yours."],
+    ["Which of these drops is against the rules?", ["a gold next to your king", "a rook on an empty square", "a silver in the middle", "a pawn into a column with your unpromoted pawn"], 3, "That's nifu, two pawns: not allowed."],
+    ["In October 2023, Sōta Fujii became the first player to…", ["turn pro at age 10", "hold all eight major titles", "win 100 games in a row", "invent the drop rule"], 1, "He was the first to hold all eight major titles at once."]
+   ]
+  },
+  {
+   "id": "x_go",
+   "ch": "",
+   "title": "Go: stones and territory",
+   "icon": "moon",
+   "blurb": "Go is a game of black and white stones where you build walls and fence off land. The rules are few, but the game is deep. Let's learn to play!",
+   "blurb_ja": "囲碁は、黒と白の石で壁をつくって、陣地を囲むゲームだよ。ルールは少ないけど、とても奥が深いんだ。いっしょに打ち方を覚えようね。",
+   "beats": [
+    {
+     "text": "Go stones go on the points where lines cross, not in the squares. A full board has 19 by 19 lines, or 361 points. Beginners often start on 9 by 9 or 13 by 13 boards. It's called weiqi in China and baduk in Korea.",
+     "ja": "囲碁の石は、マスの中ではなく、線と線が交わる点に置くよ。正式な盤は縦19本、横19本の線で、点は361か所あるんだ。初心者は、9路盤や13路盤の小さい盤から始めることが多いよ。中国では「ウェイチー」、韓国では「バドゥク」と呼ばれているんだ。",
+     "visual": {"type": "stat", "big": "361", "label": "points on a 19×19 board", "sub": "beginners: 9×9 (81) or 13×13 (169)", "emo": "⚫", "col": "#5cc8ff"}
+    },
+    {
+     "text": "Black plays first, then players take turns placing one stone at a time. Once placed, stones never move unless they are captured. You may also pass. A set usually holds 181 black and 180 white stones.",
+     "ja": "黒が先に打って、そのあとは1つずつ交代で石を置いていくよ。置いた石は、取られないかぎり動かないんだ。パスをすることもできるよ。碁石のセットには、ふつう黒が181個、白が180個入っているんだ。",
+     "visual": {"type": "words", "list": [["囲碁", "igo", "Go (in Japan)", "いご"], ["碁石", "goishi", "Go stones", "ごいし"], ["黒", "kuro", "black: plays first", "くろ"], ["白", "shiro", "white: plays second", "しろ"]]}
+    },
+    {
+     "text": "A stone's liberties are the empty points right next to it: up, down, left and right. Diagonals don't count. A lone stone in the middle has four, on the edge three, and in a corner just two. Joined stones share their liberties.",
+     "ja": "石のとなりの空いている点を「呼吸点」というよ。英語では「リバティ」っていうんだ。上下左右だけで、ななめは数えないよ。真ん中にある石は4つ、辺の石は3つ、すみの石は2つだけなんだ。線でつながった石どうしは、呼吸点を共有するよ。",
+     "visual": {"type": "bars", "title": "Liberties of a lone stone", "rows": [["In the middle", 4, "#06d6a0", "4"], ["On the edge", 3, "#ffd166", "3"], ["In a corner", 2, "#ef476f", "2"]], "foot": "Only up, down, left, right: diagonals don't count"}
+    },
+    {
+     "text": "Fill the last liberty of a stone or group, and you capture it: those stones come off the board as prisoners. One liberty left is called atari. Under most rules, you can't play where your own stone would have no liberties, unless it captures.",
+     "ja": "石やつながった石の、最後の呼吸点をふさぐと、その石を取れるよ。取った石は盤から取りのぞいて、「アゲハマ」になるんだ。呼吸点が残り1つの状態を「アタリ」というよ。ほとんどのルールでは、自分の石の呼吸点がなくなる場所には打てないんだ。ただし、それで相手の石が取れるときは打てるよ。",
+     "visual": {"type": "steps", "title": "Capturing", "rows": [["4 liberties", "safe for now", "#06d6a0"], ["2 liberties", "under pressure", "#ffd166"], ["1 liberty: atari", "escape now or be taken", "#ef476f"], ["0 liberties", "captured: off the board", "#8d98b3"]]}
+    },
+    {
+     "text": "Sometimes two players could capture one stone back and forth forever. This shape is called ko. The rule: after a ko capture, your opponent can't take straight back. They must play somewhere else first, often a threat you need to answer.",
+     "ja": "ときどき、1つの石をおたがいに取り合って、永遠にくり返せる形ができるんだ。これを「コウ」というよ。ルールでは、コウで取られたら、すぐに取り返してはいけないんだ。まず別の場所に1手打たなきゃいけないよ。そこでよく、相手が受けたくなる「コウダテ」を打つんだ。",
+     "visual": {"type": "steps", "title": "The ko rule", "rows": [["1. Black captures", "one stone in a ko shape", "#5cc8ff"], ["2. White waits", "can't take back at once", "#ef476f"], ["3. White plays elsewhere", "a 'ko threat' Black may answer", "#ffd166"], ["4. Then White", "may take back the ko", "#06d6a0"]]}
+    },
+    {
+     "text": "An eye is an empty point surrounded by your stones. A group with two separate eyes can never be captured, since your opponent can't fill both at once. With only one eye, it can be surrounded and taken. Corners and edges make living easiest.",
+     "ja": "「眼」は、自分の石に囲まれた空いている点のことだよ。離れた眼が2つある石のかたまりは、絶対に取られないんだ。相手は2つの眼を同時にふさげないからね。眼が1つだけだと、囲まれて取られてしまうよ。すみと辺は、一番生きやすい場所なんだ。",
+     "visual": {"type": "vs", "t1": "Two eyes", "l1": ["can't fill both", "alive for good"], "t2": "One eye", "l2": ["can be surrounded", "can be captured"]}
+    },
+    {
+     "text": "Your goal is to fence off more empty points. The game ends when both players pass in a row. Japanese scoring counts your surrounded points plus prisoners. Chinese scoring counts surrounded points plus your stones on the board. Both usually pick the same winner.",
+     "ja": "目標は、相手より多くの空いている点を囲むことだよ。2人が続けてパスしたら、ゲームは終わりなんだ。日本ルールでは、囲んだ点の数と、取った石の数を足して数えるよ。中国ルールでは、囲んだ点と、盤の上にある自分の石の数を足すんだ。どちらでも、ふつうは同じ人が勝つよ。",
+     "visual": {"type": "vs", "t1": "Japanese rules", "l1": ["your territory", "+ prisoners"], "t2": "Chinese rules", "l2": ["your territory", "+ your stones on board"]}
+    },
+    {
+     "text": "Moving first is an advantage, so White gets bonus points called komi. In Japan and Korea, komi is 6.5 points; the Nihon Ki-in raised it to 6.5 in 2002. Chinese rules use 7.5. The half point means no tie on points.",
+     "ja": "先に打つ方が有利だから、白には「コミ」というおまけの点がもらえるよ。日本と韓国では、コミは6目半なんだ。日本棋院が2002年に6目半に上げたんだよ。中国ルールでは7目半だね。半目があるから、点数で引き分けにはならないんだ。",
+     "visual": {"type": "stat", "big": "6.5", "label": "points of komi for White in Japan", "sub": "Nihon Ki-in, since 2002; Chinese rules: 7.5", "emo": "⚪", "col": "#ffd166"}
+    },
+    {
+     "text": "Go comes from China and, by tradition, is more than 2,500 years old. Its earliest generally accepted written mention is in the Zuo Zhuan, from around the 4th century BCE. Go reached Korea between the 5th and 7th centuries, and Japan in the 7th.",
+     "ja": "囲碁は中国で生まれたゲームで、言い伝えでは2,500年以上の歴史があるんだ。一般に認められている一番古い記録は、紀元前4世紀ごろの『春秋左氏伝』だよ。朝鮮半島には5世紀から7世紀の間に、日本には7世紀に伝わったんだ。",
+     "visual": {"type": "time", "rows": [["BCE", "China: Zuo Zhuan mentions Go"], ["400s+", "reaches Korea (5th-7th c.)"], ["600s", "reaches Japan"], ["700s", "popular at Japan's court"], ["1600s", "Edo: Go houses founded"], ["2016", "AlphaGo beats Lee Sedol"]]}
+    },
+    {
+     "text": "Go was long thought too hard for computers. Then DeepMind's AlphaGo beat European champion Fan Hui 5-0 in 2015, and in March 2016 it beat top player Lee Sedol 4-1 in Seoul. Lee won game four with a brilliant move 78.",
+     "ja": "囲碁は長いあいだ、コンピューターには難しすぎると思われていたんだ。でも、ディープマインドの「アルファ碁」が、2015年にヨーロッパチャンピオンのファン・フイさんに5対0で勝って、2016年3月にはソウルでトップ棋士のイ・セドルさんに4勝1敗で勝ったよ。イ・セドルさんは第4局で、見事な78手目を打って1勝したんだ。",
+     "visual": {"type": "cards", "list": [{"name": "AlphaGo", "e": "🤖", "facts": ["made by DeepMind", "won 4-1, March 2016"], "c": "#5cc8ff"}, {"name": "Lee Sedol", "e": "🧑", "facts": ["top Korean pro", "won game 4 (move 78)"], "c": "#ff9ecf"}]}
+    }
+   ],
+   "quiz": [
+    ["How many lines does a full-size Go board have?", ["9 by 9", "13 by 13", "19 by 19", "8 by 8"], 2, "A full board is 19 by 19 lines, with 361 points."],
+    ["In Go, who places the first stone?", ["Black", "White", "the older player", "whoever has fewer stones"], 0, "Black always plays first."],
+    ["How many liberties does a lone stone in a corner have?", ["4", "3", "1", "2"], 3, "Only up, down, left and right count, so a corner stone has 2."],
+    ["Why can't a group with two separate eyes be captured?", ["eyes are protected by a special rule", "the opponent can't fill both at once", "big groups can never be captured", "White may not play near eyes"], 1, "Filling one eye would leave the other, so the group lives."],
+    ["What is the usual komi for White in Japan?", ["6.5 points", "7.5 points", "10 points", "there is no komi"], 0, "The Nihon Ki-in uses 6.5; Chinese rules use 7.5."]
+   ]
+  }
+ ]
+}

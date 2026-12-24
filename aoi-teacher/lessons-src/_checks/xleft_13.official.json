@@ -1,0 +1,67 @@
+{
+ "file": "xleft_13",
+ "role": "official",
+ "lessons": {
+  "x_chess": {
+   "sources": [
+    "https://handbook.fide.com/chapter/E012023",
+    "https://www.metmuseum.org/-/media/files/learn/family%20map%20and%20guides/the%20art%20of%20chess.pdf",
+    "https://www.metmuseum.org/exhibitions/listings/2011/the-game-of-kings-medieval-ivory-chessmen-from-the-isle-of-lewis/exhibition-blog/game-of-kings/blog/shah-mat",
+    "https://www.worldhistory.org/article/2793/the-history-of-chess/",
+    "https://www.nationalgeographic.com/history/article/medieval-chess-europe",
+    "https://en.wikipedia.org/wiki/Rules_of_chess",
+    "https://en.wikipedia.org/wiki/History_of_chess"
+   ],
+   "flags": []
+  },
+  "x_shogi": {
+   "sources": [
+    "https://www.shogi.or.jp/knowledge/shogi/",
+    "https://www.mext.go.jp/b_menu/activity/detail/2023/20231113.html",
+    "https://www.cao.go.jp/press/new_wave/20231114.html",
+    "https://en.wikipedia.org/wiki/Shogi",
+    "https://en.wikipedia.org/wiki/Meijin_(shogi)",
+    "https://ja.wikipedia.org/wiki/%E8%97%A4%E4%BA%95%E8%81%A1%E5%A4%AA",
+    "https://kumanichi.com/articles/2060566"
+   ],
+   "flags": [
+    {
+     "where": "beat 5",
+     "claim": "When a piece moves into, inside or out of it, you may flip it over.",
+     "verdict": "unclear",
+     "why": "Promotion is usually optional, but it is compulsory when an unpromoted piece could never move again: a pawn or lance reaching the last row, or a knight reaching either of the last two rows. 'You may' alone leaves this rule out. It goes with the dead-piece drop rule in beat 7. (The Japan Shogi Association site shogi.or.jp is blocked from this machine, so the rule text was checked in the English Wikipedia rules section and in search-result text.)",
+     "fix": "When a piece moves into, inside or out of it, you may flip it over. You must, if the piece could never move again.",
+     "fix_ja": "駒が敵陣に入るとき、敵陣の中で動くとき、敵陣から出るときに、駒をうら返して「成る」ことができるんだ。そのままだともう動けなくなる駒は、かならず成らなきゃいけないよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Shogi",
+      "https://www.shogi.or.jp/knowledge/shogi/"
+     ]
+    },
+    {
+     "where": "visual 8",
+     "claim": "1937 | first title match: Meijin",
+     "verdict": "unclear",
+     "why": "In 1937 Yoshio Kimura became the first Meijin chosen by actual play, by winning a league of top players. There was no title match that year. The first Meijin title match came in 1940 (Kimura beat Ichitarō Doi 4-1). The JSA site is blocked from here; this was checked in the Wikipedia Meijin article and search-result text.",
+     "fix": "1937 | Kimura: first Meijin won by play",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Meijin_(shogi)"
+     ]
+    }
+   ]
+  },
+  "x_go": {
+   "sources": [
+    "https://www.nihonkiin.or.jp/teach/",
+    "https://britgo.org/node/52",
+    "https://britgo.org/gorules",
+    "https://blog.google/topics/machine-learning/alphagos-ultimate-challenge/",
+    "https://www.nature.com/articles/nature16961",
+    "https://en.wikipedia.org/wiki/Komi_(go)",
+    "https://en.wikipedia.org/wiki/Go_(game)",
+    "https://en.wikipedia.org/wiki/AlphaGo_versus_Lee_Sedol"
+   ],
+   "flags": []
+  }
+ }
+}

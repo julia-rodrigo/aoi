@@ -1,0 +1,57 @@
+{
+ "file": "xleft_13",
+ "role": "scholarly",
+ "lessons": {
+  "x_chess": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chaturanga",
+    "https://en.wikipedia.org/wiki/History_of_chess",
+    "https://www.nationalgeographic.com/history/article/medieval-chess-europe",
+    "https://www.smithsonianmag.com/history/in-the-game-of-chess-your-opponent-must-be-destroyed-55256402/",
+    "https://www.metmuseum.org/exhibitions/listings/2011/the-game-of-kings-medieval-ivory-chessmen-from-the-isle-of-lewis/exhibition-blog/game-of-kings/blog/shah-mat"
+   ],
+   "flags": []
+  },
+  "x_shogi": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Shogi",
+    "https://ja.wikipedia.org/wiki/名人戦_(将棋)",
+    "https://ja.wikipedia.org/wiki/藤井聡太",
+    "https://www.pref.nara.jp/secure/292352/R4-6-shogikoma.pdf",
+    "https://kumanichi.com/articles/2060566",
+    "https://en.wikipedia.org/wiki/Chaturanga"
+   ],
+   "flags": [
+    {
+     "where": "visual 8",
+     "claim": "1937 first title match: Meijin",
+     "verdict": "wrong",
+     "why": "The first merit-based Meijin (Kimura Yoshio, December 1937) was decided by a two-year league of eight-dan players (1935-37), not a title match. The 1st-term title match was not held; the first Meijin title match (challenger vs. holder) was the 2nd term in 1940. The Meijin is still the oldest title, so the year 1937 is fine if the label says 'first merit-based Meijin'.",
+     "fix": "1937: first merit-based Meijin title",
+     "fix_ja": "",
+     "sources": ["https://ja.wikipedia.org/wiki/名人戦_(将棋)"]
+    },
+    {
+     "where": "visual 8",
+     "claim": "500s chaturanga begins in India",
+     "verdict": "unclear",
+     "why": "Scholars cannot say when chaturanga began. The earliest clear references come from 6th-century north India (the Gupta period; Bana's Harshacharita, c. 625), but the origin itself is unknown and may be earlier. The chess lesson's own timeline correctly says 'known in north India'. 'Begins' turns the earliest record into an origin date.",
+     "fix": "500s: chaturanga known in India",
+     "fix_ja": "",
+     "sources": ["https://en.wikipedia.org/wiki/Chaturanga", "https://www.nationalgeographic.com/history/article/medieval-chess-europe"]
+    }
+   ]
+  },
+  "x_go": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/History_of_Go",
+    "https://en.wikipedia.org/wiki/Komidashi",
+    "https://en.wikipedia.org/wiki/AlphaGo_versus_Lee_Sedol",
+    "https://www.scientificamerican.com/article/how-the-computer-beat-the-go-master/",
+    "https://www.nature.com/articles/nature16961",
+    "https://www.nature.com/articles/nature.2016.19553"
+   ],
+   "flags": []
+  }
+ }
+}

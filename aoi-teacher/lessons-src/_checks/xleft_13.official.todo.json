@@ -1,0 +1,50 @@
+{
+ "file": "xleft_13",
+ "role": "official",
+ "flags": [
+  {
+   "where": "visual 8",
+   "claim": "1937 | first title match: Meijin",
+   "verdict": "unclear",
+   "why": "Japanese Wikipedia (名人戦) says the first Meijin contest was a league held 1935-1937. Kimura Yoshio became the first merit-based Meijin on 6 December 1937 on league results, and the planned final match was never played. No Meijin title match was held until the 2nd term (1940). English Wikipedia only says loosely that the Meijin-sen was 'the first modern title match' and that Kimura became the first Meijin under the system in 1937. So '1937' fits Kimura's win, but there was no title match that year.",
+   "fix": "1937 | Kimura wins first modern Meijin title",
+   "fix_ja": "",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/名人戦_(将棋)",
+    "https://en.wikipedia.org/wiki/Shogi"
+   ],
+   "id": "reference:x_shogi:0",
+   "role": "reference",
+   "lesson": "x_shogi"
+  },
+  {
+   "where": "visual 8",
+   "claim": "1937 first title match: Meijin",
+   "verdict": "wrong",
+   "why": "The first merit-based Meijin (Kimura Yoshio, December 1937) was decided by a two-year league of eight-dan players (1935-37), not a title match. The 1st-term title match was not held; the first Meijin title match (challenger vs. holder) was the 2nd term in 1940. The Meijin is still the oldest title, so the year 1937 is fine if the label says 'first merit-based Meijin'.",
+   "fix": "1937: first merit-based Meijin title",
+   "fix_ja": "",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/名人戦_(将棋)"
+   ],
+   "id": "scholarly:x_shogi:0",
+   "role": "scholarly",
+   "lesson": "x_shogi"
+  },
+  {
+   "where": "visual 8",
+   "claim": "500s chaturanga begins in India",
+   "verdict": "unclear",
+   "why": "Scholars cannot say when chaturanga began. The earliest clear references come from 6th-century north India (the Gupta period; Bana's Harshacharita, c. 625), but the origin itself is unknown and may be earlier. The chess lesson's own timeline correctly says 'known in north India'. 'Begins' turns the earliest record into an origin date.",
+   "fix": "500s: chaturanga known in India",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chaturanga",
+    "https://www.nationalgeographic.com/history/article/medieval-chess-europe"
+   ],
+   "id": "scholarly:x_shogi:1",
+   "role": "scholarly",
+   "lesson": "x_shogi"
+  }
+ ]
+}

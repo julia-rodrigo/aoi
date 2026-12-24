@@ -1,0 +1,161 @@
+{
+ "file": "xleft_13",
+ "agreed": [
+  {
+   "id": "reference:x_shogi:0",
+   "lesson": "x_shogi",
+   "where": "visual 8",
+   "claim": "1937 | first title match: Meijin",
+   "why": "Japanese Wikipedia (名人戦) says the first Meijin contest was a league held 1935-1937. Kimura Yoshio became the first merit-based Meijin on 6 December 1937 on league results, and the planned final match was never played. No Meijin title match was held until the 2nd term (1940). English Wikipedia only says loosely that the Meijin-sen was 'the first modern title match' and that Kimura became the first Meijin under the system in 1937. So '1937' fits Kimura's win, but there was no title match that year.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "1937 | Kimura wins first modern Meijin title",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "1937 | Kimura: first Meijin won by play",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "1937: first merit-based Meijin title",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:x_shogi:0",
+   "lesson": "x_shogi",
+   "where": "beat 5",
+   "claim": "When a piece moves into, inside or out of it, you may flip it over.",
+   "why": "Promotion is usually optional, but it is compulsory when an unpromoted piece could never move again: a pawn or lance reaching the last row, or a knight reaching either of the last two rows. 'You may' alone leaves this rule out. It goes with the dead-piece drop rule in beat 7. (The Japan Shogi Association site shogi.or.jp is blocked from this machine, so the rule text was checked in the English Wikipedia rules section and in search-result text.)",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "English Wikipedia (Shogi, Promotion): 'Promoting a piece is usually not compulsory; however, if a pawn or lance is moved to the furthest rank, or a knight is moved to either of the two furthest ranks, that piece must promote.' Saying only 'you may' leaves out this compulsory case. The fix and fix_ja are accurate and match each other. They also fit the 'no drop may leave a piece with no possible move' rule in beat 7."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "When a piece moves into, inside or out of it, you may flip it over. You must, if the piece could never move again.",
+     "fix_ja": "駒が敵陣に入るとき、敵陣の中で動くとき、敵陣から出るときに、駒をうら返して「成る」ことができるんだ。そのままだともう動けなくなる駒は、かならず成らなきゃいけないよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "When a piece moves into, inside or out of it, you may flip it over. You must, if the piece could never move again.",
+     "fix_ja": "駒が敵陣に入るとき、敵陣の中で動くとき、敵陣から出るときに、駒をうら返して「成る」ことができるんだ。そのままだともう動けなくなる駒は、かならず成らなきゃいけないよ。",
+     "why": "English Wikipedia's Shogi rules section says promotion is usually optional, but a pawn or lance on the last rank, or a knight on either of the last two ranks, must promote because it would have no legal move otherwise. 'You may' alone leaves this rule out, and the fix adds it correctly. The Japanese fix says the same thing."
+    }
+   ]
+  },
+  {
+   "id": "official:x_shogi:1",
+   "lesson": "x_shogi",
+   "where": "visual 8",
+   "claim": "1937 | first title match: Meijin",
+   "why": "In 1937 Yoshio Kimura became the first Meijin chosen by actual play, by winning a league of top players. There was no title match that year. The first Meijin title match came in 1940 (Kimura beat Ichitarō Doi 4-1). The JSA site is blocked from here; this was checked in the Wikipedia Meijin article and search-result text.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "1937 | Kimura wins first modern Meijin title",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "1937 | Kimura: first Meijin won by play",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "1937: first merit-based Meijin title",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:x_shogi:0",
+   "lesson": "x_shogi",
+   "where": "visual 8",
+   "claim": "1937 first title match: Meijin",
+   "why": "The first merit-based Meijin (Kimura Yoshio, December 1937) was decided by a two-year league of eight-dan players (1935-37), not a title match. The 1st-term title match was not held; the first Meijin title match (challenger vs. holder) was the 2nd term in 1940. The Meijin is still the oldest title, so the year 1937 is fine if the label says 'first merit-based Meijin'.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "1937 | Kimura wins first modern Meijin title",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "1937 | Kimura: first Meijin won by play",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "1937: first merit-based Meijin title",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:x_shogi:1",
+   "lesson": "x_shogi",
+   "where": "visual 8",
+   "claim": "500s chaturanga begins in India",
+   "why": "Scholars cannot say when chaturanga began. The earliest clear references come from 6th-century north India (the Gupta period; Bana's Harshacharita, c. 625), but the origin itself is unknown and may be earlier. The chess lesson's own timeline correctly says 'known in north India'. 'Begins' turns the earliest record into an origin date.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "1937 | Kimura wins first modern Meijin title",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "1937 | Kimura: first Meijin won by play",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "500s: chaturanga known in India",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": []
+}

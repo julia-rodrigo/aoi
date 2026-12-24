@@ -19,6 +19,8 @@ main functions are being made solid first.
 - [x] Cooking: cook-along mode, one step at a time, no AI needed
 - [x] Sales: coached walkthrough of each customer, then roleplay practice
 - [x] Fact-check pass on all 669 quiz questions (23 corrected, including 3 wrong answer keys)
+- [x] Three-way fact-check (reference, official, scholarly) of every lesson: all 49 parts of the
+      older lessons and every new section; only fixes all three checkers agreed on were made
 - [ ] Have a flight instructor review the PPL bank before relying on it for the real test;
       rules change (BasicMed was expanded by the 2024 FAA Reauthorization Act)
 
@@ -28,7 +30,7 @@ main functions are being made solid first.
       record them with real Kansai intonation (Aoi's voice reads them in standard pitch)
 - [x] Fact-check of the Japanese pronunciation lesson and Aoi's Day destinations (6 facts fixed,
       narration re-recorded)
-- [ ] Wire Aoi's Day narration audio (audio/daytrip) into the Aoi's Day lesson
+- [x] Aoi's Day narration: every trip line plays in Aoi's voice
 - [x] Japanese Grammar (6 lessons + 9 verb/adjective charts), Japanese Words (11 topics, each
       with a chant), Read with Aoi (3 tales + 3 traditional songs), Accents & dialects intro;
       389 voiced clips, 121 quiz questions; romaji on/off with tap-to-peek; colour-coded
@@ -72,17 +74,17 @@ Done in rounds 2 and 3:
 - [x] Miso soup, chicken & vegetable soup, dorayaki, shiratama dango
 
 Next rounds:
-- [ ] Medical basics (first aid, when to see a doctor), herbs (culinary, with safety), geology and
+- [x] Medical basics (first aid, when to see a doctor), herbs (culinary, with safety), geology and
       mechanics, chemistry (elements and the periodic table), tech news (via chat, it changes daily),
       staying on track and ready for anything (habits, emergency kit / 防災)
 - [ ] Body and heart with real reference images (needs Wikimedia/NASA hosts allowed, or images you provide)
-- [ ] Animals: butterflies vs moths, insects vs spiders, dog and cat breeds (needs real photos for pictures)
-- [ ] Christmas and Japanese festivals (お正月, 節分, ひな祭り, 七夕, お盆, 七五三)
-- [ ] Housework, productivity and "best maid" skills; budgeting tips for parents; raising kids
+- [x] Animals: butterflies vs moths, insects vs spiders, dog and cat breeds (needs real photos for pictures)
+- [x] Christmas and Japanese festivals (お正月, 節分, ひな祭り, 七夕, お盆, 七五三)
+- [x] Housework, productivity and "best maid" skills; budgeting tips for parents; raising kids
 - [ ] Survival basics; self-defence basics and handstand progressions (safety first)
-- [ ] Marathon training plan with a run timer
-- [ ] Make a game in Godot; simple Python; using Claude Code to build an app like Aoi
-- [ ] Dragons, magical creatures, witches and wizards across world folklore
+- [x] Marathon training plan with a run timer
+- [x] Make a game in Godot; simple Python; using Claude Code to build an app like Aoi
+- [x] Dragons, magical creatures, witches and wizards across world folklore
 - [ ] World map names, how crystals form, magic tricks
 - [ ] Let's draw Aoi (step-by-step, tracing her real sprite)
 - [ ] Every new module bilingual: Japanese words voiced by Aoi, in the chosen dialect where it applies

@@ -1,0 +1,35 @@
+{
+ "file": "ex_gk_2",
+ "role": "reference",
+ "flags": [
+  {
+   "where": "quiz 18",
+   "claim": "A nautical mile is defined as approximately the length of one minute of arc of latitude along a meridian, roughly 1,852 meters, or 6,076 feet.",
+   "verdict": "wrong",
+   "why": "The nautical mile was originally based on one minute of arc of latitude, but today the international nautical mile is defined as exactly 1,852 meters (about 6,076 feet), not 'roughly'. US federal regulations give nm = 6,076 ft (1,852 m).",
+   "fix": "A nautical mile was originally based on one minute of arc of latitude along a meridian; today it is defined as exactly 1,852 meters, about 6,076 feet.",
+   "fix_ja": "",
+   "sources": [
+    "https://www.ecfr.gov/current/title-50/chapter-VI/part-600/subpart-A/section-600.10",
+    "https://en.wikipedia.org/wiki/Nautical_mile"
+   ],
+   "id": "official:latlong:0",
+   "role": "official",
+   "lesson": "latlong"
+  },
+  {
+   "where": "quiz 18",
+   "claim": "A nautical mile is defined as approximately the length of one minute of arc of latitude along a meridian, roughly 1,852 meters, or 6,076 feet.",
+   "verdict": "unclear",
+   "why": "The international nautical mile has been defined as exactly 1,852 meters since 1929; it was originally based on one minute of latitude, which is only approximately that length. Calling the 1,852 m value 'roughly' is imprecise.",
+   "fix": "A nautical mile was originally based on one minute of arc of latitude along a meridian, and today it is defined as exactly 1,852 meters, about 6,076 feet.",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nautical_mile"
+   ],
+   "id": "scholarly:latlong:0",
+   "role": "scholarly",
+   "lesson": "latlong"
+  }
+ ]
+}

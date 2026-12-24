@@ -1,0 +1,84 @@
+{
+ "file": "ex_gk_1",
+ "role": "official",
+ "lessons": {
+  "organs": {
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-2-structural-organization-of-the-human-body",
+    "https://medlineplus.gov/spleendiseases.html",
+    "https://medlineplus.gov/hormones.html"
+   ],
+   "flags": []
+  },
+  "anatdir": {
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements",
+    "https://medlineplus.gov/ency/article/003399.htm"
+   ],
+   "flags": [
+    {
+     "where": "quiz 10",
+     "claim": "Dorsal is largely synonymous with posterior, referring to the back of the body, particularly for the hand and foot in human anatomical terminology.",
+     "verdict": "wrong",
+     "why": "OpenStax defines posterior (dorsal) as toward the back of the body, which fits the hand (the back of the hand). On the foot, though, the dorsal surface is the top: dorsiflexion 'moves the top of the foot toward the leg', and MedlinePlus puts the dorsalis pedis pulse on the 'top or inner side of the foot'. So dorsal does not mean posterior for the foot.",
+     "fix": "Dorsal usually means posterior, toward the back of the body. On the hand, the dorsal side is the back of the hand, but on the foot, the dorsal side is the top of the foot.",
+     "fix_ja": "",
+     "sources": [
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology",
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements",
+      "https://medlineplus.gov/ency/article/003399.htm"
+     ]
+    }
+   ]
+  },
+  "contocean": {
+   "sources": [
+    "https://oceanservice.noaa.gov/facts/biggestocean.html",
+    "https://oceanservice.noaa.gov/facts/smallestocean.html",
+    "https://oceanexplorer.noaa.gov/facts/pacific-size.html",
+    "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2019/03/18/1387017_003.pdf"
+   ],
+   "flags": [
+    {
+     "where": "ja 2",
+     "claim": "日本の学校では、六大陸って習うことが多いね。",
+     "verdict": "unclear",
+     "why": "The Japanese has an extra sentence that is not in the English. The fact itself is right: MEXT's curriculum guidelines teach 六大陸 (Eurasia, Africa, North America, South America, Australia, Antarctica) and 三海洋. The English and Japanese just need to match.",
+     "fix": "The model commonly taught in English-speaking countries lists 7 continents: Africa, Antarctica, Asia, Australia, Europe, North America and South America. Other models combine Europe and Asia into Eurasia, or North and South America, giving 6. Schools in Japan usually teach six continents, with Eurasia as one.",
+     "fix_ja": "",
+     "sources": [
+      "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2019/03/18/1387017_003.pdf",
+      "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2019/03/18/1387018_003.pdf"
+     ]
+    }
+   ]
+  },
+  "skeleton": {
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-1-divisions-of-the-skeletal-system",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-1-the-functions-of-the-skeletal-system",
+    "https://www.nhs.uk/conditions/sprains-and-strains/",
+    "https://www.nhs.uk/conditions/osteoporosis/"
+   ],
+   "flags": []
+  },
+  "countries": {
+   "sources": [
+    "https://www.un.org/development/desa/pd/content/india-overtakes-china-world%E2%80%99s-most-populous-country",
+    "https://www.internationalboundarycommission.org/en/about/the-boundary.php",
+    "https://www.gsi.go.jp/kihonjohochousa/pressrelease20230228.html"
+   ],
+   "flags": []
+  },
+  "muscles": {
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-1-overview-of-muscle-tissues",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements",
+    "https://medlineplus.gov/ency/article/003178.htm"
+   ],
+   "flags": []
+  }
+ }
+}

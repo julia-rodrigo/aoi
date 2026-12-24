@@ -1,0 +1,143 @@
+{
+ "file": "ex_gk_1",
+ "role": "scholarly",
+ "flags": [
+  {
+   "where": "beat 2",
+   "claim": "Anatomy texts commonly describe between 8 and 11 major organ systems",
+   "verdict": "unclear",
+   "why": "Wikipedia and the OpenStax Anatomy & Physiology textbook both say there are 11 organ systems (the same 11 this beat lists). Neither supports a range that goes as low as 8.",
+   "fix": "Anatomy texts commonly describe about 11 major organ systems, such as circulatory, respiratory, digestive, nervous, skeletal, muscular, endocrine, urinary, reproductive, integumentary, and immune/lymphatic, though exact groupings vary by textbook.",
+   "fix_ja": "解剖学の本では、ふつう11くらいの主な器官系を説明するの。循環器系、呼吸器系、消化器系、神経系、骨格系、筋肉系、内分泌系、泌尿器系、生殖器系、外皮系、免疫とリンパ系みたいにね。分け方は本によって少し違うよ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Organ_system",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-2-structural-organization-of-the-human-body"
+   ],
+   "id": "reference:organs:0",
+   "role": "reference",
+   "lesson": "organs"
+  },
+  {
+   "where": "quiz 1",
+   "claim": "About 8 to 11, depending on how they are grouped",
+   "verdict": "unclear",
+   "why": "The reference sources give 11 organ systems. Some books split the lymphatic system off, which makes about 12, but none give 8. The explanation repeats the same wording as beat 2.",
+   "fix": "About 11, depending on how they are grouped",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Organ_system",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-2-structural-organization-of-the-human-body"
+   ],
+   "id": "reference:organs:1",
+   "role": "reference",
+   "lesson": "organs"
+  },
+  {
+   "where": "quiz 10",
+   "claim": "Dorsal is largely synonymous with posterior, referring to the back of the body, particularly for the hand and foot in human anatomical terminology.",
+   "verdict": "wrong",
+   "why": "On the foot, the dorsal surface (dorsum) is the top, or upper side, of the foot, not the posterior side. Wikipedia defines dorsal as 'the back, or upper side', with the dorsum of the foot as its example. Merriam-Webster defines dorsum as 'the upper surface of an appendage or part'.",
+   "fix": "Dorsal is largely synonymous with posterior, referring to the back of the body. On the hand it means the back of the hand, but on the foot it means the top of the foot.",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Anatomical_terms_of_location",
+    "https://www.merriam-webster.com/dictionary/dorsum",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology"
+   ],
+   "id": "reference:anatdir:0",
+   "role": "reference",
+   "lesson": "anatdir"
+  },
+  {
+   "where": "ja 2",
+   "claim": "日本の学校では、六大陸って習うことが多いね。",
+   "verdict": "unclear",
+   "why": "The Japanese adds a sentence that is not in the English text. The fact itself is correct: Japanese Wikipedia says the usual Japanese convention is the six continents Eurasia, Africa, North America, South America, Australia and Antarctica. Either add it to the English or remove it from the Japanese.",
+   "fix": "The model commonly taught in English-speaking countries lists 7 continents: Africa, Antarctica, Asia, Australia, Europe, North America and South America. Other models combine Europe and Asia into Eurasia, or North and South America, giving 6. Japanese schools usually teach six continents, with Eurasia as one.",
+   "fix_ja": "",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%99%B8",
+    "https://en.wikipedia.org/wiki/Continent"
+   ],
+   "id": "reference:contocean:0",
+   "role": "reference",
+   "lesson": "contocean"
+  },
+  {
+   "where": "quiz 22",
+   "claim": "The Dead Sea lies on the border between Israel and Jordan",
+   "verdict": "unclear",
+   "why": "Wikipedia describes the Dead Sea as bordered by Jordan to the east and by the West Bank and Israel to the west. Much of its western shore is in the West Bank, not Israel proper. Israel and Jordan is still the best answer among the choices, but the explanation is incomplete.",
+   "fix": "The Dead Sea lies between Jordan to the east and Israel and the West Bank to the west, and is one of the saltiest bodies of water in the world.",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dead_Sea"
+   ],
+   "id": "reference:contocean:1",
+   "role": "reference",
+   "lesson": "contocean"
+  },
+  {
+   "where": "quiz 20",
+   "claim": "Russia spans 11 time zones across its continuous territory",
+   "verdict": "wrong",
+   "why": "Russia has 11 time zones (UTC+2 to UTC+12), but the UTC+2 zone covers only Kaliningrad Oblast, which is a (semi-)exclave cut off from the rest of Russia. Russia's continuous territory spans 10 zones (UTC+3 to UTC+12). The question stem's 'across its continuous territory' has the same problem.",
+   "fix": "Russia has 11 time zones, from Kaliningrad in the west to Kamchatka in the east, the most of any country without counting overseas territories. France has even more (12) only when its overseas territories around the world are counted.",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Time_in_Russia",
+    "https://en.wikipedia.org/wiki/Kaliningrad_Oblast",
+    "https://en.wikipedia.org/wiki/List_of_time_zones_by_country"
+   ],
+   "id": "reference:countries:0",
+   "role": "reference",
+   "lesson": "countries"
+  },
+  {
+   "where": "quiz 9",
+   "claim": "Japan is an island nation consisting of four main islands and thousands of smaller ones",
+   "verdict": "unclear",
+   "why": "English Wikipedia now lists five main islands (Hokkaido, Honshu, Shikoku, Kyushu and Okinawa). Japanese Wikipedia says Japan's 'mainland' is counted as 4 or 5 islands depending on whether Okinawa Island is included. The Geospatial Information Authority's 2023 count is 14,125 islands in total.",
+   "fix": "Japan is an island nation of four main islands, five if Okinawa Island is counted, and thousands of smaller ones, located off the eastern coast of mainland Asia.",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Japan",
+    "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AE%E5%B3%B6%E3%81%AE%E4%B8%80%E8%A6%A7"
+   ],
+   "id": "reference:countries:1",
+   "role": "reference",
+   "lesson": "countries"
+  },
+  {
+   "where": "quiz 10",
+   "claim": "Dorsal is largely synonymous with posterior, referring to the back of the body, particularly for the hand and foot in human anatomical terminology.",
+   "verdict": "wrong",
+   "why": "OpenStax defines posterior (dorsal) as toward the back of the body, which fits the hand (the back of the hand). On the foot, though, the dorsal surface is the top: dorsiflexion 'moves the top of the foot toward the leg', and MedlinePlus puts the dorsalis pedis pulse on the 'top or inner side of the foot'. So dorsal does not mean posterior for the foot.",
+   "fix": "Dorsal usually means posterior, toward the back of the body. On the hand, the dorsal side is the back of the hand, but on the foot, the dorsal side is the top of the foot.",
+   "fix_ja": "",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements",
+    "https://medlineplus.gov/ency/article/003399.htm"
+   ],
+   "id": "official:anatdir:0",
+   "role": "official",
+   "lesson": "anatdir"
+  },
+  {
+   "where": "ja 2",
+   "claim": "日本の学校では、六大陸って習うことが多いね。",
+   "verdict": "unclear",
+   "why": "The Japanese has an extra sentence that is not in the English. The fact itself is right: MEXT's curriculum guidelines teach 六大陸 (Eurasia, Africa, North America, South America, Australia, Antarctica) and 三海洋. The English and Japanese just need to match.",
+   "fix": "The model commonly taught in English-speaking countries lists 7 continents: Africa, Antarctica, Asia, Australia, Europe, North America and South America. Other models combine Europe and Asia into Eurasia, or North and South America, giving 6. Schools in Japan usually teach six continents, with Eurasia as one.",
+   "fix_ja": "",
+   "sources": [
+    "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2019/03/18/1387017_003.pdf",
+    "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2019/03/18/1387018_003.pdf"
+   ],
+   "id": "official:contocean:0",
+   "role": "official",
+   "lesson": "contocean"
+  }
+ ]
+}

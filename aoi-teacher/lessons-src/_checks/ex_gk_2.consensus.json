@@ -1,0 +1,99 @@
+{
+ "file": "ex_gk_2",
+ "agreed": [
+  {
+   "id": "reference:latlong:0",
+   "lesson": "latlong",
+   "where": "quiz 11",
+   "claim": "Quito, Ecuador, sits almost exactly on the equator, giving the country its name, since Ecuador means equator in Spanish.",
+   "why": "Wikipedia says the equator runs through the northern part of Quito's metropolitan area, but the city centre is about 25 km (a quarter of a degree) south of it. The country is named after the equator itself (Republic of the Equator), not after where Quito sits. The quiz answer itself is correct.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Quito, Ecuador, lies just south of the equator, which runs through the northern edge of the city's metro area. Ecuador's name is Spanish for 'equator'.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Quito, Ecuador, lies just south of the equator, which runs through the northern edge of the city's metro area. Ecuador's name is Spanish for 'equator'.",
+     "fix_ja": "",
+     "why": "The CIA World Factbook gives Quito's coordinates as 0 13 S, 78 30 W, about 25 km south of the equator, so 'almost exactly on the equator' overstates it. The Factbook and National Geographic say the country is named for the equator that crosses it (Republic of the Equator), not for where Quito lies. The quiz answer, Quito, is still correct, and the fix says this accurately."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Quito's centre is at about 0.22 degrees S, roughly 25 km south of the equator. The equator runs through the parish of San Antonio, where the Mitad del Mundo monument stands about 25 km north of the city. Ecuador's Spanish name means 'Republic of the Equator'. The country is named for the equator, not for where Quito sits. The quiz answer is right, and the suggested fix is accurate."
+    }
+   ]
+  },
+  {
+   "id": "official:latlong:0",
+   "lesson": "latlong",
+   "where": "quiz 18",
+   "claim": "A nautical mile is defined as approximately the length of one minute of arc of latitude along a meridian, roughly 1,852 meters, or 6,076 feet.",
+   "why": "The nautical mile was originally based on one minute of arc of latitude, but today the international nautical mile is defined as exactly 1,852 meters (about 6,076 feet), not 'roughly'. US federal regulations give nm = 6,076 ft (1,852 m).",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia: historically defined as one minute of latitude; today the international nautical mile is exactly 1,852 m (about 6,076 ft). Merriam-Webster: based on a minute of arc of a great circle; international unit equal to exactly 1852 meters (6076.115 ft). Calling 1,852 m 'roughly' is inaccurate, and the fix is correct."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "A nautical mile was originally based on one minute of arc of latitude along a meridian; today it is defined as exactly 1,852 meters, about 6,076 feet.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "A nautical mile was originally based on one minute of arc of latitude along a meridian, and today it is defined as exactly 1,852 meters, about 6,076 feet.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:latlong:0",
+   "lesson": "latlong",
+   "where": "quiz 18",
+   "claim": "A nautical mile is defined as approximately the length of one minute of arc of latitude along a meridian, roughly 1,852 meters, or 6,076 feet.",
+   "why": "The international nautical mile has been defined as exactly 1,852 meters since 1929; it was originally based on one minute of latitude, which is only approximately that length. Calling the 1,852 m value 'roughly' is imprecise.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same finding: the definition was originally based on one minute of latitude and is now exactly 1,852 m (about 6,076 ft). The fix matches Wikipedia and Merriam-Webster."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "A nautical mile was originally based on one minute of arc of latitude along a meridian; today it is defined as exactly 1,852 meters, about 6,076 feet.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "A nautical mile was originally based on one minute of arc of latitude along a meridian, and today it is defined as exactly 1,852 meters, about 6,076 feet.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": []
+}

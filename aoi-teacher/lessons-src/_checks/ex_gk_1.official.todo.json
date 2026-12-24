@@ -1,0 +1,184 @@
+{
+ "file": "ex_gk_1",
+ "role": "official",
+ "flags": [
+  {
+   "where": "beat 2",
+   "claim": "Anatomy texts commonly describe between 8 and 11 major organ systems",
+   "verdict": "unclear",
+   "why": "Wikipedia and the OpenStax Anatomy & Physiology textbook both say there are 11 organ systems (the same 11 this beat lists). Neither supports a range that goes as low as 8.",
+   "fix": "Anatomy texts commonly describe about 11 major organ systems, such as circulatory, respiratory, digestive, nervous, skeletal, muscular, endocrine, urinary, reproductive, integumentary, and immune/lymphatic, though exact groupings vary by textbook.",
+   "fix_ja": "解剖学の本では、ふつう11くらいの主な器官系を説明するの。循環器系、呼吸器系、消化器系、神経系、骨格系、筋肉系、内分泌系、泌尿器系、生殖器系、外皮系、免疫とリンパ系みたいにね。分け方は本によって少し違うよ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Organ_system",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-2-structural-organization-of-the-human-body"
+   ],
+   "id": "reference:organs:0",
+   "role": "reference",
+   "lesson": "organs"
+  },
+  {
+   "where": "quiz 1",
+   "claim": "About 8 to 11, depending on how they are grouped",
+   "verdict": "unclear",
+   "why": "The reference sources give 11 organ systems. Some books split the lymphatic system off, which makes about 12, but none give 8. The explanation repeats the same wording as beat 2.",
+   "fix": "About 11, depending on how they are grouped",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Organ_system",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-2-structural-organization-of-the-human-body"
+   ],
+   "id": "reference:organs:1",
+   "role": "reference",
+   "lesson": "organs"
+  },
+  {
+   "where": "quiz 10",
+   "claim": "Dorsal is largely synonymous with posterior, referring to the back of the body, particularly for the hand and foot in human anatomical terminology.",
+   "verdict": "wrong",
+   "why": "On the foot, the dorsal surface (dorsum) is the top, or upper side, of the foot, not the posterior side. Wikipedia defines dorsal as 'the back, or upper side', with the dorsum of the foot as its example. Merriam-Webster defines dorsum as 'the upper surface of an appendage or part'.",
+   "fix": "Dorsal is largely synonymous with posterior, referring to the back of the body. On the hand it means the back of the hand, but on the foot it means the top of the foot.",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Anatomical_terms_of_location",
+    "https://www.merriam-webster.com/dictionary/dorsum",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology"
+   ],
+   "id": "reference:anatdir:0",
+   "role": "reference",
+   "lesson": "anatdir"
+  },
+  {
+   "where": "ja 2",
+   "claim": "日本の学校では、六大陸って習うことが多いね。",
+   "verdict": "unclear",
+   "why": "The Japanese adds a sentence that is not in the English text. The fact itself is correct: Japanese Wikipedia says the usual Japanese convention is the six continents Eurasia, Africa, North America, South America, Australia and Antarctica. Either add it to the English or remove it from the Japanese.",
+   "fix": "The model commonly taught in English-speaking countries lists 7 continents: Africa, Antarctica, Asia, Australia, Europe, North America and South America. Other models combine Europe and Asia into Eurasia, or North and South America, giving 6. Japanese schools usually teach six continents, with Eurasia as one.",
+   "fix_ja": "",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%99%B8",
+    "https://en.wikipedia.org/wiki/Continent"
+   ],
+   "id": "reference:contocean:0",
+   "role": "reference",
+   "lesson": "contocean"
+  },
+  {
+   "where": "quiz 22",
+   "claim": "The Dead Sea lies on the border between Israel and Jordan",
+   "verdict": "unclear",
+   "why": "Wikipedia describes the Dead Sea as bordered by Jordan to the east and by the West Bank and Israel to the west. Much of its western shore is in the West Bank, not Israel proper. Israel and Jordan is still the best answer among the choices, but the explanation is incomplete.",
+   "fix": "The Dead Sea lies between Jordan to the east and Israel and the West Bank to the west, and is one of the saltiest bodies of water in the world.",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dead_Sea"
+   ],
+   "id": "reference:contocean:1",
+   "role": "reference",
+   "lesson": "contocean"
+  },
+  {
+   "where": "quiz 20",
+   "claim": "Russia spans 11 time zones across its continuous territory",
+   "verdict": "wrong",
+   "why": "Russia has 11 time zones (UTC+2 to UTC+12), but the UTC+2 zone covers only Kaliningrad Oblast, which is a (semi-)exclave cut off from the rest of Russia. Russia's continuous territory spans 10 zones (UTC+3 to UTC+12). The question stem's 'across its continuous territory' has the same problem.",
+   "fix": "Russia has 11 time zones, from Kaliningrad in the west to Kamchatka in the east, the most of any country without counting overseas territories. France has even more (12) only when its overseas territories around the world are counted.",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Time_in_Russia",
+    "https://en.wikipedia.org/wiki/Kaliningrad_Oblast",
+    "https://en.wikipedia.org/wiki/List_of_time_zones_by_country"
+   ],
+   "id": "reference:countries:0",
+   "role": "reference",
+   "lesson": "countries"
+  },
+  {
+   "where": "quiz 9",
+   "claim": "Japan is an island nation consisting of four main islands and thousands of smaller ones",
+   "verdict": "unclear",
+   "why": "English Wikipedia now lists five main islands (Hokkaido, Honshu, Shikoku, Kyushu and Okinawa). Japanese Wikipedia says Japan's 'mainland' is counted as 4 or 5 islands depending on whether Okinawa Island is included. The Geospatial Information Authority's 2023 count is 14,125 islands in total.",
+   "fix": "Japan is an island nation of four main islands, five if Okinawa Island is counted, and thousands of smaller ones, located off the eastern coast of mainland Asia.",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Japan",
+    "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AE%E5%B3%B6%E3%81%AE%E4%B8%80%E8%A6%A7"
+   ],
+   "id": "reference:countries:1",
+   "role": "reference",
+   "lesson": "countries"
+  },
+  {
+   "where": "quiz 10",
+   "claim": "Dorsal is largely synonymous with posterior, referring to the back of the body, particularly for the hand and foot in human anatomical terminology.",
+   "verdict": "wrong",
+   "why": "Dorsal does mean posterior for the human trunk (OpenStax: 'Posterior (or dorsal)'). But on the foot, the dorsum is the top (upper) surface, not the back, so saying this holds 'particularly for the foot' is wrong. On the hand, dorsal means the back of the hand.",
+   "fix": "Dorsal is largely synonymous with posterior, meaning toward the back of the body. On the hand it means the back of the hand, and on the foot it means the top of the foot.",
+   "fix_ja": "",
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology",
+    "https://en.wikipedia.org/wiki/Anatomical_terms_of_location",
+    "https://www.merriam-webster.com/dictionary/dorsum"
+   ],
+   "id": "scholarly:anatdir:0",
+   "role": "scholarly",
+   "lesson": "anatdir"
+  },
+  {
+   "where": "ja 2",
+   "claim": "日本の学校では、六大陸って習うことが多いね。",
+   "verdict": "unclear",
+   "why": "The Japanese adds a sentence that the English does not have (Japanese schools usually teach six continents). The fact itself is fine (Japan's six-continent model joins Europe and Asia into Eurasia), but the two versions do not say the same thing.",
+   "fix": "The model commonly taught in English-speaking countries lists 7 continents: Africa, Antarctica, Asia, Australia, Europe, North America and South America. Other models combine Europe and Asia into Eurasia, or North and South America, giving 6. Schools in Japan usually teach six continents.",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Continent"
+   ],
+   "id": "scholarly:contocean:0",
+   "role": "scholarly",
+   "lesson": "contocean"
+  },
+  {
+   "where": "quiz 11",
+   "claim": "Which continent is located almost entirely in the Southern Hemisphere, between the Atlantic and Pacific Oceans?",
+   "verdict": "unclear",
+   "why": "South America lies mostly, not almost entirely, in the Southern Hemisphere; a sizable part (Colombia, Venezuela, the Guianas, northern Brazil and Ecuador) is north of the equator. The explanation already says 'mostly'.",
+   "fix": "Which continent lies mostly in the Southern Hemisphere, between the Atlantic and Pacific Oceans?",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/South_America"
+   ],
+   "id": "scholarly:contocean:1",
+   "role": "scholarly",
+   "lesson": "contocean"
+  },
+  {
+   "where": "quiz 22",
+   "claim": "The Dead Sea lies on the border between Israel and Jordan",
+   "verdict": "unclear",
+   "why": "The Dead Sea is bordered by Jordan to the east and by the West Bank and Israel to the west, so 'between Israel and Jordan' leaves out the West Bank shore. 'Israel and Jordan' still works as the best answer choice. Also, the Dead Sea's shore is the lowest land point on Earth, not just 'one of the lowest'.",
+   "fix": "The Dead Sea lies between Jordan to the east and Israel and the West Bank to the west. Its shore is the lowest land on Earth, and it is one of the saltiest bodies of water in the world.",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dead_Sea"
+   ],
+   "id": "scholarly:contocean:2",
+   "role": "scholarly",
+   "lesson": "contocean"
+  },
+  {
+   "where": "quiz 15",
+   "claim": "India is often referred to as a subcontinent because of its large landmass and the distinct Indian Plate it sits on, somewhat separate from the rest of Asia.",
+   "verdict": "unclear",
+   "why": "The 'Indian subcontinent' is a region of South Asia shared by several countries (India, Pakistan, Bangladesh, Nepal, Bhutan, Sri Lanka and others), sitting mainly on the Indian Plate. India makes up most of it and is loosely called 'the subcontinent', but the term is not for India alone.",
+   "fix": "India makes up most of the Indian subcontinent, a large region of South Asia that it shares with countries like Pakistan and Bangladesh. The region sits mainly on its own tectonic plate, the Indian Plate.",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Indian_subcontinent"
+   ],
+   "id": "scholarly:countries:0",
+   "role": "scholarly",
+   "lesson": "countries"
+  }
+ ]
+}

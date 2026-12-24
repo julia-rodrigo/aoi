@@ -1,0 +1,441 @@
+{
+ "file": "ex_gk_1",
+ "agreed": [
+  {
+   "id": "reference:organs:0",
+   "lesson": "organs",
+   "where": "beat 2",
+   "claim": "Anatomy texts commonly describe between 8 and 11 major organ systems",
+   "why": "Wikipedia and the OpenStax Anatomy & Physiology textbook both say there are 11 organ systems (the same 11 this beat lists). Neither supports a range that goes as low as 8.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Anatomy texts commonly describe about 11 major organ systems, such as circulatory, respiratory, digestive, nervous, skeletal, muscular, endocrine, urinary, reproductive, integumentary, and immune/lymphatic, though exact groupings vary by textbook.",
+     "fix_ja": "解剖学の本では、ふつう11くらいの主な器官系を説明するの。循環器系、呼吸器系、消化器系、神経系、骨格系、筋肉系、内分泌系、泌尿器系、生殖器系、外皮系、免疫とリンパ系みたいにね。分け方は本によって少し違うよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "OpenStax Anatomy & Physiology 2e says 'This book covers eleven distinct organ systems in the human body' and asks students to 'list the eleven organ systems'. That is the same 11 the beat lists. I found no official text that gives a count as low as 8. The fix and fix_ja ('about 11, groupings vary') are correct."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The OpenStax Anatomy & Physiology 2e textbook (Rice University) sets as a learning objective that students 'list the eleven organ systems of the human body', and these are the same 11 this beat lists. No academic source I found gives a count as low as 8. The fix and fix_ja are right, and the Japanese '8から11' must be changed too."
+    }
+   ]
+  },
+  {
+   "id": "reference:organs:1",
+   "lesson": "organs",
+   "where": "quiz 1",
+   "claim": "About 8 to 11, depending on how they are grouped",
+   "why": "The reference sources give 11 organ systems. Some books split the lymphatic system off, which makes about 12, but none give 8. The explanation repeats the same wording as beat 2.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "About 11, depending on how they are grouped",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same as beat 2. OpenStax gives eleven organ systems, so 'About 11, depending on how they are grouped' is right. The quiz 1 explanation repeats the 'between 8 and 11' wording, so it should get the corrected beat 2 text too."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "OpenStax gives eleven organ systems, and some texts split them a little differently (for example lymphatic versus immune), so 'About 11, depending on how they are grouped' is right. The quiz explanation repeats the beat 2 wording, so it should also get the beat 2 fix."
+    }
+   ]
+  },
+  {
+   "id": "reference:anatdir:0",
+   "lesson": "anatdir",
+   "where": "quiz 10",
+   "claim": "Dorsal is largely synonymous with posterior, referring to the back of the body, particularly for the hand and foot in human anatomical terminology.",
+   "why": "On the foot, the dorsal surface (dorsum) is the top, or upper side, of the foot, not the posterior side. Wikipedia defines dorsal as 'the back, or upper side', with the dorsum of the foot as its example. Merriam-Webster defines dorsum as 'the upper surface of an appendage or part'.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Dorsal is largely synonymous with posterior, referring to the back of the body. On the hand it means the back of the hand, but on the foot it means the top of the foot.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Dorsal usually means posterior, toward the back of the body. On the hand, the dorsal side is the back of the hand, but on the foot, the dorsal side is the top of the foot.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Dorsal is largely synonymous with posterior, meaning toward the back of the body. On the hand it means the back of the hand, and on the foot it means the top of the foot.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:contocean:0",
+   "lesson": "contocean",
+   "where": "ja 2",
+   "claim": "日本の学校では、六大陸って習うことが多いね。",
+   "why": "The Japanese adds a sentence that is not in the English text. The fact itself is correct: Japanese Wikipedia says the usual Japanese convention is the six continents Eurasia, Africa, North America, South America, Australia and Antarctica. Either add it to the English or remove it from the Japanese.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "The model commonly taught in English-speaking countries lists 7 continents: Africa, Antarctica, Asia, Australia, Europe, North America and South America. Other models combine Europe and Asia into Eurasia, or North and South America, giving 6. Japanese schools usually teach six continents, with Eurasia as one.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "The model commonly taught in English-speaking countries lists 7 continents: Africa, Antarctica, Asia, Australia, Europe, North America and South America. Other models combine Europe and Asia into Eurasia, or North and South America, giving 6. Schools in Japan usually teach six continents, with Eurasia as one.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "The model commonly taught in English-speaking countries lists 7 continents: Africa, Antarctica, Asia, Australia, Europe, North America and South America. Other models combine Europe and Asia into Eurasia, or North and South America, giving 6. Schools in Japan usually teach six continents.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:contocean:1",
+   "lesson": "contocean",
+   "where": "quiz 22",
+   "claim": "The Dead Sea lies on the border between Israel and Jordan",
+   "why": "Wikipedia describes the Dead Sea as bordered by Jordan to the east and by the West Bank and Israel to the west. Much of its western shore is in the West Bank, not Israel proper. Israel and Jordan is still the best answer among the choices, but the explanation is incomplete.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "The Dead Sea lies between Jordan to the east and Israel and the West Bank to the west, and is one of the saltiest bodies of water in the world.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "NASA's photojournal says the Dead Sea 'is located on the border between Jordan and Israel', so the original is a fair simplification and 'Israel and Jordan' is still the right answer. Its western shore does include the West Bank, though, so the fix is more complete and still accurate."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "The Dead Sea lies between Jordan to the east and Israel and the West Bank to the west. Its shore is the lowest land on Earth, and it is one of the saltiest bodies of water in the world.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:countries:0",
+   "lesson": "countries",
+   "where": "quiz 20",
+   "claim": "Russia spans 11 time zones across its continuous territory",
+   "why": "Russia has 11 time zones (UTC+2 to UTC+12), but the UTC+2 zone covers only Kaliningrad Oblast, which is a (semi-)exclave cut off from the rest of Russia. Russia's continuous territory spans 10 zones (UTC+3 to UTC+12). The question stem's 'across its continuous territory' has the same problem.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Russia has 11 time zones, from Kaliningrad in the west to Kamchatka in the east, the most of any country without counting overseas territories. France has even more (12) only when its overseas territories around the world are counted.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Russia's 2014 time law set 11 zones, from Kaliningrad (UTC+2) to Kamchatka (UTC+12). Kaliningrad is an exclave, so the continuous territory covers 10. The explanation fix is right. The question stem also says 'across its continuous territory ... the most of any country's mainland', and it needs the same change, e.g. 'Which country has 11 time zones, the most of any country if overseas territories are not counted?'"
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Russia's 11 zones run from UTC+2 to UTC+12, and UTC+2 covers only the Kaliningrad exclave, so the continuous territory spans 10 zones (UTC+3 to UTC+12). The fix for the explanation is right. The question stem has the same error and should be reworded too, for example: 'Which country has 11 time zones, the most of any country without counting overseas territories?'"
+    }
+   ]
+  },
+  {
+   "id": "official:anatdir:0",
+   "lesson": "anatdir",
+   "where": "quiz 10",
+   "claim": "Dorsal is largely synonymous with posterior, referring to the back of the body, particularly for the hand and foot in human anatomical terminology.",
+   "why": "OpenStax defines posterior (dorsal) as toward the back of the body, which fits the hand (the back of the hand). On the foot, though, the dorsal surface is the top: dorsiflexion 'moves the top of the foot toward the leg', and MedlinePlus puts the dorsalis pedis pulse on the 'top or inner side of the foot'. So dorsal does not mean posterior for the foot.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Dorsal is largely synonymous with posterior, referring to the back of the body. On the hand it means the back of the hand, but on the foot it means the top of the foot.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Dorsal usually means posterior, toward the back of the body. On the hand, the dorsal side is the back of the hand, but on the foot, the dorsal side is the top of the foot.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Dorsal is largely synonymous with posterior, meaning toward the back of the body. On the hand it means the back of the hand, and on the foot it means the top of the foot.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:contocean:0",
+   "lesson": "contocean",
+   "where": "ja 2",
+   "claim": "日本の学校では、六大陸って習うことが多いね。",
+   "why": "The Japanese has an extra sentence that is not in the English. The fact itself is right: MEXT's curriculum guidelines teach 六大陸 (Eurasia, Africa, North America, South America, Australia, Antarctica) and 三海洋. The English and Japanese just need to match.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "The model commonly taught in English-speaking countries lists 7 continents: Africa, Antarctica, Asia, Australia, Europe, North America and South America. Other models combine Europe and Asia into Eurasia, or North and South America, giving 6. Japanese schools usually teach six continents, with Eurasia as one.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "The model commonly taught in English-speaking countries lists 7 continents: Africa, Antarctica, Asia, Australia, Europe, North America and South America. Other models combine Europe and Asia into Eurasia, or North and South America, giving 6. Schools in Japan usually teach six continents, with Eurasia as one.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "The model commonly taught in English-speaking countries lists 7 continents: Africa, Antarctica, Asia, Australia, Europe, North America and South America. Other models combine Europe and Asia into Eurasia, or North and South America, giving 6. Schools in Japan usually teach six continents.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:anatdir:0",
+   "lesson": "anatdir",
+   "where": "quiz 10",
+   "claim": "Dorsal is largely synonymous with posterior, referring to the back of the body, particularly for the hand and foot in human anatomical terminology.",
+   "why": "Dorsal does mean posterior for the human trunk (OpenStax: 'Posterior (or dorsal)'). But on the foot, the dorsum is the top (upper) surface, not the back, so saying this holds 'particularly for the foot' is wrong. On the hand, dorsal means the back of the hand.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Dorsal is largely synonymous with posterior, referring to the back of the body. On the hand it means the back of the hand, but on the foot it means the top of the foot.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Dorsal usually means posterior, toward the back of the body. On the hand, the dorsal side is the back of the hand, but on the foot, the dorsal side is the top of the foot.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Dorsal is largely synonymous with posterior, meaning toward the back of the body. On the hand it means the back of the hand, and on the foot it means the top of the foot.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:contocean:0",
+   "lesson": "contocean",
+   "where": "ja 2",
+   "claim": "日本の学校では、六大陸って習うことが多いね。",
+   "why": "The Japanese adds a sentence that the English does not have (Japanese schools usually teach six continents). The fact itself is fine (Japan's six-continent model joins Europe and Asia into Eurasia), but the two versions do not say the same thing.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "The model commonly taught in English-speaking countries lists 7 continents: Africa, Antarctica, Asia, Australia, Europe, North America and South America. Other models combine Europe and Asia into Eurasia, or North and South America, giving 6. Japanese schools usually teach six continents, with Eurasia as one.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "The model commonly taught in English-speaking countries lists 7 continents: Africa, Antarctica, Asia, Australia, Europe, North America and South America. Other models combine Europe and Asia into Eurasia, or North and South America, giving 6. Schools in Japan usually teach six continents, with Eurasia as one.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "The model commonly taught in English-speaking countries lists 7 continents: Africa, Antarctica, Asia, Australia, Europe, North America and South America. Other models combine Europe and Asia into Eurasia, or North and South America, giving 6. Schools in Japan usually teach six continents.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:contocean:1",
+   "lesson": "contocean",
+   "where": "quiz 11",
+   "claim": "Which continent is located almost entirely in the Southern Hemisphere, between the Atlantic and Pacific Oceans?",
+   "why": "South America lies mostly, not almost entirely, in the Southern Hemisphere; a sizable part (Colombia, Venezuela, the Guianas, northern Brazil and Ecuador) is north of the equator. The explanation already says 'mostly'.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia describes South America as lying 'mostly in the Southern Hemisphere, with a considerably smaller portion in the Northern Hemisphere'. That is 'mostly', not 'almost entirely'. The fixed question matches the explanation."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Colombia, Venezuela, the Guianas and parts of Brazil and Ecuador lie north of the equator, so South America is 'mostly' rather than 'almost entirely' in the Southern Hemisphere. The fix also matches the explanation, which already says 'mostly'."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Which continent lies mostly in the Southern Hemisphere, between the Atlantic and Pacific Oceans?",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:contocean:2",
+   "lesson": "contocean",
+   "where": "quiz 22",
+   "claim": "The Dead Sea lies on the border between Israel and Jordan",
+   "why": "The Dead Sea is bordered by Jordan to the east and by the West Bank and Israel to the west, so 'between Israel and Jordan' leaves out the West Bank shore. 'Israel and Jordan' still works as the best answer choice. Also, the Dead Sea's shore is the lowest land point on Earth, not just 'one of the lowest'.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "The Dead Sea lies between Jordan to the east and Israel and the West Bank to the west, and is one of the saltiest bodies of water in the world.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "NASA calls the Dead Sea 'the lowest point on Earth' and 'the lowest spot on land', which supports 'lowest land on Earth' over 'one of the lowest'. It also calls the Dead Sea one of the saltiest bodies of water. NASA's wording for the border is 'between Jordan and Israel', and adding the West Bank is more complete and still accurate. The quiz stem's 'one of the lowest points' could likewise become 'the lowest point'."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "The Dead Sea lies between Jordan to the east and Israel and the West Bank to the west. Its shore is the lowest land on Earth, and it is one of the saltiest bodies of water in the world.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:countries:0",
+   "lesson": "countries",
+   "where": "quiz 15",
+   "claim": "India is often referred to as a subcontinent because of its large landmass and the distinct Indian Plate it sits on, somewhat separate from the rest of Asia.",
+   "why": "The 'Indian subcontinent' is a region of South Asia shared by several countries (India, Pakistan, Bangladesh, Nepal, Bhutan, Sri Lanka and others), sitting mainly on the Indian Plate. India makes up most of it and is loosely called 'the subcontinent', but the term is not for India alone.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia says the Indian subcontinent is a physiographic region of Asia, mainly on the Indian Plate, divided politically among Bangladesh, India and Pakistan (and others). Merriam-Webster defines a subcontinent as 'a major subdivision of a continent' and gives 'the Indian subcontinent' as its example. So the term names a region, not India alone, and the fix states this correctly."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "NASA describes the 'Indian subcontinent countries of Pakistan, India, Nepal, and Bhutan', and USGS says the Indian Plate supports the Indian peninsula, 'sometimes called the Indian subcontinent'. So the subcontinent is a region of several countries, not India alone, and the fix is accurate."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "India makes up most of the Indian subcontinent, a large region of South Asia that it shares with countries like Pakistan and Bangladesh. The region sits mainly on its own tectonic plate, the Indian Plate.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "id": "reference:countries:1",
+   "lesson": "countries",
+   "where": "quiz 9",
+   "claim": "Japan is an island nation consisting of four main islands and thousands of smaller ones",
+   "why": "English Wikipedia now lists five main islands (Hokkaido, Honshu, Shikoku, Kyushu and Okinawa). Japanese Wikipedia says Japan's 'mainland' is counted as 4 or 5 islands depending on whether Okinawa Island is included. The Geospatial Information Authority's 2023 count is 14,125 islands in total.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Japan is an island nation of four main islands, five if Okinawa Island is counted, and thousands of smaller ones, located off the eastern coast of mainland Asia.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The GSI's 2023 count found 14,125 islands. MLIT counts Honshu, Hokkaido, Shikoku, Kyushu and Okinawa Island as the main islands and treats the other 14,120 as remote islands. So 'four main islands, five if Okinawa Island is counted' is accurate."
+    },
+    {
+     "role": "scholarly",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "'Four main islands (Hokkaido, Honshu, Shikoku, Kyushu) and thousands of smaller ones' is the standard description in reference works and in National Geographic's country profile. Counting Okinawa as a fifth is an alternative, not a correction. The original claim is right. The fix is also true, but it is not needed."
+    }
+   ]
+  }
+ ]
+}

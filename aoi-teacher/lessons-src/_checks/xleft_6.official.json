@@ -1,0 +1,90 @@
+{
+ "file": "xleft_6",
+ "role": "official",
+ "lessons": {
+  "x_cells": {
+   "sources": [
+    "https://openstax.org/books/biology-2e/pages/4-1-studying-cells",
+    "https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells",
+    "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10523466/",
+    "https://en.wikipedia.org/wiki/Cell_theory"
+   ],
+   "flags": []
+  },
+  "x_dna": {
+   "sources": [
+    "https://medlineplus.gov/genetics/understanding/basics/dna/",
+    "https://medlineplus.gov/genetics/understanding/basics/howmanychromosomes/",
+    "https://medlineplus.gov/genetics/understanding/basics/gene/",
+    "https://medlineplus.gov/genetics/understanding/howgeneswork/makingprotein/",
+    "https://medlineplus.gov/genetics/understanding/inheritance/inheritancepatterns/",
+    "https://directorsblog.nih.gov/tag/tsa-seq/",
+    "https://en.wikipedia.org/wiki/Photo_51",
+    "https://en.wikipedia.org/wiki/Gregor_Mendel"
+   ],
+   "flags": [
+    {
+     "where": "visual 6",
+     "claim": "23 pairs: 22 matched pairs plus X and Y",
+     "verdict": "wrong",
+     "why": "MedlinePlus Genetics: the 23rd pair differs between the sexes; females usually have two X chromosomes and males one X and one Y. As a description of 'a human cell' in general, 'plus X and Y' only fits males (and contradicts beat 7 of the same lesson).",
+     "fix": "23 pairs: 22 matched pairs plus the sex pair (XX or XY)",
+     "fix_ja": "",
+     "sources": [
+      "https://medlineplus.gov/genetics/understanding/basics/howmanychromosomes/"
+     ]
+    },
+    {
+     "where": "visual 9",
+     "claim": "1860s: Mendel's pea experiments",
+     "verdict": "unclear",
+     "why": "Mendel's pea experiments ran from 1856 to 1863; he presented the results in 1865 and published them in 1866. So '1860s' only fits the end of the work and the publication.",
+     "fix": "1856-63: Mendel's pea experiments",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Gregor_Mendel"
+     ]
+    }
+   ]
+  },
+  "x_acids": {
+   "sources": [
+    "https://www.usgs.gov/special-topics/water-science-school/science/ph-and-water",
+    "https://www.epa.gov/goldkingmine/what-ph",
+    "https://www.epa.gov/caddis/ph",
+    "https://www.gov.uk/government/publications/sodium-hypochlorite-properties-incident-management-and-toxicology/sodium-hypochlorite-general-information",
+    "https://www.gov.uk/government/publications/sodium-hypochlorite-properties-incident-management-and-toxicology/sodium-hypochlorite-toxicological-overview",
+    "https://medlineplus.gov/ency/article/002488.htm",
+    "https://medlineplus.gov/ency/article/003855.htm",
+    "https://en.wikipedia.org/wiki/PH"
+   ],
+   "flags": []
+  },
+  "x_engines": {
+   "sources": [
+    "https://www.faa.gov/sites/faa.gov/files/09_phak_ch7.pdf",
+    "https://www.epa.gov/greenvehicles/electric-vehicle-myths",
+    "https://en.wikipedia.org/wiki/Compression_ratio",
+    "https://en.wikipedia.org/wiki/Nicolaus_Otto",
+    "https://en.wikipedia.org/wiki/Rudolf_Diesel",
+    "https://en.wikipedia.org/wiki/Frank_Whittle",
+    "https://en.wikipedia.org/wiki/Heinkel_He_178",
+    "https://en.wikipedia.org/wiki/Porsche_Taycan"
+   ],
+   "flags": [
+    {
+     "where": "ja 10",
+     "claim": "ジェットエンジンでは、圧縮機が空気を吸いこんでぎゅっと押し縮め、そこで燃料を燃やすの。",
+     "verdict": "unclear",
+     "why": "The FAA Pilot's Handbook (ch. 7) lists the sections as compressor, combustion chamber, turbine and exhaust: fuel burns in a combustion chamber after the compressor, not in the compressor. The Japanese 'そこで' (right there) reads as if the fuel burns inside the compressor, and the English 'fuel burns in it' is also ambiguous.",
+     "fix": "In a jet engine, a compressor sucks in and squeezes air, and then fuel burns in that air in a combustion chamber.",
+     "fix_ja": "ジェットエンジンでは、圧縮機が空気を吸いこんでぎゅっと押し縮めるの。そのあと燃焼室で、その空気に燃料をまぜて燃やすんだ。",
+     "sources": [
+      "https://www.faa.gov/sites/faa.gov/files/09_phak_ch7.pdf"
+     ]
+    }
+   ]
+  }
+ }
+}

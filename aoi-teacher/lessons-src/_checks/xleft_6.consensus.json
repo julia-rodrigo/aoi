@@ -1,0 +1,192 @@
+{
+ "file": "xleft_6",
+ "agreed": [
+  {
+   "id": "reference:x_dna:0",
+   "lesson": "x_dna",
+   "where": "visual 6",
+   "claim": "23 pairs: 22 matched pairs plus X and Y",
+   "why": "Only the male pattern is given. The 23rd pair is XX in females and XY in males (MedlinePlus; Kotobank: 男でXY，女でXX), and beat 7 itself says so, so this label reads as if every human cell has an X and a Y.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "23 pairs: 22 matched pairs plus XX or XY",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "23 pairs: 22 matched pairs plus the sex pair (XX or XY)",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "23 pairs: 22 matched pairs plus XX or XY",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:x_dna:0",
+   "lesson": "x_dna",
+   "where": "visual 6",
+   "claim": "23 pairs: 22 matched pairs plus X and Y",
+   "why": "MedlinePlus Genetics: the 23rd pair differs between the sexes; females usually have two X chromosomes and males one X and one Y. As a description of 'a human cell' in general, 'plus X and Y' only fits males (and contradicts beat 7 of the same lesson).",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "23 pairs: 22 matched pairs plus XX or XY",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "23 pairs: 22 matched pairs plus the sex pair (XX or XY)",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "23 pairs: 22 matched pairs plus XX or XY",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:x_dna:1",
+   "lesson": "x_dna",
+   "where": "visual 9",
+   "claim": "1860s: Mendel's pea experiments",
+   "why": "Mendel's pea experiments ran from 1856 to 1863; he presented the results in 1865 and published them in 1866. So '1860s' only fits the end of the work and the publication.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia (Gregor Mendel; Mendelian inheritance): between 1856 and 1863 Mendel grew and tested about 28,000 plants, mostly peas. He presented the results in 1865 and published them in 1866. So most of the experiments were done before the 1860s. Scholarly flagged the same claim, and both fixes are the same: change the timeline date cell from '1860s' to '1856-63' and keep the row text 'Mendel's pea experiments'."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "1856-63: Mendel's pea experiments",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "1856-63 | Mendel's pea experiments",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:x_engines:0",
+   "lesson": "x_engines",
+   "where": "ja 10",
+   "claim": "ジェットエンジンでは、圧縮機が空気を吸いこんでぎゅっと押し縮め、そこで燃料を燃やすの。",
+   "why": "The FAA Pilot's Handbook (ch. 7) lists the sections as compressor, combustion chamber, turbine and exhaust: fuel burns in a combustion chamber after the compressor, not in the compressor. The Japanese 'そこで' (right there) reads as if the fuel burns inside the compressor, and the English 'fuel burns in it' is also ambiguous.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia (Gas turbine): the compressor, the combustor and the turbine are separate parts that together make the engine core. Fuel burns in the combustor, which comes after the compressor. The Japanese 'そこで' points back to the compressor, so it says the wrong thing; the English 'fuel burns in it' is ambiguous. Visual 10 already says 'fuel burns in the air'. The proposed English and Japanese fixes are both right."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "In a jet engine, a compressor sucks in and squeezes air, and then fuel burns in that air in a combustion chamber.",
+     "fix_ja": "ジェットエンジンでは、圧縮機が空気を吸いこんでぎゅっと押し縮めるの。そのあと燃焼室で、その空気に燃料をまぜて燃やすんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "In a jet engine, a compressor sucks in and squeezes air, and then fuel burns in that air in a combustion chamber.",
+     "fix_ja": "ジェットエンジンでは、圧縮機が空気を吸いこんでぎゅっと押し縮めるの。そのあと燃焼室で、その空気に燃料をまぜて燃やすんだ。",
+     "why": "The compressed air from the compressor is heated by burning fuel in a separate combustion chamber, which comes before the turbine (Wikipedia Turbojet, with the FAA handbook cited by the flagging checker). 'そこで' reads as if the fuel burns inside the compressor, and the English 'in it' is vague. The fix is correct. If a lighter edit is wanted, ja could be '...押し縮め、そのあと燃焼室でその空気に燃料をまぜて燃やすの。'"
+    }
+   ]
+  },
+  {
+   "id": "scholarly:x_dna:0",
+   "lesson": "x_dna",
+   "where": "visual 6",
+   "claim": "23 pairs: 22 matched pairs plus X and Y",
+   "why": "The 23rd pair is the sex chromosomes, which are XX in most females and XY in most males (MedlinePlus Genetics; beat 7 of this lesson says the same). As written, the label suggests every human cell has an X and a Y.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "23 pairs: 22 matched pairs plus XX or XY",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "23 pairs: 22 matched pairs plus the sex pair (XX or XY)",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "23 pairs: 22 matched pairs plus XX or XY",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:x_dna:1",
+   "lesson": "x_dna",
+   "where": "visual 9",
+   "claim": "1860s | Mendel's pea experiments",
+   "why": "Mendel grew and crossed his pea plants between 1856 and 1863, so most of the work was done in the late 1850s. He reported the results in 1865 and published them in 1866. '1860s' fits the publication, not really the experiments.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same as official:x_dna:1: the experiments ran 1856-1863 and the paper came out in 1865/1866 (Wikipedia, Gregor Mendel and Mendelian inheritance). Both fixes are equally short; only the date cell needs to change, to '1856-63'."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "1856-63: Mendel's pea experiments",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "1856-63 | Mendel's pea experiments",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": []
+}

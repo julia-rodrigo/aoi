@@ -1,0 +1,64 @@
+{
+ "file": "xleft_6",
+ "role": "scholarly",
+ "flags": [
+  {
+   "where": "visual 6",
+   "claim": "23 pairs: 22 matched pairs plus X and Y",
+   "verdict": "unclear",
+   "why": "Only the male pattern is given. The 23rd pair is XX in females and XY in males (MedlinePlus; Kotobank: 男でXY，女でXX), and beat 7 itself says so, so this label reads as if every human cell has an X and a Y.",
+   "fix": "23 pairs: 22 matched pairs plus XX or XY",
+   "fix_ja": "",
+   "sources": [
+    "https://medlineplus.gov/genetics/understanding/basics/howmanychromosomes/",
+    "https://kotobank.jp/word/染色体",
+    "https://en.wikipedia.org/wiki/Karyotype"
+   ],
+   "id": "reference:x_dna:0",
+   "role": "reference",
+   "lesson": "x_dna"
+  },
+  {
+   "where": "visual 6",
+   "claim": "23 pairs: 22 matched pairs plus X and Y",
+   "verdict": "wrong",
+   "why": "MedlinePlus Genetics: the 23rd pair differs between the sexes; females usually have two X chromosomes and males one X and one Y. As a description of 'a human cell' in general, 'plus X and Y' only fits males (and contradicts beat 7 of the same lesson).",
+   "fix": "23 pairs: 22 matched pairs plus the sex pair (XX or XY)",
+   "fix_ja": "",
+   "sources": [
+    "https://medlineplus.gov/genetics/understanding/basics/howmanychromosomes/"
+   ],
+   "id": "official:x_dna:0",
+   "role": "official",
+   "lesson": "x_dna"
+  },
+  {
+   "where": "visual 9",
+   "claim": "1860s: Mendel's pea experiments",
+   "verdict": "unclear",
+   "why": "Mendel's pea experiments ran from 1856 to 1863; he presented the results in 1865 and published them in 1866. So '1860s' only fits the end of the work and the publication.",
+   "fix": "1856-63: Mendel's pea experiments",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gregor_Mendel"
+   ],
+   "id": "official:x_dna:1",
+   "role": "official",
+   "lesson": "x_dna"
+  },
+  {
+   "where": "ja 10",
+   "claim": "ジェットエンジンでは、圧縮機が空気を吸いこんでぎゅっと押し縮め、そこで燃料を燃やすの。",
+   "verdict": "unclear",
+   "why": "The FAA Pilot's Handbook (ch. 7) lists the sections as compressor, combustion chamber, turbine and exhaust: fuel burns in a combustion chamber after the compressor, not in the compressor. The Japanese 'そこで' (right there) reads as if the fuel burns inside the compressor, and the English 'fuel burns in it' is also ambiguous.",
+   "fix": "In a jet engine, a compressor sucks in and squeezes air, and then fuel burns in that air in a combustion chamber.",
+   "fix_ja": "ジェットエンジンでは、圧縮機が空気を吸いこんでぎゅっと押し縮めるの。そのあと燃焼室で、その空気に燃料をまぜて燃やすんだ。",
+   "sources": [
+    "https://www.faa.gov/sites/faa.gov/files/09_phak_ch7.pdf"
+   ],
+   "id": "official:x_engines:0",
+   "role": "official",
+   "lesson": "x_engines"
+  }
+ ]
+}

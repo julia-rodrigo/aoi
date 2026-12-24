@@ -1,0 +1,50 @@
+{
+ "file": "xleft_6",
+ "role": "official",
+ "flags": [
+  {
+   "where": "visual 6",
+   "claim": "23 pairs: 22 matched pairs plus X and Y",
+   "verdict": "unclear",
+   "why": "Only the male pattern is given. The 23rd pair is XX in females and XY in males (MedlinePlus; Kotobank: 男でXY，女でXX), and beat 7 itself says so, so this label reads as if every human cell has an X and a Y.",
+   "fix": "23 pairs: 22 matched pairs plus XX or XY",
+   "fix_ja": "",
+   "sources": [
+    "https://medlineplus.gov/genetics/understanding/basics/howmanychromosomes/",
+    "https://kotobank.jp/word/染色体",
+    "https://en.wikipedia.org/wiki/Karyotype"
+   ],
+   "id": "reference:x_dna:0",
+   "role": "reference",
+   "lesson": "x_dna"
+  },
+  {
+   "where": "visual 6",
+   "claim": "23 pairs: 22 matched pairs plus X and Y",
+   "verdict": "wrong",
+   "why": "The 23rd pair is the sex chromosomes, which are XX in most females and XY in most males (MedlinePlus Genetics; beat 7 of this lesson says the same). As written, the label suggests every human cell has an X and a Y.",
+   "fix": "23 pairs: 22 matched pairs plus XX or XY",
+   "fix_ja": "",
+   "sources": [
+    "https://medlineplus.gov/genetics/understanding/basics/howmanychromosomes/"
+   ],
+   "id": "scholarly:x_dna:0",
+   "role": "scholarly",
+   "lesson": "x_dna"
+  },
+  {
+   "where": "visual 9",
+   "claim": "1860s | Mendel's pea experiments",
+   "verdict": "unclear",
+   "why": "Mendel grew and crossed his pea plants between 1856 and 1863, so most of the work was done in the late 1850s. He reported the results in 1865 and published them in 1866. '1860s' fits the publication, not really the experiments.",
+   "fix": "1856-63 | Mendel's pea experiments",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gregor_Mendel"
+   ],
+   "id": "scholarly:x_dna:1",
+   "role": "scholarly",
+   "lesson": "x_dna"
+  }
+ ]
+}

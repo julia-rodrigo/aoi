@@ -11,7 +11,7 @@ TRAD = "Traditional Kyoto speech (どす, おす), as heard in old shops and tea
 YORU = "〜よる: Kansai for something someone does, often someone you don't like. Here: that sneaky wolf."
 OTA = "Kansai says 会うた (ōta) where standard says 会った (atta)."
 SHIMOTA = "〜てしもた: Kansai for 〜てしまった (ended up…)."
-KYOYA = "Kyoto often adds や before はる on verbs like 来る and 決める: 来やはる, 決めやはる. Osaka says 来はる, 決めはる."
+KYOYA = "Kyoto often adds や before はる on verbs like 来る and 決める: 来やはる, 決めやはる. Osaka usually says 来はる, 決めはる."
 TARU = "〜たる: Kansai for 〜てやる, doing something for someone."
 
 def V(en, sp, sc, op, oc, kp, kc, notes=None):
@@ -76,7 +76,7 @@ STORIES = [
      ("かぐや姫は[かぐやひめは] 月を[つきを] 見て、[みて] 泣いとってん。[ないとってん]", "Kaguya-hime wa tsuki o mite, naitotten"),
      "op",
      ("かぐや姫は[かぐやひめは] 月を[つきを] 見て、[みて] 泣いてはってん。[ないてはってん]", "Kaguya-hime wa tsuki o mite, naite hatten"),
-     {"oc": "〜とる: Osaka for 〜ている."}),
+     {"oc": "〜とる: a casual Osaka form of 〜ている (a bit rougher than 〜てる)."}),
    V("“I come from the capital on the Moon.”",
      ("「私は[わたしは] 月の[つきの] 都の[みやこの] 者です。」[ものです]", "“watashi wa tsuki no miyako no mono desu.”"),
      ("「私は[わたしは] 月の[つきの] 都の[みやこの] 者なの。」[ものなの]", "“watashi wa tsuki no miyako no mono na no.”"),
@@ -200,7 +200,7 @@ STORIES = [
      ("昔々、[むかしむかし] おばあさんが 川で[かわで] 洗濯[せんたく] しとってん。", "mukashi mukashi, obāsan ga kawa de sentaku shitotten"),
      "op",
      ("昔々、[むかしむかし] おばあさんが 川で[かわで] 洗濯[せんたく] してはってん。", "mukashi mukashi, obāsan ga kawa de sentaku shite hatten"),
-     {"op": HARU, "oc": "〜とる: Osaka for 〜ている."}),
+     {"op": HARU, "oc": "〜とる: a casual Osaka form of 〜ている (a bit rougher than 〜てる)."}),
    V("A huge peach came bobbing down the river, “donburako”.",
      ("大きな[おおきな] 桃が[ももが] どんぶらこと 流れてきました。[ながれてきました]", "ōkina momo ga donburako to nagarete kimashita"),
      ("大きな[おおきな] 桃が[ももが] どんぶらこと 流れてきた。[ながれてきた]", "ōkina momo ga donburako to nagarete kita"),
@@ -367,7 +367,7 @@ STORIES = [
            ["What did Otohime tell Tarō never to do?", ["Open the tamatebako", "Ride the turtle", "Eat the feast", "Go back home"], 0, "この箱は決して開けてはいけません."],
            ["海 means…", ["sea", "village", "box", "smoke"], 0, "海の底 = the bottom of the sea."],
            ["In Kansai, いじめたら あかん means…", ["you mustn't be mean to it", "let's be mean to it", "it's fine to be mean to it", "who was mean to it?"], 0, "あかん = no good; 〜たらあかん = you mustn't…"],
-           ["Kyoto says 決めやはりました, with や before はる. Osaka says…", ["決めはりました", "決めよりました", "決めどした", "決めへんかった"], 0, "Kyoto often says 来やはる, 決めやはる; Osaka says 来はる, 決めはる."]]},
+           ["Kyoto says 決めやはりました, with や before はる. Osaka says…", ["決めはりました", "決めよりました", "決めどした", "決めへんかった"], 0, "Kyoto often says 来やはる, 決めやはる; Osaka usually says 来はる, 決めはる."]]},
 
  {"id": "js_tsuru", "title": "The Crane's Return", "jp": "鶴の恩返し", "icon": "book", "kind": "story",
   "blurb": "A rescued crane comes back to repay a kindness.",
@@ -459,7 +459,7 @@ STORIES = [
      ("そこでは 一羽の[いちわの] 鶴が[つるが] 自分の[じぶんの] 羽[はね] ぬいて、 布[ぬの] 織っとってん。[おっとってん]", "soko de wa ichiwa no tsuru ga jibun no hane nuite, nuno ottotten"),
      "op",
      ("そこでは 一羽の[いちわの] 鶴が[つるが] 自分の[じぶんの] 羽[はね] ぬいて、 布[ぬの] 織ってはってん。[おってはってん]", "soko de wa ichiwa no tsuru ga jibun no hane nuite, nuno otte hatten"),
-     {"oc": "〜とる: Osaka for 〜ている."}),
+     {"oc": "〜とる: a casual Osaka form of 〜ている (a bit rougher than 〜てる)."}),
    V("“I am the crane you saved. Now that you have seen me, I can't stay here any more.”",
      ("「私は[わたしは] 助けてもらった[たすけてもらった] 鶴です。[つるです] 見られたので、[みられたので] もう ここには いられません。」", "“watashi wa tasukete moratta tsuru desu. mirareta node, mō koko ni wa iraremasen.”"),
      ("「私は[わたしは] 助けてもらった[たすけてもらった] 鶴なの。[つるなの] 見られたから、[みられたから] もう ここには いられない。」", "“watashi wa tasukete moratta tsuru na no. mirareta kara, mō koko ni wa irarenai.”"),

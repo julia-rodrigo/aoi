@@ -1,0 +1,193 @@
+{
+ "file": "jsnew_1",
+ "agreed": [
+  {
+   "id": "official:js_tsuru:0",
+   "lesson": "js_tsuru",
+   "where": "ja 11",
+   "claim": "〜とる: Osaka for 〜ている.",
+   "why": "Minor note wording. 近畿方言 says Osaka and Kyoto use both forms: 〜てる is the neutral one and 〜とる is a bit rough or looking-down (like おる next to いる). So 〜とる is real Osaka speech, but the note makes it sound like the only Osaka form. It also sits a little oddly on the sympathetic crane. Everything else checks out. The plot matches the usual telling: an old man frees a crane caught in a trap on a snowy day, a girl arrives that night lost in the snow, she asks for thread, says 'don't look', the cloth sells high, they peek, and she leaves. The readings are right (MEXT table: 鶴 つる, 羽 はね, 織 おる, 貧 まずしい, 乏 ボウ, 泊 とめる, 迷 まよう, 娘 むすめ). So are さかい as 'older' (近畿方言: から is now far more common in Kyoto and Osaka), もろた/買うて/言うて as Kansai ウ音便, Osaka けーへん and Kyoto きーひん for 来ない (大阪弁 and 京言葉 conjugation tables), おくれやす, and Kyoto 来やはる/見つけやはる against Osaka 来はる.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "〜とる: a casual Osaka form of 〜ている (a bit rougher than 〜てる).",
+     "fix_ja": "",
+     "why": "近畿方言 says that in Kyoto/Osaka (京阪) both 〜てる and 〜とる are used, with てる neutral and とる 'やや粗野で見下げた'. en Kansai dialect agrees (-teru vs -toru, same split as iru/oru). So 〜とる is real Osaka speech, but the note's 'Osaka for 〜ている' makes it sound like the only Osaka form. The proposed wording is accurate. The line 織っとってん itself can stay: en Kansai dialect says Kansai speakers use おる forms for friends, people below them and animals, and the speaker here is talking about a crane."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "〜とる: a casual Osaka form of 〜ている (a bit rougher than 〜てる).",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Note: '〜てる: Kansai for 〜ている. (〜とる is also heard, but it sounds rougher.)'",
+     "fix_ja": "そこでは 一羽の[いちわの] 鶴が[つるが] 自分の[じぶんの] 羽[はね] ぬいて、 布[ぬの] 織っててん。[おっててん] (… nuno ottetten)",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:js_urashima:0",
+   "lesson": "js_urashima",
+   "where": "beat 8",
+   "claim": "Kyoto often adds や before はる on verbs like 来る and 決める: 来やはる, 決めやはる. Osaka says 来はる, 決めはる.",
+   "why": "The Kyoto half is well supported: 京言葉 (citing Umegaki) says that in Kyoto, verbs other than godan verbs take はる through や (でやはる, きやはる, しやはる), and the en Kansai dialect table puts -yaharu as 'mainly Kyōto'. The Osaka half goes too far: 近畿方言 says 一段/カ変/サ変 verbs still sometimes take やはる across central Kinki (きやはった), and Yasui's study of Osaka Senba speech in 細雪 finds やはる on one-syllable stems (出やはる, 見やはる) but plain i/eはる on two-syllable stems. So Osaka 決めはる is right, but Osaka 来はる is only the usual form, not the only one. The Kyoto lines are also inconsistent: they use 決めやはる, 開けやはる, 見つけやはる but 助けはりました (line 3) and 迎えてくれはりました (line 6). Both kinds are heard in Kyoto, so this is fine as long as the note says 'often'. Quiz 5 (決める) is fine.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Kyoto often adds や before はる on verbs like 来る and 決める: 来やはる, 決めやはる. Osaka usually says 来はる, 決めはる.",
+     "fix_ja": "",
+     "why": "京言葉 (citing Umegaki 1949) gives the Kyoto rule: godan verbs take ア-row + はる, other verbs take 連用形 + や + はる (でやはる, きやはる, しやはる). 近畿方言 says ichidan/kahen/sahen verbs across central Kinki still sometimes take やはる (きやはった), and en Kansai dialect marks -yaharu as 'mainly Kyōto'. So 'Osaka says' is too absolute, and 'usually' is the right hedge. Quiz 5 still works with this wording."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Kyoto often adds や before はる on verbs like 来る and 決める: 来やはる, 決めやはる. Osaka usually says 来はる, 決めはる.",
+     "fix_ja": "",
+     "why": "The 近畿方言 article (citing Umegaki 1962) says ichidan, sahen and kahen verbs across central Kinki still sometimes take やはる (e.g. きやはった). So 'Osaka says 来はる' is too absolute, and 'usually' is the right fix. 京言葉 (citing Umegaki 1949 and Okumura 1962) supports the Kyoto half: 出やはる, 来やはる, しやはる. This is the shared KYOYA constant (stories.py line 14), so the fix also covers js_tsuru. The urashima quiz 5 explanation (line 370) repeats 'Osaka says 来はる, 決めはる' and should get the same 'usually'. I could not reach a NINJAL or other official dialect page from here (repository.ninjal.ac.jp is blocked), so this rests on the Wikipedia summaries of the standard dialect surveys."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Kyoto often adds や before はる on verbs like 来る and 決める: 来やはる, 決めやはる. Osaka usually says 来はる, 決めはる.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:js_tsuru:0",
+   "lesson": "js_tsuru",
+   "where": "ja 11",
+   "claim": "(Osaka casual) 布[ぬの] 織っとってん。 with the note '〜とる: Osaka for 〜ている.'",
+   "why": "近畿方言 says that in Kyoto and Osaka 〜てる is the neutral form and 〜とる is 'a little rough and looking down on' the person. 〜とる is the ordinary form further west (Kobe, Harima). 京言葉 calls 〜とる man-like. Calling 〜とる simply 'Osaka for 〜ている' leaves out this nuance, and the sympathetic crane does not fit the rough form. The Kyoto casual line already uses neutral 織ってはってん.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "fix-wrong",
+     "fix": "Keep the line 布 織っとってん. Change only the note: '〜とる: a casual Osaka form of 〜ている (a bit rougher than 〜てる).'",
+     "fix_ja": "",
+     "why": "The point about nuance is right (近畿方言: てる is neutral and とる a little rough in 京阪; 京言葉: とる is man-like). But the line itself is not wrong: en Kansai dialect says おる/とる forms are used for friends, people below the speaker and animals, and this is a casual line about a crane. The proposed note '〜てる: Kansai for 〜ている' would also mislead learners, because 〜てる is ordinary casual standard Japanese too, so it teaches nothing about Kansai. Fixing only the note (as in official:js_tsuru:0) keeps the dialect point and makes it accurate."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "〜とる: a casual Osaka form of 〜ている (a bit rougher than 〜てる).",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Note: '〜てる: Kansai for 〜ている. (〜とる is also heard, but it sounds rougher.)'",
+     "fix_ja": "そこでは 一羽の[いちわの] 鶴が[つるが] 自分の[じぶんの] 羽[はね] ぬいて、 布[ぬの] 織っててん。[おっててん] (… nuno ottetten)",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "id": "official:js_urashima:0",
+   "lesson": "js_urashima",
+   "where": "ja 3",
+   "claim": "太郎は 「いじめたら あきまへん。」て 言うて、 亀を 助けはりました。 / 太郎は 「いじめたら あかん。」て 言うて、 亀 助けはってん。 (Kyoto polite / Kyoto casual)",
+   "why": "Low priority, a consistency point rather than an error. 助ける is an ichidan verb. The story's own KYOYA note and quiz 5 teach that Kyoto puts や before はる on ichidan verbs (決めやはる, 開けやはる, 見つけやはる), and the 京言葉 description backs this: godan verbs take ア-row + はる (書かはる), other verbs take 連用形 + や + はる (でやはる, きやはる, しやはる). Plain 助けはる is still heard in Kyoto today (近畿方言 says Kyoto 'sometimes' keeps やはる), so it is not wrong. But in this line the Kyoto versions follow the Osaka pattern, which could confuse a learner who just learned the rule. Everything else checks out: the readings (MEXT on-kun table: 亀 かめ, 浦 うら, 漁 リョウ, 竜 リュウ, 宮 グウ, 城 ジョウ, 姫 ひめ, 浜 はま; 乙姫's おと is a name reading outside the table but correct), the plot (turtle saved, Ryūgū-jō, tamatebako, white smoke, old man, as in the NDL exhibition notes), さかい, もろた, けえへん/きいひん, and Kyoto sentence-final え (近畿方言: used by women in Kyoto and elsewhere).",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "助けはる is correct Kyoto speech. The en Kansai dialect conjugation table gives plain i/e-row + はる ('-haru in Kyōto': miharu, tabeharu, kiharu) next to -yaharu as a variant ('sometimes -yaharu except godan verbs, mainly Kyōto'), and 近畿方言 says ichidan verbs only 'sometimes' (することがある) take やはる. So 助けはりました / 助けはってん are not wrong, and the KYOYA note already says 'often'. 助けやはりました would also be correct if the writer wants the lines to match the note, but that is optional."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Tarō said, “You mustn't be mean to it,” and saved the turtle. (English unchanged; only the Kyoto Japanese.)",
+     "fix_ja": "Kyoto polite: 太郎は 「いじめたら あきまへん。」て 言うて、 亀を 助けやはりました。 (tasukeyaharimashita) / Kyoto casual: 太郎は 「いじめたら あかん。」て 言うて、 亀 助けやはってん。 (tasukeyahatten)",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Tarō said, “You mustn't be mean to it,” and saved the turtle. (English unchanged.)",
+     "fix_ja": "Kyoto polite: 太郎は 「いじめたら あきまへん。」て 言うて、 亀を 助けやはりました。 (tasukeyaharimashita) / Kyoto casual: 太郎は 「いじめたら あかん。」て 言うて、 亀 助けやはってん。 (tasukeyahatten)",
+     "why": "Not a hard error: 近畿方言 says ichidan, sa-hen and ka-hen verbs still 'sometimes' take やはる, so plain 助けはる is real Kansai speech. But 京言葉 gives the Kyoto pattern as godan ア-row + はる (書かはる) and every other verb as 連用形 + や + はる (でやはる, きやはる, しやはる). This story's own Kyoto lines use 決めやはる, 開けやはる and 見つけやはる, and the KYOYA note and quiz 5 teach that rule. So 助けやはる is correct and keeps the Kyoto lines consistent. The two Osaka lines (助けはりました, 助けてん) should stay as they are. Optionally add the KYOYA note to the kp/kc notes for this beat."
+    }
+   ]
+  },
+  {
+   "id": "scholarly:js_urashima:1",
+   "lesson": "js_urashima",
+   "where": "ja 1",
+   "claim": "(Osaka casual) 浦島太郎て いう 漁師が おってん。",
+   "why": "近畿方言 says that in Kyoto and Osaka, いる is the neutral (or better) verb for people and おる sounds 'a little rough and looking down on' the person (やや粗野で見下げた). It also says Osaka uses いてる a lot. Casual Osaka speakers do say おる, but for the kind hero the neutral いる/いてる fits better, and the writer is careful about nuance elsewhere (the よる note). Line 11 Osaka casual (竜宮城に おる 間に) has the same issue; いてる 間に would be neutral. The negative おらへん in line 10 is fine.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Our sources do say that in Kyoto/Osaka いる is neutral and おる a little rough (近畿方言), and that いてる is common in Osaka. But en Kansai dialect says the negative feeling is strongest for Kyoto women, and that おる is still used for friends and people below the speaker. It is avoided mainly for elders and people owed respect. The casual Osaka version is a friendly, unhonorific retelling (it already drops はる), and '〜いう漁師がおってん' is a natural casual Osaka story opening, not an error. The line 10 おらへん in the same story is the same form and was judged fine. いてん / いてる間に would also be correct and a little softer, so changing it is optional."
+    },
+    {
+     "role": "official",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "In casual Osaka speech, existential おる (おってん) is a common and natural way to narrate a folk tale. The register is already casual, and the hero is not being talked down to. 近畿方言 does call おる a bit rougher than いる in Kyoto and Osaka. But the same research (Hidaka, as summarised in search results) says that in central Kinki イル is used alongside オル, not instead of it. The 'downward' use applies mainly to the auxiliary 〜よる/〜おる, which the story already explains in its よる note. js_tsuru line 1 uses the same おってん for the old couple and was not flagged, so the story is consistent. The proposed fix also has a problem: its English 'fix' just repeats the original English line. いてん and いてる間に would be acceptable alternatives, but the original is not wrong."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Long, long ago, in a village by the sea, there lived a fisherman named Urashima Tarō.",
+     "fix_ja": "昔々、[むかしむかし] 海の[うみの] 近くの[ちかくの] 村に、[むらに] 浦島太郎て[うらしまたろうて] いう 漁師が[りょうしが] いてん。 (… ryōshi ga iten); line 11 oc: 竜宮城に[りゅうぐうじょうに] いてる 間に、[あいだに] … (Ryūgū-jō ni iteru aida ni …)",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:js_tsuru:1",
+   "lesson": "js_tsuru",
+   "where": "title",
+   "claim": "The Crane's Return",
+   "why": "恩返し means 'returning a kindness'. Scholarly English titles are 'Crane's Return of a Favor' (en Wikipedia, citing Seki Keigo) or 'The Grateful Crane'. On its own, 'The Crane's Return' sounds like the crane comes back, but the story ends with the crane never coming back (line 13). The blurb already explains the favour, so this is minor.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "en Wikipedia gives the literal sense as \"Crane's Return of a Favor\". 'The Crane's Return' is a short form of this that also fits the plot: the crane does come back to the old man as a young woman to repay him, and the blurb says so ('comes back to repay a kindness'). Leaving a story when it ends does not make the title false. The proposed title is accurate but clumsy. If a change is wanted, 'The Grateful Crane' is a common English title, but the current one is not wrong."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "The Crane's Return of a Favor",
+     "fix_ja": "",
+     "why": "'The Crane's Return' reads as 'the crane comes back', but the tale ends with the crane leaving for good. The Japanese government's Highlighting Japan magazine (gov-online.go.jp, Dec 2023) uses 'The Gratitude of the Crane'. English Wikipedia (citing Seki Keigo) glosses the title as 'Crane's Return of a Favor', and the Japan Society calls it 'The Grateful Crane'. The proposed fix is correct. 'The Grateful Crane' is a shorter, widely used alternative if the writer prefers it."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "The Crane's Return of a Favor",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "file": "xleft_4",
+ "role": "reference",
+ "flags": [
+  {
+   "where": "beat 4",
+   "claim": "The US site Ready.gov says about a gallon.",
+   "verdict": "unclear",
+   "why": "Ready.gov's 'one gallon per person per day' (about 3.8 L) is meant for drinking AND sanitation, while Japan's 3 L is drinking water only (the Kantei page lists washing/toilet water separately). Placed right after the drinking-water figure, and with 'も' in the Japanese, it reads as if both are the same drinking-water advice. (ready.gov could not be fetched directly from here; its wording was confirmed through search results.)",
+   "fix": "The US site Ready.gov says about a gallon (3.8 L) per person per day, for drinking and washing.",
+   "fix_ja": "アメリカ政府の防災サイト「レディー・ガブ」は、飲み水と衛生用をあわせて1人1日約1ガロン（約3.8リットル）をすすめているよ。",
+   "sources": [
+    "https://www.ready.gov/water",
+    "https://www.kantei.go.jp/jp/headline/bousai/sonae.html"
+   ],
+   "id": "official:x_bosai:0",
+   "role": "official",
+   "lesson": "x_bosai"
+  },
+  {
+   "where": "beat 9",
+   "claim": "Level 5 means disaster is already here.",
+   "verdict": "unclear",
+   "why": "The official definition of Level 5 (緊急安全確保) is that a disaster is already happening OR imminent (既に災害が発生又は切迫), and that safe evacuation may no longer be possible. 'Already here' leaves out 'imminent', and that is the reason for the rule 'leave by Level 4'. The rest of the beat (Level 3 elderly, Level 4 everyone, leave by Level 4) matches the current guidance, which still applies after JMA's new level-numbered warning names started on 29 May 2026.",
+   "fix": "Level 5 means disaster is happening or about to, and it may be too late to leave safely.",
+   "fix_ja": "レベル5は、災害がすでに起きているか今にも起きそうな状態で、安全に避難するのはむずかしいんだ。",
+   "sources": [
+    "https://www.kantei.go.jp/jp/headline/bousai/keihou.html",
+    "https://www.jma.go.jp/jma/kishou/know/bosai/keiho-update2026/index.html"
+   ],
+   "id": "official:x_bosai:1",
+   "role": "official",
+   "lesson": "x_bosai"
+  },
+  {
+   "where": "beat 2",
+   "claim": "Police don't check you came down, so tell family too.",
+   "verdict": "unclear",
+   "why": "Prefectural police pages say a tozan todoke is used to search and rescue if something goes wrong, and advise giving family a copy and contacting them after the descent (Gifu police describe family calling the police when a hiker did not report back). I found no official page that states outright that police never check descents, and some systems (e.g. online filing) do have descent reporting. The safe, supported point is that the plan alone does not tell anyone you are back.",
+   "fix": "A trip plan tells rescuers where to look, but it doesn't tell anyone you're back, so tell family too and call them when you're down.",
+   "fix_ja": "登山届は、もしものときにどこを探せばいいかを伝えるものだけど、下山したことまでは伝わらないんだ。だから家族にも計画を伝えて、下山したら連絡しようね。",
+   "sources": [
+    "https://www.pref.gifu.lg.jp/site/police/518354.html",
+    "https://www.police.pref.fukuoka.jp/data/open/cnt/3/4194/1/sangaku.pdf",
+    "https://www.mext.go.jp/sports/content/20210719-spt_kensport01-000016960_1.pdf"
+   ],
+   "id": "official:x_outsurv:0",
+   "role": "official",
+   "lesson": "x_outsurv"
+  },
+  {
+   "where": "quiz 5",
+   "claim": "Police don't check that you came down",
+   "verdict": "unclear",
+   "why": "Same issue as beat 2: official pages support 'the plan doesn't tell anyone you got back' rather than a flat statement about what police do.",
+   "fix": "The plan alone doesn't tell anyone you got back safely",
+   "fix_ja": "",
+   "sources": [
+    "https://www.pref.gifu.lg.jp/site/police/518354.html",
+    "https://www.police.pref.fukuoka.jp/data/open/cnt/3/4194/1/sangaku.pdf"
+   ],
+   "id": "official:x_outsurv:1",
+   "role": "official",
+   "lesson": "x_outsurv"
+  },
+  {
+   "where": "beat 8",
+   "claim": "a red screen that says 'Please stop' for groping on trains",
+   "verdict": "wrong",
+   "why": "Per the Tokyo Metropolitan Police Department, in the Digi Police anti-groping mode the screen turns red and SHOWS 'Chikan desu, tasukete kudasai' (This is a groper, please help) to people nearby, while a VOICE says 'Yamete kudasai' (Please stop). The 'Please stop' is spoken, not written on the screen. The Japanese beat already says it is a voice, so EN and JA also differ. (The keishicho site could not be fetched from here; this comes from search results quoting its pages and PDFs.)",
+   "fix": "Tokyo police's free Digi Police app has a loud alarm and an anti-groping mode: the screen turns red and asks people nearby for help, and a voice says 'Please stop'.",
+   "fix_ja": "警視庁の無料アプリ「デジポリス」には、大きな防犯ブザーと痴漢撃退機能があるよ。画面が赤くなって「痴漢です 助けてください」と周りに知らせ、「やめてください」という声も流れるんだ。",
+   "sources": [
+    "https://www.keishicho.metro.tokyo.lg.jp/kurashi/tokushu/furikome/digipolice.html",
+    "https://www.keishicho.metro.tokyo.lg.jp/kurashi/tokushu/furikome/digipolice.files/dig_police2024.pdf"
+   ],
+   "id": "official:x_psafe:0",
+   "role": "official",
+   "lesson": "x_psafe"
+  },
+  {
+   "where": "beat 6",
+   "claim": "Many coaches suggest holding about 20 to 30 seconds for a few sets before balancing freely.",
+   "verdict": "unclear",
+   "why": "No official or professional body I could reach (school PE guidance from Japanese prefectural boards of education, NHS, PubMed literature) gives a hold-time benchmark; national gymnastics federation pages were not reachable. The wall-walk / chest-to-wall stage itself is supported (school materials use 壁登り逆立ち as a step before 補助倒立). The figure is plausible coaching practice but cannot be confirmed from my kind of sources; keep it clearly as a rough target.",
+   "fix": "Work up to calm, steady holds, many coaches aim for roughly 20 to 30 seconds, for a few sets before balancing freely.",
+   "fix_ja": "",
+   "sources": [
+    "https://www.pref.chiba.lg.jp/kyouiku/taiiku/gakutai/jugyou/tenkai/documents/06kikai.pdf"
+   ],
+   "id": "official:x_hstand:0",
+   "role": "official",
+   "lesson": "x_hstand"
+  },
+  {
+   "where": "beat 8",
+   "claim": "Japan's oldest magic book dates from 1715.",
+   "verdict": "unclear",
+   "why": "The National Diet Library calls Shinsen Gijutsu (神仙戯術) Japan's oldest magic how-to book, and its catalogued copy is a reproduction of a 1715 (Shōtoku 5) printing. But other catalogues and scholarship date the first Japanese printing of Shinsen Gijutsu to 1696 (Genroku 9), and it is based on a Chinese text. So '1715' may be a later edition rather than the oldest date.",
+   "fix": "One of Japan's oldest magic books, Shinsen Gijutsu, was printed in the Edo period, around 1700.",
+   "fix_ja": "日本でもっとも古い手品の本のひとつ『神仙戯術』は、江戸時代の1700年ごろに出版されたんだ。",
+   "sources": [
+    "https://ndlsearch.ndl.go.jp/en/books/R100000002-I000001620640"
+   ],
+   "id": "official:x_magic:0",
+   "role": "official",
+   "lesson": "x_magic"
+  },
+  {
+   "where": "beat 9",
+   "claim": "Level 5 means disaster is already here.",
+   "verdict": "unclear",
+   "why": "In the Cabinet Office scheme (kept in the May 2026 revision), Level 5 (Emergency Safety Securing, 緊急安全確保) means a disaster is happening OR is imminent, and it is not always issued. Saying it only means the disaster 'is already here' undersells it and hides why you must not wait for it. The rest of the beat (Level 3 elderly leave, Level 4 everyone leaves, 'leave by Level 4') matches the official scheme. The visual label 'Level 5: disaster now' has the same issue.",
+   "fix": "Japan uses five alert levels. At Level 3, older people and anyone who needs help should leave. At Level 4, everyone in a danger area must evacuate. Level 5 means disaster is happening or about to, and it may not even be announced. Leave by Level 4.",
+   "fix_ja": "日本の警戒レベルは5段階。レベル3はお年寄りや助けが必要な人が避難、レベル4は危険な場所にいる全員が避難だよ。レベル5は災害がもう起きているか、今にも起きそうな状態で、出されないこともあるんだ。だから、レベル4までに必ず避難してね。",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/警戒レベル"
+   ],
+   "id": "scholarly:x_bosai:0",
+   "role": "scholarly",
+   "lesson": "x_bosai"
+  },
+  {
+   "where": "beat 8",
+   "claim": "a red screen that says 'Please stop' for groping on trains",
+   "verdict": "wrong",
+   "why": "Tokyo Metropolitan Police describe the anti-groping mode differently: when you tap it the screen turns red and the phone plays a spoken 'Yamete kudasai' ('Please stop'), even in silent mode. The words shown on screen are a separate message, 'I'm being groped, please help' (痴漢です 助けてください), for people who can't speak. The Japanese line (「やめてください」と声が出る赤い画面) is already correct; only the English is off.",
+   "fix": "Set up safety tools before you need them. Tokyo police's free Digi Police app has a loud alarm and an anti-groping mode: the screen turns red and the phone says 'Please stop' out loud. Phones also have Emergency SOS and location sharing.",
+   "fix_ja": "",
+   "sources": [
+    "https://www.keishicho.metro.tokyo.lg.jp/kurashi/tokushu/furikome/digipolice.html",
+    "https://www.keishicho.metro.tokyo.lg.jp/kurashi/higai/koramu2/koramu8.html"
+   ],
+   "id": "scholarly:x_psafe:0",
+   "role": "scholarly",
+   "lesson": "x_psafe"
+  },
+  {
+   "where": "beat 8",
+   "claim": "Japan's oldest magic book dates from 1715.",
+   "verdict": "unclear",
+   "why": "Japanese Wikipedia dates the oldest Japanese magic book, Shinsen Gejutsu (神仙戯術), to 1715. A peer-reviewed paper in the Journal of Chinese Studies (CUHK) and an antiquarian booksellers' (ABAA) description both date the Japanese edition, edited by Baba Nobutake, to Genroku 9 (1696), and call it the earliest known Japanese magic manual. The sources disagree, so a looser date is safer. The rest of the beat (the butterfly trick, the 1997 Agency for Cultural Affairs selection) checks out. I couldn't open the CUHK PDF itself (its host is blocked here), so the 1696 date comes from search-result text.",
+   "fix": "Japan's oldest known magic book was printed around 1700. A famous wazuma is the butterfly trick: a paper butterfly, fanned gently, flutters as if alive. In 1997 the Agency for Cultural Affairs listed wazuma as intangible heritage to be recorded.",
+   "fix_ja": "日本でいちばん古いとされる手品の本は、1700年ごろに出たものなんだ。有名な和妻に「蝶の曲」があって、紙の蝶を扇子でそっとあおぐと、生きているみたいに舞うんだよ。1997年には、文化庁が和妻を記録すべき無形文化財に選んだんだ。",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/手妻",
+    "https://www.cuhk.edu.hk/ics/journal/articles/v80p169.pdf",
+    "https://www.abaa.org/book/1131671926"
+   ],
+   "id": "scholarly:x_magic:0",
+   "role": "scholarly",
+   "lesson": "x_magic"
+  }
+ ]
+}

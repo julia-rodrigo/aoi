@@ -1,0 +1,182 @@
+{
+ "file": "xleft_4",
+ "role": "scholarly",
+ "flags": [
+  {
+   "where": "beat 4",
+   "claim": "The US site Ready.gov says about a gallon.",
+   "verdict": "unclear",
+   "why": "FEMA/Ready.gov's figure is one gallon per person per day for drinking AND sanitation, so set beside Japan's 3 L of drinking water it reads as if the US advises more drinking water. (ready.gov itself is blocked from this machine; the wording is checked through Wikipedia's quote of the FEMA kit list.)",
+   "fix": "The US site Ready.gov says one gallon (about 3.8 L), for drinking and washing.",
+   "fix_ja": "アメリカ政府の防災サイト「レディー・ガブ」は、飲み水と衛生用に1日約1ガロン（約3.8リットル）をすすめているよ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bug-out_bag"
+   ],
+   "id": "reference:x_bosai:0",
+   "role": "reference",
+   "lesson": "x_bosai"
+  },
+  {
+   "where": "beat 7",
+   "claim": "J-Alert is a satellite system",
+   "verdict": "unclear",
+   "why": "Wikipedia says J-Alert sends alerts over both ground lines and the Superbird-B3 satellite, so 'satellite system' leaves part out. It does reach loudspeakers, TV, radio, email and cell broadcast.",
+   "fix": "J-Alert uses satellites and ground lines to send urgent alerts like tsunami warnings to town loudspeakers, TV, radio and phones.",
+   "fix_ja": "Jアラートは人工衛星と地上の回線を使って、津波警報などの急ぎの情報を町のスピーカーやテレビ、ラジオ、スマホに一気に伝える仕組みなんだ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/J-Alert"
+   ],
+   "id": "reference:x_bosai:1",
+   "role": "reference",
+   "lesson": "x_bosai"
+  },
+  {
+   "where": "beat 9",
+   "claim": "Level 5 means disaster is already here.",
+   "verdict": "unclear",
+   "why": "Official definition of Level 5 (緊急安全確保) is 'disaster happening or imminent' (災害発生又は切迫). It is not always issued, so 'already here' is too narrow. 'Leave by Level 4' and Levels 3 and 4 are correct. The new May 2026 warning names (e.g. 危険警報) do not change the five evacuation levels.",
+   "fix": "Level 5 means disaster is happening or about to happen.",
+   "fix_ja": "レベル5は、災害がすでに起きているか、今にも起きそうな状態。",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/警戒レベル"
+   ],
+   "id": "reference:x_bosai:2",
+   "role": "reference",
+   "lesson": "x_bosai"
+  },
+  {
+   "where": "beat 8",
+   "claim": "a red screen that says 'Please stop' for groping on trains",
+   "verdict": "unclear",
+   "why": "No reference work covers Digi Police. The Tokyo police app guides (seen through search results only) say tapping the anti-groping screen turns it red and plays a voice saying 'やめてください' (Please stop). There is a separate text screen reading '痴漢です 助けてください'. The Japanese line (声が出る) is right; the English 'says' reads as written text.",
+   "fix": "Tokyo police's free Digi Police app has a loud alarm, and a red screen that plays a voice saying 'Please stop' for groping on trains.",
+   "fix_ja": "",
+   "sources": [
+    "https://www.keishicho.metro.tokyo.lg.jp/kurashi/tokushu/furikome/digipolice.files/dig_police2024_1.pdf"
+   ],
+   "id": "reference:x_psafe:0",
+   "role": "reference",
+   "lesson": "x_psafe"
+  },
+  {
+   "where": "beat 8",
+   "claim": "Japan's oldest magic book dates from 1715.",
+   "verdict": "unclear",
+   "why": "Japanese Wikipedia contradicts itself: the 手妻 article says 神仙戯術 came out in 1715, but the 奇術/手品 article gives 元禄10年 (1697). Bibliographic and scholarly records found through search give 元禄9年 (1696), Kyoto. 1715 looks like the death year of its editor, Baba Nobutake. The 1997 Agency for Cultural Affairs selection (記録作成等の措置を講ずべき無形文化財) and the butterfly trick are confirmed.",
+   "fix": "Japan's oldest known magic book, Shinsen Gijutsu, dates from the 1690s.",
+   "fix_ja": "日本でいちばん古い手品の本『神仙戯術』は、1690年代のものなんだ。",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/手妻",
+    "https://ja.wikipedia.org/wiki/奇術",
+    "https://www.cuhk.edu.hk/ics/journal/articles/v80p169.pdf"
+   ],
+   "id": "reference:x_magic:0",
+   "role": "reference",
+   "lesson": "x_magic"
+  },
+  {
+   "where": "beat 4",
+   "claim": "The US site Ready.gov says about a gallon.",
+   "verdict": "unclear",
+   "why": "Ready.gov's 'one gallon per person per day' (about 3.8 L) is meant for drinking AND sanitation, while Japan's 3 L is drinking water only (the Kantei page lists washing/toilet water separately). Placed right after the drinking-water figure, and with 'も' in the Japanese, it reads as if both are the same drinking-water advice. (ready.gov could not be fetched directly from here; its wording was confirmed through search results.)",
+   "fix": "The US site Ready.gov says about a gallon (3.8 L) per person per day, for drinking and washing.",
+   "fix_ja": "アメリカ政府の防災サイト「レディー・ガブ」は、飲み水と衛生用をあわせて1人1日約1ガロン（約3.8リットル）をすすめているよ。",
+   "sources": [
+    "https://www.ready.gov/water",
+    "https://www.kantei.go.jp/jp/headline/bousai/sonae.html"
+   ],
+   "id": "official:x_bosai:0",
+   "role": "official",
+   "lesson": "x_bosai"
+  },
+  {
+   "where": "beat 9",
+   "claim": "Level 5 means disaster is already here.",
+   "verdict": "unclear",
+   "why": "The official definition of Level 5 (緊急安全確保) is that a disaster is already happening OR imminent (既に災害が発生又は切迫), and that safe evacuation may no longer be possible. 'Already here' leaves out 'imminent', and that is the reason for the rule 'leave by Level 4'. The rest of the beat (Level 3 elderly, Level 4 everyone, leave by Level 4) matches the current guidance, which still applies after JMA's new level-numbered warning names started on 29 May 2026.",
+   "fix": "Level 5 means disaster is happening or about to, and it may be too late to leave safely.",
+   "fix_ja": "レベル5は、災害がすでに起きているか今にも起きそうな状態で、安全に避難するのはむずかしいんだ。",
+   "sources": [
+    "https://www.kantei.go.jp/jp/headline/bousai/keihou.html",
+    "https://www.jma.go.jp/jma/kishou/know/bosai/keiho-update2026/index.html"
+   ],
+   "id": "official:x_bosai:1",
+   "role": "official",
+   "lesson": "x_bosai"
+  },
+  {
+   "where": "beat 2",
+   "claim": "Police don't check you came down, so tell family too.",
+   "verdict": "unclear",
+   "why": "Prefectural police pages say a tozan todoke is used to search and rescue if something goes wrong, and advise giving family a copy and contacting them after the descent (Gifu police describe family calling the police when a hiker did not report back). I found no official page that states outright that police never check descents, and some systems (e.g. online filing) do have descent reporting. The safe, supported point is that the plan alone does not tell anyone you are back.",
+   "fix": "A trip plan tells rescuers where to look, but it doesn't tell anyone you're back, so tell family too and call them when you're down.",
+   "fix_ja": "登山届は、もしものときにどこを探せばいいかを伝えるものだけど、下山したことまでは伝わらないんだ。だから家族にも計画を伝えて、下山したら連絡しようね。",
+   "sources": [
+    "https://www.pref.gifu.lg.jp/site/police/518354.html",
+    "https://www.police.pref.fukuoka.jp/data/open/cnt/3/4194/1/sangaku.pdf",
+    "https://www.mext.go.jp/sports/content/20210719-spt_kensport01-000016960_1.pdf"
+   ],
+   "id": "official:x_outsurv:0",
+   "role": "official",
+   "lesson": "x_outsurv"
+  },
+  {
+   "where": "quiz 5",
+   "claim": "Police don't check that you came down",
+   "verdict": "unclear",
+   "why": "Same issue as beat 2: official pages support 'the plan doesn't tell anyone you got back' rather than a flat statement about what police do.",
+   "fix": "The plan alone doesn't tell anyone you got back safely",
+   "fix_ja": "",
+   "sources": [
+    "https://www.pref.gifu.lg.jp/site/police/518354.html",
+    "https://www.police.pref.fukuoka.jp/data/open/cnt/3/4194/1/sangaku.pdf"
+   ],
+   "id": "official:x_outsurv:1",
+   "role": "official",
+   "lesson": "x_outsurv"
+  },
+  {
+   "where": "beat 8",
+   "claim": "a red screen that says 'Please stop' for groping on trains",
+   "verdict": "wrong",
+   "why": "Per the Tokyo Metropolitan Police Department, in the Digi Police anti-groping mode the screen turns red and SHOWS 'Chikan desu, tasukete kudasai' (This is a groper, please help) to people nearby, while a VOICE says 'Yamete kudasai' (Please stop). The 'Please stop' is spoken, not written on the screen. The Japanese beat already says it is a voice, so EN and JA also differ. (The keishicho site could not be fetched from here; this comes from search results quoting its pages and PDFs.)",
+   "fix": "Tokyo police's free Digi Police app has a loud alarm and an anti-groping mode: the screen turns red and asks people nearby for help, and a voice says 'Please stop'.",
+   "fix_ja": "警視庁の無料アプリ「デジポリス」には、大きな防犯ブザーと痴漢撃退機能があるよ。画面が赤くなって「痴漢です 助けてください」と周りに知らせ、「やめてください」という声も流れるんだ。",
+   "sources": [
+    "https://www.keishicho.metro.tokyo.lg.jp/kurashi/tokushu/furikome/digipolice.html",
+    "https://www.keishicho.metro.tokyo.lg.jp/kurashi/tokushu/furikome/digipolice.files/dig_police2024.pdf"
+   ],
+   "id": "official:x_psafe:0",
+   "role": "official",
+   "lesson": "x_psafe"
+  },
+  {
+   "where": "beat 6",
+   "claim": "Many coaches suggest holding about 20 to 30 seconds for a few sets before balancing freely.",
+   "verdict": "unclear",
+   "why": "No official or professional body I could reach (school PE guidance from Japanese prefectural boards of education, NHS, PubMed literature) gives a hold-time benchmark; national gymnastics federation pages were not reachable. The wall-walk / chest-to-wall stage itself is supported (school materials use 壁登り逆立ち as a step before 補助倒立). The figure is plausible coaching practice but cannot be confirmed from my kind of sources; keep it clearly as a rough target.",
+   "fix": "Work up to calm, steady holds, many coaches aim for roughly 20 to 30 seconds, for a few sets before balancing freely.",
+   "fix_ja": "",
+   "sources": [
+    "https://www.pref.chiba.lg.jp/kyouiku/taiiku/gakutai/jugyou/tenkai/documents/06kikai.pdf"
+   ],
+   "id": "official:x_hstand:0",
+   "role": "official",
+   "lesson": "x_hstand"
+  },
+  {
+   "where": "beat 8",
+   "claim": "Japan's oldest magic book dates from 1715.",
+   "verdict": "unclear",
+   "why": "The National Diet Library calls Shinsen Gijutsu (神仙戯術) Japan's oldest magic how-to book, and its catalogued copy is a reproduction of a 1715 (Shōtoku 5) printing. But other catalogues and scholarship date the first Japanese printing of Shinsen Gijutsu to 1696 (Genroku 9), and it is based on a Chinese text. So '1715' may be a later edition rather than the oldest date.",
+   "fix": "One of Japan's oldest magic books, Shinsen Gijutsu, was printed in the Edo period, around 1700.",
+   "fix_ja": "日本でもっとも古い手品の本のひとつ『神仙戯術』は、江戸時代の1700年ごろに出版されたんだ。",
+   "sources": [
+    "https://ndlsearch.ndl.go.jp/en/books/R100000002-I000001620640"
+   ],
+   "id": "official:x_magic:0",
+   "role": "official",
+   "lesson": "x_magic"
+  }
+ ]
+}

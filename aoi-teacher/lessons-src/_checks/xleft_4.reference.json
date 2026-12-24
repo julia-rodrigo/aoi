@@ -1,0 +1,125 @@
+{
+ "file": "xleft_4",
+ "role": "reference",
+ "lessons": {
+  "x_bosai": {
+   "sources": [
+    "https://ja.wikipedia.org/wiki/防災庁",
+    "https://ja.wikipedia.org/wiki/防災の日",
+    "https://ja.wikipedia.org/wiki/警戒レベル",
+    "https://ja.wikipedia.org/wiki/災害用伝言ダイヤル",
+    "https://en.wikipedia.org/wiki/J-Alert",
+    "https://en.wikipedia.org/wiki/Earthquake_Early_Warning_(Japan)",
+    "https://en.wikipedia.org/wiki/Bug-out_bag",
+    "https://ja.wikipedia.org/wiki/非常持出袋",
+    "https://www.bousai.go.jp/kyoiku/hokenkyousai/jishin.html"
+   ],
+   "flags": [
+    {
+     "where": "beat 4",
+     "claim": "The US site Ready.gov says about a gallon.",
+     "verdict": "unclear",
+     "why": "FEMA/Ready.gov's figure is one gallon per person per day for drinking AND sanitation, so set beside Japan's 3 L of drinking water it reads as if the US advises more drinking water. (ready.gov itself is blocked from this machine; the wording is checked through Wikipedia's quote of the FEMA kit list.)",
+     "fix": "The US site Ready.gov says one gallon (about 3.8 L), for drinking and washing.",
+     "fix_ja": "アメリカ政府の防災サイト「レディー・ガブ」は、飲み水と衛生用に1日約1ガロン（約3.8リットル）をすすめているよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Bug-out_bag"
+     ]
+    },
+    {
+     "where": "beat 7",
+     "claim": "J-Alert is a satellite system",
+     "verdict": "unclear",
+     "why": "Wikipedia says J-Alert sends alerts over both ground lines and the Superbird-B3 satellite, so 'satellite system' leaves part out. It does reach loudspeakers, TV, radio, email and cell broadcast.",
+     "fix": "J-Alert uses satellites and ground lines to send urgent alerts like tsunami warnings to town loudspeakers, TV, radio and phones.",
+     "fix_ja": "Jアラートは人工衛星と地上の回線を使って、津波警報などの急ぎの情報を町のスピーカーやテレビ、ラジオ、スマホに一気に伝える仕組みなんだ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/J-Alert"
+     ]
+    },
+    {
+     "where": "beat 9",
+     "claim": "Level 5 means disaster is already here.",
+     "verdict": "unclear",
+     "why": "Official definition of Level 5 (緊急安全確保) is 'disaster happening or imminent' (災害発生又は切迫). It is not always issued, so 'already here' is too narrow. 'Leave by Level 4' and Levels 3 and 4 are correct. The new May 2026 warning names (e.g. 危険警報) do not change the five evacuation levels.",
+     "fix": "Level 5 means disaster is happening or about to happen.",
+     "fix_ja": "レベル5は、災害がすでに起きているか、今にも起きそうな状態。",
+     "sources": [
+      "https://ja.wikipedia.org/wiki/警戒レベル"
+     ]
+    }
+   ]
+  },
+  "x_outsurv": {
+   "sources": [
+    "https://www.nps.gov/articles/10essentials.htm",
+    "https://en.wikipedia.org/wiki/Rule_of_threes_(survival)",
+    "https://ja.wikipedia.org/wiki/登山届",
+    "https://en.wikipedia.org/wiki/Distress_signal",
+    "https://en.wikipedia.org/wiki/Alpine_distress_signal",
+    "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water",
+    "https://en.wikipedia.org/wiki/Boiling",
+    "https://en.wikipedia.org/wiki/Wilderness_survival"
+   ],
+   "flags": []
+  },
+  "x_psafe": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/112_(emergency_telephone_number)",
+    "https://en.wikipedia.org/wiki/999_(emergency_telephone_number)",
+    "https://ja.wikipedia.org/wiki/110番",
+    "https://ja.wikipedia.org/wiki/いかのおすし",
+    "https://ja.wikipedia.org/wiki/子ども110番の家",
+    "https://ja.wikipedia.org/wiki/軽犯罪法",
+    "https://en.wikipedia.org/wiki/De-escalation"
+   ],
+   "flags": [
+    {
+     "where": "beat 8",
+     "claim": "a red screen that says 'Please stop' for groping on trains",
+     "verdict": "unclear",
+     "why": "No reference work covers Digi Police. The Tokyo police app guides (seen through search results only) say tapping the anti-groping screen turns it red and plays a voice saying 'やめてください' (Please stop). There is a separate text screen reading '痴漢です 助けてください'. The Japanese line (声が出る) is right; the English 'says' reads as written text.",
+     "fix": "Tokyo police's free Digi Police app has a loud alarm, and a red screen that plays a voice saying 'Please stop' for groping on trains.",
+     "fix_ja": "",
+     "sources": [
+      "https://www.keishicho.metro.tokyo.lg.jp/kurashi/tokushu/furikome/digipolice.files/dig_police2024_1.pdf"
+     ]
+    }
+   ]
+  },
+  "x_hstand": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Handstand",
+    "https://ja.wikipedia.org/wiki/倒立",
+    "https://en.wikipedia.org/wiki/Adho_Mukha_Vrksasana"
+   ],
+   "flags": []
+  },
+  "x_magic": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harry_Houdini",
+    "https://en.wikipedia.org/wiki/The_Magic_Circle_(organisation)",
+    "https://ja.wikipedia.org/wiki/手妻",
+    "https://ja.wikipedia.org/wiki/奇術",
+    "https://en.wikipedia.org/wiki/Misdirection_(magic)",
+    "https://en.wikipedia.org/wiki/Forcing_(magic)",
+    "https://en.wikipedia.org/wiki/Palming"
+   ],
+   "flags": [
+    {
+     "where": "beat 8",
+     "claim": "Japan's oldest magic book dates from 1715.",
+     "verdict": "unclear",
+     "why": "Japanese Wikipedia contradicts itself: the 手妻 article says 神仙戯術 came out in 1715, but the 奇術/手品 article gives 元禄10年 (1697). Bibliographic and scholarly records found through search give 元禄9年 (1696), Kyoto. 1715 looks like the death year of its editor, Baba Nobutake. The 1997 Agency for Cultural Affairs selection (記録作成等の措置を講ずべき無形文化財) and the butterfly trick are confirmed.",
+     "fix": "Japan's oldest known magic book, Shinsen Gijutsu, dates from the 1690s.",
+     "fix_ja": "日本でいちばん古い手品の本『神仙戯術』は、1690年代のものなんだ。",
+     "sources": [
+      "https://ja.wikipedia.org/wiki/手妻",
+      "https://ja.wikipedia.org/wiki/奇術",
+      "https://www.cuhk.edu.hk/ics/journal/articles/v80p169.pdf"
+     ]
+    }
+   ]
+  }
+ }
+}

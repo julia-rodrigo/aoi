@@ -1,0 +1,1432 @@
+{
+ "file": "ex_sky_2",
+ "agreed": [
+  {
+   "id": "reference:sky_winter:0",
+   "lesson": "sky_winter",
+   "where": "quiz 1",
+   "claim": "Rigel, magnitude 0.2.",
+   "why": "Wikipedia gives Rigel's apparent magnitude as 0.13 (varying 0.05-0.18); ja.wikipedia also lists 0.13, which rounds to 0.1, not 0.2.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Rigel, magnitude about 0.1.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Rigel, magnitude about 0.1.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Rigel, magnitude about 0.1.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:sky_winter:1",
+   "lesson": "sky_winter",
+   "where": "beat 7",
+   "claim": "with Sirius, the brightest star in the whole night sky, as its nose",
+   "why": "Wikipedia's Canis Major article says Sirius marked the Great Dog's mouth on Bayer's star atlas; we could not find a reference work that puts it at the nose.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Orion's big hunting dog, with Sirius, the brightest star in the whole night sky, in its mouth.",
+     "fix_ja": "オリオンの大きな猟犬。口もとのシリウスは、夜空でいちばん明るい星だよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Ptolemy's Almagest lists Sirius as 'the star in the mouth' of the Dog, and Bayer's Uranometria draws it at the dog's mouth. 'Mouth' is the fix the classical sources support."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Orion's big hunting dog, with Sirius, the brightest star in the whole night sky, in its mouth.",
+     "fix_ja": "オリオンの大きな猟犬。口もとのシリウスは、夜空でいちばん明るい星だよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:sky_south:0",
+   "lesson": "sky_south",
+   "where": "beat 3",
+   "claim": "but you need to be in the Southern Hemisphere to see it",
+   "why": "Wikipedia: Crux is visible near the horizon from places at 25°N or less; ja.wikipedia: in Japan it can be seen from Okinawa and the Ogasawara Islands.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "but from Japan you can only see it low in the south from Okinawa or the Ogasawara Islands.",
+     "fix_ja": "でも日本では、沖縄や小笠原諸島まで行かないと見えないの。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "look for it on June evenings; you need to be in the Southern Hemisphere or far south, such as Okinawa, to see it.",
+     "fix_ja": "見ごろは6月の夜。南半球か、沖縄など日本のずっと南の島に行かないと見えないの。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Look for it on June evenings; it's best from the Southern Hemisphere, but you can glimpse it low in the south from tropical places like Japan's Yaeyama Islands.",
+     "fix_ja": "見ごろは6月の夜。南半球がいちばんよく見えるけど、八重山諸島のような南の島からも、南の低い空に見えるよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:sky_south:1",
+   "lesson": "sky_south",
+   "where": "beat 4",
+   "claim": "about 4.4 light years away",
+   "why": "Wikipedia gives 4.344 light years for Alpha Centauri AB (Proxima is about 4.25); ja.wikipedia says about 4.3 light years. That rounds to 4.3, not 4.4.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "about 4.3 light years away.",
+     "fix_ja": "およそ4.3光年先だよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "NASA's Scientific Visualization Studio says 'At 4.3 light-years away, Alpha Centauri A and B'. Other NASA pages say 'just over four light years'. Proxima is 4.25. 'About 4.3' matches the NASA figure."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Alpha Centauri AB is 4.344 ly away (Akeson et al. 2021, cited by Wikipedia) and Proxima, part of the same system, is 4.25 ly (NASA). 'About 4.3' fits both. The older 4.37 figure is still quoted, so 4.4 is a rounding issue, not a big error, but 4.3 is the better value."
+    }
+   ]
+  },
+  {
+   "id": "reference:sky_south:2",
+   "lesson": "sky_south",
+   "where": "beat 5",
+   "claim": "but you need to be in the Southern Hemisphere to see it",
+   "why": "Merriam-Webster: Canopus is not visible north of 37° latitude, so it can be seen further south. ja.wikipedia: from Japan Canopus can be seen south of southern Tohoku, and the northern edge of Carina is visible from mid-northern latitudes such as Japan.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "but from Japan you only see its northern edge, with Canopus just above the southern horizon.",
+     "fix_ja": "でも日本では北のはしだけ。カノープスが南の地平線すれすれに見えるよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "look for it on April evenings; from Japan, Canopus peeks just above the southern horizon, but the whole keel is best seen from the Southern Hemisphere.",
+     "fix_ja": "見ごろは4月の夜。日本でもカノープスは南の地平線すれすれに見えるけど、星座全体を見るなら南半球だよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Look for it on April evenings; it's best from the Southern Hemisphere, but Canopus peeks just above the southern horizon from southern and central Japan.",
+     "fix_ja": "見ごろは4月の夜。南半球がいちばんよく見えるけど、カノープスは西日本や関東などでも、南の地平線すれすれに見えるよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:sky_south:3",
+   "lesson": "sky_south",
+   "where": "beat 9",
+   "claim": "but you need to be in the Southern Hemisphere to see it",
+   "why": "Wikipedia: Norma's borders reach north to -42°, and the whole constellation is visible from south of 29°N. So it rises low in the south from Japan, and you can see all of it from Okinawa.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "but from Japan it stays very low in the south.",
+     "fix_ja": "でも日本からは、南の空のとても低いところにしか見えないの。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "This is beat 10 in the export (Norma). Norma reaches north to -42 degrees, so its northern part rises low in the south from all of Japan, and all of it can be seen south of 29 degrees N (Okinawa). 'Need to be in the Southern Hemisphere' is wrong, and the fix is fine."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Norma's borders run from -42.3 to -60.4 dec, and the whole constellation is visible south of 29 N (en.wikipedia), so it rises low in the south from Japan. Note: in the lesson file Norma is beat 10, not beat 9 (beat 9 is Triangulum Australe). Same flag as official:sky_south:3."
+    }
+   ]
+  },
+  {
+   "id": "reference:sky_south:4",
+   "lesson": "sky_south",
+   "where": "beat 10",
+   "claim": "but you need to be in the Southern Hemisphere to see it",
+   "why": "Wikipedia: Ara lies between -45.5° and -67.7°, with its brightest stars about -50° to -55°. ja.wikipedia says it is hard to see the whole of it from mid-latitudes such as Japan, which means part of it can be seen.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "but from Japan only its northern part rises low in the south.",
+     "fix_ja": "でも日本からは、北の部分が南の低い空に見えるだけなの。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "look for it on July evenings; it is best seen from the Southern Hemisphere, and from Japan only part of it rises low in the south.",
+     "fix_ja": "見ごろは7月の夜。よく見えるのは南半球で、日本では南の低い空に一部が見えるだけなの。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Look for it on July evenings; it's best from the Southern Hemisphere and sits low in the south from southern Japan.",
+     "fix_ja": "見ごろは7月の夜。南半球でよく見えるけど、日本の南の地方では南の低い空に見えるよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:sky_south:5",
+   "lesson": "sky_south",
+   "where": "beat 11",
+   "claim": "Its brightest star is Men.",
+   "why": "Wikipedia: in 2024 the IAU Working Group on Star Names approved the name Uridim for Alpha Lupi. 'Men' is only an old transliteration of a Chinese name given by R. H. Allen.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Lupus, the wolf. Its brightest star is Uridim.",
+     "fix_ja": "おおかみ座、オオカミの星座だよ。いちばん明るい星はウリディム。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "look for it on August evenings; it is best seen from the Southern Hemisphere, and from Japan only part of it rises low in the south.",
+     "fix_ja": "見ごろは8月の夜。よく見えるのは南半球で、日本では南の低い空に一部が見えるだけなの。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "en.wikipedia: the IAU Working Group on Star Names approved the name Uridim for Alpha Lupi on 12 September 2024. 'Men' is only R. H. Allen's rendering of the Chinese 南門. Uridim comes from the Sumerian UR.IDIM, also mentioned in ja.wikipedia's おおかみ座 history. Note: Lupus is beat 12 in the lesson file, not beat 11."
+    }
+   ]
+  },
+  {
+   "id": "reference:sky_south:6",
+   "lesson": "sky_south",
+   "where": "beat 12",
+   "claim": "but you need to be in the Southern Hemisphere to see it",
+   "why": "Wikipedia: Telescopium lies between -45° and -57° and the whole constellation is visible to observers south of 33°N. Its northern part rises above the southern horizon from most of Japan.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "but from Japan it only rises low in the southern sky.",
+     "fix_ja": "でも日本からは、南の低い空にしか見えないの。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Its brightest star is Alpha Lupi, named Uridim.",
+     "fix_ja": "いちばん明るい星はおおかみ座アルファ星、ウリディムだよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Its brightest star is Uridim (Alpha Lupi).",
+     "fix_ja": "いちばん明るい星はウリディム(おおかみ座アルファ星)。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:sky_south:7",
+   "lesson": "sky_south",
+   "where": "beat 14",
+   "claim": "Its brightest star is Persian.",
+   "why": "Wikipedia: Alpha Indi is only 'occasionally called the Persian', after the Chinese name for the constellation. It has no IAU-approved proper name.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Indus, the Indian. Its brightest star is Alpha Indi, sometimes called 'the Persian'.",
+     "fix_ja": "インディアン座、インディアンの星座だよ。いちばん明るい星はインディアン座アルファ星（「ペルシャ人」とよばれることもあるよ）。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "look for it on September evenings; it is best seen from the Southern Hemisphere, and from Japan only part of it rises low in the south.",
+     "fix_ja": "見ごろは9月の夜。よく見えるのは南半球で、日本では南の低い空に一部が見えるだけなの。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "en.wikipedia: Alpha Indi is 'occasionally called the Persian', after the Chinese name of the constellation (波斯). It is not an IAU-approved proper name, so the hedged wording is better. Note: Indus is beat 15 in the lesson file, not beat 14."
+    }
+   ]
+  },
+  {
+   "id": "reference:sky_south:8",
+   "lesson": "sky_south",
+   "where": "beat 14",
+   "claim": "but you need to be in the Southern Hemisphere to see it",
+   "why": "Wikipedia: Alpha Indi is at declination -47°, so it rises above the southern horizon from almost all of Japan (south of about 43°N). The constellation is wholly visible south of 15°N.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "but from Japan only its northern part rises low in the south.",
+     "fix_ja": "でも日本からは、北の部分が南の低い空に見えるだけなの。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "look for it on September evenings; it is best seen from the Southern Hemisphere, and from Japan only part of it rises low in the south.",
+     "fix_ja": "見ごろは9月の夜。よく見えるのは南半球で、日本では南の低い空に一部が見えるだけなの。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Alpha Indi is at dec about -47, so it rises above the southern horizon south of about 43 N, which covers almost all of Japan. Indus is fully visible only south of 15 N. Note: Indus is beat 15 in the lesson file, not beat 14. Same flag as official:sky_south:7."
+    }
+   ]
+  },
+  {
+   "id": "reference:sky_south:9",
+   "lesson": "sky_south",
+   "where": "quiz 2",
+   "claim": "Rigil Kentaurus, magnitude -0.0.",
+   "why": "Wikipedia: Rigil Kentaurus (Alpha Centauri A) is magnitude +0.01; to the naked eye it blends with Toliman, and the pair shines at -0.27. '-0.0' fits neither.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Rigil Kentaurus, magnitude about 0.0 (with its partner Toliman, -0.3).",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Rigil Kentaurus, magnitude 0.0.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Rigil Kentaurus, about magnitude 0; with its partner it shines as one star of magnitude -0.3.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:sky_pole:0",
+   "lesson": "sky_pole",
+   "where": "beat 10",
+   "claim": "but you need to be in the Southern Hemisphere to see it",
+   "why": "Wikipedia: Horologium's borders reach north to -39.6°, its brightest star Alpha Horologii is at about -42°, and the whole constellation is visible south of 23°N. So its northern part rises low in the south from Japan.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "but from Japan only its northern part rises low in the south.",
+     "fix_ja": "でも日本からは、北の部分が南の低い空に見えるだけなの。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "This is beat 11 in the export (Horologium). Horologium reaches north to about -40 degrees, and Alpha Horologii is at about -42 degrees, so its northern part rises low in the south from Japan. The fix is right."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Horologium's borders reach north to -39.6 dec, and the whole of it is visible south of 23 N (en.wikipedia), so its northern part rises low in the south from Japan. Note: Horologium is beat 11 in the lesson file, not beat 10 (beat 10 is Reticulum). Same flag as official:sky_pole:2."
+    }
+   ]
+  },
+  {
+   "id": "official:sky_winter:0",
+   "lesson": "sky_winter",
+   "where": "quiz 1",
+   "claim": "Rigel, magnitude 0.2.",
+   "why": "Rigel's apparent magnitude is about 0.13 (it varies between 0.05 and 0.18), which rounds to 0.1, not 0.2.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Rigel, magnitude about 0.1.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Rigel, magnitude about 0.1.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Rigel, magnitude about 0.1.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:sky_winter:1",
+   "lesson": "sky_winter",
+   "where": "ja 2",
+   "claim": "Winter constellations: 14 constellations.",
+   "why": "The Japanese line leaves out the lesson title and the constellation count that the English gives.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "冬の星座：14の星座。オリオンと二ひきの犬、おうし座、ふたご座、一年でいちばん明るい星たち。この星図の黄色い星座を、ひとつずつ見ていこう。",
+     "why": "The English beat 2 begins 'Winter constellations: 14 constellations.' and the ja leaves this out. The suggested ja adds it back. The English needs no change."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "(English is fine; only the Japanese needs the title and count)",
+     "fix_ja": "冬の星座：14の星座。オリオンと二ひきの犬、おうし座、ふたご座、一年でいちばん明るい星たち。この星図の黄色い星座を、ひとつずつ見ていこう。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "冬の星座、14の星座だよ。オリオンと二ひきの犬、おうし座、ふたご座、一年でいちばん明るい星たち。この星図の黄色い星座を、ひとつずつ見ていこう。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:sky_south:0",
+   "lesson": "sky_south",
+   "where": "beat 3",
+   "claim": "but you need to be in the Southern Hemisphere to see it",
+   "why": "The Southern Cross can be seen from north of the equator, e.g. Hawaii and Okinawa and the Yaeyama Islands in Japan (whole cross visible south of about 20-25 N).",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "but from Japan you can only see it low in the south from Okinawa or the Ogasawara Islands.",
+     "fix_ja": "でも日本では、沖縄や小笠原諸島まで行かないと見えないの。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "look for it on June evenings; you need to be in the Southern Hemisphere or far south, such as Okinawa, to see it.",
+     "fix_ja": "見ごろは6月の夜。南半球か、沖縄など日本のずっと南の島に行かないと見えないの。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Look for it on June evenings; it's best from the Southern Hemisphere, but you can glimpse it low in the south from tropical places like Japan's Yaeyama Islands.",
+     "fix_ja": "見ごろは6月の夜。南半球がいちばんよく見えるけど、八重山諸島のような南の島からも、南の低い空に見えるよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:sky_south:1",
+   "lesson": "sky_south",
+   "where": "beat 5",
+   "claim": "but you need to be in the Southern Hemisphere to see it",
+   "why": "Canopus (dec. -52.7) rises low in the south from Japan south of about 37 N (about 2 degrees up in Tokyo, about 10 in Naha), so Carina is not only a Southern Hemisphere sight.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "but from Japan you only see its northern edge, with Canopus just above the southern horizon.",
+     "fix_ja": "でも日本では北のはしだけ。カノープスが南の地平線すれすれに見えるよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "look for it on April evenings; from Japan, Canopus peeks just above the southern horizon, but the whole keel is best seen from the Southern Hemisphere.",
+     "fix_ja": "見ごろは4月の夜。日本でもカノープスは南の地平線すれすれに見えるけど、星座全体を見るなら南半球だよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Look for it on April evenings; it's best from the Southern Hemisphere, but Canopus peeks just above the southern horizon from southern and central Japan.",
+     "fix_ja": "見ごろは4月の夜。南半球がいちばんよく見えるけど、カノープスは西日本や関東などでも、南の地平線すれすれに見えるよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:sky_south:2",
+   "lesson": "sky_south",
+   "where": "beat 8",
+   "claim": "but you need to be in the Southern Hemisphere to see it",
+   "why": "The constellation's northern edge is at about -54, so part of it rises above the southern horizon from Japan; it is best seen from the Southern Hemisphere but is not limited to it.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia says Circinus can be seen from latitudes south of +30, and all of it only south of 30 N. Its northern edge is near -55, so from western and southern Japan only part of it rises, low in the south. The fix is fine."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "look for it on June evenings; it is best seen from the Southern Hemisphere, and from Japan only part of it rises low in the south.",
+     "fix_ja": "見ごろは6月の夜。よく見えるのは南半球で、日本では南の低い空に一部が見えるだけなの。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Look for it on June evenings; it's best from the Southern Hemisphere and stays very low or hidden from most of Japan.",
+     "fix_ja": "見ごろは6月の夜。南半球でよく見える星座で、日本の多くの場所ではとても低いか、見えないの。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:sky_south:3",
+   "lesson": "sky_south",
+   "where": "beat 10",
+   "claim": "but you need to be in the Southern Hemisphere to see it",
+   "why": "The constellation's northern edge is at about -42, so part of it rises above the southern horizon from Japan; it is best seen from the Southern Hemisphere but is not limited to it.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "but from Japan only its northern part rises low in the south.",
+     "fix_ja": "でも日本からは、北の部分が南の低い空に見えるだけなの。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "look for it on July evenings; it is best seen from the Southern Hemisphere, and from Japan only part of it rises low in the south.",
+     "fix_ja": "見ごろは7月の夜。よく見えるのは南半球で、日本では南の低い空に一部が見えるだけなの。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Look for it on July evenings; it's best from the Southern Hemisphere and sits low in the south from southern Japan.",
+     "fix_ja": "見ごろは7月の夜。南半球でよく見えるけど、日本の南の地方では南の低い空に見えるよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:sky_south:4",
+   "lesson": "sky_south",
+   "where": "beat 11",
+   "claim": "but you need to be in the Southern Hemisphere to see it",
+   "why": "The constellation's northern edge is at about -45, so part of it rises above the southern horizon from Japan; it is best seen from the Southern Hemisphere but is not limited to it.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Lupus, the wolf. Its brightest star is Uridim.",
+     "fix_ja": "おおかみ座、オオカミの星座だよ。いちばん明るい星はウリディム。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "look for it on August evenings; it is best seen from the Southern Hemisphere, and from Japan only part of it rises low in the south.",
+     "fix_ja": "見ごろは8月の夜。よく見えるのは南半球で、日本では南の低い空に一部が見えるだけなの。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Ara lies at dec -45.5 to -67.7 and is wholly visible south of 22 N; ja.wikipedia says the whole of it is hard to see from Japan, so part is visible. The fix is supported."
+    }
+   ]
+  },
+  {
+   "id": "official:sky_south:5",
+   "lesson": "sky_south",
+   "where": "beat 13",
+   "claim": "but you need to be in the Southern Hemisphere to see it",
+   "why": "The constellation's northern edge is at about -45; the whole constellation is visible from southern Kyushu, so part of it rises above the southern horizon from Japan; it is best seen from the Southern Hemisphere but is not limited to it.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "fix-wrong",
+     "fix": "look for it on August evenings, low in the south; it's best from the Southern Hemisphere, but all of it can be seen from southern Kyushu and Okinawa.",
+     "fix_ja": "見ごろは8月の夜、南の低い空だよ。南半球でよく見えるけど、九州南部や沖縄なら星座全体が見えるの。",
+     "why": "The claim is wrong, but 'from Japan only part of it rises' undersells it. Wikipedia says all of Telescopium can be seen south of 33 N, and ja.wikipedia says the whole of it can be seen from southern Kyushu southward. The flag's own 'why' says the same thing."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "look for it on August evenings; it is best seen from the Southern Hemisphere, and from Japan only part of it rises low in the south.",
+     "fix_ja": "見ごろは8月の夜。よく見えるのは南半球で、日本では南の低い空に一部が見えるだけなの。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Look for it on August evenings, low in the south; it's best from the Southern Hemisphere, but you can see it from southern Japan too.",
+     "fix_ja": "見ごろは8月の夜。南半球でよく見えるけど、九州や沖縄など日本の南の方でも、南の低い空に見えるよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:sky_south:6",
+   "lesson": "sky_south",
+   "where": "beat 14",
+   "claim": "but you need to be in the Southern Hemisphere to see it",
+   "why": "The constellation's northern edge is at about -57; part of it is visible from northern Kyushu and Shikoku, so part of it rises above the southern horizon from Japan; it is best seen from the Southern Hemisphere but is not limited to it.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Indus, the Indian. Its brightest star is Alpha Indi, sometimes called 'the Persian'.",
+     "fix_ja": "インディアン座、インディアンの星座だよ。いちばん明るい星はインディアン座アルファ星（「ペルシャ人」とよばれることもあるよ）。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "look for it on September evenings; it is best seen from the Southern Hemisphere, and from Japan only part of it rises low in the south.",
+     "fix_ja": "見ごろは9月の夜。よく見えるのは南半球で、日本では南の低い空に一部が見えるだけなの。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Pavo's northern border is near -56.6 dec, and its brightest star Peacock is at about -56.7, so it just rises from about 33 N southward (Kyushu, Shikoku and Okinawa). The 'Southern Hemisphere only' wording is too strong, and the fix is right."
+    }
+   ]
+  },
+  {
+   "id": "official:sky_south:7",
+   "lesson": "sky_south",
+   "where": "beat 15",
+   "claim": "but you need to be in the Southern Hemisphere to see it",
+   "why": "The constellation's northern edge is at about -45, so part of it rises from almost all of Japan, so part of it rises above the southern horizon from Japan; it is best seen from the Southern Hemisphere but is not limited to it.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Indus's northern edge is near -45, so part of it rises above the southern horizon from most of Japan. Wikipedia says all of it can be seen south of about 15 N. The fix is right."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "look for it on October evenings; it is best seen from the Southern Hemisphere, and from Japan only part of it rises low in the south.",
+     "fix_ja": "見ごろは10月の夜。よく見えるのは南半球で、日本では南の低い空に一部が見えるだけなの。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Its brightest star is Alpha Indi, sometimes called 'the Persian'.",
+     "fix_ja": "いちばん明るい星はインディアン座アルファ星。「ペルシャ人」とよばれることもあるよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:sky_south:8",
+   "lesson": "sky_south",
+   "where": "beat 12",
+   "claim": "Its brightest star is Men.",
+   "why": "The IAU Working Group on Star Names approved the name Uridim for Alpha Lupi on 12 September 2024. 'Men' came from R. H. Allen's book, garbling a Chinese name for an asterism.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "but from Japan it only rises low in the southern sky.",
+     "fix_ja": "でも日本からは、南の低い空にしか見えないの。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Its brightest star is Alpha Lupi, named Uridim.",
+     "fix_ja": "いちばん明るい星はおおかみ座アルファ星、ウリディムだよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Its brightest star is Uridim (Alpha Lupi).",
+     "fix_ja": "いちばん明るい星はウリディム(おおかみ座アルファ星)。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:sky_south:9",
+   "lesson": "sky_south",
+   "where": "beat 15",
+   "claim": "Its brightest star is Persian.",
+   "why": "'The Persian' is only an informal nickname for Alpha Indi (from the Chinese name of the constellation) and is not an IAU-approved star name.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia says Alpha Indi is only 'occasionally called the Persian', after the Chinese name for the constellation. It has no IAU proper name, so the fix is right."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Its brightest star is Alpha Indi, sometimes nicknamed 'the Persian'.",
+     "fix_ja": "いちばん明るい星はインディアン座アルファ星。「ペルシャ人」とよばれることもあるよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Its brightest star is Alpha Indi, sometimes called 'the Persian'.",
+     "fix_ja": "いちばん明るい星はインディアン座アルファ星。「ペルシャ人」とよばれることもあるよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:sky_south:10",
+   "lesson": "sky_south",
+   "where": "quiz 2",
+   "claim": "Rigil Kentaurus, magnitude -0.0.",
+   "why": "Rigil Kentaurus (Alpha Centauri A) is magnitude +0.01; '-0.0' is a confusing way to write it. Together with Alpha Centauri B the pair shines at about -0.27.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Rigil Kentaurus, magnitude about 0.0 (with its partner Toliman, -0.3).",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Rigil Kentaurus, magnitude 0.0.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Rigil Kentaurus, about magnitude 0; with its partner it shines as one star of magnitude -0.3.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:sky_south:11",
+   "lesson": "sky_south",
+   "where": "ja 2",
+   "claim": "The southern sky: 13 constellations.",
+   "why": "The Japanese line leaves out the lesson title and the constellation count that the English gives.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "南の空：13の星座。南十字、ケンタウルス座、大きなアルゴ船、南の天の川の星たち。この星図の黄色い星座を、ひとつずつ見ていこう。",
+     "why": "The ja for beat 2 leaves out 'The southern sky: 13 constellations.' The suggested ja adds it back. The English needs no change."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "(English is fine; only the Japanese needs the title and count)",
+     "fix_ja": "南の空：13の星座。南十字、ケンタウルス座、大きなアルゴ船、南の天の川の星たち。この星図の黄色い星座を、ひとつずつ見ていこう。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "南の空、13の星座だよ。南十字、ケンタウルス座、大きなアルゴ船、南の天の川の星たち。この星図の黄色い星座を、ひとつずつ見ていこう。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:sky_pole:0",
+   "lesson": "sky_pole",
+   "where": "beat 9",
+   "claim": "but you need to be in the Southern Hemisphere to see it",
+   "why": "The constellation's northern edge is at about -49, so part of it rises above the southern horizon from Japan; it is best seen from the Southern Hemisphere but is not limited to it.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Dorado is beat 8 in the export, not beat 9 (beat 9 is Pictor, which has no such clause). The claim is still wrong: Dorado's northern edge is near -49, so part of it rises from most of Japan. Wikipedia says all of it can be seen south of about 20 N. The fix is right."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "look for it on February evenings; it is best seen from the Southern Hemisphere, and from Japan only part of it rises low in the south.",
+     "fix_ja": "見ごろは2月の夜。よく見えるのは南半球で、日本では南の低い空に一部が見えるだけなの。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Dorado's northern border is about -48.8 dec, and the whole of it is visible south of 20 N (en.wikipedia), so its northern part rises low in the south from Japan. Note: Dorado is beat 8 in the lesson file, not beat 9 (beat 9 is Pictor, which has no such claim). The February month in the fix matches beat 8."
+    }
+   ]
+  },
+  {
+   "id": "official:sky_pole:1",
+   "lesson": "sky_pole",
+   "where": "beat 11",
+   "claim": "but you need to be in the Southern Hemisphere to see it",
+   "why": "The constellation's northern edge is at about -53; part of it is visible from Joetsu, Niigata, southward, so part of it rises above the southern horizon from Japan; it is best seen from the Southern Hemisphere but is not limited to it.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Reticulum is beat 10 in the export, not beat 11. Wikipedia gives its declination as -52.7 to -67.2, so part of it rises from Japan south of about 37 N, and all of it can be seen south of 23 N. The fix is right."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "look for it on January evenings; it is best seen from the Southern Hemisphere, and from Japan only part of it rises low in the south.",
+     "fix_ja": "見ごろは1月の夜。よく見えるのは南半球で、日本では南の低い空に一部が見えるだけなの。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Reticulum's borders run from about -52.7 to -67 dec, so its northern part rises just above the southern horizon from central and southern Japan (ja.wikipedia: from Joetsu southward). Note: Reticulum is beat 10 in the lesson file, not beat 11 (beat 11 is Horologium). The January month matches."
+    }
+   ]
+  },
+  {
+   "id": "official:sky_pole:2",
+   "lesson": "sky_pole",
+   "where": "beat 12",
+   "claim": "but you need to be in the Southern Hemisphere to see it",
+   "why": "The constellation's northern edge is at about -40, so part of it rises above the southern horizon from Japan; it is best seen from the Southern Hemisphere but is not limited to it.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Horologium is beat 11 in the export, not beat 12. Wikipedia gives its declination as -39.6 to -67.0 and says all of it can be seen south of 23 N, so its northern part rises low in the south from all of Japan. The fix is right."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "look for it on January evenings; it is best seen from the Southern Hemisphere, and from Japan only part of it rises low in the south.",
+     "fix_ja": "見ごろは1月の夜。よく見えるのは南半球で、日本では南の低い空に一部が見えるだけなの。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Horologium's borders reach north to -39.6 dec, and the whole of it is visible south of 23 N, so part of it rises from Japan. Note: Horologium is beat 11 in the lesson file, not beat 12 (beat 12 is Hydrus, whose stars near -60 to -80 are barely or not visible from Japan). Same flag as reference:sky_pole:0."
+    }
+   ]
+  },
+  {
+   "id": "official:sky_pole:3",
+   "lesson": "sky_pole",
+   "where": "ja 2",
+   "claim": "Around the South Pole: 12 constellations.",
+   "why": "The Japanese line leaves out the lesson title and the constellation count that the English gives.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "南極のまわり：12の星座。南極のまわりの暗い星座たちと、二つのマゼラン雲。この星図の黄色い星座を、ひとつずつ見ていこう。",
+     "why": "The ja for beat 2 leaves out 'Around the South Pole: 12 constellations.' The suggested ja adds it back."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "(English is fine; only the Japanese needs the title and count)",
+     "fix_ja": "南極のまわり：12の星座。南極のまわりの暗い星座たちと、二つのマゼラン雲。この星図の黄色い星座を、ひとつずつ見ていこう。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "南極のまわり、12の星座だよ。南極のまわりの暗い星座たちと、二つのマゼラン雲。この星図の黄色い星座を、ひとつずつ見ていこう。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:sky_winter:0",
+   "lesson": "sky_winter",
+   "where": "quiz 1",
+   "claim": "Rigel, magnitude 0.2.",
+   "why": "Rigel varies between about magnitude 0.05 and 0.18 and is usually given as 0.13, which rounds to 0.1, not 0.2.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Rigel, magnitude about 0.1.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Rigel, magnitude about 0.1.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Rigel, magnitude about 0.1.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:sky_winter:1",
+   "lesson": "sky_winter",
+   "where": "beat 7",
+   "claim": "with Sirius, the brightest star in the whole night sky, as its nose",
+   "why": "Ptolemy's catalogue and Bayer's Uranometria put Sirius in the Great Dog's mouth, not its nose. 'Nose' is a loose popular version.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Orion's big hunting dog, with Sirius, the brightest star in the whole night sky, in its mouth.",
+     "fix_ja": "オリオンの大きな猟犬。口もとのシリウスは、夜空でいちばん明るい星だよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Ptolemy and Bayer both put Sirius at the Great Dog's mouth. 'Nose' is a loose popular version."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Orion's big hunting dog, with Sirius, the brightest star in the whole night sky, in its mouth.",
+     "fix_ja": "オリオンの大きな猟犬。口もとのシリウスは、夜空でいちばん明るい星だよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:sky_winter:2",
+   "lesson": "sky_winter",
+   "where": "ja 2",
+   "claim": "Winter constellations: 14 constellations.",
+   "why": "The Japanese leaves out the count of 14 constellations that the English gives.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The ja for beat 2 leaves out the title and the count of 14 constellations. The suggested ja is right."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "(English is fine; only the Japanese needs the title and count)",
+     "fix_ja": "冬の星座：14の星座。オリオンと二ひきの犬、おうし座、ふたご座、一年でいちばん明るい星たち。この星図の黄色い星座を、ひとつずつ見ていこう。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "",
+     "fix_ja": "冬の星座、14の星座だよ。オリオンと二ひきの犬、おうし座、ふたご座、一年でいちばん明るい星たち。この星図の黄色い星座を、ひとつずつ見ていこう。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:sky_south:0",
+   "lesson": "sky_south",
+   "where": "beat 3",
+   "claim": "you need to be in the Southern Hemisphere to see it",
+   "why": "Crux is also visible low on the horizon from tropical northern latitudes (about 25 degrees N or less), including Japan's southern islands such as Ishigaki, in winter and spring.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "but from Japan you can only see it low in the south from Okinawa or the Ogasawara Islands.",
+     "fix_ja": "でも日本では、沖縄や小笠原諸島まで行かないと見えないの。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "look for it on June evenings; you need to be in the Southern Hemisphere or far south, such as Okinawa, to see it.",
+     "fix_ja": "見ごろは6月の夜。南半球か、沖縄など日本のずっと南の島に行かないと見えないの。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Look for it on June evenings; it's best from the Southern Hemisphere, but you can glimpse it low in the south from tropical places like Japan's Yaeyama Islands.",
+     "fix_ja": "見ごろは6月の夜。南半球がいちばんよく見えるけど、八重山諸島のような南の島からも、南の低い空に見えるよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:sky_south:1",
+   "lesson": "sky_south",
+   "where": "beat 5",
+   "claim": "you need to be in the Southern Hemisphere to see it",
+   "why": "Canopus, Carina's brightest star, can be seen as far north as about 37 degrees N. From much of Japan it shows up low on the southern horizon (Japanese names Mera-boshi and Roujin-sei). The whole constellation is visible south of about 20 degrees N.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "but from Japan you only see its northern edge, with Canopus just above the southern horizon.",
+     "fix_ja": "でも日本では北のはしだけ。カノープスが南の地平線すれすれに見えるよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "look for it on April evenings; from Japan, Canopus peeks just above the southern horizon, but the whole keel is best seen from the Southern Hemisphere.",
+     "fix_ja": "見ごろは4月の夜。日本でもカノープスは南の地平線すれすれに見えるけど、星座全体を見るなら南半球だよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Look for it on April evenings; it's best from the Southern Hemisphere, but Canopus peeks just above the southern horizon from southern and central Japan.",
+     "fix_ja": "見ごろは4月の夜。南半球がいちばんよく見えるけど、カノープスは西日本や関東などでも、南の地平線すれすれに見えるよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:sky_south:2",
+   "lesson": "sky_south",
+   "where": "beat 6",
+   "claim": "Its brightest star is Regor.",
+   "why": "Gamma Velorum is the brightest star in Vela, but 'Regor' is an informal modern nickname. Neither it nor the traditional name Suhail al Muhlif is IAU-approved, so Gamma Velorum is the brightest star with no official name.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia says Gamma Velorum has the traditional name Suhail al Muhlif and the modern name Regor, but neither is IAU-approved. So 'nicknamed Regor' is right."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Gamma Velorum is Vela's brightest star. I could not confirm that 'Regor' is an IAU-catalogued name (it is a modern nickname), so 'Gamma Velorum, nicknamed Regor' is the safer wording."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Its brightest star is Gamma Velorum, nicknamed Regor.",
+     "fix_ja": "いちばん明るい星は、ほ座ガンマ星。「レゴール」というあだ名もあるよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:sky_south:3",
+   "lesson": "sky_south",
+   "where": "beat 8",
+   "claim": "you need to be in the Southern Hemisphere to see it",
+   "why": "Reference sources say all of Circinus can be seen from south of about 30 degrees N, so tropical and subtropical northern observers (for example Okinawa) can see it too.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia says all of Circinus can be seen only south of 30 N, and it can be seen from +30 southward. From most of Japan it is very low or hidden, so the fix is right."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "look for it on June evenings; it is best seen from the Southern Hemisphere, and from Japan only part of it rises low in the south.",
+     "fix_ja": "見ごろは6月の夜。よく見えるのは南半球で、日本では南の低い空に一部が見えるだけなの。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Look for it on June evenings; it's best from the Southern Hemisphere and stays very low or hidden from most of Japan.",
+     "fix_ja": "見ごろは6月の夜。南半球でよく見える星座で、日本の多くの場所ではとても低いか、見えないの。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:sky_south:4",
+   "lesson": "sky_south",
+   "where": "beat 10",
+   "claim": "you need to be in the Southern Hemisphere to see it",
+   "why": "All of Norma can be seen from south of about 29 degrees N, which includes Okinawa and other subtropical northern places.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "but from Japan only its northern part rises low in the south.",
+     "fix_ja": "でも日本からは、北の部分が南の低い空に見えるだけなの。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "look for it on July evenings; it is best seen from the Southern Hemisphere, and from Japan only part of it rises low in the south.",
+     "fix_ja": "見ごろは7月の夜。よく見えるのは南半球で、日本では南の低い空に一部が見えるだけなの。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Look for it on July evenings; it's best from the Southern Hemisphere and sits low in the south from southern Japan.",
+     "fix_ja": "見ごろは7月の夜。南半球でよく見えるけど、日本の南の地方では南の低い空に見えるよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:sky_south:5",
+   "lesson": "sky_south",
+   "where": "beat 12",
+   "claim": "Its brightest star is Men.",
+   "why": "Alpha Lupi's IAU-approved proper name is Uridim. 'Men' is only Allen's old reading of a Chinese name, 'South Gate'.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "but from Japan it only rises low in the southern sky.",
+     "fix_ja": "でも日本からは、南の低い空にしか見えないの。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Its brightest star is Alpha Lupi, named Uridim.",
+     "fix_ja": "いちばん明るい星はおおかみ座アルファ星、ウリディムだよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Its brightest star is Uridim (Alpha Lupi).",
+     "fix_ja": "いちばん明るい星はウリディム(おおかみ座アルファ星)。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:sky_south:6",
+   "lesson": "sky_south",
+   "where": "beat 12",
+   "claim": "An ancient wolf, shown in old star maps being held by the Centaur.",
+   "why": "The ancient Greeks saw it as an unspecified wild beast (Therion) held or speared by the Centaur. It became a wolf only in later Latin translations of Ptolemy.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "but from Japan it only rises low in the southern sky.",
+     "fix_ja": "でも日本からは、南の低い空にしか見えないの。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Its brightest star is Alpha Lupi, named Uridim.",
+     "fix_ja": "いちばん明るい星はおおかみ座アルファ星、ウリディムだよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "An ancient constellation of a wild beast, later called a wolf, shown in old star maps being held by the Centaur.",
+     "fix_ja": "古くからある星座で、むかしはただの「けもの」とされ、のちにオオカミになったの。むかしの星図ではケンタウロスにつかまえられているよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:sky_south:7",
+   "lesson": "sky_south",
+   "where": "beat 13",
+   "claim": "you need to be in the Southern Hemisphere to see it",
+   "why": "All of Telescopium can be seen from south of about 33 degrees N, which includes Kyushu, Shikoku and Okinawa in Japan.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia says all of Telescopium can be seen south of 33 N, and ja.wikipedia says the whole of it can be seen from southern Kyushu southward. The fix is right."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "look for it on August evenings; it is best seen from the Southern Hemisphere, and from Japan only part of it rises low in the south.",
+     "fix_ja": "見ごろは8月の夜。よく見えるのは南半球で、日本では南の低い空に一部が見えるだけなの。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Look for it on August evenings, low in the south; it's best from the Southern Hemisphere, but you can see it from southern Japan too.",
+     "fix_ja": "見ごろは8月の夜。南半球でよく見えるけど、九州や沖縄など日本の南の方でも、南の低い空に見えるよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:sky_south:8",
+   "lesson": "sky_south",
+   "where": "beat 15",
+   "claim": "Its brightest star is Persian.",
+   "why": "Alpha Indi has no IAU-approved proper name. It is only occasionally called 'the Persian', after the Chinese name of its constellation.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia says Alpha Indi is only 'occasionally called the Persian' and has no IAU name. The fix is right."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "look for it on October evenings; it is best seen from the Southern Hemisphere, and from Japan only part of it rises low in the south.",
+     "fix_ja": "見ごろは10月の夜。よく見えるのは南半球で、日本では南の低い空に一部が見えるだけなの。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Its brightest star is Alpha Indi, sometimes called 'the Persian'.",
+     "fix_ja": "いちばん明るい星はインディアン座アルファ星。「ペルシャ人」とよばれることもあるよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:sky_south:9",
+   "lesson": "sky_south",
+   "where": "quiz 2",
+   "claim": "Rigil Kentaurus, magnitude -0.0.",
+   "why": "The IAU name Rigil Kentaurus belongs to Alpha Centauri A, which is magnitude 0.01. To the naked eye A and B look like one star of magnitude -0.27. '-0.0' is a confusing way to write either value.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Rigil Kentaurus, magnitude about 0.0 (with its partner Toliman, -0.3).",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Rigil Kentaurus, magnitude 0.0.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Rigil Kentaurus, about magnitude 0; with its partner it shines as one star of magnitude -0.3.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:sky_south:10",
+   "lesson": "sky_south",
+   "where": "ja 2",
+   "claim": "The southern sky: 13 constellations.",
+   "why": "The Japanese leaves out the count of 13 constellations that the English gives.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The ja for beat 2 leaves out the title and the count of 13 constellations. The suggested ja is right."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "(English is fine; only the Japanese needs the title and count)",
+     "fix_ja": "南の空：13の星座。南十字、ケンタウルス座、大きなアルゴ船、南の天の川の星たち。この星図の黄色い星座を、ひとつずつ見ていこう。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "",
+     "fix_ja": "南の空、13の星座だよ。南十字、ケンタウルス座、大きなアルゴ船、南の天の川の星たち。この星図の黄色い星座を、ひとつずつ見ていこう。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:sky_pole:0",
+   "lesson": "sky_pole",
+   "where": "ja 2",
+   "claim": "Around the South Pole: 12 constellations.",
+   "why": "The Japanese leaves out the count of 12 constellations that the English gives.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The ja for beat 2 leaves out the title and the count of 12 constellations. The suggested ja is right."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "(English is fine; only the Japanese needs the title and count)",
+     "fix_ja": "南極のまわり：12の星座。南極のまわりの暗い星座たちと、二つのマゼラン雲。この星図の黄色い星座を、ひとつずつ見ていこう。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "",
+     "fix_ja": "南極のまわり、12の星座だよ。南極のまわりの暗い星座たちと、二つのマゼラン雲。この星図の黄色い星座を、ひとつずつ見ていこう。",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": []
+}

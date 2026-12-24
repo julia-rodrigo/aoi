@@ -1,0 +1,74 @@
+{
+ "file": "xleft_10",
+ "role": "reference",
+ "answers": [
+  {
+   "id": "official:x_invest:0",
+   "vote": "agree",
+   "fix": "Cash is steady but grows slowly, bonds sit in the middle, and stocks have historically grown most over the long run but can drop the hardest. There's no guarantee.",
+   "fix_ja": "現金は安定してるけどふえにくい、債券はその中間、株はこれまで長い目で見ると一番ふえてきたけど、下がるときも一番大きくなりうるんだ。かならずふえるという保証はないよ。",
+   "why": "My own reference check flagged the same words (beat 4) with nearly the same fix. Reference sources treat stocks' higher long-run return as a past pattern, not a rule. Wikipedia's Equity premium puzzle article cites McQuarrie (2023), who finds stocks did not always beat bonds even over periods of several decades. Of the two fixes, this one (official) is the shorter, 163 characters against 167 for mine, and it is correct, so use it. 'Can drop the hardest' is also more careful than a flat 'drop the hardest'.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Equity_premium_puzzle",
+    "https://en.wikipedia.org/wiki/Diversification_(finance)",
+    "https://en.wikipedia.org/wiki/Index_fund"
+   ]
+  },
+  {
+   "id": "official:x_credit:0",
+   "vote": "agree",
+   "fix": "info line: 0570-078374",
+   "fix_ja": "",
+   "why": "ja.wikipedia (日本司法支援センター) says Hō Terasu's phone and office information service gives facts about legal systems and points callers to the right body. It says this is not a legal consultation on your own case. Legal aid (民事法律扶助, help paying lawyers' fees for people with low means) is a separate, means-tested service. So calling the number a 'legal aid line' overstates what it does. 'info line' is short and correct. 'legal info line' would also fit if a little more context is wanted.",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/日本司法支援センター",
+    "https://en.wikipedia.org/wiki/Legal_aid"
+   ]
+  },
+  {
+   "id": "scholarly:x_compound:0",
+   "vote": "disagree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "The sentence clearly says this is the rule-of-72 result ('By the rule of 72'), and 72/0.5 = 144 is exactly what the rule gives (Wikipedia's Rule of 72 table lists 144.000 for 0.5%). Beat 4 already tells learners 'It's only an approximation.' The exact figure, about 139 years, is in the same table, but the beat never claims to give it. If editors still want it, the shortest correct add-on is: 'By the rule of 72, that's about 144 years to double (really about 139).'",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rule_of_72",
+    "https://www.merriam-webster.com/dictionary/compound%20interest"
+   ]
+  },
+  {
+   "id": "scholarly:x_compound:1",
+   "vote": "agree",
+   "fix": "big: \"~140\", label: \"years to double at 0.5%\"",
+   "fix_ja": "",
+   "why": "The stat card shows 144 as a bare fact, with nothing saying it is a rule-of-72 estimate. Wikipedia's Rule of 72 table gives the exact doubling time at 0.5% as 138.976 years with yearly compounding, and about 138.6 (rule of 69.3) with near-continuous compounding, as with daily-calculated Japanese deposit interest. '~140' is short, is right under either kind of compounding, and still matches the beat's '144 by the rule of 72'.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rule_of_72",
+    "https://en.wikipedia.org/wiki/Compound_interest"
+   ]
+  },
+  {
+   "id": "scholarly:x_invest:0",
+   "vote": "agree",
+   "fix": "Vanguard's 1976 fund made them popular",
+   "fix_ja": "",
+   "why": "Wikipedia's own articles disagree. Its Index fund article (citing a Wiley portfolio-management book) names the Qualidex Fund (1970) as the first open-end index fund for retail investors. Its Vanguard Group article credits Bogle's 1975/76 fund as the first for individual investors, and notes that Rex Sinquefield is also credited. Because 'first' is disputed, the label is unclear. This fix is correct. A shorter label that drops the 'first' claim, such as 'Vanguard fund: 1976', would fit the card better, since the other facts are about 20 characters.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Index_fund",
+    "https://en.wikipedia.org/wiki/The_Vanguard_Group"
+   ]
+  },
+  {
+   "id": "scholarly:x_invest:1",
+   "vote": "agree",
+   "fix": "Diversify: don't put all your eggs in one basket. Spread money across many companies, countries and types of assets. Spread it over time, too: investing a fixed amount every month buys more units when prices are low and fewer when high. Spreading out lowers the damage one bad choice can do, but it can't stop the whole market from falling.",
+   "fix_ja": "分散しよう。卵を1つのかごに盛らない、ってことだよ。たくさんの会社や国、いろいろな種類の資産にお金を分けるんだ。時間も分けよう。毎月同じ額を投資すると、安いときには多く、高いときには少なく買えるんだよ。分散すると1つの失敗のダメージは小さくなるけど、市場全体が下がるのはふせげないんだ。",
+   "why": "The facts in the beat are right, but the added limit is what reference sources stress. Wikipedia's Diversification (finance) article separates diversifiable (company-specific) risk from non-diversifiable systematic or market risk. It also says diversification narrows the range of outcomes but does not by itself raise expected returns. Without that sentence, the beat can read as a safety promise. The added sentence is accurate and short, and the Japanese matches it.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Diversification_(finance)",
+    "https://en.wikipedia.org/wiki/Dollar_cost_averaging",
+    "https://en.wikipedia.org/wiki/Systematic_risk"
+   ]
+  }
+ ]
+}

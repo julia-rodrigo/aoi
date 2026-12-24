@@ -1,0 +1,138 @@
+{
+ "file": "xleft_10",
+ "role": "official",
+ "flags": [
+  {
+   "where": "beat 9",
+   "claim": "Make it automatic. Pay yourself first with a monthly transfer on payday",
+   "verdict": "unclear",
+   "why": "This is not a factual error. The product names are correct (積立定期預金, 財形貯蓄 is a payroll-deduction savings plan through an employer, per ja.wikipedia 財形貯蓄). But the beat tells the learner directly what to do, and the brief says money lessons must not read as personal advice. Describing what many savers do keeps the same facts.",
+   "fix": "Many savers make it automatic: a fixed monthly transfer on payday, such as a tsumitate time deposit at a bank or a zaikei savings plan through work. Small amounts, plus time, plus interest, can add up.",
+   "fix_ja": "多くの人は、貯金を自動にしているよ。給料日に毎月決まった額を移す方法で、銀行の積立定期預金や、会社の財形貯蓄などがあるんだ。少しずつでも、時間と利息が合わさると大きくなることがあるよ。",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/財形貯蓄",
+    "https://www.merriam-webster.com/dictionary/compound%20interest"
+   ],
+   "id": "reference:x_compound:0",
+   "role": "reference",
+   "lesson": "x_compound"
+  },
+  {
+   "where": "beat 4",
+   "claim": "stocks can grow most over the long run but drop the hardest",
+   "verdict": "unclear",
+   "why": "As a general description of the past this is accepted. But in a lesson for beginners, 'can grow most over the long run' reads close to a promise that holding stocks long enough pays off. Reference sources describe this only as a historical tendency, with no guarantee. Saying it is history, not a promise, fits the brief to flag anything that reads as a promise of returns.",
+   "fix": "Cash is steady but grows slowly, bonds sit in the middle, and stocks have historically grown the most over long periods but drop the hardest. The past is no guarantee.",
+   "fix_ja": "現金は安定してるけどふえにくい、債券はその中間、株はこれまで長い期間で見ると一番ふえてきたけど、下がるときも一番大きいんだ。でも、過去と同じになる保証はないよ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Index_fund",
+    "https://www.merriam-webster.com/dictionary/mutual%20fund"
+   ],
+   "id": "reference:x_invest:0",
+   "role": "reference",
+   "lesson": "x_invest"
+  },
+  {
+   "where": "beat 7",
+   "claim": "then jumped back the next day. Panic selling locks in losses, so invest only money you won't need soon.",
+   "verdict": "unclear",
+   "why": "The figures are right. On 5 Aug 2024 the Nikkei fell 4,451.28 points (-12.40%), its record one-day point drop and still the record in 2026. On 6 Aug it rose 10.23% (ja.wikipedia 日経平均株価). But putting this record bounce next to 'panic selling locks in losses' suggests that holding on through a crash makes losses come back, and soon. Recoveries are not guaranteed and can take years: the 1989 peak was not passed again until 2024 (same article). 'Invest only money you won't need soon' is also direct advice.",
+   "fix": "Think long term. Markets sometimes crash: on 5 August 2024 the Nikkei 225 fell about 12% in one day, its biggest point drop ever, and bounced back the next day. Recoveries are not always that fast; after 1989 it took 34 years to reach a new high. That's why money needed soon is usually kept out of investments.",
+   "fix_ja": "長い目で見よう。市場はときどき大きく下がるよ。2024年8月5日、日経平均は1日で約12%下がって、下げ幅は過去最大だったけど、次の日には大きく戻したんだ。でも、いつもこんなに早く戻るとはかぎらないよ。1989年のあとは、最高値をこえるまで34年かかったんだ。だから、すぐ使うお金はふつう投資に回さないんだよ。",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/日経平均株価"
+   ],
+   "id": "reference:x_invest:1",
+   "role": "reference",
+   "lesson": "x_invest"
+  },
+  {
+   "where": "beat 3",
+   "claim": "In Japan, revolving rates are often around 15% a year",
+   "verdict": "unclear",
+   "why": "15.0% was long the usual figure, but it is no longer the clear norm in late 2026. Search-result text from card companies' pages shows SMBC Card's ribo rate for new members at 18.0% (15.0% only for cards set up before 30 March 2026), Rakuten Card at 17.64% for most cards (15.00% only for Premium/Black), and MUFG NICOS at 18.00%. (Card-company sites are blocked here, so these are from search-result text.) The ¥300,000-at-15% example in beat 4 still works as a worked example. The payoff figures (about ¥78,000 over 38 months; about ¥258,000 over 112 months) are correct at 15%/12 a month.",
+   "fix": "In Japan, revolving rates are usually about 15% to 18% a year; in the US, card rates are often over 20%.",
+   "fix_ja": "日本のリボ払いは年15%から18%くらいのことが多くて、アメリカのカードは20%をこえることも多いんだよ。",
+   "sources": [
+    "https://www.smbc-card.com/nyukai/pop/rev_riyou_smbc.jsp",
+    "https://www.rakuten-card.co.jp/adjustment/service/",
+    "https://www.cr.mufg.jp/nicos/service/payment/revo/"
+   ],
+   "id": "reference:x_credit:0",
+   "role": "reference",
+   "lesson": "x_credit"
+  },
+  {
+   "where": "visual 3",
+   "claim": "Card revolving, Japan ... ~15%",
+   "verdict": "unclear",
+   "why": "Same as beat 3: in late 2026 major Japanese cards charge 15% to 18% on ribo, and several charge new members 17.64% to 18%. The US bar ('20%+') is fine: the median US card rate in December 2026 was reported at about 22.2% (en.wikipedia Credit card interest).",
+   "fix": "Card revolving, Japan: ~15-18%",
+   "fix_ja": "",
+   "sources": [
+    "https://www.smbc-card.com/nyukai/pop/rev_riyou_smbc.jsp",
+    "https://en.wikipedia.org/wiki/Credit_card_interest"
+   ],
+   "id": "reference:x_credit:1",
+   "role": "reference",
+   "lesson": "x_credit"
+  },
+  {
+   "where": "beat 6",
+   "claim": "By the rule of 72, that takes about 144 years to double.",
+   "verdict": "unclear",
+   "why": "72 / 0.5 = 144 is what the rule gives, but the rule is known to be less accurate away from typical 6-10% rates. At 0.5% the exact doubling time is ln2/ln1.005, about 139 years. Japanese ordinary deposit interest is worked out daily, which is close to continuous compounding, where 69-70 is the better numerator. As written, the sentence and the visual read as if 144 were the real answer.",
+   "fix": "By the rule of 72, that's roughly 144 years to double (the exact answer is about 139). Either way, it's a very long wait.",
+   "fix_ja": "72の法則だと、2倍になるまでだいたい144年(正確に計算すると約139年)。どちらにしても、とても長い時間がかかるんだ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rule_of_72"
+   ],
+   "id": "scholarly:x_compound:0",
+   "role": "scholarly",
+   "lesson": "x_compound"
+  },
+  {
+   "where": "visual 6",
+   "claim": "144 / years to double at 0.5%",
+   "verdict": "unclear",
+   "why": "The stat card gives the rule-of-72 estimate as if it were the exact figure. With annual compounding the exact doubling time at 0.5% is about 139 years.",
+   "fix": "big: \"~140\", label: \"years to double at 0.5%\"",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rule_of_72"
+   ],
+   "id": "scholarly:x_compound:1",
+   "role": "scholarly",
+   "lesson": "x_compound"
+  },
+  {
+   "where": "visual 3",
+   "claim": "first for public: 1976",
+   "verdict": "unclear",
+   "why": "Bogle's First Index Investment Trust (later Vanguard 500) was set up on 31 December 1975 and offered to the public in 1976. It is widely called the first index fund for ordinary investors. But the Wikipedia history (citing its sources) names the Qualidex Fund (1970, tracking the Dow) as the first open-end index mutual fund open to retail investors. 'First' is disputed, while 'made index funds popular' is not.",
+   "fix": "Vanguard's 1976 fund made them popular",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Index_fund"
+   ],
+   "id": "scholarly:x_invest:0",
+   "role": "scholarly",
+   "lesson": "x_invest"
+  },
+  {
+   "where": "beat 5",
+   "claim": "Diversify: don't put all your eggs in one basket. Spread money across many companies, countries and types of assets. Spread it over time, too: investing a fixed amount every month buys more units when prices are low and fewer when high.",
+   "verdict": "unclear",
+   "why": "Each fact is right, but the beat never says what diversification cannot do. Finance textbooks note that spreading across many companies cuts company-specific risk but not market-wide risk, so a diversified portfolio still falls in a crash (see beat 7). Investing the same amount each month (dollar-cost averaging) smooths your average buying price, but research cited on the DCA page finds it does not reliably raise returns or remove risk compared with investing a lump sum. Since this is money education, the limit should be stated so it doesn't read as a safety promise.",
+   "fix": "Diversify: don't put all your eggs in one basket. Spread money across many companies, countries and types of assets. Spread it over time, too: investing a fixed amount every month buys more units when prices are low and fewer when high. Spreading out lowers the damage one bad choice can do, but it can't stop the whole market from falling.",
+   "fix_ja": "分散しよう。卵を1つのかごに盛らない、ってことだよ。たくさんの会社や国、いろいろな種類の資産にお金を分けるんだ。時間も分けよう。毎月同じ額を投資すると、安いときには多く、高いときには少なく買えるんだよ。分散すると1つの失敗のダメージは小さくなるけど、市場全体が下がるのはふせげないんだ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dollar_cost_averaging",
+    "https://en.wikipedia.org/wiki/Index_fund"
+   ],
+   "id": "scholarly:x_invest:1",
+   "role": "scholarly",
+   "lesson": "x_invest"
+  }
+ ]
+}

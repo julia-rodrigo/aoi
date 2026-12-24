@@ -1,0 +1,93 @@
+{
+ "file": "xleft_10",
+ "role": "reference",
+ "flags": [
+  {
+   "where": "beat 4",
+   "claim": "stocks can grow most over the long run but drop the hardest",
+   "verdict": "unclear",
+   "why": "Money-education wording check: this reads as a forward-looking promise that stocks will grow most. The SEC's Investor.gov puts it as a historical pattern only ('stocks have historically had the greatest risk and highest returns among the three major asset categories') and says past performance does not guarantee future results. Adding 'historically' and 'no guarantee' keeps the point without promising returns. (investor.gov could not be fetched directly from here; its wording was confirmed through search results.)",
+   "fix": "Cash is steady but grows slowly, bonds sit in the middle, and stocks have historically grown most over the long run but can drop the hardest. There's no guarantee.",
+   "fix_ja": "現金は安定してるけどふえにくい、債券はその中間、株はこれまで長い目で見ると一番ふえてきたけど、下がるときも一番大きくなりうるんだ。かならずふえるという保証はないよ。",
+   "sources": [
+    "https://www.investor.gov/introduction-investing/getting-started/asset-allocation",
+    "https://www.investor.gov/additional-resources/general-resources/publications-research/info-sheets/beginners-guide-asset"
+   ],
+   "id": "official:x_invest:0",
+   "role": "official",
+   "lesson": "x_invest"
+  },
+  {
+   "where": "visual 10",
+   "claim": "legal aid line: 0570-078374",
+   "verdict": "unclear",
+   "why": "0570-078374 is the Hō Terasu Support Dial (法テラス・サポートダイヤル), listed on the FSA's 2026 multiple-debt campaign poster. Prefectural guides describe it as an operator line that gives information about the legal system and where to get advice; the free legal consultation itself (民事法律扶助) is income-tested and booked separately. Calling it a 'legal aid line' suggests it gives legal aid directly. (fsa.go.jp could not be fetched directly from here; confirmed through search-result text of the FSA poster and the Gifu prefecture guide.)",
+   "fix": "info line: 0570-078374",
+   "fix_ja": "",
+   "sources": [
+    "https://www.fsa.go.jp/policy/kashikin/poster2026.pdf",
+    "https://www.pref.gifu.lg.jp/uploaded/attachment/489005.pdf"
+   ],
+   "id": "official:x_credit:0",
+   "role": "official",
+   "lesson": "x_credit"
+  },
+  {
+   "where": "beat 6",
+   "claim": "By the rule of 72, that takes about 144 years to double.",
+   "verdict": "unclear",
+   "why": "72 / 0.5 = 144 is what the rule gives, but the rule is known to be less accurate away from typical 6-10% rates. At 0.5% the exact doubling time is ln2/ln1.005, about 139 years. Japanese ordinary deposit interest is worked out daily, which is close to continuous compounding, where 69-70 is the better numerator. As written, the sentence and the visual read as if 144 were the real answer.",
+   "fix": "By the rule of 72, that's roughly 144 years to double (the exact answer is about 139). Either way, it's a very long wait.",
+   "fix_ja": "72の法則だと、2倍になるまでだいたい144年(正確に計算すると約139年)。どちらにしても、とても長い時間がかかるんだ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rule_of_72"
+   ],
+   "id": "scholarly:x_compound:0",
+   "role": "scholarly",
+   "lesson": "x_compound"
+  },
+  {
+   "where": "visual 6",
+   "claim": "144 / years to double at 0.5%",
+   "verdict": "unclear",
+   "why": "The stat card gives the rule-of-72 estimate as if it were the exact figure. With annual compounding the exact doubling time at 0.5% is about 139 years.",
+   "fix": "big: \"~140\", label: \"years to double at 0.5%\"",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rule_of_72"
+   ],
+   "id": "scholarly:x_compound:1",
+   "role": "scholarly",
+   "lesson": "x_compound"
+  },
+  {
+   "where": "visual 3",
+   "claim": "first for public: 1976",
+   "verdict": "unclear",
+   "why": "Bogle's First Index Investment Trust (later Vanguard 500) was set up on 31 December 1975 and offered to the public in 1976. It is widely called the first index fund for ordinary investors. But the Wikipedia history (citing its sources) names the Qualidex Fund (1970, tracking the Dow) as the first open-end index mutual fund open to retail investors. 'First' is disputed, while 'made index funds popular' is not.",
+   "fix": "Vanguard's 1976 fund made them popular",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Index_fund"
+   ],
+   "id": "scholarly:x_invest:0",
+   "role": "scholarly",
+   "lesson": "x_invest"
+  },
+  {
+   "where": "beat 5",
+   "claim": "Diversify: don't put all your eggs in one basket. Spread money across many companies, countries and types of assets. Spread it over time, too: investing a fixed amount every month buys more units when prices are low and fewer when high.",
+   "verdict": "unclear",
+   "why": "Each fact is right, but the beat never says what diversification cannot do. Finance textbooks note that spreading across many companies cuts company-specific risk but not market-wide risk, so a diversified portfolio still falls in a crash (see beat 7). Investing the same amount each month (dollar-cost averaging) smooths your average buying price, but research cited on the DCA page finds it does not reliably raise returns or remove risk compared with investing a lump sum. Since this is money education, the limit should be stated so it doesn't read as a safety promise.",
+   "fix": "Diversify: don't put all your eggs in one basket. Spread money across many companies, countries and types of assets. Spread it over time, too: investing a fixed amount every month buys more units when prices are low and fewer when high. Spreading out lowers the damage one bad choice can do, but it can't stop the whole market from falling.",
+   "fix_ja": "分散しよう。卵を1つのかごに盛らない、ってことだよ。たくさんの会社や国、いろいろな種類の資産にお金を分けるんだ。時間も分けよう。毎月同じ額を投資すると、安いときには多く、高いときには少なく買えるんだよ。分散すると1つの失敗のダメージは小さくなるけど、市場全体が下がるのはふせげないんだ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dollar_cost_averaging",
+    "https://en.wikipedia.org/wiki/Index_fund"
+   ],
+   "id": "scholarly:x_invest:1",
+   "role": "scholarly",
+   "lesson": "x_invest"
+  }
+ ]
+}

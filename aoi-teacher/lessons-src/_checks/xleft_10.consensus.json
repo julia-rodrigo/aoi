@@ -1,0 +1,348 @@
+{
+ "file": "xleft_10",
+ "agreed": [
+  {
+   "id": "reference:x_compound:0",
+   "lesson": "x_compound",
+   "where": "beat 9",
+   "claim": "Make it automatic. Pay yourself first with a monthly transfer on payday",
+   "why": "This is not a factual error. The product names are correct (積立定期預金, 財形貯蓄 is a payroll-deduction savings plan through an employer, per ja.wikipedia 財形貯蓄). But the beat tells the learner directly what to do, and the brief says money lessons must not read as personal advice. Describing what many savers do keeps the same facts.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Many savers make it automatic: a fixed monthly transfer on payday, such as a tsumitate time deposit at a bank or a zaikei savings plan through work. Small amounts, plus time, plus interest, can add up.",
+     "fix_ja": "多くの人は、貯金を自動にしているよ。給料日に毎月決まった額を移す方法で、銀行の積立定期預金や、会社の財形貯蓄などがあるんだ。少しずつでも、時間と利息が合わさると大きくなることがあるよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "fix-wrong",
+     "fix": "One way to save is to make it automatic: a fixed monthly transfer on payday, such as a tsumitate time deposit at a bank or a zaikei savings plan through work. Small amounts, plus time, plus interest, can add up.",
+     "fix_ja": "貯金を自動にする方法もあるよ。給料日に毎月決まった額を移すやり方で、銀行の積立定期預金や、会社の財形貯蓄などがあるんだ。少しずつでも、時間と利息が合わさると大きくなることがあるよ。",
+     "why": "The facts are right (財形貯蓄 is a savings plan taken from pay through an employer; 積立定期預金 is a bank product), and the imperative 'Make it automatic. Pay yourself first' does read as advice. But the proposed 'Many savers make it automatic' adds a claim about how common it is that no source given supports. 'One way to save is...' describes the method without advice and without a new claim. Keeping 'can add up' instead of 'add up' is right, because the result is not promised."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The facts are right. 財形貯蓄 is a savings plan taken out of your pay by the employer at payday. But 'Make it automatic. Pay yourself first' tells the learner what to do, and 'add up' reads as a promise. The fix describes what many savers do and says 'can add up', so it keeps the facts without sounding like advice. Changing 'compounding' to 'interest' is fine."
+    }
+   ]
+  },
+  {
+   "id": "reference:x_invest:0",
+   "lesson": "x_invest",
+   "where": "beat 4",
+   "claim": "stocks can grow most over the long run but drop the hardest",
+   "why": "As a general description of the past this is accepted. But in a lesson for beginners, 'can grow most over the long run' reads close to a promise that holding stocks long enough pays off. Reference sources describe this only as a historical tendency, with no guarantee. Saying it is history, not a promise, fits the brief to flag anything that reads as a promise of returns.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Cash is steady but grows slowly, bonds sit in the middle, and stocks have historically grown the most over long periods but drop the hardest. The past is no guarantee.",
+     "fix_ja": "現金は安定してるけどふえにくい、債券はその中間、株はこれまで長い期間で見ると一番ふえてきたけど、下がるときも一番大きいんだ。でも、過去と同じになる保証はないよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Cash is steady but grows slowly, bonds sit in the middle, and stocks have historically grown most over the long run but can drop the hardest. There's no guarantee.",
+     "fix_ja": "現金は安定してるけどふえにくい、債券はその中間、株はこれまで長い目で見ると一番ふえてきたけど、下がるときも一番大きくなりうるんだ。かならずふえるという保証はないよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Stocks have earned more than bonds and bills over long historical periods (the equity premium, seen for more than 100 years), but that is a pattern from the past, not a promise. Adding 'historically' and a no-guarantee line is right. The same claim was flagged as official:x_invest:0. Both fixes are correct, and official:x_invest:0 is the shorter one (163 vs 167 characters)."
+    }
+   ]
+  },
+  {
+   "id": "reference:x_invest:1",
+   "lesson": "x_invest",
+   "where": "beat 7",
+   "claim": "then jumped back the next day. Panic selling locks in losses, so invest only money you won't need soon.",
+   "why": "The figures are right. On 5 Aug 2024 the Nikkei fell 4,451.28 points (-12.40%), its record one-day point drop and still the record in 2026. On 6 Aug it rose 10.23% (ja.wikipedia 日経平均株価). But putting this record bounce next to 'panic selling locks in losses' suggests that holding on through a crash makes losses come back, and soon. Recoveries are not guaranteed and can take years: the 1989 peak was not passed again until 2024 (same article). 'Invest only money you won't need soon' is also direct advice.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Think long term. Markets sometimes crash: on 5 August 2024 the Nikkei 225 fell about 12% in one day, its biggest point drop ever, and bounced back the next day. Recoveries are not always that fast; after 1989 it took 34 years to reach a new high. That's why money needed soon is usually kept out of investments.",
+     "fix_ja": "長い目で見よう。市場はときどき大きく下がるよ。2024年8月5日、日経平均は1日で約12%下がって、下げ幅は過去最大だったけど、次の日には大きく戻したんだ。でも、いつもこんなに早く戻るとはかぎらないよ。1989年のあとは、最高値をこえるまで34年かかったんだ。だから、すぐ使うお金はふつう投資に回さないんだよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Think long term. Markets sometimes crash: on 5 August 2024 the Nikkei 225 fell about 12% in one day, its biggest point drop ever, then bounced back the next day. Recoveries aren't always that fast, so money needed soon is usually kept out of investments.",
+     "fix_ja": "長い目で見よう。市場はときどき大きく下がるよ。2024年8月5日、日経平均は1日で約12%下がって、下げ幅は過去最大だったけど、次の日には大きく戻したんだ。でも、いつもこんなに早く戻るとはかぎらないから、すぐ使うお金はふつう投資に回さないんだよ。",
+     "why": "Checked on ja.wikipedia 日経平均株価: 5 Aug 2024 was -4,451.28 points (-12.40%), the record one-day point drop. The index first closed above its 1989 high on 22 Feb 2024, about 34 years later. The proposed fix is accurate and removes the direct advice. The fix given here is a shorter, equally correct version without the 34-year detail, which suits the beat length. Either is acceptable."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The numbers check out. On 5 Aug 2024 the Nikkei fell 4,451.28 yen (-12.40%), its biggest one-day point drop. On 6 Aug it rose 10.23%. The 1989 high was not passed until 22 Feb 2024, which is 34 years. Putting the next-day bounce next to 'panic selling locks in losses' suggests losses come back quickly, and 'invest only money you won't need soon' is direct advice. The fix gives the long recovery as a balance and describes common practice instead of telling the learner what to do."
+    }
+   ]
+  },
+  {
+   "id": "reference:x_credit:0",
+   "lesson": "x_credit",
+   "where": "beat 3",
+   "claim": "In Japan, revolving rates are often around 15% a year",
+   "why": "15.0% was long the usual figure, but it is no longer the clear norm in late 2026. Search-result text from card companies' pages shows SMBC Card's ribo rate for new members at 18.0% (15.0% only for cards set up before 30 March 2026), Rakuten Card at 17.64% for most cards (15.00% only for Premium/Black), and MUFG NICOS at 18.00%. (Card-company sites are blocked here, so these are from search-result text.) The ¥300,000-at-15% example in beat 4 still works as a worked example. The payoff figures (about ¥78,000 over 38 months; about ¥258,000 over 112 months) are correct at 15%/12 a month.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "In Japan, revolving rates are usually about 15% to 18% a year; in the US, card rates are often over 20%.",
+     "fix_ja": "日本のリボ払いは年15%から18%くらいのことが多くて、アメリカのカードは20%をこえることも多いんだよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Card-company notices seen in search-result text support a 15-18% range in late 2026. JCB announced its shopping-revolving rate would rise to an effective 18.00% a year for new use from 1 October 2026. SMBC's own notice still lists 15.0% on existing terms. '15% to 18%' covers both and stays within the legal cap of 18% for ¥100,000 to under ¥1 million (beat 6). The fix is correct. The ¥300,000-at-15% example in beat 4 still works as a worked example."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Rates have gone up in 2026. JCB announced that from 1 Oct 2026 its shopping ribo rate becomes 18.00% APR, up from as much as 15.00%. SMBC Card's 15.0% now applies only to cards set up on or before 30 Mar 2026. So '15% to 18%' is better supported than 'around 15%'. The ¥300,000-at-15% example in beat 4 still works as a worked example. (Source: search-result text for the JCB notice and the SMBC page.)"
+    }
+   ]
+  },
+  {
+   "id": "reference:x_credit:1",
+   "lesson": "x_credit",
+   "where": "visual 3",
+   "claim": "Card revolving, Japan ... ~15%",
+   "why": "Same as beat 3: in late 2026 major Japanese cards charge 15% to 18% on ribo, and several charge new members 17.64% to 18%. The US bar ('20%+') is fine: the median US card rate in December 2026 was reported at about 22.2% (en.wikipedia Credit card interest).",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Card revolving, Japan: ~15-18%",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "~15-18%",
+     "fix_ja": "",
+     "why": "Same evidence as the beat 3 flag (JCB 18.00% from Oct 2026; SMBC 15.0% on existing terms). The shortest correct label is just the value '~15-18%' in the bar's value field, with the row name 'Card revolving, Japan' unchanged. The bar length (15) can stay or go to about 17. The US '20%+' is fine."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "This is the same issue as beat 3. '~15-18%' is short and supported. The bar value (15) could be moved to about 16-17 to match the label, but that is optional. The US '20%+' bar is fine."
+    }
+   ]
+  },
+  {
+   "id": "official:x_invest:0",
+   "lesson": "x_invest",
+   "where": "beat 4",
+   "claim": "stocks can grow most over the long run but drop the hardest",
+   "why": "Money-education wording check: this reads as a forward-looking promise that stocks will grow most. The SEC's Investor.gov puts it as a historical pattern only ('stocks have historically had the greatest risk and highest returns among the three major asset categories') and says past performance does not guarantee future results. Adding 'historically' and 'no guarantee' keeps the point without promising returns. (investor.gov could not be fetched directly from here; its wording was confirmed through search results.)",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Cash is steady but grows slowly, bonds sit in the middle, and stocks have historically grown the most over long periods but drop the hardest. The past is no guarantee.",
+     "fix_ja": "現金は安定してるけどふえにくい、債券はその中間、株はこれまで長い期間で見ると一番ふえてきたけど、下がるときも一番大きいんだ。でも、過去と同じになる保証はないよ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Cash is steady but grows slowly, bonds sit in the middle, and stocks have historically grown most over the long run but can drop the hardest. There's no guarantee.",
+     "fix_ja": "現金は安定してるけどふえにくい、債券はその中間、株はこれまで長い目で見ると一番ふえてきたけど、下がるときも一番大きくなりうるんだ。かならずふえるという保証はないよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "This is the same claim as reference:x_invest:0. Long-run equity outperformance is a historical observation (equity premium), with no guarantee. This fix is the shorter of the two correct fixes (163 characters), and 'can drop the hardest' is a little more careful, so use this one."
+    }
+   ]
+  },
+  {
+   "id": "official:x_credit:0",
+   "lesson": "x_credit",
+   "where": "visual 10",
+   "claim": "legal aid line: 0570-078374",
+   "why": "0570-078374 is the Hō Terasu Support Dial (法テラス・サポートダイヤル), listed on the FSA's 2026 multiple-debt campaign poster. Prefectural guides describe it as an operator line that gives information about the legal system and where to get advice; the free legal consultation itself (民事法律扶助) is income-tested and booked separately. Calling it a 'legal aid line' suggests it gives legal aid directly. (fsa.go.jp could not be fetched directly from here; confirmed through search-result text of the FSA poster and the Gifu prefecture guide.)",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "info line: 0570-078374",
+     "fix_ja": "",
+     "why": "ja.wikipedia (日本司法支援センター) says Hō Terasu's phone and office information service gives facts about legal systems and points callers to the right body. It says this is not a legal consultation on your own case. Legal aid (民事法律扶助, help paying lawyers' fees for people with low means) is a separate, means-tested service. So calling the number a 'legal aid line' overstates what it does. 'info line' is short and correct. 'legal info line' would also fit if a little more context is wanted."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "info line: 0570-078374",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Hō Terasu says it is a contact point that refers people to lawyers, pays fees in advance for them and gives information. Its phone service is not a legal consultation on individual cases. Civil legal aid (民事法律扶助) is a separate, means-tested service. So 'legal aid line' overstates what the number does, and 'info line' is short and accurate. (The number 0570-078374 is the 'onayami nainai' line.)"
+    }
+   ]
+  },
+  {
+   "id": "scholarly:x_compound:1",
+   "lesson": "x_compound",
+   "where": "visual 6",
+   "claim": "144 / years to double at 0.5%",
+   "why": "The stat card gives the rule-of-72 estimate as if it were the exact figure. With annual compounding the exact doubling time at 0.5% is about 139 years.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "big: \"~140\", label: \"years to double at 0.5%\"",
+     "fix_ja": "",
+     "why": "The stat card shows 144 as a bare fact, with nothing saying it is a rule-of-72 estimate. Wikipedia's Rule of 72 table gives the exact doubling time at 0.5% as 138.976 years with yearly compounding, and about 138.6 (rule of 69.3) with near-continuous compounding, as with daily-calculated Japanese deposit interest. '~140' is short, is right under either kind of compounding, and still matches the beat's '144 by the rule of 72'."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "big: \"~140\", label: \"years to double at 0.5%\"",
+     "fix_ja": "",
+     "why": "The stat card shows '144' alone as the number of years, with no 'rule of 72' tag, and the exact figure is about 139 (ln2/ln1.005 = 138.98). '~140' is short, true for both the exact answer and the rule estimate, and fits beat 6's 'about 144'."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "big: \"~140\", label: \"years to double at 0.5%\"",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:x_invest:0",
+   "lesson": "x_invest",
+   "where": "visual 3",
+   "claim": "first for public: 1976",
+   "why": "Bogle's First Index Investment Trust (later Vanguard 500) was set up on 31 December 1975 and offered to the public in 1976. It is widely called the first index fund for ordinary investors. But the Wikipedia history (citing its sources) names the Qualidex Fund (1970, tracking the Dow) as the first open-end index mutual fund open to retail investors. 'First' is disputed, while 'made index funds popular' is not.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Vanguard's 1976 fund made them popular",
+     "fix_ja": "",
+     "why": "Wikipedia's own articles disagree. Its Index fund article (citing a Wiley portfolio-management book) names the Qualidex Fund (1970) as the first open-end index fund for retail investors. Its Vanguard Group article credits Bogle's 1975/76 fund as the first for individual investors, and notes that Rex Sinquefield is also credited. Because 'first' is disputed, the label is unclear. This fix is correct. A shorter label that drops the 'first' claim, such as 'Vanguard fund: 1976', would fit the card better, since the other facts are about 20 characters."
+    },
+    {
+     "role": "official",
+     "vote": "fix-wrong",
+     "fix": "popular since 1976",
+     "fix_ja": "",
+     "why": "The history in en.wikipedia Index fund names the Qualidex Fund (1970, tracking the Dow) as the first open-end index mutual fund for retail investors, so 'first for public: 1976' is disputed. The proposed 'Vanguard's 1976 fund made them popular' is correct but too long for a one-line card fact (the other facts are 2-4 words). 'popular since 1976' is shorter and still correct."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Vanguard's 1976 fund made them popular",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:x_invest:1",
+   "lesson": "x_invest",
+   "where": "beat 5",
+   "claim": "Diversify: don't put all your eggs in one basket. Spread money across many companies, countries and types of assets. Spread it over time, too: investing a fixed amount every month buys more units when prices are low and fewer when high.",
+   "why": "Each fact is right, but the beat never says what diversification cannot do. Finance textbooks note that spreading across many companies cuts company-specific risk but not market-wide risk, so a diversified portfolio still falls in a crash (see beat 7). Investing the same amount each month (dollar-cost averaging) smooths your average buying price, but research cited on the DCA page finds it does not reliably raise returns or remove risk compared with investing a lump sum. Since this is money education, the limit should be stated so it doesn't read as a safety promise.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Diversify: don't put all your eggs in one basket. Spread money across many companies, countries and types of assets. Spread it over time, too: investing a fixed amount every month buys more units when prices are low and fewer when high. Spreading out lowers the damage one bad choice can do, but it can't stop the whole market from falling.",
+     "fix_ja": "分散しよう。卵を1つのかごに盛らない、ってことだよ。たくさんの会社や国、いろいろな種類の資産にお金を分けるんだ。時間も分けよう。毎月同じ額を投資すると、安いときには多く、高いときには少なく買えるんだよ。分散すると1つの失敗のダメージは小さくなるけど、市場全体が下がるのはふせげないんだ。",
+     "why": "The facts in the beat are right, but the added limit is what reference sources stress. Wikipedia's Diversification (finance) article separates diversifiable (company-specific) risk from non-diversifiable systematic or market risk. It also says diversification narrows the range of outcomes but does not by itself raise expected returns. Without that sentence, the beat can read as a safety promise. The added sentence is accurate and short, and the Japanese matches it."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Spreading money across holdings lowers the risk of any one company but not market-wide risk, and a regular fixed-amount plan smooths the buying price without guaranteeing a better result. Investor-education material always adds that diversification does not guarantee against loss. The added sentence is correct and stops the beat reading as a safety promise. If the beat runs long, a shorter ending works as well: 'It lowers risk, but can't remove it.' (ja: 「リスクは下がるけど、なくなるわけじゃないんだ。」)"
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Diversify: don't put all your eggs in one basket. Spread money across many companies, countries and types of assets. Spread it over time, too: investing a fixed amount every month buys more units when prices are low and fewer when high. Spreading out lowers the damage one bad choice can do, but it can't stop the whole market from falling.",
+     "fix_ja": "分散しよう。卵を1つのかごに盛らない、ってことだよ。たくさんの会社や国、いろいろな種類の資産にお金を分けるんだ。時間も分けよう。毎月同じ額を投資すると、安いときには多く、高いときには少なく買えるんだよ。分散すると1つの失敗のダメージは小さくなるけど、市場全体が下がるのはふせげないんだ。",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "id": "scholarly:x_compound:0",
+   "lesson": "x_compound",
+   "where": "beat 6",
+   "claim": "By the rule of 72, that takes about 144 years to double.",
+   "why": "72 / 0.5 = 144 is what the rule gives, but the rule is known to be less accurate away from typical 6-10% rates. At 0.5% the exact doubling time is ln2/ln1.005, about 139 years. Japanese ordinary deposit interest is worked out daily, which is close to continuous compounding, where 69-70 is the better numerator. As written, the sentence and the visual read as if 144 were the real answer.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The sentence clearly says this is the rule-of-72 result ('By the rule of 72'), and 72/0.5 = 144 is exactly what the rule gives (Wikipedia's Rule of 72 table lists 144.000 for 0.5%). Beat 4 already tells learners 'It's only an approximation.' The exact figure, about 139 years, is in the same table, but the beat never claims to give it. If editors still want it, the shortest correct add-on is: 'By the rule of 72, that's about 144 years to double (really about 139).'"
+    },
+    {
+     "role": "official",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The sentence clearly says the number comes from the rule of 72, and 72 / 0.5 = 144 is exactly what the rule gives. Beat 4 already says 'It's only an approximation.' The exact figure with annual compounding is ln2/ln1.005 = 139.0 years, so the claim is right as written. Adding the exact figure is optional, not a correction."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "By the rule of 72, that's roughly 144 years to double (the exact answer is about 139). Either way, it's a very long wait.",
+     "fix_ja": "72の法則だと、2倍になるまでだいたい144年(正確に計算すると約139年)。どちらにしても、とても長い時間がかかるんだ。",
+     "why": ""
+    }
+   ]
+  }
+ ]
+}

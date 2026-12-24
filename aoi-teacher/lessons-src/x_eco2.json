@@ -1,128 +1,992 @@
-{"append_to": "ECONOMICS", "append_sec": "economics",
+{
+ "append_to": "ECONOMICS",
+ "append_sec": "economics",
  "lessons": [
-  {"id": "x_compound", "ch": "", "title": "Saving and compound interest", "icon": "coin",
+  {
+   "id": "x_compound",
+   "ch": "",
+   "title": "Saving and compound interest",
+   "icon": "coin",
    "blurb": "Saving is more than keeping coins in a jar. Let's see how interest grows, why time matters so much, and how inflation quietly nibbles your cash.",
    "blurb_ja": "貯金は、ただお金をしまっておくだけじゃないよ。利息がどうふえるのか、時間がどれだけ大事か、そしてインフレがこっそり現金をかじっていくしくみを見ていこうね。",
    "beats": [
-    {"text": "With simple interest, you earn interest only on the money you first put in. At an example rate of 5%, ¥1,000,000 earns ¥50,000 every year, so after 10 years you have ¥1.5 million.",
+    {
+     "text": "With simple interest, you earn interest only on the money you first put in. At an example rate of 5%, ¥1,000,000 earns ¥50,000 every year, so after 10 years you have ¥1.5 million.",
      "ja": "単利では、最初に入れたお金にだけ利息がつくよ。たとえば金利5%なら、100万円に毎年5万円の利息がついて、10年後には150万円になるんだ。",
-     "visual": {"type": "steps", "title": "Simple interest at 5%", "rows": [["Start", "¥1,000,000", "#5cc8ff"], ["Each year", "+¥50,000, always the same", "#ffd166"], ["After 10 years", "¥1,500,000", "#06d6a0"]]}},
-    {"text": "With compound interest, each year's interest is added to your balance, and next year that interest earns interest too. The same ¥1,000,000 at 5% grows to about ¥1.63 million in 10 years.",
+     "visual": {
+      "type": "steps",
+      "title": "Simple interest at 5%",
+      "rows": [
+       [
+        "Start",
+        "¥1,000,000",
+        "#5cc8ff"
+       ],
+       [
+        "Each year",
+        "+¥50,000, always the same",
+        "#ffd166"
+       ],
+       [
+        "After 10 years",
+        "¥1,500,000",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "With compound interest, each year's interest is added to your balance, and next year that interest earns interest too. The same ¥1,000,000 at 5% grows to about ¥1.63 million in 10 years.",
      "ja": "複利では、毎年の利息が元金に足されて、次の年にはその利息にも利息がつくよ。同じ100万円を金利5%の複利にすると、10年で約163万円になるんだ。",
-     "visual": {"type": "vs", "t1": "Simple", "l1": ["interest on start only", "¥50,000 every year", "¥1.5M after 10 yrs"], "t2": "Compound", "l2": ["interest on interest", "grows faster each year", "~¥1.63M after 10 yrs"]}},
-    {"text": "Time is compound interest's secret ingredient. After 20 years, simple interest gives ¥2 million but compound gives about ¥2.65 million. After 30 years, it's ¥2.5 million versus about ¥4.32 million. Starting early really helps.",
+     "visual": {
+      "type": "vs",
+      "t1": "Simple",
+      "l1": [
+       "interest on start only",
+       "¥50,000 every year",
+       "¥1.5M after 10 yrs"
+      ],
+      "t2": "Compound",
+      "l2": [
+       "interest on interest",
+       "grows faster each year",
+       "~¥1.63M after 10 yrs"
+      ]
+     }
+    },
+    {
+     "text": "Time is compound interest's secret ingredient. After 20 years, simple interest gives ¥2 million but compound gives about ¥2.65 million. After 30 years, it's ¥2.5 million versus about ¥4.32 million. Starting early really helps.",
      "ja": "時間は複利のひみつの材料だよ。20年後、単利だと200万円だけど、複利だと約265万円。30年後には、250万円と約432万円の差になるんだ。早く始めるほど有利なんだよ。",
-     "visual": {"type": "bars", "title": "¥1M at 5%: simple vs compound", "rows": [["Simple, 10 years", 150, "#8d98b3", "¥1.5M"], ["Compound, 10 years", 163, "#5cc8ff", "¥1.63M"], ["Simple, 30 years", 250, "#8d98b3", "¥2.5M"], ["Compound, 30 years", 432, "#06d6a0", "¥4.32M"]], "foot": "example rate, before tax and fees"}},
-    {"text": "A handy shortcut is the rule of 72: divide 72 by the yearly interest rate to estimate how many years it takes to double your money. At 6%, that's about 12 years; at 3%, about 24 years. It's only an approximation.",
+     "visual": {
+      "type": "bars",
+      "title": "¥1M at 5%: simple vs compound",
+      "rows": [
+       [
+        "Simple, 10 years",
+        150,
+        "#8d98b3",
+        "¥1.5M"
+       ],
+       [
+        "Compound, 10 years",
+        163,
+        "#5cc8ff",
+        "¥1.63M"
+       ],
+       [
+        "Simple, 30 years",
+        250,
+        "#8d98b3",
+        "¥2.5M"
+       ],
+       [
+        "Compound, 30 years",
+        432,
+        "#06d6a0",
+        "¥4.32M"
+       ]
+      ],
+      "foot": "example rate, before tax and fees"
+     }
+    },
+    {
+     "text": "A handy shortcut is the rule of 72: divide 72 by the yearly interest rate to estimate how many years it takes to double your money. At 6%, that's about 12 years; at 3%, about 24 years. It's only an approximation.",
      "ja": "便利な近道が72の法則だよ。72を1年の金利で割ると、お金が2倍になるまでのだいたいの年数がわかるんだ。6%なら約12年、3%なら約24年。あくまで目安だよ。",
-     "visual": {"type": "steps", "title": "Rule of 72: years to double", "rows": [["72 ÷ 8%", "about 9 years", "#06d6a0"], ["72 ÷ 6%", "about 12 years", "#5cc8ff"], ["72 ÷ 3%", "about 24 years", "#ffd166"], ["72 ÷ 1%", "about 72 years", "#ef476f"]]}},
-    {"text": "For years, Japanese bank interest was almost zero, and from 2016 the Bank of Japan even used a negative rate. Since 2024 it has raised rates step by step, reaching 1.5% in December 2026, the highest in about 30 years.",
+     "visual": {
+      "type": "steps",
+      "title": "Rule of 72: years to double",
+      "rows": [
+       [
+        "72 ÷ 8%",
+        "about 9 years",
+        "#06d6a0"
+       ],
+       [
+        "72 ÷ 6%",
+        "about 12 years",
+        "#5cc8ff"
+       ],
+       [
+        "72 ÷ 3%",
+        "about 24 years",
+        "#ffd166"
+       ],
+       [
+        "72 ÷ 1%",
+        "about 72 years",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "For years, Japanese bank interest was almost zero, and from 2016 the Bank of Japan even used a negative rate. Since 2024 it has raised rates step by step, reaching 1.5% in December 2026, the highest in about 30 years.",
      "ja": "日本では長いあいだ、銀行の利息はほとんどゼロだったよ。2016年からは、日本銀行がマイナス金利まで使っていたんだ。2024年から少しずつ利上げして、2026年12月には1.5%になったよ。だいたい30年ぶりの高さなんだ。",
-     "visual": {"type": "time", "rows": [["2016", "Negative rate of -0.1%"], ["2024", "Negative rate ends; 0.25% in July"], ["2025", "0.5% in Jan, 0.75% in Dec"], ["Jun '26", "1.0%"], ["Sep '26", "1.25%"], ["Dec '26", "1.5%, about a 30-year high"]]}},
-    {"text": "Even so, ordinary savings accounts at Japan's big banks pay only about 0.5% in late 2026. By the rule of 72, that takes about 144 years to double. Interest is also taxed at about 20%, so ¥1,000,000 earns roughly ¥4,000 a year after tax.",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "2016",
+        "Negative rate of -0.1%"
+       ],
+       [
+        "2024",
+        "Negative rate ends; 0.25% in July"
+       ],
+       [
+        "2025",
+        "0.5% in Jan, 0.75% in Dec"
+       ],
+       [
+        "Jun '26",
+        "1.0%"
+       ],
+       [
+        "Sep '26",
+        "1.25%"
+       ],
+       [
+        "Dec '26",
+        "1.5%, about a 30-year high"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Even so, ordinary savings accounts at Japan's big banks pay only about 0.5% in late 2026. By the rule of 72, that takes about 144 years to double. Interest is also taxed at about 20%, so ¥1,000,000 earns roughly ¥4,000 a year after tax.",
      "ja": "それでも、2026年の終わりごろ、日本の大きな銀行の普通預金の金利は約0.5%だよ。72の法則だと、2倍になるまで約144年かかるんだ。利息には約20%の税金もかかるから、100万円で1年にもらえるのは、税引き後でだいたい4000円なんだよ。",
-     "visual": {"type": "stat", "big": "144", "label": "years to double at 0.5%", "sub": "big banks' ordinary savings rate, late 2026", "emo": "🐢", "col": "#ffd166"}},
-    {"text": "Inflation quietly eats cash. If prices rise 2% a year, ¥1,000,000 kept at home buys only what about ¥820,000 buys today after 10 years. Since 2022, Japan's inflation has mostly been around 2% or higher, above savings rates.",
+     "visual": {
+      "type": "stat",
+      "big": "~140",
+      "label": "years to double at 0.5%",
+      "sub": "big banks' ordinary savings rate, late 2026",
+      "emo": "🐢",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "Inflation quietly eats cash. If prices rise 2% a year, ¥1,000,000 kept at home buys only what about ¥820,000 buys today after 10 years. Since 2022, Japan's inflation has mostly been around 2% or higher, above savings rates.",
      "ja": "インフレは、こっそり現金を食べていくよ。物価が毎年2%上がると、家にしまった100万円は、10年後には今の約82万円分しか買えなくなるんだ。2022年からの日本の物価上昇率は、ほとんど2%前後かそれ以上で、預金の金利より高かったんだよ。",
-     "visual": {"type": "bars", "title": "Buying power at 2% inflation", "rows": [["Today", 100, "#06d6a0", "¥1,000,000"], ["After 5 years", 91, "#ffd166", "~¥906,000"], ["After 10 years", 82, "#ef476f", "~¥820,000"]], "foot": "real return = interest rate minus inflation"}},
-    {"text": "Cash still has a job: your emergency fund, often 3 to 6 months of living costs, belongs somewhere safe and easy to reach. In Japan, deposit insurance protects up to ¥10 million per person per bank, plus its interest.",
+     "visual": {
+      "type": "bars",
+      "title": "Buying power at 2% inflation",
+      "rows": [
+       [
+        "Today",
+        100,
+        "#06d6a0",
+        "¥1,000,000"
+       ],
+       [
+        "After 5 years",
+        91,
+        "#ffd166",
+        "~¥906,000"
+       ],
+       [
+        "After 10 years",
+        82,
+        "#ef476f",
+        "~¥820,000"
+       ]
+      ],
+      "foot": "real return = interest rate minus inflation"
+     }
+    },
+    {
+     "text": "Cash still has a job: your emergency fund, often 3 to 6 months of living costs, belongs somewhere safe and easy to reach. In Japan, deposit insurance protects up to ¥10 million per person per bank, plus its interest.",
      "ja": "それでも現金には大事な役目があるよ。生活費の3か月から6か月分がよく目安と言われる緊急用のお金は、安全ですぐ引き出せる場所に置こうね。日本では預金保険で、1つの銀行につき1人1000万円までと、その利息が守られるんだ。",
-     "visual": {"type": "cards", "list": [{"name": "Deposit insurance", "e": "🛡️", "jp": "預金保険", "ro": "yokin hoken", "kana": "よきんほけん", "facts": ["Japan: up to ¥10M", "per person, per bank", "plus its interest"], "c": "#5cc8ff"}, {"name": "Emergency fund", "e": "🛟", "jp": "生活防衛資金", "ro": "seikatsu bōei shikin", "kana": "せいかつぼうえいしきん", "facts": ["3-6 months of costs", "safe and easy to reach", "not in shares"], "c": "#06d6a0"}]}},
-    {"text": "Make it automatic. Pay yourself first with a monthly transfer on payday, such as a tsumitate time deposit at a bank or a zaikei savings plan through work. Small amounts, plus time, plus compounding, add up.",
-     "ja": "自動にしちゃおう。給料日に毎月決まった額を移して、まず自分にはらうんだ。銀行の積立定期預金や、会社の財形貯蓄みたいな方法があるよ。少しずつでも、時間と複利が合わさると大きくなるんだ。",
-     "visual": {"type": "words", "list": [["複利", "fukuri", "compound interest", "ふくり"], ["単利", "tanri", "simple interest", "たんり"], ["積立", "tsumitate", "regular saving", "つみたて"], ["預金保険", "yokin hoken", "deposit insurance", "よきんほけん"]]}}
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Deposit insurance",
+        "e": "🛡️",
+        "jp": "預金保険",
+        "ro": "yokin hoken",
+        "kana": "よきんほけん",
+        "facts": [
+         "Japan: up to ¥10M",
+         "per person, per bank",
+         "plus its interest"
+        ],
+        "c": "#5cc8ff"
+       },
+       {
+        "name": "Emergency fund",
+        "e": "🛟",
+        "jp": "生活防衛資金",
+        "ro": "seikatsu bōei shikin",
+        "kana": "せいかつぼうえいしきん",
+        "facts": [
+         "3-6 months of costs",
+         "safe and easy to reach",
+         "not in shares"
+        ],
+        "c": "#06d6a0"
+       }
+      ]
+     }
+    },
+    {
+     "text": "One way to save is to make it automatic: a fixed monthly transfer on payday, such as a tsumitate time deposit at a bank or a zaikei savings plan through work. Small amounts, plus time, plus interest, can add up.",
+     "ja": "貯金を自動にする方法もあるよ。給料日に毎月決まった額を移すやり方で、銀行の積立定期預金や、会社の財形貯蓄などがあるんだ。少しずつでも、時間と利息が合わさると大きくなることがあるよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "複利",
+        "fukuri",
+        "compound interest",
+        "ふくり"
+       ],
+       [
+        "単利",
+        "tanri",
+        "simple interest",
+        "たんり"
+       ],
+       [
+        "積立",
+        "tsumitate",
+        "regular saving",
+        "つみたて"
+       ],
+       [
+        "預金保険",
+        "yokin hoken",
+        "deposit insurance",
+        "よきんほけん"
+       ]
+      ]
+     }
+    }
    ],
    "quiz": [
-    ["At 5% simple interest, ¥1,000,000 becomes how much after 10 years?", ["¥1,050,000", "¥1,500,000", "¥10,000,000", "¥500,000"], 1, "¥50,000 a year, every year."],
-    ["Compound interest means…", ["the rate goes down each year", "you pay the bank to save", "interest also earns interest", "interest is paid only once"], 2, "Each year's interest is added to your balance."],
-    ["By the rule of 72, money earning 6% a year doubles in about…", ["6 years", "72 years", "2 years", "12 years"], 3, "72 ÷ 6 = 12."],
-    ["If prices rise faster than your savings interest, your cash…", ["buys less over time", "buys more over time", "is taxed twice", "doubles every year"], 0, "Inflation eats buying power."],
-    ["Japan's deposit insurance protects, per person per bank, up to…", ["¥100,000", "¥1 million", "¥10 million plus interest", "nothing at all"], 2, "A safe home for your emergency fund."]
-   ]},
-
-  {"id": "x_invest", "ch": "", "title": "Investing basics, carefully", "icon": "layers",
+    [
+     "At 5% simple interest, ¥1,000,000 becomes how much after 10 years?",
+     [
+      "¥1,050,000",
+      "¥1,500,000",
+      "¥10,000,000",
+      "¥500,000"
+     ],
+     1,
+     "¥50,000 a year, every year."
+    ],
+    [
+     "Compound interest means…",
+     [
+      "the rate goes down each year",
+      "you pay the bank to save",
+      "interest also earns interest",
+      "interest is paid only once"
+     ],
+     2,
+     "Each year's interest is added to your balance."
+    ],
+    [
+     "By the rule of 72, money earning 6% a year doubles in about…",
+     [
+      "6 years",
+      "72 years",
+      "2 years",
+      "12 years"
+     ],
+     3,
+     "72 ÷ 6 = 12."
+    ],
+    [
+     "If prices rise faster than your savings interest, your cash…",
+     [
+      "buys less over time",
+      "buys more over time",
+      "is taxed twice",
+      "doubles every year"
+     ],
+     0,
+     "Inflation eats buying power."
+    ],
+    [
+     "Japan's deposit insurance protects, per person per bank, up to…",
+     [
+      "¥100,000",
+      "¥1 million",
+      "¥10 million plus interest",
+      "nothing at all"
+     ],
+     2,
+     "A safe home for your emergency fund."
+    ]
+   ]
+  },
+  {
+   "id": "x_invest",
+   "ch": "",
+   "title": "Investing basics, carefully",
+   "icon": "layers",
    "blurb": "Investing can help money grow faster than savings, but it comes with risk. Let's learn the basics calmly. This is education, not financial advice.",
    "blurb_ja": "投資は、貯金よりお金をふやせるかもしれないけど、リスクもあるよ。落ち着いて基本を学ぼうね。これは勉強のためのお話で、投資のアドバイスじゃないよ。",
    "beats": [
-    {"text": "First, a promise: this lesson is education, not advice on what to buy. Investing means putting money into things that may grow in value. Unlike a bank deposit, an investment can lose value, even below what you paid.",
+    {
+     "text": "First, a promise: this lesson is education, not advice on what to buy. Investing means putting money into things that may grow in value. Unlike a bank deposit, an investment can lose value, even below what you paid.",
      "ja": "まず約束ね。このレッスンは勉強のためで、何を買うべきかのアドバイスじゃないよ。投資は、価値がふえるかもしれないものにお金を入れること。銀行預金とちがって、投資は値下がりして、はらった額より少なくなることもあるんだ。",
-     "visual": {"type": "vs", "t1": "Bank deposit", "l1": ["steady, low interest", "Japan: insured to ¥10M", "easy to withdraw"], "t2": "Investment", "l2": ["can grow more", "can also fall", "no guarantee"]}},
-    {"text": "A stock is a piece of a company: it can grow a lot, but prices swing. A bond is a loan to a government or company that pays interest and repays you at the end. Bonds are usually steadier.",
+     "visual": {
+      "type": "vs",
+      "t1": "Bank deposit",
+      "l1": [
+       "steady, low interest",
+       "Japan: insured to ¥10M",
+       "easy to withdraw"
+      ],
+      "t2": "Investment",
+      "l2": [
+       "can grow more",
+       "can also fall",
+       "no guarantee"
+      ]
+     }
+    },
+    {
+     "text": "A stock is a piece of a company: it can grow a lot, but prices swing. A bond is a loan to a government or company that pays interest and repays you at the end. Bonds are usually steadier.",
      "ja": "株は会社の小さな一部だよ。大きくふえることもあるけど、値段は上下するんだ。債券は国や会社にお金を貸すことで、利息がもらえて、最後にお金が返ってくるよ。ふつう、債券のほうが値動きは落ち着いているんだ。",
-     "visual": {"type": "vs", "t1": "Stocks", "l1": ["own part of a company", "dividends, growth", "bigger ups and downs"], "t2": "Bonds", "l2": ["lend to govt or firm", "regular interest", "repaid at maturity", "borrower can default"]}},
-    {"text": "A fund, called an investment trust in Japan, pools many people's money to buy many stocks or bonds at once. An index fund simply follows a market index, like TOPIX or the S&P 500, so it's usually cheap to run.",
+     "visual": {
+      "type": "vs",
+      "t1": "Stocks",
+      "l1": [
+       "own part of a company",
+       "dividends, growth",
+       "bigger ups and downs"
+      ],
+      "t2": "Bonds",
+      "l2": [
+       "lend to govt or firm",
+       "regular interest",
+       "repaid at maturity",
+       "borrower can default"
+      ]
+     }
+    },
+    {
+     "text": "A fund, called an investment trust in Japan, pools many people's money to buy many stocks or bonds at once. An index fund simply follows a market index, like TOPIX or the S&P 500, so it's usually cheap to run.",
      "ja": "ファンドは、日本では投資信託と呼ばれていて、たくさんの人のお金を集めて、たくさんの株や債券をまとめて買うんだ。インデックスファンドは、トピックスやS&P500みたいな市場の指数にそのままついていくから、ふつうコストが安いんだよ。",
-     "visual": {"type": "cards", "list": [{"name": "Investment trust", "e": "🧺", "jp": "投資信託", "ro": "tōshi shintaku", "kana": "とうししんたく", "facts": ["pools many investors", "holds many assets"], "c": "#5cc8ff"}, {"name": "Index fund", "e": "📊", "facts": ["copies a market index", "low fees", "first for public: 1976"], "c": "#06d6a0"}, {"name": "ETF", "e": "🔁", "facts": ["exchange-traded fund", "bought like a share"], "c": "#ffd166"}]}},
-    {"text": "Risk and return travel together. Investments that can earn more usually swing more and can lose more. Cash is steady but grows slowly, bonds sit in the middle, and stocks can grow most over the long run but drop the hardest.",
-     "ja": "リスクとリターンはいっしょに動くよ。たくさんもうかる可能性があるものほど、ふつうは値動きが大きくて、損も大きくなりうるんだ。現金は安定してるけどふえにくい、債券はその中間、株は長い目で見ると一番ふえやすいけど、下がるときも一番大きいんだよ。",
-     "visual": {"type": "bars", "title": "Typical ups and downs", "rows": [["Cash deposits", 10, "#06d6a0", "low"], ["Bonds", 40, "#ffd166", "medium"], ["Stocks", 90, "#ef476f", "high"]], "foot": "higher possible return comes with higher risk"}},
-    {"text": "Diversify: don't put all your eggs in one basket. Spread money across many companies, countries and types of assets. Spread it over time, too: investing a fixed amount every month buys more units when prices are low and fewer when high.",
-     "ja": "分散しよう。卵を1つのかごに盛らない、ってことだよ。たくさんの会社や国、いろいろな種類の資産にお金を分けるんだ。時間も分けよう。毎月同じ額を投資すると、安いときには多く、高いときには少なく買えるんだよ。",
-     "visual": {"type": "steps", "title": "Ways to diversify", "rows": [["Companies", "many, not just one", "#5cc8ff"], ["Countries", "Japan and the rest of the world", "#06d6a0"], ["Asset types", "stocks, bonds, cash", "#ffd166"], ["Time", "the same amount every month", "#ff9ecf"]]}},
-    {"text": "Fees matter more than they look. Imagine ¥1,000,000 growing 5% a year before fees for 30 years. With a 0.1% yearly fee you'd end with about ¥4.2 million; with 1.5%, about ¥2.8 million. In Japan this yearly fund fee is the shintaku hōshū.",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Investment trust",
+        "e": "🧺",
+        "jp": "投資信託",
+        "ro": "tōshi shintaku",
+        "kana": "とうししんたく",
+        "facts": [
+         "pools many investors",
+         "holds many assets"
+        ],
+        "c": "#5cc8ff"
+       },
+       {
+        "name": "Index fund",
+        "e": "📊",
+        "facts": [
+         "copies a market index",
+         "low fees",
+         "popular since 1976"
+        ],
+        "c": "#06d6a0"
+       },
+       {
+        "name": "ETF",
+        "e": "🔁",
+        "facts": [
+         "exchange-traded fund",
+         "bought like a share"
+        ],
+        "c": "#ffd166"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Cash is steady but grows slowly, bonds sit in the middle, and stocks have historically grown most over the long run but can drop the hardest. There's no guarantee.",
+     "ja": "現金は安定してるけどふえにくい、債券はその中間、株はこれまで長い目で見ると一番ふえてきたけど、下がるときも一番大きくなりうるんだ。かならずふえるという保証はないよ。",
+     "visual": {
+      "type": "bars",
+      "title": "Typical ups and downs",
+      "rows": [
+       [
+        "Cash deposits",
+        10,
+        "#06d6a0",
+        "low"
+       ],
+       [
+        "Bonds",
+        40,
+        "#ffd166",
+        "medium"
+       ],
+       [
+        "Stocks",
+        90,
+        "#ef476f",
+        "high"
+       ]
+      ],
+      "foot": "higher possible return comes with higher risk"
+     }
+    },
+    {
+     "text": "Diversify: don't put all your eggs in one basket. Spread money across many companies, countries and types of assets. Spread it over time, too: investing a fixed amount every month buys more units when prices are low and fewer when high. Spreading out lowers the damage one bad choice can do, but it can't stop the whole market from falling.",
+     "ja": "分散しよう。卵を1つのかごに盛らない、ってことだよ。たくさんの会社や国、いろいろな種類の資産にお金を分けるんだ。時間も分けよう。毎月同じ額を投資すると、安いときには多く、高いときには少なく買えるんだよ。分散すると1つの失敗のダメージは小さくなるけど、市場全体が下がるのはふせげないんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Ways to diversify",
+      "rows": [
+       [
+        "Companies",
+        "many, not just one",
+        "#5cc8ff"
+       ],
+       [
+        "Countries",
+        "Japan and the rest of the world",
+        "#06d6a0"
+       ],
+       [
+        "Asset types",
+        "stocks, bonds, cash",
+        "#ffd166"
+       ],
+       [
+        "Time",
+        "the same amount every month",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Fees matter more than they look. Imagine ¥1,000,000 growing 5% a year before fees for 30 years. With a 0.1% yearly fee you'd end with about ¥4.2 million; with 1.5%, about ¥2.8 million. In Japan this yearly fund fee is the shintaku hōshū.",
      "ja": "手数料は見た目より大事だよ。100万円が、手数料をひく前で年5%ずつふえるとして、30年たつと、年0.1%の手数料なら約420万円、1.5%なら約280万円になるんだ。日本では、この毎年かかるファンドの手数料を信託報酬っていうんだよ。",
-     "visual": {"type": "bars", "title": "¥1M, 5% a year, 30 years", "rows": [["0.1% yearly fee", 420, "#06d6a0", "~¥4.2M"], ["1.0% yearly fee", 324, "#ffd166", "~¥3.2M"], ["1.5% yearly fee", 281, "#ef476f", "~¥2.8M"]], "foot": "a made-up example; real returns vary"}},
-    {"text": "Think long term. Markets sometimes crash: on 5 August 2024 the Nikkei 225 fell about 12% in one day, its biggest point drop ever, then jumped back the next day. Panic selling locks in losses, so invest only money you won't need soon.",
-     "ja": "長い目で見よう。市場はときどき大きく下がるよ。2024年8月5日、日経平均は1日で約12%下がって、下げ幅は過去最大だったけど、次の日には大きく戻したんだ。あわてて売ると損が確定しちゃうから、すぐ使う予定のないお金だけで投資しようね。",
-     "visual": {"type": "stat", "big": "-12.4%", "label": "Nikkei 225 on 5 August 2024", "sub": "record point drop; it rose about 10% next day", "emo": "📉", "col": "#ef476f"}},
-    {"text": "Japan usually taxes investment gains and dividends at about 20%, but NISA accounts are tax-free. The new NISA, from 2024, has a tsumitate frame of ¥1.2 million a year for selected funds and a growth frame of ¥2.4 million for stocks and funds.",
+     "visual": {
+      "type": "bars",
+      "title": "¥1M, 5% a year, 30 years",
+      "rows": [
+       [
+        "0.1% yearly fee",
+        420,
+        "#06d6a0",
+        "~¥4.2M"
+       ],
+       [
+        "1.0% yearly fee",
+        324,
+        "#ffd166",
+        "~¥3.2M"
+       ],
+       [
+        "1.5% yearly fee",
+        281,
+        "#ef476f",
+        "~¥2.8M"
+       ]
+      ],
+      "foot": "a made-up example; real returns vary"
+     }
+    },
+    {
+     "text": "Think long term. Markets sometimes crash: on 5 August 2024 the Nikkei 225 fell about 12% in one day, its biggest point drop ever, then bounced back the next day. Recoveries aren't always that fast, so money needed soon is usually kept out of investments.",
+     "ja": "長い目で見よう。市場はときどき大きく下がるよ。2024年8月5日、日経平均は1日で約12%下がって、下げ幅は過去最大だったけど、次の日には大きく戻したんだ。でも、いつもこんなに早く戻るとはかぎらないから、すぐ使うお金はふつう投資に回さないんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "-12.4%",
+      "label": "Nikkei 225 on 5 August 2024",
+      "sub": "record point drop; it rose about 10% next day",
+      "emo": "📉",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "Japan usually taxes investment gains and dividends at about 20%, but NISA accounts are tax-free. The new NISA, from 2024, has a tsumitate frame of ¥1.2 million a year for selected funds and a growth frame of ¥2.4 million for stocks and funds.",
      "ja": "日本では、投資のもうけや配当にふつう約20%の税金がかかるけど、ニーサの口座なら非課税になるんだ。2024年からの新しいニーサには2つの枠があるよ。つみたて投資枠は年120万円で、長期向けに選ばれた投資信託が対象。成長投資枠は年240万円で、株や投資信託が買えるんだ。",
-     "visual": {"type": "bars", "title": "New NISA yearly limits", "rows": [["Tsumitate frame", 120, "#06d6a0", "¥1.2M"], ["Growth frame", 240, "#5cc8ff", "¥2.4M"], ["Total per year", 360, "#ffd166", "¥3.6M"]], "foot": "Japan, adults 18+, since January 2024"}},
-    {"text": "The lifetime limit is ¥18 million of purchases, up to ¥12 million in the growth frame. Tax-free status has no time limit, and selling frees space again from the next year. A children's version is set to start in 2027.",
+     "visual": {
+      "type": "bars",
+      "title": "New NISA yearly limits",
+      "rows": [
+       [
+        "Tsumitate frame",
+        120,
+        "#06d6a0",
+        "¥1.2M"
+       ],
+       [
+        "Growth frame",
+        240,
+        "#5cc8ff",
+        "¥2.4M"
+       ],
+       [
+        "Total per year",
+        360,
+        "#ffd166",
+        "¥3.6M"
+       ]
+      ],
+      "foot": "Japan, adults 18+, since January 2024"
+     }
+    },
+    {
+     "text": "The lifetime limit is ¥18 million of purchases, up to ¥12 million in the growth frame. Tax-free status has no time limit, and selling frees space again from the next year. A children's version is set to start in 2027.",
      "ja": "新しいニーサの生涯の上限は、買った金額で1800万円。そのうち成長投資枠は1200万円までだよ。非課税の期間に期限はなくて、売ると次の年からまた枠が使えるんだ。こども向けの版も、2027年に始まる予定なんだよ。",
-     "visual": {"type": "cards", "list": [{"name": "New NISA", "e": "🧾", "jp": "新NISA", "ro": "shin nīsa", "kana": "しんにーさ", "facts": ["lifetime ¥18M", "growth part up to ¥12M", "no time limit"], "c": "#5cc8ff"}, {"name": "Children's NISA", "e": "🧒", "jp": "こどもNISA", "ro": "kodomo nīsa", "kana": "こどもにーさ", "facts": ["ages 0-17, from 2027", "¥600,000 a year", "¥6M in total"], "c": "#ff9ecf"}]}},
-    {"text": "If it sounds too good to be true, it probably is. 'Guaranteed profit', 'no risk', 'act now' and ads with famous faces are red flags. In 2025, Japan's police counted 9,523 social media investment scams, with losses of about ¥128.8 billion.",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "New NISA",
+        "e": "🧾",
+        "jp": "新NISA",
+        "ro": "shin nīsa",
+        "kana": "しんにーさ",
+        "facts": [
+         "lifetime ¥18M",
+         "growth part up to ¥12M",
+         "no time limit"
+        ],
+        "c": "#5cc8ff"
+       },
+       {
+        "name": "Children's NISA",
+        "e": "🧒",
+        "jp": "こどもNISA",
+        "ro": "kodomo nīsa",
+        "kana": "こどもにーさ",
+        "facts": [
+         "ages 0-17, from 2027",
+         "¥600,000 a year",
+         "¥6M in total"
+        ],
+        "c": "#ff9ecf"
+       }
+      ]
+     }
+    },
+    {
+     "text": "If it sounds too good to be true, it probably is. 'Guaranteed profit', 'no risk', 'act now' and ads with famous faces are red flags. In 2025, Japan's police counted 9,523 social media investment scams, with losses of about ¥128.8 billion.",
      "ja": "うますぎる話は、たいてい本当じゃないよ。「必ずもうかる」「リスクなし」「今すぐ」や、有名人の顔を使った広告は危険のサインなんだ。2025年、日本の警察が確認したSNS型投資詐欺は9523件で、被害額は約1288億円にもなったんだよ。",
-     "visual": {"type": "steps", "title": "Scam red flags", "rows": [["Guaranteed returns", "no real investment is risk-free", "#ef476f"], ["Pressure", "'only today', 'tell no one'", "#ffd166"], ["Fake celebrity ads", "and invites to chat groups", "#ff9ecf"], ["Check first", "FSA register; call #9110 or 188", "#06d6a0"]]}}
+     "visual": {
+      "type": "steps",
+      "title": "Scam red flags",
+      "rows": [
+       [
+        "Guaranteed returns",
+        "no real investment is risk-free",
+        "#ef476f"
+       ],
+       [
+        "Pressure",
+        "'only today', 'tell no one'",
+        "#ffd166"
+       ],
+       [
+        "Fake celebrity ads",
+        "and invites to chat groups",
+        "#ff9ecf"
+       ],
+       [
+        "Check first",
+        "FSA register; call #9110 or 188",
+        "#06d6a0"
+       ]
+      ]
+     }
+    }
    ],
    "quiz": [
-    ["Buying a bond means…", ["owning part of a company", "lending money to a government or company", "opening a tax-free account", "insuring your deposits"], 1, "It pays interest, then repays you at the end."],
-    ["An index fund…", ["promises a fixed profit", "is a kind of bank loan", "simply follows a market index", "buys a single company"], 2, "That's why it's usually cheap to run."],
-    ["Diversification means…", ["spreading money across many companies, countries and assets", "putting everything in one hot stock", "keeping only cash", "selling whenever prices fall"], 0, "Don't put all your eggs in one basket."],
-    ["The new NISA's lifetime limit is…", ["¥1.2 million", "¥3.6 million", "¥100 million", "¥18 million"], 3, "Up to ¥12 million of it in the growth frame."],
-    ["Which is a classic red flag of an investment scam?", ["a fund that lists its fees", "a promise of guaranteed high returns", "advice to diversify", "a firm on the FSA register"], 1, "If it sounds too good to be true, it probably is."]
-   ]},
-
-  {"id": "x_credit", "ch": "", "title": "Credit, loans and debt", "icon": "doc",
+    [
+     "Buying a bond means…",
+     [
+      "owning part of a company",
+      "lending money to a government or company",
+      "opening a tax-free account",
+      "insuring your deposits"
+     ],
+     1,
+     "It pays interest, then repays you at the end."
+    ],
+    [
+     "An index fund…",
+     [
+      "promises a fixed profit",
+      "is a kind of bank loan",
+      "simply follows a market index",
+      "buys a single company"
+     ],
+     2,
+     "That's why it's usually cheap to run."
+    ],
+    [
+     "Diversification means…",
+     [
+      "spreading money across many companies, countries and assets",
+      "putting everything in one hot stock",
+      "keeping only cash",
+      "selling whenever prices fall"
+     ],
+     0,
+     "Don't put all your eggs in one basket."
+    ],
+    [
+     "The new NISA's lifetime limit is…",
+     [
+      "¥1.2 million",
+      "¥3.6 million",
+      "¥100 million",
+      "¥18 million"
+     ],
+     3,
+     "Up to ¥12 million of it in the growth frame."
+    ],
+    [
+     "Which is a classic red flag of an investment scam?",
+     [
+      "a fund that lists its fees",
+      "a promise of guaranteed high returns",
+      "advice to diversify",
+      "a firm on the FSA register"
+     ],
+     1,
+     "If it sounds too good to be true, it probably is."
+    ]
+   ]
+  },
+  {
+   "id": "x_credit",
+   "ch": "",
+   "title": "Credit, loans and debt",
+   "icon": "doc",
    "blurb": "Borrowing isn't bad by itself, but it always has a price. Let's see how cards and loans really work, and how to stay in control.",
    "blurb_ja": "お金を借りること自体は悪くないけど、いつも代金がかかるんだ。カードやローンの本当のしくみと、コントロールを失わないコツを見ていこうね。",
    "beats": [
-    {"text": "A credit card is a short loan. When you tap your card, the card company pays the shop, then sends you one bill, usually monthly. It feels like paying, but you're spending the company's money until you pay it back.",
+    {
+     "text": "A credit card is a short loan. When you tap your card, the card company pays the shop, then sends you one bill, usually monthly. It feels like paying, but you're spending the company's money until you pay it back.",
      "ja": "クレジットカードは、短い借金なんだ。カードで払うと、カード会社がお店に払って、あとで月に1回くらいまとめて請求してくるよ。払った気がするけど、返すまではカード会社のお金を使っているんだよ。",
-     "visual": {"type": "steps", "title": "How a card payment works", "rows": [["You buy", "tap, swipe or sign", "#5cc8ff"], ["Card company pays", "the shop gets its money", "#ffd166"], ["Monthly bill", "everything you spent", "#ff9ecf"], ["You repay", "in full, or with interest", "#06d6a0"]]}},
-    {"text": "Pay the whole bill on time and it's usually free. In Japan, the standard one-time payment, ikkai-barai, has no interest. In the US, paying the full statement balance by the due date usually avoids interest on purchases.",
+     "visual": {
+      "type": "steps",
+      "title": "How a card payment works",
+      "rows": [
+       [
+        "You buy",
+        "tap, swipe or sign",
+        "#5cc8ff"
+       ],
+       [
+        "Card company pays",
+        "the shop gets its money",
+        "#ffd166"
+       ],
+       [
+        "Monthly bill",
+        "everything you spent",
+        "#ff9ecf"
+       ],
+       [
+        "You repay",
+        "in full, or with interest",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Pay the whole bill on time and it's usually free. In Japan, the standard one-time payment, ikkai-barai, has no interest. In the US, paying the full statement balance by the due date usually avoids interest on purchases.",
      "ja": "請求を全部、期限までに払えば、ふつうは無料だよ。日本では、ふつうの1回払いには利息がかからないんだ。アメリカでも、明細の残高を期日までに全部払えば、買い物の利息はたいていかからないよ。",
-     "visual": {"type": "vs", "t1": "Pay in full", "l1": ["no interest", "builds a good record", "stays in control"], "t2": "Carry a balance", "l2": ["interest every month", "debt can snowball", "harder to escape"]}},
-    {"text": "Interest starts when you spread payments out. Installments of three or more payments, revolving (ribo) plans and cash advances all charge interest. In Japan, revolving rates are often around 15% a year; in the US, card rates are often over 20%.",
-     "ja": "利息がかかるのは、支払いを先にのばしたときだよ。3回以上の分割払い、リボ払い、キャッシングは、どれも利息がかかるんだ。日本のリボ払いは年15%前後のことが多くて、アメリカのカードは20%をこえることも多いんだよ。",
-     "visual": {"type": "bars", "title": "Yearly interest compared", "rows": [["Big-bank savings, Japan", 0.5, "#06d6a0", "~0.5%"], ["Card revolving, Japan", 15, "#ffd166", "~15%"], ["Typical US card", 21, "#ef476f", "20%+"]], "foot": "rough, typical rates in late 2026"}},
-    {"text": "Small monthly payments are a trap. Owe ¥300,000 at 15% and pay ¥10,000 a month: it takes about 3 years and costs about ¥78,000 in interest. At ¥5,000 a month, it takes over 9 years and about ¥258,000 in interest.",
+     "visual": {
+      "type": "vs",
+      "t1": "Pay in full",
+      "l1": [
+       "no interest",
+       "builds a good record",
+       "stays in control"
+      ],
+      "t2": "Carry a balance",
+      "l2": [
+       "interest every month",
+       "debt can snowball",
+       "harder to escape"
+      ]
+     }
+    },
+    {
+     "text": "Interest starts when you spread payments out. Installments of three or more payments, revolving (ribo) plans and cash advances all charge interest. In Japan, revolving rates are usually about 15% to 18% a year; in the US, card rates are often over 20%.",
+     "ja": "利息がかかるのは、支払いを先にのばしたときだよ。3回以上の分割払い、リボ払い、キャッシングは、どれも利息がかかるんだ。日本のリボ払いは年15%から18%くらいのことが多くて、アメリカのカードは20%をこえることも多いんだよ。",
+     "visual": {
+      "type": "bars",
+      "title": "Yearly interest compared",
+      "rows": [
+       [
+        "Big-bank savings, Japan",
+        0.5,
+        "#06d6a0",
+        "~0.5%"
+       ],
+       [
+        "Card revolving, Japan",
+        16.5,
+        "#ffd166",
+        "~15-18%"
+       ],
+       [
+        "Typical US card",
+        21,
+        "#ef476f",
+        "20%+"
+       ]
+      ],
+      "foot": "rough, typical rates in late 2026"
+     }
+    },
+    {
+     "text": "Small monthly payments are a trap. Owe ¥300,000 at 15% and pay ¥10,000 a month: it takes about 3 years and costs about ¥78,000 in interest. At ¥5,000 a month, it takes over 9 years and about ¥258,000 in interest.",
      "ja": "毎月の支払いが少ないのはワナなんだ。30万円を年15%で借りて、毎月1万円ずつ返すと、約3年かかって、利息は約7万8000円。毎月5000円だと、9年以上かかって、利息は約25万8000円にもなるんだよ。",
-     "visual": {"type": "bars", "title": "¥300,000 owed at 15% a year", "rows": [["Pay ¥10,000 a month", 78, "#ffd166", "+¥78,000"], ["Pay ¥5,000 a month", 258, "#ef476f", "+¥258,000"]], "foot": "interest paid, if you buy nothing new"}},
-    {"text": "To compare borrowing, look at the APR, the annual percentage rate. It shows a loan's yearly cost, including interest and certain fees. In Japan it's called jisshitsu nenritsu. For the same amount, a lower APR means a cheaper loan.",
+     "visual": {
+      "type": "bars",
+      "title": "¥300,000 owed at 15% a year",
+      "rows": [
+       [
+        "Pay ¥10,000 a month",
+        78,
+        "#ffd166",
+        "+¥78,000"
+       ],
+       [
+        "Pay ¥5,000 a month",
+        258,
+        "#ef476f",
+        "+¥258,000"
+       ]
+      ],
+      "foot": "interest paid, if you buy nothing new"
+     }
+    },
+    {
+     "text": "To compare borrowing, look at the APR, the annual percentage rate. It shows a loan's yearly cost, including interest and certain fees. In Japan it's called jisshitsu nenritsu. For the same amount, a lower APR means a cheaper loan.",
      "ja": "借り方をくらべるときは、APR、つまり年率を見よう。利息と一部の手数料をふくめた、1年あたりのコストを表すんだ。日本では実質年率っていうよ。同じ金額なら、年率が低いほど安く借りられるんだよ。",
-     "visual": {"type": "words", "list": [["実質年率", "jisshitsu nenritsu", "APR, real yearly rate", "じっしつねんりつ"], ["リボ払い", "ribo-barai", "revolving payment", "りぼばらい"], ["分割払い", "bunkatsu-barai", "installments", "ぶんかつばらい"], ["1回払い", "ikkai-barai", "one-time payment", "いっかいばらい"]]}},
-    {"text": "Japan has firm limits. By law, loan interest is capped at 20% a year under ¥100,000, 18% under ¥1 million, and 15% for ¥1 million or more. Moneylenders, including card cash advances, generally can't lend you over a third of your yearly income.",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "実質年率",
+        "jisshitsu nenritsu",
+        "APR, real yearly rate",
+        "じっしつねんりつ"
+       ],
+       [
+        "リボ払い",
+        "ribo-barai",
+        "revolving payment",
+        "りぼばらい"
+       ],
+       [
+        "分割払い",
+        "bunkatsu-barai",
+        "installments",
+        "ぶんかつばらい"
+       ],
+       [
+        "1回払い",
+        "ikkai-barai",
+        "one-time payment",
+        "いっかいばらい"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Japan has firm limits. By law, loan interest is capped at 20% a year under ¥100,000, 18% under ¥1 million, and 15% for ¥1 million or more. Moneylenders, including card cash advances, generally can't lend you over a third of your yearly income.",
      "ja": "日本には、はっきりした上限があるよ。法律で、借金の金利は、10万円未満なら年20%、100万円未満なら18%、100万円以上なら15%までなんだ。消費者金融やカードのキャッシングは、ふつう年収の3分の1までしか貸せないんだよ。",
-     "visual": {"type": "steps", "title": "Japan's interest caps", "rows": [["Under ¥100,000", "up to 20% a year", "#ef476f"], ["¥100,000 to under ¥1M", "up to 18% a year", "#ffd166"], ["¥1 million or more", "up to 15% a year", "#06d6a0"], ["Total volume rule", "moneylenders: max 1/3 of income", "#b9a4ff"]]}},
-    {"text": "Lenders check your credit history before saying yes. In the US, scores such as FICO run from 300 to 850, and paying on time matters most. Japan has three main credit bureaus: CIC, JICC and the bankers' association's KSC.",
+     "visual": {
+      "type": "steps",
+      "title": "Japan's interest caps",
+      "rows": [
+       [
+        "Under ¥100,000",
+        "up to 20% a year",
+        "#ef476f"
+       ],
+       [
+        "¥100,000 to under ¥1M",
+        "up to 18% a year",
+        "#ffd166"
+       ],
+       [
+        "¥1 million or more",
+        "up to 15% a year",
+        "#06d6a0"
+       ],
+       [
+        "Total volume rule",
+        "moneylenders: max 1/3 of income",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Lenders check your credit history before saying yes. In the US, scores such as FICO run from 300 to 850, and paying on time matters most. Japan has three main credit bureaus: CIC, JICC and the bankers' association's KSC.",
      "ja": "お金を貸す会社は、貸すと決める前にあなたの信用の記録を調べるよ。アメリカでは、ファイコみたいなスコアが300から850まであって、期限どおりに払うことがいちばん大事なんだ。日本には主に3つの信用情報機関があるよ。CIC、JICC、そして銀行協会の全国銀行個人信用情報センターなんだ。",
-     "visual": {"type": "cards", "list": [{"name": "CIC", "e": "💳", "facts": ["cards, installments", "phone payments too"], "c": "#5cc8ff"}, {"name": "JICC", "e": "🏢", "facts": ["mainly consumer loans", "card companies too"], "c": "#ffd166"}, {"name": "KSC", "e": "🏦", "facts": ["the banks' bureau", "run by bankers' assn."], "c": "#06d6a0"}]}},
-    {"text": "In Japan, paying 61 days or 3 months late can leave a black mark called an idō record, often kept for about 5 years. Smartphone installment payments count too. You can ask the bureaus to show you your own record.",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "CIC",
+        "e": "💳",
+        "facts": [
+         "cards, installments",
+         "phone payments too"
+        ],
+        "c": "#5cc8ff"
+       },
+       {
+        "name": "JICC",
+        "e": "🏢",
+        "facts": [
+         "mainly consumer loans",
+         "card companies too"
+        ],
+        "c": "#ffd166"
+       },
+       {
+        "name": "KSC",
+        "e": "🏦",
+        "facts": [
+         "the banks' bureau",
+         "run by bankers' assn."
+        ],
+        "c": "#06d6a0"
+       }
+      ]
+     }
+    },
+    {
+     "text": "In Japan, paying 61 days or 3 months late can leave a black mark called an idō record, often kept for about 5 years. Smartphone installment payments count too. You can ask the bureaus to show you your own record.",
      "ja": "日本では、61日以上か3か月以上払いがおくれると、「異動」という記録が残って、ふつう約5年間消えないんだ。スマホ本体の分割払いもふくまれるよ。自分の記録は、信用情報機関に申しこめば見せてもらえるんだよ。",
-     "visual": {"type": "stat", "big": "61 days", "label": "late, and it can go on your record", "sub": "Japan: an idō record, often kept ~5 years", "emo": "⚠️", "col": "#ef476f"}},
-    {"text": "Not all debt is equal. A home loan or student loan at a fair rate, with a clear plan to repay, can help you build a life. Risky debt is high-interest borrowing for everyday spending, borrowing to repay other debts, or using illegal lenders.",
+     "visual": {
+      "type": "stat",
+      "big": "61 days",
+      "label": "late, and it can go on your record",
+      "sub": "Japan: an idō record, often kept ~5 years",
+      "emo": "⚠️",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "Not all debt is equal. A home loan or student loan at a fair rate, with a clear plan to repay, can help you build a life. Risky debt is high-interest borrowing for everyday spending, borrowing to repay other debts, or using illegal lenders.",
      "ja": "借金にもいろいろあるよ。手ごろな金利で、返す計画がはっきりした住宅ローンや奨学金は、人生をつくる助けになることもあるんだ。危ないのは、ふだんの買い物のための高い金利の借金や、借金を返すための借金、そして違法な業者から借りることだよ。",
-     "visual": {"type": "vs", "t1": "Can make sense", "l1": ["home loan, fair rate", "student loan + plan", "payments you can meet"], "t2": "Risky", "l2": ["daily costs on credit", "borrow to repay debt", "unregistered lenders"]}},
-    {"text": "If debt feels too heavy, get help early: it's common and fixable. In Japan, consumer centres (call 188) and Local Finance Bureaus give free advice, and Hō Terasu helps with legal options. The UK has MoneyHelper; in the US, try nonprofit credit counselling.",
+     "visual": {
+      "type": "vs",
+      "t1": "Can make sense",
+      "l1": [
+       "home loan, fair rate",
+       "student loan + plan",
+       "payments you can meet"
+      ],
+      "t2": "Risky",
+      "l2": [
+       "daily costs on credit",
+       "borrow to repay debt",
+       "unregistered lenders"
+      ]
+     }
+    },
+    {
+     "text": "If debt feels too heavy, get help early: it's common and fixable. In Japan, consumer centres (call 188) and Local Finance Bureaus give free advice, and Hō Terasu helps with legal options. The UK has MoneyHelper; in the US, try nonprofit credit counselling.",
      "ja": "借金が重すぎると感じたら、早めに相談しよう。よくあることで、ちゃんと解決できるんだ。日本では、消費生活センター(188番)や財務局が無料で相談にのってくれて、法テラスは法律の手続きを助けてくれるよ。イギリスにはマネーヘルパー、アメリカには非営利のクレジットカウンセリングがあるんだよ。",
-     "visual": {"type": "steps", "title": "Getting help in Japan", "rows": [["Call 188", "consumer hotline", "#5cc8ff"], ["Local Finance Bureau", "free debt consultation", "#06d6a0"], ["Hō Terasu", "legal aid line: 0570-078374", "#ffd166"], ["Legal options", "settlement, rehabilitation, bankruptcy", "#b9a4ff"]]}}
+     "visual": {
+      "type": "steps",
+      "title": "Getting help in Japan",
+      "rows": [
+       [
+        "Call 188",
+        "consumer hotline",
+        "#5cc8ff"
+       ],
+       [
+        "Local Finance Bureau",
+        "free debt consultation",
+        "#06d6a0"
+       ],
+       [
+        "Hō Terasu",
+        "info line: 0570-078374",
+        "#ffd166"
+       ],
+       [
+        "Legal options",
+        "settlement, rehabilitation, bankruptcy",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    }
    ],
    "quiz": [
-    ["In Japan, paying a card bill with the standard one-time payment (ikkai-barai) usually costs…", ["15% interest", "no interest", "a ¥5,000 fee", "20% interest"], 1, "Interest starts with installments of 3+, ribo and cash advances."],
-    ["Owing ¥300,000 at 15% and paying only ¥5,000 a month takes about…", ["3 months", "1 year", "over 9 years", "50 years"], 2, "And costs about ¥258,000 in interest."],
-    ["The APR (jisshitsu nenritsu) shows…", ["a loan's yearly cost, including interest and certain fees", "your credit score", "the shop's profit", "your monthly salary"], 0, "Compare loans by APR."],
-    ["Which is one of Japan's credit bureaus?", ["NISA", "TOPIX", "FICO", "CIC"], 3, "JICC and KSC are the other two."],
-    ["Japan's total volume rule generally limits moneylender loans to…", ["your whole yearly income", "one third of your yearly income", "¥10,000", "ten times your income"], 1, "Card cash advances count too."]
-   ]}
- ]}
+    [
+     "In Japan, paying a card bill with the standard one-time payment (ikkai-barai) usually costs…",
+     [
+      "15% interest",
+      "no interest",
+      "a ¥5,000 fee",
+      "20% interest"
+     ],
+     1,
+     "Interest starts with installments of 3+, ribo and cash advances."
+    ],
+    [
+     "Owing ¥300,000 at 15% and paying only ¥5,000 a month takes about…",
+     [
+      "3 months",
+      "1 year",
+      "over 9 years",
+      "50 years"
+     ],
+     2,
+     "And costs about ¥258,000 in interest."
+    ],
+    [
+     "The APR (jisshitsu nenritsu) shows…",
+     [
+      "a loan's yearly cost, including interest and certain fees",
+      "your credit score",
+      "the shop's profit",
+      "your monthly salary"
+     ],
+     0,
+     "Compare loans by APR."
+    ],
+    [
+     "Which is one of Japan's credit bureaus?",
+     [
+      "NISA",
+      "TOPIX",
+      "FICO",
+      "CIC"
+     ],
+     3,
+     "JICC and KSC are the other two."
+    ],
+    [
+     "Japan's total volume rule generally limits moneylender loans to…",
+     [
+      "your whole yearly income",
+      "one third of your yearly income",
+      "¥10,000",
+      "ten times your income"
+     ],
+     1,
+     "Card cash advances count too."
+    ]
+   ]
+  }
+ ]
+}

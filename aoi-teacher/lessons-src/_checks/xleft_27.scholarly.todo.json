@@ -1,0 +1,63 @@
+{
+ "file": "xleft_27",
+ "role": "scholarly",
+ "flags": [
+  {
+   "where": "beat 10",
+   "claim": "In places like Kyoto and Asakusa, rental shops dress visitors within about an hour.",
+   "verdict": "unclear",
+   "why": "Reference sources confirm that kimono rental shops in Kyoto and other tourist areas dress visitors and send them out sightseeing, but none of them gives a dressing time, so 'within about an hour' cannot be confirmed (it also varies with hair styling and how busy the shop is).",
+   "fix": "In places like Kyoto and Asakusa, rental shops dress visitors so they can go sightseeing in kimono.",
+   "fix_ja": "京都や浅草では、レンタルのお店で着物を着せてもらって、そのまま観光を楽しめるよ。",
+   "sources": [
+    "https://www.japan-guide.com/e/e2101.html"
+   ],
+   "id": "reference:x_kimono:0",
+   "role": "reference",
+   "lesson": "x_kimono"
+  },
+  {
+   "where": "beat 9",
+   "claim": "They break it with a wooden mallet or by hand, because cutting with a knife recalls seppuku.",
+   "verdict": "unclear",
+   "why": "The Ministry of Agriculture (MAFF) gives a different reason: pointing a blade at an offering to the gods is thought unlucky (another MAFF document: 'the gods dislike blades'), so no kitchen knife is used, and 'break' (waru) is also avoided, hence 'open' (hiraku). The seppuku link is a popular explanation tied to samurai households, but MAFF does not give it, so presenting it as the reason is not supported by official sources. (MAFF page fetched directly.)",
+   "fix": "They break it with a wooden mallet or by hand, because pointing a knife at an offering to the gods is thought unlucky. Some say cutting also recalls seppuku.",
+   "fix_ja": "神様へのおそなえに刃物を向けるのは縁起が悪いとされているから、包丁は使わずに、木づちでたたいたり手で割ったりするんだ。切腹を思わせるから、という説もあるよ。",
+   "sources": [
+    "https://www.maff.go.jp/j/keikaku/syokubunka/culture/wagohan/articles/2301/spe13_01.html",
+    "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/kakimoti.html"
+   ],
+   "id": "official:x_shogatsu:0",
+   "role": "official",
+   "lesson": "x_shogatsu"
+  },
+  {
+   "where": "quiz 2",
+   "claim": "Why is kagami mochi broken with a mallet instead of cut with a knife? / Cutting with a blade recalls seppuku",
+   "verdict": "unclear",
+   "why": "Same issue as beat 9: MAFF's official explanation is that pointing a blade at an offering to the gods is unlucky; the seppuku explanation is only a popular folk reason and should not be the single 'correct' answer.",
+   "fix": "Correct option: 'Pointing a blade at an offering to the gods is unlucky'. Explanation: 'So it's broken by hand or mallet, and the lucky word biraki, opening, is used instead of break. Some also say cutting recalls seppuku.'",
+   "fix_ja": "",
+   "sources": [
+    "https://www.maff.go.jp/j/keikaku/syokubunka/culture/wagohan/articles/2301/spe13_01.html"
+   ],
+   "id": "official:x_shogatsu:1",
+   "role": "official",
+   "lesson": "x_shogatsu"
+  },
+  {
+   "where": "beat 5",
+   "claim": "Radio broadcasts from 1927 helped spread the custom across Japan.",
+   "verdict": "unclear",
+   "why": "Widely reported (JOAK, today's NHK, first broadcast a temple bell on New Year's Eve in 1927), but no official page (NHK, NDL reference database) could be reached from here to confirm the year or the 'spread across Japan' effect; searches returned only encyclopedia/secondary text. Softening it as a commonly told story is safer.",
+   "fix": "Radio broadcasts of the bells, starting in 1927, are said to have helped spread the custom across Japan.",
+   "fix_ja": "1927年に始まったラジオ中継で、全国に広まったと言われているよ。",
+   "sources": [
+    "https://www.ndl.go.jp/kaleido/entry/32/5.html"
+   ],
+   "id": "official:x_shogatsu:2",
+   "role": "official",
+   "lesson": "x_shogatsu"
+  }
+ ]
+}

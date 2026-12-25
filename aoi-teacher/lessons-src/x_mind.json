@@ -1,0 +1,968 @@
+{
+ "append_to": "LIFE",
+ "append_sec": "life",
+ "lessons": [
+  {
+   "id": "x_bodyclock",
+   "ch": "",
+   "title": "Your body clock and sleep",
+   "icon": "moon",
+   "blurb": "Why do you feel sleepy at night and wide awake after a sunny morning? Let's meet your body clock, see how sleep works, and pick up simple tips for better nights.",
+   "blurb_ja": "どうして夜になると眠くなって、晴れた朝にはすっきり目が覚めるのかな？体内時計のしくみと睡眠の流れを知って、ぐっすり眠るためのかんたんなコツを身につけよう。",
+   "beats": [
+    {
+     "text": "Inside you runs a body clock with a rhythm of about 24 hours. It's called the circadian rhythm, from Latin circa, around, and dies, day. It shapes when you feel sleepy, alert and hungry.",
+     "ja": "きみの体の中では、だいたい24時間のリズムで体内時計が動いているんだ。これを概日リズムっていって、英語のサーカディアンは、ラテン語の「およそ」と「1日」から来ているよ。眠くなる時間も、元気な時間も、おなかがすく時間も、この時計が決めているんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "~24 h",
+      "label": "one turn of your body clock",
+      "sub": "a 1999 Harvard study: about 24 h 11 min",
+      "emo": "⏰",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "The master clock is a tiny cluster of nerve cells deep in the brain, called the suprachiasmatic nucleus, or SCN. Light is its main reset: cells in your eyes report daylight straight to it.",
+     "ja": "親時計は、脳の奥にある小さな神経細胞のかたまりで、視交叉上核っていうんだ。いちばん強いリセットの合図は光だよ。目の中の特別な細胞が、昼の明るさをこの親時計にまっすぐ知らせるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "How light sets the clock",
+      "rows": [
+       [
+        "Light enters the eye",
+        "special cells sense brightness",
+        "#ffd166"
+       ],
+       [
+        "Signal to the SCN",
+        "the master clock in the brain",
+        "#5cc8ff"
+       ],
+       [
+        "Clocks in the body",
+        "organs follow the SCN's lead",
+        "#06d6a0"
+       ],
+       [
+        "Morning light",
+        "nudges your clock earlier",
+        "#ff9ecf"
+       ],
+       [
+        "Late-evening light",
+        "pushes it later",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "As evening gets dark, the pineal gland in your brain releases melatonin, a hormone that tells your body night has come. Bright light holds melatonin back, so late-night light can push sleep later.",
+     "ja": "夕方に暗くなってくると、脳の松果体がメラトニンっていうホルモンを出して、体に「夜が来たよ」って伝えるんだ。明るい光はメラトニンをおさえてしまうから、夜おそくまで明るいと、眠くなる時間がうしろにずれちゃうんだよ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "Morning",
+        "daylight resets the clock"
+       ],
+       [
+        "Daytime",
+        "melatonin low, you feel alert"
+       ],
+       [
+        "Evening",
+        "darkness: melatonin starts to rise"
+       ],
+       [
+        "Night",
+        "melatonin high, sleep comes easily"
+       ],
+       [
+        "Dawn",
+        "melatonin falls before you wake"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Sleep isn't one long switch-off. It has three non-REM stages, N1, N2 and deep N3, plus REM sleep, when most vivid dreams happen. You cycle through them about every 90 minutes, four to six times a night.",
+     "ja": "睡眠は、ずっと同じ状態でスイッチが切れているわけじゃないんだ。ノンレム睡眠の3つの段階、浅い段階1と段階2、深い段階3があって、そこにレム睡眠が加わるよ。はっきりした夢の多くはレム睡眠のときに見るんだ。この流れを約90分ごとに、ひと晩に4回から6回くり返すんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "One sleep cycle, ~90 minutes",
+      "rows": [
+       [
+        "N1: drifting off",
+        "light sleep, easy to wake",
+        "#5cc8ff"
+       ],
+       [
+        "N2: settled sleep",
+        "heart and breathing slow down",
+        "#06d6a0"
+       ],
+       [
+        "N3: deep sleep",
+        "slow brain waves, hard to wake",
+        "#b9a4ff"
+       ],
+       [
+        "REM sleep",
+        "eyes dart, most vivid dreams",
+        "#ff9ecf"
+       ],
+       [
+        "Repeat 4-6 times",
+        "deep sleep early, more REM late",
+        "#ffd166"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "How much sleep do you need? In the US, the CDC suggests 9 to 12 hours for children aged 6 to 12, 8 to 10 for teens, and at least 7 for adults. The UK's NHS says most adults need 7 to 9.",
+     "ja": "どれくらい眠ればいいのかな？アメリカのCDCは、6歳から12歳の子どもは9時間から12時間、10代は8時間から10時間、大人は7時間以上をすすめているよ。イギリスのNHSは、大人はたいてい7時間から9時間必要だっていっているんだ。",
+     "visual": {
+      "type": "bars",
+      "title": "Hours of sleep a day (US, CDC)",
+      "rows": [
+       [
+        "Children 6-12",
+        12,
+        "#ffd166",
+        "9-12 h"
+       ],
+       [
+        "Teens 13-17",
+        10,
+        "#06d6a0",
+        "8-10 h"
+       ],
+       [
+        "Adults 18-60",
+        8,
+        "#5cc8ff",
+        "7+ h"
+       ],
+       [
+        "Adults 65+",
+        8,
+        "#b9a4ff",
+        "7-8 h"
+       ]
+      ],
+      "foot": "UK NHS: most adults need 7 to 9 hours"
+     }
+    },
+    {
+     "text": "Japan's health ministry published its sleep guide in 2023. It asks adults to aim for at least 6 hours, children 9 to 12, middle and high school students 8 to 10, and older adults to spend no more than 8 hours in bed.",
+     "ja": "日本では、厚生労働省が2023年に「健康づくりのための睡眠ガイド」を出したよ。大人は6時間以上を目安に、小学生は9時間から12時間、中学生と高校生は8時間から10時間だね。高齢の人は、寝床にいる時間を8時間以内にしようっていっているんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Japan's sleep guide 2023",
+      "rows": [
+       [
+        "Primary school",
+        "9-12 hours of sleep",
+        "#ffd166"
+       ],
+       [
+        "Middle and high school",
+        "8-10 hours of sleep",
+        "#06d6a0"
+       ],
+       [
+        "Adults",
+        "aim for 6 hours or more",
+        "#5cc8ff"
+       ],
+       [
+        "Older adults",
+        "no more than 8 hours in bed",
+        "#b9a4ff"
+       ],
+       [
+        "Everyone",
+        "morning sun, breakfast, daytime moving",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "In the teenage years, melatonin starts later in the evening, so many teens naturally feel sleepy later, often by up to about two hours. With early school starts, that's why so many teenagers run short of sleep. It's biology, not laziness.",
+     "ja": "10代になると、夜にメラトニンが出はじめる時間がおそくなるから、眠くなる時間も自然とうしろにずれるんだ。だいたい2時間くらいまでずれることもあるよ。朝早く学校が始まると、寝不足の10代が多くなるのはこのせいなんだ。なまけているんじゃなくて、体のしくみなんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "2 h",
+      "label": "teen sleep can shift up to ~this",
+      "sub": "melatonin starts later during puberty",
+      "emo": "🌙",
+      "col": "#b9a4ff"
+     }
+    },
+    {
+     "text": "Fly across time zones and your body clock lags behind the local clock: that's jet lag. Adjusting takes roughly a day per hour of time difference, and flying east is usually harder. Night-shift workers face a similar clash.",
+     "ja": "時差のある国へ飛行機で行くと、体内時計が現地の時計に追いつけなくなるんだ。これが時差ぼけだよ。慣れるには、時差1時間につきだいたい1日かかって、東へ飛ぶほうがたいていつらいんだ。夜勤で働く人も、同じようなずれに向き合っているんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Flying east",
+      "l1": [
+       "day starts earlier",
+       "must sleep earlier",
+       "usually harder",
+       "seek morning light"
+      ],
+      "t2": "Flying west",
+      "l2": [
+       "day starts later",
+       "must stay up later",
+       "usually easier",
+       "seek evening light"
+      ]
+     }
+    },
+    {
+     "text": "Simple habits help your clock: get daylight soon after waking, wake at the same time every day, even weekends, and put screens away an hour before bed. The NHS suggests no tea or coffee within 6 hours of bedtime.",
+     "ja": "体内時計を助けるかんたんな習慣があるよ。起きたらすぐ日の光を浴びること、週末も毎日同じ時間に起きること、寝る1時間前にはスマホやパソコンをしまうことだね。NHSは、寝る前の6時間は紅茶やコーヒーをひかえようってすすめているんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Tips for better sleep",
+      "rows": [
+       [
+        "Morning daylight",
+        "soon after you wake up",
+        "#ffd166"
+       ],
+       [
+        "Same wake-up time",
+        "weekends too",
+        "#06d6a0"
+       ],
+       [
+        "Screens away",
+        "about an hour before bed",
+        "#5cc8ff"
+       ],
+       [
+        "No caffeine late",
+        "NHS: none in the 6 h before bed",
+        "#ff9ecf"
+       ],
+       [
+        "Dark, quiet, cool room",
+        "awake 20 min? get up a while",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "See a doctor if you snore loudly with pauses or gasps in your breathing, which can mean sleep apnoea, or if poor sleep lasts three months or more. For long-term insomnia, a talking therapy called CBT-I is usually tried first.",
+     "ja": "大きないびきの途中で呼吸が止まったり、あえいだりするなら、睡眠時無呼吸症候群かもしれないから、お医者さんに相談してね。眠れない状態が3か月以上続くときもそうだよ。長く続く不眠には、CBT-Iっていう不眠症の認知行動療法が、ふつう最初に試されるんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Sleep apnoea",
+        "e": "😮‍💨",
+        "jp": "睡眠時無呼吸",
+        "ro": "suimin-ji mukokyū",
+        "kana": "すいみんじむこきゅう",
+        "facts": [
+         "loud snoring, pauses",
+         "very tired by day"
+        ],
+        "c": "#8ecae6"
+       },
+       {
+        "name": "Insomnia",
+        "e": "🌃",
+        "jp": "不眠症",
+        "ro": "fuminshō",
+        "kana": "ふみんしょう",
+        "facts": [
+         "3+ months: long-term",
+         "CBT-I usually first"
+        ],
+        "c": "#cdb4db"
+       }
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What is the strongest signal that resets your body clock each day?",
+     [
+      "Food",
+      "Noise",
+      "Light",
+      "Exercise"
+     ],
+     2,
+     "Cells in your eyes report daylight to the SCN, the brain's master clock."
+    ],
+    [
+     "Which hormone rises in the evening as it gets dark?",
+     [
+      "Melatonin",
+      "Adrenaline",
+      "Insulin",
+      "Caffeine"
+     ],
+     0,
+     "The pineal gland releases melatonin to tell your body night has come."
+    ],
+    [
+     "About how long is one sleep cycle?",
+     [
+      "20 minutes",
+      "90 minutes",
+      "4 hours",
+      "8 hours"
+     ],
+     1,
+     "You go through N1, N2, N3 and REM about every 90 minutes."
+    ],
+    [
+     "What does Japan's 2023 sleep guide suggest for adults?",
+     [
+      "Exactly 10 hours",
+      "4 hours is enough",
+      "Only naps",
+      "At least 6 hours"
+     ],
+     3,
+     "The health ministry's guide asks adults to aim for 6 hours or more."
+    ],
+    [
+     "What is usually tried first for long-term insomnia?",
+     [
+      "Drinking coffee",
+      "Staying in bed longer",
+      "CBT-I, a talking therapy",
+      "Sleeping only on weekends"
+     ],
+     2,
+     "CBT-I changes the thoughts and habits that keep you awake."
+    ]
+   ]
+  },
+  {
+   "id": "x_learnwell",
+   "ch": "",
+   "title": "Learning that sticks",
+   "icon": "bulb",
+   "blurb": "Rereading and highlighting feel productive, but they're not the best tools. Let's look at the study methods that research really supports, so what you learn stays learned.",
+   "blurb_ja": "読み返したりマーカーを引いたりすると勉強した気になるけど、じつはいちばんいい方法じゃないんだ。研究でちゃんと効果が確かめられた勉強法を知って、覚えたことをしっかり残そう。",
+   "beats": [
+    {
+     "text": "In the 1880s, German psychologist Hermann Ebbinghaus memorised lists of nonsense syllables like WID and ZOF, then tested himself. He found we forget fastest soon after learning, then the loss slows down. This is the forgetting curve.",
+     "ja": "1880年代、ドイツの心理学者エビングハウスは、意味のない音節のリストを自分で覚えて、時間をおいて自分をテストしたんだ。わかったのは、覚えた直後がいちばん早く忘れて、そのあとは忘れ方がゆっくりになるってこと。これが忘却曲線だよ。",
+     "visual": {
+      "type": "bars",
+      "title": "The forgetting curve (idea)",
+      "rows": [
+       [
+        "Just learned",
+        100,
+        "#06d6a0",
+        "fresh"
+       ],
+       [
+        "After an hour",
+        55,
+        "#ffd166",
+        "big drop"
+       ],
+       [
+        "After a day",
+        40,
+        "#ff9ecf",
+        "falling"
+       ],
+       [
+        "After a month",
+        25,
+        "#ef476f",
+        "slow fade"
+       ]
+      ],
+      "foot": "shape only; Ebbinghaus published it in 1885"
+     }
+    },
+    {
+     "text": "The good news: every time you review, the memory fades more slowly. So spread your reviews out with growing gaps, say after a day, then three days, a week, and a few weeks. This is spaced repetition.",
+     "ja": "うれしいことに、復習するたびに記憶はゆっくりしか消えなくなるんだ。だから復習は、間かくを少しずつ広げてばらばらにやろう。たとえば1日後、3日後、1週間後、数週間後みたいにね。これを分散学習、間かく反復っていうよ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "Day 0",
+        "learn it for the first time"
+       ],
+       [
+        "Day 1",
+        "first quick review"
+       ],
+       [
+        "Day 3",
+        "review again"
+       ],
+       [
+        "Day 7",
+        "review: it's getting easier"
+       ],
+       [
+        "Week 3+",
+        "a light check keeps it fresh"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "In 2013, psychologist John Dunlosky and colleagues reviewed ten popular study methods. Only two earned a high rating: practice testing and spreading study over time. Highlighting, rereading and summarising were rated low.",
+     "ja": "2013年に、心理学者のダンロスキーたちが、よく使われる10の勉強法を調べたんだ。高い評価をもらったのは、自分でテストする練習と、時間をあけて分散して勉強することの2つだけ。マーカー引き、読み返し、要約は低い評価だったんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Rated high",
+      "l1": [
+       "practice testing",
+       "spaced practice"
+      ],
+      "t2": "Rated low",
+      "l2": [
+       "highlighting",
+       "rereading",
+       "summarising"
+      ]
+     }
+    },
+    {
+     "text": "Testing yourself is called retrieval practice. Pulling an answer out of memory strengthens it. In a 2006 study, students who reread a text did better on a test five minutes later, but those who practised recalling it remembered more a week later.",
+     "ja": "自分をテストすることを、想起練習っていうんだ。記憶から答えを引っぱり出すと、その記憶が強くなるんだよ。2006年の研究では、文章を読み返した学生は5分後のテストでは成績がよかったけど、思い出す練習をした学生のほうが1週間後にはたくさん覚えていたんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Reread it",
+      "l1": [
+       "feels easy",
+       "good after 5 min",
+       "fades by next week"
+      ],
+      "t2": "Recall it",
+      "l2": [
+       "feels harder",
+       "builds strong memory",
+       "wins a week later"
+      ]
+     }
+    },
+    {
+     "text": "Flashcards make this easy. Read the question, say the answer out loud before you flip, then check. In the Leitner box system, cards you get right move to a box you review less often; misses go back to box one.",
+     "ja": "フラッシュカードを使えば、これがかんたんにできるよ。問題を読んで、めくる前に答えを声に出して、それから確かめるんだ。ライトナー・システムでは、正解したカードは復習の回数が少ない箱へ進んで、まちがえたカードは1番目の箱にもどるんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Leitner flashcard boxes",
+      "rows": [
+       [
+        "Box 1: every day",
+        "new cards and any misses",
+        "#ef476f"
+       ],
+       [
+        "Box 2: every 3 days",
+        "cards you got right once",
+        "#ffd166"
+       ],
+       [
+        "Box 3: every week",
+        "cards you know well",
+        "#06d6a0"
+       ],
+       [
+        "Wrong answer?",
+        "back to Box 1, no shame",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Interleaving means mixing different kinds of problems in one session instead of doing all of one type first. It feels harder, but it trains you to choose the right method. Asking yourself why something is true also helps.",
+     "ja": "インターリービングは、同じ種類の問題をまとめて解くかわりに、いろいろな種類の問題をまぜて練習することだよ。むずかしく感じるけど、どの解き方を使えばいいか選ぶ力がつくんだ。「どうしてそうなるの？」って自分に聞くのも効果があるよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Blocked",
+      "l1": [
+       "AAAA BBBB CCCC",
+       "feels smooth",
+       "same method each time"
+      ],
+      "t2": "Interleaved",
+      "l2": [
+       "ABC BCA CAB",
+       "feels harder",
+       "learn to pick a method"
+      ]
+     }
+    },
+    {
+     "text": "Sleep helps memories set. While you sleep, especially in deep sleep, the brain seems to replay what you learned and move it into longer-term storage. So an all-nighter before a test often costs more than it gains.",
+     "ja": "睡眠は記憶を定着させてくれるんだ。眠っているあいだ、とくに深い睡眠のときに、脳は学んだことをくり返しなぞって、長く残る記憶へ移しているみたいなんだよ。だから、テスト前の徹夜は、得るものより失うもののほうが多いことがよくあるんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "Zzz",
+      "label": "sleep helps lock in what you learn",
+      "sub": "the brain replays the day, much in deep sleep",
+      "emo": "🧠",
+      "col": "#b9a4ff"
+     }
+    },
+    {
+     "text": "Are you a visual or an auditory learner? A 2008 review led by Harold Pashler found no good evidence that matching lessons to a learning style helps. Instead, match the method to the subject: maps for geography, speaking for languages.",
+     "ja": "きみは目で見て覚えるタイプ？それとも耳で聞くタイプ？2008年にパシュラーたちがまとめた研究では、学び方のタイプに授業を合わせると効果がある、というしっかりした証拠は見つからなかったんだ。それより、内容に合わせて方法を選ぼう。地理なら地図、ことばなら声に出して話す、みたいにね。",
+     "visual": {
+      "type": "vs",
+      "t1": "Myth",
+      "l1": [
+       "match your style",
+       "visual or auditory",
+       "no good evidence"
+      ],
+      "t2": "Better idea",
+      "l2": [
+       "match the subject",
+       "maps for places",
+       "say words aloud"
+      ]
+     }
+    },
+    {
+     "text": "The memory palace, or method of loci, is an ancient trick linked to the Greek poet Simonides: place vivid images along a route you know well. In a 2017 study, beginners who practised it for six weeks got far better at remembering word lists.",
+     "ja": "記憶の宮殿、つまり場所法は、ギリシャの詩人シモニデスにまつわる昔からのコツだよ。よく知っている道順に、はっきりしたイメージを置いていくんだ。2017年の研究では、初心者が6週間練習したら、単語リストを覚える力がぐんと伸びたんだよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Memory palace",
+        "e": "🏯",
+        "jp": "場所法",
+        "ro": "basho-hō",
+        "kana": "ばしょほう",
+        "facts": [
+         "a route you know well",
+         "vivid image per stop"
+        ],
+        "c": "#ffd166"
+       },
+       {
+        "name": "2017 study",
+        "e": "📈",
+        "facts": [
+         "30 min a day, 6 weeks",
+         "gains lasted months"
+        ],
+        "c": "#8ecae6"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Put it together in a simple plan: learn a little, close the book and recall it, check what you missed, mix topics, review again in a few days, and sleep well. Short and regular beats one long cram.",
+     "ja": "かんたんな計画にまとめよう。少し学んだら本を閉じて思い出して、まちがえたところを確かめて、いろいろな話題をまぜて、数日後にまた復習して、しっかり眠る。短くても毎日続けるほうが、一度にたくさん詰めこむよりずっといいんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "A study session that sticks",
+      "rows": [
+       [
+        "Learn a little",
+        "one small chunk at a time",
+        "#5cc8ff"
+       ],
+       [
+        "Close it and recall",
+        "say or write what you know",
+        "#06d6a0"
+       ],
+       [
+        "Check and fix",
+        "misses show what to review",
+        "#ffd166"
+       ],
+       [
+        "Mix and space",
+        "back in a few days, mixed",
+        "#ff9ecf"
+       ],
+       [
+        "Sleep on it",
+        "memories settle overnight",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What did Ebbinghaus memorise to study forgetting?",
+     [
+      "Famous poems",
+      "Nonsense syllables like WID",
+      "Phone numbers",
+      "Foreign words"
+     ],
+     1,
+     "He used meaningless syllables so old knowledge wouldn't help."
+    ],
+    [
+     "Which two methods were rated high in the 2013 Dunlosky review?",
+     [
+      "Highlighting and rereading",
+      "Summarising and highlighting",
+      "Rereading and copying notes",
+      "Practice testing and spaced practice"
+     ],
+     3,
+     "Testing yourself and spreading study out had the strongest evidence."
+    ],
+    [
+     "In the 2006 study, who remembered more a week later?",
+     [
+      "Students who practised recalling",
+      "Students who reread the text",
+      "Both did exactly the same",
+      "Students who studied with music"
+     ],
+     0,
+     "Rereading helped after 5 minutes, but recall practice won a week later."
+    ],
+    [
+     "What does research say about 'learning styles' like visual or auditory?",
+     [
+      "They are proven by many studies",
+      "They only work for children",
+      "No good evidence that matching them helps",
+      "They double your memory"
+     ],
+     2,
+     "Pashler's 2008 review found no good evidence for matching lessons to styles."
+    ],
+    [
+     "How does the memory palace work?",
+     [
+      "You reread a page ten times",
+      "You place vivid images along a familiar route",
+      "You sleep with the book under your pillow",
+      "You only study in one room"
+     ],
+     1,
+     "Walking the route in your mind brings each image back."
+    ]
+   ]
+  },
+  {
+   "id": "x_habits",
+   "ch": "",
+   "title": "Habits and getting started",
+   "icon": "check",
+   "blurb": "Good habits don't need huge willpower. Let's see how habits form, how long they really take, and small tricks for getting started, even on days you'd rather not.",
+   "blurb_ja": "いい習慣には、すごい意志の強さはいらないんだ。習慣がどうやってできるのか、本当はどれくらいかかるのか、やる気が出ない日でも始められる小さなコツを見ていこう。",
+   "beats": [
+    {
+     "text": "A habit is something your brain does almost automatically when it meets a familiar situation. In a 2002 diary study, psychologist Wendy Wood found that about 43% of what people did each day was done out of habit.",
+     "ja": "習慣っていうのは、いつもの場面に出会ったときに、脳がほとんど自動でやってしまう行動のことだよ。2002年に心理学者のウェンディ・ウッドが日記を使って調べたら、人が毎日やっていることの約43%が習慣だったんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "43%",
+      "label": "of daily actions done out of habit",
+      "sub": "Wendy Wood's 2002 diary study",
+      "emo": "🔁",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "Writer Charles Duhigg describes a habit loop: a cue, a routine and a reward. Finishing dinner is the cue, washing your cup is the routine, and a clean kitchen is the reward. Change a habit by working on these parts.",
+     "ja": "作家のチャールズ・デュヒッグは、習慣をきっかけ、行動、ごほうびのループで説明しているよ。夕ごはんを食べ終わるのがきっかけ、コップを洗うのが行動、きれいな台所がごほうびだね。習慣を変えたいときは、この部分に手を入れるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "The habit loop",
+      "rows": [
+       [
+        "Cue",
+        "finish dinner",
+        "#ffd166"
+       ],
+       [
+        "Routine",
+        "wash your cup",
+        "#5cc8ff"
+       ],
+       [
+        "Reward",
+        "a clean, calm kitchen",
+        "#06d6a0"
+       ],
+       [
+        "Repeat",
+        "the link grows stronger",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "How long does a habit take? In a 2010 study by Phillippa Lally's team, 96 people repeated a daily healthy action. Reaching near-automatic took a median of 66 days, but anywhere from 18 to 254 days, depending on the person and the habit.",
+     "ja": "習慣になるまで、どれくらいかかるのかな？2010年のラリーたちの研究では、96人が健康的な行動を毎日くり返したんだ。ほとんど自動でできるようになるまで、真ん中の値で66日かかったけど、人や習慣によって18日から254日までばらばらだったんだよ。",
+     "visual": {
+      "type": "bars",
+      "title": "Days to become automatic",
+      "rows": [
+       [
+        "Fastest person",
+        18,
+        "#06d6a0",
+        "18 days"
+       ],
+       [
+        "Typical (median)",
+        66,
+        "#5cc8ff",
+        "66 days"
+       ],
+       [
+        "Slowest (estimated)",
+        254,
+        "#ff9ecf",
+        "254 days"
+       ]
+      ],
+      "foot": "Lally et al. 2010, 96 people, daily habits"
+     }
+    },
+    {
+     "text": "So start tiny. Behaviour scientist BJ Fogg suggests shrinking a habit until it's easy even on a bad day: floss one tooth, do one push-up, read one page. Once it sticks, it can grow naturally.",
+     "ja": "だから、とても小さく始めよう。行動科学者のBJ・フォッグは、調子の悪い日でもかんたんにできるくらいまで習慣を小さくしようっていっているよ。歯を1本だけフロスする、腕立てを1回だけする、本を1ページだけ読む、みたいにね。根づいたら、自然に大きくなっていくんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Big goal",
+      "l1": [
+       "run 5 km daily",
+       "study 2 hours",
+       "easy to skip"
+      ],
+      "t2": "Tiny start",
+      "l2": [
+       "put on your shoes",
+       "one flashcard",
+       "easy to repeat"
+      ]
+     }
+    },
+    {
+     "text": "Psychologist Peter Gollwitzer studied if-then plans, called implementation intentions: \"When X happens, I will do Y.\" A 2006 review of 94 studies found such plans gave a clear boost to reaching goals.",
+     "ja": "心理学者のピーター・ゴルヴィツァーは、「もしXになったら、Yをする」っていうイフ・ゼン・プランを研究したんだ。実行意図っていうよ。2006年に94の研究をまとめた分析では、こういう計画が目標の達成をはっきり後押ししていたんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Write a when-then plan",
+      "rows": [
+       [
+        "Vague goal",
+        "\"I'll exercise more\"",
+        "#8d98b3"
+       ],
+       [
+        "When...",
+        "I get home from school or work",
+        "#ffd166"
+       ],
+       [
+        "...then I will",
+        "walk around the block",
+        "#06d6a0"
+       ],
+       [
+        "Make it exact",
+        "time, place and action",
+        "#5cc8ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Habit stacking ties a new habit to one you already have. The old habit becomes the cue: \"After I pour my morning tea, I'll review five Japanese words.\" Your daily routine is full of ready-made cues.",
+     "ja": "習慣の積み重ねは、新しい習慣を、もう身についている習慣にくっつける方法だよ。今までの習慣がきっかけになるんだ。「朝のお茶をいれたら、日本語の単語を5つ復習する」みたいにね。毎日の生活には、使えるきっかけがいっぱいあるんだよ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "7:00",
+        "wake up, then open the curtains"
+       ],
+       [
+        "7:05",
+        "pour tea, then review 5 words"
+       ],
+       [
+        "7:30",
+        "brush teeth, then 1 minute stretch"
+       ],
+       [
+        "22:00",
+        "plug in phone, then read 1 page"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Design your surroundings so good habits are easy and bad ones take effort. Leave your guitar on a stand, keep a water bottle on your desk, and charge your phone in another room at night.",
+     "ja": "まわりの環境を工夫して、いい習慣はかんたんに、よくない習慣はひと手間かかるようにしよう。ギターはスタンドに出しておく、水のボトルは机に置く、夜はスマホを別の部屋で充電する、みたいにね。",
+     "visual": {
+      "type": "vs",
+      "t1": "Make it easy",
+      "l1": [
+       "guitar on a stand",
+       "water on your desk",
+       "gym bag by the door"
+      ],
+      "t2": "Make it harder",
+      "l2": [
+       "phone in another room",
+       "snacks out of sight",
+       "log out of games"
+      ]
+     }
+    },
+    {
+     "text": "Procrastination often isn't laziness. Researchers such as Fuschia Sirois and Timothy Pychyl describe it as a way to escape the bad feelings a task brings, like boredom, worry or self-doubt. Putting it off gives quick relief, but the task stays.",
+     "ja": "先のばしは、なまけているからとは限らないんだ。シロワやピキルといった研究者は、退屈や不安、自信のなさみたいに、その作業が生むいやな気持ちから逃げる方法だって説明しているよ。先のばしすると一瞬ほっとするけど、作業はそのまま残っちゃうんだよね。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "The feeling",
+        "e": "😣",
+        "facts": [
+         "boring, scary, unclear",
+         "we want relief now"
+        ],
+        "c": "#ff9ecf"
+       },
+       {
+        "name": "The fix",
+        "e": "🌱",
+        "facts": [
+         "name the feeling",
+         "make step one tiny"
+        ],
+        "c": "#06d6a0"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Try a two-minute start: just open the file, write one sentence, or set a timer for two minutes. Starting is usually the hardest part, and once you've begun, carrying on often feels much easier.",
+     "ja": "2分だけ始めてみよう。ファイルを開くだけ、1文だけ書くだけ、タイマーを2分にセットするだけでいいんだ。たいてい、いちばん大変なのは始めるところで、一度始めてしまえば、続けるのはずっと楽に感じることが多いんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "2 min",
+      "label": "just begin, then see how you feel",
+      "sub": "open the book, write one line, set a timer",
+      "emo": "⏱️",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "Missed a day? In Lally's study, missing one chance didn't really slow habit-building. And students who forgave themselves for putting off one exam procrastinated less before the next. If a streak in this app breaks, just start again tomorrow.",
+     "ja": "1日休んじゃった？ラリーの研究では、1回できなかったくらいでは、習慣づくりはほとんど遅れなかったんだ。それに、テスト勉強を先のばしした自分をゆるせた学生は、次のテストでは先のばしが少なかったんだよ。このアプリの連続記録が途切れても、また明日から始めればいいんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "After a slip",
+      "rows": [
+       [
+        "Notice it kindly",
+        "\"that happens to everyone\"",
+        "#b9a4ff"
+       ],
+       [
+        "Find the cause",
+        "tired? cue missing? too big?",
+        "#5cc8ff"
+       ],
+       [
+        "Shrink if needed",
+        "make tomorrow's step tiny",
+        "#06d6a0"
+       ],
+       [
+        "Start again",
+        "one miss doesn't erase progress",
+        "#ffd166"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What are the three parts of the habit loop?",
+     [
+      "Goal, plan, deadline",
+      "Morning, noon, night",
+      "Cue, routine, reward",
+      "Think, wait, decide"
+     ],
+     2,
+     "A cue triggers a routine, and a reward strengthens the link."
+    ],
+    [
+     "In Lally's 2010 study, what was the median time to form a habit?",
+     [
+      "21 days",
+      "66 days",
+      "7 days",
+      "1 year exactly"
+     ],
+     1,
+     "Median 66 days, with a range from 18 to 254 days."
+    ],
+    [
+     "Which is an implementation intention?",
+     [
+      "\"When I get home, I will walk around the block.\"",
+      "\"I want to be healthier.\"",
+      "\"Exercise is good.\"",
+      "\"Maybe I'll start next year.\""
+     ],
+     0,
+     "It names the situation and the exact action."
+    ],
+    [
+     "What do researchers say procrastination is often about?",
+     [
+      "Being lazy",
+      "Having too much free time",
+      "Low intelligence",
+      "Escaping bad feelings about a task"
+     ],
+     3,
+     "Putting a task off gives quick relief from boredom, worry or self-doubt."
+    ],
+    [
+     "You missed one day of a new habit. What does the research suggest?",
+     [
+      "Give up, it's ruined",
+      "Start again; one miss barely matters",
+      "Wait a month before trying",
+      "Double the habit as punishment"
+     ],
+     1,
+     "In Lally's study one missed chance didn't really slow habit-building."
+    ]
+   ]
+  }
+ ]
+}

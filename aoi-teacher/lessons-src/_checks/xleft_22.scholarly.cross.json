@@ -1,0 +1,50 @@
+{
+ "file": "xleft_22",
+ "role": "scholarly",
+ "answers": [
+  {
+   "id": "reference:bl_amr:0",
+   "vote": "agree",
+   "fix": "Visual 7 row 1: keep label '2019 estimate' but change value 1.27 to 1.20 and the tag to '1.20 m' (same 2024 GRAM study as the other two bars). Rows 2 and 3 stay 1.14 m and 1.91 m.",
+   "fix_ja": "",
+   "why": "The 2024 Lancet GRAM paper (Naghavi et al., PMC11718157) says: 'In 2019, AMR mortality increased to 1·20 million (1·05–1·35) attributable deaths ... In 2021, 1·14 (1·00–1·28) million'. It cites 1.27 m as the earlier 2022 study's figure. So mixing 1.27 m with 1.14 m makes the drop look bigger than it was. Two checkers flagged this. The shortest correct fix is to change only the 2019 number to 1.20 m, which keeps the label short. Dropping the bar also works. The beat 7 text, its ja and quiz explanations do not mention 2019, so nothing else needs to change.",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11718157/",
+    "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance"
+   ]
+  },
+  {
+   "id": "official:bl_amr:0",
+   "vote": "agree",
+   "fix": "Same as reference:bl_amr:0 (shortest): visual 7 '2019 estimate' value 1.20, tag '1.20 m'. Or drop that bar. A label like '2019 (earlier 2022 study)' is too long for a bar label.",
+   "fix_ja": "",
+   "why": "Confirmed in the 2024 GRAM paper itself: 1.20 m attributable deaths in 2019, 1.14 m in 2021, 1.91 m forecast for 2050. The study describes this as a slight dip during COVID-19. 1.27 m comes from the 2019 study published in 2022. This is a duplicate of reference:bl_amr:0. Changing the number to 1.20 m is the shortest correct fix. No beat text, ja or quiz changes are needed.",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11718157/"
+   ]
+  },
+  {
+   "id": "official:bl_anaemia:0",
+   "vote": "agree",
+   "fix": "Shorter, equally correct option: 'A global study estimated that in 2021 about 1.9 billion people, roughly 1 in 4, had anaemia, mostly from low iron.'",
+   "fix_ja": "世界の研究では、2021年に約19億人、だいたい4人に1人が貧血で、そのおもな原因は鉄不足だと推定されているよ。",
+   "why": "The source is GBD 2021 Anaemia Collaborators, Lancet Haematology 10(9):e713-34, published in 2023 (DOI 10.1016/S2352-3026(23)00160-6). It gives 24.3% prevalence, or 1.92 billion cases, in 2021, with dietary iron deficiency the leading cause. So '2021 study' is wrong: 2021 is the data year, not the year the study came out. The proposed fix is correct. Dropping the publication year makes it shorter and still correct. The visuals and quiz have no year, so they need no change.",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10465717/",
+    "https://experts.umn.edu/en/publications/prevalence-years-lived-with-disability-and-trends-in-anaemia-burd/",
+    "https://spiral.imperial.ac.uk/handle/10044/1/109846"
+   ]
+  },
+  {
+   "id": "official:bl_anaemia:1",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "The NHS treatment page says iron tablets are taken 'for about 6 months'. The MSD Manual (Professional) says oral iron should continue for at least 6 months after haemoglobin is back to normal, to refill iron stores. 'A few months' understates this, and 'several months (often about 6)' is supported. The shorter 'iron tablets for several months' would also be acceptable. Visual 8 ('iron tablets, or a drip') needs no change.",
+   "sources": [
+    "https://www.nhs.uk/conditions/iron-deficiency-anaemia/treatment/",
+    "https://www.msdmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/iron-deficiency-anemia"
+   ]
+  }
+ ]
+}

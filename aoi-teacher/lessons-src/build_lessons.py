@@ -126,6 +126,10 @@ for f in files:
 rep('function ico(name){', 'Object.assign(ICON_PATHS, ' + js(ICONS) + ');\nfunction ico(name){')
 
 # extra lessons for existing arrays: pushed straight after the array is closed
+# extra lessons for sections built from lessons-src: join them to that section's own list
+for sec, Ls0, group in sections:
+    Ls0.extend(appends.pop('SEC_' + sec['key'].upper(), []))
+
 for arr, Ls in appends.items():
     i = s.index('var %s = [' % arr)
     j = s.index('\n];', i) + 3

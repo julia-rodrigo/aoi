@@ -1,0 +1,108 @@
+{
+ "file": "xleft_24",
+ "role": "official",
+ "answers": [
+  {
+   "id": "reference:x_photosyn:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "NOAA's Ocean Service says Prochlorococcus makes 'up to 20%' of the oxygen in the biosphere, and the Smithsonian Ocean portal says about 20 percent. The 13-48% figure (Johnson et al. 2006, cited on Wikipedia) is much higher. None of these sources gives a lower bound of 5 percent. Saying the estimates vary widely is safe, and the reference fix and fix_ja are correct. The beat's 'roughly half from the ocean' matches NOAA, so visual 10 (~half/~half) needs no change. No quiz item uses this figure.",
+   "sources": [
+    "https://oceanservice.noaa.gov/facts/ocean-oxygen.html",
+    "https://ocean.si.edu/ocean-life/plankton/meet-obscure-microbe-influences-climate-ocean-ecosystems-and-perhaps-even",
+    "https://en.wikipedia.org/wiki/Prochlorococcus"
+   ]
+  },
+  {
+   "id": "reference:x_trees:0",
+   "vote": "disagree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "The tree's custodian, the US Forest Service, uses Schulman's 1957 crossdated core: 4,789 rings when sampled in 1957. That makes the tree about 4,858 years old in 2026, so 'over 4,800 years old by ring count' describes that count correctly. Salzer's lower estimate of about 4,669 is an unpublished note that Wikipedia cites; he could not repeat the count because a core is missing. That does not overturn the official figure. The range '4,700 to 4,850' is also wrong at the top end, because the ring count now gives about 4,858. If editors want a hedge anyway, use 'about 4,800 years old by ring count' and change visual 7 to '~4,800 years old'.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Methuselah_(pine_tree)",
+    "https://www.usda.gov/node/14838",
+    "https://www.nps.gov/grba/planyourvisit/identifying-bristlecone-pines.htm"
+   ]
+  },
+  {
+   "id": "reference:x_trees:1",
+   "vote": "disagree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "Same reason as reference:x_trees:0. The Forest Service's 1957 count of 4,789 rings makes the tree about 4,858 years old now, so '4,800+ years old' is supported. Change this label only if beat 7 is changed; the short option would be '~4,800 years old'.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Methuselah_(pine_tree)",
+    "https://www.usda.gov/node/14838"
+   ]
+  },
+  {
+   "id": "reference:x_trees:2",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "A mycorrhiza is the partnership between a fungus and a plant root, not the fungus itself; Merriam-Webster and OpenStax Biology agree. scholarly:x_trees:3 flagged the same claim. This reference fix is the shorter one, because it changes only the clause and keeps the rest of the beat, and it is correct. Use this one. The ja (菌根菌) and visual 8 need no change.",
+   "sources": [
+    "https://www.merriam-webster.com/dictionary/mycorrhiza",
+    "https://openstax.org/books/biology-2e/pages/31-2-nutritional-adaptations-of-plants",
+    "https://en.wikipedia.org/wiki/Mycorrhiza"
+   ]
+  },
+  {
+   "id": "scholarly:x_trees:0",
+   "vote": "fix-wrong",
+   "fix": "Year-exact records now reach back over 12,000 years.",
+   "fix_ja": "1年単位で年代が決まった記録は、今では1万2000年以上前までさかのぼるんだ。",
+   "why": "The problem is real. The fully anchored oak and pine chronology reaches 12,460 years (Friedrich et al. 2004), and IntCal20 says rings are dendro-dated to about 12,310 cal BP. The 13,910 BP figure on Wikipedia includes floating Late Glacial sequences that were placed by radiocarbon matching. The scholarly fix calls those older rings 'linked', but they are not linked ring by ring to the year-exact calendar, so that word misleads. It also rewrites the whole beat. The shortest correct fix replaces only the second sentence (fix above) and leaves the other sentences as they are. Visual 3 needs the same change (see scholarly:x_trees:1). No quiz item uses this figure.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dendrochronology",
+    "https://www.cambridge.org/core/journals/radiocarbon/article/intcal20-northern-hemisphere-radiocarbon-age-calibration-curve-055-cal-kbp/83257B63DC3AF9CFA6243F59D7503EFF"
+   ]
+  },
+  {
+   "id": "scholarly:x_trees:1",
+   "vote": "fix-wrong",
+   "fix": "big: '12,000+'; label: 'years of tree-ring calendar'; sub: 'Northern Hemisphere, year-exact'",
+   "fix_ja": "",
+   "why": "The label does need the same change as beat 3. The proposed sub 'linked older rings reach ~14,000' is long and has the same 'linked' problem: the floating sequences were placed by radiocarbon, not linked ring by ring. This shorter version keeps the labels short and matches the fixed beat 3.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dendrochronology",
+    "https://www.cambridge.org/core/journals/radiocarbon/article/intcal20-northern-hemisphere-radiocarbon-age-calibration-curve-055-cal-kbp/83257B63DC3AF9CFA6243F59D7503EFF"
+   ]
+  },
+  {
+   "id": "scholarly:x_trees:2",
+   "vote": "agree",
+   "fix": "1021 — Viking wood in Canada dated to the year",
+   "fix_ja": "",
+   "why": "Kuitems et al. 2021 (Nature) found the 993 spike in wood from L'Anse aux Meadows and counted rings out to a felling year of 1021. No spike happened in 1021. The proposed fix is correct. The earlier row already shows the 993-994 spike, so a shorter label also works: '1021 — Viking wood in Canada dated to the year'. Either label is fine.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Miyake_event",
+    "https://pubmed.ncbi.nlm.nih.gov/34671168/"
+   ]
+  },
+  {
+   "id": "scholarly:x_trees:3",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "Same claim as reference:x_trees:2, and the wording is correct. The reference fix is shorter because it changes only the first clause, so prefer that one. Both give the same text.",
+   "sources": [
+    "https://www.merriam-webster.com/dictionary/mycorrhiza",
+    "https://openstax.org/books/biology-2e/pages/31-2-nutritional-adaptations-of-plants"
+   ]
+  },
+  {
+   "id": "scholarly:x_trees:4",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "ポンプもないのに、どうやって水は木のてっぺんまで届くのかな。葉は気孔から水蒸気を出していて、これを蒸散と言うよ。水の分子はおたがいに引っぱり合っているから、1つ蒸発するたびに、次の分子が根から木部の細い管を通って引き上げられるんだ。",
+   "why": "OpenStax Biology 2e (30.5) says water moves up in xylem 'vessels and tracheids'. Conifers such as redwoods have only tracheids. The English 'xylem tubes' is right, but 道管 (vessels) is too narrow. The proposed fix_ja is correct. A slightly shorter option is '木部の細い管' without the parenthesis; that version is in fix_ja here. Either is fine. The English needs no change.",
+   "sources": [
+    "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants",
+    "https://www.nps.gov/redw/learn/nature/about-the-trees.htm"
+   ]
+  }
+ ]
+}

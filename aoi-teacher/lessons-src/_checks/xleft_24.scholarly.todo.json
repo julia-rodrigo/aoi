@@ -1,0 +1,64 @@
+{
+ "file": "xleft_24",
+ "role": "scholarly",
+ "flags": [
+  {
+   "where": "beat 10",
+   "claim": "One tiny cyanobacterium, Prochlorococcus, makes a big share: estimates range from about 5 to 20 percent.",
+   "verdict": "unclear",
+   "why": "Reference sources do not agree on the range. Wikipedia's Prochlorococcus article (citing Johnson et al. 2006, Science) gives an estimated 13-48% of global photosynthetic oxygen production, and the often-quoted NOAA figure is 'up to 20%'. A 5-20% range is not confirmed by any of my sources. Saying that estimates vary widely is safe; the other claims in this beat (ocean phytoplankton make about half or more of Earth's oxygen) are confirmed.",
+   "fix": "One tiny cyanobacterium, Prochlorococcus, makes a big share on its own, though estimates of how much vary widely.",
+   "fix_ja": "プロクロロコッカスというとても小さなシアノバクテリアだけでも大きな割合をしめているけど、どれくらいかは推定によって大きくちがうんだ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Prochlorococcus",
+    "https://en.wikipedia.org/wiki/Phytoplankton"
+   ],
+   "id": "reference:x_photosyn:0",
+   "role": "reference",
+   "lesson": "x_photosyn"
+  },
+  {
+   "where": "beat 7",
+   "claim": "A Great Basin bristlecone pine in California, nicknamed Methuselah, is over 4,800 years old by ring count.",
+   "verdict": "unclear",
+   "why": "Wikipedia's Methuselah article gives 4,858 years, based on Schulman's 1957 ring count (4,789 years then), but says this is disputed: dendrochronologist Matthew Salzer could not reproduce Schulman's count because a core is missing, and his estimate is about 4,669 years. So 'over 4,800 by ring count' is one count, not a settled figure.",
+   "fix": "A Great Basin bristlecone pine in California, nicknamed Methuselah, is roughly 4,700 to 4,850 years old by ring count.",
+   "fix_ja": "カリフォルニアにあるメトセラというあだ名のブリッスルコーンパインは、年輪を数えると、およそ4700歳から4850歳なんだ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Methuselah_(pine_tree)"
+   ],
+   "id": "reference:x_trees:0",
+   "role": "reference",
+   "lesson": "x_trees"
+  },
+  {
+   "where": "visual 7",
+   "claim": "4,800+ years old",
+   "verdict": "unclear",
+   "why": "Same as beat 7: 4,858 comes from Schulman's 1957 count; a later recount estimate by Salzer is about 4,669 years.",
+   "fix": "about 4,700-4,850 years old",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Methuselah_(pine_tree)"
+   ],
+   "id": "reference:x_trees:1",
+   "role": "reference",
+   "lesson": "x_trees"
+  },
+  {
+   "where": "beat 8",
+   "claim": "Most tree roots team up with fungi called mycorrhizae",
+   "verdict": "unclear",
+   "why": "Dictionaries define a mycorrhiza as the partnership (the symbiotic association of a fungus with plant roots), not the fungus itself; the fungi are 'mycorrhizal fungi'. The rest of the beat (water and minerals such as phosphorus for sugar; Karst et al. 2023 found weak evidence for 'wood wide web' claims) is confirmed. The Japanese '菌根菌' (mycorrhizal fungi) is already correct.",
+   "fix": "Most tree roots team up with fungi in partnerships called mycorrhizae",
+   "fix_ja": "",
+   "sources": [
+    "https://www.merriam-webster.com/dictionary/mycorrhiza",
+    "https://en.wikipedia.org/wiki/Mycorrhiza"
+   ],
+   "id": "reference:x_trees:2",
+   "role": "reference",
+   "lesson": "x_trees"
+  }
+ ]
+}

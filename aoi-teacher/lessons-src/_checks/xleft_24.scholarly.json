@@ -1,0 +1,107 @@
+{
+ "file": "xleft_24",
+ "role": "scholarly",
+ "lessons": {
+  "x_photosyn": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Calvin_cycle",
+    "https://en.wikipedia.org/wiki/RuBisCO",
+    "https://en.wikipedia.org/wiki/Chloroplast",
+    "https://en.wikipedia.org/wiki/Great_Oxidation_Event",
+    "https://en.wikipedia.org/wiki/Autumn_leaf_color",
+    "https://ja.wikipedia.org/wiki/生物季節観測",
+    "https://science.nasa.gov/earth/earth-observatory/what-are-phytoplankton/",
+    "https://ocean.si.edu/ocean-life/plankton/meet-obscure-microbe-influences-climate-ocean-ecosystems-and-perhaps-even",
+    "https://www.pbs.org/newshour/science/tiny-ocean-organism-brought-earth-life"
+   ],
+   "flags": []
+  },
+  "x_flowers": {
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/17164193/",
+    "https://en.wikipedia.org/wiki/Pollination",
+    "https://en.wikipedia.org/wiki/Nix_v._Hedden",
+    "https://ja.wikipedia.org/wiki/大賀ハス",
+    "https://ja.wikipedia.org/wiki/桜前線",
+    "https://ja.wikipedia.org/wiki/生物季節観測"
+   ],
+   "flags": []
+  },
+  "x_trees": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dendrochronology",
+    "https://www.cambridge.org/core/journals/radiocarbon/article/intcal20-northern-hemisphere-radiocarbon-age-calibration-curve-055-cal-kbp/83257B63DC3AF9CFA6243F59D7503EFF",
+    "https://www.cambridge.org/core/journals/radiocarbon/article/testing-and-improving-the-intcal20-calibration-curve-with-independent-records/D72D9214C47FE9441B5E730D33DCCE3D",
+    "https://en.wikipedia.org/wiki/Miyake_event",
+    "https://pubmed.ncbi.nlm.nih.gov/15103376/",
+    "https://pubmed.ncbi.nlm.nih.gov/36782032/",
+    "https://en.wikipedia.org/wiki/Hyperion_(tree)",
+    "https://en.wikipedia.org/wiki/J%C5%8Dmon_Sugi",
+    "https://ja.wikipedia.org/wiki/縄文杉",
+    "https://en.wikipedia.org/wiki/Mycorrhiza"
+   ],
+   "flags": [
+    {
+     "where": "beat 3",
+     "claim": "Securely dated records now reach back nearly 14,000 years.",
+     "verdict": "wrong",
+     "why": "IntCal20 (Reimer et al. 2020, Radiocarbon) and Muscheler et al. 2020 say securely (absolutely) dendro-dated tree rings go back to 12,310 cal BP; the European oak-pine master chronology is anchored to about 12,460 years. Tree-ring data reaching about 13,900-14,200 years come from floating Late Glacial sequences placed by radiocarbon wiggle-matching, so they are not securely year-dated. 'Securely dated ... nearly 14,000' mixes up the two.",
+     "fix": "Dendrochronology, or tree-ring dating, matches ring patterns between living trees, old timbers and buried logs. Year-exact records now reach back over 12,000 years, and linked older rings stretch to about 14,000. They date old buildings, check radiocarbon dates and reveal past climates.",
+     "fix_ja": "年輪年代学は、生きている木や古い木材、うもれた丸太の年輪の模様を照らし合わせる方法だよ。1年単位で年代が決まった記録は、今では1万2000年以上前までさかのぼって、さらに古い年輪をつなげると約1万4000年前までとどくんだ。古い建物の年代を調べたり、放射性炭素年代をチェックしたり、昔の気候を知ったりできるんだよ。",
+     "sources": [
+      "https://www.cambridge.org/core/journals/radiocarbon/article/testing-and-improving-the-intcal20-calibration-curve-with-independent-records/D72D9214C47FE9441B5E730D33DCCE3D",
+      "https://www.cambridge.org/core/journals/radiocarbon/article/intcal20-northern-hemisphere-radiocarbon-age-calibration-curve-055-cal-kbp/83257B63DC3AF9CFA6243F59D7503EFF",
+      "https://en.wikipedia.org/wiki/Dendrochronology"
+     ]
+    },
+    {
+     "where": "visual 3",
+     "claim": "~14,000 / years of tree-ring calendar / Northern Hemisphere, securely dated",
+     "verdict": "wrong",
+     "why": "Same problem as beat 3. The securely dated tree-ring calendar reaches about 12,300 years (IntCal20). The ~14,000 figure includes floating sequences placed by radiocarbon matching.",
+     "fix": "big: '12,000+'; label: 'years of year-exact tree-ring calendar'; sub: 'linked older rings reach ~14,000'",
+     "fix_ja": "",
+     "sources": [
+      "https://www.cambridge.org/core/journals/radiocarbon/article/testing-and-improving-the-intcal20-calibration-curve-with-independent-records/D72D9214C47FE9441B5E730D33DCCE3D",
+      "https://en.wikipedia.org/wiki/Dendrochronology"
+     ]
+    },
+    {
+     "where": "visual 4",
+     "claim": "1021 — spike dates Viking wood in Canada",
+     "verdict": "unclear",
+     "why": "No radiocarbon spike happened in 1021. Kuitems et al. 2021 (Nature) found the 993 Miyake spike in wood from L'Anse aux Meadows, Newfoundland, and counted rings outward to show the trees were cut in 1021. Read in a timeline, the label suggests a spike in 1021.",
+     "fix": "1021 — Viking wood in Canada cut (found via the 993 spike)",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Miyake_event"
+     ]
+    },
+    {
+     "where": "beat 8",
+     "claim": "Most tree roots team up with fungi called mycorrhizae",
+     "verdict": "unclear",
+     "why": "Textbooks (Campbell, Raven) define a mycorrhiza as the partnership between a fungus and a root, not as the fungus itself; the fungi are 'mycorrhizal fungi'. It's a small slip in wording, and the rest of the beat (minerals and water for sugar; Karst et al. 2023 found claims about common mycorrhizal networks poorly supported) is accurate. The Japanese 菌根菌 already names the fungi correctly.",
+     "fix": "Most tree roots team up with fungi in partnerships called mycorrhizae: fungi bring water and minerals like phosphorus, and the tree pays in sugar. Claims of a 'wood wide web' sharing food and warnings are debated; a 2023 review led by Justine Karst found weak evidence.",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Mycorrhiza",
+      "https://pubmed.ncbi.nlm.nih.gov/36782032/"
+     ]
+    },
+    {
+     "where": "ja 5",
+     "claim": "次の分子が根から細い道管を通って引き上げられるんだ",
+     "verdict": "unclear",
+     "why": "The English says 'xylem tubes' (木部). 道管 means vessels, which flowering plants have. Conifers such as the redwood Hyperion in the next beat carry water in tracheids (仮道管) and have no vessels. So 道管 is narrower than the English and does not fit the conifer example.",
+     "fix": "Water molecules cling together, so each one that evaporates pulls the next up thin xylem tubes from the roots.",
+     "fix_ja": "ポンプもないのに、どうやって水は木のてっぺんまで届くのかな。葉は気孔から水蒸気を出していて、これを蒸散と言うよ。水の分子はおたがいに引っぱり合っているから、1つ蒸発するたびに、次の分子が根から木部の細い管（道管や仮道管）を通って引き上げられるんだ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Hyperion_(tree)",
+      "https://en.wikipedia.org/wiki/Dendrochronology"
+     ]
+    }
+   ]
+  }
+ }
+}

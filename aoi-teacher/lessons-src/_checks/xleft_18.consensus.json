@@ -1,0 +1,534 @@
+{
+ "file": "xleft_18",
+ "agreed": [
+  {
+   "id": "scholarly:x_starlife:0",
+   "lesson": "x_starlife",
+   "where": "beat 2",
+   "claim": "When the core reaches about 15 million °C, hydrogen nuclei fuse into helium and release enormous energy.",
+   "why": "OpenStax Astronomy 2e (21.2) says a new star starts fusing hydrogen into helium when its centre reaches about 12 million K, and other textbooks give about 10 million K. About 15 million K is the Sun's core temperature today (OpenStax 16.2). So 15 million °C is not the temperature where fusion starts. The visual label 'temperature in the Sun's core' is correct. The figures of 600 million tonnes of hydrogen and about 4 million tonnes turned into energy each second match OpenStax 16.2.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "fix-wrong",
+     "fix": "When the core gets hot enough, hydrogen nuclei fuse into helium and release enormous energy. This is nuclear fusion. The Sun's core is about 15 million °C. Every second the Sun fuses about 600 million tonnes of hydrogen, and about 4 million tonnes turns into pure energy.",
+     "fix_ja": "中心が十分に熱くなると、水素の原子核がくっついてヘリウムになり、ものすごいエネルギーを出すんだ。これが核融合だよ。太陽の中心は約1500万度。太陽は毎秒約6億トンの水素を核融合させていて、そのうち約400万トンが、まるごとエネルギーに変わっているんだ。",
+     "why": "Agree that 15 million °C is the Sun's core temperature, not the temperature where fusion starts (Wikipedia Sun: core about 15.7 million K). But the proposed 'hotter than about 10 million °C' is not right for every star either: Wikipedia's Star article says main-sequence core temperatures range from about 4 million K in small M dwarfs to 40 million K in O stars. Saying 'hot enough' and giving the Sun's 15 million °C is shorter and safe. Visual 2 ('15M °C', 'temperature in the Sun's core') needs no change."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "OpenStax Astronomy 2e 21.2 says a new star starts fusing hydrogen when its centre reaches about 12 million K. NASA's Sun facts page says the Sun's core is about 15 million °C, 'hot enough to sustain nuclear fusion'. So 15 million °C is the Sun's core temperature now, not the temperature at which fusion starts. The proposed fix is correct and keeps the 15M figure linked to visual 2. Visual 2 ('15M °C', 'temperature in the Sun's core', 'hot enough for hydrogen to fuse into helium') matches NASA and needs no change. No quiz item uses this figure."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "When the core gets hotter than about 10 million °C, hydrogen nuclei fuse into helium and release enormous energy. This is nuclear fusion. The Sun's core is about 15 million °C. Every second the Sun fuses about 600 million tonnes of hydrogen, and about 4 million tonnes turns into pure energy.",
+     "fix_ja": "中心が約1000万度をこえると、水素の原子核がくっついてヘリウムになり、ものすごいエネルギーを出すんだ。これが核融合だよ。太陽の中心は約1500万度。太陽は毎秒約6億トンの水素を核融合させていて、そのうち約400万トンが、まるごとエネルギーに変わっているんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:x_exoplanet:0",
+   "lesson": "x_exoplanet",
+   "where": "beat 8",
+   "claim": "three of them in its habitable zone. Proxima b, the nearest known exoplanet at about 4.2 light-years",
+   "why": "Sources give three (e, f, g) or four (d to g) TRAPPIST-1 planets in the habitable zone, depending on which model of the zone is used. Proxima b is not the only nearest exoplanet: Proxima d orbits the same star, so the two are equally close. Published sources call them together 'the closest known exoplanets'. The 40 light-years, the seven roughly Earth-sized rocky planets and the flaring red dwarf are all supported.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia TRAPPIST-1: 'Three or four planets might be located in the habitable zone; these include e, f and g; or d, e and f.' Wikipedia Proxima Centauri b: 'Proxima b and Proxima d ... are the closest known exoplanets'; Proxima d was confirmed in July 2025. The fix and fix_ja are correct; visual 8 must change too (see scholarly:x_exoplanet:1)."
+    },
+    {
+     "role": "official",
+     "vote": "fix-wrong",
+     "fix": "TRAPPIST-1, about 40 light-years away, has seven rocky, roughly Earth-sized planets, three of them in its habitable zone. Proxima b, one of the nearest known exoplanets at about 4.2 light-years, orbits a red dwarf that often blasts out strong flares.",
+     "fix_ja": "約40光年先のトラピスト1には、地球くらいの大きさの岩石惑星が7つあって、そのうち3つがハビタブルゾーンにあるよ。いちばん近い系外惑星のひとつ、プロキシマbは約4.2光年先で、強いフレアをよく出す赤色矮星のまわりを回っているんだ。",
+     "why": "The Proxima part is right: NASA's Exoplanet Catalog now lists Proxima Centauri d (announced 2025), which orbits the same star, so Proxima b is not the only nearest exoplanet. The TRAPPIST-1 part does not need to change. NASA's TRAPPIST-1 page says 'Three of the TRAPPIST-1 planets - TRAPPIST-1e, f and g - dwell in their star's so-called habitable zone', so 'three' is supported by the official source. My fix changes only the Proxima wording, which keeps it short."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "TRAPPIST-1, about 40 light-years away, has seven rocky, roughly Earth-sized planets, and three or four of them are in its habitable zone. Proxima b is one of the nearest known exoplanets, about 4.2 light-years away. It orbits a red dwarf that often blasts out strong flares.",
+     "fix_ja": "約40光年先のトラピスト1には、地球くらいの大きさの岩石惑星が7つあって、そのうち3つか4つがハビタブルゾーンにあるよ。プロキシマbは、いちばん近い系外惑星のひとつで、約4.2光年先にあるんだ。強いフレアをよく出す赤色矮星のまわりを回っているよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:x_exoplanet:1",
+   "lesson": "x_exoplanet",
+   "where": "visual 8",
+   "claim": "3 in habitable zone / nearest known one",
+   "why": "Same issue as beat 8: published counts are three or four, and Proxima d is just as close as Proxima b.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same evidence as beat 8. '3-4 in habitable zone' and 'one of the nearest' are short and correct."
+    },
+    {
+     "role": "official",
+     "vote": "fix-wrong",
+     "fix": "TRAPPIST-1 card: keep '3 in habitable zone'. Proxima b card: 'among the nearest'.",
+     "fix_ja": "",
+     "why": "NASA names three TRAPPIST-1 planets (e, f, g) in the habitable zone, so the '3' label can stay. NASA lists Proxima d at the same star, so 'nearest known one' should change. 'among the nearest' is the shortest correct label."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "TRAPPIST-1 card: '3-4 in habitable zone'. Proxima b card: 'one of the nearest'.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:x_exoplanet:4",
+   "lesson": "x_exoplanet",
+   "where": "ja 6",
+   "claim": "2025年9月、ナサが確認した系外惑星の数は6000個をこえたよ。",
+   "why": "The English says NASA's count (tally) of confirmed exoplanets. 'ナサが確認した' says NASA itself confirmed all of them, but the planets were confirmed by many teams around the world, and NASA's archive only lists them. The figure is correct: Wikipedia, citing the NASA Exoplanet Archive, gives 6,477 confirmed as of 11 December 2026, so 'over 6,400' is supported.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "2025年9月、ナサがまとめた確認ずみの系外惑星の数は6000個をこえたよ。2026年12月には、ナサの系外惑星アーカイブに6400個以上がのっているんだ。その多くは身近な惑星とはちがっていて、灼熱のホットジュピターや、スーパーアース、ミニネプチューンなど、太陽系にはない大きさのものも多いんだよ。",
+     "why": "English says NASA's count (tally) of confirmed exoplanets; 'ナサが確認した' says NASA confirmed them itself, while the Archive lists planets confirmed by many teams. The figures are right (Wikipedia: 6,477 as of 11 Dec 2026). The proposed fix_ja is correct; 'ナサがまとめた確認ずみの' is a slightly shorter equivalent. Only the first sentence changes."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Fair point about the Japanese. The English says NASA's count (tally), but 'ナサが確認した' says NASA confirmed the planets itself. NASA's Exoplanet Archive collects planets confirmed by many teams. The proposed fix_ja ('ナサが数えている、確認ずみの系外惑星の数') matches the English and the visual sub ('NASA's tally'). The figures are unchanged."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "",
+     "fix_ja": "2025年9月、ナサが数えている、確認ずみの系外惑星の数は6000個をこえたよ。2026年12月には、ナサの系外惑星アーカイブに6400個以上がのっているんだ。その多くは身近な惑星とはちがっていて、灼熱のホットジュピターや、スーパーアース、ミニネプチューンなど、太陽系にはない大きさのものも多いんだよ。",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "id": "reference:x_exoplanet:0",
+   "lesson": "x_exoplanet",
+   "where": "beat 2",
+   "claim": "This gas giant, about half Jupiter's mass, races around its star in just 4 days.",
+   "why": "Wikipedia's text says the radial-velocity discovery gave a MINIMUM mass of about half Jupiter's (the source of its name 'Dimidium', 'half'), but its infobox now gives a true mass of 0.61 (+0.06/-0.05) Jupiter masses from a 2026 study. So 'about half' is the minimum, and the real mass may be closer to 60%. 'At least half' is right under both figures. Low-stakes wording point.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "This gas giant, at least half Jupiter's mass, races around its star in just 4 days.",
+     "fix_ja": "木星の半分以上の重さがあるガス惑星で、たった4日で星を1周するんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "NASA's Exoplanet Catalog (from the NASA Exoplanet Archive) gives 51 Pegasi b a mass of 0.46 Jupiters, so 'about half' is right. The proposed 'at least half' would be wrong: the measured minimum mass (0.46) is a bit below half. Keep the current wording and the current ja ('約半分')."
+    },
+    {
+     "role": "scholarly",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Keep 'about half'. The discovery paper (Mayor & Queloz 1995, Nature) gave a minimum mass of about 0.47 Jupiter masses, which is slightly UNDER half, so 'at least half' is itself not quite right. True-mass estimates range from about 0.46 (Martins et al. 2015, A&A) to 0.61 (Cont et al. 2026, A&A, cited in Wikipedia's infobox). 'About half' fits this range, and it is the meaning of the planet's official IAU name, Dimidium ('half')."
+    }
+   ]
+  },
+  {
+   "id": "reference:x_exoplanet:1",
+   "lesson": "x_exoplanet",
+   "where": "visual 2",
+   "claim": "~half Jupiter's mass",
+   "why": "Same point as beat 2: about half is the minimum mass. Wikipedia's infobox gives a true mass of about 0.61 Jupiter masses.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "at least half Jupiter's mass",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same as beat 2. NASA lists 0.46 Jupiter masses, so '~half Jupiter's mass' is right and 'at least half' would not be. Keep the short label."
+    },
+    {
+     "role": "scholarly",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same as beat 2: '~half Jupiter's mass' fits the minimum mass (about 0.47) and the true-mass estimates (0.46 to 0.61); 'at least half' would be slightly wrong against the 0.47 minimum mass."
+    }
+   ]
+  },
+  {
+   "id": "official:x_starlife:0",
+   "lesson": "x_starlife",
+   "where": "beat 1",
+   "claim": "The Orion Nebula, about 1,300 light-years away",
+   "why": "NASA's Hubble Messier 42 page and NASA's December 2026 Roman release both give the Orion Nebula's distance as about 1,500 light-years, while parallax studies cited on Wikipedia give about 1,344 light-years. 1,300 sits at the low end, so official figures disagree with it.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "English Wikipedia now gives the Orion Nebula's distance as 1,267 +/- 5 light-years (389 pc, Kounkel 2017; Dzib 2026), and Japanese Wikipedia gives about 1,300 light-years. 'About 1,300' is the right rounding; NASA's 1,500 is an older figure. No change needed."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "The Orion Nebula, about 1,300 to 1,500 light-years away, is a star nursery you can see with your own eyes.",
+     "fix_ja": "約1300〜1500光年先のオリオン大星雲は、肉眼でも見える星のゆりかごなんだよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "1,300 is right by scholarly figures. Radio (VLBA) parallax studies give 388 pc, about 1,267 light-years (Kounkel et al. 2017, ApJ; Dzib et al. 2026, A&A), and Menten et al. 2007 gave 414 pc, about 1,350 light-years. Wikipedia now gives 1,267 +/- 5 light-years. NASA's 1,500 is an older round figure that these parallax studies replaced. A '1,300 to 1,500' range would make the lesson less accurate. If editors still change it, beat 1, visual 1, beat 9, visual 9 and ja 1 and ja 9 must all change together."
+    }
+   ]
+  },
+  {
+   "id": "official:x_starlife:1",
+   "lesson": "x_starlife",
+   "where": "visual 1",
+   "claim": "1,300 light-years away",
+   "why": "NASA's Hubble Messier 42 page and NASA's December 2026 Roman release both give the Orion Nebula's distance as about 1,500 light-years, while parallax studies cited on Wikipedia give about 1,344 light-years. 1,300 sits at the low end, so official figures disagree with it.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "English Wikipedia now gives the Orion Nebula's distance as 1,267 +/- 5 light-years (389 pc, Kounkel 2017; Dzib 2026), and Japanese Wikipedia gives about 1,300 light-years. 'About 1,300' is the right rounding; NASA's 1,500 is an older figure. No change needed. The label '1,300 light-years away' stays."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "1,300-1,500 light-years away",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same as beat 1: parallax distances are about 1,270 to 1,350 light-years, so '1,300 light-years away' is correct. Keep the label short as it is."
+    }
+   ]
+  },
+  {
+   "id": "official:x_starlife:2",
+   "lesson": "x_starlife",
+   "where": "beat 9",
+   "claim": "Orion Nebula light left 1,300 years ago",
+   "why": "NASA's Hubble Messier 42 page and NASA's December 2026 Roman release both give the Orion Nebula's distance as about 1,500 light-years, while parallax studies cited on Wikipedia give about 1,344 light-years. 1,300 sits at the low end, so official figures disagree with it. Same distance issue as beat 1.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "English Wikipedia now gives the Orion Nebula's distance as 1,267 +/- 5 light-years (389 pc, Kounkel 2017; Dzib 2026), and Japanese Wikipedia gives about 1,300 light-years. 'About 1,300' is the right rounding; NASA's 1,500 is an older figure. No change needed. At 1,267 ly, 'over 1,300 years ago' would actually be wrong, so the proposed fix should not be used."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Orion Nebula light left over 1,300 years ago.",
+     "fix_ja": "オリオン大星雲の光は1300年以上前に出発したんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same as beat 1: about 1,300 light-years is the modern parallax distance (Kounkel 2017: about 1,267 ly), so the light left about 1,300 years ago. 'Over 1,300 years' would be wrong against the 1,267 ly figure. The ja already says 約1300年前, which is fine."
+    }
+   ]
+  },
+  {
+   "id": "official:x_starlife:3",
+   "lesson": "x_starlife",
+   "where": "visual 9",
+   "claim": "1,300 yrs",
+   "why": "Same Orion Nebula distance issue as beat 1 (NASA says about 1,500 light-years).",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "English Wikipedia now gives the Orion Nebula's distance as 1,267 +/- 5 light-years (389 pc, Kounkel 2017; Dzib 2026), and Japanese Wikipedia gives about 1,300 light-years. 'About 1,300' is the right rounding; NASA's 1,500 is an older figure. No change needed. The bar label '1,300 yrs' stays."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "1,300-1,500 yrs",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same as beat 1: '1,300 yrs' matches the modern parallax distance. Keep the short label."
+    }
+   ]
+  },
+  {
+   "id": "official:x_starlife:4",
+   "lesson": "x_starlife",
+   "where": "beat 10",
+   "claim": "is a red supergiant roughly 400 to 600 light-years away",
+   "why": "NASA's Hubble release on the Great Dimming puts Betelgeuse at about 725 light-years. Newer studies cited on Wikipedia (Joyce et al. 2020: about 548 ly; Neuhäuser et al. 2022: about 408 ly) give 400 to 600. Official figures disagree, so a wider range is safer.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "English Wikipedia's lead says current best estimates are 'of the order of 400-600 light-years' (Joyce 2020: 548 ly; 2022 study: about 410 ly); Japanese Wikipedia gives 548 ly (about 550). NASA's 725 ly is the older Hipparcos-based value. The lesson's 400 to 600 matches the reference works exactly, so no change needed."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "is a red supergiant roughly 400 to 700 light-years away",
+     "fix_ja": "オリオン座の赤い肩の星ベテルギウスは、約400から700光年先にある赤色超巨星だよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "'Roughly 400 to 600 light-years' matches the current best estimates. Wikipedia states that 'current best estimates are of the order of 400-600 light-years', based on Joyce et al. 2020 (ApJ: 168 pc, about 548 +90/-49 ly) and Neuhauser et al. 2022 (about 125 pc, 408 ly). NASA's 725 ly comes from the older VLA+Hipparcos value (Harper et al. 2008/2017, about 222 pc). Note that 725 would fall outside '400 to 700' anyway, so the proposed range doesn't fully cover the NASA figure either. Keep it as written."
+    }
+   ]
+  },
+  {
+   "id": "official:x_starlife:5",
+   "lesson": "x_starlife",
+   "where": "visual 10",
+   "claim": "400-600 light-years",
+   "why": "NASA's Hubble release on the Great Dimming puts Betelgeuse at about 725 light-years. Newer studies cited on Wikipedia (Joyce et al. 2020: about 548 ly; Neuhäuser et al. 2022: about 408 ly) give 400 to 600. Official figures disagree, so a wider range is safer.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "English Wikipedia's lead says current best estimates are 'of the order of 400-600 light-years' (Joyce 2020: 548 ly; 2022 study: about 410 ly); Japanese Wikipedia gives 548 ly (about 550). NASA's 725 ly is the older Hipparcos-based value. The lesson's 400 to 600 matches the reference works exactly, so no change needed. The label '400-600 light-years' stays."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "400-700 light-years",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same as beat 10: '400-600 light-years' matches current best estimates (Joyce 2020; Neuhauser 2022). Keep the label as it is."
+    }
+   ]
+  },
+  {
+   "id": "official:x_exoplanet:0",
+   "lesson": "x_exoplanet",
+   "where": "beat 6",
+   "claim": "and by December 2026 its Exoplanet Archive listed over 6,400",
+   "why": "The 6,000 milestone in September 2025 checks out (NASA/JPL release dated 17 Sep 2025). The figure of over 6,400 by December 2026 could not be confirmed: the NASA Exoplanet Archive is blocked from here, NASA's exoplanet page (December 2026) says '6,300+' and 'more than 6,000', and search-result text from the Archive's news page gives 6,065 at the end of 2025.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "English Wikipedia (citing the NASA Exoplanet Archive) gives 6,477 confirmed exoplanets as of 11 December 2026; Japanese Wikipedia gives 6,473 as of 1 December 2026. 'Over 6,400 by December 2026' is supported, so no change to beat 6, visual 6 or quiz 3. (Its fix_ja also keeps 'ナサが確認した', which scholarly:x_exoplanet:4 flags.)"
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "In September 2025, NASA's count of confirmed exoplanets passed 6,000, and by late 2026 it was over 6,300.",
+     "fix_ja": "2025年9月、ナサが確認した系外惑星の数は6000個をこえたよ。2026年の終わりには、6300個以上になっているんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The NASA Exoplanet Archive (cited in Wikipedia's exoplanet count template) listed 6,477 confirmed exoplanets as of 11 December 2026, so 'over 6,400 by December 2026' is correct. The '6,300+' on NASA's science page is a rounded figure that is updated less often. The September 2025 date for 6,000 is right (NASA release, 17 Sep 2025). Only the ja wording needs a change (my own flag ja 6: 'ナサが確認した' suggests NASA confirmed them all itself)."
+    }
+   ]
+  },
+  {
+   "id": "official:x_exoplanet:1",
+   "lesson": "x_exoplanet",
+   "where": "visual 6",
+   "claim": "6,400+ / confirmed exoplanets, Dec 2026",
+   "why": "The 6,000 milestone in September 2025 checks out (NASA/JPL release dated 17 Sep 2025). The figure of over 6,400 by December 2026 could not be confirmed: the NASA Exoplanet Archive is blocked from here, NASA's exoplanet page (December 2026) says '6,300+' and 'more than 6,000', and search-result text from the Archive's news page gives 6,065 at the end of 2025.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "English Wikipedia (citing the NASA Exoplanet Archive) gives 6,477 confirmed exoplanets as of 11 December 2026; Japanese Wikipedia gives 6,473 as of 1 December 2026. 'Over 6,400 by December 2026' is supported, so no change to beat 6, visual 6 or quiz 3."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "big: 6,300+ ; label: confirmed exoplanets, late 2026",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same as beat 6: the archive listed 6,477 on 11 Dec 2026, so '6,400+ / confirmed exoplanets, Dec 2026' is correct."
+    }
+   ]
+  },
+  {
+   "id": "official:x_exoplanet:2",
+   "lesson": "x_exoplanet",
+   "where": "quiz 3",
+   "claim": "NASA's tally passed 6,000 in September 2025 and was over 6,400 by December 2026.",
+   "why": "The 6,000 milestone in September 2025 checks out (NASA/JPL release dated 17 Sep 2025). The figure of over 6,400 by December 2026 could not be confirmed: the NASA Exoplanet Archive is blocked from here, NASA's exoplanet page (December 2026) says '6,300+' and 'more than 6,000', and search-result text from the Archive's news page gives 6,065 at the end of 2025. The right answer ('More than 6,000') is fine; only the explanation is affected.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "English Wikipedia (citing the NASA Exoplanet Archive) gives 6,477 confirmed exoplanets as of 11 December 2026; Japanese Wikipedia gives 6,473 as of 1 December 2026. 'Over 6,400 by December 2026' is supported, so no change to beat 6, visual 6 or quiz 3."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "NASA's tally passed 6,000 in September 2025 and was over 6,300 by late 2026.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same as beat 6: 6,477 listed on 11 Dec 2026 supports 'over 6,400 by December 2026'. The correct answer, 'More than 6,000', is also fine."
+    }
+   ]
+  },
+  {
+   "id": "scholarly:x_exoplanet:2",
+   "lesson": "x_exoplanet",
+   "where": "beat 10",
+   "claim": "K2-18b, about 124 light-years away, shows methane and carbon dioxide, and a 2025 claim of a possible life-linked gas is still debated.",
+   "why": "Madhusudhan et al. (2023) reported both methane and CO2. Later reanalyses of the JWST data confirm methane (about 4 sigma) but find no reliable or only weak, model-dependent evidence for CO2 (comprehensive NIRISS+NIRSpec reanalysis, AJ 2025; A&A 2026). One study (Hu et al.) does detect both. Joint NIRISS/NIRSpec/MIRI analyses (A&A 2025) find insufficient evidence for the 2025 DMS/DMDS claim. 'Debated' is fair, but CO2 should not be stated as certain. The 124 light-years and 'no life confirmed' are correct.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "So far, no life has been confirmed beyond Earth. K2-18b, about 124 light-years away, shows methane and maybe carbon dioxide, and a 2025 claim of a possible life-linked gas is still debated. Scientists wait for strong, repeated evidence before saying yes.",
+     "fix_ja": "いまのところ、地球の外で生き物が確かめられたことはまだないよ。約124光年先のK2-18bではメタンが見つかっていて、二酸化炭素もあるかもしれないんだ。2025年には生き物に関係するかもしれない気体のヒントが報告されたけど、まだ議論が続いているんだ。科学者たちは、しっかりした証拠がくり返し確かめられるまで、落ち着いて待つんだよ。",
+     "why": "Wikipedia K2-18b: methane and CO2 were each reported at about 1%, 'although later observations cast some doubt on the presence of carbon dioxide'; 124 ly confirmed. The claim is unclear and the proposed fix is correct, but a shorter version (just adding 'maybe') is enough; the extra sentence about re-checks is not needed, and its ja ('多く') does not match the English ('several'). Visual 10 must change (scholarly:x_exoplanet:3). Visual 9 row '2023: methane and CO2 seen on K2-18b' can stay as the 2023 report, or become 'methane and CO2 reported on K2-18b'. Quiz 5 is unaffected."
+    },
+    {
+     "role": "official",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "NASA's official Webb release on K2-18 b says Webb 'revealed the presence of carbon-bearing molecules including methane and carbon dioxide', and NASA has not withdrawn it. The 2025 debate that the beat already calls 'still debated' is about the DMS life-gas hint, which NASA itself called 'less robust'. Later journal reanalyses that question CO2 are outside my kind of source. My official sources support the current wording. If the editors want to be cautious, 'methane and maybe carbon dioxide' is acceptable, but my sources do not require it."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "So far, no life has been confirmed beyond Earth. K2-18b, about 124 light-years away, shows methane and maybe carbon dioxide. A 2025 claim of a possible life-linked gas is still debated, and several re-checks found the evidence too weak. Scientists wait for strong, repeated evidence before saying yes.",
+     "fix_ja": "いまのところ、地球の外で生き物が確かめられたことはまだないよ。約124光年先のK2-18bではメタンが見つかっていて、二酸化炭素もあるかもしれないんだ。2025年には生き物に関係するかもしれない気体のヒントが報告されたけど、まだ議論が続いていて、調べなおした研究の多くは証拠が弱いと考えているよ。科学者たちは、しっかりした証拠がくり返し確かめられるまで、落ち着いて待つんだよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:x_exoplanet:3",
+   "lesson": "x_exoplanet",
+   "where": "visual 10",
+   "claim": "Seen on K2-18b: methane, carbon dioxide, in habitable zone",
+   "why": "Methane is robust, but later reanalyses question CO2 (see beat 10).",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Left column: 'methane', 'maybe CO2', 'in habitable zone'.",
+     "fix_ja": "",
+     "why": "Wikipedia K2-18b notes later doubt about CO2. 'maybe CO2' is shorter for a visual label than 'maybe carbon dioxide'; either is correct."
+    },
+    {
+     "role": "official",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same as beat 10. NASA's Webb release reports both methane and carbon dioxide on K2-18 b, and says it orbits in the habitable zone. The visual 9 timeline ('2023 methane and CO2 seen on K2-18b') is a correct historical statement whatever is decided."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Left column: 'methane', 'maybe carbon dioxide', 'in habitable zone'.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  }
+ ]
+}

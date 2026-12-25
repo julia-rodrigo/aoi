@@ -13,85 +13,293 @@
     {
      "text": "Stars are born inside nebulae, huge cold clouds of gas and dust. Gravity pulls the thickest clumps together, and each clump heats up as it shrinks. The Orion Nebula, about 1,300 light-years away, is a star nursery you can see with your own eyes.",
      "ja": "星は、星雲とよばれる、ガスとちりでできた大きくて冷たい雲の中で生まれるよ。重力がいちばん濃いかたまりを引きよせて、かたまりは縮みながら熱くなっていくんだ。約1300光年先のオリオン大星雲は、肉眼でも見える星のゆりかごなんだよ。",
-     "visual": {"type": "cards", "list": [
-      {"name": "Orion Nebula", "e": "🌌", "jp": "オリオン大星雲", "ro": "orion daiseiun", "kana": "おりおんだいせいうん",
-       "facts": ["1,300 light-years away", "a star nursery", "seen with bare eyes"], "c": "#b9a4ff"}]}
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Orion Nebula",
+        "e": "🌌",
+        "jp": "オリオン大星雲",
+        "ro": "orion daiseiun",
+        "kana": "おりおんだいせいうん",
+        "facts": [
+         "1,300 light-years away",
+         "a star nursery",
+         "seen with bare eyes"
+        ],
+        "c": "#b9a4ff"
+       }
+      ]
+     }
     },
     {
-     "text": "When the core reaches about 15 million °C, hydrogen nuclei fuse into helium and release enormous energy. This is nuclear fusion. Every second the Sun fuses about 600 million tonnes of hydrogen, and about 4 million tonnes turns into pure energy.",
-     "ja": "中心が約1500万度になると、水素の原子核がくっついてヘリウムになり、ものすごいエネルギーを出すんだ。これが核融合だよ。太陽は毎秒約6億トンの水素を核融合させていて、そのうち約400万トンが、まるごとエネルギーに変わっているんだ。",
-     "visual": {"type": "stat", "big": "15M °C", "label": "temperature in the Sun's core", "sub": "hot enough for hydrogen to fuse into helium", "emo": "☀️", "col": "#ffd166"}
+     "text": "When the core gets hot enough, hydrogen nuclei fuse into helium and release enormous energy. This is nuclear fusion. The Sun's core is about 15 million °C. Every second the Sun fuses about 600 million tonnes of hydrogen, and about 4 million tonnes turns into pure energy.",
+     "ja": "中心が十分に熱くなると、水素の原子核がくっついてヘリウムになり、ものすごいエネルギーを出すんだ。これが核融合だよ。太陽の中心は約1500万度。太陽は毎秒約6億トンの水素を核融合させていて、そのうち約400万トンが、まるごとエネルギーに変わっているんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "15M °C",
+      "label": "temperature in the Sun's core",
+      "sub": "hot enough for hydrogen to fuse into helium",
+      "emo": "☀️",
+      "col": "#ffd166"
+     }
     },
     {
      "text": "Our Sun formed about 4.6 billion years ago. Gravity squeezing in and fusion pushing out are balanced, so it shines steadily. Scientists think it is a little under halfway through its life, with roughly 5 billion years still ahead.",
      "ja": "太陽は約46億年前に生まれたよ。内側へ押しこむ重力と、外側へ押し返す核融合の力がつり合っているから、安定して輝いているんだ。科学者たちは、太陽はいま一生の半分より少し手前にいて、まだ約50億年も残っていると考えているよ。",
-     "visual": {"type": "time", "rows": [
-      ["Past", "Sun forms 4.6 billion years ago"],
-      ["Now", "a little under halfway through"],
-      ["~5 bn", "core hydrogen starts to run low"],
-      ["Later", "red giant, then white dwarf"]]}
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "Past",
+        "Sun forms 4.6 billion years ago"
+       ],
+       [
+        "Now",
+        "a little under halfway through"
+       ],
+       [
+        "~5 bn",
+        "core hydrogen starts to run low"
+       ],
+       [
+        "Later",
+        "red giant, then white dwarf"
+       ]
+      ]
+     }
     },
     {
      "text": "When its core hydrogen runs low, the Sun will swell into a red giant, swallowing Mercury and Venus and perhaps Earth. Its outer layers will drift off as a glowing planetary nebula, leaving a white dwarf: a hot core about Earth's size.",
      "ja": "中心の水素が少なくなると、太陽はふくらんで赤色巨星になり、水星と金星を、もしかしたら地球ものみこむよ。外側の層はかがやく惑星状星雲になって広がっていき、あとには白色矮星が残るんだ。地球くらいの大きさの、熱い芯だよ。",
-     "visual": {"type": "words", "list": [
-      ["赤色巨星", "sekishoku kyosei", "red giant", "せきしょくきょせい"],
-      ["惑星状星雲", "wakuseijō seiun", "planetary nebula", "わくせいじょうせいうん"],
-      ["白色矮星", "hakushoku waisei", "white dwarf", "はくしょくわいせい"]]}
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "赤色巨星",
+        "sekishoku kyosei",
+        "red giant",
+        "せきしょくきょせい"
+       ],
+       [
+        "惑星状星雲",
+        "wakuseijō seiun",
+        "planetary nebula",
+        "わくせいじょうせいうん"
+       ],
+       [
+        "白色矮星",
+        "hakushoku waisei",
+        "white dwarf",
+        "はくしょくわいせい"
+       ]
+      ]
+     }
     },
     {
      "text": "A star's mass decides how long it lives. Small, dim red dwarfs sip their fuel and may shine for trillions of years. Giant stars burn so fiercely that some last only a few million years.",
      "ja": "星の寿命は、その重さで決まるよ。小さくて暗い赤色矮星は燃料を少しずつ使うから、何兆年も輝くかもしれないんだ。とても重い星ははげしく燃えるから、数百万年しかもたないものもあるよ。",
-     "visual": {"type": "bars", "title": "How long stars shine", "rows": [
-      ["Very massive star", 10, "#5cc8ff", "few Myr"],
-      ["Sun-like star", 45, "#ffd166", "10 billion"],
-      ["Red dwarf", 100, "#ef476f", "trillions"]],
-      "foot": "rough totals; bars are not to scale"}
+     "visual": {
+      "type": "bars",
+      "title": "How long stars shine",
+      "rows": [
+       [
+        "Very massive star",
+        10,
+        "#5cc8ff",
+        "few Myr"
+       ],
+       [
+        "Sun-like star",
+        45,
+        "#ffd166",
+        "10 billion"
+       ],
+       [
+        "Red dwarf",
+        100,
+        "#ef476f",
+        "trillions"
+       ]
+      ],
+      "foot": "rough totals; bars are not to scale"
+     }
     },
     {
      "text": "Stars over about 8 times the Sun's mass fuse heavier and heavier elements, up to iron. Fusing iron gives no energy back, so the core suddenly collapses, rebounds and blasts the star apart in a supernova that can briefly outshine its whole galaxy.",
      "ja": "太陽の約8倍より重い星は、どんどん重い元素を作っていき、最後は鉄にたどり着くよ。鉄からはもうエネルギーが取り出せないから、中心は一気につぶれてはね返り、星をふきとばすんだ。これが超新星で、しばらくのあいだ銀河全体より明るく輝くこともあるんだよ。",
-     "visual": {"type": "steps", "title": "How a big star explodes", "rows": [
-      ["Fusion up to iron", "H, He, C, O ... then Fe", "#ffd166"],
-      ["Core collapse", "the iron core falls inward", "#ef476f"],
-      ["Rebound", "a shock wave races outward", "#ff9ecf"],
-      ["Supernova", "the star is blown apart", "#eef3ff"]]}
+     "visual": {
+      "type": "steps",
+      "title": "How a big star explodes",
+      "rows": [
+       [
+        "Fusion up to iron",
+        "H, He, C, O ... then Fe",
+        "#ffd166"
+       ],
+       [
+        "Core collapse",
+        "the iron core falls inward",
+        "#ef476f"
+       ],
+       [
+        "Rebound",
+        "a shock wave races outward",
+        "#ff9ecf"
+       ],
+       [
+        "Supernova",
+        "the star is blown apart",
+        "#eef3ff"
+       ]
+      ]
+     }
     },
     {
      "text": "What survives the blast is extreme. Often it is a neutron star, about 1.4 times the Sun's mass squeezed into a ball roughly 20 km across. If the leftover core is heavier still, it collapses all the way into a black hole.",
      "ja": "爆発のあとに残るものは、とんでもないんだ。多くは中性子星で、太陽の約1.4倍の重さが、直径約20キロの球にぎゅっとつまっているよ。残った中心がもっと重いと、最後までつぶれてブラックホールになるんだ。",
-     "visual": {"type": "stat", "big": "20 km", "label": "rough width of a neutron star", "sub": "holding about 1.4 times the Sun's mass", "emo": "💫", "col": "#ff9ecf"}
+     "visual": {
+      "type": "stat",
+      "big": "20 km",
+      "label": "rough width of a neutron star",
+      "sub": "holding about 1.4 times the Sun's mass",
+      "emo": "💫",
+      "col": "#ff9ecf"
+     }
     },
     {
      "text": "The carbon in your cells, the oxygen you breathe and the iron in your blood were forged in stars and scattered when they died. Some gold comes from colliding neutron stars. As Carl Sagan said, we are made of star stuff.",
      "ja": "きみの細胞の炭素も、吸っている酸素も、血の中の鉄も、星の中で作られて、星が一生を終えるときに宇宙へまき散らされたものなんだ。金の一部は、中性子星どうしの衝突で生まれるよ。カール・セーガンの言葉どおり、わたしたちは星のかけらでできているんだね。",
-     "visual": {"type": "cards", "list": [
-      {"name": "Made in stars", "e": "✨", "facts": ["carbon in your cells", "oxygen you breathe", "iron in your blood"], "c": "#ffd166"}]}
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Made in stars",
+        "e": "✨",
+        "facts": [
+         "carbon in your cells",
+         "oxygen you breathe",
+         "iron in your blood"
+        ],
+        "c": "#ffd166"
+       }
+      ]
+     }
     },
     {
      "text": "Star distances are measured in light-years, the distance light travels in a year: about 9.46 trillion km. Sunlight is about 8 minutes old when it reaches you, and Orion Nebula light left 1,300 years ago. Looking up is looking back in time.",
      "ja": "星までの距離は光年ではかるよ。光が1年で進む距離で、約9兆4600億キロなんだ。太陽の光はきみに届くまでに約8分かかるし、オリオン大星雲の光は約1300年前に出発したんだ。夜空を見上げることは、過去をのぞくことなんだね。",
-     "visual": {"type": "bars", "title": "How old the light is", "rows": [
-      ["Sun", 8, "#ffd166", "8 min"],
-      ["Proxima Centauri", 30, "#ef476f", "4.2 yrs"],
-      ["Orion Nebula", 65, "#b9a4ff", "1,300 yrs"],
-      ["Andromeda Galaxy", 100, "#5cc8ff", "2.5M yrs"]],
-      "foot": "light travels about 9.46 trillion km a year"}
+     "visual": {
+      "type": "bars",
+      "title": "How old the light is",
+      "rows": [
+       [
+        "Sun",
+        8,
+        "#ffd166",
+        "8 min"
+       ],
+       [
+        "Proxima Centauri",
+        30,
+        "#ef476f",
+        "4.2 yrs"
+       ],
+       [
+        "Orion Nebula",
+        65,
+        "#b9a4ff",
+        "1,300 yrs"
+       ],
+       [
+        "Andromeda Galaxy",
+        100,
+        "#5cc8ff",
+        "2.5M yrs"
+       ]
+      ],
+      "foot": "light travels about 9.46 trillion km a year"
+     }
     },
     {
      "text": "Betelgeuse, Orion's red shoulder, is a red supergiant roughly 400 to 600 light-years away. It dimmed strangely in 2019 and 2020 because of dust it puffed out. It should explode as a supernova within about 100,000 years, safely far from Earth.",
      "ja": "オリオン座の赤い肩の星ベテルギウスは、約400から600光年先にある赤色超巨星だよ。2019年から2020年にかけてふしぎに暗くなったけど、それは自分がはき出したちりのせいだったんだ。10万年くらいのうちに超新星爆発すると考えられているけど、地球からは十分遠いから安全だよ。",
-     "visual": {"type": "cards", "list": [
-      {"name": "Betelgeuse", "e": "🔴", "jp": "ベテルギウス", "ro": "beterugiusu", "kana": "べてるぎうす",
-       "facts": ["red supergiant", "400-600 light-years", "Great Dimming 2019-20"], "c": "#ef476f"}]}
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Betelgeuse",
+        "e": "🔴",
+        "jp": "ベテルギウス",
+        "ro": "beterugiusu",
+        "kana": "べてるぎうす",
+        "facts": [
+         "red supergiant",
+         "400-600 light-years",
+         "Great Dimming 2019-20"
+        ],
+        "c": "#ef476f"
+       }
+      ]
+     }
     }
    ],
    "quiz": [
-    ["About how old is our Sun?", ["About 46 million years", "About 4.6 billion years", "About 13.8 billion years", "About 460 billion years"], 1, "The Sun formed about 4.6 billion years ago and is a little under halfway through its life."],
-    ["What will be left of the Sun at the very end?", ["A black hole", "A neutron star", "A white dwarf", "Nothing at all"], 2, "After its red giant stage, the Sun's outer layers drift away and an Earth-sized white dwarf remains."],
-    ["Where were the iron atoms in your blood made?", ["Inside stars", "In Earth's oceans", "Inside the Moon", "In lightning storms"], 0, "Carbon, oxygen and iron were forged in stars and scattered when those stars died."],
-    ["Why is looking at a star like looking into the past?", ["Stars move backwards in time", "Telescopes slow light down", "Stars only shine at night", "Starlight takes time to reach us"], 3, "Light needs time to cross space, so you see a star as it was when its light left it."],
-    ["What is Betelgeuse expected to do within about 100,000 years?", ["Crash into the Sun", "Explode as a supernova", "Turn into a planet", "Split into two suns"], 1, "Betelgeuse is a red supergiant that should end in a supernova, safely far from Earth."]
+    [
+     "About how old is our Sun?",
+     [
+      "About 46 million years",
+      "About 4.6 billion years",
+      "About 13.8 billion years",
+      "About 460 billion years"
+     ],
+     1,
+     "The Sun formed about 4.6 billion years ago and is a little under halfway through its life."
+    ],
+    [
+     "What will be left of the Sun at the very end?",
+     [
+      "A black hole",
+      "A neutron star",
+      "A white dwarf",
+      "Nothing at all"
+     ],
+     2,
+     "After its red giant stage, the Sun's outer layers drift away and an Earth-sized white dwarf remains."
+    ],
+    [
+     "Where were the iron atoms in your blood made?",
+     [
+      "Inside stars",
+      "In Earth's oceans",
+      "Inside the Moon",
+      "In lightning storms"
+     ],
+     0,
+     "Carbon, oxygen and iron were forged in stars and scattered when those stars died."
+    ],
+    [
+     "Why is looking at a star like looking into the past?",
+     [
+      "Stars move backwards in time",
+      "Telescopes slow light down",
+      "Stars only shine at night",
+      "Starlight takes time to reach us"
+     ],
+     3,
+     "Light needs time to cross space, so you see a star as it was when its light left it."
+    ],
+    [
+     "What is Betelgeuse expected to do within about 100,000 years?",
+     [
+      "Crash into the Sun",
+      "Explode as a supernova",
+      "Turn into a planet",
+      "Split into two suns"
+     ],
+     1,
+     "Betelgeuse is a red supergiant that should end in a supernova, safely far from Earth."
+    ]
    ]
   },
   {
@@ -105,78 +313,265 @@
     {
      "text": "A black hole isn't really a hole. It is matter packed so tightly that its gravity lets nothing escape, not even light. To turn the Sun into one, you would have to squeeze it into a ball about 6 km wide.",
      "ja": "ブラックホールは、ほんとうは穴じゃないんだ。物質がものすごくぎゅっとつまっていて、その重力から何も、光さえもにげられないんだよ。もし太陽をブラックホールにするなら、直径約6キロの球まで押しつぶさないといけないんだ。",
-     "visual": {"type": "stat", "big": "6 km", "label": "the Sun squeezed into a black hole", "sub": "today the Sun is about 1.4 million km wide", "emo": "🕳️", "col": "#b9a4ff"}
+     "visual": {
+      "type": "stat",
+      "big": "6 km",
+      "label": "the Sun squeezed into a black hole",
+      "sub": "today the Sun is about 1.4 million km wide",
+      "emo": "🕳️",
+      "col": "#b9a4ff"
+     }
     },
     {
      "text": "A black hole's edge is called the event horizon. It is not a solid surface but a point of no return. Outside it, gas can swirl in a hot, glowing accretion disk, and that light helps us find black holes that are otherwise invisible.",
      "ja": "ブラックホールのふちは事象の地平面とよばれるよ。かたい地面じゃなくて、もう引き返せない境目なんだ。その外側では、ガスがうずをまいて熱くかがやく降着円盤になることがあって、その光が、見えないブラックホールを見つける手がかりになるんだよ。",
-     "visual": {"type": "words", "list": [
-      ["事象の地平面", "jishō no chiheimen", "event horizon", "じしょうのちへいめん"],
-      ["降着円盤", "kōchaku enban", "accretion disk", "こうちゃくえんばん"],
-      ["重力", "jūryoku", "gravity", "じゅうりょく"]]}
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "事象の地平面",
+        "jishō no chiheimen",
+        "event horizon",
+        "じしょうのちへいめん"
+       ],
+       [
+        "降着円盤",
+        "kōchaku enban",
+        "accretion disk",
+        "こうちゃくえんばん"
+       ],
+       [
+        "重力",
+        "jūryoku",
+        "gravity",
+        "じゅうりょく"
+       ]
+      ]
+     }
     },
     {
      "text": "Stellar black holes form when a very massive star's core collapses at the end of its life. Supermassive ones, millions to billions of times the Sun's mass, sit at the hearts of most big galaxies. How they grew so big is still being studied.",
      "ja": "恒星ブラックホールは、とても重い星の中心が一生の終わりにつぶれてできるよ。超大質量ブラックホールは、太陽の数百万倍から数十億倍の重さで、たいていの大きな銀河の中心にあるんだ。どうやってそんなに大きく育ったのかは、まだ研究中なんだよ。",
-     "visual": {"type": "vs", "t1": "Stellar", "l1": ["from a collapsed star", "a few to tens of Suns", "all over the galaxy"],
-      "t2": "Supermassive", "l2": ["at galaxy centres", "up to billions of Suns", "origin still studied"]}
+     "visual": {
+      "type": "vs",
+      "t1": "Stellar",
+      "l1": [
+       "from a collapsed star",
+       "a few to tens of Suns",
+       "all over the galaxy"
+      ],
+      "t2": "Supermassive",
+      "l2": [
+       "at galaxy centres",
+       "up to billions of Suns",
+       "origin still studied"
+      ]
+     }
     },
     {
      "text": "Our Milky Way has one too: Sagittarius A*, about 4 million times the Sun's mass and about 27,000 light-years away. Astronomers proved it was there by tracking stars whipping around it for decades, work that shared the 2020 Nobel Prize in Physics.",
      "ja": "わたしたちの天の川銀河の中心にもあるよ。いて座エースターといって、重さは太陽の約400万倍、距離は約2万7000光年なんだ。天文学者たちは、そのまわりを猛スピードで回る星を何十年も追いかけて、その存在を確かめたよ。この研究は2020年のノーベル物理学賞を受けたんだ。",
-     "visual": {"type": "stat", "big": "4M Suns", "label": "mass of Sagittarius A*", "sub": "our galaxy's centre, 27,000 light-years away", "emo": "🌀", "col": "#ffd166"}
+     "visual": {
+      "type": "stat",
+      "big": "4M Suns",
+      "label": "mass of Sagittarius A*",
+      "sub": "our galaxy's centre, 27,000 light-years away",
+      "emo": "🌀",
+      "col": "#ffd166"
+     }
     },
     {
      "text": "To photograph a black hole, scientists linked radio telescopes around the world into one Earth-sized telescope: the Event Horizon Telescope. On 10 April 2019 they showed the first image, a glowing ring around M87*, about 6.5 billion Suns heavy.",
      "ja": "ブラックホールを撮影するために、科学者たちは世界中の電波望遠鏡をつないで、地球サイズのひとつの望遠鏡にしたんだ。それがイベント・ホライズン・テレスコープだよ。2019年4月10日、はじめての画像が公開されたの。太陽の約65億倍の重さがあるM87スターをかこむ、かがやく光の輪だよ。",
-     "visual": {"type": "cards", "list": [
-      {"name": "M87*", "e": "💍", "facts": ["first black hole photo", "shown 10 April 2019", "about 6.5 billion Suns"], "c": "#ff9ecf"}]}
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "M87*",
+        "e": "💍",
+        "facts": [
+         "first black hole photo",
+         "shown 10 April 2019",
+         "about 6.5 billion Suns"
+        ],
+        "c": "#ff9ecf"
+       }
+      ]
+     }
     },
     {
      "text": "On 12 May 2022 the team revealed the first image of Sagittarius A*. Japan's National Astronomical Observatory, NAOJ, is one of the collaboration's core institutes, and Japanese researchers helped develop ways to turn sparse data into pictures.",
      "ja": "2022年5月12日には、いて座エースターのはじめての画像も公開されたよ。日本の国立天文台は、この国際チームの中心となる機関のひとつなんだ。日本の研究者たちは、少ないデータから画像を作りあげる方法の開発にも力を貸したんだよ。",
-     "visual": {"type": "steps", "title": "Japan and the EHT", "rows": [
-      ["NAOJ", "one of the core member institutes", "#5cc8ff"],
-      ["Imaging methods", "sparse data into pictures", "#ffd166"],
-      ["Two images", "M87* in 2019, Sgr A* in 2022", "#b9a4ff"]]}
+     "visual": {
+      "type": "steps",
+      "title": "Japan and the EHT",
+      "rows": [
+       [
+        "NAOJ",
+        "one of the core member institutes",
+        "#5cc8ff"
+       ],
+       [
+        "Imaging methods",
+        "sparse data into pictures",
+        "#ffd166"
+       ],
+       [
+        "Two images",
+        "M87* in 2019, Sgr A* in 2022",
+        "#b9a4ff"
+       ]
+      ]
+     }
     },
     {
      "text": "Einstein predicted ripples in space called gravitational waves. On 14 September 2015, the two US LIGO detectors first caught them, from black holes of about 36 and 29 Suns merging over a billion light-years away. It earned the 2017 Nobel Prize.",
      "ja": "アインシュタインは、空間そのものを伝わるさざ波、重力波があると予言したよ。2015年9月14日、アメリカにある2つのライゴ検出器が、はじめてそれをとらえたんだ。10億光年以上先で、太陽の約36倍と29倍のブラックホールが合体したときの波だったよ。この発見は2017年のノーベル物理学賞になったんだ。",
-     "visual": {"type": "time", "rows": [
-      ["1916", "Einstein predicts the waves"],
-      ["2015", "LIGO catches two black holes merge"],
-      ["2016", "the discovery is announced"],
-      ["2017", "Nobel: Weiss, Barish and Thorne"]]}
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "1916",
+        "Einstein predicts the waves"
+       ],
+       [
+        "2015",
+        "LIGO catches two black holes merge"
+       ],
+       [
+        "2016",
+        "the discovery is announced"
+       ],
+       [
+        "2017",
+        "Nobel: Weiss, Barish and Thorne"
+       ]
+      ]
+     }
     },
     {
      "text": "Japan has its own detector, KAGRA, deep in a mine at Kamioka in Gifu Prefecture. Its two 3 km arms lie underground, and it was the first to use super-cold mirrors. It began observing in 2020 and works with LIGO and Italy's Virgo.",
      "ja": "日本にも検出器があるよ。岐阜県神岡の鉱山の地下にある、かぐらだよ。長さ3キロの2本の腕が地下にのびていて、とても冷たく冷やした鏡をはじめて使った検出器なんだ。2020年に観測をはじめて、ライゴやイタリアのバーゴと協力しているよ。",
-     "visual": {"type": "cards", "list": [
-      {"name": "KAGRA", "e": "⛰️", "jp": "かぐら", "ro": "kagura", "kana": "かぐら",
-       "facts": ["Kamioka, Gifu", "3 km arms underground", "super-cold mirrors"], "c": "#06d6a0"}]}
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "KAGRA",
+        "e": "⛰️",
+        "jp": "かぐら",
+        "ro": "kagura",
+        "kana": "かぐら",
+        "facts": [
+         "Kamioka, Gifu",
+         "3 km arms underground",
+         "super-cold mirrors"
+        ],
+        "c": "#06d6a0"
+       }
+      ]
+     }
     },
     {
      "text": "Gravity pulls harder on the nearer part of anything falling in, so it gets stretched long and thin. Scientists really call this spaghettification. Near a small black hole it happens far outside the edge, but near a giant one you could cross the edge first.",
      "ja": "落ちていくものは、近い側ほど強く重力に引っぱられるから、細長く引きのばされるんだ。科学者はこれを本当に「スパゲッティ化」とよんでいるよ。小さなブラックホールではふちのずっと外で起きるけど、巨大なものでは、先にふちをこえてしまうこともあるんだ。",
-     "visual": {"type": "steps", "title": "Spaghettification", "rows": [
-      ["Near side", "pulled harder", "#ef476f"],
-      ["Far side", "pulled less", "#5cc8ff"],
-      ["Result", "stretched like a noodle", "#ffd166"]]}
+     "visual": {
+      "type": "steps",
+      "title": "Spaghettification",
+      "rows": [
+       [
+        "Near side",
+        "pulled harder",
+        "#ef476f"
+       ],
+       [
+        "Far side",
+        "pulled less",
+        "#5cc8ff"
+       ],
+       [
+        "Result",
+        "stretched like a noodle",
+        "#ffd166"
+       ]
+      ]
+     }
     },
     {
      "text": "Black holes aren't cosmic vacuum cleaners, and they aren't tunnels to other universes. From far away their gravity acts like any object of the same mass. If the Sun became an equal-mass black hole, Earth would keep its orbit, just in cold darkness.",
      "ja": "ブラックホールは宇宙のそうじ機じゃないし、ほかの宇宙へのトンネルでもないよ。遠くからなら、その重力は同じ重さのほかの天体と変わらないんだ。もし太陽が同じ重さのブラックホールになっても、地球は同じ軌道を回りつづけるよ。ただ、寒くて暗くなっちゃうけどね。",
-     "visual": {"type": "vs", "t1": "Myth", "l1": ["sucks in everything", "a tunnel to elsewhere", "Earth would fall in"],
-      "t2": "Fact", "l2": ["normal gravity far off", "not a shortcut portal", "same orbit, same mass"]}
+     "visual": {
+      "type": "vs",
+      "t1": "Myth",
+      "l1": [
+       "sucks in everything",
+       "a tunnel to elsewhere",
+       "Earth would fall in"
+      ],
+      "t2": "Fact",
+      "l2": [
+       "normal gravity far off",
+       "not a shortcut portal",
+       "same orbit, same mass"
+      ]
+     }
     }
    ],
    "quiz": [
-    ["What is the event horizon?", ["The point of no return around a black hole", "A ring of ice around a black hole", "The black hole's solid rocky surface", "A telescope in Japan"], 0, "The event horizon is a boundary, not a surface: past it, nothing can get back out."],
-    ["About how massive is Sagittarius A*?", ["About 4 thousand Suns", "About 4 billion Suns", "About 4 million Suns", "About as heavy as Earth"], 2, "Our galaxy's central black hole holds about 4 million times the Sun's mass."],
-    ["What did the Event Horizon Telescope show in April 2019?", ["The first image of a black hole, M87*", "The first exoplanet", "The first gravitational waves", "Betelgeuse exploding"], 0, "On 10 April 2019 the EHT showed a glowing ring around M87*."],
-    ["What did LIGO first detect in September 2015?", ["Light escaping a black hole", "A new planet", "A supernova in our galaxy", "Gravitational waves from merging black holes"], 3, "LIGO caught ripples in space from two black holes merging over a billion light-years away."],
-    ["If the Sun became a black hole of the same mass, what would happen to Earth's orbit?", ["Earth would be sucked in", "It would stay the same", "Earth would fly off into space", "Earth would orbit faster and faster"], 1, "From far away a black hole's gravity acts like any object of the same mass."]
+    [
+     "What is the event horizon?",
+     [
+      "The point of no return around a black hole",
+      "A ring of ice around a black hole",
+      "The black hole's solid rocky surface",
+      "A telescope in Japan"
+     ],
+     0,
+     "The event horizon is a boundary, not a surface: past it, nothing can get back out."
+    ],
+    [
+     "About how massive is Sagittarius A*?",
+     [
+      "About 4 thousand Suns",
+      "About 4 billion Suns",
+      "About 4 million Suns",
+      "About as heavy as Earth"
+     ],
+     2,
+     "Our galaxy's central black hole holds about 4 million times the Sun's mass."
+    ],
+    [
+     "What did the Event Horizon Telescope show in April 2019?",
+     [
+      "The first image of a black hole, M87*",
+      "The first exoplanet",
+      "The first gravitational waves",
+      "Betelgeuse exploding"
+     ],
+     0,
+     "On 10 April 2019 the EHT showed a glowing ring around M87*."
+    ],
+    [
+     "What did LIGO first detect in September 2015?",
+     [
+      "Light escaping a black hole",
+      "A new planet",
+      "A supernova in our galaxy",
+      "Gravitational waves from merging black holes"
+     ],
+     3,
+     "LIGO caught ripples in space from two black holes merging over a billion light-years away."
+    ],
+    [
+     "If the Sun became a black hole of the same mass, what would happen to Earth's orbit?",
+     [
+      "Earth would be sucked in",
+      "It would stay the same",
+      "Earth would fly off into space",
+      "Earth would orbit faster and faster"
+     ],
+     1,
+     "From far away a black hole's gravity acts like any object of the same mass."
+    ]
    ]
   },
   {
@@ -190,81 +585,300 @@
     {
      "text": "An exoplanet is a planet that circles a star other than our Sun. For centuries people could only wonder about them. The first confirmed ones turned up in 1992, orbiting a pulsar, the spinning remains of an exploded star.",
      "ja": "系外惑星は、太陽以外の星のまわりを回る惑星のことだよ。何百年ものあいだ、人々はそんな惑星があるのか想像するしかなかったんだ。はじめて確かめられたのは1992年で、パルサーという、爆発した星の残りで回転している天体のまわりで見つかったんだよ。",
-     "visual": {"type": "words", "list": [
-      ["系外惑星", "keigai wakusei", "exoplanet", "けいがいわくせい"],
-      ["惑星", "wakusei", "planet", "わくせい"],
-      ["恒星", "kōsei", "star (like the Sun)", "こうせい"]]}
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "系外惑星",
+        "keigai wakusei",
+        "exoplanet",
+        "けいがいわくせい"
+       ],
+       [
+        "惑星",
+        "wakusei",
+        "planet",
+        "わくせい"
+       ],
+       [
+        "恒星",
+        "kōsei",
+        "star (like the Sun)",
+        "こうせい"
+       ]
+      ]
+     }
     },
     {
      "text": "In 1995, Michel Mayor and Didier Queloz of Geneva found 51 Pegasi b, the first planet known around a Sun-like star. This gas giant, about half Jupiter's mass, races around its star in just 4 days. They shared the 2019 Nobel Prize in Physics.",
      "ja": "1995年、ジュネーブ大学のミシェル・マイヨールとディディエ・ケローが、太陽に似た星を回るはじめての惑星、ペガスス座51番星bを見つけたよ。木星の約半分の重さのガス惑星で、たった4日で星を1周するんだ。2人は2019年のノーベル物理学賞を受けたよ。",
-     "visual": {"type": "cards", "list": [
-      {"name": "51 Pegasi b", "e": "🪐", "facts": ["found in 1995", "~half Jupiter's mass", "4-day orbit"], "c": "#ffd166"}]}
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "51 Pegasi b",
+        "e": "🪐",
+        "facts": [
+         "found in 1995",
+         "~half Jupiter's mass",
+         "4-day orbit"
+        ],
+        "c": "#ffd166"
+       }
+      ]
+     }
     },
     {
      "text": "They used the wobble, or radial velocity, method. A planet's gravity tugs its star in a tiny circle, so starlight shifts slightly bluer as the star moves toward us and redder as it moves away. The wobble's size hints at the planet's mass.",
      "ja": "2人が使ったのは「ふらつき」をはかる方法で、視線速度法ともいうよ。惑星の重力が星を小さくゆらすから、星がこちらに近づくと光は少し青っぽく、遠ざかると少し赤っぽくずれるんだ。ゆれの大きさから、惑星の重さの手がかりがわかるよ。",
-     "visual": {"type": "steps", "title": "The wobble method", "rows": [
-      ["Planet tugs star", "the star circles a tiny bit", "#ffd166"],
-      ["Toward us", "light shifts a little bluer", "#5cc8ff"],
-      ["Away from us", "light shifts a little redder", "#ef476f"],
-      ["Size of wobble", "hints at the planet's mass", "#06d6a0"]]}
+     "visual": {
+      "type": "steps",
+      "title": "The wobble method",
+      "rows": [
+       [
+        "Planet tugs star",
+        "the star circles a tiny bit",
+        "#ffd166"
+       ],
+       [
+        "Toward us",
+        "light shifts a little bluer",
+        "#5cc8ff"
+       ],
+       [
+        "Away from us",
+        "light shifts a little redder",
+        "#ef476f"
+       ],
+       [
+        "Size of wobble",
+        "hints at the planet's mass",
+        "#06d6a0"
+       ]
+      ]
+     }
     },
     {
      "text": "The transit method looks for a tiny dip in starlight when a planet passes in front of its star, and the dip's depth shows the planet's size. An Earth-sized planet dims a Sun-like star by less than 1 part in 10,000.",
      "ja": "トランジット法は、惑星が星の前を横切るときに、星の光がほんの少し暗くなるのを見つける方法だよ。暗くなる量から、惑星の大きさがわかるんだ。地球くらいの惑星が太陽のような星の前を通っても、暗くなるのは1万分の1より小さいんだよ。",
-     "visual": {"type": "vs", "t1": "Wobble", "l1": ["star moves to and fro", "hints at mass", "found 51 Pegasi b"],
-      "t2": "Transit", "l2": ["starlight dips a bit", "shows size", "used by Kepler, TESS"]}
+     "visual": {
+      "type": "vs",
+      "t1": "Wobble",
+      "l1": [
+       "star moves to and fro",
+       "hints at mass",
+       "found 51 Pegasi b"
+      ],
+      "t2": "Transit",
+      "l2": [
+       "starlight dips a bit",
+       "shows size",
+       "used by Kepler, TESS"
+      ]
+     }
     },
     {
      "text": "NASA's Kepler telescope, launched in 2009, watched about 150,000 stars and found over 2,600 planets before retiring in 2018, showing planets outnumber stars. TESS, launched in 2018, scans nearly the whole sky for planets around bright, nearby stars.",
      "ja": "ナサのケプラー宇宙望遠鏡は2009年に打ち上げられ、約15万個の星を見つめて、2018年に引退するまでに2600個以上の惑星を見つけたよ。銀河には星より多くの惑星があることを示したんだ。2018年に打ち上げられたテスは、明るく近い星のまわりの惑星を探して、ほぼ空全体を調べているよ。",
-     "visual": {"type": "cards", "list": [
-      {"name": "Kepler", "e": "🔭", "facts": ["launched 2009", "2,600+ planets", "retired 2018"], "c": "#5cc8ff"},
-      {"name": "TESS", "e": "🛰️", "facts": ["launched 2018", "nearly the whole sky", "bright, nearby stars"], "c": "#06d6a0"}]}
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Kepler",
+        "e": "🔭",
+        "facts": [
+         "launched 2009",
+         "2,600+ planets",
+         "retired 2018"
+        ],
+        "c": "#5cc8ff"
+       },
+       {
+        "name": "TESS",
+        "e": "🛰️",
+        "facts": [
+         "launched 2018",
+         "nearly the whole sky",
+         "bright, nearby stars"
+        ],
+        "c": "#06d6a0"
+       }
+      ]
+     }
     },
     {
      "text": "In September 2025, NASA's count of confirmed exoplanets passed 6,000, and by December 2026 its Exoplanet Archive listed over 6,400. Many are unlike anything here: scorching hot Jupiters, super-Earths and mini-Neptunes, sizes our solar system lacks.",
-     "ja": "2025年9月、ナサが確認した系外惑星の数は6000個をこえたよ。2026年12月には、ナサの系外惑星アーカイブに6400個以上がのっているんだ。その多くは身近な惑星とはちがっていて、灼熱のホットジュピターや、スーパーアース、ミニネプチューンなど、太陽系にはない大きさのものも多いんだよ。",
-     "visual": {"type": "stat", "big": "6,400+", "label": "confirmed exoplanets, Dec 2026", "sub": "NASA's tally first passed 6,000 in Sept 2025", "emo": "🪐", "col": "#ffd166"}
+     "ja": "2025年9月、ナサがまとめた確認ずみの系外惑星の数は6000個をこえたよ。2026年12月には、ナサの系外惑星アーカイブに6400個以上がのっているんだ。その多くは身近な惑星とはちがっていて、灼熱のホットジュピターや、スーパーアース、ミニネプチューンなど、太陽系にはない大きさのものも多いんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "6,400+",
+      "label": "confirmed exoplanets, Dec 2026",
+      "sub": "NASA's tally first passed 6,000 in Sept 2025",
+      "emo": "🪐",
+      "col": "#ffd166"
+     }
     },
     {
      "text": "The habitable zone is the range of distances from a star where a planet's surface could hold liquid water: not too hot, not too cold. Around dim red dwarfs it sits much closer in. Being in the zone doesn't guarantee water or life.",
      "ja": "ハビタブルゾーンは、惑星の表面に液体の水がありえる、星からの距離の範囲のことだよ。熱すぎず、冷たすぎない場所なんだ。暗い赤色矮星では、ずっと星の近くになるよ。でも、この範囲にあるからといって、水や生き物があるとはかぎらないんだ。",
-     "visual": {"type": "steps", "title": "The habitable zone", "rows": [
-      ["Too close", "water boils away", "#ef476f"],
-      ["Just right", "liquid water is possible", "#06d6a0"],
-      ["Too far", "water freezes solid", "#5cc8ff"]]}
+     "visual": {
+      "type": "steps",
+      "title": "The habitable zone",
+      "rows": [
+       [
+        "Too close",
+        "water boils away",
+        "#ef476f"
+       ],
+       [
+        "Just right",
+        "liquid water is possible",
+        "#06d6a0"
+       ],
+       [
+        "Too far",
+        "water freezes solid",
+        "#5cc8ff"
+       ]
+      ]
+     }
     },
     {
-     "text": "TRAPPIST-1, about 40 light-years away, has seven rocky, roughly Earth-sized planets, three of them in its habitable zone. Proxima b, the nearest known exoplanet at about 4.2 light-years, orbits a red dwarf that often blasts out strong flares.",
-     "ja": "約40光年先のトラピスト1には、地球くらいの大きさの岩石惑星が7つあって、そのうち3つがハビタブルゾーンにあるよ。いちばん近い系外惑星として知られるプロキシマbは約4.2光年先で、強いフレアをよく出す赤色矮星のまわりを回っているんだ。",
-     "visual": {"type": "cards", "list": [
-      {"name": "TRAPPIST-1", "e": "🔴", "jp": "トラピスト1", "ro": "torapisuto wan", "kana": "とらぴすとわん", "facts": ["~40 light-years", "7 rocky planets", "3 in habitable zone"], "c": "#ef476f"},
-      {"name": "Proxima b", "e": "🌑", "jp": "プロキシマb", "ro": "purokishima bī", "kana": "ぷろきしまびー", "facts": ["~4.2 light-years", "nearest known one", "flaring red dwarf"], "c": "#b9a4ff"}]}
+     "text": "TRAPPIST-1, about 40 light-years away, has seven rocky, roughly Earth-sized planets, three of them in its habitable zone. Proxima b, one of the nearest known exoplanets at about 4.2 light-years, orbits a red dwarf that often blasts out strong flares.",
+     "ja": "約40光年先のトラピスト1には、地球くらいの大きさの岩石惑星が7つあって、そのうち3つがハビタブルゾーンにあるよ。いちばん近い系外惑星のひとつ、プロキシマbは約4.2光年先で、強いフレアをよく出す赤色矮星のまわりを回っているんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "TRAPPIST-1",
+        "e": "🔴",
+        "jp": "トラピスト1",
+        "ro": "torapisuto wan",
+        "kana": "とらぴすとわん",
+        "facts": [
+         "~40 light-years",
+         "7 rocky planets",
+         "3 in habitable zone"
+        ],
+        "c": "#ef476f"
+       },
+       {
+        "name": "Proxima b",
+        "e": "🌑",
+        "jp": "プロキシマb",
+        "ro": "purokishima bī",
+        "kana": "ぷろきしまびー",
+        "facts": [
+         "~4.2 light-years",
+         "among the nearest",
+         "flaring red dwarf"
+        ],
+        "c": "#b9a4ff"
+       }
+      ]
+     }
     },
     {
      "text": "The James Webb Space Telescope, launched in December 2021, reads planet atmospheres. During a transit, starlight shines through a planet's air, and each gas absorbs its own colours like a fingerprint. In 2022 Webb clearly spotted carbon dioxide on WASP-39b.",
      "ja": "2021年12月に打ち上げられたジェイムズ・ウェッブ宇宙望遠鏡は、惑星の大気を読みとることができるよ。惑星が星の前を通るとき、星の光が惑星の空気を通りぬけて、気体ごとに決まった色が、指紋のように吸収されるんだ。2022年には、ワスプ39bで二酸化炭素をはっきり見つけたんだよ。",
-     "visual": {"type": "time", "rows": [
-      ["2021", "Webb launches in December"],
-      ["2022", "clear CO2 found on WASP-39b"],
-      ["2023", "methane and CO2 seen on K2-18b"],
-      ["2025", "a debated life-gas hint, K2-18b"]]}
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "2021",
+        "Webb launches in December"
+       ],
+       [
+        "2022",
+        "clear CO2 found on WASP-39b"
+       ],
+       [
+        "2023",
+        "methane and CO2 seen on K2-18b"
+       ],
+       [
+        "2025",
+        "a debated life-gas hint, K2-18b"
+       ]
+      ]
+     }
     },
     {
      "text": "So far, no life has been confirmed beyond Earth. K2-18b, about 124 light-years away, shows methane and carbon dioxide, and a 2025 claim of a possible life-linked gas is still debated. Scientists wait for strong, repeated evidence before saying yes.",
      "ja": "いまのところ、地球の外で生き物が確かめられたことはまだないよ。約124光年先のK2-18bではメタンと二酸化炭素が見つかっていて、2025年には生き物に関係するかもしれない気体のヒントが報告されたけど、まだ議論が続いているんだ。科学者たちは、しっかりした証拠がくり返し確かめられるまで、落ち着いて待つんだよ。",
-     "visual": {"type": "vs", "t1": "Seen on K2-18b", "l1": ["methane", "carbon dioxide", "in habitable zone"],
-      "t2": "Not settled", "l2": ["life-gas hint debated", "could be non-living", "no life confirmed"]}
+     "visual": {
+      "type": "vs",
+      "t1": "Seen on K2-18b",
+      "l1": [
+       "methane",
+       "carbon dioxide",
+       "in habitable zone"
+      ],
+      "t2": "Not settled",
+      "l2": [
+       "life-gas hint debated",
+       "could be non-living",
+       "no life confirmed"
+      ]
+     }
     }
    ],
    "quiz": [
-    ["Who found 51 Pegasi b in 1995?", ["Carl Sagan and Kip Thorne", "Michel Mayor and Didier Queloz", "Rainer Weiss and Barry Barish", "Albert Einstein and Isaac Newton"], 1, "Mayor and Queloz of Geneva found it and shared the 2019 Nobel Prize in Physics."],
-    ["What does the transit method look for?", ["A star changing colour forever", "Radio messages from aliens", "A tiny dip in a star's brightness", "A planet's shadow on Earth"], 2, "When a planet passes in front of its star, the starlight dips very slightly."],
-    ["About how many confirmed exoplanets were known by late 2026?", ["About 60", "About 600", "Exactly 1 million", "More than 6,000"], 3, "NASA's tally passed 6,000 in September 2025 and was over 6,400 by December 2026."],
-    ["What is the habitable zone?", ["Where liquid water could exist on a planet's surface", "The part of a planet where people live", "The centre of a galaxy", "Any planet that has life"], 0, "It is the range of distances from a star where surface water could stay liquid."],
-    ["Has life been confirmed on K2-18b?", ["Yes, in 2025", "Yes, by Kepler", "No, the claims are still debated", "No, because it has no air at all"], 2, "A 2025 hint of a life-linked gas is debated, and no life has been confirmed beyond Earth."]
+    [
+     "Who found 51 Pegasi b in 1995?",
+     [
+      "Carl Sagan and Kip Thorne",
+      "Michel Mayor and Didier Queloz",
+      "Rainer Weiss and Barry Barish",
+      "Albert Einstein and Isaac Newton"
+     ],
+     1,
+     "Mayor and Queloz of Geneva found it and shared the 2019 Nobel Prize in Physics."
+    ],
+    [
+     "What does the transit method look for?",
+     [
+      "A star changing colour forever",
+      "Radio messages from aliens",
+      "A tiny dip in a star's brightness",
+      "A planet's shadow on Earth"
+     ],
+     2,
+     "When a planet passes in front of its star, the starlight dips very slightly."
+    ],
+    [
+     "About how many confirmed exoplanets were known by late 2026?",
+     [
+      "About 60",
+      "About 600",
+      "Exactly 1 million",
+      "More than 6,000"
+     ],
+     3,
+     "NASA's tally passed 6,000 in September 2025 and was over 6,400 by December 2026."
+    ],
+    [
+     "What is the habitable zone?",
+     [
+      "Where liquid water could exist on a planet's surface",
+      "The part of a planet where people live",
+      "The centre of a galaxy",
+      "Any planet that has life"
+     ],
+     0,
+     "It is the range of distances from a star where surface water could stay liquid."
+    ],
+    [
+     "Has life been confirmed on K2-18b?",
+     [
+      "Yes, in 2025",
+      "Yes, by Kepler",
+      "No, the claims are still debated",
+      "No, because it has no air at all"
+     ],
+     2,
+     "A 2025 hint of a life-linked gas is debated, and no life has been confirmed beyond Earth."
+    ]
    ]
   }
  ]

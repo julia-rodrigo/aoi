@@ -1,0 +1,61 @@
+{
+ "file": "xleft_22",
+ "role": "reference",
+ "lessons": {
+  "bl_anaemia": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Anemia",
+    "https://en.wikipedia.org/wiki/Anemia_of_chronic_disease",
+    "https://www.msdmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/anemia-of-chronic-disease",
+    "https://www.nhs.uk/conditions/iron-deficiency-anaemia/",
+    "https://www.nhs.uk/conditions/vitamin-b12-or-folate-deficiency-anaemia/",
+    "https://www.nhs.uk/conditions/thalassaemia/",
+    "https://www.nhs.uk/conditions/sickle-cell-disease/",
+    "https://www.nhs.uk/conditions/vitamins-and-minerals/iron/",
+    "https://en.wikipedia.org/wiki/Human_iron_metabolism",
+    "https://ja.wikipedia.org/wiki/ひじき"
+   ],
+   "flags": []
+  },
+  "bl_wbc": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/White_blood_cell",
+    "https://en.wikipedia.org/wiki/Pus",
+    "https://en.wikipedia.org/wiki/Shimon_Sakaguchi",
+    "https://en.wikipedia.org/wiki/Kitasato_Shibasaburo",
+    "https://en.wikipedia.org/wiki/Acute_lymphoblastic_leukemia"
+   ],
+   "flags": []
+  },
+  "bl_amr": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Antimicrobial_resistance",
+    "https://en.wikipedia.org/wiki/Plasmid-mediated_resistance",
+    "https://en.wikipedia.org/wiki/Methicillin-resistant_Staphylococcus_aureus",
+    "https://en.wikipedia.org/wiki/Methicillin",
+    "https://en.wikipedia.org/wiki/Escherichia_coli",
+    "https://ja.wikipedia.org/wiki/薬剤耐性",
+    "https://www.who.int/news/item/13-10-2025-who-warns-of-widespread-resistance-to-common-antibiotics-worldwide",
+    "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance",
+    "https://www.mhlw.go.jp/content/10900000/001096228.pdf",
+    "https://www.nhs.uk/medicines/antibiotics/"
+   ],
+   "flags": [
+    {
+     "where": "visual 7",
+     "claim": "2019 estimate 1.27 m / 2021 estimate 1.14 m / 2050 forecast 1.91 m (Directly attributable deaths per year (GRAM))",
+     "verdict": "unclear",
+     "why": "The 1.27 m figure for 2019 comes from the earlier 2022 Lancet analysis (it is the figure WHO and Wikipedia quote). The 2024 Lancet GRAM study that gives 1.14 m (2021) and 1.91 m (2050) re-estimated 2019 with its own updated methods at about 1.20 m. Putting 1.27 m next to 1.14 m in one chart makes the drop look bigger than it is. On a like-for-like basis it is about 1.20 m to 1.14 m, a dip during COVID-19 that the study says was only temporary. The 1.14 m and 1.91 m figures themselves are correct.",
+     "fix": "Use the same study's numbers: '2019 (same study) 1.20 m', '2021 1.14 m', '2050 forecast 1.91 m'. Or keep 1.27 m but label it '2019 (2022 study)' so the bars aren't read as one trend.",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Antimicrobial_resistance",
+      "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance",
+      "https://www.ox.ac.uk/news/2024-09-17-antibiotic-resistance-has-claimed-least-one-million-lives-each-year-1990",
+      "https://www.cidrap.umn.edu/antimicrobial-stewardship/study-forecasts-more-39-million-deaths-antimicrobial-resistance-2050"
+     ]
+    }
+   ]
+  }
+ }
+}

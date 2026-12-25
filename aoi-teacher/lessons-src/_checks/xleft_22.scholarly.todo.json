@@ -1,0 +1,67 @@
+{
+ "file": "xleft_22",
+ "role": "scholarly",
+ "flags": [
+  {
+   "where": "visual 7",
+   "claim": "2019 estimate 1.27 m / 2021 estimate 1.14 m / 2050 forecast 1.91 m (Directly attributable deaths per year (GRAM))",
+   "verdict": "unclear",
+   "why": "The 1.27 m figure for 2019 comes from the earlier 2022 Lancet analysis (it is the figure WHO and Wikipedia quote). The 2024 Lancet GRAM study that gives 1.14 m (2021) and 1.91 m (2050) re-estimated 2019 with its own updated methods at about 1.20 m. Putting 1.27 m next to 1.14 m in one chart makes the drop look bigger than it is. On a like-for-like basis it is about 1.20 m to 1.14 m, a dip during COVID-19 that the study says was only temporary. The 1.14 m and 1.91 m figures themselves are correct.",
+   "fix": "Use the same study's numbers: '2019 (same study) 1.20 m', '2021 1.14 m', '2050 forecast 1.91 m'. Or keep 1.27 m but label it '2019 (2022 study)' so the bars aren't read as one trend.",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Antimicrobial_resistance",
+    "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance",
+    "https://www.ox.ac.uk/news/2024-09-17-antibiotic-resistance-has-claimed-least-one-million-lives-each-year-1990",
+    "https://www.cidrap.umn.edu/antimicrobial-stewardship/study-forecasts-more-39-million-deaths-antimicrobial-resistance-2050"
+   ],
+   "id": "reference:bl_amr:0",
+   "role": "reference",
+   "lesson": "bl_amr"
+  },
+  {
+   "where": "beat 4",
+   "claim": "A 2021 study estimated about 1.9 billion people, roughly 1 in 4, had anaemia, mostly from low iron.",
+   "verdict": "unclear",
+   "why": "The figure (1.92 billion, 24.3% of all ages) is right, but it is for the year 2021. The study (GBD 2021 Anaemia Collaborators, Lancet Haematology) came out in 2023, not 2021. Dietary iron deficiency was the top cause, so 'mostly from low iron' is fine.",
+   "fix": "A global study published in 2023 estimated that in 2021 about 1.9 billion people, roughly 1 in 4, had anaemia, mostly from low iron.",
+   "fix_ja": "2023年に発表された世界の研究では、2021年に約19億人、だいたい4人に1人が貧血で、そのおもな原因は鉄不足だと推定されているよ。",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10465717/"
+   ],
+   "id": "official:bl_anaemia:0",
+   "role": "official",
+   "lesson": "bl_anaemia"
+  },
+  {
+   "where": "beat 8",
+   "claim": "Usually that means iron tablets for a few months",
+   "verdict": "unclear",
+   "why": "The NHS says people with iron deficiency anaemia usually take iron tablets for about 6 months, with blood tests over the following months to check progress. 'A few months' sounds shorter than the usual course. The rest of the beat (an iron drip if tablets fail, B12 injections, folic acid tablets, treating bleeding, transfusion if severe) matches NHS and NHLBI.",
+   "fix": "Usually that means iron tablets for several months (often about 6), iron through a drip if tablets don't work, B12 injections or folic acid tablets, and fixing any bleeding.",
+   "fix_ja": "ふつうは、鉄の飲み薬を数か月（6か月くらいのことが多い）飲んだり、飲み薬が合わなければ点滴で鉄を入れたり、B12の注射や葉酸の錠剤を使ったり、出血があればそれを治したりするんだ。",
+   "sources": [
+    "https://www.nhs.uk/conditions/iron-deficiency-anaemia/",
+    "https://www.nhs.uk/conditions/vitamin-b12-or-folate-deficiency-anaemia/"
+   ],
+   "id": "official:bl_anaemia:1",
+   "role": "official",
+   "lesson": "bl_anaemia"
+  },
+  {
+   "where": "visual 7",
+   "claim": "2019 estimate 1.27 m / 2021 estimate 1.14 m / 2050 forecast 1.91 m",
+   "verdict": "unclear",
+   "why": "The 1.14 million (2021) and 1.91 million (2050) figures are both from the 2024 Lancet GRAM study. The 1.27 million (2019) figure is from an earlier 2022 study that used different methods. Put side by side as bars, they suggest deaths fell from 1.27 to 1.14 million, which the sources do not support. The 2024 study's own figure for 2019 was about 1.2 million (reports differ). The beat text itself is correct.",
+   "fix": "Drop the 2019 bar, or label it '2019 (earlier 2022 study)'. Keep 2021: 1.14 m and 2050 forecast: 1.91 m (2024 GRAM study).",
+   "fix_ja": "",
+   "sources": [
+    "https://healthdata.org/node/12105",
+    "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance"
+   ],
+   "id": "official:bl_amr:0",
+   "role": "official",
+   "lesson": "bl_amr"
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "file": "xleft_22",
+ "role": "scholarly",
+ "lessons": {
+  "bl_anaemia": {
+   "sources": [
+    "https://www.who.int/publications/i/item/9789240088542",
+    "https://www.who.int/news-room/fact-sheets/detail/anaemia",
+    "https://doi.org/10.1016/S2352-3026(23)00160-6",
+    "https://en.wikipedia.org/wiki/Anemia",
+    "https://ja.wikipedia.org/wiki/ヒジキ",
+    "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=9_09050_7",
+    "https://www.nhs.uk/conditions/iron-deficiency-anaemia/treatment/"
+   ],
+   "flags": [
+    {
+     "where": "beat 4",
+     "claim": "A 2021 study estimated about 1.9 billion people, roughly 1 in 4, had anaemia, mostly from low iron.",
+     "verdict": "unclear",
+     "why": "The GBD 2021 anaemia analysis (Gardner et al., Lancet Haematology, published 2023) estimated 1.92 billion people (24.3%) had anaemia in 2021, with dietary iron deficiency the leading cause. 2021 is the year the estimate is for, not the year of the study.",
+     "fix": "A big global study estimated that in 2021 about 1.9 billion people, roughly 1 in 4, had anaemia, mostly from low iron.",
+     "fix_ja": "世界の大きな研究では、2021年に約19億人、だいたい4人に1人が貧血で、そのおもな原因は鉄不足だと推定されているよ。",
+     "sources": [
+      "https://doi.org/10.1016/S2352-3026(23)00160-6",
+      "https://en.wikipedia.org/wiki/Anemia"
+     ]
+    },
+    {
+     "where": "beat 5",
+     "claim": "vitamin B12 or folate deficiency makes red cells too large to work well, often from pernicious anaemia",
+     "verdict": "unclear",
+     "why": "Pernicious anaemia causes B12 deficiency only; folate deficiency usually comes from poor diet, pregnancy, alcohol or some medicines. As worded, pernicious anaemia reads as a common cause of both. The Japanese already ties it to B12 only.",
+     "fix": "Two other common types: vitamin B12 or folate deficiency makes red cells too large to work well. Low B12 often comes from pernicious anaemia, an immune problem that blocks B12 absorption.",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Anemia"
+     ]
+    }
+   ]
+  },
+  "bl_wbc": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/White_blood_cell",
+    "https://en.wikipedia.org/wiki/Shimon_Sakaguchi",
+    "https://en.wikipedia.org/wiki/Kitasato_Shibasabur%C5%8D",
+    "https://doi.org/10.2302/kjm.40.35",
+    "https://en.wikipedia.org/wiki/Acute_lymphoblastic_leukemia",
+    "https://doi.org/10.1056/NEJMra1400972"
+   ],
+   "flags": [
+    {
+     "where": "beat 10",
+     "claim": "about 90% of children with the commonest type are now cured",
+     "verdict": "unclear",
+     "why": "Cure and five-year survival rates of about 90% for childhood acute lymphoblastic leukaemia are reported for high-income countries with full treatment (Hunger & Mullighan, NEJM 2015). Survival is much lower where treatment is limited, so a global '90%' overstates it.",
+     "fix": "in countries with good care, about 90% of children with the commonest type are now cured.",
+     "fix_ja": "子どもにいちばん多いタイプでは、医療が整った国では今は約90％が治るんだよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Acute_lymphoblastic_leukemia",
+      "https://doi.org/10.1056/NEJMra1400972"
+     ]
+    }
+   ]
+  },
+  "bl_amr": {
+   "sources": [
+    "https://www.who.int/news/item/13-10-2025-who-warns-of-widespread-resistance-to-common-antibiotics-worldwide",
+    "https://doi.org/10.1016/S0140-6736(24)01867-1",
+    "https://www.ox.ac.uk/news/2024-09-17-antibiotic-resistance-has-claimed-least-one-million-lives-each-year-1990",
+    "https://www.mhlw.go.jp/content/10900000/001096228.pdf",
+    "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000120172.html",
+    "https://en.wikipedia.org/wiki/Plasmid-mediated_resistance",
+    "https://en.wikipedia.org/wiki/Methicillin-resistant_Staphylococcus_aureus",
+    "https://en.wikipedia.org/wiki/Antibiotic_use_in_livestock",
+    "https://doi.org/10.1136/bmj.j3418"
+   ],
+   "flags": [
+    {
+     "where": "quiz 3",
+     "claim": "Methicillin arrived in 1959; resistant strains appeared in 1961.",
+     "verdict": "unclear",
+     "why": "The first MRSA isolates were found in 1960 and reported in a British study in 1961 (Jevons, BMJ 1961). Beat 5 correctly says 'reported'; 'appeared in 1961' is slightly off.",
+     "fix": "Methicillin arrived in 1959; resistant strains were reported in 1961.",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Methicillin-resistant_Staphylococcus_aureus"
+     ]
+    }
+   ]
+  }
+ }
+}

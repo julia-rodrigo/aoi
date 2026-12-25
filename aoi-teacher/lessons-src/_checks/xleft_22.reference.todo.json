@@ -1,0 +1,108 @@
+{
+ "file": "xleft_22",
+ "role": "reference",
+ "flags": [
+  {
+   "where": "beat 4",
+   "claim": "A 2021 study estimated about 1.9 billion people, roughly 1 in 4, had anaemia, mostly from low iron.",
+   "verdict": "unclear",
+   "why": "The figure (1.92 billion, 24.3% of all ages) is right, but it is for the year 2021. The study (GBD 2021 Anaemia Collaborators, Lancet Haematology) came out in 2023, not 2021. Dietary iron deficiency was the top cause, so 'mostly from low iron' is fine.",
+   "fix": "A global study published in 2023 estimated that in 2021 about 1.9 billion people, roughly 1 in 4, had anaemia, mostly from low iron.",
+   "fix_ja": "2023年に発表された世界の研究では、2021年に約19億人、だいたい4人に1人が貧血で、そのおもな原因は鉄不足だと推定されているよ。",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10465717/"
+   ],
+   "id": "official:bl_anaemia:0",
+   "role": "official",
+   "lesson": "bl_anaemia"
+  },
+  {
+   "where": "beat 8",
+   "claim": "Usually that means iron tablets for a few months",
+   "verdict": "unclear",
+   "why": "The NHS says people with iron deficiency anaemia usually take iron tablets for about 6 months, with blood tests over the following months to check progress. 'A few months' sounds shorter than the usual course. The rest of the beat (an iron drip if tablets fail, B12 injections, folic acid tablets, treating bleeding, transfusion if severe) matches NHS and NHLBI.",
+   "fix": "Usually that means iron tablets for several months (often about 6), iron through a drip if tablets don't work, B12 injections or folic acid tablets, and fixing any bleeding.",
+   "fix_ja": "ふつうは、鉄の飲み薬を数か月（6か月くらいのことが多い）飲んだり、飲み薬が合わなければ点滴で鉄を入れたり、B12の注射や葉酸の錠剤を使ったり、出血があればそれを治したりするんだ。",
+   "sources": [
+    "https://www.nhs.uk/conditions/iron-deficiency-anaemia/",
+    "https://www.nhs.uk/conditions/vitamin-b12-or-folate-deficiency-anaemia/"
+   ],
+   "id": "official:bl_anaemia:1",
+   "role": "official",
+   "lesson": "bl_anaemia"
+  },
+  {
+   "where": "visual 7",
+   "claim": "2019 estimate 1.27 m / 2021 estimate 1.14 m / 2050 forecast 1.91 m",
+   "verdict": "unclear",
+   "why": "The 1.14 million (2021) and 1.91 million (2050) figures are both from the 2024 Lancet GRAM study. The 1.27 million (2019) figure is from an earlier 2022 study that used different methods. Put side by side as bars, they suggest deaths fell from 1.27 to 1.14 million, which the sources do not support. The 2024 study's own figure for 2019 was about 1.2 million (reports differ). The beat text itself is correct.",
+   "fix": "Drop the 2019 bar, or label it '2019 (earlier 2022 study)'. Keep 2021: 1.14 m and 2050 forecast: 1.91 m (2024 GRAM study).",
+   "fix_ja": "",
+   "sources": [
+    "https://healthdata.org/node/12105",
+    "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance"
+   ],
+   "id": "official:bl_amr:0",
+   "role": "official",
+   "lesson": "bl_amr"
+  },
+  {
+   "where": "beat 4",
+   "claim": "A 2021 study estimated about 1.9 billion people, roughly 1 in 4, had anaemia, mostly from low iron.",
+   "verdict": "unclear",
+   "why": "The GBD 2021 anaemia analysis (Gardner et al., Lancet Haematology, published 2023) estimated 1.92 billion people (24.3%) had anaemia in 2021, with dietary iron deficiency the leading cause. 2021 is the year the estimate is for, not the year of the study.",
+   "fix": "A big global study estimated that in 2021 about 1.9 billion people, roughly 1 in 4, had anaemia, mostly from low iron.",
+   "fix_ja": "世界の大きな研究では、2021年に約19億人、だいたい4人に1人が貧血で、そのおもな原因は鉄不足だと推定されているよ。",
+   "sources": [
+    "https://doi.org/10.1016/S2352-3026(23)00160-6",
+    "https://en.wikipedia.org/wiki/Anemia"
+   ],
+   "id": "scholarly:bl_anaemia:0",
+   "role": "scholarly",
+   "lesson": "bl_anaemia"
+  },
+  {
+   "where": "beat 5",
+   "claim": "vitamin B12 or folate deficiency makes red cells too large to work well, often from pernicious anaemia",
+   "verdict": "unclear",
+   "why": "Pernicious anaemia causes B12 deficiency only; folate deficiency usually comes from poor diet, pregnancy, alcohol or some medicines. As worded, pernicious anaemia reads as a common cause of both. The Japanese already ties it to B12 only.",
+   "fix": "Two other common types: vitamin B12 or folate deficiency makes red cells too large to work well. Low B12 often comes from pernicious anaemia, an immune problem that blocks B12 absorption.",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Anemia"
+   ],
+   "id": "scholarly:bl_anaemia:1",
+   "role": "scholarly",
+   "lesson": "bl_anaemia"
+  },
+  {
+   "where": "beat 10",
+   "claim": "about 90% of children with the commonest type are now cured",
+   "verdict": "unclear",
+   "why": "Cure and five-year survival rates of about 90% for childhood acute lymphoblastic leukaemia are reported for high-income countries with full treatment (Hunger & Mullighan, NEJM 2015). Survival is much lower where treatment is limited, so a global '90%' overstates it.",
+   "fix": "in countries with good care, about 90% of children with the commonest type are now cured.",
+   "fix_ja": "子どもにいちばん多いタイプでは、医療が整った国では今は約90％が治るんだよ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Acute_lymphoblastic_leukemia",
+    "https://doi.org/10.1056/NEJMra1400972"
+   ],
+   "id": "scholarly:bl_wbc:0",
+   "role": "scholarly",
+   "lesson": "bl_wbc"
+  },
+  {
+   "where": "quiz 3",
+   "claim": "Methicillin arrived in 1959; resistant strains appeared in 1961.",
+   "verdict": "unclear",
+   "why": "The first MRSA isolates were found in 1960 and reported in a British study in 1961 (Jevons, BMJ 1961). Beat 5 correctly says 'reported'; 'appeared in 1961' is slightly off.",
+   "fix": "Methicillin arrived in 1959; resistant strains were reported in 1961.",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Methicillin-resistant_Staphylococcus_aureus"
+   ],
+   "id": "scholarly:bl_amr:0",
+   "role": "scholarly",
+   "lesson": "bl_amr"
+  }
+ ]
+}

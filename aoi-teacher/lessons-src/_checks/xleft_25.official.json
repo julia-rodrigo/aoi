@@ -1,0 +1,108 @@
+{
+ "file": "xleft_25",
+ "role": "official",
+ "lessons": {
+  "x_rainforest": {
+   "sources": [
+    "https://science.nasa.gov/kids/earth/mission-biomes/biorainforest",
+    "https://www.fao.org/newsroom/detail/global-deforestation-slows--but-forests-remain-under-pressure--fao-report-shows/en",
+    "https://www.fao.org/newsroom/detail/cop26-agricultural-expansion-drives-almost-90-percent-of-global-deforestation/en",
+    "https://www.wri.org/news/release-tropical-rainforest-loss-drops-36-2025-fires-threaten-global-progress",
+    "https://www.env.go.jp/nature/isan/worldheritage/yakushima/area/index.html",
+    "https://www.env.go.jp/nature/isan/worldheritage/yakushima/uiversal/index.html",
+    "https://www.nps.gov/olym/learn/nature/temperate-rain-forests.htm",
+    "https://en.wikipedia.org/wiki/Tropical_rainforest"
+   ],
+   "flags": [
+    {
+     "where": "beat 4",
+     "claim": "The canopy alone may hold half of all plant species",
+     "verdict": "unclear",
+     "why": "No official source found for this. The commonly cited estimate is that rainforests as a whole (not the canopy alone) hold about half of the world's plant and animal species. NASA's biome page says the canopy is where most rainforest life is but gives no share of all plant species. Several official hosts (NASA Earth Observatory, Smithsonian STRI, National Geographic Education) were blocked here, so they were checked through search-result text.",
+     "fix": "Rainforests may hold about half of all plant and animal species, much of it high in the canopy, and a single hectare can hold tens of thousands of kinds of insect.",
+     "fix_ja": "熱帯雨林には、植物と動物の種のおよそ半分がいるかもしれなくて、その多くは高い林冠でくらしているんだ。たった1ヘクタールに何万種類もの虫がいることもあるんだよ。",
+     "sources": [
+      "https://science.nasa.gov/kids/earth/mission-biomes/biorainforest",
+      "https://en.wikipedia.org/wiki/Tropical_rainforest"
+     ]
+    }
+   ]
+  },
+  "x_deserts": {
+   "sources": [
+    "https://www.usgs.gov/publications/deserts-geology-and-resources",
+    "https://www.antarctica.gov.au/about-antarctica/weather-and-climate/weather/",
+    "https://www.antarctica.gov.au/about-antarctica/geography/",
+    "https://www.un.org/sustainabledevelopment/blog/2024/12/press-release-three-quarters-of-earths-land-became-permanently-drier-in-last-three-decades-un/",
+    "https://nationalzoo.si.edu/animals/fennec-fox",
+    "https://science.nasa.gov/kids/earth/mission-biomes/biodesert",
+    "https://en.wikipedia.org/wiki/Tottori_(city)",
+    "https://en.wikipedia.org/wiki/Desert"
+   ],
+   "flags": [
+    {
+     "where": "beat 2",
+     "claim": "it gets only around 50 mm a year",
+     "verdict": "wrong",
+     "why": "The Australian Antarctic Division says snowfall over the whole continent averages about 150 mm of water a year. Less than 50 mm falls only on the high interior plateau, and the coast generally gets more than 200 mm. It is still a desert, but 50 mm is the figure for the interior, not for Antarctica as a whole.",
+     "fix": "So deserts can be hot or cold. Antarctica, about 14 million square kilometres, is the biggest desert of all; its high interior gets less than 50 mm a year. The Sahara, about 9 million, is the biggest hot desert.",
+     "fix_ja": "だから、砂漠には暑い砂漠と寒い砂漠があるんだ。いちばん大きな砂漠は南極で、約1400万平方キロメートル。高い内陸部では、1年の降水量が50ミリより少ないんだよ。暑い砂漠でいちばん大きいのはサハラで、約900万平方キロメートルなんだ。",
+     "sources": [
+      "https://www.antarctica.gov.au/about-antarctica/weather-and-climate/weather/"
+     ]
+    }
+   ]
+  },
+  "x_grasstundra": {
+   "sources": [
+    "https://www.nps.gov/tapr/index.htm",
+    "https://science.nasa.gov/kids/earth/mission-biomes/biotundra",
+    "https://science.nasa.gov/kids/earth/mission-biomes/biograssland",
+    "https://www.climate.gov/news-features/featured-images/2024-arctic-report-card-arctic-tundra-now-net-source-carbon-dioxide",
+    "https://www.env.go.jp/nature/kisho/hogozoushoku/raicho.html",
+    "https://www.env.go.jp/park/aso/effort/nature_aso.html",
+    "https://digitallibrary.un.org/record/3965711",
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6972928/",
+    "https://www.ox.ac.uk/news/2025-09-10-ai-satellite-survey-challenges-long-standing-estimates-serengeti-wildebeest-numbers",
+    "https://en.wikipedia.org/wiki/Permafrost"
+   ],
+   "flags": [
+    {
+     "where": "beat 6",
+     "claim": "under 10 percent of grasslands are protected",
+     "verdict": "unclear",
+     "why": "The well-supported figure is for temperate grasslands: IUCN calls them the least protected of the 14 biomes, with about 4 to 5 percent protected. Biome tables put tropical grasslands at about 15 percent and montane grasslands at about 25 percent protected, so 'under 10 percent of grasslands' overall could not be confirmed. (IUCN and the PMC biome table were checked through search-result text; PMC blocked direct fetching.)",
+     "fix": "Less than 4 percent of North America's tallgrass prairie is left, and only about 5 percent of the world's temperate grasslands are protected.",
+     "fix_ja": "北アメリカの背の高い草のプレーリーは、4パーセントも残っていないんだよ。世界の温帯の草原で守られているのは、約5パーセントだけなんだ。",
+     "sources": [
+      "https://iucn.org/node/12271",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5451287/table/tbl1"
+     ]
+    },
+    {
+     "where": "visual 6",
+     "claim": "Grasslands protected — under 10%",
+     "verdict": "unclear",
+     "why": "Same issue as beat 6. The figure that can be supported is about 4 to 5 percent protected for temperate grasslands, the least protected biome.",
+     "fix": "Temperate grasslands protected — about 5% (bar value 5)",
+     "fix_ja": "",
+     "sources": [
+      "https://iucn.org/node/12271"
+     ]
+    },
+    {
+     "where": "visual 9",
+     "claim": "Japanese Alps, Mt Haku",
+     "verdict": "wrong",
+     "why": "The Ministry of the Environment lists Japan's rock ptarmigan range as the Kubiki Mountains, Northern Alps, Mt Norikura, Mt Ontake and Southern Alps, and the Central Alps population is being restored. Mt Haku (Hakusan) is not on the list. The birds there died out around the 1930s, and since 2009 only a stray female or two have been seen.",
+     "fix": "Japanese Alps, Mt Ontake",
+     "fix_ja": "",
+     "sources": [
+      "https://www.env.go.jp/nature/kisho/hogozoushoku/raicho.html",
+      "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%A4%E3%83%81%E3%83%A7%E3%82%A6"
+     ]
+    }
+   ]
+  }
+ }
+}

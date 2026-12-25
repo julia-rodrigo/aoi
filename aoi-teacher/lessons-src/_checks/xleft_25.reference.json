@@ -1,0 +1,137 @@
+{
+ "file": "xleft_25",
+ "role": "reference",
+ "lessons": {
+  "x_rainforest": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tropical_rainforest",
+    "https://en.wikipedia.org/wiki/Rainforest",
+    "https://en.wikipedia.org/wiki/Understory",
+    "https://en.wikipedia.org/wiki/Amazon_rainforest",
+    "https://en.wikipedia.org/wiki/Congolian_rainforests",
+    "https://en.wikipedia.org/wiki/Deforestation",
+    "https://en.wikipedia.org/wiki/Yakushima",
+    "https://en.wikipedia.org/wiki/Temperate_rainforest",
+    "https://en.wikipedia.org/wiki/Tokyo",
+    "https://www.wri.org/news/release-tropical-rainforest-loss-drops-36-2025-fires-threaten-global-progress",
+    "https://www.globalforestwatch.org/blog/data-and-tools/2025-tree-cover-loss-data-explained/"
+   ],
+   "flags": []
+  },
+  "x_deserts": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Desert",
+    "https://en.wikipedia.org/wiki/Antarctica",
+    "https://ja.wikipedia.org/wiki/南極大陸",
+    "https://en.wikipedia.org/wiki/Sahara",
+    "https://en.wikipedia.org/wiki/Atacama_Desert",
+    "https://en.wikipedia.org/wiki/Cactus",
+    "https://en.wikipedia.org/wiki/Camel",
+    "https://en.wikipedia.org/wiki/Dromedary",
+    "https://en.wikipedia.org/wiki/Fennec_fox",
+    "https://en.wikipedia.org/wiki/Kangaroo_rat",
+    "https://en.wikipedia.org/wiki/Desertification",
+    "https://en.wikipedia.org/wiki/Drylands",
+    "https://en.wikipedia.org/wiki/Great_Green_Wall_(Africa)",
+    "https://en.wikipedia.org/wiki/Tottori_Sand_Dunes",
+    "https://ja.wikipedia.org/wiki/鳥取市",
+    "https://ja.wikipedia.org/wiki/砂漠",
+    "https://ja.wikipedia.org/wiki/伊豆大島"
+   ],
+   "flags": [
+    {
+     "where": "beat 2",
+     "claim": "it gets only around 50 mm a year",
+     "verdict": "unclear",
+     "why": "Wikipedia's Antarctica article gives a continent-wide average of about 150 mm of water a year, with the interior getting under 50 mm (ja.wikipedia: about 200 mm on the coast, under 20 mm inland). 50 mm fits the interior, not the whole continent.",
+     "fix": "It averages only about 150 mm a year, and the icy interior gets under 50 mm.",
+     "fix_ja": "1年の降水量は平均で約150ミリ、内陸では50ミリより少ないんだよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Antarctica",
+      "https://ja.wikipedia.org/wiki/南極大陸"
+     ]
+    },
+    {
+     "where": "beat 9",
+     "claim": "a 2020 review found only about 4 percent done, and progress is still debated",
+     "verdict": "unclear",
+     "why": "The 4% figure (UNCCD report, Sept 2020) is right, but Wikipedia's Great Green Wall and Desertification articles also report later progress figures: about 18 million ha (18%) by 2023 and about 30 million ha (30%) by 2024. Giving only the 2020 number now looks out of date.",
+     "fix": "A 2020 review found only about 4 percent done; later reports claimed about 30 percent by 2024, but progress is still debated.",
+     "fix_ja": "2020年の調べでは、できていたのは約4パーセントだけだったよ。その後、2024年には約30パーセントまで進んだという報告もあるけど、進み具合についてはいまも意見が分かれているんだ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Great_Green_Wall_(Africa)",
+      "https://en.wikipedia.org/wiki/Desertification"
+     ]
+    },
+    {
+     "where": "quiz 4",
+     "claim": "A 2020 review found only about 4% done.",
+     "verdict": "unclear",
+     "why": "Same as beat 9: correct for 2020, but later reports give about 18% (2023) and about 30% (2024).",
+     "fix": "A 2020 review found about 4% done; later reports say about 30% by 2024.",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Great_Green_Wall_(Africa)"
+     ]
+    }
+   ]
+  },
+  "x_grasstundra": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Grassland",
+    "https://www.nationalgeographic.com/environment/article/grasslands",
+    "https://en.wikipedia.org/wiki/Savanna",
+    "https://en.wikipedia.org/wiki/Tallgrass_prairie",
+    "https://en.wikipedia.org/wiki/Blue_wildebeest",
+    "https://www.ox.ac.uk/news/2025-09-10-ai-satellite-survey-challenges-long-standing-estimates-serengeti-wildebeest-numbers",
+    "https://ja.wikipedia.org/wiki/野焼き",
+    "https://en.wikipedia.org/wiki/Tundra",
+    "https://en.wikipedia.org/wiki/Permafrost",
+    "https://en.wikipedia.org/wiki/Polar_amplification",
+    "https://en.wikipedia.org/wiki/Arctic",
+    "https://en.wikipedia.org/wiki/Rock_ptarmigan",
+    "https://ja.wikipedia.org/wiki/ライチョウ",
+    "https://www.un.org/en/observances/international-years",
+    "https://www.climate.gov/news-features/featured-images/2024-arctic-report-card-arctic-tundra-now-net-source-carbon-dioxide",
+    "https://www.aljazeera.com/news/2025/12/17/arctic-sees-hottest-year-since-1900-as-climate-crisis-continues"
+   ],
+   "flags": [
+    {
+     "where": "beat 1",
+     "claim": "Depending on how you count them, they cover 20 to 40 percent of Earth's land.",
+     "verdict": "unclear",
+     "why": "National Geographic gives 20-40%, but Wikipedia's Grassland article gives 31-69% of Earth's land area (counting semi-natural and farmed grasslands). The sources disagree, so a 20-40% range reads as firmer than it is. The visual 1 stat \"20-40%\" has the same problem.",
+     "fix": "Depending on how you count them, estimates run from about a fifth to more than half of Earth's land.",
+     "fix_ja": "数え方によって大きく変わるけど、地球の陸地の約5分の1から半分以上が草原だといわれているんだ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Grassland",
+      "https://www.nationalgeographic.com/environment/article/grasslands"
+     ]
+    },
+    {
+     "where": "ja 7",
+     "claim": "砂漠と同じくらい乾いているんだよ",
+     "verdict": "unclear",
+     "why": "The English says the tundra gets almost as little rain and snow as a desert. The Japanese says it is just as dry as a desert, which goes further, and the next beat says the tundra has bogs and ponds.",
+     "fix": "",
+     "fix_ja": "雨と雪は1年に150から250ミリくらいしかふらなくて、砂漠とあまり変わらないくらい少ないんだよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Tundra"
+     ]
+    },
+    {
+     "where": "visual 9",
+     "claim": "Japanese Alps, Mt Haku",
+     "verdict": "unclear",
+     "why": "English Wikipedia lists the Japanese Alps and Mount Haku, but Japanese Wikipedia says the Hakusan population died out around the 1930s. Only a stray female (or a few birds) has been seen there since 2009, and the breeding range is the Northern, Central and Southern Alps, Mt Ontake, Norikura and Hiuchi.",
+     "fix": "Japanese Alps, above the treeline",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Rock_ptarmigan",
+      "https://ja.wikipedia.org/wiki/ライチョウ"
+     ]
+    }
+   ]
+  }
+ }
+}

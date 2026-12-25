@@ -1,0 +1,151 @@
+{
+ "file": "xleft_25",
+ "role": "scholarly",
+ "lessons": {
+  "x_rainforest": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tropical_rainforest",
+    "https://en.wikipedia.org/wiki/Rainforest",
+    "https://en.wikipedia.org/wiki/Amazon_rainforest",
+    "https://en.wikipedia.org/wiki/Yakushima",
+    "https://en.wikipedia.org/wiki/Temperate_rainforest",
+    "https://en.wikipedia.org/wiki/Deforestation",
+    "https://www.wri.org/news/release-tropical-rainforest-loss-drops-36-2025-fires-threaten-global-progress",
+    "https://www.fao.org/newsroom/detail/global-deforestation-slows--but-forests-remain-under-pressure--fao-report-shows/en",
+    "https://sdg.iisd.org/commentary/guest-articles/a-turning-point-for-the-worlds-forests/"
+   ],
+   "flags": []
+  },
+  "x_deserts": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Desert",
+    "https://en.wikipedia.org/wiki/Antarctica",
+    "https://en.wikipedia.org/wiki/Climate_of_Antarctica",
+    "https://en.wikipedia.org/wiki/Atacama_Desert",
+    "https://en.wikipedia.org/wiki/Hadley_cell",
+    "https://en.wikipedia.org/wiki/Taklamakan_Desert",
+    "https://en.wikipedia.org/wiki/Camel",
+    "https://en.wikipedia.org/wiki/Kangaroo_rat",
+    "https://en.wikipedia.org/wiki/Fennec_fox",
+    "https://en.wikipedia.org/wiki/Great_Green_Wall_(Africa)",
+    "https://www.un.org/sustainabledevelopment/blog/2024/12/press-release-three-quarters-of-earths-land-became-permanently-drier-in-last-three-decades-un",
+    "https://ja.wikipedia.org/wiki/鳥取砂丘",
+    "https://ja.wikipedia.org/wiki/鳥取市"
+   ],
+   "flags": [
+    {
+     "where": "beat 1",
+     "claim": "About a third of Earth's land is dry like this, arid or semi-arid.",
+     "verdict": "unclear",
+     "why": "The 'about a third' figure is for arid plus semi-arid land together. Semi-arid land gets about 250-500 mm a year and is usually not counted as desert, so it is not 'dry like this' (under 250 mm). Land under about 250 mm (hyper-arid plus arid) is a smaller share. Dropping 'like this' makes the sentence accurate.",
+     "fix": "A desert is a place that gets very little rain or snow, usually under about 250 mm a year. What counts is dryness, not heat. About a third of Earth's land is dry, either arid or semi-arid.",
+     "fix_ja": "砂漠というのは、雨や雪がとても少ない場所のことで、ふつうは1年に約250ミリより少ないところをいうよ。大事なのは乾燥で、暑さじゃないんだ。地球の陸地の約3分の1は、乾燥地や半乾燥地なんだよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Desert"
+     ]
+    },
+    {
+     "where": "beat 2",
+     "claim": "Antarctica, about 14 million square kilometres, is the biggest desert of all; it gets only around 50 mm a year.",
+     "verdict": "wrong",
+     "why": "Averaged over the whole continent, Antarctica gets about 150-166 mm of precipitation (water equivalent) a year. Less than 50 mm a year falls only on the high interior, and coasts often get over 200 mm. The area (14.2 million km2) and 'largest desert' are right.",
+     "fix": "So deserts can be hot or cold. Antarctica, about 14 million square kilometres, is the biggest desert of all; its icy middle gets less than 50 mm a year. The Sahara, about 9 million, is the biggest hot desert.",
+     "fix_ja": "だから、砂漠には暑い砂漠と寒い砂漠があるんだ。いちばん大きな砂漠は南極で、約1400万平方キロメートル。氷におおわれた内陸では、1年の降水量が50ミリにもとどかないんだよ。暑い砂漠でいちばん大きいのはサハラで、約900万平方キロメートルなんだ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Antarctica",
+      "https://en.wikipedia.org/wiki/Climate_of_Antarctica"
+     ]
+    }
+   ]
+  },
+  "x_grasstundra": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Grassland",
+    "https://en.wikipedia.org/wiki/Savanna",
+    "https://en.wikipedia.org/wiki/Tundra",
+    "https://en.wikipedia.org/wiki/Permafrost",
+    "https://en.wikipedia.org/wiki/Polar_amplification",
+    "https://en.wikipedia.org/wiki/Climate_change_in_the_Arctic",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6972928/",
+    "https://www.ox.ac.uk/news/2025-09-10-ai-satellite-survey-challenges-long-standing-estimates-serengeti-wildebeest-numbers",
+    "https://www.nps.gov/tapr/index.htm",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5451287/table/tbl1/",
+    "https://www.nature.com/articles/s43247-022-00498-3",
+    "https://www.climate.gov/news-features/featured-images/2024-arctic-report-card-arctic-tundra-now-net-source-carbon-dioxide",
+    "https://wmo.int/media/news/arctic-report-card-marks-20-years-amid-record-warming-2025",
+    "https://ja.wikipedia.org/wiki/ライチョウ",
+    "https://ja.wikipedia.org/wiki/白山"
+   ],
+   "flags": [
+    {
+     "where": "beat 2",
+     "claim": "Savannas, with scattered trees, cover about a fifth of the land in Africa, northern Australia and beyond.",
+     "verdict": "unclear",
+     "why": "Savannas cover about 20% of Earth's total land area. The English can be read as 'a fifth of the land in Africa and northern Australia', which is not the meaning (savanna covers far more than a fifth of Africa). The Japanese already says 陸地の約5分の1 correctly.",
+     "fix": "Savannas, with scattered trees, cover about a fifth of Earth's land, in Africa, northern Australia and beyond.",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Savanna"
+     ]
+    },
+    {
+     "where": "beat 6",
+     "claim": "under 10 percent of grasslands are protected",
+     "verdict": "unclear",
+     "why": "The well-known low figure is for temperate grasslands: about 4-5% are in protected areas (Carbutt et al. 2017; Dinerstein et al. 2017 gives 4%). The same Dinerstein table gives about 15% for tropical grasslands and savannas, 25% for montane and 32% for flooded grasslands, so 'under 10 percent of grasslands' overall is not supported. 'Among the least protected biomes' is fine for temperate grasslands.",
+     "fix": "Rich grassland soil makes great farmland, so much has been ploughed. Less than 4 percent of North America's tallgrass prairie is left, and only about 5 percent of the world's temperate grasslands are protected. The UN named 2026 the International Year of Rangelands and Pastoralists.",
+     "fix_ja": "草原の土はとても豊かで畑にぴったりだから、たくさんたがやされてしまったんだ。北アメリカの背の高い草のプレーリーは、4パーセントも残っていないんだよ。世界の温帯の草原で守られているのは、約5パーセントだけなの。国連は2026年を「国際放牧地・牧畜民年」にしたんだ。",
+     "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5451287/table/tbl1/",
+      "https://link.springer.com/content/pdf/10.1007/s10531-017-1398-5.pdf"
+     ]
+    },
+    {
+     "where": "visual 6",
+     "claim": "Grasslands protected / under 10%",
+     "verdict": "unclear",
+     "why": "Same issue as beat 6: about 4-5% of temperate grasslands are protected, but tropical savannas and grasslands are about 15%, so 'under 10%' for all grasslands is not supported.",
+     "fix": "Row: \"Temperate grasslands protected\", 5, \"about 5%\"",
+     "fix_ja": "",
+     "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5451287/table/tbl1/"
+     ]
+    },
+    {
+     "where": "ja 7",
+     "claim": "砂漠と同じくらい乾いているんだよ",
+     "verdict": "unclear",
+     "why": "The English says the tundra gets almost as little precipitation as a desert. The Japanese says it is 'as dry as a desert', which is not the same: evaporation is low and the summer tundra is full of bogs and ponds (as beat 8 explains).",
+     "fix": "",
+     "fix_ja": "もっと北にはツンドラがあるよ。木が育たない土地で、どの月も平均気温が10度をこえないんだ。冬の平均は約マイナス28度で、雨と雪は1年に150から250ミリくらいしかふらないの。砂漠に近いくらい少ないんだよ。高い山の上にも、高山ツンドラがあるんだ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Tundra"
+     ]
+    },
+    {
+     "where": "visual 9",
+     "claim": "Japanese Alps, Mt Haku",
+     "verdict": "wrong",
+     "why": "The Hakusan rock ptarmigan population died out in the early 20th century (Ishikawa lists it as extinct). A single stray female was seen in 2009-2011 but there is no breeding population. Today raicho breed in the Northern, Central and Southern Alps, Norikura, Ontake and the Hiuchi/Yakeyama area.",
+     "fix": "facts: \"Japanese Alps, high peaks\", \"protected in Japan\"",
+     "fix_ja": "",
+     "sources": [
+      "https://ja.wikipedia.org/wiki/ライチョウ",
+      "https://ja.wikipedia.org/wiki/白山"
+     ]
+    },
+    {
+     "where": "ja 10",
+     "claim": "アメリカ海洋大気庁のノアは",
+     "verdict": "unclear",
+     "why": "The meaning matches the English, but 'アメリカ海洋大気庁のノア' sounds like a person named Noah who works at the agency. The usual form is 'アメリカ海洋大気庁（NOAA）', or just 'アメリカ海洋大気庁' when read aloud.",
+     "fix": "",
+     "fix_ja": "1979年から、北極は世界の平均より4倍近い速さであたたまっているんだ。北極の永久凍土には、空気中の約2倍もの炭素がたまっているよ。2024年、アメリカ海洋大気庁は、凍土がとけたり山火事がふえたりして、ツンドラが吸いこむより多くの二酸化炭素を出すようになったと報告したんだ。",
+     "sources": [
+      "https://www.climate.gov/news-features/featured-images/2024-arctic-report-card-arctic-tundra-now-net-source-carbon-dioxide"
+     ]
+    }
+   ]
+  }
+ }
+}

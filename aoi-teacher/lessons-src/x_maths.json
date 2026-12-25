@@ -1,0 +1,966 @@
+{
+ "append_to": "LIFE",
+ "append_sec": "life",
+ "lessons": [
+  {
+   "id": "x_percent",
+   "ch": "",
+   "title": "Percentages without fear",
+   "icon": "coin",
+   "blurb": "Percentages pop up in shops, taxes and the news. Let's make them easy, starting with one simple trick: find 10% first.",
+   "blurb_ja": "パーセントは、お店でも税金でもニュースでも出てくるよね。まずは10%を見つけるっていう、かんたんなコツから始めて、パーセントと仲よくなろう。",
+   "beats": [
+    {
+     "text": "Per cent means \"out of 100\", from the Latin per centum. So 25% is 25 out of every 100, which is a quarter. 50% is a half, and 100% is the whole thing.",
+     "ja": "パーセントは「100あたり」っていう意味で、ラテン語のペル・ケントゥムから来ているんだ。だから25%は100のうち25、つまり4分の1だよ。50%は半分、100%は全部なんだ。",
+     "visual": {
+      "type": "bars",
+      "title": "Per cent = out of 100",
+      "rows": [
+       [
+        "25%: a quarter",
+        25,
+        "#5cc8ff",
+        "1/4"
+       ],
+       [
+        "50%: a half",
+        50,
+        "#06d6a0",
+        "1/2"
+       ],
+       [
+        "75%: three quarters",
+        75,
+        "#ffd166",
+        "3/4"
+       ],
+       [
+        "100%: the whole",
+        100,
+        "#ff9ecf",
+        "all"
+       ]
+      ],
+      "foot": "from Latin per centum, \"by the hundred\""
+     }
+    },
+    {
+     "text": "Here's the key trick: to find 10%, divide by 10, or move the decimal point one place left. So 10% of ¥4,800 is ¥480. And 1% is just divide by 100: ¥48.",
+     "ja": "ここがいちばん大事なコツだよ。10%を出すには、10で割るか、小数点を1つ左にずらせばいいんだ。だから4,800円の10%は480円。1%なら100で割るだけだから、48円だね。",
+     "visual": {
+      "type": "stat",
+      "big": "¥480",
+      "label": "10% of ¥4,800",
+      "sub": "divide by 10; and 1% is ¥48 (divide by 100)",
+      "emo": "🔟",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "Now build up from 10%. 5% is half of it, 20% is double, and 30% is three lots. For 15% of ¥4,800, add 10% and 5%: ¥480 plus ¥240 makes ¥720.",
+     "ja": "次は10%から組み立てよう。5%はその半分、20%は2倍、30%は3つ分だよ。4,800円の15%なら、10%と5%を足せばいいんだ。480円と240円で、720円になるね。",
+     "visual": {
+      "type": "steps",
+      "title": "Building from 10% of ¥4,800",
+      "rows": [
+       [
+        "10% = ¥480",
+        "divide by 10",
+        "#5cc8ff"
+       ],
+       [
+        "5% = ¥240",
+        "half of 10%",
+        "#06d6a0"
+       ],
+       [
+        "15% = ¥720",
+        "10% + 5%",
+        "#ffd166"
+       ],
+       [
+        "20% = ¥960",
+        "double 10%",
+        "#ff9ecf"
+       ],
+       [
+        "30% = ¥1,440",
+        "three lots of 10%",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "A jacket costs ¥4,800 and it's 30% off. 30% is ¥1,440, so you pay ¥3,360. Shortcut: 30% off means you pay 70%, and 70% of ¥4,800 is also ¥3,360.",
+     "ja": "4,800円のジャケットが30%オフだとするね。30%は1,440円だから、払うのは3,360円だよ。近道もあるんだ。30%オフっていうことは70%を払うってことだから、4,800円の70%を出しても3,360円になるよ。",
+     "visual": {
+      "type": "stat",
+      "big": "¥3,360",
+      "label": "¥4,800 with 30% off",
+      "sub": "30% off = pay 70%: 4,800 x 0.7",
+      "emo": "🏷️",
+      "col": "#ff9ecf"
+     }
+    },
+    {
+     "text": "Careful with stacked sales! 30% off, then another 20% off, is not 50% off. The second discount comes off the lower price: ¥3,360 minus 20% is ¥2,688. That's 44% off in total.",
+     "ja": "セールの重ねがけには気をつけてね。30%オフのあとに、さらに20%オフでも、50%オフにはならないんだ。2回目の割引は、下がった値段から引かれるからね。3,360円の20%引きは2,688円。全部で44%オフなんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Sounds like",
+      "l1": [
+       "30% + 20% = 50% off",
+       "¥4,800 → ¥2,400"
+      ],
+      "t2": "Really",
+      "l2": [
+       "¥4,800 → ¥3,360",
+       "then → ¥2,688",
+       "only 44% off"
+      ]
+     }
+    },
+    {
+     "text": "Japan's consumption tax is 10%, but food and non-alcoholic drinks you take away are 8%. Eat in, and it's 10%. Rules change: a law passed in December 2026 sets the food rate at 1% from April 2027 to March 2029.",
+     "ja": "日本の消費税は10%だけど、持ち帰りの食べ物とお酒以外の飲み物は8%なんだ。お店の中で食べると10%になるよ。ルールは変わることもあって、2026年12月に成立した法律で、食べ物の税率は2027年4月から2029年3月まで1%になる予定なんだ。",
+     "visual": {
+      "type": "bars",
+      "title": "A ¥1,000 bento in Japan",
+      "rows": [
+       [
+        "Take away (8%)",
+        1080,
+        "#06d6a0",
+        "¥1,080"
+       ],
+       [
+        "Eat in (10%)",
+        1100,
+        "#ffd166",
+        "¥1,100"
+       ]
+      ],
+      "foot": "food set to be 1% from April 2027 to March 2029"
+     }
+    },
+    {
+     "text": "Tipping isn't customary in Japan; the price you see is what you pay. In countries where people tip, it's usually a percentage of the bill. For a 15% tip on $40, take 10% ($4), add 5% ($2): $6.",
+     "ja": "日本ではチップの習慣はないんだ。表示された値段を払えばいいんだよ。チップを払う国では、ふつうお会計の何パーセントかを払うんだ。40ドルの15%なら、10%の4ドルに、5%の2ドルを足して6ドルだね。",
+     "visual": {
+      "type": "vs",
+      "t1": "Japan",
+      "l1": [
+       "No tipping",
+       "Pay the price shown"
+      ],
+      "t2": "Where people tip",
+      "l2": [
+       "Tip = % of the bill",
+       "15% of $40 = $6",
+       "10% ($4) + 5% ($2)"
+      ]
+     }
+    },
+    {
+     "text": "Percent and percentage points are different. When Japan's tax rose from 8% to 10% in 2019, that was a rise of 2 percentage points. But the tax itself grew by 25%, because 2 is a quarter of 8.",
+     "ja": "パーセントとパーセントポイントは別ものなんだ。2019年に日本の消費税が8%から10%になったとき、上がったのは2パーセントポイントだよ。でも税そのものは25%増えたんだ。2は8の4分の1だからね。",
+     "visual": {
+      "type": "stat",
+      "big": "+2 pts",
+      "label": "8% to 10% consumption tax",
+      "sub": "but that's a 25% rise in the tax (2 ÷ 8)",
+      "emo": "📈",
+      "col": "#b9a4ff"
+     }
+    },
+    {
+     "text": "Ups and downs don't cancel out. ¥10,000 that rises 50% becomes ¥15,000. Then a 50% fall takes half of ¥15,000, leaving ¥7,500. After a 50% drop, you'd need a 100% rise to get back.",
+     "ja": "上がって下がっても、元には戻らないんだ。10,000円が50%増えると15,000円。そこから50%減ると、15,000円の半分が消えて7,500円になるよ。50%下がったら、元に戻るには100%上がらないといけないんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "+50% then -50%",
+      "rows": [
+       [
+        "Start: ¥10,000",
+        "your starting amount",
+        "#5cc8ff"
+       ],
+       [
+        "+50%: ¥15,000",
+        "half of 10,000 added",
+        "#06d6a0"
+       ],
+       [
+        "-50%: ¥7,500",
+        "half of 15,000 taken away",
+        "#ef476f"
+       ],
+       [
+        "Net: -25%",
+        "you don't get back to the start",
+        "#ffd166"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Shops in Japan show tax-included prices, so you may want the price before tax. Don't just take 10% off: ¥1,100 minus 10% is ¥990, which is wrong. Divide by 1.1 instead: ¥1,000. For 8%, divide by 1.08.",
+     "ja": "日本のお店は税込みの値段を表示しているから、税抜きの値段を知りたいときもあるよね。ただ10%引くだけじゃだめなんだ。1,100円から10%引くと990円で、これはまちがい。1.1で割ると、正しく1,000円になるよ。8%なら1.08で割ってね。",
+     "visual": {
+      "type": "term",
+      "title": "Finding the pre-tax price",
+      "lines": [
+       [
+        "dim",
+        "# 10% tax included"
+       ],
+       [
+        "$",
+        "1100 / 1.1"
+       ],
+       [
+        "ok",
+        "1000"
+       ],
+       [
+        "dim",
+        "# 8% tax included"
+       ],
+       [
+        "$",
+        "540 / 1.08"
+       ],
+       [
+        "ok",
+        "500"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What is 10% of ¥4,800?",
+     [
+      "¥48",
+      "¥480",
+      "¥4,320",
+      "¥960"
+     ],
+     1,
+     "Divide by 10 to find 10%: ¥480."
+    ],
+    [
+     "A ¥4,800 jacket is 30% off. What do you pay?",
+     [
+      "¥1,440",
+      "¥4,500",
+      "¥3,360",
+      "¥3,500"
+     ],
+     2,
+     "30% off means paying 70%: ¥3,360."
+    ],
+    [
+     "In Japan today, you eat a bento inside the shop. What tax rate applies?",
+     [
+      "10%",
+      "8%",
+      "1%",
+      "No tax"
+     ],
+     0,
+     "Eating in is taxed at the standard 10%; taking food away is 8%."
+    ],
+    [
+     "A tax rate goes from 8% to 10%. Which is right?",
+     [
+      "It rose by 10%",
+      "It rose by 20 percentage points",
+      "It rose by 2%",
+      "It rose by 2 percentage points, a 25% rise"
+     ],
+     3,
+     "The gap is 2 points, and 2 is a quarter of 8."
+    ],
+    [
+     "A price of ¥1,100 includes 10% tax. What is the price before tax?",
+     [
+      "¥990",
+      "¥1,000",
+      "¥1,010",
+      "¥1,089"
+     ],
+     1,
+     "Divide by 1.1, don't subtract 10%: ¥1,000."
+    ]
+   ]
+  },
+  {
+   "id": "x_chance",
+   "ch": "",
+   "title": "Chance and probability",
+   "icon": "dial",
+   "blurb": "Coins, dice, birthdays and lottery tickets all follow the same simple rules of chance. Let's learn them, so luck never fools you.",
+   "blurb_ja": "コインもサイコロも、誕生日も宝くじも、みんな同じかんたんな確率のルールで動いているんだ。運にだまされないように、いっしょに学ぼうね。",
+   "beats": [
+    {
+     "text": "Probability measures how likely something is, on a scale from 0 to 1. 0 means impossible, 1 means certain, and 0.5 is an even chance. You can write it as a fraction, decimal or percentage.",
+     "ja": "確率は、何かがどれくらい起こりやすいかを、0から1までの数で表すものなんだ。0はぜったい起こらない、1はかならず起こる、0.5は五分五分だよ。分数でも、小数でも、パーセントでも書けるんだ。",
+     "visual": {
+      "type": "bars",
+      "title": "The probability scale",
+      "rows": [
+       [
+        "Impossible",
+        0,
+        "#8d98b3",
+        "0"
+       ],
+       [
+        "Unlikely",
+        25,
+        "#5cc8ff",
+        "0.25"
+       ],
+       [
+        "Even chance",
+        50,
+        "#ffd166",
+        "0.5 = 50%"
+       ],
+       [
+        "Likely",
+        75,
+        "#06d6a0",
+        "0.75"
+       ],
+       [
+        "Certain",
+        100,
+        "#ff9ecf",
+        "1"
+       ]
+      ],
+      "foot": "1/2 = 0.5 = 50%: three ways to say the same"
+     }
+    },
+    {
+     "text": "When all results are equally likely, probability is the ways you want divided by all the ways. A fair coin gives heads 1 time in 2. A die gives a six 1 in 6, about 17%.",
+     "ja": "どの結果も同じくらい起こりやすいときは、確率は「ほしい結果の数」わる「全部の結果の数」なんだ。ふつうのコインなら、表は2回に1回。サイコロで6が出るのは6回に1回で、だいたい17%だよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Ways you want ÷ all ways",
+      "rows": [
+       [
+        "Coin: heads",
+        "1 ÷ 2 = 1/2 = 50%",
+        "#5cc8ff"
+       ],
+       [
+        "Die: a six",
+        "1 ÷ 6 = 1/6, about 17%",
+        "#ff9ecf"
+       ],
+       [
+        "Die: an even number",
+        "3 ÷ 6 = 1/2 (2, 4 or 6)",
+        "#06d6a0"
+       ],
+       [
+        "Die: a seven",
+        "0 ÷ 6 = 0, impossible",
+        "#8d98b3"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "A coin has no memory. After five heads in a row, the next toss is still 1 in 2. Believing a result is \"due\" is the gambler's fallacy. In 1913 in Monte Carlo, roulette landed on black 26 times running.",
+     "ja": "コインには記憶がないんだ。5回続けて表が出ても、次に表が出る確率はやっぱり2回に1回だよ。「そろそろ裏が出るはず」と思うのが、ギャンブラーの誤謬なんだ。1913年のモンテカルロでは、ルーレットで黒が26回も続いたんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "26",
+      "label": "blacks in a row, Monte Carlo, 1913",
+      "sub": "players lost big betting that red was \"due\"",
+      "emo": "🎡",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "Events are independent when one doesn't change the other, like two dice. For \"this AND that\", multiply the chances. Two sixes: 1/6 times 1/6 is 1/36, under 3%.",
+     "ja": "片方の結果がもう片方に影響しないとき、それを独立な出来事っていうんだ。2つのサイコロみたいにね。「これもあれも」の確率は、かけ算するんだよ。2つとも6が出る確率は、6分の1かける6分の1で36分の1。3%もないんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "1/36",
+      "label": "chance of two sixes",
+      "sub": "1/6 x 1/6, about 2.8%",
+      "emo": "🎲",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "For \"this OR that\", when both can't happen at once, add. A 5 or a 6 on one die is 1/6 plus 1/6, which is 1/3. But at least one six in two rolls isn't 2/6: it's 11/36.",
+     "ja": "「これかあれか」の確率は、両方いっしょに起こらないなら、足し算だよ。サイコロ1つで5か6が出る確率は、6分の1たす6分の1で3分の1。でも、2回ふって少なくとも1回6が出る確率は6分の2じゃなくて、36分の11なんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "AND: multiply",
+      "l1": [
+       "Two sixes",
+       "1/6 x 1/6 = 1/36",
+       "gets smaller"
+      ],
+      "t2": "OR: add",
+      "l2": [
+       "A 5 or a 6, one roll",
+       "1/6 + 1/6 = 1/3",
+       "if both can't happen"
+      ]
+     }
+    },
+    {
+     "text": "Why 11/36? Find the chance of no six at all, then take it away from 1. No six twice is 5/6 times 5/6, or 25/36. So at least one six is 11/36, about 31%.",
+     "ja": "どうして36分の11なのかな？まず、6が1回も出ない確率を出して、それを1から引くんだ。2回とも6が出ないのは、6分の5かける6分の5で36分の25。だから少なくとも1回6が出るのは36分の11、だいたい31%だよ。",
+     "visual": {
+      "type": "steps",
+      "title": "At least one six in 2 rolls",
+      "rows": [
+       [
+        "No six, one roll",
+        "5/6",
+        "#8d98b3"
+       ],
+       [
+        "No six, both rolls",
+        "5/6 x 5/6 = 25/36",
+        "#5cc8ff"
+       ],
+       [
+        "At least one six",
+        "1 - 25/36 = 11/36",
+        "#06d6a0"
+       ],
+       [
+        "As a percentage",
+        "about 31%, not 33%",
+        "#ffd166"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "The birthday problem surprises everyone. In a group of just 23 people, there's a 50.7% chance two share a birthday. With 70 people it's 99.9%. The secret: 23 people make 253 different pairs.",
+     "ja": "誕生日のパラドックスには、みんなびっくりするんだ。たった23人のグループでも、同じ誕生日の2人がいる確率は50.7%なんだよ。70人なら99.9%。ひみつは、23人だと253通りもの組み合わせができることなんだ。",
+     "visual": {
+      "type": "bars",
+      "title": "Chance two share a birthday",
+      "rows": [
+       [
+        "10 people",
+        11.7,
+        "#5cc8ff",
+        "11.7%"
+       ],
+       [
+        "23 people",
+        50.7,
+        "#ffd166",
+        "50.7%"
+       ],
+       [
+        "30 people",
+        70.6,
+        "#06d6a0",
+        "70.6%"
+       ],
+       [
+        "50 people",
+        97.0,
+        "#ff9ecf",
+        "97.0%"
+       ],
+       [
+        "70 people",
+        99.9,
+        "#b9a4ff",
+        "99.9%"
+       ]
+      ],
+      "foot": "ignoring 29 February; 23 people = 253 pairs"
+     }
+    },
+    {
+     "text": "Expected value is the average result per go if you played many times. Pay ¥100 to roll a die; a six wins ¥500. You win ¥500 one time in 6, about ¥83 a go, so you lose about ¥17 each time.",
+     "ja": "期待値は、何回もくり返したときの、1回あたりの平均の結果なんだ。100円払ってサイコロをふって、6が出たら500円もらえるゲームを考えよう。500円は6回に1回だから、1回あたり約83円。つまり毎回、平均で約17円損するんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Is this game worth it?",
+      "rows": [
+       [
+        "Cost per go",
+        "¥100",
+        "#ef476f"
+       ],
+       [
+        "Win ¥500",
+        "on a six: 1 time in 6",
+        "#06d6a0"
+       ],
+       [
+        "Average win",
+        "¥500 ÷ 6, about ¥83",
+        "#5cc8ff"
+       ],
+       [
+        "Average result",
+        "about -¥17 per go",
+        "#ffd166"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Lotteries are built to lose on average. Japan's lottery law caps total prize money at half of ticket sales. So for each ¥300 ticket, at most ¥150 comes back as prizes on average.",
+     "ja": "宝くじは、平均すると損するようにできているんだ。日本の当せん金付証票法では、当せん金の合計は発売総額の半分までと決まっているよ。だから300円のくじ1枚につき、平均でもどってくるのは多くても150円なんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "宝くじ",
+        "takarakuji",
+        "lottery",
+        "たからくじ"
+       ],
+       [
+        "確率",
+        "kakuritsu",
+        "probability",
+        "かくりつ"
+       ],
+       [
+        "期待値",
+        "kitaichi",
+        "expected value",
+        "きたいち"
+       ],
+       [
+        "当せん金",
+        "tōsenkin",
+        "prize money",
+        "とうせんきん"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Think about risk calmly. Vivid, rare events in the news feel more likely than they are. Ask how likely, out of how many, and compared with what. Then put your effort into simple habits, like seatbelts.",
+     "ja": "リスクは落ち着いて考えよう。ニュースで目立つめずらしい出来事は、実際よりも起こりやすく感じるんだ。どれくらいの確率か、何人中か、何とくらべてか、を聞いてみてね。そして、シートベルトみたいなかんたんな習慣に力を使おう。",
+     "visual": {
+      "type": "steps",
+      "title": "Three calm questions",
+      "rows": [
+       [
+        "How likely?",
+        "a number, not a feeling",
+        "#5cc8ff"
+       ],
+       [
+        "Out of how many?",
+        "1 in 100 or 1 in a million?",
+        "#06d6a0"
+       ],
+       [
+        "Compared with what?",
+        "set it beside everyday risks",
+        "#ffd166"
+       ],
+       [
+        "What can I do?",
+        "easy habits help most",
+        "#ff9ecf"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "A fair coin lands heads five times in a row. What's the chance of heads next time?",
+     [
+      "Less than 1/2, tails is due",
+      "More than 1/2, it's on a streak",
+      "Exactly 1/2",
+      "Zero"
+     ],
+     2,
+     "Each toss is independent: a coin has no memory."
+    ],
+    [
+     "What's the chance of rolling two sixes with two dice?",
+     [
+      "1/12",
+      "1/6",
+      "2/6",
+      "1/36"
+     ],
+     3,
+     "Multiply for AND: 1/6 x 1/6 = 1/36."
+    ],
+    [
+     "About how many people do you need for a better-than-even chance that two share a birthday?",
+     [
+      "23",
+      "183",
+      "365",
+      "100"
+     ],
+     0,
+     "With 23 people the chance is 50.7%."
+    ],
+    [
+     "Pay ¥100, roll a die, win ¥500 on a six. On average, each go...",
+     [
+      "wins ¥400",
+      "loses about ¥17",
+      "breaks even",
+      "loses ¥100"
+     ],
+     1,
+     "¥500 ÷ 6 is about ¥83, so you lose about ¥17."
+    ],
+    [
+     "Under Japan's lottery law, total prize money can be at most...",
+     [
+      "the same as sales",
+      "90% of sales",
+      "half of ticket sales",
+      "10% of sales"
+     ],
+     2,
+     "The law caps prizes at 50% of sales, so buyers lose on average."
+    ]
+   ]
+  },
+  {
+   "id": "x_newsnum",
+   "ch": "",
+   "title": "Reading numbers in the news",
+   "icon": "doc",
+   "blurb": "Numbers in headlines can be true and still mislead. Let's learn a few calm questions that help you see what the numbers really say.",
+   "blurb_ja": "見出しの数字は、正しくても誤解をまねくことがあるんだ。数字が本当に言っていることを見ぬくための、落ち着いた質問をいくつか覚えようね。",
+   "beats": [
+    {
+     "text": "Numbers feel solid, but how they're presented changes how they feel. A few simple questions will protect you: which average, how many asked, cause or link, out of how many, and where the graph starts.",
+     "ja": "数字ってしっかりして見えるけど、見せ方で感じ方が変わるんだ。かんたんな質問がきみを守ってくれるよ。どの平均か、何人に聞いたか、原因かただの関係か、何人中か、グラフはどこから始まっているか、だね。",
+     "visual": {
+      "type": "steps",
+      "title": "Five questions for any number",
+      "rows": [
+       [
+        "Which average?",
+        "mean or median",
+        "#5cc8ff"
+       ],
+       [
+        "How many asked?",
+        "and how were they chosen?",
+        "#06d6a0"
+       ],
+       [
+        "Cause or link?",
+        "could something else explain it?",
+        "#ffd166"
+       ],
+       [
+        "Out of how many?",
+        "counts need a total",
+        "#ff9ecf"
+       ],
+       [
+        "Where's the axis?",
+        "does the graph start at zero?",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "The mean adds everything up and divides by how many. The median is the middle value when you line them up. Four friends earn ¥3m, ¥4m, ¥5m and ¥6m: both are ¥4.5m.",
+     "ja": "平均は、全部を足して人数で割ったものだよ。中央値は、小さい順に並べたときの真ん中の値なんだ。4人の友だちの年収が300万、400万、500万、600万円なら、平均も中央値も450万円だね。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "平均",
+        "heikin",
+        "mean (average)",
+        "へいきん"
+       ],
+       [
+        "中央値",
+        "chūōchi",
+        "median",
+        "ちゅうおうち"
+       ],
+       [
+        "相関",
+        "sōkan",
+        "correlation",
+        "そうかん"
+       ],
+       [
+        "因果関係",
+        "inga kankei",
+        "cause and effect",
+        "いんがかんけい"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Now a company boss earning ¥100m joins the group. The mean jumps to ¥23.6m, though nobody else got richer. The median only moves to ¥5m. A few very high earners pull the mean up.",
+     "ja": "そこに、年収1億円の社長が仲間に入ったとするね。だれもお金持ちになっていないのに、平均は2,360万円にはね上がるんだ。中央値は500万円に動くだけ。ほんの少しの高収入の人が、平均を引き上げるんだよ。",
+     "visual": {
+      "type": "bars",
+      "title": "Add one ¥100m earner",
+      "rows": [
+       [
+        "Mean, 4 friends",
+        4.5,
+        "#5cc8ff",
+        "¥4.5m"
+       ],
+       [
+        "Median, 4 friends",
+        4.5,
+        "#06d6a0",
+        "¥4.5m"
+       ],
+       [
+        "Mean, with the boss",
+        23.6,
+        "#ef476f",
+        "¥23.6m"
+       ],
+       [
+        "Median, with the boss",
+        5,
+        "#ffd166",
+        "¥5m"
+       ]
+      ],
+      "foot": "the mean is pulled by extremes; the median isn't"
+     }
+    },
+    {
+     "text": "This happens in real life. Japan's health ministry survey found average household income in 2024 was about ¥5.75 million, but the median was ¥4.51 million. About 61.5% of households were at or below the average.",
+     "ja": "これは現実でも起きているんだ。厚生労働省の調査では、2024年の1世帯あたりの平均所得は約575万円だったけど、中央値は451万円だったんだよ。約61.5%の世帯が、平均以下だったんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Mean",
+      "l1": [
+       "About ¥5.75m",
+       "raised by top earners"
+      ],
+      "t2": "Median",
+      "l2": [
+       "¥4.51m",
+       "the middle household"
+      ]
+     }
+    },
+    {
+     "text": "Polls ask a sample, not everyone. Bigger samples help, but slowly. Roughly, 100 people gives a margin of error near ±10 points, 1,000 about ±3, and 4,000 about ±1.5. To halve it, ask four times as many.",
+     "ja": "世論調査は、全員じゃなくて一部の人に聞くんだ。人数が多いほどいいけど、効き目はゆっくりなんだよ。だいたい、100人なら誤差はプラスマイナス10ポイントくらい、1,000人で3ポイント、4,000人で1.5ポイントくらい。誤差を半分にするには、4倍の人に聞く必要があるんだ。",
+     "visual": {
+      "type": "bars",
+      "title": "Sample size vs margin of error",
+      "rows": [
+       [
+        "100 people",
+        10,
+        "#ef476f",
+        "about ±10"
+       ],
+       [
+        "1,000 people",
+        3,
+        "#ffd166",
+        "about ±3"
+       ],
+       [
+        "4,000 people",
+        1.5,
+        "#06d6a0",
+        "about ±1.5"
+       ]
+      ],
+      "foot": "random samples; 4x the people = half the error"
+     }
+    },
+    {
+     "text": "How people are chosen matters even more than how many. In 1936, The Literary Digest got about 2.4 million replies, mostly from better-off readers, and wrongly predicted Roosevelt would lose. Gallup's far smaller sample got it right.",
+     "ja": "人数よりも、どうやって選んだかのほうがもっと大事なんだ。1936年、雑誌「リテラリー・ダイジェスト」は約240万人から回答を集めたけど、多くは裕福な読者で、ルーズベルトが負けると予想してはずれたんだ。ギャラップは、ずっと少ない人数で正しく当てたんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Literary Digest",
+      "l1": [
+       "About 2.4m replies",
+       "Mostly better-off",
+       "Predicted wrongly"
+      ],
+      "t2": "Gallup",
+      "l2": [
+       "About 50,000 people",
+       "A wider mix",
+       "Called Roosevelt"
+      ]
+     }
+    },
+    {
+     "text": "When ice cream sales go up, so do drownings. Does ice cream cause drowning? No: hot weather drives both. Two things moving together is correlation. Always ask what else could explain the link.",
+     "ja": "アイスクリームが売れるほど、おぼれる事故も増えるんだ。じゃあ、アイスがおぼれる原因なのかな？ちがうよ。暑い天気が両方を増やしているんだ。2つがいっしょに動くのは相関っていうんだよ。ほかに説明できるものはないか、いつも考えてみてね。",
+     "visual": {
+      "type": "steps",
+      "title": "The hidden third factor",
+      "rows": [
+       [
+        "Hot weather",
+        "the real driver",
+        "#ffd166"
+       ],
+       [
+        "More ice cream",
+        "people want to cool down",
+        "#ff9ecf"
+       ],
+       [
+        "More swimming",
+        "more chances for accidents",
+        "#5cc8ff"
+       ],
+       [
+        "Link, not cause",
+        "ice cream doesn't cause drowning",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "\"Doubles the risk\" sounds scary. But going from 1 in 10,000 to 2 in 10,000 is doubling. That's a 100% relative rise, yet only one extra person in every 10,000. Always ask for the absolute numbers.",
+     "ja": "「リスクが2倍に」って聞くとこわいよね。でも、10,000人に1人から、10,000人に2人になるのも2倍なんだ。相対的には100%増えたけど、増えたのは10,000人に1人だけなんだよ。いつも、実際の人数をたずねてね。",
+     "visual": {
+      "type": "vs",
+      "t1": "Relative risk",
+      "l1": [
+       "\"Doubles the risk!\"",
+       "+100%",
+       "sounds huge"
+      ],
+      "t2": "Absolute risk",
+      "l2": [
+       "1 in 10,000 to 2",
+       "+1 per 10,000",
+       "still very rare"
+      ]
+     }
+    },
+    {
+     "text": "In 1995, UK warnings said some contraceptive pills doubled the risk of blood clots: roughly from 1 in 7,000 to 2 in 7,000 women a year. Many stopped suddenly, and unplanned pregnancies rose. Talk to a doctor before stopping any medicine.",
+     "ja": "1995年、イギリスで、一部のピルは血栓のリスクを2倍にするという警告が出たんだ。だいたい年に7,000人に1人が、7,000人に2人になるという話だったよ。多くの人が急に飲むのをやめて、予定外の妊娠が増えたんだ。薬をやめる前には、お医者さんに相談してね。",
+     "visual": {
+      "type": "stat",
+      "big": "1→2",
+      "label": "in 7,000 women a year",
+      "sub": "UK pill scare, 1995: \"doubled\" but still rare",
+      "emo": "📰",
+      "col": "#ff9ecf"
+     }
+    },
+    {
+     "text": "Watch graphs too. If the y-axis starts at 49, scores of 50 and 52 look three times different, though the gap is 4%. Check the time range. Ask \"out of how many?\": 50 accidents in 500,000 is a lower rate than 10 in 20,000.",
+     "ja": "グラフにも気をつけよう。縦の軸が49から始まっていると、50と52が3倍もちがうように見えるけど、本当の差は4%なんだ。期間の切り取り方も確かめてね。最後に「何人中？」と聞こう。50万人で50件の事故は、2万人で10件より割合が低いんだよ。",
+     "visual": {
+      "type": "bars",
+      "title": "Accidents per 100,000 people",
+      "rows": [
+       [
+        "Town A: 50 in 500,000",
+        10,
+        "#5cc8ff",
+        "10"
+       ],
+       [
+        "Town B: 10 in 20,000",
+        50,
+        "#ef476f",
+        "50"
+       ]
+      ],
+      "foot": "the smaller count can be the bigger rate"
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "A boss earning ¥100m joins four friends. Which average barely changes?",
+     [
+      "The mean",
+      "The total",
+      "The median",
+      "Neither changes"
+     ],
+     2,
+     "The median is the middle value, so one extreme earner hardly moves it."
+    ],
+    [
+     "To halve a poll's margin of error, you need roughly...",
+     [
+      "twice as many people",
+      "four times as many people",
+      "half as many people",
+      "ten more people"
+     ],
+     1,
+     "Error shrinks slowly: four times the sample halves it."
+    ],
+    [
+     "Why do ice cream sales and drownings rise together?",
+     [
+      "Ice cream causes drowning",
+      "Drowning makes people buy ice cream",
+      "It's pure coincidence every year",
+      "Hot weather drives both"
+     ],
+     3,
+     "A hidden third factor, hot weather, explains the link."
+    ],
+    [
+     "A risk goes from 1 in 10,000 to 2 in 10,000. What's the absolute increase?",
+     [
+      "One extra person in 10,000",
+      "100 extra people in 10,000",
+      "Double for everyone",
+      "It goes up by 50%"
+     ],
+     0,
+     "Relative risk doubles, but it's just 1 more per 10,000."
+    ],
+    [
+     "Town A: 50 accidents among 500,000 people. Town B: 10 among 20,000. Which has the higher rate?",
+     [
+      "Town A",
+      "Town B",
+      "They're equal",
+      "You can't compare them"
+     ],
+     1,
+     "Per 100,000 people, A has 10 and B has 50."
+    ]
+   ]
+  }
+ ]
+}

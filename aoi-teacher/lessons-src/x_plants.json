@@ -1,0 +1,952 @@
+{
+ "append_to": "SCIENCE",
+ "append_sec": "science",
+ "lessons": [
+  {
+   "id": "x_photosyn",
+   "ch": "",
+   "title": "How plants make food",
+   "icon": "leaf",
+   "blurb": "Every breath you take links back to plants and tiny ocean life. Let's see how a leaf turns air, water and light into food, and why leaves blaze red in autumn.",
+   "blurb_ja": "あなたが吸う息のひとつひとつは、植物や海の小さな生き物につながっているんだよ。葉っぱが空気と水と光から食べ物を作るしくみと、秋に葉が赤く燃えるように色づくわけを見ていこうね。",
+   "beats": [
+    {
+     "text": "Photosynthesis is how plants make their own food. In words: carbon dioxide plus water, using light energy, makes glucose plus oxygen. As a balanced formula, it's 6CO2 + 6H2O → C6H12O6 + 6O2.",
+     "ja": "光合成は、植物が自分で食べ物を作るしくみだよ。ことばで言うと、二酸化炭素と水から、光のエネルギーを使って、ブドウ糖と酸素ができるんだ。式にすると、6つの二酸化炭素と6つの水から、1つのブドウ糖と6つの酸素ができる、という形になるよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Photosynthesis in one line",
+      "rows": [
+       [
+        "6CO2 + 6H2O",
+        "6 carbon dioxide + 6 water",
+        "#5cc8ff"
+       ],
+       [
+        "+ light energy",
+        "caught by chlorophyll",
+        "#ffd166"
+       ],
+       [
+        "C6H12O6 + 6O2",
+        "1 glucose + 6 oxygen",
+        "#06d6a0"
+       ],
+       [
+        "Atoms in = atoms out",
+        "6 C, 12 H and 18 O on each side",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "It all happens inside chloroplasts, tiny green parts of leaf cells. Their chlorophyll soaks up mostly red and blue light. Amazingly, chloroplasts were once free-living cyanobacteria that moved into another cell long, long ago.",
+     "ja": "これはぜんぶ、葉の細胞の中にある葉緑体という小さな緑の部分で起きるんだ。葉緑体の中のクロロフィルは、おもに赤と青の光を吸収するよ。おどろくことに、葉緑体はずっとずっと昔、自由に暮らしていたシアノバクテリアが、別の細胞の中に住みついたものなんだよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Chloroplast",
+        "e": "🍃",
+        "jp": "葉緑体",
+        "ro": "yōryokutai",
+        "kana": "ようりょくたい",
+        "facts": [
+         "holds chlorophyll",
+         "absorbs red and blue",
+         "once a cyanobacterium"
+        ],
+        "c": "#06d6a0"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Gases pass through stomata, tiny pores mostly on the underside of leaves. Two guard cells swell to open each pore and go limp to close it. On hot, dry days plants close them to save water, which also slows photosynthesis.",
+     "ja": "気体は気孔という、おもに葉の裏にある小さな穴を通って出入りするよ。2つの孔辺細胞がふくらむと穴が開いて、しぼむと閉じるんだ。暑くて乾いた日には、水を守るために気孔を閉じるけど、そのぶん光合成もゆっくりになっちゃうんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Stoma open",
+      "l1": [
+       "CO2 comes in",
+       "water vapour escapes",
+       "photosynthesis fast"
+      ],
+      "t2": "Stoma closed",
+      "l2": [
+       "water is saved",
+       "little CO2 gets in",
+       "photosynthesis slows"
+      ]
+     }
+    },
+    {
+     "text": "Photosynthesis has two stages. First come the light reactions. Light energy splits water molecules, which releases the oxygen we breathe. The energy is stored in two carrier molecules, ATP and NADPH, like freshly charged batteries.",
+     "ja": "光合成には2つの段階があるよ。まずは光の反応。光のエネルギーが水の分子を分解して、そのときに私たちが吸う酸素が出てくるんだ。エネルギーは、ATPとNADPHという2つの運び役の分子に、充電したての電池みたいにたくわえられるよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Stage 1: the light reactions",
+      "rows": [
+       [
+        "Light hits chlorophyll",
+        "energy is captured",
+        "#ffd166"
+       ],
+       [
+        "Water is split",
+        "oxygen is released",
+        "#5cc8ff"
+       ],
+       [
+        "Batteries charged",
+        "ATP and NADPH are made",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Stage two is the Calvin cycle, named after Nobel winner Melvin Calvin. RuBisCO, the most abundant enzyme on Earth, grabs carbon dioxide, and ATP and NADPH turn it into sugar. Despite its nickname, the dark reaction, it runs in daylight.",
+     "ja": "2つ目の段階はカルビン回路だよ。ノーベル賞をとったメルビン・カルビンにちなんだ名前なんだ。地球でいちばん多い酵素、ルビスコが二酸化炭素をつかまえて、ATPとNADPHのエネルギーで糖に変えるよ。「暗反応」というあだ名があるけど、じつは昼間に動いているんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Light reactions",
+      "l1": [
+       "need light directly",
+       "split water",
+       "release oxygen",
+       "make ATP and NADPH"
+      ],
+      "t2": "Calvin cycle",
+      "l2": [
+       "use ATP and NADPH",
+       "fix CO2 into sugar",
+       "enzyme: RuBisCO",
+       "runs in daylight"
+      ]
+     }
+    },
+    {
+     "text": "Plants breathe too. Day and night, their cells run respiration, using oxygen to release energy from sugar and giving off carbon dioxide. In daylight, photosynthesis usually outpaces it, so a growing plant makes more oxygen than it uses.",
+     "ja": "植物も呼吸しているんだよ。昼も夜も、細胞は酸素を使って糖からエネルギーを取り出し、二酸化炭素を出しているんだ。昼間はふつう光合成のほうが上回るから、育っている植物は、使うよりたくさんの酸素を作るんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Photosynthesis",
+      "l1": [
+       "needs light",
+       "takes in CO2",
+       "gives out oxygen",
+       "stores energy in sugar"
+      ],
+      "t2": "Respiration",
+      "l2": [
+       "day and night",
+       "takes in oxygen",
+       "gives out CO2",
+       "releases sugar energy"
+      ]
+     }
+    },
+    {
+     "text": "In autumn, deciduous trees break down chlorophyll and pull its nutrients back into their branches. Yellow and orange carotenoids, hidden all summer, start to show. The reds come from anthocyanins, new pigments that trees like maples make in autumn.",
+     "ja": "秋になると、落葉樹はクロロフィルを分解して、その栄養を枝に回収するよ。夏のあいだ隠れていた黄色やオレンジのカロテノイドが見えてくるんだ。赤い色はアントシアニンで、カエデなどの木が秋に新しく作る色素なんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Why leaves change colour",
+      "rows": [
+       [
+        "Chlorophyll breaks down",
+        "green fades; nutrients saved",
+        "#06d6a0"
+       ],
+       [
+        "Carotenoids show",
+        "yellow and orange, there all along",
+        "#ffd166"
+       ],
+       [
+        "Anthocyanins made",
+        "new red pigments, as in maples",
+        "#ef476f"
+       ],
+       [
+        "Leaf drops",
+        "a layer forms where the stalk joins",
+        "#8d98b3"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "In Japan, autumn colours are kōyō, and viewing them is momijigari, or maple hunting. The Japan Meteorological Agency records the day each area's specimen maple turns red and its ginkgo turns yellow. Bright, cool days with chilly nights give the best reds.",
+     "ja": "日本では秋の色づきを紅葉と言って、それを見に行くことを「もみじ狩り」と言うよ。気象庁は、各地の標本木のカエデが赤くなった日や、イチョウが黄色くなった日を記録しているんだ。晴れてすずしい昼と、冷えこむ夜が続くと、いちばんきれいな赤になるよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "紅葉",
+        "kōyō",
+        "autumn leaf colours",
+        "こうよう"
+       ],
+       [
+        "もみじ狩り",
+        "momijigari",
+        "autumn leaf viewing",
+        "もみじがり"
+       ],
+       [
+        "銀杏",
+        "ichō",
+        "ginkgo tree",
+        "いちょう"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Plants learned this trick from microbes. Cyanobacteria were making oxygen long before plants existed. About 2.4 billion years ago, oxygen built up in the air for the first time. Scientists call this the Great Oxidation Event.",
+     "ja": "植物はこのわざを微生物から受けついだんだよ。シアノバクテリアは、植物が生まれるずっと前から酸素を作っていたんだ。約24億年前、はじめて空気中に酸素がたまっていったよ。科学者はこれを「大酸化イベント」と呼んでいるんだ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "4.6 bya",
+        "Earth forms; no free oxygen in air"
+       ],
+       [
+        "Earlier",
+        "cyanobacteria start making oxygen"
+       ],
+       [
+        "2.4 bya",
+        "Great Oxidation Event"
+       ],
+       [
+        "Today",
+        "air is about 21% oxygen"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Today, scientists estimate that roughly half of Earth's oxygen production comes from the ocean, mostly from phytoplankton, drifting algae and bacteria. One tiny cyanobacterium, Prochlorococcus, makes a big share: estimates range from about 5 to 20 percent.",
+     "ja": "今では、地球で作られる酸素のおよそ半分は海から来ていると考えられているよ。そのほとんどは、ただよう藻や細菌の仲間、植物プランクトンが作っているんだ。プロクロロコッカスというとても小さなシアノバクテリアだけでも大きな割合をしめていて、推定は約5から20パーセントとはばがあるよ。",
+     "visual": {
+      "type": "bars",
+      "title": "Where oxygen is made",
+      "rows": [
+       [
+        "Ocean phytoplankton",
+        50,
+        "#5cc8ff",
+        "~half"
+       ],
+       [
+        "Land plants and more",
+        50,
+        "#06d6a0",
+        "~half"
+       ]
+      ],
+      "foot": "Rough estimate; the share changes year to year"
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What does photosynthesis make from carbon dioxide and water?",
+     [
+      "Glucose and oxygen",
+      "Protein and nitrogen",
+      "Salt and hydrogen",
+      "Starch and carbon dioxide"
+     ],
+     0,
+     "Light energy turns CO2 and water into glucose, with oxygen left over."
+    ],
+    [
+     "In the light reactions, which molecule is split, releasing oxygen?",
+     [
+      "Carbon dioxide",
+      "Glucose",
+      "Water",
+      "Chlorophyll"
+     ],
+     2,
+     "Light energy splits water, and its oxygen is released."
+    ],
+    [
+     "Why is 'dark reaction' a misleading name for the Calvin cycle?",
+     [
+      "It only works underground",
+      "It runs in daylight, using energy from the light reactions",
+      "It happens only in animals",
+      "It gives off light"
+     ],
+     1,
+     "It needs fresh ATP and NADPH from stage one, so it runs in the day."
+    ],
+    [
+     "Where do the reds of autumn maples come from?",
+     [
+      "Chlorophyll turning red",
+      "Carotenoids hidden all summer",
+      "Iron from the soil",
+      "Anthocyanins made fresh in autumn"
+     ],
+     3,
+     "Carotenoids give yellows; anthocyanins, made in autumn, give reds."
+    ],
+    [
+     "About how long ago did oxygen first build up in Earth's air?",
+     [
+      "About 66 million years ago",
+      "About 2.4 billion years ago",
+      "About 10,000 years ago",
+      "About 500 years ago"
+     ],
+     1,
+     "The Great Oxidation Event, driven by cyanobacteria, began about 2.4 billion years ago."
+    ]
+   ]
+  },
+  {
+   "id": "x_flowers",
+   "ch": "",
+   "title": "Flowers, seeds and bees",
+   "icon": "pot",
+   "blurb": "A flower is a plant's clever way to find a partner without moving. Let's meet its parts, its animal helpers, and the fruits and seeds that follow.",
+   "blurb_ja": "花は、動けない植物がパートナーを見つけるための、かしこいしくみなんだ。花のつくりや、手伝ってくれる動物たち、そのあとにできる果実や種について見ていこうね。",
+   "beats": [
+    {
+     "text": "A typical flower has four rings of parts. Sepals protect the bud and petals attract visitors. Stamens carry pollen on tips called anthers. In the centre, the carpel has a sticky stigma on top and an ovary holding ovules below.",
+     "ja": "ふつうの花には、4つの輪になった部分があるよ。がくはつぼみを守って、花びらはお客さんを呼びよせるんだ。おしべは、葯という先っぽに花粉をのせているよ。まん中のめしべには、上にべたべたした柱頭、下に胚珠の入った子房があるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Parts of a flower",
+      "rows": [
+       [
+        "Sepals",
+        "protect the bud",
+        "#06d6a0"
+       ],
+       [
+        "Petals",
+        "attract pollinators",
+        "#ff9ecf"
+       ],
+       [
+        "Stamens",
+        "anthers make pollen",
+        "#ffd166"
+       ],
+       [
+        "Carpel (pistil)",
+        "stigma on top, ovary below",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Pollination is moving pollen from an anther to a stigma. A tiny tube then grows down to the ovary, and fertilised ovules become seeds. Many plants do best with pollen from another plant of the same kind.",
+     "ja": "受粉は、花粉が葯から柱頭に運ばれることだよ。そのあと小さな管が子房までのびて、受精した胚珠が種になるんだ。多くの植物は、同じ種類の別の株から来た花粉で、いちばんよく育つんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "From pollen to seed",
+      "rows": [
+       [
+        "Pollen lands",
+        "on the sticky stigma",
+        "#ffd166"
+       ],
+       [
+        "Pollen tube grows",
+        "down to the ovary",
+        "#ff9ecf"
+       ],
+       [
+        "Fertilisation",
+        "ovules are fertilised",
+        "#b9a4ff"
+       ],
+       [
+        "Seeds form",
+        "the ovary becomes a fruit",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Some plants use the wind. Grasses, rice, wheat and corn make huge amounts of light, dusty pollen and need no showy petals. Japan's planted sugi cedars release so much pollen in spring that it's a major cause of hay fever, kafunshō.",
+     "ja": "風を使う植物もいるよ。草のなかまや稲、小麦、トウモロコシは、軽くて粉っぽい花粉を大量に作るから、はでな花びらはいらないんだ。日本で植えられたスギは春にものすごい量の花粉を出すから、花粉症の大きな原因になっているんだよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "花粉",
+        "kafun",
+        "pollen",
+        "かふん"
+       ],
+       [
+        "花粉症",
+        "kafunshō",
+        "hay fever",
+        "かふんしょう"
+       ],
+       [
+        "杉",
+        "sugi",
+        "Japanese cedar",
+        "すぎ"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Nearly 90 percent of wild flowering plant species rely at least partly on animals to move pollen. Bees lead the way, with over 20,000 species. Hummingbirds and sunbirds visit red tube flowers, and nectar bats pollinate pale, night-opening flowers like agave.",
+     "ja": "野生の花をさかせる植物の種類のおよそ90パーセントは、少なくとも一部、花粉を動物に運んでもらっているよ。その代表はハチで、2万種以上もいるんだ。ハチドリやタイヨウチョウは赤い筒の形の花をおとずれて、花のみつを吸うコウモリは、夜に開く白っぽい花、たとえばリュウゼツランの受粉を手伝うんだよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Bees",
+        "e": "🐝",
+        "facts": [
+         "20,000+ species",
+         "mostly wild"
+        ],
+        "c": "#ffd166"
+       },
+       {
+        "name": "Birds",
+        "e": "🐦",
+        "facts": [
+         "red tube flowers",
+         "visit by day"
+        ],
+        "c": "#ef476f"
+       },
+       {
+        "name": "Bats",
+        "e": "🦇",
+        "facts": [
+         "pale night flowers",
+         "strong musty scent"
+        ],
+        "c": "#b9a4ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Pollinators feed us too. More than three quarters of the leading kinds of food crops benefit at least partly from animals, like apples, strawberries, almonds and coffee. By weight, these crops make up about 35 percent of world crop production.",
+     "ja": "花粉を運ぶ動物は、私たちの食べ物も支えているよ。主な食用作物の種類の4分の3以上は、リンゴやイチゴ、アーモンド、コーヒーのように、少なくとも一部、動物のおかげを受けているんだ。重さで見ると、こうした作物は世界の作物生産の約35パーセントになるよ。",
+     "visual": {
+      "type": "bars",
+      "title": "World crop output by weight",
+      "rows": [
+       [
+        "No animals needed",
+        60,
+        "#8d98b3",
+        "60%"
+       ],
+       [
+        "Helped by pollinators",
+        35,
+        "#ffd166",
+        "35%"
+       ],
+       [
+        "Not yet studied",
+        5,
+        "#5cc8ff",
+        "5%"
+       ]
+      ],
+      "foot": "IPBES 2016; rice and wheat don't need animals"
+     }
+    },
+    {
+     "text": "Many pollinators are in trouble. In Europe, populations are falling for about 37 percent of bee species with enough data. Causes include habitat loss, intensive farming and pesticides, pollution, invasive species, diseases and climate change.",
+     "ja": "多くの花粉を運ぶ動物たちが、ピンチにあるんだ。ヨーロッパでは、十分なデータがあるハチの種類のうち、約37パーセントで数が減っているよ。原因は、すみかの減少、集約的な農業や農薬、汚染、外来種、病気、そして気候変動などなんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Threats to pollinators",
+      "rows": [
+       [
+        "Habitat loss",
+        "fewer wild flowers and nest sites",
+        "#ef476f"
+       ],
+       [
+        "Farming and pesticides",
+        "intensive fields, chemicals",
+        "#ffd166"
+       ],
+       [
+        "Diseases, invaders",
+        "pathogens and alien species",
+        "#b9a4ff"
+       ],
+       [
+        "Climate change",
+        "flowers and bees out of step",
+        "#5cc8ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "After pollination, the ovary swells into a fruit that protects the seeds. So botanically, a fruit is a ripened ovary. Tomatoes, cucumbers, peppers and pea pods are all fruits! Still, in 1893 the US Supreme Court called tomatoes vegetables, for tax purposes.",
+     "ja": "受粉のあと、子房はふくらんで、種を守る果実になるよ。だから植物学では、果実は熟した子房のことなんだ。トマトもキュウリもピーマンも、エンドウのさやも、ぜんぶ果実なんだよ。それでも1893年、アメリカの最高裁判所は、税金の上ではトマトを野菜だと判断したんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Botany says",
+      "l1": [
+       "fruit = ripened ovary",
+       "tomato: fruit",
+       "cucumber: fruit"
+      ],
+      "t2": "Kitchen says",
+      "l2": [
+       "sweet = fruit",
+       "savoury = vegetable",
+       "tomato: vegetable"
+      ]
+     }
+    },
+    {
+     "text": "Seeds then travel. Dandelion parachutes and maple wings ride the wind. Coconuts can float across seas. Birds eat berries and drop the seeds far away, and burrs hitch rides on fur. Some pods, like garden balsam's, burst and fling seeds out.",
+     "ja": "それから種は旅に出るよ。タンポポの綿毛やカエデの羽は風に乗るんだ。ココヤシの実は海をただよって旅することもあるよ。鳥は木の実を食べて遠くで種を落とし、ひっつき虫は動物の毛にくっついていくんだ。ホウセンカのように、さやがはじけて種を飛ばす植物もいるよ。",
+     "visual": {
+      "type": "steps",
+      "title": "How seeds travel",
+      "rows": [
+       [
+        "Wind",
+        "dandelion fluff, maple wings",
+        "#5cc8ff"
+       ],
+       [
+        "Water",
+        "coconuts float away",
+        "#06d6a0"
+       ],
+       [
+        "Animals",
+        "eaten berries, burrs on fur",
+        "#ffd166"
+       ],
+       [
+        "Explosion",
+        "pods burst, like balsam",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "A seed can wait a very long time to sprout. In 1951, botanist Ichirō Ōga dug up lotus seeds over 2,000 years old from an ancient site in Chiba. One sprouted and bloomed pink in 1952: today's Ōga lotus.",
+     "ja": "種は、芽を出すまでとても長いあいだ待つことができるんだ。1951年、植物学者の大賀一郎は、千葉の遺跡から2000年以上前のハスの実を掘り出したよ。そのうち1粒が芽を出して、1952年にピンクの花をさかせたんだ。それが今の大賀ハスだよ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "2000+ y",
+        "lotus seeds lie buried in peat"
+       ],
+       [
+        "1951",
+        "Ōga digs up 3 seeds in Chiba"
+       ],
+       [
+        "1952",
+        "one seed's plant blooms pink"
+       ],
+       [
+        "Today",
+        "Ōga lotus grows across Japan"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Japan watches one flower closely. The Japan Meteorological Agency checks specimen cherry trees, mostly Somei-yoshino. It declares kaika when five or six blossoms open, and mankai, full bloom, at 80 percent. Since 2010, private companies make the forecasts.",
+     "ja": "日本には、とくに注目されている花があるよね。気象庁は、おもにソメイヨシノの標本木を観察しているよ。花が5、6輪開いたら「開花」、80パーセント以上が咲いたら「満開」と発表するんだ。2010年からは、開花の予想は民間の会社が出しているよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "開花",
+        "kaika",
+        "first blooms (5-6)",
+        "かいか"
+       ],
+       [
+        "満開",
+        "mankai",
+        "full bloom (80%+)",
+        "まんかい"
+       ],
+       [
+        "標本木",
+        "hyōhonboku",
+        "specimen tree",
+        "ひょうほんぼく"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "Which part of a flower catches pollen?",
+     [
+      "The sepal",
+      "The anther",
+      "The stigma",
+      "The petal"
+     ],
+     2,
+     "The sticky stigma on top of the carpel receives pollen."
+    ],
+    [
+     "Why do Japan's sugi cedars cause so much hay fever?",
+     [
+      "They are wind-pollinated and release huge amounts of pollen",
+      "Bees carry their pollen into homes",
+      "Their fruit is poisonous",
+      "They bloom only in autumn"
+     ],
+     0,
+     "Wind-pollinated plants make masses of light, dusty pollen."
+    ],
+    [
+     "By weight, about how much world crop production comes from crops helped by animal pollinators?",
+     [
+      "About 5%",
+      "About 90%",
+      "About 75%",
+      "About 35%"
+     ],
+     3,
+     "Over 75% of leading crop types benefit, but by weight they are about 35%."
+    ],
+    [
+     "Botanically, what is a fruit?",
+     [
+      "Any sweet plant part",
+      "A ripened ovary holding seeds",
+      "A swollen root",
+      "A kind of leaf"
+     ],
+     1,
+     "That's why tomatoes and cucumbers count as fruits."
+    ],
+    [
+     "When does the Japan Meteorological Agency declare sakura 'kaika'?",
+     [
+      "When the first leaf appears",
+      "When 80% of buds are open",
+      "When 5 or 6 blossoms open on the specimen tree",
+      "When petals start falling"
+     ],
+     2,
+     "Kaika is 5 or 6 open blossoms; mankai is 80% or more."
+    ]
+   ]
+  },
+  {
+   "id": "x_trees",
+   "ch": "",
+   "title": "Trees and forests",
+   "icon": "layers",
+   "blurb": "Trees are the giants and elders of the living world. Let's find out how they grow, drink and keep time, how old they get, and what forests mean for Japan.",
+   "blurb_ja": "木は、生き物の世界の巨人で、長老なんだ。木がどうやって育ち、水を飲み、時を刻むのか、どれくらい長生きするのか、そして森が日本にとってどんな意味をもつのか、見ていこうね。",
+   "beats": [
+    {
+     "text": "Trees grow taller only at their tips, so a nail in a trunk stays at the same height. Trunks grow wider thanks to the cambium, a thin living layer under the bark that adds wood on its inside and phloem on its outside.",
+     "ja": "木が高くなるのは枝の先だけだから、幹に打ったくぎは、ずっと同じ高さのままなんだ。幹が太くなるのは、形成層のおかげだよ。皮の下にある薄い生きた層で、内側に木部を、外側に師部を足していくんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Inside a trunk, outside in",
+      "rows": [
+       [
+        "Bark",
+        "protects the tree",
+        "#8d98b3"
+       ],
+       [
+        "Phloem",
+        "carries sugar from leaves",
+        "#ffd166"
+       ],
+       [
+        "Cambium",
+        "makes new cells both ways",
+        "#06d6a0"
+       ],
+       [
+        "Sapwood",
+        "carries water up",
+        "#5cc8ff"
+       ],
+       [
+        "Heartwood",
+        "older wood, gives strength",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Where seasons change, the cambium makes pale, open wood in spring and denser, darker wood later in summer. Each pair forms one growth ring. Counting rings gives a tree's age, and wide rings usually mean good growing years.",
+     "ja": "季節がある場所では、形成層は春に色が薄くてすきまの多い木を、夏の終わりに向けて密で濃い色の木を作るよ。このペアで年輪が1本できるんだ。年輪を数えると木の年齢がわかって、幅の広い年輪はたいてい、よく育った年のしるしなんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Earlywood",
+      "l1": [
+       "made in spring",
+       "pale colour",
+       "wide, open cells"
+      ],
+      "t2": "Latewood",
+      "l2": [
+       "made later in summer",
+       "darker colour",
+       "dense, thick walls"
+      ]
+     }
+    },
+    {
+     "text": "Dendrochronology, or tree-ring dating, matches ring patterns between living trees, old timbers and buried logs. Securely dated records now reach back nearly 14,000 years. They date old buildings, check radiocarbon dates and reveal past climates.",
+     "ja": "年輪年代学は、生きている木や古い木材、うもれた丸太の年輪の模様を照らし合わせる方法だよ。しっかり年代が決まった記録は、今ではおよそ1万4000年前までさかのぼるんだ。古い建物の年代を調べたり、放射性炭素年代をチェックしたり、昔の気候を知ったりできるんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "~14,000",
+      "label": "years of tree-ring calendar",
+      "sub": "Northern Hemisphere, securely dated",
+      "emo": "🪵",
+      "col": "#ffd166"
+     }
+    },
+    {
+     "text": "Japan added a clever trick. In 2012, Fusa Miyake's team at Nagoya University found a sudden carbon-14 spike in Japanese cedar rings from 774 to 775. Such spikes, now called Miyake events, can date wood worldwide to the exact year.",
+     "ja": "日本からすごい発見があったよ。2012年、名古屋大学の三宅芙沙さんたちのチームが、774年から775年のスギの年輪に、炭素14の急な増加を見つけたんだ。こうした増加は今「ミヤケ・イベント」と呼ばれていて、世界中の木材の年代を、1年単位で決める手がかりになっているよ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "774–775",
+        "big carbon-14 spike in tree rings"
+       ],
+       [
+        "993–994",
+        "a second, smaller spike"
+       ],
+       [
+        "1021",
+        "spike dates Viking wood in Canada"
+       ],
+       [
+        "2012",
+        "Miyake's team reports the spike"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "How does water reach the top of a tree with no pump? Leaves lose water vapour through their stomata, which is called transpiration. Water molecules cling together, so each one that evaporates pulls the next up thin xylem tubes from the roots.",
+     "ja": "ポンプもないのに、どうやって水は木のてっぺんまで届くのかな。葉は気孔から水蒸気を出していて、これを蒸散と言うよ。水の分子はおたがいに引っぱり合っているから、1つ蒸発するたびに、次の分子が根から細い道管を通って引き上げられるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "The water lift",
+      "rows": [
+       [
+        "Roots soak up water",
+        "with dissolved minerals",
+        "#06d6a0"
+       ],
+       [
+        "Xylem carries it up",
+        "an unbroken water column",
+        "#5cc8ff"
+       ],
+       [
+        "Leaves transpire",
+        "vapour leaves via stomata",
+        "#ffd166"
+       ],
+       [
+        "Pull passes down",
+        "molecules tug each other",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "This pull works to amazing heights. The tallest known living tree is Hyperion, a coast redwood in California's Redwood National Park, about 116 metres tall. Scientists estimate that water lifting limits trees to roughly 122 to 130 metres.",
+     "ja": "この引っぱる力は、おどろくほど高いところまで届くよ。知られているなかで世界一高い生きた木は、カリフォルニアのレッドウッド国立公園にあるセコイアの「ハイペリオン」で、高さは約116メートルなんだ。科学者は、水を持ち上げるしくみのせいで、木の高さの限界はおよそ122から130メートルだと見積もっているよ。",
+     "visual": {
+      "type": "stat",
+      "big": "~116 m",
+      "label": "Hyperion, tallest known tree",
+      "sub": "coast redwood, Redwood National Park, US",
+      "emo": "🌲",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "Trees can be ancient. A Great Basin bristlecone pine in California, nicknamed Methuselah, is over 4,800 years old by ring count. Japan's Jōmon Sugi on Yakushima is harder: its core has not been sampled, so age estimates range from about 2,000 to over 7,000 years.",
+     "ja": "木はとても長生きできるよ。カリフォルニアにあるメトセラというあだ名のブリッスルコーンパインは、年輪を数えると4800歳以上なんだ。屋久島の縄文杉はもっとむずかしくて、中心部を調べたことがないから、年齢の推定は約2000年から7000年以上まで、大きなはばがあるんだよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Methuselah",
+        "e": "🌲",
+        "facts": [
+         "bristlecone pine",
+         "4,800+ years old",
+         "age from ring count"
+        ],
+        "c": "#ffd166"
+       },
+       {
+        "name": "Jōmon Sugi",
+        "e": "🌳",
+        "jp": "縄文杉",
+        "ro": "Jōmon Sugi",
+        "kana": "じょうもんすぎ",
+        "facts": [
+         "Yakushima, Kagoshima",
+         "trunk girth ~16 m",
+         "age estimates vary"
+        ],
+        "c": "#06d6a0"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Most tree roots team up with fungi called mycorrhizae: fungi bring water and minerals like phosphorus, and the tree pays in sugar. Claims of a 'wood wide web' sharing food and warnings are debated; a 2023 review led by Justine Karst found weak evidence.",
+     "ja": "ほとんどの木の根は、菌根菌というキノコのなかまとチームを組んでいるよ。菌はリンなどのミネラルと水を運んで、木はお礼に糖をわたすんだ。でも、木どうしが「ウッド・ワイド・ウェブ」で食べ物や危険の知らせを分け合うという話には異論があって、ジャスティン・カーストさんたちの2023年の論文は、その証拠は弱いと結論づけたんだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Well supported",
+      "l1": [
+       "fungi live on roots",
+       "fungi give minerals",
+       "trees give sugar"
+      ],
+      "t2": "Still debated",
+      "l2": [
+       "trees 'talk'",
+       "mother trees feed kids",
+       "big shared networks"
+      ]
+     }
+    },
+    {
+     "text": "Forests cover about 32 percent of Earth's land, says the UN FAO's 2025 assessment, and store about 714 billion tonnes of carbon. Growing trees pull carbon dioxide from the air, but clearing or burning forests releases it again.",
+     "ja": "国連食糧農業機関、FAOの2025年の評価によると、森林は地球の陸地の約32パーセントをおおっていて、約7140億トンの炭素をたくわえているよ。育つ木は空気から二酸化炭素を取りこむけど、森を切ったり燃やしたりすると、また出ていってしまうんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "32%",
+      "label": "of Earth's land is forest",
+      "sub": "FAO 2025: about 714 billion tonnes of carbon",
+      "emo": "🌍",
+      "col": "#06d6a0"
+     }
+    },
+    {
+     "text": "Japan is about two-thirds forest, around 67 percent of its land. Roughly 40 percent of that forest is planted, mostly sugi and hinoki. Near villages lies satoyama: woods, rice paddies, ponds and fields shaped by people over centuries, now often neglected.",
+     "ja": "日本は国土のおよそ3分の2、約67パーセントが森林なんだ。その森の約4割は人が植えたもので、多くはスギとヒノキだよ。村の近くには里山があって、林や田んぼ、ため池、畑が、何百年も人の手で守られてきたんだ。でも今は、手入れされないところも多いんだよ。",
+     "visual": {
+      "type": "bars",
+      "title": "Japan's land",
+      "rows": [
+       [
+        "Forest",
+        67,
+        "#06d6a0",
+        "~67%"
+       ],
+       [
+        "Everything else",
+        33,
+        "#8d98b3",
+        "~33%"
+       ]
+      ],
+      "foot": "About 40% of it is planted (Forestry Agency)"
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "Which layer makes a tree trunk grow wider?",
+     [
+      "The bark",
+      "The heartwood",
+      "The cambium",
+      "The leaves"
+     ],
+     2,
+     "The cambium adds wood inside and phloem outside."
+    ],
+    [
+     "What pulls water up to the top of a tall tree?",
+     [
+      "A pump in the roots",
+      "Transpiration: evaporation from leaves pulls on water columns",
+      "Gravity pulling sap upward",
+      "Rain soaking in through the bark"
+     ],
+     1,
+     "Water molecules cling together, so evaporation pulls the column up."
+    ],
+    [
+     "About how tall is Hyperion, the tallest known living tree?",
+     [
+      "About 116 m",
+      "About 50 m",
+      "About 300 m",
+      "About 16 m"
+     ],
+     0,
+     "This coast redwood in California is about 116 metres tall."
+    ],
+    [
+     "Why is the age of Jōmon Sugi so uncertain?",
+     [
+      "It was planted in 1950",
+      "Its core hasn't been sampled, so estimates range widely",
+      "Cedars have no rings",
+      "It is actually a bamboo"
+     ],
+     1,
+     "Estimates run from about 2,000 to over 7,000 years."
+    ],
+    [
+     "About how much of Japan's land is forest?",
+     [
+      "About 10%",
+      "About a third",
+      "About 90%",
+      "About two-thirds"
+     ],
+     3,
+     "Around 67%, and about 40% of that forest is planted."
+    ]
+   ]
+  }
+ ]
+}

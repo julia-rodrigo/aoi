@@ -1,0 +1,254 @@
+{
+ "file": "xleft_22",
+ "agreed": [
+  {
+   "id": "reference:bl_amr:0",
+   "lesson": "bl_amr",
+   "where": "visual 7",
+   "claim": "2019 estimate 1.27 m / 2021 estimate 1.14 m / 2050 forecast 1.91 m (Directly attributable deaths per year (GRAM))",
+   "why": "The 1.27 m figure for 2019 comes from the earlier 2022 Lancet analysis (it is the figure WHO and Wikipedia quote). The 2024 Lancet GRAM study that gives 1.14 m (2021) and 1.91 m (2050) re-estimated 2019 with its own updated methods at about 1.20 m. Putting 1.27 m next to 1.14 m in one chart makes the drop look bigger than it is. On a like-for-like basis it is about 1.20 m to 1.14 m, a dip during COVID-19 that the study says was only temporary. The 1.14 m and 1.91 m figures themselves are correct.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Use the same study's numbers: '2019 (same study) 1.20 m', '2021 1.14 m', '2050 forecast 1.91 m'. Or keep 1.27 m but label it '2019 (2022 study)' so the bars aren't read as one trend.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Drop the 2019 bar, or label it '2019 (earlier 2022 study)'. Keep 2021: 1.14 m and 2050 forecast: 1.91 m (2024 GRAM study).",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Visual 7 row 1: keep label '2019 estimate' but change value 1.27 to 1.20 and the tag to '1.20 m' (same 2024 GRAM study as the other two bars). Rows 2 and 3 stay 1.14 m and 1.91 m.",
+     "fix_ja": "",
+     "why": "The 2024 Lancet GRAM paper (Naghavi et al., PMC11718157) says: 'In 2019, AMR mortality increased to 1·20 million (1·05–1·35) attributable deaths ... In 2021, 1·14 (1·00–1·28) million'. It cites 1.27 m as the earlier 2022 study's figure. So mixing 1.27 m with 1.14 m makes the drop look bigger than it was. Two checkers flagged this. The shortest correct fix is to change only the 2019 number to 1.20 m, which keeps the label short. Dropping the bar also works. The beat 7 text, its ja and quiz explanations do not mention 2019, so nothing else needs to change."
+    }
+   ]
+  },
+  {
+   "id": "official:bl_anaemia:0",
+   "lesson": "bl_anaemia",
+   "where": "beat 4",
+   "claim": "A 2021 study estimated about 1.9 billion people, roughly 1 in 4, had anaemia, mostly from low iron.",
+   "why": "The figure (1.92 billion, 24.3% of all ages) is right, but it is for the year 2021. The study (GBD 2021 Anaemia Collaborators, Lancet Haematology) came out in 2023, not 2021. Dietary iron deficiency was the top cause, so 'mostly from low iron' is fine.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "A big global study estimated that in 2021 about 1.9 billion people, roughly 1 in 4, had anaemia, mostly from low iron.",
+     "fix_ja": "世界の大きな研究では、2021年に約19億人、だいたい4人に1人が貧血で、そのおもな原因は鉄不足だと推定されているよ。",
+     "why": "Wikipedia's Anemia infobox gives 1.92 billion / 24% for 2021, citing Gardner et al., GBD 2021, Lancet Haematology 2023. So 2021 is the year of the estimate, not of the study. The figure and 'mostly from low iron' are right (iron deficiency is the leading cause). The same claim was flagged twice (also scholarly:bl_anaemia:0). Both fixes are correct, and the scholarly one (shown here) is shorter, so use it. The ja must change too, because it says '2021年の研究'. No visual or quiz uses this figure."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "A global study published in 2023 estimated that in 2021 about 1.9 billion people, roughly 1 in 4, had anaemia, mostly from low iron.",
+     "fix_ja": "2023年に発表された世界の研究では、2021年に約19億人、だいたい4人に1人が貧血で、そのおもな原因は鉄不足だと推定されているよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "A big global study estimated that in 2021 about 1.9 billion people, roughly 1 in 4, had anaemia, mostly from low iron.",
+     "fix_ja": "世界の大きな研究では、2021年に約19億人、だいたい4人に1人が貧血で、そのおもな原因は鉄不足だと推定されているよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:bl_anaemia:1",
+   "lesson": "bl_anaemia",
+   "where": "beat 8",
+   "claim": "Usually that means iron tablets for a few months",
+   "why": "The NHS says people with iron deficiency anaemia usually take iron tablets for about 6 months, with blood tests over the following months to check progress. 'A few months' sounds shorter than the usual course. The rest of the beat (an iron drip if tablets fail, B12 injections, folic acid tablets, treating bleeding, transfusion if severe) matches NHS and NHLBI.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Usually that means iron tablets for several months, iron through a drip if tablets don't work, B12 injections or folic acid tablets, and fixing any bleeding.",
+     "fix_ja": "",
+     "why": "MSD Manual (home): iron is usually continued for 6 months after blood counts return to normal. MSD professional: at least 6 months after haemoglobin is corrected. MedlinePlus: about 6 weeks to improve, then another 6 months to refill stores. So 'a few months' undersells the course. 'Several months' is shorter than the proposed '(often about 6)' and is safer, since reference sources describe 6+ months in total. The existing ja '数か月' already means 'several months', so it can stay. The visual row 'iron tablets, or a drip' is fine."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Usually that means iron tablets for several months (often about 6), iron through a drip if tablets don't work, B12 injections or folic acid tablets, and fixing any bleeding.",
+     "fix_ja": "ふつうは、鉄の飲み薬を数か月（6か月くらいのことが多い）飲んだり、飲み薬が合わなければ点滴で鉄を入れたり、B12の注射や葉酸の錠剤を使ったり、出血があればそれを治したりするんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The NHS treatment page says iron tablets are taken 'for about 6 months'. The MSD Manual (Professional) says oral iron should continue for at least 6 months after haemoglobin is back to normal, to refill iron stores. 'A few months' understates this, and 'several months (often about 6)' is supported. The shorter 'iron tablets for several months' would also be acceptable. Visual 8 ('iron tablets, or a drip') needs no change."
+    }
+   ]
+  },
+  {
+   "id": "official:bl_amr:0",
+   "lesson": "bl_amr",
+   "where": "visual 7",
+   "claim": "2019 estimate 1.27 m / 2021 estimate 1.14 m / 2050 forecast 1.91 m",
+   "why": "The 1.14 million (2021) and 1.91 million (2050) figures are both from the 2024 Lancet GRAM study. The 1.27 million (2019) figure is from an earlier 2022 study that used different methods. Put side by side as bars, they suggest deaths fell from 1.27 to 1.14 million, which the sources do not support. The 2024 study's own figure for 2019 was about 1.2 million (reports differ). The beat text itself is correct.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Use the same study's numbers: '2019 (same study) 1.20 m', '2021 1.14 m', '2050 forecast 1.91 m'. Or keep 1.27 m but label it '2019 (2022 study)' so the bars aren't read as one trend.",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Drop the 2019 bar, or label it '2019 (earlier 2022 study)'. Keep 2021: 1.14 m and 2050 forecast: 1.91 m (2024 GRAM study).",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Same as reference:bl_amr:0 (shortest): visual 7 '2019 estimate' value 1.20, tag '1.20 m'. Or drop that bar. A label like '2019 (earlier 2022 study)' is too long for a bar label.",
+     "fix_ja": "",
+     "why": "Confirmed in the 2024 GRAM paper itself: 1.20 m attributable deaths in 2019, 1.14 m in 2021, 1.91 m forecast for 2050. The study describes this as a slight dip during COVID-19. 1.27 m comes from the 2019 study published in 2022. This is a duplicate of reference:bl_amr:0. Changing the number to 1.20 m is the shortest correct fix. No beat text, ja or quiz changes are needed."
+    }
+   ]
+  },
+  {
+   "id": "scholarly:bl_anaemia:0",
+   "lesson": "bl_anaemia",
+   "where": "beat 4",
+   "claim": "A 2021 study estimated about 1.9 billion people, roughly 1 in 4, had anaemia, mostly from low iron.",
+   "why": "The GBD 2021 anaemia analysis (Gardner et al., Lancet Haematology, published 2023) estimated 1.92 billion people (24.3%) had anaemia in 2021, with dietary iron deficiency the leading cause. 2021 is the year the estimate is for, not the year of the study.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "A big global study estimated that in 2021 about 1.9 billion people, roughly 1 in 4, had anaemia, mostly from low iron.",
+     "fix_ja": "世界の大きな研究では、2021年に約19億人、だいたい4人に1人が貧血で、そのおもな原因は鉄不足だと推定されているよ。",
+     "why": "This is the same claim as official:bl_anaemia:0. Wikipedia's Anemia article: 1.92 billion / 24% in 2021, from the GBD 2021 paper published in 2023. This fix is the shorter correct one of the two, so prefer it."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "A global study published in 2023 estimated that in 2021 about 1.9 billion people, roughly 1 in 4, had anaemia, mostly from low iron.",
+     "fix_ja": "2023年に発表された世界の研究では、2021年に約19億人、だいたい4人に1人が貧血で、そのおもな原因は鉄不足だと推定されているよ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "A big global study estimated that in 2021 about 1.9 billion people, roughly 1 in 4, had anaemia, mostly from low iron.",
+     "fix_ja": "世界の大きな研究では、2021年に約19億人、だいたい4人に1人が貧血で、そのおもな原因は鉄不足だと推定されているよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:bl_anaemia:1",
+   "lesson": "bl_anaemia",
+   "where": "beat 5",
+   "claim": "vitamin B12 or folate deficiency makes red cells too large to work well, often from pernicious anaemia",
+   "why": "Pernicious anaemia causes B12 deficiency only; folate deficiency usually comes from poor diet, pregnancy, alcohol or some medicines. As worded, pernicious anaemia reads as a common cause of both. The Japanese already ties it to B12 only.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Two other common types: vitamin B12 or folate deficiency makes red cells too large to work well. Low B12 often comes from pernicious anaemia, an immune problem that blocks B12 absorption.",
+     "fix_ja": "",
+     "why": "Wikipedia (Vitamin B12 deficiency) says B12 deficiency usually comes from malabsorption, particularly the autoimmune gastritis of pernicious anaemia. Wikipedia (Folate deficiency) lists poor diet, alcohol, pregnancy, malabsorption and some medicines as the causes of folate deficiency, not pernicious anaemia. Wikipedia (Anemia) says pernicious anaemia is due to B12 deficiency. The ja already links it to B12 only, so it does not need to change. The visual row 'pernicious anaemia' under 'B12 / folate' is acceptable as a short label."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Two other common types: vitamin B12 or folate deficiency makes red cells too large to work well. Low B12 often comes from pernicious anaemia, an immune problem that blocks B12 absorption.",
+     "fix_ja": "ほかにもよくある種類が2つあるよ。ビタミンB12や葉酸が足りないと、赤血球が大きくなりすぎてうまく働けないんだ。B12不足のよくある原因は悪性貧血で、免疫のトラブルでB12が吸収できなくなる病気だよ。",
+     "why": "NHS: pernicious anaemia is the most common cause of vitamin B12 deficiency in the UK; folate deficiency has separate causes (diet, the body can't store much folate, etc.). The current ja says 'よくある原因は悪性貧血' right after mentioning both B12 and folate, so it has the same ambiguity; adding 'B12不足の' fixes it. The rest of beat 5 (anaemia of chronic disease) stays as it is. Visual 5 label 'pernicious anaemia' can stay."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Two other common types: vitamin B12 or folate deficiency makes red cells too large to work well. Low B12 often comes from pernicious anaemia, an immune problem that blocks B12 absorption.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:bl_wbc:0",
+   "lesson": "bl_wbc",
+   "where": "beat 10",
+   "claim": "about 90% of children with the commonest type are now cured",
+   "why": "Cure and five-year survival rates of about 90% for childhood acute lymphoblastic leukaemia are reported for high-income countries with full treatment (Hunger & Mullighan, NEJM 2015). Survival is much lower where treatment is limited, so a global '90%' overstates it.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "in countries with good care, about 90% of children with the commonest type are now cured.",
+     "fix_ja": "子どもにいちばん多いタイプでは、医療が整った国では今は約90％が治るんだよ。",
+     "why": "Wikipedia (Acute lymphoblastic leukemia): survival for children rose from under 10% in the 1960s to 90% in 2015 (NEJM 2015). It also says children with ALL in developed countries have a five-year survival above 80%, and 80 to 90% have a long-term complete response. These are rich-country figures, so a qualifier is needed. ALL is about 80% of childhood leukaemias, so 'the commonest type' is right. No visual or quiz uses the figure."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "in countries with good care, about 90% of children with the commonest type are now cured.",
+     "fix_ja": "子どもにいちばん多いタイプでは、医療が整った国では今は約90％が治るんだよ。",
+     "why": "MSD Manuals say about 90% of children with ALL are cured, but WHO says childhood cancer survival depends heavily on the country: over 80% are cured in high-income countries versus under 30% in many low- and middle-income countries. The qualifier makes the 90% figure accurate. The fix replaces only the clause after the semicolon in beat 10."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "in countries with good care, about 90% of children with the commonest type are now cured.",
+     "fix_ja": "子どもにいちばん多いタイプでは、医療が整った国では今は約90％が治るんだよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:bl_amr:0",
+   "lesson": "bl_amr",
+   "where": "quiz 3",
+   "claim": "Methicillin arrived in 1959; resistant strains appeared in 1961.",
+   "why": "The first MRSA isolates were found in 1960 and reported in a British study in 1961 (Jevons, BMJ 1961). Beat 5 correctly says 'reported'; 'appeared in 1961' is slightly off.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Methicillin arrived in 1959; resistant strains were reported in 1961.",
+     "fix_ja": "",
+     "why": "Wikipedia (MRSA, History): 'In 1961, the first known MRSA isolates were reported in a British study'. The isolates were collected in 1960 (Jevons, BMJ 1961). 'Reported' matches beat 5 and the visual 7 label 'First MRSA reported (UK)', which are already correct."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Methicillin arrived in 1959; resistant strains were reported in 1961.",
+     "fix_ja": "",
+     "why": "Methicillin (Celbenin) came into UK use in 1959. The first MRSA isolates were found in 1960 (July-November, at a South London hospital) and reported by Jevons in the BMJ in January 1961. 'Reported in 1961' matches beat 5 and the visual timeline row '1961 First MRSA reported (UK)'."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Methicillin arrived in 1959; resistant strains were reported in 1961.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": []
+}

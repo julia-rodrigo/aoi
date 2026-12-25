@@ -1,0 +1,286 @@
+{
+ "file": "xleft_24",
+ "agreed": [
+  {
+   "id": "reference:x_trees:2",
+   "lesson": "x_trees",
+   "where": "beat 8",
+   "claim": "Most tree roots team up with fungi called mycorrhizae",
+   "why": "Dictionaries define a mycorrhiza as the partnership (the symbiotic association of a fungus with plant roots), not the fungus itself; the fungi are 'mycorrhizal fungi'. The rest of the beat (water and minerals such as phosphorus for sugar; Karst et al. 2023 found weak evidence for 'wood wide web' claims) is confirmed. The Japanese '菌根菌' (mycorrhizal fungi) is already correct.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Most tree roots team up with fungi in partnerships called mycorrhizae",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "A mycorrhiza is the partnership between a fungus and a plant root, not the fungus itself; Merriam-Webster and OpenStax Biology agree. scholarly:x_trees:3 flagged the same claim. This reference fix is the shorter one, because it changes only the clause and keeps the rest of the beat, and it is correct. Use this one. The ja (菌根菌) and visual 8 need no change."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Most tree roots team up with fungi in partnerships called mycorrhizae: fungi bring water and minerals like phosphorus, and the tree pays in sugar. Claims of a 'wood wide web' sharing food and warnings are debated; a 2023 review led by Justine Karst found weak evidence.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:x_trees:0",
+   "lesson": "x_trees",
+   "where": "beat 3",
+   "claim": "Securely dated records now reach back nearly 14,000 years.",
+   "why": "IntCal20 (Reimer et al. 2020, Radiocarbon) and Muscheler et al. 2020 say securely (absolutely) dendro-dated tree rings go back to 12,310 cal BP; the European oak-pine master chronology is anchored to about 12,460 years. Tree-ring data reaching about 13,900-14,200 years come from floating Late Glacial sequences placed by radiocarbon wiggle-matching, so they are not securely year-dated. 'Securely dated ... nearly 14,000' mixes up the two.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Dendrochronology, or tree-ring dating, matches ring patterns between living trees, old timbers and buried logs. Year-exact records now reach back over 12,000 years, and linked older rings stretch to about 14,000. They date old buildings, check radiocarbon dates and reveal past climates.",
+     "fix_ja": "年輪年代学は、生きている木や古い木材、うもれた丸太の年輪の模様を照らし合わせる方法だよ。1年単位で年代が決まった記録は、今では1万2000年以上前までさかのぼって、さらに古い年輪をつなげると約1万4000年前までとどくんだ。古い建物の年代を調べたり、放射性炭素年代をチェックしたり、昔の気候を知ったりできるんだよ。",
+     "why": "The Wikipedia Dendrochronology lead does say 'securely dated ... 13,910 BP', which is probably where the lesson got it. But the same article's body says the fully anchored Hohenheim oak-pine chronology reaches 12,460 years and the maximum fully anchored span is 'a little over 11,000' to ~12,000+. It also quotes Bard et al. 2023: the oldest series are 'floating' and only linked 'almost absolutely' by 14C to reach about 13,900 cal BP. So 'securely dated ... nearly 14,000' runs the two together. The proposed fix is correct. This figure also appears in visual 3 (see scholarly:x_trees:1). No quiz question or explanation uses it."
+    },
+    {
+     "role": "official",
+     "vote": "fix-wrong",
+     "fix": "Year-exact records now reach back over 12,000 years.",
+     "fix_ja": "1年単位で年代が決まった記録は、今では1万2000年以上前までさかのぼるんだ。",
+     "why": "The problem is real. The fully anchored oak and pine chronology reaches 12,460 years (Friedrich et al. 2004), and IntCal20 says rings are dendro-dated to about 12,310 cal BP. The 13,910 BP figure on Wikipedia includes floating Late Glacial sequences that were placed by radiocarbon matching. The scholarly fix calls those older rings 'linked', but they are not linked ring by ring to the year-exact calendar, so that word misleads. It also rewrites the whole beat. The shortest correct fix replaces only the second sentence (fix above) and leaves the other sentences as they are. Visual 3 needs the same change (see scholarly:x_trees:1). No quiz item uses this figure."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Dendrochronology, or tree-ring dating, matches ring patterns between living trees, old timbers and buried logs. Year-exact records now reach back over 12,000 years, and linked older rings stretch to about 14,000. They date old buildings, check radiocarbon dates and reveal past climates.",
+     "fix_ja": "年輪年代学は、生きている木や古い木材、うもれた丸太の年輪の模様を照らし合わせる方法だよ。1年単位で年代が決まった記録は、今では1万2000年以上前までさかのぼって、さらに古い年輪をつなげると約1万4000年前までとどくんだ。古い建物の年代を調べたり、放射性炭素年代をチェックしたり、昔の気候を知ったりできるんだよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:x_trees:1",
+   "lesson": "x_trees",
+   "where": "visual 3",
+   "claim": "~14,000 / years of tree-ring calendar / Northern Hemisphere, securely dated",
+   "why": "Same problem as beat 3. The securely dated tree-ring calendar reaches about 12,300 years (IntCal20). The ~14,000 figure includes floating sequences placed by radiocarbon matching.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "big: '12,000+'; label: 'years of exact tree-ring calendar'; sub: 'linked older rings reach ~14,000'",
+     "fix_ja": "",
+     "why": "Same evidence as beat 3: the anchored, year-exact chronology is about 12,300-12,460 years, and the ~13,900-year figure includes floating Late Glacial series tied in by radiocarbon. The fix is right. I suggest 'exact' instead of 'year-exact' in the label to keep it shorter. Change this together with beat 3."
+    },
+    {
+     "role": "official",
+     "vote": "fix-wrong",
+     "fix": "big: '12,000+'; label: 'years of tree-ring calendar'; sub: 'Northern Hemisphere, year-exact'",
+     "fix_ja": "",
+     "why": "The label does need the same change as beat 3. The proposed sub 'linked older rings reach ~14,000' is long and has the same 'linked' problem: the floating sequences were placed by radiocarbon, not linked ring by ring. This shorter version keeps the labels short and matches the fixed beat 3."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "big: '12,000+'; label: 'years of year-exact tree-ring calendar'; sub: 'linked older rings reach ~14,000'",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:x_trees:2",
+   "lesson": "x_trees",
+   "where": "visual 4",
+   "claim": "1021 — spike dates Viking wood in Canada",
+   "why": "No radiocarbon spike happened in 1021. Kuitems et al. 2021 (Nature) found the 993 Miyake spike in wood from L'Anse aux Meadows, Newfoundland, and counted rings outward to show the trees were cut in 1021. Read in a timeline, the label suggests a spike in 1021.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Viking wood in Canada cut (found via 993 spike)",
+     "fix_ja": "",
+     "why": "Wikipedia's Dendrochronology and 993-994 carbon-14 spike articles, citing Kuitems et al. 2021 in Nature, say the 993 spike was found in the L'Anse aux Meadows wood, and counting rings showed the trees were felled in 1021. There was no spike in 1021. The proposed fix is correct; this is the same wording without 'the', to keep the label short."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "1021 — Viking wood in Canada dated to the year",
+     "fix_ja": "",
+     "why": "Kuitems et al. 2021 (Nature) found the 993 spike in wood from L'Anse aux Meadows and counted rings out to a felling year of 1021. No spike happened in 1021. The proposed fix is correct. The earlier row already shows the 993-994 spike, so a shorter label also works: '1021 — Viking wood in Canada dated to the year'. Either label is fine."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "1021 — Viking wood in Canada cut (found via the 993 spike)",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:x_trees:3",
+   "lesson": "x_trees",
+   "where": "beat 8",
+   "claim": "Most tree roots team up with fungi called mycorrhizae",
+   "why": "Textbooks (Campbell, Raven) define a mycorrhiza as the partnership between a fungus and a root, not as the fungus itself; the fungi are 'mycorrhizal fungi'. It's a small slip in wording, and the rest of the beat (minerals and water for sugar; Karst et al. 2023 found claims about common mycorrhizal networks poorly supported) is accurate. The Japanese 菌根菌 already names the fungi correctly.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Most tree roots team up with fungi in partnerships called mycorrhizae",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same claim as reference:x_trees:2, and the wording is correct. The reference fix is shorter because it changes only the first clause, so prefer that one. Both give the same text."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Most tree roots team up with fungi in partnerships called mycorrhizae: fungi bring water and minerals like phosphorus, and the tree pays in sugar. Claims of a 'wood wide web' sharing food and warnings are debated; a 2023 review led by Justine Karst found weak evidence.",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:x_trees:4",
+   "lesson": "x_trees",
+   "where": "ja 5",
+   "claim": "次の分子が根から細い道管を通って引き上げられるんだ",
+   "why": "The English says 'xylem tubes' (木部). 道管 means vessels, which flowering plants have. Conifers such as the redwood Hyperion in the next beat carry water in tracheids (仮道管) and have no vessels. So 道管 is narrower than the English and does not fit the conifer example.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "ポンプもないのに、どうやって水は木のてっぺんまで届くのかな。葉は気孔から水蒸気を出していて、これを蒸散と言うよ。水の分子はおたがいに引っぱり合っているから、1つ蒸発するたびに、次の分子が根から木部の細い管を通って引き上げられるんだ。",
+     "why": "Japanese Wikipedia (道管) says most ferns and gymnosperms have no 道管 and carry water in 仮道管 instead. English Wikipedia (Xylem) says vessels are found in angiosperms and that tracheids are the main conducting cells in most plants. So 道管 alone does not fit the redwood example. The English needs no change. The proposed fix_ja is correct, but the shortest correct version is just '木部の細い管' without the bracket, which matches the English 'xylem tubes'."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "ポンプもないのに、どうやって水は木のてっぺんまで届くのかな。葉は気孔から水蒸気を出していて、これを蒸散と言うよ。水の分子はおたがいに引っぱり合っているから、1つ蒸発するたびに、次の分子が根から木部の細い管を通って引き上げられるんだ。",
+     "why": "OpenStax Biology 2e (30.5) says water moves up in xylem 'vessels and tracheids'. Conifers such as redwoods have only tracheids. The English 'xylem tubes' is right, but 道管 (vessels) is too narrow. The proposed fix_ja is correct. A slightly shorter option is '木部の細い管' without the parenthesis; that version is in fix_ja here. Either is fine. The English needs no change."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Water molecules cling together, so each one that evaporates pulls the next up thin xylem tubes from the roots.",
+     "fix_ja": "ポンプもないのに、どうやって水は木のてっぺんまで届くのかな。葉は気孔から水蒸気を出していて、これを蒸散と言うよ。水の分子はおたがいに引っぱり合っているから、1つ蒸発するたびに、次の分子が根から木部の細い管（道管や仮道管）を通って引き上げられるんだ。",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": [
+  {
+   "id": "reference:x_photosyn:0",
+   "lesson": "x_photosyn",
+   "where": "beat 10",
+   "claim": "One tiny cyanobacterium, Prochlorococcus, makes a big share: estimates range from about 5 to 20 percent.",
+   "why": "Reference sources do not agree on the range. Wikipedia's Prochlorococcus article (citing Johnson et al. 2006, Science) gives an estimated 13-48% of global photosynthetic oxygen production, and the often-quoted NOAA figure is 'up to 20%'. A 5-20% range is not confirmed by any of my sources. Saying that estimates vary widely is safe; the other claims in this beat (ocean phytoplankton make about half or more of Earth's oxygen) are confirmed.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "One tiny cyanobacterium, Prochlorococcus, makes a big share on its own, though estimates of how much vary widely.",
+     "fix_ja": "プロクロロコッカスというとても小さなシアノバクテリアだけでも大きな割合をしめているけど、どれくらいかは推定によって大きくちがうんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "NOAA's Ocean Service says Prochlorococcus makes 'up to 20%' of the oxygen in the biosphere, and the Smithsonian Ocean portal says about 20 percent. The 13-48% figure (Johnson et al. 2006, cited on Wikipedia) is much higher. None of these sources gives a lower bound of 5 percent. Saying the estimates vary widely is safe, and the reference fix and fix_ja are correct. The beat's 'roughly half from the ocean' matches NOAA, so visual 10 (~half/~half) needs no change. No quiz item uses this figure."
+    },
+    {
+     "role": "scholarly",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The 5-20% range matches expert sources. Flombaum et al. 2013 (PNAS) put Prochlorococcus at about 8.5% of ocean net primary production. The ocean makes about half of global production, so that is roughly 4-5% of the world total. MIT's climate portal and Penny Chisholm (via PBS) give about 5% (5-10%). NPR/Chisholm and the Natural History Museum give the often-quoted 'up to 20%'. Wikipedia's 13-48% comes from regional production in nutrient-poor waters, not the global share. The beat can stay as it is. If editors still want a change, the reference fix ('estimates vary widely') is correct but vaguer. Only the beat is affected: the visual shows ocean vs land only, and no quiz uses the figure."
+    }
+   ]
+  },
+  {
+   "id": "reference:x_trees:0",
+   "lesson": "x_trees",
+   "where": "beat 7",
+   "claim": "A Great Basin bristlecone pine in California, nicknamed Methuselah, is over 4,800 years old by ring count.",
+   "why": "Wikipedia's Methuselah article gives 4,858 years, based on Schulman's 1957 ring count (4,789 years then), but says this is disputed: dendrochronologist Matthew Salzer could not reproduce Schulman's count because a core is missing, and his estimate is about 4,669 years. So 'over 4,800 by ring count' is one count, not a settled figure.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "A Great Basin bristlecone pine in California, nicknamed Methuselah, is roughly 4,700 to 4,850 years old by ring count.",
+     "fix_ja": "カリフォルニアにあるメトセラというあだ名のブリッスルコーンパインは、年輪を数えると、およそ4700歳から4850歳なんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The tree's custodian, the US Forest Service, uses Schulman's 1957 crossdated core: 4,789 rings when sampled in 1957. That makes the tree about 4,858 years old in 2026, so 'over 4,800 years old by ring count' describes that count correctly. Salzer's lower estimate of about 4,669 is an unpublished note that Wikipedia cites; he could not repeat the count because a core is missing. That does not overturn the official figure. The range '4,700 to 4,850' is also wrong at the top end, because the ring count now gives about 4,858. If editors want a hedge anyway, use 'about 4,800 years old by ring count' and change visual 7 to '~4,800 years old'."
+    },
+    {
+     "role": "scholarly",
+     "vote": "fix-wrong",
+     "fix": "A Great Basin bristlecone pine in California, nicknamed Methuselah, is over 4,500 years old by ring count, and some counts say over 4,800.",
+     "fix_ja": "カリフォルニアにあるメトセラというあだ名のブリッスルコーンパインは、年輪を数えると4500歳以上で、4800歳をこえるという数え方もあるんだ。",
+     "why": "The claim really is unclear, but the proposed lower bound of 4,700 is not supported. Schulman himself estimated 'near 4,600 years' (Smithsonian Books excerpt). Harlan dated the innermost ring on the core to 2491 BCE, which is about 4,515 years. Salzer's recount gives about 4,600-4,669 years. The 4,789-ring (now about 4,858) figure is one count that cannot be checked because a core is missing. 'Over 4,500 by ring count' fits every source. The visual 7 card needs the same change (see the next answer). No quiz question or explanation mentions Methuselah."
+    }
+   ]
+  },
+  {
+   "id": "reference:x_trees:1",
+   "lesson": "x_trees",
+   "where": "visual 7",
+   "claim": "4,800+ years old",
+   "why": "Same as beat 7: 4,858 comes from Schulman's 1957 count; a later recount estimate by Salzer is about 4,669 years.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "about 4,700-4,850 years old",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "disagree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same reason as reference:x_trees:0. The Forest Service's 1957 count of 4,789 rings makes the tree about 4,858 years old now, so '4,800+ years old' is supported. Change this label only if beat 7 is changed; the short option would be '~4,800 years old'."
+    },
+    {
+     "role": "scholarly",
+     "vote": "fix-wrong",
+     "fix": "4,500+ years old",
+     "fix_ja": "",
+     "why": "Same reason as beat 7. Ring-count estimates run from about 4,515 (Harlan's innermost-ring date), through about 4,600-4,669 (Schulman's own estimate and Salzer's recount), up to about 4,858 (the 4,789-ring count from 1957). '4,500+ years old' is short and fits all of them. '4,700-4,850' leaves out the lower counts. This must match the beat 7 fix."
+    }
+   ]
+  }
+ ]
+}

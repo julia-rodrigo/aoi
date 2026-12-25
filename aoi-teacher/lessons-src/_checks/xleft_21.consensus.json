@@ -1,0 +1,254 @@
+{
+ "file": "xleft_21",
+ "agreed": [
+  {
+   "id": "reference:x_crypto:0",
+   "lesson": "x_crypto",
+   "where": "beat 7",
+   "claim": "Signal and WhatsApp use the Signal Protocol, and LINE has turned it on by default since July 2016.",
+   "why": "The date checks out: LINE switched end-to-end encryption on by default in July 2016 (opt-in since October 2015). But 'it' reads as if LINE uses the Signal Protocol. LINE uses its own protocol, Letter Sealing (ECDH-based). LINE's 2021 statement, quoted on en/ja Wikipedia, also says Letter Sealing covers text messages and one-to-one calls, while images and videos are only encrypted in transit. It does not work if the person you send to has turned it off.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Signal and WhatsApp use the Signal Protocol. LINE uses its own system, Letter Sealing, switched on by default since July 2016 for text chats and calls.",
+     "fix_ja": "シグナルやワッツアップは、シグナル・プロトコルを使っているよ。ラインは、自分たちで作った「レターシーリング」っていうしくみを、2016年7月から最初からオンにしていて、文字のトークや通話を守っているんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Signal and WhatsApp use the Signal Protocol. LINE uses its own system, Letter Sealing, and has had it on by default since July 2016.",
+     "fix_ja": "シグナルやワッツアップはシグナル・プロトコルを使っているよ。ラインは自分たちで作った「レターシーリング」っていうしくみを使っていて、2016年7月から最初からオンになっているんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "The app's servers | can't read it, but may see who and when",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:x_crypto:0",
+   "lesson": "x_crypto",
+   "where": "beat 7",
+   "claim": "Signal and WhatsApp use the Signal Protocol, and LINE has turned it on by default since July 2016.",
+   "why": "The July 2016 date is right: LINE made its end-to-end encryption the default that month (group chats on 5 July, 1-to-1 calls on 26 July). But LINE does not use the Signal Protocol. LY Corporation's encryption reports and whitepaper say LINE uses its own protocol, called Letter Sealing. In the English, 'it' could mean the Signal Protocol, and the Japanese 'ラインも' reads as if LINE uses it too. (lycorp.co.jp and linecorp.com could not be fetched from here, so their wording comes from search results and from the ja.wikipedia article that cites LINE's help centre.)",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Signal and WhatsApp use the Signal Protocol. LINE uses its own system, Letter Sealing, switched on by default since July 2016 for text chats and calls.",
+     "fix_ja": "シグナルやワッツアップは、シグナル・プロトコルを使っているよ。ラインは、自分たちで作った「レターシーリング」っていうしくみを、2016年7月から最初からオンにしていて、文字のトークや通話を守っているんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Signal and WhatsApp use the Signal Protocol. LINE uses its own system, Letter Sealing, and has had it on by default since July 2016.",
+     "fix_ja": "シグナルやワッツアップはシグナル・プロトコルを使っているよ。ラインは自分たちで作った「レターシーリング」っていうしくみを使っていて、2016年7月から最初からオンになっているんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "The app's servers | can't read it, but may see who and when",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:x_ailearn:0",
+   "lesson": "x_ailearn",
+   "where": "beat 5",
+   "claim": "The network makes a guess, checks how wrong it was, then nudges millions of weights a tiny bit to do better next time. Repeat this billions of times, and the patterns slowly appear.",
+   "why": "In standard training (minibatch stochastic gradient descent, as in Goodfellow et al.), the weights are nudged once per batch of many examples, not once per guess. Big models make billions or trillions of individual predictions, but the guess-check-adjust loop described here runs roughly hundreds of thousands to about a million times (GPT-3: about 300 billion tokens in batches of about 3.2 million tokens, so roughly 100,000 updates). Also, big models have billions of weights (GPT-3 has 175 billion), so 'millions' undersells it. The idea is right; the numbers attached to the loop are off.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia's SGD article: weights are updated once per mini-batch of many samples, so the guess-check-adjust update runs far fewer than billions of times (about 10^5 to 10^6 steps for big models). GPT-3 has 175 billion parameters, so 'millions' undersells big models. The fix is correct. The same change is needed in visual 5 row 4 (see scholarly:x_ailearn:1). No quiz explanation uses the figure."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Training is a loop. The network makes guesses, checks how wrong they were, then nudges millions or even billions of weights a tiny bit to do better next time. Repeat this over and over, and the patterns slowly appear.",
+     "fix_ja": "訓練は、くり返しなんだ。ネットワークが答えを予想して、どれくらいまちがえたかを調べて、次はもっとうまくいくように、何百万、ときには何十億もの重みをほんの少しずつ調整するよ。これを何度も何度もくり返すと、だんだんパターンが見えてくるんだ。",
+     "why": "Agree: in standard minibatch training the weights are updated once per batch, so the guess-check-adjust loop runs far fewer than billions of times (GPT-3: about 300 billion tokens in batches of about 3.2 million tokens, roughly 100,000 updates), though the total number of individual predictions does reach billions. 'Millions of weights' is not wrong, just a lower bound (GPT-3 has 175 billion). The proposed fix is correct; the slightly shorter wording above keeps the original sentence shape. The visual 5 row '4. Repeat | billions of times' must change too (see scholarly:x_ailearn:1). No quiz explanation mentions the figure."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Training is a loop. The network makes guesses, checks how wrong they were, then nudges its weights (millions, or even billions of them) a tiny bit to do better next time. Repeat this over and over, and the patterns slowly appear.",
+     "fix_ja": "訓練は、くり返しなんだ。ネットワークが答えを予想して、どれくらいまちがえたかを調べて、次はもっとうまくいくように、重みをほんの少しずつ調整するよ。重みの数は何百万、大きなモデルだと何十億以上にもなるんだ。これを何度も何度もくり返すと、だんだんパターンが見えてくるんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:x_ailearn:1",
+   "lesson": "x_ailearn",
+   "where": "visual 5",
+   "claim": "4. Repeat | billions of times",
+   "why": "Same issue as beat 5: the guess-check-adjust step (one weight update per batch) is repeated far fewer than billions of times, typically hundreds of thousands to about a million times even for very large models.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same reason as beat 5. 'again and again' is short and matches the corrected beat ('over and over')."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "4. Repeat | again and again",
+     "fix_ja": "",
+     "why": "Follows from the beat 5 flag: the update step is repeated hundreds of thousands to about a million times, not billions. 'again and again' is short and correct, and matches the beat 5 fix ('over and over')."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "4. Repeat | again and again",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:x_crypto:0",
+   "lesson": "x_crypto",
+   "where": "beat 5",
+   "claim": "RSA ... rests on a simple fact: multiplying two huge prime numbers is easy, but splitting the result back into those primes would take ordinary computers far too long.",
+   "why": "That factoring is hard is not a proven fact. It is an unproven assumption: nobody knows a fast classical method, but nobody has proved one cannot exist (Katz & Lindell treat it as the 'factoring assumption'). RSA's security is also only 'related to' factoring; whether breaking RSA is exactly as hard as factoring is still an open question. Calling it a 'simple fact' overstates this, and it sits oddly next to beat 10, where a quantum computer could do the splitting. The 61 x 53 = 3233 example and 'primes hundreds of digits long' are correct.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia's RSA article: 'The security of RSA is related to the difficulty of factoring ... Whether it is as difficult as the factoring problem is an open question.' Factoring being hard is an assumption, not a proven 'simple fact'. The fix ('nobody knows a fast way') is accurate. Visual 5 (61 x 53 = 3233, 'primes hundreds of digits long') is correct and needs no change."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "RSA, named after Rivest, Shamir and Adleman, rests on a one-way puzzle: multiplying two huge prime numbers is easy, but nobody knows a fast way for ordinary computers to split the result back into those primes.",
+     "fix_ja": "RSAは、リベスト、シャミア、エーデルマンの3人の名前からついたよ。しくみのもとは、一方通行のパズルなんだ。2つの大きな素数をかけるのはかんたんだけど、その答えを元の素数に分ける速い方法は、ふつうのコンピューターではだれも知らないんだよ。",
+     "why": "Agree, mildly: with every known classical method, factoring 2048-bit-and-larger RSA moduli is infeasible, so the practical point is right. But it is an unproven hardness assumption, not a 'simple fact', and RSA's security is only known to rest on factoring, not proven equal to it. The fix is accurate and about the same length. The visual ('RSA's one-way trick', 61 x 53 = 3233) already matches the fix and needs no change."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "RSA, named after Rivest, Shamir and Adleman, rests on a one-way puzzle: multiplying two huge prime numbers is easy, but nobody knows a fast way for ordinary computers to split the result back into those primes.",
+     "fix_ja": "RSAは、リベスト、シャミア、エーデルマンの3人の名前からついたよ。しくみのもとは、一方通行のパズルなんだ。2つの大きな素数をかけるのはかんたんだけど、その答えを元の素数に分ける速い方法は、ふつうのコンピューターではだれも知らないんだよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:x_crypto:1",
+   "lesson": "x_crypto",
+   "where": "beat 6",
+   "claim": "then encrypts everything with a fast cipher like AES",
+   "why": "HTTPS encrypts the page content, the full URL path, form data, headers and cookies, but not everything. The server's IP address and port, and often the site's domain name (through DNS and the TLS Server Name Indication), stay visible to anyone watching the network. So 'everything' overstates what HTTPS hides; an eavesdropper can usually tell which site you visit, just not what you do there. The rest of the beat (certificate check, public-key key agreement, then a symmetric cipher; padlock does not mean honest) is correct.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia's HTTPS article: the URL, headers and cookies are encrypted, 'However, because website addresses and port numbers are necessarily part of the underlying TCP/IP protocols, HTTPS cannot protect their disclosure.' SNI also sends the hostname before encryption. So 'everything' overstates it. The fix ('the pages and what you send') is correct. Visual 6 and quiz 3 do not say 'everything' and need no change."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "HTTPS uses TLS: your browser checks the site's certificate, agrees a fresh key with public-key maths, then encrypts the pages and what you send with a fast cipher like AES. The padlock means a private connection, not an honest site: scam sites have padlocks too.",
+     "fix_ja": "HTTPSは、TLSっていうしくみを使っているよ。ブラウザはサイトの証明書を確かめて、公開鍵の数学で新しいカギを決めて、そのあとはAESみたいな速い暗号で、ページの中身や送るデータを暗号化するんだ。かぎのマークは、通信がひみつに守られているってことで、サイトが正直だって意味じゃないよ。詐欺サイトにも、かぎのマークはあるんだ。",
+     "why": "Agree: TLS encrypts the HTTP messages (pages, URL path, form data, cookies), but the server IP address stays visible and the domain name is normally visible in the cleartext SNI of the ClientHello and in plain DNS lookups, unless Encrypted Client Hello and encrypted DNS are used. Swapping 'everything' for 'the pages and what you send' is the smallest correct change. Visual 6 ('encrypted connection') and quiz 3 are fine as they are."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "HTTPS uses TLS: your browser checks the site's certificate, agrees a fresh key with public-key maths, then encrypts the pages and what you send with a fast cipher like AES. The padlock means a private connection, not an honest site: scam sites have padlocks too.",
+     "fix_ja": "HTTPSは、TLSっていうしくみを使っているよ。ブラウザはサイトの証明書を確かめて、公開鍵の数学で新しいカギを決めて、そのあとはAESみたいな速い暗号で、ページの中身や送るデータを暗号化するんだ。かぎのマークは、通信がひみつに守られているってことで、サイトが正直だって意味じゃないよ。詐欺サイトにも、かぎのマークはあるんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:x_crypto:2",
+   "lesson": "x_crypto",
+   "where": "visual 7",
+   "claim": "The app's servers | see only scrambled data",
+   "why": "End-to-end encryption hides the message content from the servers, but not the metadata. The Signal Protocol 'does not prevent a company from retaining information about when and with whom users communicate', and WhatsApp hands such metadata (contacts, account information) to police on request. So the servers see more than scrambled data: they usually see who is messaging whom and when. The beat text ('even the app company can't read it') is correct; adding 'though it may still see who you talk to and when' would make the point clearer.",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Signal and WhatsApp use the Signal Protocol. LINE uses its own system, Letter Sealing, switched on by default since July 2016 for text chats and calls.",
+     "fix_ja": "シグナルやワッツアップは、シグナル・プロトコルを使っているよ。ラインは、自分たちで作った「レターシーリング」っていうしくみを、2016年7月から最初からオンにしていて、文字のトークや通話を守っているんだ。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Signal and WhatsApp use the Signal Protocol. LINE uses its own system, Letter Sealing, and has had it on by default since July 2016.",
+     "fix_ja": "シグナルやワッツアップはシグナル・プロトコルを使っているよ。ラインは自分たちで作った「レターシーリング」っていうしくみを使っていて、2016年7月から最初からオンになっているんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "The app's servers | can't read it, but may see who and when",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:x_crypto:3",
+   "lesson": "x_crypto",
+   "where": "visual 8",
+   "claim": "# one letter changed, a totally new hash",
+   "why": "The demo changes 'cat123' to 'cat124', which changes a digit, not a letter. The hashes shown are correct (SHA-256 of 'cat123' starts 36515a322efde414, of 'cat124' starts 799875b5bd373fec, checked by running sha256sum).",
+   "verdict": "wrong",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "'cat123' and 'cat124' differ in a digit, not a letter. The hashes shown are correct (checked locally with sha256sum: 36515a322efde414..., 799875b5bd373fec...). 'one character changed' is the shortest correct fix."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "# one digit changed, a totally new hash",
+     "fix_ja": "",
+     "why": "Agree: 'cat123' to 'cat124' changes a digit, not a letter. I re-ran sha256sum and both hashes shown are correct (36515a322efde414..., 799875b5bd373fec...). 'one character changed' is right; 'one digit changed' is shorter and more exact, so prefer it for this short terminal label."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "# one character changed, a totally new hash",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": []
+}

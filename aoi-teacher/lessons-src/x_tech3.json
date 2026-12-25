@@ -13,60 +13,323 @@
     {
      "text": "Normal programs follow rules that people write by hand. Machine learning flips this around: you show the computer thousands of examples, like photos labelled 'cat' or 'dog', and it finds the patterns by itself.",
      "ja": "ふつうのプログラムは、人が手で書いたルールにしたがって動くよ。機械学習はその逆なんだ。「ネコ」や「イヌ」って名前のついた写真みたいな例を何千枚も見せると、コンピューターが自分でパターンを見つけるんだよ。",
-     "visual": {"type": "vs", "t1": "Rules by hand", "l1": ["A person writes steps", "if X, then do Y", "breaks on surprises"], "t2": "Machine learning", "l2": ["Learns from examples", "finds its own patterns", "gets better with data"]}
+     "visual": {
+      "type": "vs",
+      "t1": "Rules by hand",
+      "l1": [
+       "A person writes steps",
+       "if X, then do Y",
+       "breaks on surprises"
+      ],
+      "t2": "Machine learning",
+      "l2": [
+       "Learns from examples",
+       "finds its own patterns",
+       "gets better with data"
+      ]
+     }
     },
     {
      "text": "The idea is older than you might think. In 1958 Frank Rosenblatt described the perceptron, an early neural network. In 1959 Arthur Samuel of IBM coined the term 'machine learning', with a checkers program that improved by playing.",
      "ja": "このアイデアは、思ったより古いんだ。1958年、フランク・ローゼンブラットが、初期のニューラルネットワークのパーセプトロンを発表したよ。1959年には、IBMのアーサー・サミュエルが「機械学習」という言葉を作ったんだ。彼のチェッカーのプログラムは、対戦するたびに強くなったんだよ。",
-     "visual": {"type": "time", "rows": [["1958", "Rosenblatt's perceptron"], ["1959", "Samuel names 'machine learning'"], ["2017", "the transformer design"], ["2022", "ChatGPT launches (30 Nov)"], ["2024", "Nobel prizes for AI research"]]}
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "1958",
+        "Rosenblatt's perceptron"
+       ],
+       [
+        "1959",
+        "Samuel names 'machine learning'"
+       ],
+       [
+        "2017",
+        "the transformer design"
+       ],
+       [
+        "2022",
+        "ChatGPT launches (30 Nov)"
+       ],
+       [
+        "2024",
+        "Nobel prizes for AI research"
+       ]
+      ]
+     }
     },
     {
      "text": "The examples are called training data. The more varied and accurate they are, the better the model learns. If the data has mistakes or gaps, the model learns those too. Programmers call this 'garbage in, garbage out'.",
      "ja": "この例のことを、訓練データっていうよ。データがいろいろで正確なほど、モデルはよく学べるんだ。でもデータにまちがいや抜けがあると、モデルはそれもそのまま覚えてしまうよ。プログラマーはこれを「ゴミを入れれば、ゴミが出てくる」って言うんだ。",
-     "visual": {"type": "steps", "title": "Good training data is...", "rows": [["Large", "many thousands of examples", "#5cc8ff"], ["Varied", "different people, places, cases", "#06d6a0"], ["Accurate", "correct labels", "#ffd166"], ["Fair", "no group left out", "#ff9ecf"]]}
+     "visual": {
+      "type": "steps",
+      "title": "Good training data is...",
+      "rows": [
+       [
+        "Large",
+        "many thousands of examples",
+        "#5cc8ff"
+       ],
+       [
+        "Varied",
+        "different people, places, cases",
+        "#06d6a0"
+       ],
+       [
+        "Accurate",
+        "correct labels",
+        "#ffd166"
+       ],
+       [
+        "Fair",
+        "no group left out",
+        "#ff9ecf"
+       ]
+      ]
+     }
     },
     {
      "text": "Many models are neural networks, loosely inspired by the brain. Layers of simple 'neurons' pass numbers along, and each connection has a strength called a weight. Your brain has about 86 billion real neurons, and works very differently.",
      "ja": "多くのモデルは、ニューラルネットワークっていう、脳をゆるくまねたしくみなんだ。かんたんな「ニューロン」が層になって、数字を次へ次へと渡していくよ。つながり1本1本には、重みっていう強さがあるんだ。きみの脳には本物のニューロンが約860億個あって、しくみはずっとちがうんだよ。",
-     "visual": {"type": "steps", "title": "Inside a neural network", "rows": [["Input layer", "pixels, words or numbers in", "#5cc8ff"], ["Hidden layers", "simple, then bigger patterns", "#b9a4ff"], ["Weights", "strength of each connection", "#ffd166"], ["Output layer", "the answer: 'cat' 92%", "#06d6a0"]]}
+     "visual": {
+      "type": "steps",
+      "title": "Inside a neural network",
+      "rows": [
+       [
+        "Input layer",
+        "pixels, words or numbers in",
+        "#5cc8ff"
+       ],
+       [
+        "Hidden layers",
+        "simple, then bigger patterns",
+        "#b9a4ff"
+       ],
+       [
+        "Weights",
+        "strength of each connection",
+        "#ffd166"
+       ],
+       [
+        "Output layer",
+        "the answer: 'cat' 92%",
+        "#06d6a0"
+       ]
+      ]
+     }
     },
     {
-     "text": "Training is a loop. The network makes a guess, checks how wrong it was, then nudges millions of weights a tiny bit to do better next time. Repeat this billions of times, and the patterns slowly appear.",
-     "ja": "訓練は、くり返しなんだ。ネットワークが答えを予想して、どれくらいまちがえたかを調べて、次はもっとうまくいくように、何百万もの重みをほんの少しずつ調整するよ。これを何十億回もくり返すと、だんだんパターンが見えてくるんだ。",
-     "visual": {"type": "steps", "title": "One training step", "rows": [["1. Guess", "'dog'?", "#5cc8ff"], ["2. Check", "the label says 'cat'", "#ef476f"], ["3. Adjust", "nudge the weights", "#ffd166"], ["4. Repeat", "billions of times", "#06d6a0"]]}
+     "text": "Training is a loop. The network makes guesses, checks how wrong they were, then nudges millions or even billions of weights a tiny bit to do better next time. Repeat this over and over, and the patterns slowly appear.",
+     "ja": "訓練は、くり返しなんだ。ネットワークが答えを予想して、どれくらいまちがえたかを調べて、次はもっとうまくいくように、何百万、ときには何十億もの重みをほんの少しずつ調整するよ。これを何度も何度もくり返すと、だんだんパターンが見えてくるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "One training step",
+      "rows": [
+       [
+        "1. Guess",
+        "'dog'?",
+        "#5cc8ff"
+       ],
+       [
+        "2. Check",
+        "the label says 'cat'",
+        "#ef476f"
+       ],
+       [
+        "3. Adjust",
+        "nudge the weights",
+        "#ffd166"
+       ],
+       [
+        "4. Repeat",
+        "again and again",
+        "#06d6a0"
+       ]
+      ]
+     }
     },
     {
      "text": "Training a big model takes huge amounts of computing, often thousands of GPUs for weeks. Using it afterwards, called inference, is quick. A finished model usually stays the same while you chat; it learns more only when its makers train it again.",
      "ja": "大きなモデルの訓練には、ものすごい量の計算が必要で、何千台ものGPUで何週間もかかることがよくあるよ。できあがったモデルを使うことは推論っていって、こっちはすぐ終わるんだ。完成したモデルは、ふつうはおしゃべりしている間は変わらなくて、作った人がもう一度訓練したときだけ、新しく学ぶんだよ。",
-     "visual": {"type": "vs", "t1": "Training", "l1": ["learns from data", "slow and costly", "done by the makers"], "t2": "Inference", "l2": ["answers your question", "fast, in seconds", "model stays fixed"]}
+     "visual": {
+      "type": "vs",
+      "t1": "Training",
+      "l1": [
+       "learns from data",
+       "slow and costly",
+       "done by the makers"
+      ],
+      "t2": "Inference",
+      "l2": [
+       "answers your question",
+       "fast, in seconds",
+       "model stays fixed"
+      ]
+     }
     },
     {
      "text": "Large language models, or LLMs, are trained on huge amounts of text to predict the next token, a word or piece of a word. Most use the transformer design from 2017. Writing a reply means predicting token after token.",
      "ja": "大規模言語モデル、つまりLLMは、ものすごい量の文章で訓練されて、次のトークンを予想するんだ。トークンは、単語や単語のかけらのことだよ。ほとんどのLLMは、2017年に発表されたトランスフォーマーっていう設計を使っているんだ。返事を書くっていうのは、トークンを1つずつ予想していくことなんだよ。",
-     "visual": {"type": "bars", "title": "'The cat sat on the ...'", "rows": [["mat", 55, "#06d6a0", "55%"], ["floor", 20, "#5cc8ff", "20%"], ["sofa", 15, "#ffd166", "15%"], ["moon", 1, "#8d98b3", "1%"]], "foot": "Made-up odds, just to show the idea"}
+     "visual": {
+      "type": "bars",
+      "title": "'The cat sat on the ...'",
+      "rows": [
+       [
+        "mat",
+        55,
+        "#06d6a0",
+        "55%"
+       ],
+       [
+        "floor",
+        20,
+        "#5cc8ff",
+        "20%"
+       ],
+       [
+        "sofa",
+        15,
+        "#ffd166",
+        "15%"
+       ],
+       [
+        "moon",
+        1,
+        "#8d98b3",
+        "1%"
+       ]
+      ],
+      "foot": "Made-up odds, just to show the idea"
+     }
     },
     {
      "text": "An LLM predicts likely words, so it can sound sure and still be wrong. These mistakes are called hallucinations. In 2023, lawyers in New York were fined $5,000 for citing court cases ChatGPT had invented. Check anything important.",
      "ja": "LLMは、ありそうな言葉を予想しているだけだから、自信たっぷりなのに、まちがっていることがあるんだ。こういうまちがいを、ハルシネーションっていうよ。2023年には、ニューヨークの弁護士たちが、チャットGPTがでっちあげた裁判の例を書類に使って、5000ドルの罰金を受けたんだ。大事なことは、かならず確かめようね。",
-     "visual": {"type": "stat", "big": "$5,000", "label": "fine for citing fake AI-made cases", "sub": "New York, USA, 2023 (Mata v. Avianca)", "emo": "⚖️", "col": "#ef476f"}
+     "visual": {
+      "type": "stat",
+      "big": "$5,000",
+      "label": "fine for citing fake AI-made cases",
+      "sub": "New York, USA, 2023 (Mata v. Avianca)",
+      "emo": "⚖️",
+      "col": "#ef476f"
+     }
     },
     {
      "text": "AI can also copy unfairness hidden in its data. A 2018 study by Joy Buolamwini and Timnit Gebru found commercial systems guessing gender from faces were wrong up to about 35% of the time for darker-skinned women, but under 1% for lighter-skinned men.",
      "ja": "AIは、データにかくれた不公平まで、まねしてしまうことがあるんだ。2018年、ジョイ・ブオラムウィニとティムニット・ゲブルの研究で、顔から性別を当てる商用のシステムは、肌の色が濃い女性だと最大で約35%もまちがえたのに、肌の色が薄い男性では1%未満だったってわかったんだよ。",
-     "visual": {"type": "bars", "title": "Error rates, 2018 study", "rows": [["Darker-skinned women", 35, "#ef476f", "up to ~35%"], ["Lighter-skinned men", 1, "#06d6a0", "under 1%"]], "foot": "More varied training data helps fix this"}
+     "visual": {
+      "type": "bars",
+      "title": "Error rates, 2018 study",
+      "rows": [
+       [
+        "Darker-skinned women",
+        35,
+        "#ef476f",
+        "up to ~35%"
+       ],
+       [
+        "Lighter-skinned men",
+        1,
+        "#06d6a0",
+        "under 1%"
+       ]
+      ],
+      "foot": "More varied training data helps fix this"
+     }
     },
     {
      "text": "Keep a calm, balanced view. AI research won two 2024 Nobel prizes: physics for neural network pioneers John Hopfield and Geoffrey Hinton, and chemistry partly for AlphaFold, which predicts protein shapes. New rules include the EU's AI Act (2024) and Japan's AI Promotion Act (2025).",
      "ja": "落ち着いて、バランスよく見ようね。2024年には、AIの研究が2つのノーベル賞に選ばれたんだ。物理学賞はニューラルネットワークの先駆者、ジョン・ホップフィールドとジェフリー・ヒントン。化学賞の一部は、タンパク質の形を予想するアルファフォールドだよ。ルールづくりも進んでいて、EUのAI法は2024年、日本のAI推進法は2025年にできたんだ。",
-     "visual": {"type": "cards", "list": [{"name": "Physics 2024", "e": "🧠", "facts": ["Hopfield & Hinton", "neural networks"], "c": "#b9a4ff"}, {"name": "Chemistry 2024", "e": "🧬", "facts": ["Hassabis & Jumper", "AlphaFold proteins"], "c": "#06d6a0"}, {"name": "New rules", "e": "📜", "facts": ["EU AI Act, 2024", "Japan AI Act, 2025"], "c": "#ffd166"}]}
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Physics 2024",
+        "e": "🧠",
+        "facts": [
+         "Hopfield & Hinton",
+         "neural networks"
+        ],
+        "c": "#b9a4ff"
+       },
+       {
+        "name": "Chemistry 2024",
+        "e": "🧬",
+        "facts": [
+         "Hassabis & Jumper",
+         "AlphaFold proteins"
+        ],
+        "c": "#06d6a0"
+       },
+       {
+        "name": "New rules",
+        "e": "📜",
+        "facts": [
+         "EU AI Act, 2024",
+         "Japan AI Act, 2025"
+        ],
+        "c": "#ffd166"
+       }
+      ]
+     }
     }
    ],
    "quiz": [
-    ["How is machine learning different from a normal program?", ["It runs only on phones", "It learns patterns from examples", "It never makes mistakes", "It only follows rules typed in by hand"], 1, "You show it examples and it finds the patterns itself."],
-    ["What does a large language model learn to predict?", ["Tomorrow's weather", "Your password", "The next token in a text", "Lottery numbers"], 2, "A token is a word or a piece of a word."],
-    ["What is an AI 'hallucination'?", ["A confident answer that is false", "A picture drawn by AI", "A computer virus", "A very slow answer"], 0, "That's why you check important facts."],
-    ["Who coined the term 'machine learning' in 1959?", ["Arthur Samuel", "Geoffrey Hinton", "Frank Rosenblatt", "Joy Buolamwini"], 0, "Samuel worked at IBM on a checkers program."],
-    ["Where does bias in AI often come from?", ["Typing too fast", "The colour of the screen", "Using too much electricity", "Gaps and unfairness in its training data"], 3, "A model learns whatever is in its data, unfairness included."]
+    [
+     "How is machine learning different from a normal program?",
+     [
+      "It runs only on phones",
+      "It learns patterns from examples",
+      "It never makes mistakes",
+      "It only follows rules typed in by hand"
+     ],
+     1,
+     "You show it examples and it finds the patterns itself."
+    ],
+    [
+     "What does a large language model learn to predict?",
+     [
+      "Tomorrow's weather",
+      "Your password",
+      "The next token in a text",
+      "Lottery numbers"
+     ],
+     2,
+     "A token is a word or a piece of a word."
+    ],
+    [
+     "What is an AI 'hallucination'?",
+     [
+      "A confident answer that is false",
+      "A picture drawn by AI",
+      "A computer virus",
+      "A very slow answer"
+     ],
+     0,
+     "That's why you check important facts."
+    ],
+    [
+     "Who coined the term 'machine learning' in 1959?",
+     [
+      "Arthur Samuel",
+      "Geoffrey Hinton",
+      "Frank Rosenblatt",
+      "Joy Buolamwini"
+     ],
+     0,
+     "Samuel worked at IBM on a checkers program."
+    ],
+    [
+     "Where does bias in AI often come from?",
+     [
+      "Typing too fast",
+      "The colour of the screen",
+      "Using too much electricity",
+      "Gaps and unfairness in its training data"
+     ],
+     3,
+     "A model learns whatever is in its data, unfairness included."
+    ]
    ]
   },
   {
@@ -80,60 +343,333 @@
     {
      "text": "Length beats tricks. A long passphrase, like three random words, is stronger and easier to remember than a short jumble. The UK's NCSC suggests this, and US guidance from NIST (2025) says to change passwords only after a leak.",
      "ja": "パスワードは、ややこしさより長さが大事なんだ。ランダムな3つの単語をつなげたような長いパスフレーズは、短いごちゃまぜの文字より強くて、覚えやすいよ。イギリスのNCSCもこの方法をすすめていて、アメリカのニストの2025年のガイドでは、パスワードを変えるのは、もれたときだけでいいとされているんだ。",
-     "visual": {"type": "stat", "big": "123456", "label": "found 23.2 million times in leaks", "sub": "NCSC study of breached accounts, 2019", "emo": "🔓", "col": "#ef476f"}
+     "visual": {
+      "type": "stat",
+      "big": "123456",
+      "label": "found 23.2 million times in leaks",
+      "sub": "NCSC study of breached accounts, 2019",
+      "emo": "🔓",
+      "col": "#ef476f"
+     }
     },
     {
      "text": "Use a different password for every account, because criminals try leaked ones everywhere. A password manager makes that easy: it creates long random passwords and fills them in only on the real site. Guard it with a strong passphrase and two-factor login.",
      "ja": "アカウントごとに、ちがうパスワードを使おうね。犯人は、もれたパスワードをいろんなサイトで試すからなんだ。パスワードマネージャーを使えばかんたんだよ。長くてランダムなパスワードを作って、本物のサイトでだけ入力してくれるんだ。マネージャー自体は、強いパスフレーズと二段階認証で守ろうね。",
-     "visual": {"type": "cards", "list": [{"name": "Password manager", "e": "🔐", "facts": ["makes random passwords", "fills only real sites"], "c": "#5cc8ff"}, {"name": "Where to find one", "e": "📱", "facts": ["built into phones", "browsers, or apps"], "c": "#06d6a0"}]}
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Password manager",
+        "e": "🔐",
+        "facts": [
+         "makes random passwords",
+         "fills only real sites"
+        ],
+        "c": "#5cc8ff"
+       },
+       {
+        "name": "Where to find one",
+        "e": "📱",
+        "facts": [
+         "built into phones",
+         "browsers, or apps"
+        ],
+        "c": "#06d6a0"
+       }
+      ]
+     }
     },
     {
      "text": "Two-factor authentication adds a second step after your password, like a code or a tap. Even if your password leaks, the thief gets stuck. Authenticator apps or security keys are safer than text-message codes, which can be stolen by SIM swapping.",
      "ja": "二段階認証は、パスワードのあとに、コードやタップみたいな2つ目の確認を足すしくみだよ。パスワードがもれても、犯人はそこで止まるんだ。SMSのコードは、シムスワップっていう手口で盗まれることがあるから、認証アプリやセキュリティキーのほうが安全なんだよ。",
-     "visual": {"type": "steps", "title": "Second steps, safest first", "rows": [["Passkey or security key", "resists fake sites", "#06d6a0"], ["Authenticator app", "codes made on your phone", "#5cc8ff"], ["SMS text code", "better than nothing", "#ffd166"], ["Password only", "one leak and it's open", "#ef476f"]]}
+     "visual": {
+      "type": "steps",
+      "title": "Second steps, safest first",
+      "rows": [
+       [
+        "Passkey or security key",
+        "resists fake sites",
+        "#06d6a0"
+       ],
+       [
+        "Authenticator app",
+        "codes made on your phone",
+        "#5cc8ff"
+       ],
+       [
+        "SMS text code",
+        "better than nothing",
+        "#ffd166"
+       ],
+       [
+        "Password only",
+        "one leak and it's open",
+        "#ef476f"
+       ]
+      ]
+     }
     },
     {
      "text": "Passkeys can replace passwords. Your device keeps a secret key, unlocked by your face, fingerprint or PIN, and it only works on the real site. After 2025's wave of phishing on Japanese brokerage accounts, the FSA and police urged firms to offer them.",
      "ja": "パスキーは、パスワードのかわりになるしくみだよ。きみの端末がひみつのカギを持っていて、顔や指紋、暗証番号で使えるようになるんだ。しかも本物のサイトでしか動かないよ。2025年に日本の証券口座をねらったフィッシングが急に増えたあと、金融庁と警察庁は、金融機関にパスキーの導入を求めたんだ。",
-     "visual": {"type": "steps", "title": "How a passkey works", "rows": [["Site keeps public key", "useless to thieves", "#5cc8ff"], ["Your device keeps", "the private key", "#06d6a0"], ["You unlock it", "face, finger or PIN", "#ffd166"], ["Real site only", "fake sites get nothing", "#ff9ecf"]]}
+     "visual": {
+      "type": "steps",
+      "title": "How a passkey works",
+      "rows": [
+       [
+        "Site keeps public key",
+        "useless to thieves",
+        "#5cc8ff"
+       ],
+       [
+        "Your device keeps",
+        "the private key",
+        "#06d6a0"
+       ],
+       [
+        "You unlock it",
+        "face, finger or PIN",
+        "#ffd166"
+       ],
+       [
+        "Real site only",
+        "fake sites get nothing",
+        "#ff9ecf"
+       ]
+      ]
+     }
     },
     {
      "text": "Phishing messages pretend to be your bank, a shop or a delivery firm. Watch for pressure, odd links and sender addresses that are slightly wrong. Don't tap; open the official app yourself. Japan received 2,454,297 phishing reports in 2025.",
      "ja": "フィッシングのメッセージは、銀行やお店、宅配業者のふりをしてくるよ。あせらせる言葉、あやしいリンク、ちょっとだけちがう送信元のアドレスに注意してね。リンクはタップしないで、公式アプリを自分で開こう。2025年、日本のフィッシング報告は245万4297件もあったんだ。",
-     "visual": {"type": "steps", "title": "Phishing red flags", "rows": [["Pressure", "'act now or lose access'", "#ef476f"], ["Odd links", "misspelt or strange domains", "#ffd166"], ["Wrong sender", "looks close, but not quite", "#ff9ecf"], ["Asks for secrets", "passwords, card, codes", "#b9a4ff"], ["Safe move", "open the official app yourself", "#06d6a0"]]}
+     "visual": {
+      "type": "steps",
+      "title": "Phishing red flags",
+      "rows": [
+       [
+        "Pressure",
+        "'act now or lose access'",
+        "#ef476f"
+       ],
+       [
+        "Odd links",
+        "misspelt or strange domains",
+        "#ffd166"
+       ],
+       [
+        "Wrong sender",
+        "looks close, but not quite",
+        "#ff9ecf"
+       ],
+       [
+        "Asks for secrets",
+        "passwords, card, codes",
+        "#b9a4ff"
+       ],
+       [
+        "Safe move",
+        "open the official app yourself",
+        "#06d6a0"
+       ]
+      ]
+     }
     },
     {
      "text": "Smishing is phishing by text message. A common one in Japan says a parcel couldn't be delivered and gives a link. It may lead to a fake login page, or install an app that sends the same scam texts from your phone.",
      "ja": "スミッシングは、SMSを使ったフィッシングだよ。日本でよくあるのは、「お荷物をお届けしましたが、不在のため持ち帰りました」っていうメッセージに、リンクがついているものなんだ。リンクの先はにせのログイン画面だったり、きみのスマホから同じ詐欺のSMSを送りまくるアプリを入れさせたりするんだよ。",
-     "visual": {"type": "words", "list": [["スミッシング", "sumisshingu", "phishing by SMS", "すみっしんぐ"], ["不在通知", "fuzai tsūchi", "missed-delivery notice", "ふざいつうち"], ["偽サイト", "nise saito", "fake website", "にせさいと"]]}
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "スミッシング",
+        "sumisshingu",
+        "phishing by SMS",
+        "すみっしんぐ"
+       ],
+       [
+        "不在通知",
+        "fuzai tsūchi",
+        "missed-delivery notice",
+        "ふざいつうち"
+       ],
+       [
+        "偽サイト",
+        "nise saito",
+        "fake website",
+        "にせさいと"
+       ]
+      ]
+     }
     },
     {
      "text": "Fake support pop-ups flash a loud 'virus detected' warning with a phone number. Don't call. Close the browser, or turn the device off. Japan's police say that if a caller asks you to buy e-money cards, it's always a scam.",
      "ja": "にせのサポート画面は、「ウイルスを検出しました」って大きな警告を出して、電話番号を見せてくるよ。電話はしないでね。ブラウザを閉じるか、端末の電源を切ろう。日本の警察は、電話で電子マネーカードを買うように言われたら、それはかならず詐欺だって言っているよ。",
-     "visual": {"type": "steps", "title": "Fake virus warning?", "rows": [["Don't call", "the number is the scammer", "#ef476f"], ["Close it", "shut the browser or tab", "#ffd166"], ["Still stuck?", "turn the device off", "#5cc8ff"], ["E-money cards?", "always a scam", "#ff9ecf"]]}
+     "visual": {
+      "type": "steps",
+      "title": "Fake virus warning?",
+      "rows": [
+       [
+        "Don't call",
+        "the number is the scammer",
+        "#ef476f"
+       ],
+       [
+        "Close it",
+        "shut the browser or tab",
+        "#ffd166"
+       ],
+       [
+        "Still stuck?",
+        "turn the device off",
+        "#5cc8ff"
+       ],
+       [
+        "E-money cards?",
+        "always a scam",
+        "#ff9ecf"
+       ]
+      ]
+     }
     },
     {
      "text": "Phone scams are a big problem in Japan. In 'ore ore' ('it's me') fraud, callers pose as family in trouble, and fake-police scams have grown fast. In 2025, police counted 27,832 such special fraud cases, with about ¥142.3 billion lost.",
      "ja": "日本では、電話の詐欺が大きな問題なんだ。オレオレ詐欺では、こまっている家族のふりをして電話してくるよ。警察官のふりをするニセ警察詐欺も、どんどん増えているんだ。2025年に警察が確認した特殊詐欺は2万7832件で、被害額は約1423億円だったよ。",
-     "visual": {"type": "words", "list": [["特殊詐欺", "tokushu sagi", "fraud by phone or SNS", "とくしゅさぎ"], ["オレオレ詐欺", "ore ore sagi", "'it's me' fraud", "おれおれさぎ"], ["ニセ警察詐欺", "nise keisatsu sagi", "fake-police fraud", "にせけいさつさぎ"]]}
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "特殊詐欺",
+        "tokushu sagi",
+        "fraud by phone or SNS",
+        "とくしゅさぎ"
+       ],
+       [
+        "オレオレ詐欺",
+        "ore ore sagi",
+        "'it's me' fraud",
+        "おれおれさぎ"
+       ],
+       [
+        "ニセ警察詐欺",
+        "nise keisatsu sagi",
+        "fake-police fraud",
+        "にせけいさつさぎ"
+       ]
+      ]
+     }
     },
     {
      "text": "Keep your phone, computer and apps updated, ideally automatically, because updates patch the holes criminals use. And back up what matters. The 3-2-1 rule means 3 copies, on 2 kinds of storage, with 1 kept somewhere else, like the cloud.",
      "ja": "スマホやパソコン、アプリは、できれば自動でアップデートしようね。アップデートは、犯人がねらうセキュリティの穴をふさいでくれるんだ。それから、大事なデータはバックアップしよう。3-2-1ルールは、コピーを3つ、2種類の保存先に、そのうち1つは別の場所、たとえばクラウドに置くっていう意味だよ。",
-     "visual": {"type": "steps", "title": "The 3-2-1 backup rule", "rows": [["3 copies", "the original + 2 backups", "#5cc8ff"], ["2 kinds of storage", "e.g. computer + USB drive", "#ffd166"], ["1 somewhere else", "the cloud, or another home", "#06d6a0"]]}
+     "visual": {
+      "type": "steps",
+      "title": "The 3-2-1 backup rule",
+      "rows": [
+       [
+        "3 copies",
+        "the original + 2 backups",
+        "#5cc8ff"
+       ],
+       [
+        "2 kinds of storage",
+        "e.g. computer + USB drive",
+        "#ffd166"
+       ],
+       [
+        "1 somewhere else",
+        "the cloud, or another home",
+        "#06d6a0"
+       ]
+      ]
+     }
     },
     {
      "text": "Real police never contact you through SNS or surprise video calls, or send photos of badges or arrest warrants. Scammers can even fake caller ID. If unsure, hang up and call #9110 for police advice, or 188, the consumer hotline.",
      "ja": "本物の警察官は、SNSや、とつぜんのビデオ通話で連絡してきたり、警察手帳や逮捕状の写真を送ってきたりは絶対にしないよ。犯人は、表示される電話番号までにせものにできるんだ。迷ったら電話を切って、警察相談の#9110か、消費者ホットラインの188に電話しようね。",
-     "visual": {"type": "steps", "title": "Not sure? Check first", "rows": [["Hang up", "never call back their number", "#ef476f"], ["#9110", "police advice line (Japan)", "#5cc8ff"], ["188", "consumer hotline (Japan)", "#ffd166"], ["Calls from +1, +44...?", "75.5% of 2025 scam numbers", "#ff9ecf"]]}
+     "visual": {
+      "type": "steps",
+      "title": "Not sure? Check first",
+      "rows": [
+       [
+        "Hang up",
+        "never call back their number",
+        "#ef476f"
+       ],
+       [
+        "#9110",
+        "police advice line (Japan)",
+        "#5cc8ff"
+       ],
+       [
+        "188",
+        "consumer hotline (Japan)",
+        "#ffd166"
+       ],
+       [
+        "Calls from +1, +44...?",
+        "75.5% of 2025 scam numbers",
+        "#ff9ecf"
+       ]
+      ]
+     }
     }
    ],
    "quiz": [
-    ["Which is the strongest password?", ["123456", "Pa$$w0rd", "Three random words joined together", "Your birthday"], 2, "Long passphrases beat short jumbles."],
-    ["Why are authenticator apps safer than text-message codes?", ["Text codes can be stolen by SIM swapping", "Apps are always free", "Text codes are too long", "Apps work without a password"], 0, "SIM swapping can redirect your texts to a thief."],
-    ["A pop-up says 'Virus detected! Call this number.' What should you do?", ["Call the number quickly", "Buy the e-money cards they ask for", "Let them control your computer", "Close it, or turn the device off"], 3, "Don't call: the number connects you to the scammer."],
-    ["A 'police officer' video-calls you on SNS and shows a warrant. What's true?", ["Real police never contact people this way", "It's normal in Japan", "You should send money to clear your name", "It's fine if the number looks real"], 0, "Hang up and call #9110 if you're worried."],
-    ["What does the 3-2-1 backup rule mean?", ["3 passwords, 2 phones, 1 computer", "3 copies, 2 kinds of storage, 1 kept elsewhere", "Back up 3 times a day", "Keep 3 files on 2 desktops"], 1, "Then one accident can't wipe out everything."]
+    [
+     "Which is the strongest password?",
+     [
+      "123456",
+      "Pa$$w0rd",
+      "Three random words joined together",
+      "Your birthday"
+     ],
+     2,
+     "Long passphrases beat short jumbles."
+    ],
+    [
+     "Why are authenticator apps safer than text-message codes?",
+     [
+      "Text codes can be stolen by SIM swapping",
+      "Apps are always free",
+      "Text codes are too long",
+      "Apps work without a password"
+     ],
+     0,
+     "SIM swapping can redirect your texts to a thief."
+    ],
+    [
+     "A pop-up says 'Virus detected! Call this number.' What should you do?",
+     [
+      "Call the number quickly",
+      "Buy the e-money cards they ask for",
+      "Let them control your computer",
+      "Close it, or turn the device off"
+     ],
+     3,
+     "Don't call: the number connects you to the scammer."
+    ],
+    [
+     "A 'police officer' video-calls you on SNS and shows a warrant. What's true?",
+     [
+      "Real police never contact people this way",
+      "It's normal in Japan",
+      "You should send money to clear your name",
+      "It's fine if the number looks real"
+     ],
+     0,
+     "Hang up and call #9110 if you're worried."
+    ],
+    [
+     "What does the 3-2-1 backup rule mean?",
+     [
+      "3 passwords, 2 phones, 1 computer",
+      "3 copies, 2 kinds of storage, 1 kept elsewhere",
+      "Back up 3 times a day",
+      "Keep 3 files on 2 desktops"
+     ],
+     1,
+     "Then one accident can't wipe out everything."
+    ]
    ]
   },
   {
@@ -147,60 +683,285 @@
     {
      "text": "Encryption scrambles a message, called plaintext, into ciphertext that looks like nonsense. Only someone with the right key can turn it back. It protects your chats, card payments, Wi-Fi and the files on your phone.",
      "ja": "暗号化は、平文っていうふつうのメッセージを、意味のない文字の並びに見える暗号文に変えることだよ。正しいカギを持っている人だけが、元にもどせるんだ。チャットやカードの支払い、ワイファイ、スマホの中のファイルも、これで守られているよ。",
-     "visual": {"type": "steps", "title": "How encryption works", "rows": [["Plaintext", "MEET AT NOON", "#5cc8ff"], ["Encrypt with a key", "scrambled by a secret", "#ffd166"], ["Ciphertext", "PHHW DW QRRQ", "#ef476f"], ["Decrypt with the key", "back to MEET AT NOON", "#06d6a0"]]}
+     "visual": {
+      "type": "steps",
+      "title": "How encryption works",
+      "rows": [
+       [
+        "Plaintext",
+        "MEET AT NOON",
+        "#5cc8ff"
+       ],
+       [
+        "Encrypt with a key",
+        "scrambled by a secret",
+        "#ffd166"
+       ],
+       [
+        "Ciphertext",
+        "PHHW DW QRRQ",
+        "#ef476f"
+       ],
+       [
+        "Decrypt with the key",
+        "back to MEET AT NOON",
+        "#06d6a0"
+       ]
+      ]
+     }
     },
     {
      "text": "One of the oldest is the Caesar cipher. The Roman writer Suetonius says Julius Caesar shifted each letter 3 places, so A became D and HELLO became KHOOR. With only 25 possible shifts, anyone can break it by trying them all.",
      "ja": "いちばん古い暗号の1つが、シーザー暗号だよ。ローマの作家スエトニウスによると、ユリウス・カエサルは文字を3つずつずらしたんだ。だからAはDに、HELLOはKHOORになるよ。でも、ずらし方は25通りしかないから、全部試せばだれでも解けちゃうんだ。",
-     "visual": {"type": "vs", "t1": "Plain letters", "l1": ["A B C D E", "H E L L O"], "t2": "Shifted by 3", "l2": ["D E F G H", "K H O O R"]}
+     "visual": {
+      "type": "vs",
+      "t1": "Plain letters",
+      "l1": [
+       "A B C D E",
+       "H E L L O"
+      ],
+      "t2": "Shifted by 3",
+      "l2": [
+       "D E F G H",
+       "K H O O R"
+      ]
+     }
     },
     {
      "text": "Good modern ciphers are published openly; only the key is secret. Symmetric ciphers use one shared key to lock and unlock. AES, a US standard since 2001 designed by Belgians Joan Daemen and Vincent Rijmen, uses keys of 128, 192 or 256 bits.",
      "ja": "今のすぐれた暗号は、やり方そのものは公開されていて、ひみつなのはカギだけなんだ。共通鍵暗号は、1つのカギでかけたり、はずしたりするよ。AESは2001年からのアメリカの標準で、ベルギーのヨアン・ダーメンとフィンセント・ライメンが作ったんだ。カギの長さは128、192、256ビットだよ。",
-     "visual": {"type": "stat", "big": "2¹²⁸", "label": "possible 128-bit AES keys", "sub": "about 3.4 × 10³⁸: far too many to try", "emo": "🔑", "col": "#ffd166"}
+     "visual": {
+      "type": "stat",
+      "big": "2¹²⁸",
+      "label": "possible 128-bit AES keys",
+      "sub": "about 3.4 × 10³⁸: far too many to try",
+      "emo": "🔑",
+      "col": "#ffd166"
+     }
     },
     {
      "text": "But how do you share a key with a stranger? Public-key cryptography is like handing out open padlocks: anyone can snap one shut, but only you hold the key. Diffie and Hellman published the idea in 1976; RSA followed in 1977.",
      "ja": "でも、知らない相手とどうやってカギを共有すればいいのかな？そこで公開鍵暗号の出番だよ。開いた南京錠をみんなに配るようなものなんだ。だれでもカチッと閉められるけど、開けるカギを持っているのはきみだけ。1976年にディフィーとヘルマンがこの考えを発表して、1977年にRSAが続いたんだよ。",
-     "visual": {"type": "vs", "t1": "Public key", "l1": ["the open padlock", "share it with anyone", "locks messages"], "t2": "Private key", "l2": ["the only key", "never share it", "unlocks messages"]}
+     "visual": {
+      "type": "vs",
+      "t1": "Public key",
+      "l1": [
+       "the open padlock",
+       "share it with anyone",
+       "locks messages"
+      ],
+      "t2": "Private key",
+      "l2": [
+       "the only key",
+       "never share it",
+       "unlocks messages"
+      ]
+     }
     },
     {
-     "text": "RSA, named after Rivest, Shamir and Adleman, rests on a simple fact: multiplying two huge prime numbers is easy, but splitting the result back into those primes would take ordinary computers far too long.",
-     "ja": "RSAは、リベスト、シャミア、エーデルマンの3人の名前からついたよ。しくみのもとは、かんたんな事実なんだ。2つの大きな素数をかけるのはかんたんだけど、その答えを元の素数に分けるのは、ふつうのコンピューターだと時間がかかりすぎるんだよ。",
-     "visual": {"type": "steps", "title": "RSA's one-way trick", "rows": [["Easy", "61 × 53 = 3233", "#06d6a0"], ["Hard", "3233 = ? × ?", "#ef476f"], ["Real keys", "primes hundreds of digits long", "#ffd166"]]}
+     "text": "RSA, named after Rivest, Shamir and Adleman, rests on a one-way puzzle: multiplying two huge prime numbers is easy, but nobody knows a fast way for ordinary computers to split the result back into those primes.",
+     "ja": "RSAは、リベスト、シャミア、エーデルマンの3人の名前からついたよ。しくみのもとは、一方通行のパズルなんだ。2つの大きな素数をかけるのはかんたんだけど、その答えを元の素数に分ける速い方法は、ふつうのコンピューターではだれも知らないんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "RSA's one-way trick",
+      "rows": [
+       [
+        "Easy",
+        "61 × 53 = 3233",
+        "#06d6a0"
+       ],
+       [
+        "Hard",
+        "3233 = ? × ?",
+        "#ef476f"
+       ],
+       [
+        "Real keys",
+        "primes hundreds of digits long",
+        "#ffd166"
+       ]
+      ]
+     }
     },
     {
-     "text": "HTTPS uses TLS: your browser checks the site's certificate, agrees a fresh key with public-key maths, then encrypts everything with a fast cipher like AES. The padlock means a private connection, not an honest site: scam sites have padlocks too.",
-     "ja": "HTTPSは、TLSっていうしくみを使っているよ。ブラウザはサイトの証明書を確かめて、公開鍵の数学で新しいカギを決めて、そのあとはAESみたいな速い暗号で全部を暗号化するんだ。かぎのマークは、通信がひみつに守られているってことで、サイトが正直だって意味じゃないよ。詐欺サイトにも、かぎのマークはあるんだ。",
-     "visual": {"type": "vs", "t1": "Padlock means", "l1": ["encrypted connection", "site owns that name", "not changed en route"], "t2": "Doesn't mean", "l2": ["the site is honest", "the shop is real", "safe to type secrets"]}
+     "text": "HTTPS uses TLS: your browser checks the site's certificate, agrees a fresh key with public-key maths, then encrypts the pages and what you send with a fast cipher like AES. The padlock means a private connection, not an honest site: scam sites have padlocks too.",
+     "ja": "HTTPSは、TLSっていうしくみを使っているよ。ブラウザはサイトの証明書を確かめて、公開鍵の数学で新しいカギを決めて、そのあとはAESみたいな速い暗号で、ページの中身や送るデータを暗号化するんだ。かぎのマークは、通信がひみつに守られているってことで、サイトが正直だって意味じゃないよ。詐欺サイトにも、かぎのマークはあるんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Padlock means",
+      "l1": [
+       "encrypted connection",
+       "site owns that name",
+       "not changed en route"
+      ],
+      "t2": "Doesn't mean",
+      "l2": [
+       "the site is honest",
+       "the shop is real",
+       "safe to type secrets"
+      ]
+     }
     },
     {
-     "text": "End-to-end encryption locks a message on your phone and unlocks it only on your friend's, so even the app company can't read it. Signal and WhatsApp use the Signal Protocol, and LINE has turned it on by default since July 2016.",
-     "ja": "エンドツーエンド暗号化は、メッセージをきみのスマホでカギをかけて、友だちのスマホでだけ開けるしくみだよ。だから、アプリの会社でさえ読めないんだ。シグナルやワッツアップはシグナル・プロトコルを使っていて、ラインも2016年7月から、最初からオンにしているよ。",
-     "visual": {"type": "steps", "title": "End-to-end encryption", "rows": [["Your phone", "locks the message", "#5cc8ff"], ["The app's servers", "see only scrambled data", "#8d98b3"], ["Friend's phone", "the only place it unlocks", "#06d6a0"]]}
+     "text": "End-to-end encryption locks a message on your phone and unlocks it only on your friend's, so even the app company can't read it. Signal and WhatsApp use the Signal Protocol. LINE uses its own system, Letter Sealing, and has had it on by default since July 2016.",
+     "ja": "エンドツーエンド暗号化は、メッセージをきみのスマホでカギをかけて、友だちのスマホでだけ開けるしくみだよ。だから、アプリの会社でさえ読めないんだ。シグナルやワッツアップはシグナル・プロトコルを使っているよ。ラインは自分たちで作った「レターシーリング」っていうしくみを使っていて、2016年7月から最初からオンになっているんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "End-to-end encryption",
+      "rows": [
+       [
+        "Your phone",
+        "locks the message",
+        "#5cc8ff"
+       ],
+       [
+        "The app's servers",
+        "can't read the message",
+        "#8d98b3"
+       ],
+       [
+        "Friend's phone",
+        "the only place it unlocks",
+        "#06d6a0"
+       ]
+      ]
+     }
     },
     {
      "text": "Good websites never store your actual password. They store a hash, a one-way fingerprint, made with a random 'salt'. At login they hash what you type and compare. Slow hashes like bcrypt or Argon2 make cracking leaked hashes very costly.",
      "ja": "ちゃんとしたサイトは、きみのパスワードそのものを保存しないんだ。かわりに、ランダムな「ソルト」を混ぜて作ったハッシュっていう、元にもどせない指紋みたいなものを保存するよ。ログインのときは、打ちこんだものをハッシュにして比べるんだ。ビークリプトやアルゴン2みたいな、わざとおそいハッシュを使うと、もれたハッシュを解くのがすごく大変になるよ。",
-     "visual": {"type": "term", "title": "Terminal", "lines": [["$", "echo -n 'cat123' | sha256sum"], ["o", "36515a322efde414..."], ["$", "echo -n 'cat124' | sha256sum"], ["o", "799875b5bd373fec..."], ["dim", "# one letter changed, a totally new hash"]]}
+     "visual": {
+      "type": "term",
+      "title": "Terminal",
+      "lines": [
+       [
+        "$",
+        "echo -n 'cat123' | sha256sum"
+       ],
+       [
+        "o",
+        "36515a322efde414..."
+       ],
+       [
+        "$",
+        "echo -n 'cat124' | sha256sum"
+       ],
+       [
+        "o",
+        "799875b5bd373fec..."
+       ],
+       [
+        "dim",
+        "# one digit changed, a totally new hash"
+       ]
+      ]
+     }
     },
     {
      "text": "Should police have a way into encrypted chats? Supporters say it would help stop serious crimes like terrorism and child abuse. Many security experts reply that any hidden 'backdoor' could also be found by criminals or hostile states. Countries still debate it.",
      "ja": "警察が暗号化されたチャットを見られるしくみは、あったほうがいいのかな？賛成する人は、テロや子どもへの虐待みたいな重い犯罪を止めるのに役立つって言うよ。多くのセキュリティの専門家は、かくれた「裏口」は、犯罪者や敵対する国にも見つけられてしまうかもしれないって反論しているんだ。今も各国で議論が続いているよ。",
-     "visual": {"type": "vs", "t1": "For access", "l1": ["helps solve crimes", "protects victims", "courts can oversee"], "t2": "Against", "l2": ["weakens everyone", "keys can leak", "others may abuse it"]}
+     "visual": {
+      "type": "vs",
+      "t1": "For access",
+      "l1": [
+       "helps solve crimes",
+       "protects victims",
+       "courts can oversee"
+      ],
+      "t2": "Against",
+      "l2": [
+       "weakens everyone",
+       "keys can leak",
+       "others may abuse it"
+      ]
+     }
     },
     {
      "text": "A big enough quantum computer could break RSA using Shor's algorithm from 1994. None exists yet, but secrets stolen now might be read later. So in August 2024, NIST published its first post-quantum standards: FIPS 203, 204 and 205.",
      "ja": "じゅうぶん大きな量子コンピューターができたら、1994年に考えられたショアのアルゴリズムで、RSAを破れるかもしれないんだ。まだそんな機械はないけど、今盗まれたひみつが、あとで読まれるおそれがあるよ。だからニストは2024年8月に、最初の耐量子暗号の標準、フィップス203、204、205を発表したんだ。",
-     "visual": {"type": "time", "rows": [["1994", "Shor's quantum algorithm"], ["2024", "NIST: FIPS 203, 204, 205"], ["2025", "NIST picks HQC as a backup"], ["2030", "RSA-style methods phased out"], ["2035", "no longer allowed by NIST"]]}
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "1994",
+        "Shor's quantum algorithm"
+       ],
+       [
+        "2024",
+        "NIST: FIPS 203, 204, 205"
+       ],
+       [
+        "2025",
+        "NIST picks HQC as a backup"
+       ],
+       [
+        "2030",
+        "RSA-style methods phased out"
+       ],
+       [
+        "2035",
+        "no longer allowed by NIST"
+       ]
+      ]
+     }
     }
    ],
    "quiz": [
-    ["In Caesar's cipher with a shift of 3, what does A become?", ["B", "C", "D", "Z"], 2, "Each letter moves 3 places, so A becomes D."],
-    ["In public-key encryption, what do you share with everyone?", ["Your private key", "Your public key, like an open padlock", "Your password", "Nothing at all"], 1, "Anyone can lock with it; only your private key unlocks."],
-    ["What does the HTTPS padlock NOT promise?", ["That the connection is encrypted", "That data isn't changed on the way", "That the site owns that name", "That the site is honest"], 3, "Scam sites can have padlocks too."],
-    ["How do good websites store your password?", ["As a salted one-way hash", "As plain text", "Printed on paper", "In the website's address"], 0, "At login they hash what you type and compare."],
-    ["What did NIST publish in August 2024?", ["The first AES standard", "The Caesar cipher", "Its first post-quantum encryption standards", "A ban on HTTPS"], 2, "FIPS 203, 204 and 205, built to resist quantum computers."]
+    [
+     "In Caesar's cipher with a shift of 3, what does A become?",
+     [
+      "B",
+      "C",
+      "D",
+      "Z"
+     ],
+     2,
+     "Each letter moves 3 places, so A becomes D."
+    ],
+    [
+     "In public-key encryption, what do you share with everyone?",
+     [
+      "Your private key",
+      "Your public key, like an open padlock",
+      "Your password",
+      "Nothing at all"
+     ],
+     1,
+     "Anyone can lock with it; only your private key unlocks."
+    ],
+    [
+     "What does the HTTPS padlock NOT promise?",
+     [
+      "That the connection is encrypted",
+      "That data isn't changed on the way",
+      "That the site owns that name",
+      "That the site is honest"
+     ],
+     3,
+     "Scam sites can have padlocks too."
+    ],
+    [
+     "How do good websites store your password?",
+     [
+      "As a salted one-way hash",
+      "As plain text",
+      "Printed on paper",
+      "In the website's address"
+     ],
+     0,
+     "At login they hash what you type and compare."
+    ],
+    [
+     "What did NIST publish in August 2024?",
+     [
+      "The first AES standard",
+      "The Caesar cipher",
+      "Its first post-quantum encryption standards",
+      "A ban on HTTPS"
+     ],
+     2,
+     "FIPS 203, 204 and 205, built to resist quantum computers."
+    ]
    ]
   }
  ]

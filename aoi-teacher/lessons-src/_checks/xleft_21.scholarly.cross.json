@@ -1,0 +1,32 @@
+{
+ "file": "xleft_21",
+ "role": "scholarly",
+ "answers": [
+  {
+   "id": "reference:x_crypto:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "Peer-reviewed work by Isobe and Minematsu (ESORICS 2018 / ePrint 2018/668, IEICE Trans. Fundamentals E103-A, 2020) studies LINE's E2EE as its own scheme, 'Letter Sealing', which is not the Signal Protocol; they compare its integrity unfavourably with Signal. LINE switched end-to-end encryption on by default in July 2016 (Wikipedia, citing VentureBeat). So the date is right, but the English 'it' and the Japanese 'ラインも' wrongly suggest LINE uses the Signal Protocol. Both proposed fixes are correct and nearly the same. This fix is correct, but its extra scope ('for text chats and calls') makes it longer. The official fix is shorter and is preferred. No visual or quiz changes are needed: the beat 7 visual labels are generic, and no quiz item mentions LINE or the Signal Protocol.",
+   "sources": [
+    "https://www.jstage.jst.go.jp/article/transfun/E103.A/1/E103.A_2019EAP1041/_article/-char/ja",
+    "https://global.ieice.org/en_transactions/fundamentals/10.1587/transfun.2019EAP1041/_p",
+    "https://eprint.iacr.org/2018/668",
+    "https://en.wikipedia.org/wiki/Line_(software)"
+   ]
+  },
+  {
+   "id": "official:x_crypto:0",
+   "vote": "agree",
+   "fix": "",
+   "fix_ja": "",
+   "why": "Peer-reviewed work by Isobe and Minematsu (ESORICS 2018 / ePrint 2018/668, IEICE Trans. Fundamentals E103-A, 2020) studies LINE's E2EE as its own scheme, 'Letter Sealing', which is not the Signal Protocol; they compare its integrity unfavourably with Signal. LINE switched end-to-end encryption on by default in July 2016 (Wikipedia, citing VentureBeat). So the date is right, but the English 'it' and the Japanese 'ラインも' wrongly suggest LINE uses the Signal Protocol. Both proposed fixes are correct and nearly the same. This is the shortest correct fix; use it with its fix_ja. No visual or quiz changes are needed.",
+   "sources": [
+    "https://www.jstage.jst.go.jp/article/transfun/E103.A/1/E103.A_2019EAP1041/_article/-char/ja",
+    "https://global.ieice.org/en_transactions/fundamentals/10.1587/transfun.2019EAP1041/_p",
+    "https://eprint.iacr.org/2018/668",
+    "https://en.wikipedia.org/wiki/Line_(software)"
+   ]
+  }
+ ]
+}

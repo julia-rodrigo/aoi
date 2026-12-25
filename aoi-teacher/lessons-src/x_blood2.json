@@ -1,0 +1,1069 @@
+{
+ "append_to": "SEC_BLOOD",
+ "append_sec": "blood",
+ "lessons": [
+  {
+   "id": "bl_anaemia",
+   "ch": "Blood problems",
+   "title": "Anaemia: when blood runs low",
+   "icon": "cell",
+   "blurb": "Feeling tired, pale and out of breath can mean your blood is carrying too little oxygen. Let's learn what anaemia is, its main types, and how doctors usually treat it.",
+   "blurb_ja": "疲れやすくて、顔色が悪くて、息切れがするのは、血液が運ぶ酸素が足りないサインかもしれないよ。貧血とは何か、おもな種類、そしてお医者さんがふつうどう治療するのかを学ぼう。",
+   "beats": [
+    {
+     "text": "Anaemia means your blood has less haemoglobin than normal, or fewer red blood cells. Haemoglobin is the iron-rich protein inside red cells that carries oxygen from your lungs to every part of your body.",
+     "ja": "貧血は、血液の中のヘモグロビンがふつうより少ないか、赤血球が少ない状態のことだよ。ヘモグロビンは赤血球の中にある、鉄をふくむたんぱく質で、肺から体のすみずみまで酸素を運んでいるんだ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "貧血",
+        "hinketsu",
+        "anaemia",
+        "ひんけつ"
+       ],
+       [
+        "赤血球",
+        "sekkekkyū",
+        "red blood cell",
+        "せっけっきゅう"
+       ],
+       [
+        "鉄分",
+        "tetsubun",
+        "iron (in food)",
+        "てつぶん"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "With less oxygen reaching your tissues, you may feel tired and weak, look paler than usual, get breathless on stairs, or notice a pounding heartbeat, headaches or dizziness. Mild anaemia can cause no symptoms at all.",
+     "ja": "体に届く酸素が少なくなると、疲れやすくなったり、だるくなったり、いつもより顔色が悪くなったり、階段で息切れしたりするよ。心臓がどきどきしたり、頭痛やめまいがしたりすることもあるんだ。軽い貧血だと、何も感じないこともあるよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Common signs",
+      "rows": [
+       [
+        "Tiredness",
+        "low energy, weakness",
+        "#ffd166"
+       ],
+       [
+        "Pale skin",
+        "also inside eyelids, nails",
+        "#ff9ecf"
+       ],
+       [
+        "Breathlessness",
+        "especially on effort",
+        "#5cc8ff"
+       ],
+       [
+        "Pounding heart",
+        "palpitations",
+        "#ef476f"
+       ],
+       [
+        "Headache, dizziness",
+        "cold hands and feet too",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "A blood test confirms it. WHO's cut-offs for people aged 15 and over are haemoglobin below 130 g/L for men and below 120 g/L for women who aren't pregnant, and about 105 to 110 in pregnancy. Japan usually writes these as 13 and 12 g/dL.",
+     "ja": "貧血かどうかは血液検査で確かめるよ。WHOの基準では、15歳以上の場合、ヘモグロビンが1リットルあたり男性で130グラム未満、妊娠していない女性で120グラム未満、妊娠中はだいたい105〜110グラム未満が貧血なんだ。日本では1デシリットルあたり13グラム、12グラムと書くことが多いよ。",
+     "visual": {
+      "type": "bars",
+      "title": "WHO anaemia cut-offs (g/L)",
+      "rows": [
+       [
+        "Men, 15+",
+        130,
+        "#5cc8ff",
+        "< 130"
+       ],
+       [
+        "Women, not pregnant",
+        120,
+        "#ff9ecf",
+        "< 120"
+       ],
+       [
+        "Pregnancy",
+        110,
+        "#ffd166",
+        "< 105-110"
+       ]
+      ],
+      "foot": "Haemoglobin below these values = anaemia"
+     }
+    },
+    {
+     "text": "Iron deficiency is the most common type worldwide. A 2021 study estimated about 1.9 billion people, roughly 1 in 4, had anaemia, mostly from low iron. Usual causes are low-iron diets, heavy periods, pregnancy and hidden bleeding from the stomach or bowel.",
+     "ja": "鉄欠乏性貧血は、世界でいちばん多い種類なんだ。2021年の研究では、約19億人、だいたい4人に1人が貧血で、そのおもな原因は鉄不足だと推定されているよ。よくある原因は、鉄の少ない食事、月経の出血の多さ、妊娠、そして胃や腸からの気づきにくい出血なんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Why iron runs low",
+      "rows": [
+       [
+        "Low-iron diet",
+        "too little iron eaten",
+        "#06d6a0"
+       ],
+       [
+        "Heavy periods",
+        "a very common cause",
+        "#ff9ecf"
+       ],
+       [
+        "Pregnancy",
+        "baby needs iron too",
+        "#ffd166"
+       ],
+       [
+        "Gut bleeding",
+        "ulcers, NSAIDs, rarely cancer",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Two other common types: vitamin B12 or folate deficiency makes red cells too large to work well, often from pernicious anaemia, an immune problem that blocks B12 absorption. Anaemia of chronic disease comes from long-term illness, whose inflammation locks iron away.",
+     "ja": "ほかにもよくある種類が2つあるよ。ビタミンB12や葉酸が足りないと、赤血球が大きくなりすぎてうまく働けないんだ。よくある原因は悪性貧血で、免疫のトラブルでB12が吸収できなくなる病気だよ。慢性疾患に伴う貧血は、長く続く病気の炎症が鉄をしまいこんで使えなくすることで起こるんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "B12 / folate",
+      "l1": [
+       "large red cells",
+       "pernicious anaemia",
+       "vegan diet, no B12",
+       "tingling, sore tongue"
+      ],
+      "t2": "Chronic disease",
+      "l2": [
+       "2nd most common",
+       "kidney disease",
+       "rheumatoid arthritis",
+       "cancer, infections"
+      ]
+     }
+    },
+    {
+     "text": "Some anaemias are inherited. In sickle cell disease, faulty haemoglobin makes red cells stiff and crescent-shaped, causing pain and infections. In thalassaemia, the body makes too little haemoglobin. Both are commonest in families from Africa, the Mediterranean, the Middle East and Asia.",
+     "ja": "生まれつきの貧血もあるよ。鎌状赤血球症では、ヘモグロビンの異常で赤血球がかたい三日月の形になって、痛みや感染症が起こるんだ。サラセミアでは、体がヘモグロビンを少ししか作れないよ。どちらも、アフリカ、地中海、中東、アジアにルーツのある家族に多いんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Sickle cell",
+        "e": "🌙",
+        "jp": "鎌状赤血球症",
+        "ro": "kamajō sekkekkyū shō",
+        "kana": "かまじょうせっけっきゅうしょう",
+        "facts": [
+         "Stiff, curved cells",
+         "Pain crises",
+         "Gene from both parents"
+        ],
+        "c": "#ef476f"
+       },
+       {
+        "name": "Thalassaemia",
+        "e": "🧬",
+        "jp": "サラセミア",
+        "ro": "sarasemia",
+        "kana": "サラセミア",
+        "facts": [
+         "Too little haemoglobin",
+         "Severe: transfusions",
+         "Inherited"
+        ],
+        "c": "#b9a4ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "To find the type, a full blood count measures haemoglobin and red cell size: small cells point to iron deficiency, large cells to B12 or folate. A ferritin test shows iron stores. If the cause isn't clear, doctors may check for gut bleeding.",
+     "ja": "種類を見分けるために、血球数の検査、全血球計算でヘモグロビンと赤血球の大きさを測るよ。小さければ鉄不足、大きければB12や葉酸の不足をうたがうんだ。フェリチンの検査で、体にたくわえた鉄の量がわかるよ。原因がはっきりしないときは、お医者さんが胃や腸からの出血がないか調べることもあるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Usual tests",
+      "rows": [
+       [
+        "Full blood count",
+        "haemoglobin, cell size",
+        "#5cc8ff"
+       ],
+       [
+        "Ferritin",
+        "iron stores; low = low iron",
+        "#ffd166"
+       ],
+       [
+        "B12 and folate",
+        "vitamin levels",
+        "#06d6a0"
+       ],
+       [
+        "Look for bleeding",
+        "e.g. stool test, endoscopy",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Treatment depends on the cause. Usually that means iron tablets for a few months, iron through a drip if tablets don't work, B12 injections or folic acid tablets, and fixing any bleeding. Very severe anaemia may need a blood transfusion.",
+     "ja": "治療は原因しだいだよ。ふつうは、鉄の飲み薬を数か月飲んだり、飲み薬が合わなければ点滴で鉄を入れたり、B12の注射や葉酸の錠剤を使ったり、出血があればそれを治したりするんだ。とても重い貧血では、輸血が必要なこともあるよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Usual treatment, by cause",
+      "rows": [
+       [
+        "Iron deficiency",
+        "iron tablets, or a drip",
+        "#ffd166"
+       ],
+       [
+        "B12 / folate",
+        "B12 injections, folic acid",
+        "#06d6a0"
+       ],
+       [
+        "Bleeding",
+        "find it and treat it",
+        "#ef476f"
+       ],
+       [
+        "Inherited types",
+        "specialist care",
+        "#b9a4ff"
+       ],
+       [
+        "Very severe",
+        "blood transfusion",
+        "#5cc8ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Iron-rich foods include red meat, fish, beans, tofu, leafy greens and fortified cereals. Iron from meat and fish is absorbed most easily. Vitamin C helps you absorb plant iron, while tea and coffee with meals reduce it.",
+     "ja": "鉄の多い食べものは、赤身の肉、魚、豆、豆腐、緑の葉っぱの野菜、鉄を加えたシリアルなどだよ。肉や魚の鉄は、いちばん吸収されやすいんだ。ビタミンCは植物の鉄の吸収を助けて、食事といっしょのお茶やコーヒーは吸収をじゃましちゃうよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Helps",
+      "l1": [
+       "meat and fish",
+       "beans and tofu",
+       "leafy greens",
+       "vitamin C foods"
+      ],
+      "t2": "Hinders",
+      "l2": [
+       "tea with meals",
+       "coffee with meals",
+       "lots of milk, calcium"
+      ]
+     }
+    },
+    {
+     "text": "Japan's dried hijiki seaweed was famous for iron, but official food tables now show why: boiled in an iron pot it has about 58 mg per 100 g, in a stainless steel pot only about 6 mg. See a doctor before taking iron supplements.",
+     "ja": "日本の干しひじきは鉄が多いことで有名だったけど、今の公式の食品成分表を見ると理由がわかるよ。鉄の釜でゆでると100グラムあたり約58ミリグラムなのに、ステンレスの釜だと約6ミリグラムしかないんだ。鉄のサプリメントを飲む前には、お医者さんに相談してね。",
+     "visual": {
+      "type": "bars",
+      "title": "Iron in dried hijiki",
+      "rows": [
+       [
+        "Iron pot",
+        58,
+        "#ef476f",
+        "~58 mg"
+       ],
+       [
+        "Stainless steel pot",
+        6.2,
+        "#8d98b3",
+        "~6 mg"
+       ]
+      ],
+      "foot": "per 100 g, Japan's food composition tables"
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What does haemoglobin do?",
+     [
+      "Fights germs",
+      "Helps blood clot",
+      "Carries oxygen",
+      "Digests fat"
+     ],
+     2,
+     "It's the iron-rich protein in red cells that carries oxygen."
+    ],
+    [
+     "Which type of anaemia is the most common worldwide?",
+     [
+      "Iron-deficiency anaemia",
+      "Sickle cell disease",
+      "Thalassaemia",
+      "Pernicious anaemia"
+     ],
+     0,
+     "Low iron is behind most anaemia around the world."
+    ],
+    [
+     "Under WHO's cut-offs, a man aged 15+ has anaemia below which haemoglobin level?",
+     [
+      "100 g/L",
+      "130 g/L",
+      "160 g/L",
+      "180 g/L"
+     ],
+     1,
+     "For non-pregnant women the cut-off is 120 g/L."
+    ],
+    [
+     "Which blood test shows how much iron your body has stored?",
+     [
+      "Blood group test",
+      "Platelet count",
+      "Blood sugar",
+      "Ferritin"
+     ],
+     3,
+     "Low ferritin means low iron stores."
+    ],
+    [
+     "What helps your body absorb iron from plant foods?",
+     [
+      "Coffee with meals",
+      "Vitamin C",
+      "Tea with meals",
+      "Lots of milk"
+     ],
+     1,
+     "Tea, coffee and calcium reduce iron absorption."
+    ]
+   ]
+  },
+  {
+   "id": "bl_wbc",
+   "ch": "Germs and defences",
+   "title": "White blood cells and the immune system",
+   "icon": "shield",
+   "blurb": "Your blood carries a whole army of defenders. Let's meet the white blood cells, see how your immune system learns, and find out what a high or low white count can mean.",
+   "blurb_ja": "血液の中には、体を守る兵隊がたくさんいるんだ。白血球の仲間たちに会って、免疫がどうやって学ぶのか、白血球の数が多いときや少ないときに何がわかるのかを見ていこう。",
+   "beats": [
+    {
+     "text": "White blood cells, or leukocytes, are your body's defenders. Made in the bone marrow, they travel in blood and lymph to fight germs. A healthy adult has about 4,000 to 11,000 in each microlitre of blood, far fewer than red cells.",
+     "ja": "白血球は、体を守る細胞だよ。骨髄で作られて、血液やリンパ液に乗って移動しながら、ばい菌と戦うんだ。健康な大人では、血液1マイクロリットルあたり約4000〜1万1000個で、赤血球よりずっと少ないんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "4k-11k",
+      "label": "white cells per microlitre",
+      "sub": "about 1% of blood volume",
+      "emo": "🛡️",
+      "col": "#5cc8ff"
+     }
+    },
+    {
+     "text": "There are five main kinds. Neutrophils are the most common, around 60%, followed by lymphocytes at about 30%. Monocytes, eosinophils and basophils make up the rest. A blood test called a differential counts each type.",
+     "ja": "白血球には、おもに5つの種類があるよ。いちばん多いのは好中球で約60％、次がリンパ球で約30％なんだ。残りは単球、好酸球、好塩基球だよ。白血球分画という血液検査で、それぞれの数を数えるんだ。",
+     "visual": {
+      "type": "bars",
+      "title": "Share of white cells",
+      "rows": [
+       [
+        "Neutrophils",
+        62,
+        "#5cc8ff",
+        "~60%"
+       ],
+       [
+        "Lymphocytes",
+        30,
+        "#06d6a0",
+        "~30%"
+       ],
+       [
+        "Monocytes",
+        5,
+        "#ffd166",
+        "~5%"
+       ],
+       [
+        "Eosinophils",
+        2.5,
+        "#ff9ecf",
+        "~2-4%"
+       ],
+       [
+        "Basophils",
+        0.5,
+        "#b9a4ff",
+        "under 1%"
+       ]
+      ],
+      "foot": "Typical adult values; ranges vary"
+     }
+    },
+    {
+     "text": "Neutrophils are fast first responders that swallow bacteria and fungi; pus is mostly dead neutrophils. Monocytes become macrophages, big eaters that clear germs and debris. Eosinophils tackle parasites and allergies, and basophils release histamine.",
+     "ja": "好中球は、いちばんに駆けつけて細菌やカビを飲みこむ細胞だよ。うみは、ほとんどが死んだ好中球なんだ。単球はマクロファージに変わって、ばい菌やごみを片づける大食いの細胞になるよ。好酸球は寄生虫やアレルギーにかかわって、好塩基球はヒスタミンを出すんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Neutrophil",
+        "e": "⚡",
+        "jp": "好中球",
+        "ro": "kōchūkyū",
+        "kana": "こうちゅうきゅう",
+        "facts": [
+         "First responder",
+         "Eats bacteria"
+        ],
+        "c": "#5cc8ff"
+       },
+       {
+        "name": "Macrophage",
+        "e": "🍽️",
+        "jp": "マクロファージ",
+        "ro": "makurofāji",
+        "kana": "マクロファージ",
+        "facts": [
+         "Grown-up monocyte",
+         "Cleans up debris"
+        ],
+        "c": "#ffd166"
+       },
+       {
+        "name": "Eosinophil",
+        "e": "🪱",
+        "jp": "好酸球",
+        "ro": "kōsankyū",
+        "kana": "こうさんきゅう",
+        "facts": [
+         "Fights parasites",
+         "Allergy role"
+        ],
+        "c": "#ff9ecf"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Lymphocytes are the specialists. B cells make antibodies. Helper T cells coordinate the attack, killer T cells destroy infected cells, and regulatory T cells stop attacks on your own body, a discovery that won Japan's Shimon Sakaguchi a share of the 2025 Nobel Prize.",
+     "ja": "リンパ球は専門家だよ。B細胞は抗体を作るんだ。ヘルパーT細胞は攻撃の指揮をとって、キラーT細胞は感染した細胞をこわすよ。そして制御性T細胞は、自分の体を攻撃しないようにブレーキをかけるんだ。この発見で、日本の坂口志文さんが2025年のノーベル賞を共同で受賞したよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Lymphocyte jobs",
+      "rows": [
+       [
+        "B cells",
+        "make antibodies",
+        "#06d6a0"
+       ],
+       [
+        "Helper T cells",
+        "coordinate the attack",
+        "#5cc8ff"
+       ],
+       [
+        "Killer T cells",
+        "destroy infected cells",
+        "#ef476f"
+       ],
+       [
+        "Regulatory T cells",
+        "stop self-attack",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Your defences work in two layers. Innate immunity is there from birth and acts fast: skin, mucus, stomach acid, neutrophils and macrophages. Adaptive immunity, run by B and T cells, takes days to get going the first time, but it is precisely targeted.",
+     "ja": "体の守りは2段がまえになっているよ。自然免疫は生まれつき備わっていて、すばやく動くんだ。皮ふ、粘液、胃酸、好中球やマクロファージだね。獲得免疫はB細胞とT細胞が担当していて、はじめての相手には動き出すまで数日かかるけど、ねらいがとても正確なんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Innate",
+      "l1": [
+       "from birth",
+       "fast: minutes, hours",
+       "skin, mucus, acid",
+       "neutrophils"
+      ],
+      "t2": "Adaptive",
+      "l2": [
+       "learned",
+       "days the first time",
+       "B and T cells",
+       "has memory"
+      ]
+     }
+    },
+    {
+     "text": "Antibodies are Y-shaped proteins that lock onto one specific antigen, a marker on a germ, blocking it and flagging it for destruction. In 1890, Japan's Kitasato Shibasaburō and Germany's Emil von Behring showed that antitoxins in blood serum could protect against tetanus and diphtheria.",
+     "ja": "抗体は、Yの字の形をしたたんぱく質で、ばい菌の目印である特定の抗原1つにぴったりくっつくよ。そうして、ばい菌のじゃまをしたり、こわすべき相手だと目印をつけたりするんだ。1890年、日本の北里柴三郎とドイツのエミール・フォン・ベーリングは、血清の中の抗毒素が破傷風やジフテリアから体を守れることを示したんだよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Antibody",
+        "e": "🧷",
+        "jp": "抗体",
+        "ro": "kōtai",
+        "kana": "こうたい",
+        "facts": [
+         "Y-shaped protein",
+         "Fits one antigen",
+         "Made by B cells"
+        ],
+        "c": "#06d6a0"
+       },
+       {
+        "name": "Kitasato",
+        "e": "🔬",
+        "jp": "北里柴三郎",
+        "ro": "Kitasato Shibasaburō",
+        "kana": "きたさとしばさぶろう",
+        "facts": [
+         "Serum therapy, 1890",
+         "Tetanus antitoxin"
+        ],
+        "c": "#ffd166"
+       }
+      ]
+     }
+    },
+    {
+     "text": "After an infection, some B and T cells become memory cells that can last for years. If the same germ returns, they respond faster and stronger, often before you feel ill. Vaccines safely train this memory with a harmless germ or piece of one.",
+     "ja": "感染のあと、一部のB細胞とT細胞は記憶細胞になって、何年も残ることがあるよ。同じばい菌にまた出会うと、もっと速く強く反応して、具合が悪くなる前にやっつけることも多いんだ。ワクチンは、ばい菌の無害な形やかけらを使って、この記憶を安全にきたえるんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "How a vaccine works",
+      "rows": [
+       [
+        "Vaccine",
+        "harmless germ or piece",
+        "#5cc8ff"
+       ],
+       [
+        "Immune response",
+        "B and T cells learn it",
+        "#06d6a0"
+       ],
+       [
+        "Memory cells",
+        "can last for years",
+        "#ffd166"
+       ],
+       [
+        "Real germ later",
+        "fast, strong defence",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Inflammation, with redness, heat, swelling and pain, is white cells rushing to a trouble spot. Fever is your brain raising its thermostat, which may help defences. Swollen lymph nodes in your neck or armpits show immune cells busy filtering lymph, as the spleen filters blood.",
+     "ja": "炎症で赤くなったり、熱をもったり、はれたり、痛んだりするのは、白血球が困っている場所に集まっているからだよ。発熱は、脳が体温の設定を上げることで、守りを助けているのかもしれないんだ。首やわきの下のリンパ節がはれるのは、免疫細胞がリンパ液をこすのにいそがしいしるしだよ。脾臓は血液をこしているんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Signs your defences are busy",
+      "rows": [
+       [
+        "Inflammation",
+        "red, hot, swollen, sore",
+        "#ef476f"
+       ],
+       [
+        "Fever",
+        "brain raises the set point",
+        "#ffd166"
+       ],
+       [
+        "Swollen lymph nodes",
+        "neck, armpits, groin",
+        "#06d6a0"
+       ],
+       [
+        "Spleen",
+        "filters the blood",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "A high white count, called leukocytosis, most often means your body is fighting an infection; stress, smoking, steroid medicines or inflammation can raise it too. A low count, leukopenia, can follow viral infections, some medicines, autoimmune disease or bone marrow problems.",
+     "ja": "白血球が多い白血球増加症は、たいてい体が感染と戦っているしるしだよ。ストレス、たばこ、ステロイドの薬、炎症でも増えるんだ。白血球が少ない白血球減少症は、ウイルスの感染のあとや、一部の薬、自己免疫の病気、骨髄のトラブルで起こることがあるよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "High count",
+      "l1": [
+       "over ~11,000/µL",
+       "infection (most often)",
+       "inflammation, stress",
+       "steroids, smoking"
+      ],
+      "t2": "Low count",
+      "l2": [
+       "under ~4,000/µL",
+       "viral infections",
+       "some medicines",
+       "marrow problems"
+      ]
+     }
+    },
+    {
+     "text": "Rarely, an abnormal count points to leukaemia, a cancer of developing white cells, treated by specialist teams; about 90% of children with the commonest type are now cured. Chemotherapy lowers white counts, so a fever during it means calling your care team straight away.",
+     "ja": "まれに、白血球の数の異常が白血病のサインのこともあるよ。白血病は育ちかけの白血球のがんで、専門のチームが治療するんだ。子どもにいちばん多いタイプでは、今は約90％が治るんだよ。抗がん剤治療では白血球が減るから、治療中に熱が出たら、すぐに担当のチームに電話してね。",
+     "visual": {
+      "type": "steps",
+      "title": "Usual care",
+      "rows": [
+       [
+        "Repeat the test",
+        "one result can mislead",
+        "#8d98b3"
+       ],
+       [
+        "Treat the cause",
+        "e.g. antibiotics if bacterial",
+        "#06d6a0"
+       ],
+       [
+        "Leukaemia",
+        "specialist haematology team",
+        "#b9a4ff"
+       ],
+       [
+        "Fever on chemo",
+        "call your care team now",
+        "#ef476f"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "Which white blood cell is the most common?",
+     [
+      "Basophil",
+      "Neutrophil",
+      "Eosinophil",
+      "Monocyte"
+     ],
+     1,
+     "Neutrophils make up around 60% of white cells."
+    ],
+    [
+     "Which cells make antibodies?",
+     [
+      "Red blood cells",
+      "Platelets",
+      "Neutrophils",
+      "B cells"
+     ],
+     3,
+     "B cells are lymphocytes that make antibodies."
+    ],
+    [
+     "Which layer of immunity is there from birth and acts fast?",
+     [
+      "Innate immunity",
+      "Adaptive immunity",
+      "Vaccine immunity",
+      "Memory immunity"
+     ],
+     0,
+     "Adaptive immunity takes days to start the first time."
+    ],
+    [
+     "How do vaccines protect you?",
+     [
+      "They kill every germ in the air",
+      "They replace your white cells",
+      "They train memory cells with a harmless germ or piece",
+      "They raise your temperature"
+     ],
+     2,
+     "Memory cells then respond faster and stronger to the real germ."
+    ],
+    [
+     "What does a high white count most often mean?",
+     [
+      "Your body is fighting an infection",
+      "You have too much iron",
+      "You are dehydrated",
+      "Your bones are weak"
+     ],
+     0,
+     "Stress, smoking, steroids and inflammation can raise it too."
+    ]
+   ]
+  },
+  {
+   "id": "bl_amr",
+   "ch": "Germs and defences",
+   "title": "Antibiotic resistance",
+   "icon": "warn",
+   "blurb": "Antibiotics saved millions of lives, but bacteria are learning to survive them. Let's see how resistance evolves, why it matters, and what you can do to keep antibiotics working.",
+   "blurb_ja": "抗生物質は何百万人もの命を救ってきたけど、細菌はそれに負けない方法を身につけつつあるんだ。薬剤耐性がどうやって生まれるのか、なぜ大事なのか、そして抗生物質を守るために自分にできることを見ていこう。",
+   "beats": [
+    {
+     "text": "Antibiotics kill bacteria or stop them multiplying. They do nothing against viruses, so they won't help colds, flu or most coughs and sore throats. Antimicrobial resistance, or AMR, is when germs stop responding to the medicines meant to treat them.",
+     "ja": "抗生物質は、細菌を殺したり、ふえるのを止めたりする薬だよ。ウイルスにはまったく効かないから、かぜやインフルエンザ、ほとんどのせきやのどの痛みには役に立たないんだ。薬剤耐性、AMRは、ばい菌が治療のための薬に反応しなくなることだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Bacteria",
+      "l1": [
+       "living cells",
+       "antibiotics can work",
+       "e.g. strep throat",
+       "e.g. some UTIs"
+      ],
+      "t2": "Viruses",
+      "l2": [
+       "use your cells",
+       "antibiotics useless",
+       "colds, flu",
+       "most sore throats"
+      ]
+     }
+    },
+    {
+     "text": "Resistance is evolution at high speed. Among billions of bacteria, a few may carry a chance mutation that helps them survive a drug. The antibiotic kills the rest, the survivors multiply, and some bacteria can divide every 20 minutes or so.",
+     "ja": "薬剤耐性は、ものすごく速く進む進化なんだ。何十億もの細菌の中には、たまたま薬に負けない突然変異を持つものが少しいるかもしれないよ。抗生物質がほかの細菌を倒すと、生き残ったものがふえていくんだ。細菌の中には、20分くらいで分裂するものもいるんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Natural selection in action",
+      "rows": [
+       [
+        "Many bacteria",
+        "a few resist by chance",
+        "#8d98b3"
+       ],
+       [
+        "Antibiotic",
+        "kills the sensitive ones",
+        "#5cc8ff"
+       ],
+       [
+        "Survivors",
+        "the resistant few",
+        "#ffd166"
+       ],
+       [
+        "They multiply",
+        "a resistant infection",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Bacteria can also share resistance genes, even between different species, often on small rings of DNA called plasmids. Transferable resistance was first found in Japan in 1959, in Shigella bacteria from a dysentery outbreak that resisted several drugs at once.",
+     "ja": "細菌は、耐性の遺伝子をほかの細菌に分けることもできるんだ。ちがう種類の細菌どうしでもだよ。よく使われるのは、プラスミドという小さな輪っかのDNAなんだ。うつる耐性が初めて見つかったのは1959年の日本で、赤痢の流行で見つかった赤痢菌が、いくつもの薬に同時に耐性を持っていたんだよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Plasmid",
+        "e": "⭕",
+        "jp": "プラスミド",
+        "ro": "purasumido",
+        "kana": "プラスミド",
+        "facts": [
+         "Small ring of DNA",
+         "Can carry resistance",
+         "Moves between bacteria"
+        ],
+        "c": "#b9a4ff"
+       },
+       {
+        "name": "Japan, 1959",
+        "e": "🔬",
+        "jp": "赤痢菌",
+        "ro": "sekiri kin",
+        "kana": "せきりきん",
+        "facts": [
+         "Shigella outbreak",
+         "Resisted many drugs",
+         "Shared via plasmids"
+        ],
+        "c": "#ffd166"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Resistant bacteria use a few main tricks. Some make enzymes that break the drug down, some pump it straight back out, some change the target the drug attacks, and some build walls that keep it from getting in.",
+     "ja": "耐性を持つ細菌には、おもないくつかの作戦があるよ。薬を分解する酵素を作るもの、薬をすぐに外へくみ出すもの、薬がねらう標的を変えてしまうもの、そして薬が入ってこられないように壁を作るものがいるんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "How bacteria resist",
+      "rows": [
+       [
+        "Break it",
+        "enzymes destroy the drug",
+        "#ef476f"
+       ],
+       [
+        "Pump it out",
+        "efflux pumps",
+        "#ffd166"
+       ],
+       [
+        "Change the target",
+        "drug can't latch on",
+        "#5cc8ff"
+       ],
+       [
+        "Block entry",
+        "tougher outer wall",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "MRSA is Staphylococcus aureus that resists methicillin and related antibiotics. Methicillin arrived in 1959, and resistant strains were reported just two years later. Other big worries include drug-resistant E. coli and Klebsiella, multidrug-resistant tuberculosis and gonorrhoea.",
+     "ja": "MRSAは、メチシリンや似た抗生物質が効かない黄色ブドウ球菌のことだよ。メチシリンが登場したのは1959年で、そのたった2年後には耐性菌が報告されたんだ。ほかにも、薬の効かない大腸菌やクレブシエラ、多剤耐性結核、淋菌が大きな心配のたねなんだよ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "1928",
+        "Fleming finds penicillin"
+       ],
+       [
+        "1959",
+        "Methicillin introduced"
+       ],
+       [
+        "1961",
+        "First MRSA reported (UK)"
+       ],
+       [
+        "Today",
+        "MRSA, resistant E. coli, TB"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Every dose gives resistant bacteria a chance to win, so unneeded use matters. Drivers include antibiotics for viral illnesses, the wrong choice of drug, and heavy use in farm animals. The EU banned antibiotics as animal growth promoters in 2006.",
+     "ja": "抗生物質を使うたびに、耐性菌が勝ち残るチャンスが生まれるから、いらない使い方が問題なんだ。原因には、ウイルスの病気への使用、薬の選びまちがい、そして家畜への大量の使用があるよ。ヨーロッパ連合、EUは、2006年に家畜を早く育てるための抗生物質の使用を禁止したんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "What drives resistance",
+      "rows": [
+       [
+        "Viral illness",
+        "antibiotics can't help",
+        "#5cc8ff"
+       ],
+       [
+        "Wrong drug",
+        "too broad, wrong dose",
+        "#ffd166"
+       ],
+       [
+        "Farm animals",
+        "growth, mass treatment",
+        "#06d6a0"
+       ],
+       [
+        "Poor hygiene",
+        "germs spread easily",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "The toll is large. WHO says about 1 in 6 lab-confirmed bacterial infections in 2023 were resistant. A 2024 Lancet study estimated 1.14 million deaths directly caused by resistant bacteria in 2021, rising to about 1.91 million a year by 2050 without action.",
+     "ja": "被害はとても大きいんだ。WHOによると、2023年に検査で確かめられた細菌感染の約6件に1件が、薬の効かないものだったよ。2024年のランセットの研究では、2021年に耐性菌が直接の原因で約114万人が亡くなって、対策をしなければ2050年には年に約191万人にふえると推定されているんだ。",
+     "visual": {
+      "type": "bars",
+      "title": "Deaths caused by AMR",
+      "rows": [
+       [
+        "2019 estimate",
+        1.27,
+        "#8d98b3",
+        "1.27 m"
+       ],
+       [
+        "2021 estimate",
+        1.14,
+        "#ffd166",
+        "1.14 m"
+       ],
+       [
+        "2050 forecast",
+        1.91,
+        "#ef476f",
+        "1.91 m"
+       ]
+      ],
+      "foot": "Directly attributable deaths per year (GRAM)"
+     }
+    },
+    {
+     "text": "You may remember the rule 'always finish the course'. Experts now say the right length depends on the infection, and many courses are shorter than they used to be. So today's advice is simple: take antibiotics exactly as your doctor or pharmacist tells you.",
+     "ja": "「薬は必ず最後まで飲みきって」というルールを覚えているかな。今の専門家は、ちょうどいい期間は感染症によってちがうと言っていて、昔より短くなった治療も多いんだ。だから今のアドバイスはシンプルで、お医者さんや薬剤師さんに言われたとおりに飲むことだよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Old slogan",
+      "l1": [
+       "always finish",
+       "same for everyone",
+       "longer courses"
+      ],
+      "t2": "Today",
+      "l2": [
+       "follow your prescriber",
+       "length fits infection",
+       "ask before stopping"
+      ]
+     }
+    },
+    {
+     "text": "Japan's first National Action Plan on AMR began in April 2016, and a second covers 2023 to 2027, spanning people, animals, food and environment. Human antibiotic use fell about 33% from 2013 to 2021. One goal: MRSA at 20% or less of S. aureus samples.",
+     "ja": "日本は2016年4月に初めての薬剤耐性（AMR）対策アクションプランを決めて、2023年から2027年の2つ目のプランも作ったよ。人、動物、食品、環境をまとめて考えるプランなんだ。人の抗生物質の使用量は、2013年から2021年までに約33％へったよ。目標の1つは、黄色ブドウ球菌のうちMRSAの割合を20％以下にすることなんだ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "2013",
+        "Baseline for antibiotic use"
+       ],
+       [
+        "2016",
+        "First action plan (April)"
+       ],
+       [
+        "2021",
+        "Human use down ~33% vs 2013"
+       ],
+       [
+        "2023",
+        "Second plan (2023-2027)"
+       ],
+       [
+        "2027",
+        "Goal: MRSA 20% or less"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "You can help. Don't ask for antibiotics for colds or flu. Take them only as prescribed, and never share them or keep leftovers. Wash your hands, keep vaccines up to date and handle food safely, because fewer infections means fewer antibiotics needed.",
+     "ja": "きみにもできることがあるよ。かぜやインフルエンザで抗生物質をほしがらないこと。処方されたとおりにだけ飲んで、人にあげたり、残りをとっておいたりしないこと。手を洗って、ワクチンを受けて、食べものを安全にあつかおう。感染が少なければ、抗生物質も少なくてすむからね。",
+     "visual": {
+      "type": "steps",
+      "title": "What you can do",
+      "rows": [
+       [
+        "No antibiotics for colds",
+        "they don't work on viruses",
+        "#5cc8ff"
+       ],
+       [
+        "Take as prescribed",
+        "follow your doctor",
+        "#06d6a0"
+       ],
+       [
+        "Never share or save",
+        "no leftover pills",
+        "#ffd166"
+       ],
+       [
+        "Wash hands",
+        "soap and water",
+        "#ff9ecf"
+       ],
+       [
+        "Vaccines",
+        "prevent infections",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "Which of these can antibiotics treat?",
+     [
+      "The common cold",
+      "Flu",
+      "A bacterial infection",
+      "Most sore throats"
+     ],
+     2,
+     "Antibiotics work on bacteria, not viruses."
+    ],
+    [
+     "Where was transferable antibiotic resistance first found, in 1959?",
+     [
+      "Japan",
+      "Brazil",
+      "Canada",
+      "Egypt"
+     ],
+     0,
+     "Shigella from a dysentery outbreak resisted several drugs at once."
+    ],
+    [
+     "MRSA is Staphylococcus aureus that resists which antibiotic?",
+     [
+      "Insulin",
+      "Methicillin",
+      "Aspirin",
+      "Vitamin C"
+     ],
+     1,
+     "Methicillin arrived in 1959; resistant strains appeared in 1961."
+    ],
+    [
+     "What is today's advice on how long to take antibiotics?",
+     [
+      "Stop as soon as you feel better",
+      "Always double the course",
+      "Save half for next time",
+      "Exactly as your doctor or pharmacist tells you"
+     ],
+     3,
+     "The right length depends on the infection."
+    ],
+    [
+     "What is one goal of Japan's 2023-2027 AMR action plan?",
+     [
+      "Ban all antibiotics",
+      "MRSA at 20% or less of S. aureus samples",
+      "Double antibiotic use",
+      "Stop all vaccines"
+     ],
+     1,
+     "Japan's plans cover people, animals, food and the environment."
+    ]
+   ]
+  }
+ ]
+}

@@ -13,60 +13,335 @@
     {
      "text": "Tropical rainforests grow in a warm, wet belt near the equator, mostly between the Tropic of Cancer and the Tropic of Capricorn. Every month averages over 18°C, and heavy rain falls all year round.",
      "ja": "熱帯雨林は、赤道の近くのあたたかくてしめった帯に広がっているよ。だいたい北回帰線と南回帰線のあいだだね。どの月も平均気温が18度をこえていて、1年じゅうたくさんの雨がふるんだ。",
-     "visual": {"type": "steps", "title": "A tropical rainforest needs", "rows": [["Near the equator", "mostly between the two tropics", "#ffd166"], ["Warmth all year", "every month averages over 18°C", "#ef476f"], ["Lots of rain", "and no real dry season", "#5cc8ff"]]}
+     "visual": {
+      "type": "steps",
+      "title": "A tropical rainforest needs",
+      "rows": [
+       [
+        "Near the equator",
+        "mostly between the two tropics",
+        "#ffd166"
+       ],
+       [
+        "Warmth all year",
+        "every month averages over 18°C",
+        "#ef476f"
+       ],
+       [
+        "Lots of rain",
+        "and no real dry season",
+        "#5cc8ff"
+       ]
+      ]
+     }
     },
     {
      "text": "Most tropical rainforests get about 1,750 to 3,000 mm of rain a year, and some get far more. The trees help make their own rain: water breathed out by their leaves rises and forms thick clouds.",
      "ja": "ほとんどの熱帯雨林では、1年に約1750から3000ミリの雨がふるよ。もっとずっと多いところもあるんだ。しかも木は自分で雨づくりを手伝っているの。葉っぱから出た水が空にのぼって、厚い雲になるんだよ。",
-     "visual": {"type": "bars", "title": "Rain in a year (mm)", "rows": [["Desert", 250, "#ef476f", "under 250"], ["Tokyo", 1600, "#ffd166", "~1,600"], ["Tropical rainforest", 3000, "#06d6a0", "1,750-3k"]], "foot": "Many rainforests get even more than 3,000 mm"}
+     "visual": {
+      "type": "bars",
+      "title": "Rain in a year (mm)",
+      "rows": [
+       [
+        "Desert",
+        250,
+        "#ef476f",
+        "under 250"
+       ],
+       [
+        "Tokyo",
+        1600,
+        "#ffd166",
+        "~1,600"
+       ],
+       [
+        "Tropical rainforest",
+        3000,
+        "#06d6a0",
+        "1,750-3k"
+       ]
+      ],
+      "foot": "Many rainforests get even more than 3,000 mm"
+     }
     },
     {
      "text": "A rainforest is built in layers. Giant emergent trees poke out at 45 to 55 metres. Below them, the canopy forms a leafy roof 30 to 45 metres up, then comes the dim understorey, and finally the dark forest floor.",
      "ja": "熱帯雨林は、何段もの層でできているよ。いちばん上は超高木層で、45から55メートルの大きな木がつき出ているんだ。その下には、30から45メートルの高さに葉っぱの屋根、林冠が広がっているよ。その下にうす暗い低木層、そしていちばん下に暗い林床があるんだ。",
-     "visual": {"type": "steps", "title": "Four layers, top to bottom", "rows": [["Emergent", "giants at 45-55 m, a few up to 80 m", "#ffd166"], ["Canopy", "leafy roof at 30-45 m; busiest layer", "#06d6a0"], ["Understorey", "young trees and palms; about 5% light", "#5cc8ff"], ["Forest floor", "only about 2% of the sunlight", "#b9a4ff"]]}
+     "visual": {
+      "type": "steps",
+      "title": "Four layers, top to bottom",
+      "rows": [
+       [
+        "Emergent",
+        "giants at 45-55 m, a few up to 80 m",
+        "#ffd166"
+       ],
+       [
+        "Canopy",
+        "leafy roof at 30-45 m; busiest layer",
+        "#06d6a0"
+       ],
+       [
+        "Understorey",
+        "young trees and palms; about 5% light",
+        "#5cc8ff"
+       ],
+       [
+        "Forest floor",
+        "only about 2% of the sunlight",
+        "#b9a4ff"
+       ]
+      ]
+     }
     },
     {
-     "text": "Scientists estimate that 40 to 75 percent of all species live in rainforests. The canopy alone may hold half of all plant species, and a single hectare can hold tens of thousands of kinds of insect.",
-     "ja": "科学者の見積もりでは、生き物の種の40から75パーセントが熱帯雨林にすんでいるんだって。林冠だけで植物の種の半分がいるかもしれないし、たった1ヘクタールに何万種類もの虫がいることもあるんだよ。",
-     "visual": {"type": "stat", "big": "40-75%", "label": "of all species live in rainforests", "sub": "estimates vary; many are still unnamed", "emo": "🦜", "col": "#06d6a0"}
+     "text": "Scientists estimate that 40 to 75 percent of all species live in rainforests. Much of that life is up in the canopy, and a single hectare can hold tens of thousands of kinds of insect.",
+     "ja": "科学者の見積もりでは、生き物の種の40から75パーセントが熱帯雨林にすんでいるんだって。その多くは高い林冠でくらしていて、たった1ヘクタールに何万種類もの虫がいることもあるんだよ。",
+     "visual": {
+      "type": "stat",
+      "big": "40-75%",
+      "label": "of all species live in rainforests",
+      "sub": "estimates vary; many are still unnamed",
+      "emo": "🦜",
+      "col": "#06d6a0"
+     }
     },
     {
      "text": "The three great rainforest regions are the Amazon, the Congo Basin and Southeast Asia with New Guinea. The Amazon is the biggest, about 6 million square kilometres across nine countries, with around 60 percent in Brazil.",
      "ja": "熱帯雨林の3大地域は、アマゾン、コンゴ盆地、それに東南アジアとニューギニアだよ。いちばん大きいのはアマゾンで、約600万平方キロメートル。9つの国にまたがっていて、その約60パーセントはブラジルにあるんだ。",
-     "visual": {"type": "cards", "list": [{"name": "Amazon", "e": "🐆", "facts": ["about 6 million km²", "60% in Brazil", "16,000 tree species"], "c": "#06d6a0"}, {"name": "Congo Basin", "e": "🦍", "facts": ["second biggest", "gorillas, bonobos", "okapi, elephants"], "c": "#ffd166"}, {"name": "SE Asia", "e": "🦧", "facts": ["Borneo, Sumatra", "New Guinea", "orangutans"], "c": "#ff9ecf"}]}
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Amazon",
+        "e": "🐆",
+        "facts": [
+         "about 6 million km²",
+         "60% in Brazil",
+         "16,000 tree species"
+        ],
+        "c": "#06d6a0"
+       },
+       {
+        "name": "Congo Basin",
+        "e": "🦍",
+        "facts": [
+         "second biggest",
+         "gorillas, bonobos",
+         "okapi, elephants"
+        ],
+        "c": "#ffd166"
+       },
+       {
+        "name": "SE Asia",
+        "e": "🦧",
+        "facts": [
+         "Borneo, Sumatra",
+         "New Guinea",
+         "orangutans"
+        ],
+        "c": "#ff9ecf"
+       }
+      ]
+     }
     },
     {
      "text": "Why is forest cut down? Farming causes nearly 90 percent of deforestation worldwide. In the Amazon most cleared land becomes cattle pasture, soy fields spread too, oil palm replaced much forest in Indonesia and Malaysia, and logging roads open the way.",
      "ja": "どうして森は切られるのかな？世界の森林破壊の約90パーセントは、農業が原因なんだ。アマゾンでは、切られた土地のほとんどが牛の牧場になるし、大豆畑も広がっているよ。インドネシアやマレーシアでは、たくさんの森がアブラヤシ農園に変わったんだ。木材をとるための道も、森の奥への入り口になってしまうんだよ。",
-     "visual": {"type": "steps", "title": "What clears the forest", "rows": [["Cattle", "most cleared Amazon land becomes pasture", "#ef476f"], ["Soy", "big farms; much of it animal feed", "#ffd166"], ["Palm oil", "plantations in Indonesia and Malaysia", "#ff9ecf"], ["Logging and mining", "roads open up the deep forest", "#8d98b3"]]}
+     "visual": {
+      "type": "steps",
+      "title": "What clears the forest",
+      "rows": [
+       [
+        "Cattle",
+        "most cleared Amazon land becomes pasture",
+        "#ef476f"
+       ],
+       [
+        "Soy",
+        "big farms; much of it animal feed",
+        "#ffd166"
+       ],
+       [
+        "Palm oil",
+        "plantations in Indonesia and Malaysia",
+        "#ff9ecf"
+       ],
+       [
+        "Logging and mining",
+        "roads open up the deep forest",
+        "#8d98b3"
+       ]
+      ]
+     }
     },
     {
      "text": "Global Forest Watch found the tropics lost about 4.3 million hectares of primary rainforest in 2025. That's 36 percent less than the record 6.7 million in 2024, a year of huge fires, but still far more than a decade ago.",
      "ja": "グローバル・フォレスト・ウォッチによると、2025年に熱帯では約430万ヘクタールの原生林が失われたんだ。大きな火事が多かった2024年の過去最悪、670万ヘクタールより36パーセント少ないよ。でも、10年前よりはまだずっと多いんだ。",
-     "visual": {"type": "bars", "title": "Tropical primary forest lost", "rows": [["2024 (record, big fires)", 67, "#ef476f", "6.7 M ha"], ["2025", 43, "#ffd166", "4.3 M ha"]], "foot": "Global Forest Watch, University of Maryland data"}
+     "visual": {
+      "type": "bars",
+      "title": "Tropical primary forest lost",
+      "rows": [
+       [
+        "2024 (record, big fires)",
+        67,
+        "#ef476f",
+        "6.7 M ha"
+       ],
+       [
+        "2025",
+        43,
+        "#ffd166",
+        "4.3 M ha"
+       ]
+      ],
+      "foot": "Global Forest Watch, University of Maryland data"
+     }
     },
     {
      "text": "The UN's food agency, FAO, gives the long view. Forests cover about 32 percent of the land. About 10.9 million hectares a year were cleared from 2015 to 2025, down from 17.6 million a year in the 1990s.",
      "ja": "国連の食糧農業機関、FAOは長い目で見た数字を出しているよ。森は陸地の約32パーセントをおおっているんだ。2015年から2025年には、1年に約1090万ヘクタールの森が切りひらかれたよ。1990年代の1年に1760万ヘクタールよりは減っているんだ。",
-     "visual": {"type": "time", "rows": [["1990s", "17.6 million ha cleared a year"], ["2000-15", "13.6 million ha cleared a year"], ["2015-25", "10.9 million ha cleared a year"], ["2025", "forests cover about 32% of land"]]}
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "1990s",
+        "17.6 million ha cleared a year"
+       ],
+       [
+        "2000-15",
+        "13.6 million ha cleared a year"
+       ],
+       [
+        "2015-25",
+        "10.9 million ha cleared a year"
+       ],
+       [
+        "2025",
+        "forests cover about 32% of land"
+       ]
+      ]
+     }
     },
     {
      "text": "Rainforests aren't only tropical. Cool, wet temperate rainforests grow on coasts like North America's Pacific Northwest and southern Chile. Japan's Yakushima counts too: it gets 4,000 to 10,000 mm of rain a year, and its mossy cedar forests became a World Heritage Site in 1993.",
      "ja": "雨林は熱帯だけじゃないよ。すずしくてしめった温帯雨林が、北アメリカの太平洋岸北西部やチリの南部の海岸にあるんだ。日本の屋久島もそのひとつだよ。1年に4000から1万ミリもの雨がふって、コケにおおわれた杉の森は1993年に世界遺産になったんだ。",
-     "visual": {"type": "cards", "list": [{"name": "Yakushima", "e": "🌲", "jp": "屋久島", "ro": "Yakushima", "kana": "やくしま", "facts": ["4,000-10,000 mm rain", "old yakusugi cedars", "World Heritage, 1993"], "c": "#06d6a0"}, {"name": "Pacific Northwest", "e": "🌧️", "facts": ["Alaska to California", "largest temperate", "rainforest region"], "c": "#5cc8ff"}]}
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Yakushima",
+        "e": "🌲",
+        "jp": "屋久島",
+        "ro": "Yakushima",
+        "kana": "やくしま",
+        "facts": [
+         "4,000-10,000 mm rain",
+         "old yakusugi cedars",
+         "World Heritage, 1993"
+        ],
+        "c": "#06d6a0"
+       },
+       {
+        "name": "Pacific Northwest",
+        "e": "🌧️",
+        "facts": [
+         "Alaska to California",
+         "largest temperate",
+         "rainforest region"
+        ],
+        "c": "#5cc8ff"
+       }
+      ]
+     }
     },
     {
      "text": "What helps? Protecting parks and the lands of Indigenous peoples, stopping illegal clearing, and buying certified wood, paper and palm oil. In 2025 Brazil's forest loss not caused by fire fell to its lowest on record, so change is possible.",
      "ja": "わたしたちにできることは何かな？自然公園や先住民の土地を守ること、違法な伐採を止めること、それに認証された木材や紙、パーム油を選ぶことだよ。2025年、ブラジルでは火事以外の森の減り方が記録上いちばん少なくなったんだ。だから、変えることはできるんだよ。",
-     "visual": {"type": "steps", "title": "Ways to help rainforests", "rows": [["Protect land", "parks and Indigenous territories", "#06d6a0"], ["Enforce the law", "stop illegal clearing and fires", "#5cc8ff"], ["Choose certified", "wood, paper and palm oil labels", "#ffd166"], ["Waste less", "less paper, food and beef wasted", "#ff9ecf"]]}
+     "visual": {
+      "type": "steps",
+      "title": "Ways to help rainforests",
+      "rows": [
+       [
+        "Protect land",
+        "parks and Indigenous territories",
+        "#06d6a0"
+       ],
+       [
+        "Enforce the law",
+        "stop illegal clearing and fires",
+        "#5cc8ff"
+       ],
+       [
+        "Choose certified",
+        "wood, paper and palm oil labels",
+        "#ffd166"
+       ],
+       [
+        "Waste less",
+        "less paper, food and beef wasted",
+        "#ff9ecf"
+       ]
+      ]
+     }
     }
    ],
    "quiz": [
-    ["About how much sunlight reaches the rainforest floor?", ["About half", "About 2 percent", "About a quarter", "All of it"], 1, "The canopy's leafy roof blocks almost all of the light."],
-    ["Which is the world's largest tropical rainforest?", ["The Congo Basin", "New Guinea", "The Amazon", "Sumatra"], 2, "About 6 million km² across nine countries, 60% in Brazil."],
-    ["What is the main use of cleared land in the Amazon?", ["Cattle pasture", "New cities", "Ski resorts", "Solar farms"], 0, "Farming causes nearly 90% of deforestation worldwide."],
-    ["How did tropical primary forest loss in 2025 compare with the 2024 record?", ["About 36% higher", "Exactly the same", "Almost zero", "About 36% lower"], 3, "About 4.3 million hectares, down from 6.7 million, but still high."],
-    ["Japan's Yakushima is an example of…", ["a hot desert", "a temperate rainforest", "tundra", "a tropical savanna"], 1, "It gets 4,000 to 10,000 mm of rain a year."]
+    [
+     "About how much sunlight reaches the rainforest floor?",
+     [
+      "About half",
+      "About 2 percent",
+      "About a quarter",
+      "All of it"
+     ],
+     1,
+     "The canopy's leafy roof blocks almost all of the light."
+    ],
+    [
+     "Which is the world's largest tropical rainforest?",
+     [
+      "The Congo Basin",
+      "New Guinea",
+      "The Amazon",
+      "Sumatra"
+     ],
+     2,
+     "About 6 million km² across nine countries, 60% in Brazil."
+    ],
+    [
+     "What is the main use of cleared land in the Amazon?",
+     [
+      "Cattle pasture",
+      "New cities",
+      "Ski resorts",
+      "Solar farms"
+     ],
+     0,
+     "Farming causes nearly 90% of deforestation worldwide."
+    ],
+    [
+     "How did tropical primary forest loss in 2025 compare with the 2024 record?",
+     [
+      "About 36% higher",
+      "Exactly the same",
+      "Almost zero",
+      "About 36% lower"
+     ],
+     3,
+     "About 4.3 million hectares, down from 6.7 million, but still high."
+    ],
+    [
+     "Japan's Yakushima is an example of…",
+     [
+      "a hot desert",
+      "a temperate rainforest",
+      "tundra",
+      "a tropical savanna"
+     ],
+     1,
+     "It gets 4,000 to 10,000 mm of rain a year."
+    ]
    ]
   },
   {
@@ -78,62 +353,288 @@
    "blurb_ja": "砂漠って、暑さや砂のことじゃなくて、乾燥のことなんだよ。砂漠ができるわけや、サボテンやラクダがどうやって生きのびているのか、それから鳥取砂丘が砂漠じゃない理由も見ていこうね。",
    "beats": [
     {
-     "text": "A desert is a place that gets very little rain or snow, usually under about 250 mm a year. What counts is dryness, not heat. About a third of Earth's land is dry like this, arid or semi-arid.",
+     "text": "A desert is a place that gets very little rain or snow, usually under about 250 mm a year. What counts is dryness, not heat. About a third of Earth's land is dry, either arid or semi-arid.",
      "ja": "砂漠というのは、雨や雪がとても少ない場所のことで、ふつうは1年に約250ミリより少ないところをいうよ。大事なのは乾燥で、暑さじゃないんだ。地球の陸地の約3分の1は、こういう乾燥地や半乾燥地なんだよ。",
-     "visual": {"type": "stat", "big": "<250 mm", "label": "of rain or snow a year", "sub": "the usual line for a desert", "emo": "🏜️", "col": "#ffd166"}
+     "visual": {
+      "type": "stat",
+      "big": "<250 mm",
+      "label": "of rain or snow a year",
+      "sub": "the usual line for a desert",
+      "emo": "🏜️",
+      "col": "#ffd166"
+     }
     },
     {
-     "text": "So deserts can be hot or cold. Antarctica, about 14 million square kilometres, is the biggest desert of all; it gets only around 50 mm a year. The Sahara, about 9 million, is the biggest hot desert.",
-     "ja": "だから、砂漠には暑い砂漠と寒い砂漠があるんだ。いちばん大きな砂漠は南極で、約1400万平方キロメートル。1年の降水量は約50ミリしかないんだよ。暑い砂漠でいちばん大きいのはサハラで、約900万平方キロメートルなんだ。",
-     "visual": {"type": "vs", "t1": "Hot deserts", "l1": ["Sahara (largest hot)", "Arabian", "Sonoran", "Australia's deserts"], "t2": "Cold deserts", "l2": ["Antarctica (largest)", "Gobi", "Patagonian", "Arctic polar desert"]}
+     "text": "So deserts can be hot or cold. Antarctica, about 14 million square kilometres, is the biggest desert of all; its icy middle gets less than 50 mm a year. The Sahara, about 9 million, is the biggest hot desert.",
+     "ja": "だから、砂漠には暑い砂漠と寒い砂漠があるんだ。いちばん大きな砂漠は南極で、約1400万平方キロメートル。氷におおわれた内陸では、1年の降水量が50ミリにもとどかないんだよ。暑い砂漠でいちばん大きいのはサハラで、約900万平方キロメートルなんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Hot deserts",
+      "l1": [
+       "Sahara (largest hot)",
+       "Arabian",
+       "Sonoran",
+       "Australia's deserts"
+      ],
+      "t2": "Cold deserts",
+      "l2": [
+       "Antarctica (largest)",
+       "Gobi",
+       "Patagonian",
+       "Arctic polar desert"
+      ]
+     }
     },
     {
      "text": "Most deserts aren't sandy. Only about 20 percent of the world's desert is sand; the rest is rocky plateau, gravel plains, salt flats and mountains. With no clouds to hold heat in, nights can turn surprisingly cold.",
      "ja": "ほとんどの砂漠は、じつは砂だらけじゃないんだよ。世界の砂漠のうち砂の場所は約20パーセントだけで、残りは岩の台地や小石の平原、塩の平原、それに山なんだ。熱をとじこめる雲がないから、夜はびっくりするほど冷えることもあるんだよ。",
-     "visual": {"type": "stat", "big": "20%", "label": "of the world's desert is sand", "sub": "the rest: rock, gravel, salt flats, mountains", "emo": "🪨", "col": "#ff9ecf"}
+     "visual": {
+      "type": "stat",
+      "big": "20%",
+      "label": "of the world's desert is sand",
+      "sub": "the rest: rock, gravel, salt flats, mountains",
+      "emo": "🪨",
+      "col": "#ff9ecf"
+     }
     },
     {
      "text": "Why do deserts form? Near 30 degrees north and south, air that rose over the equator sinks again, warming and drying as it falls, so clouds rarely form. That gives us the Sahara and Arabia. Other deserts, like the Gobi, lie far from any sea.",
      "ja": "砂漠はどうしてできるのかな？北緯と南緯30度くらいでは、赤道で上がった空気がまたおりてくるんだ。おりる空気はあたたまって乾くから、雲がなかなかできないの。それでサハラやアラビアの砂漠ができるんだよ。ゴビ砂漠のように、海からとても遠いせいで乾いている砂漠もあるんだ。",
-     "visual": {"type": "steps", "title": "Four desert makers", "rows": [["Sinking air", "near 30°N and S: Sahara, Arabia", "#ffd166"], ["Far from the sea", "inland Asia: the Gobi", "#ff9ecf"], ["Rain shadow", "mountains catch the rain: Taklamakan", "#b9a4ff"], ["Cold currents", "cool, foggy coasts: Atacama, Namib", "#5cc8ff"]]}
+     "visual": {
+      "type": "steps",
+      "title": "Four desert makers",
+      "rows": [
+       [
+        "Sinking air",
+        "near 30°N and S: Sahara, Arabia",
+        "#ffd166"
+       ],
+       [
+        "Far from the sea",
+        "inland Asia: the Gobi",
+        "#ff9ecf"
+       ],
+       [
+        "Rain shadow",
+        "mountains catch the rain: Taklamakan",
+        "#b9a4ff"
+       ],
+       [
+        "Cold currents",
+        "cool, foggy coasts: Atacama, Namib",
+        "#5cc8ff"
+       ]
+      ]
+     }
     },
     {
      "text": "Mountains cast rain shadows: air drops its rain climbing one side and arrives dry on the other. Cold ocean currents chill coastal air so it holds little rain. Chile's Atacama has both, and some of its weather stations have never recorded rain.",
      "ja": "山は「雨かげ」を作るよ。空気は山の片側をのぼるときに雨をふらせて、反対側には乾いた空気がおりてくるんだ。冷たい海流も、海岸の空気を冷やして雨をふりにくくするよ。チリのアタカマ砂漠には両方がそろっていて、一度も雨を記録したことのない観測所もあるんだって。",
-     "visual": {"type": "stat", "big": "1 mm", "label": "of rain a year in parts of Atacama", "sub": "Andes plus the cold Humboldt Current", "emo": "🌵", "col": "#ef476f"}
+     "visual": {
+      "type": "stat",
+      "big": "1 mm",
+      "label": "of rain a year in parts of Atacama",
+      "sub": "Andes plus the cold Humboldt Current",
+      "emo": "🌵",
+      "col": "#ef476f"
+     }
     },
     {
      "text": "Desert plants save every drop. A cactus stores water in its thick stem, and its spines are leaves that changed shape. It opens its pores at night, when it's cooler, to lose less water. Some plants sprout, flower and seed within weeks of rain.",
      "ja": "砂漠の植物は、水を1滴もむだにしないよ。サボテンは太いくきに水をためていて、トゲは葉っぱが形を変えたものなんだ。すずしい夜に気孔をあけるから、水があまり逃げないんだよ。雨がふると、数週間で芽を出して花をさかせ、種を残す植物もあるんだ。",
-     "visual": {"type": "steps", "title": "How a cactus copes", "rows": [["Thick stem", "stores water for dry months", "#06d6a0"], ["Spines", "leaves that changed shape", "#ffd166"], ["Night breathing", "pores open when it's cool", "#b9a4ff"], ["Waxy skin", "keeps water from escaping", "#5cc8ff"]]}
+     "visual": {
+      "type": "steps",
+      "title": "How a cactus copes",
+      "rows": [
+       [
+        "Thick stem",
+        "stores water for dry months",
+        "#06d6a0"
+       ],
+       [
+        "Spines",
+        "leaves that changed shape",
+        "#ffd166"
+       ],
+       [
+        "Night breathing",
+        "pores open when it's cool",
+        "#b9a4ff"
+       ],
+       [
+        "Waxy skin",
+        "keeps water from escaping",
+        "#5cc8ff"
+       ]
+      ]
+     }
     },
     {
      "text": "Animals have tricks too. A camel's hump stores fat, not water; camels survive losing over 30 percent of their body water, then drink over 100 litres at once. Fennec foxes lose heat through huge ears, and some kangaroo rats never need to drink.",
      "ja": "動物にもいろいろな工夫があるよ。ラクダのこぶにたまっているのは水じゃなくて脂肪なんだ。体の水分を30パーセント以上失っても生きのびて、一度に100リットル以上も水を飲めるんだよ。フェネックは大きな耳から熱を逃がすし、水をまったく飲まなくてもいいカンガルーネズミもいるんだ。",
-     "visual": {"type": "cards", "list": [{"name": "Camel", "e": "🐪", "jp": "駱駝", "ro": "rakuda", "kana": "らくだ", "facts": ["hump is fat", "drinks 100+ litres"], "c": "#ffd166"}, {"name": "Fennec fox", "e": "🦊", "facts": ["smallest fox", "ears shed heat"], "c": "#ff9ecf"}, {"name": "Kangaroo rat", "e": "🐭", "facts": ["water from seeds", "hides in burrows"], "c": "#b9a4ff"}]}
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Camel",
+        "e": "🐪",
+        "jp": "駱駝",
+        "ro": "rakuda",
+        "kana": "らくだ",
+        "facts": [
+         "hump is fat",
+         "drinks 100+ litres"
+        ],
+        "c": "#ffd166"
+       },
+       {
+        "name": "Fennec fox",
+        "e": "🦊",
+        "facts": [
+         "smallest fox",
+         "ears shed heat"
+        ],
+        "c": "#ff9ecf"
+       },
+       {
+        "name": "Kangaroo rat",
+        "e": "🐭",
+        "facts": [
+         "water from seeds",
+         "hides in burrows"
+        ],
+        "c": "#b9a4ff"
+       }
+      ]
+     }
     },
     {
      "text": "Desertification means dry land wearing out, through drought plus overgrazing, overfarming and cutting trees. Drylands now cover about 41 percent of land, and a 2024 UN report found that 78 percent of land got drier in the 30 years to 2020.",
      "ja": "砂漠化というのは、乾いた土地がだめになっていくことだよ。日照りに、家畜の食べすぎや畑の使いすぎ、木の切りすぎが重なって起こるんだ。いま乾燥地は陸地の約41パーセントをしめていて、2024年の国連の報告では、2020年までの30年間で陸地の78パーセントが前より乾燥したんだって。",
-     "visual": {"type": "stat", "big": "77.6%", "label": "of land grew drier, 1990-2020", "sub": "UNCCD report, Dec 2024; drylands now 40.6%", "emo": "🌍", "col": "#ef476f"}
+     "visual": {
+      "type": "stat",
+      "big": "77.6%",
+      "label": "of land grew drier, 1990-2020",
+      "sub": "UNCCD report, Dec 2024; drylands now 40.6%",
+      "emo": "🌍",
+      "col": "#ef476f"
+     }
     },
     {
      "text": "In 2007 the African Union launched the Great Green Wall across the Sahel, the dry belt south of the Sahara. It aims to restore 100 million hectares by 2030, but a 2020 review found only about 4 percent done, and progress is still debated.",
      "ja": "2007年、アフリカ連合はサハラ砂漠の南の乾いた帯、サヘルで「緑の長城」を始めたよ。2030年までに1億ヘクタールの土地をよみがえらせるのが目標なんだ。でも2020年の調べでは、できていたのは約4パーセントだけで、いまも進み具合については意見が分かれているんだよ。",
-     "visual": {"type": "time", "rows": [["2007", "African Union launches the project"], ["2020", "review: about 4% of target done"], ["2021", "14.3 billion US dollars pledged"], ["2030", "goal: 100 million ha restored"]]}
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "2007",
+        "African Union launches the project"
+       ],
+       [
+        "2020",
+        "review: about 4% of target done"
+       ],
+       [
+        "2021",
+        "14.3 billion US dollars pledged"
+       ],
+       [
+        "2030",
+        "goal: 100 million ha restored"
+       ]
+      ]
+     }
     },
     {
      "text": "Japan has no true desert. The Tottori Sand Dunes are coastal dunes of river sand heaped up by sea winds, and about 2,000 mm of rain falls there a year. Izu Ōshima's Ura-sabaku is bare volcanic cinder, not a real desert.",
      "ja": "日本には本当の砂漠はないんだよ。鳥取砂丘は、川が運んだ砂を海風が積み上げた海岸の砂丘で、1年に約2000ミリも雨がふるんだ。伊豆大島の裏砂漠も、火山の黒い石におおわれた場所で、本物の砂漠じゃないんだよ。",
-     "visual": {"type": "words", "list": [["砂漠", "sabaku", "desert", "さばく"], ["砂丘", "sakyū", "sand dune", "さきゅう"], ["鳥取砂丘", "Tottori sakyū", "Tottori Sand Dunes", "とっとりさきゅう"], ["乾燥", "kansō", "dryness", "かんそう"]]}
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "砂漠",
+        "sabaku",
+        "desert",
+        "さばく"
+       ],
+       [
+        "砂丘",
+        "sakyū",
+        "sand dune",
+        "さきゅう"
+       ],
+       [
+        "鳥取砂丘",
+        "Tottori sakyū",
+        "Tottori Sand Dunes",
+        "とっとりさきゅう"
+       ],
+       [
+        "乾燥",
+        "kansō",
+        "dryness",
+        "かんそう"
+       ]
+      ]
+     }
     }
    ],
    "quiz": [
-    ["What makes a place a desert?", ["Temperatures above 40°C", "Very little rain or snow, usually under about 250 mm a year", "Lots of sand dunes", "No animals at all"], 1, "Dryness counts, not heat, so Antarctica is a desert."],
-    ["Why is the Atacama so dry?", ["It sits on the equator", "Its sand soaks up the rain", "Mountains and a cold ocean current block rain", "It is in the middle of Africa"], 2, "Some of its weather stations have never recorded rain."],
-    ["A camel's hump mostly stores…", ["water", "air", "bone", "fat"], 3, "Camels can lose over 30% of their body water and still survive."],
-    ["The Great Green Wall aims to restore 100 million hectares by…", ["2030", "2007", "2100", "1990"], 0, "A 2020 review found only about 4% done."],
-    ["Why are the Tottori Sand Dunes not a desert?", ["They are made of snow", "They get about 2,000 mm of rain a year", "They are too small to count", "They are inside a city"], 1, "They are coastal dunes of river sand piled up by sea winds."]
+    [
+     "What makes a place a desert?",
+     [
+      "Temperatures above 40°C",
+      "Very little rain or snow, usually under about 250 mm a year",
+      "Lots of sand dunes",
+      "No animals at all"
+     ],
+     1,
+     "Dryness counts, not heat, so Antarctica is a desert."
+    ],
+    [
+     "Why is the Atacama so dry?",
+     [
+      "It sits on the equator",
+      "Its sand soaks up the rain",
+      "Mountains and a cold ocean current block rain",
+      "It is in the middle of Africa"
+     ],
+     2,
+     "Some of its weather stations have never recorded rain."
+    ],
+    [
+     "A camel's hump mostly stores…",
+     [
+      "water",
+      "air",
+      "bone",
+      "fat"
+     ],
+     3,
+     "Camels can lose over 30% of their body water and still survive."
+    ],
+    [
+     "The Great Green Wall aims to restore 100 million hectares by…",
+     [
+      "2030",
+      "2007",
+      "2100",
+      "1990"
+     ],
+     0,
+     "A 2020 review found only about 4% done."
+    ],
+    [
+     "Why are the Tottori Sand Dunes not a desert?",
+     [
+      "They are made of snow",
+      "They get about 2,000 mm of rain a year",
+      "They are too small to count",
+      "They are inside a city"
+     ],
+     1,
+     "They are coastal dunes of river sand piled up by sea winds."
+    ]
    ]
   },
   {
@@ -147,60 +648,279 @@
     {
      "text": "Grasslands grow where there's too little rain for a forest but too much for a desert, usually about 250 to 1,000 mm a year. Depending on how you count them, they cover 20 to 40 percent of Earth's land.",
      "ja": "草原は、森ができるほど雨は多くないけど、砂漠になるほど少なくもない場所に広がるよ。だいたい1年に250から1000ミリくらいだね。数え方によって変わるけど、地球の陸地の20から40パーセントが草原なんだ。",
-     "visual": {"type": "stat", "big": "20-40%", "label": "of Earth's land is grassland", "sub": "the figure depends on the definition", "emo": "🌾", "col": "#06d6a0"}
+     "visual": {
+      "type": "stat",
+      "big": "20-40%",
+      "label": "of Earth's land is grassland",
+      "sub": "the figure depends on the definition",
+      "emo": "🌾",
+      "col": "#06d6a0"
+     }
     },
     {
-     "text": "Grasslands go by many names. Savannas, with scattered trees, cover about a fifth of the land in Africa, northern Australia and beyond. North America has prairies, Eurasia has steppes, South America has the pampas, and South Africa has the veld.",
+     "text": "Grasslands go by many names. Savannas, with scattered trees, cover about a fifth of Earth's land, in Africa, northern Australia and beyond. North America has prairies, Eurasia has steppes, South America has the pampas, and South Africa has the veld.",
      "ja": "草原にはいろいろな名前があるよ。木がぽつぽつ生えたサバンナは、アフリカやオーストラリア北部などに広がっていて、陸地の約5分の1をしめているんだ。北アメリカにはプレーリー、ユーラシアにはステップ、南アメリカにはパンパ、南アフリカにはベルドがあるんだよ。",
-     "visual": {"type": "steps", "title": "One biome, many names", "rows": [["Savanna", "tropical; scattered trees", "#ffd166"], ["Prairie", "North America's Great Plains", "#06d6a0"], ["Steppe", "Eurasia, Ukraine to Mongolia", "#5cc8ff"], ["Pampas", "Argentina, Uruguay, south Brazil", "#ff9ecf"], ["Veld", "South Africa", "#b9a4ff"]]}
+     "visual": {
+      "type": "steps",
+      "title": "One biome, many names",
+      "rows": [
+       [
+        "Savanna",
+        "tropical; scattered trees",
+        "#ffd166"
+       ],
+       [
+        "Prairie",
+        "North America's Great Plains",
+        "#06d6a0"
+       ],
+       [
+        "Steppe",
+        "Eurasia, Ukraine to Mongolia",
+        "#5cc8ff"
+       ],
+       [
+        "Pampas",
+        "Argentina, Uruguay, south Brazil",
+        "#ff9ecf"
+       ],
+       [
+        "Veld",
+        "South Africa",
+        "#b9a4ff"
+       ]
+      ]
+     }
     },
     {
      "text": "Grass is built to bounce back. It grows from near the ground, not from the tip, and its deep roots survive fire and nibbling. Fires and grazing animals kill tree seedlings, so they keep grasslands open.",
      "ja": "草は、すぐに立ち直れるようにできているんだ。先っぽからじゃなくて根元の近くからのびるし、深い根は火や動物に食べられても生き残るよ。火事や草を食べる動物は木の芽をだめにするから、草原が森にならずに開けたままなんだ。",
-     "visual": {"type": "vs", "t1": "Grass", "l1": ["grows from the base", "roots survive fire", "regrows after grazing"], "t2": "Tree seedlings", "l2": ["grow from the tips", "often killed by fire", "eaten by grazers"]}
+     "visual": {
+      "type": "vs",
+      "t1": "Grass",
+      "l1": [
+       "grows from the base",
+       "roots survive fire",
+       "regrows after grazing"
+      ],
+      "t2": "Tree seedlings",
+      "l2": [
+       "grow from the tips",
+       "often killed by fire",
+       "eaten by grazers"
+      ]
+     }
     },
     {
      "text": "People use fire too. Around Mount Aso in Kumamoto, farmers burn the grassland each spring, called noyaki, to keep it open for grazing. A Brazilian study found grassland left without fire or grazing could turn to shrubland within about 30 years.",
      "ja": "人も火を使っているよ。熊本の阿蘇山のまわりでは、農家の人たちが毎年春に草原を焼くんだ。これを野焼きといって、牛を放牧できる開けた草原を守っているんだよ。ブラジルの研究では、火も放牧もない草原は、30年ほどで低い木のやぶに変わってしまうことがあるとわかったんだ。",
-     "visual": {"type": "words", "list": [["草原", "sōgen", "grassland", "そうげん"], ["野焼き", "noyaki", "spring grass burning", "のやき"], ["放牧", "hōboku", "grazing livestock", "ほうぼく"]]}
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "草原",
+        "sōgen",
+        "grassland",
+        "そうげん"
+       ],
+       [
+        "野焼き",
+        "noyaki",
+        "spring grass burning",
+        "のやき"
+       ],
+       [
+        "放牧",
+        "hōboku",
+        "grazing livestock",
+        "ほうぼく"
+       ]
+      ]
+     }
     },
     {
      "text": "Grasslands feed huge herds. In Tanzania's Serengeti and Kenya's Maasai Mara, wildebeest, zebras and gazelles loop clockwise after the rains each year. Surveys long said about 1.3 million wildebeest, but a 2025 satellite study counted under 600,000, so numbers are debated.",
      "ja": "草原は大きな群れを養っているよ。タンザニアのセレンゲティとケニアのマサイマラでは、ヌーやシマウマ、ガゼルが毎年、雨を追って時計回りに大きな輪をえがいて旅をするんだ。これまでヌーは約130万頭といわれてきたけど、2025年の衛星写真を使った研究では60万頭より少なく数えられて、いま議論になっているんだよ。",
-     "visual": {"type": "time", "rows": [["Jan-Mar", "calving on the southern plains"], ["Apr-Jun", "herds head north and west"], ["Jul-Oct", "Maasai Mara and river crossings"], ["Nov-Dec", "back south with the short rains"]]}
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "Jan-Mar",
+        "calving on the southern plains"
+       ],
+       [
+        "Apr-Jun",
+        "herds head north and west"
+       ],
+       [
+        "Jul-Oct",
+        "Maasai Mara and river crossings"
+       ],
+       [
+        "Nov-Dec",
+        "back south with the short rains"
+       ]
+      ]
+     }
     },
     {
-     "text": "Rich grassland soil makes great farmland, so much has been ploughed. Less than 4 percent of North America's tallgrass prairie is left, and under 10 percent of grasslands are protected. The UN named 2026 the International Year of Rangelands and Pastoralists.",
-     "ja": "草原の土はとても豊かで畑にぴったりだから、たくさんたがやされてしまったんだ。北アメリカの背の高い草のプレーリーは、4パーセントも残っていないんだよ。守られている草原は10パーセントより少ないの。国連は2026年を「国際放牧地・牧畜民年」にしたんだ。",
-     "visual": {"type": "bars", "title": "How much is left or protected", "rows": [["Tallgrass prairie left", 4, "#ef476f", "under 4%"], ["Grasslands protected", 10, "#ffd166", "under 10%"]], "foot": "Grasslands are among the least protected biomes"}
+     "text": "Rich grassland soil makes great farmland, so much has been ploughed. Less than 4 percent of North America's tallgrass prairie is left, and only about 5 percent of the world's temperate grasslands are protected. The UN named 2026 the International Year of Rangelands and Pastoralists.",
+     "ja": "草原の土はとても豊かで畑にぴったりだから、たくさんたがやされてしまったんだ。北アメリカの背の高い草のプレーリーは、4パーセントも残っていないんだよ。世界の温帯の草原で守られているのは、約5パーセントだけなの。国連は2026年を「国際放牧地・牧畜民年」にしたんだ。",
+     "visual": {
+      "type": "bars",
+      "title": "How much is left or protected",
+      "rows": [
+       [
+        "Tallgrass prairie left",
+        4,
+        "#ef476f",
+        "under 4%"
+       ],
+       [
+        "Temperate grasslands protected",
+        5,
+        "#ffd166",
+        "about 5%"
+       ]
+      ],
+      "foot": "Grasslands are among the least protected biomes"
+     }
     },
     {
      "text": "Further north lies the tundra: treeless land where no month averages above 10°C. Winters average around minus 28°C, and only about 150 to 250 mm of rain and snow falls a year, almost as little as a desert. High mountains have alpine tundra too.",
-     "ja": "もっと北にはツンドラがあるよ。木が育たない土地で、どの月も平均気温が10度をこえないんだ。冬の平均は約マイナス28度で、雨と雪は1年に150から250ミリくらいしかふらないから、砂漠と同じくらい乾いているんだよ。高い山の上にも、高山ツンドラがあるんだ。",
-     "visual": {"type": "stat", "big": "-28°C", "label": "average Arctic tundra winter", "sub": "and no month averages above 10°C", "emo": "❄️", "col": "#5cc8ff"}
+     "ja": "もっと北にはツンドラがあるよ。木が育たない土地で、どの月も平均気温が10度をこえないんだ。冬の平均は約マイナス28度で、雨と雪は1年に150から250ミリくらいしかふらないの。砂漠に近いくらい少ないんだよ。高い山の上にも、高山ツンドラがあるんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "-28°C",
+      "label": "average Arctic tundra winter",
+      "sub": "and no month averages above 10°C",
+      "emo": "❄️",
+      "col": "#5cc8ff"
+     }
     },
     {
      "text": "Under the Arctic tundra lies permafrost, ground frozen for at least two years. It underlies about 11 percent of Earth's land, around 18 million square kilometres. In summer only the top layer thaws, so meltwater can't drain away and forms bogs and ponds.",
      "ja": "北極のツンドラの下には永久凍土があるよ。2年以上ずっと凍ったままの地面のことなんだ。地球の陸地の約11パーセント、約1800万平方キロメートルの下に広がっているの。夏にとけるのは上の層だけだから、とけた水が地面にしみこめなくて、沼や池になるんだよ。",
-     "visual": {"type": "stat", "big": "11%", "label": "of Earth's land has permafrost", "sub": "about 15% of open Northern Hemisphere land", "emo": "🧊", "col": "#b9a4ff"}
+     "visual": {
+      "type": "stat",
+      "big": "11%",
+      "label": "of Earth's land has permafrost",
+      "sub": "about 15% of open Northern Hemisphere land",
+      "emo": "🧊",
+      "col": "#b9a4ff"
+     }
     },
     {
      "text": "Tundra life keeps low: lichens, mosses, sedges and dwarf shrubs. Caribou, called reindeer in Eurasia, scrape through snow to eat lichen, beside musk oxen, Arctic foxes and lemmings. In the Japanese Alps, the raichō, or rock ptarmigan, lives above the trees.",
      "ja": "ツンドラの生き物は低く育つよ。地衣類やコケ、スゲ、それに小さな低木だね。カリブーは、ユーラシアではトナカイとよばれていて、雪をかきわけて地衣類を食べるんだ。ジャコウウシやホッキョクギツネ、レミングもくらしているよ。日本アルプスでは、森林限界より上で雷鳥がくらしているんだ。",
-     "visual": {"type": "cards", "list": [{"name": "Caribou/reindeer", "e": "🦌", "jp": "トナカイ", "ro": "tonakai", "kana": "となかい", "facts": ["eats reindeer lichen", "same animal, two names"], "c": "#ffd166"}, {"name": "Rock ptarmigan", "e": "🐦", "jp": "雷鳥", "ro": "raichō", "kana": "らいちょう", "facts": ["Japanese Alps, Mt Haku", "protected in Japan"], "c": "#eef3ff"}]}
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Caribou/reindeer",
+        "e": "🦌",
+        "jp": "トナカイ",
+        "ro": "tonakai",
+        "kana": "となかい",
+        "facts": [
+         "eats reindeer lichen",
+         "same animal, two names"
+        ],
+        "c": "#ffd166"
+       },
+       {
+        "name": "Rock ptarmigan",
+        "e": "🐦",
+        "jp": "雷鳥",
+        "ro": "raichō",
+        "kana": "らいちょう",
+        "facts": [
+         "Japanese Alps, high peaks",
+         "protected in Japan"
+        ],
+        "c": "#eef3ff"
+       }
+      ]
+     }
     },
     {
      "text": "Since 1979 the Arctic has warmed nearly four times faster than the world. Its permafrost holds about twice as much carbon as the air, and NOAA reported in 2024 that, with thawing and wildfires, the tundra now releases more carbon dioxide than it takes in.",
-     "ja": "1979年から、北極は世界の平均より4倍近い速さであたたまっているんだ。北極の永久凍土には、空気中の約2倍もの炭素がたまっているよ。2024年、アメリカ海洋大気庁のノアは、凍土がとけたり山火事がふえたりして、ツンドラが吸いこむより多くの二酸化炭素を出すようになったと報告したんだ。",
-     "visual": {"type": "time", "rows": [["1979", "Arctic warming ~4x world pace"], ["2024", "NOAA: tundra now a net CO2 source"], ["2025", "warmest Arctic year since 1900+"]]}
+     "ja": "1979年から、北極は世界の平均より4倍近い速さであたたまっているんだ。北極の永久凍土には、空気中の約2倍もの炭素がたまっているよ。2024年、アメリカ海洋大気庁は、凍土がとけたり山火事がふえたりして、ツンドラが吸いこむより多くの二酸化炭素を出すようになったと報告したんだ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "1979",
+        "Arctic warming ~4x world pace"
+       ],
+       [
+        "2024",
+        "NOAA: tundra now a net CO2 source"
+       ],
+       [
+        "2025",
+        "warmest Arctic year since 1900+"
+       ]
+      ]
+     }
     }
    ],
    "quiz": [
-    ["Why does grass survive grazing and fire better than tree seedlings?", ["It grows from near the ground and has deep roots", "It only grows in winter", "Animals never eat it", "It is fireproof"], 0, "Fire and grazers keep trees out, so grasslands stay open."],
-    ["The Serengeti-Mara migration happens in which two countries?", ["Brazil and Peru", "Mongolia and China", "Tanzania and Kenya", "Australia and New Zealand"], 2, "Wildebeest, zebras and gazelles loop clockwise after the rains."],
-    ["How much of North America's tallgrass prairie is left?", ["About half", "About 90 percent", "All of it", "Less than 4 percent"], 3, "Its rich soil was ploughed for farms."],
-    ["What is permafrost?", ["Snow that falls every winter", "Ground frozen for at least two years", "Ice floating on the sea", "A kind of lichen"], 1, "It underlies about 11% of Earth's land."],
-    ["What did NOAA report about the Arctic tundra in 2024?", ["It stopped warming", "It is turning into rainforest", "It now releases more carbon dioxide than it takes in", "All its permafrost has melted"], 2, "Thawing permafrost and wildfires release stored carbon."]
+    [
+     "Why does grass survive grazing and fire better than tree seedlings?",
+     [
+      "It grows from near the ground and has deep roots",
+      "It only grows in winter",
+      "Animals never eat it",
+      "It is fireproof"
+     ],
+     0,
+     "Fire and grazers keep trees out, so grasslands stay open."
+    ],
+    [
+     "The Serengeti-Mara migration happens in which two countries?",
+     [
+      "Brazil and Peru",
+      "Mongolia and China",
+      "Tanzania and Kenya",
+      "Australia and New Zealand"
+     ],
+     2,
+     "Wildebeest, zebras and gazelles loop clockwise after the rains."
+    ],
+    [
+     "How much of North America's tallgrass prairie is left?",
+     [
+      "About half",
+      "About 90 percent",
+      "All of it",
+      "Less than 4 percent"
+     ],
+     3,
+     "Its rich soil was ploughed for farms."
+    ],
+    [
+     "What is permafrost?",
+     [
+      "Snow that falls every winter",
+      "Ground frozen for at least two years",
+      "Ice floating on the sea",
+      "A kind of lichen"
+     ],
+     1,
+     "It underlies about 11% of Earth's land."
+    ],
+    [
+     "What did NOAA report about the Arctic tundra in 2024?",
+     [
+      "It stopped warming",
+      "It is turning into rainforest",
+      "It now releases more carbon dioxide than it takes in",
+      "All its permafrost has melted"
+     ],
+     2,
+     "Thawing permafrost and wildfires release stored carbon."
+    ]
    ]
   }
  ]

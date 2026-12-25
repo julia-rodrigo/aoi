@@ -21,60 +21,290 @@
     {
      "text": "Hemostasis means stopping bleeding. Within seconds of a cut, your body starts three overlapping steps: the blood vessel narrows, platelets form a plug, and clotting proteins weave a net of fibrin.",
      "ja": "止血、つまりヘモスタシスは、出血を止めるしくみのことだよ。切り傷ができると数秒で、3つのステップが重なり合って始まるんだ。血管が細くなって、血小板が栓を作って、凝固たんぱく質がフィブリンの網を編むんだよ。",
-     "visual": {"type": "steps", "title": "Three steps to stop bleeding", "rows": [["1 Vessel narrows", "less blood flows out", "#5cc8ff"], ["2 Platelet plug", "sticky cells seal the gap", "#ffd166"], ["3 Fibrin net", "proteins lock the plug", "#ef476f"]]}
+     "visual": {
+      "type": "steps",
+      "title": "Three steps to stop bleeding",
+      "rows": [
+       [
+        "1 Vessel narrows",
+        "less blood flows out",
+        "#5cc8ff"
+       ],
+       [
+        "2 Platelet plug",
+        "sticky cells seal the gap",
+        "#ffd166"
+       ],
+       [
+        "3 Fibrin net",
+        "proteins lock the plug",
+        "#ef476f"
+       ]
+      ]
+     }
     },
     {
      "text": "First, the muscle in the injured vessel wall tightens. This is called vasoconstriction, and it slows the flow almost at once. Blood leaking into the tissue around the vessel also presses on it.",
      "ja": "まず、傷ついた血管の壁の筋肉がきゅっと縮むんだ。これを血管収縮といって、ほぼすぐに血の流れをゆるめてくれるよ。まわりの組織にもれた血も、血管を外から押してくれるんだ。",
-     "visual": {"type": "stat", "big": "Seconds", "label": "for the vessel to start narrowing", "sub": "this is called vasoconstriction", "emo": "🩸", "col": "#5cc8ff"}
+     "visual": {
+      "type": "stat",
+      "big": "Seconds",
+      "label": "for the vessel to start narrowing",
+      "sub": "this is called vasoconstriction",
+      "emo": "🩸",
+      "col": "#5cc8ff"
+     }
     },
     {
      "text": "Next come platelets, tiny cell fragments in your blood. At the damaged spot, a protein called von Willebrand factor helps them stick to the exposed wall. They activate, call in more platelets, and clump into a soft plug.",
      "ja": "次は血小板の出番だよ。血液の中にある、とても小さな細胞のかけらなんだ。傷ついたところでは、フォン・ヴィレブランド因子というたんぱく質が、血小板をむき出しの壁にくっつけるのを助けるよ。血小板は活性化して仲間を呼び、集まってやわらかい栓になるんだ。",
-     "visual": {"type": "cards", "list": [{"name": "Platelet", "e": "🔴", "jp": "血小板", "ro": "kesshōban", "kana": "けっしょうばん", "facts": ["Tiny cell fragment", "Sticks at the injury", "Forms the first plug"], "c": "#ffd166"}]}
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Platelet",
+        "e": "🔴",
+        "jp": "血小板",
+        "ro": "kesshōban",
+        "kana": "けっしょうばん",
+        "facts": [
+         "Tiny cell fragment",
+         "Sticks at the injury",
+         "Forms the first plug"
+        ],
+        "c": "#ffd166"
+       }
+      ]
+     }
     },
     {
      "text": "Then the clotting cascade begins. Clotting factors, proteins mostly made in the liver, switch each other on like falling dominoes. At the end, thrombin turns soluble fibrinogen into strands of fibrin that bind the plug together.",
      "ja": "それから凝固カスケードが始まるよ。凝固因子は、おもに肝臓で作られるたんぱく質で、ドミノ倒しみたいに次々とおたがいのスイッチを入れていくんだ。最後にトロンビンが、溶けているフィブリノゲンをフィブリンの糸に変えて、栓をしっかり固めるんだよ。",
-     "visual": {"type": "steps", "title": "The clotting cascade", "rows": [["Injury", "tissue factor is exposed", "#8d98b3"], ["Clotting factors", "switch each other on", "#b9a4ff"], ["Thrombin", "the key enzyme", "#ff9ecf"], ["Fibrinogen to fibrin", "strands mesh the plug", "#ef476f"]]}
+     "visual": {
+      "type": "steps",
+      "title": "The clotting cascade",
+      "rows": [
+       [
+        "Injury",
+        "tissue factor is exposed",
+        "#8d98b3"
+       ],
+       [
+        "Clotting factors",
+        "switch each other on",
+        "#b9a4ff"
+       ],
+       [
+        "Thrombin",
+        "the key enzyme",
+        "#ff9ecf"
+       ],
+       [
+        "Fibrinogen to fibrin",
+        "strands mesh the plug",
+        "#ef476f"
+       ]
+      ]
+     }
     },
     {
      "text": "A clot is only meant to be temporary. As the vessel heals, an enzyme called plasmin slowly cuts the fibrin apart. This clean-up is called fibrinolysis, and it keeps clots from growing too big or staying forever.",
      "ja": "血のかたまりは、一時的なものなんだ。血管が治ってくると、プラスミンという酵素がフィブリンをゆっくり切っていくよ。このお片づけを線溶、フィブリン溶解といって、血のかたまりが大きくなりすぎたり、ずっと残ったりしないようにしているんだ。",
-     "visual": {"type": "vs", "t1": "Clotting", "l1": ["seals the wound", "builds fibrin", "works fast"], "t2": "Fibrinolysis", "l2": ["clears the clot", "plasmin cuts fibrin", "slow, as you heal"]}
+     "visual": {
+      "type": "vs",
+      "t1": "Clotting",
+      "l1": [
+       "seals the wound",
+       "builds fibrin",
+       "works fast"
+      ],
+      "t2": "Fibrinolysis",
+      "l2": [
+       "clears the clot",
+       "plasmin cuts fibrin",
+       "slow, as you heal"
+      ]
+     }
     },
     {
      "text": "Your liver needs vitamin K to make several clotting factors, including factors II, VII, IX and X. It comes from leafy green vegetables and, in Japan, natto. Newborn babies are given vitamin K because they're born with very little.",
      "ja": "肝臓がいくつかの凝固因子、たとえば第2、第7、第9、第10因子を作るには、ビタミンKが必要なんだ。緑の葉っぱの野菜や、日本なら納豆に多く含まれているよ。生まれたばかりの赤ちゃんはビタミンKがとても少ないから、ビタミンKを飲ませてもらうんだ。",
-     "visual": {"type": "words", "list": [["止血", "shiketsu", "stopping bleeding", "しけつ"], ["凝固因子", "gyōko inshi", "clotting factor", "ぎょうこいんし"], ["納豆", "nattō", "fermented soybeans", "なっとう"]]}
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "止血",
+        "shiketsu",
+        "stopping bleeding",
+        "しけつ"
+       ],
+       [
+        "凝固因子",
+        "gyōko inshi",
+        "clotting factor",
+        "ぎょうこいんし"
+       ],
+       [
+        "納豆",
+        "nattō",
+        "fermented soybeans",
+        "なっとう"
+       ]
+      ]
+     }
     },
     {
      "text": "Haemophilia is an inherited condition where a clotting factor is missing or low: factor VIII in haemophilia A, factor IX in haemophilia B. It mostly affects males. Bleeding lasts longer, sometimes into joints and muscles.",
      "ja": "血友病は、凝固因子が足りなかったり、なかったりする生まれつきの病気だよ。血友病Aは第8因子、血友病Bは第9因子が少ないんだ。おもに男性に起こるよ。血が止まりにくくて、関節や筋肉の中で出血することもあるんだ。",
-     "visual": {"type": "vs", "t1": "Haemophilia A", "l1": ["low factor VIII", "the more common type"], "t2": "Haemophilia B", "l2": ["low factor IX", "same symptoms"]}
+     "visual": {
+      "type": "vs",
+      "t1": "Haemophilia A",
+      "l1": [
+       "low factor VIII",
+       "the more common type"
+      ],
+      "t2": "Haemophilia B",
+      "l2": [
+       "low factor IX",
+       "same symptoms"
+      ]
+     }
     },
     {
      "text": "Von Willebrand disease is the most common inherited bleeding disorder: platelets stick poorly, causing nosebleeds, easy bruising or heavy periods. Specialist teams treat both conditions with replacement factor, desmopressin or tranexamic acid, as needed.",
      "ja": "フォン・ヴィレブランド病は、いちばん多い生まれつきの出血の病気なんだ。血小板がうまくくっつかないから、鼻血、あざのできやすさ、月経の出血の多さが出ることがあるよ。どちらの病気も、専門のチームが必要に応じて、補充用の凝固因子やデスモプレシン、トラネキサム酸で治療するんだ。",
-     "visual": {"type": "steps", "title": "Usual treatments", "rows": [["Factor replacement", "the missing factor, by drip", "#5cc8ff"], ["Desmopressin", "releases stored factors", "#b9a4ff"], ["Tranexamic acid", "slows clot breakdown", "#ffd166"], ["Specialist plan", "before surgery or dentist", "#06d6a0"]]}
+     "visual": {
+      "type": "steps",
+      "title": "Usual treatments",
+      "rows": [
+       [
+        "Factor replacement",
+        "injected into a vein",
+        "#5cc8ff"
+       ],
+       [
+        "Desmopressin",
+        "releases stored factors",
+        "#b9a4ff"
+       ],
+       [
+        "Tranexamic acid",
+        "slows clot breakdown",
+        "#ffd166"
+       ],
+       [
+        "Specialist plan",
+        "before surgery or dentist",
+        "#06d6a0"
+       ]
+      ]
+     }
     },
     {
      "text": "Blood thinners do the opposite job, lowering the risk of harmful clots. Anticoagulants such as warfarin slow the clotting factors; antiplatelets such as low-dose aspirin make platelets less sticky. In Japan, warfarin users avoid natto, whose vitamin K works against warfarin.",
      "ja": "血液をサラサラにする薬は、反対の仕事をするよ。危ない血栓ができにくくするんだ。ワルファリンみたいな抗凝固薬は凝固因子の働きをおさえて、低用量アスピリンみたいな抗血小板薬は血小板をくっつきにくくするよ。日本では、ワルファリンを飲んでいる人は納豆をひかえるんだ。納豆のビタミンKがワルファリンの効き目を弱めちゃうからだよ。",
-     "visual": {"type": "vs", "t1": "Anticoagulants", "l1": ["warfarin", "DOACs, e.g. apixaban", "heparin injections"], "t2": "Antiplatelets", "l2": ["low-dose aspirin", "clopidogrel"]}
+     "visual": {
+      "type": "vs",
+      "t1": "Anticoagulants",
+      "l1": [
+       "warfarin",
+       "DOACs, e.g. apixaban",
+       "heparin injections"
+      ],
+      "t2": "Antiplatelets",
+      "l2": [
+       "low-dose aspirin",
+       "clopidogrel"
+      ]
+     }
     },
     {
-     "text": "First aid for heavy bleeding: press firmly and directly on the wound with a clean cloth, and keep pressing. If blood soaks through, add more cloth on top instead of lifting it. In Japan, call 119 if it won't stop.",
-     "ja": "たくさん出血したときの応急手当ては、きれいな布で傷を直接ぎゅっと押さえて、押さえ続けることだよ。血がしみてきたら、布をはがさずに上から布を重ねてね。止まらないときは、日本なら119番に電話しよう。",
-     "visual": {"type": "steps", "title": "Heavy bleeding: first aid", "rows": [["Press hard", "clean cloth, right on it", "#ef476f"], ["Keep pressing", "don't lift to peek", "#ffd166"], ["Soaks through?", "add more cloth on top", "#5cc8ff"], ["Call 119", "if it won't stop (Japan)", "#06d6a0"]]}
+     "text": "First aid for heavy bleeding: press firmly and directly on the wound with a clean cloth, and keep pressing. If blood soaks through, add more cloth on top instead of lifting it. In Japan, call 119 right away, or have someone call while you press.",
+     "ja": "たくさん出血したときの応急手当ては、きれいな布で傷を直接ぎゅっと押さえて、押さえ続けることだよ。血がしみてきたら、布をはがさずに上から布を重ねてね。日本ならすぐに119番に電話しよう。押さえながら、まわりの人に電話してもらってもいいよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Heavy bleeding: first aid",
+      "rows": [
+       [
+        "Press hard",
+        "clean cloth, right on it",
+        "#ef476f"
+       ],
+       [
+        "Keep pressing",
+        "don't lift to peek",
+        "#ffd166"
+       ],
+       [
+        "Soaks through?",
+        "add more cloth on top",
+        "#5cc8ff"
+       ],
+       [
+        "Call 119",
+        "right away (Japan)",
+        "#06d6a0"
+       ]
+      ]
+     }
     }
    ],
    "quiz": [
-    ["What turns fibrinogen into fibrin?", ["Thrombin", "Plasmin", "Vitamin C", "Haemoglobin"], 0, "Thrombin is the key enzyme at the end of the clotting cascade."],
-    ["Which enzyme breaks a clot down as the wound heals?", ["Insulin", "Amylase", "Plasmin", "Pepsin"], 2, "Plasmin cuts fibrin apart in fibrinolysis."],
-    ["Haemophilia A is caused by low levels of which clotting factor?", ["Factor IX", "Factor VIII", "Factor II", "Factor X"], 1, "Haemophilia A is low factor VIII; haemophilia B is low factor IX."],
-    ["Why do people taking warfarin in Japan avoid natto?", ["It thins the blood too much", "It's too salty", "It contains iron", "Its vitamin K works against warfarin"], 3, "Natto is very rich in vitamin K, which the liver uses to make clotting factors."],
-    ["What's the best first aid for heavy bleeding?", ["Rinse it under hot water", "Firm, direct pressure with a clean cloth", "Lift the cloth often to check", "Leave it uncovered"], 1, "Keep pressing, and add cloth on top if blood soaks through."]
+    [
+     "What turns fibrinogen into fibrin?",
+     [
+      "Thrombin",
+      "Plasmin",
+      "Vitamin C",
+      "Haemoglobin"
+     ],
+     0,
+     "Thrombin is the key enzyme at the end of the clotting cascade."
+    ],
+    [
+     "Which enzyme breaks a clot down as the wound heals?",
+     [
+      "Insulin",
+      "Amylase",
+      "Plasmin",
+      "Pepsin"
+     ],
+     2,
+     "Plasmin cuts fibrin apart in fibrinolysis."
+    ],
+    [
+     "Haemophilia A is caused by low levels of which clotting factor?",
+     [
+      "Factor IX",
+      "Factor VIII",
+      "Factor II",
+      "Factor X"
+     ],
+     1,
+     "Haemophilia A is low factor VIII; haemophilia B is low factor IX."
+    ],
+    [
+     "Why do people taking warfarin in Japan avoid natto?",
+     [
+      "It thins the blood too much",
+      "It's too salty",
+      "It contains iron",
+      "Its vitamin K works against warfarin"
+     ],
+     3,
+     "Natto is very rich in vitamin K, which the liver uses to make clotting factors."
+    ],
+    [
+     "What's the best first aid for heavy bleeding?",
+     [
+      "Rinse it under hot water",
+      "Firm, direct pressure with a clean cloth",
+      "Lift the cloth often to check",
+      "Leave it uncovered"
+     ],
+     1,
+     "Keep pressing, and add cloth on top if blood soaks through."
+    ]
    ]
   },
   {
@@ -88,60 +318,302 @@
     {
      "text": "When blood leaks from small vessels into the skin, it leaves marks that don't wash off. Doctors name them by size: petechiae, purpura and ecchymosis. An ordinary bruise is an ecchymosis.",
      "ja": "小さな血管から皮ふの中に血がもれると、洗っても落ちない跡ができるんだ。お医者さんは大きさで名前を分けているよ。点状出血、紫斑、そして斑状出血だよ。ふつうのあざは斑状出血なんだ。",
-     "visual": {"type": "steps", "title": "Bleeding into skin, by size", "rows": [["Petechiae", "pinpoint dots, under ~2-3 mm", "#ef476f"], ["Purpura", "about 3 mm to 1 cm", "#b9a4ff"], ["Ecchymosis", "over 1 cm, like a bruise", "#5cc8ff"]]}
+     "visual": {
+      "type": "steps",
+      "title": "Bleeding into skin, by size",
+      "rows": [
+       [
+        "Petechiae",
+        "pinpoint dots, under ~2-3 mm",
+        "#ef476f"
+       ],
+       [
+        "Purpura",
+        "about 3 mm to 1 cm",
+        "#b9a4ff"
+       ],
+       [
+        "Ecchymosis",
+        "over 1 cm, like a bruise",
+        "#5cc8ff"
+       ]
+      ]
+     }
     },
     {
      "text": "Petechiae are pinpoint red, purple or brownish dots, smaller than about 2 to 3 millimetres. Each one is a tiny bleed from a burst capillary. A spread of them is often called petechial haemorrhage or a petechial rash.",
      "ja": "点状出血は、針の先くらいの赤や紫、茶色っぽい点で、大きさはだいたい2〜3ミリより小さいよ。1つ1つが、破れた毛細血管からの小さな出血なんだ。たくさん広がっているものは、点状出血斑とか点状の発疹と呼ばれるよ。",
-     "visual": {"type": "words", "list": [["点状出血", "tenjō shukketsu", "petechiae", "てんじょうしゅっけつ"], ["紫斑", "shihan", "purpura", "しはん"], ["あざ", "aza", "bruise", "あざ"]]}
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "点状出血",
+        "tenjō shukketsu",
+        "petechiae",
+        "てんじょうしゅっけつ"
+       ],
+       [
+        "紫斑",
+        "shihan",
+        "purpura",
+        "しはん"
+       ],
+       [
+        "あざ",
+        "aza",
+        "bruise",
+        "あざ"
+       ]
+      ]
+     }
     },
     {
      "text": "Here's the key difference from most rashes: petechiae don't fade when pressed. Ordinary redness blanches, or turns pale, because pressing pushes blood out of widened vessels. Leaked blood sits outside the vessels, so it stays.",
      "ja": "ふつうの発疹との大事なちがいは、点状出血は押しても消えないことなんだ。ふつうの赤みは押すと白っぽくなるよ。広がった血管から血が押し出されるからだね。でも、もれた血は血管の外にあるから、押しても残るんだよ。",
-     "visual": {"type": "vs", "t1": "Blanching", "l1": ["fades when pressed", "blood inside vessels", "e.g. most heat rashes"], "t2": "Non-blanching", "l2": ["stays when pressed", "blood has leaked out", "petechiae, purpura"]}
+     "visual": {
+      "type": "vs",
+      "t1": "Blanching",
+      "l1": [
+       "fades when pressed",
+       "blood inside vessels",
+       "e.g. most heat rashes"
+      ],
+      "t2": "Non-blanching",
+      "l2": [
+       "stays when pressed",
+       "blood has leaked out",
+       "petechiae, purpura"
+      ]
+     }
     },
     {
      "text": "The glass test: press the side of a clear glass firmly on the spots. If you can still see them through it, the rash is non-blanching. On brown or black skin, also check paler areas like palms, soles and inner eyelids.",
      "ja": "コップのテストのやり方だよ。透明なコップの側面を、点々にしっかり押し当ててね。コップごしにまだ点が見えたら、押しても消えない発疹ということなんだ。茶色や黒い肌の人は、手のひら、足の裏、まぶたの裏みたいな色の薄いところも見てね。",
-     "visual": {"type": "steps", "title": "The glass test", "rows": [["Press a clear glass", "its side, firmly", "#5cc8ff"], ["Spots fade?", "blanching rash", "#06d6a0"], ["Spots still show?", "non-blanching: act fast", "#ef476f"]]}
+     "visual": {
+      "type": "steps",
+      "title": "The glass test",
+      "rows": [
+       [
+        "Press a clear glass",
+        "its side, firmly",
+        "#5cc8ff"
+       ],
+       [
+        "Spots fade?",
+        "blanching rash",
+        "#06d6a0"
+       ],
+       [
+        "Spots still show?",
+        "non-blanching: act fast",
+        "#ef476f"
+       ]
+      ]
+     }
     },
     {
      "text": "Many petechiae are harmless. Hard straining, such as violent coughing, vomiting, heavy lifting or giving birth, raises pressure in the head and neck, leaving dots on the face, neck or around the eyes. These usually fade within days.",
      "ja": "点状出血の多くは心配いらないものだよ。はげしいせき、吐くこと、重いものを持ち上げること、出産みたいに強くいきむと、頭や首の圧が上がって、顔や首、目のまわりに点々が出ることがあるんだ。たいてい数日で消えるよ。",
-     "visual": {"type": "cards", "list": [{"name": "Straining dots", "e": "😮‍💨", "facts": ["Coughing, vomiting", "Face, neck, eyelids", "Fade within days"], "c": "#06d6a0"}]}
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Straining dots",
+        "e": "😮‍💨",
+        "facts": [
+         "Coughing, vomiting",
+         "Face, neck, eyelids",
+         "Fade within days"
+        ],
+        "c": "#06d6a0"
+       }
+      ]
+     }
     },
     {
      "text": "Other causes need a doctor: a low platelet count, as in immune thrombocytopenia (ITP) or leukaemia, some medicines, inflamed small blood vessels, and serious infections. Spots that spread with no clear reason should always be checked.",
      "ja": "お医者さんに診てもらうべき原因もあるよ。免疫性血小板減少症、ITPや白血病みたいに血小板が少ない場合、一部の薬、小さな血管の炎症、そして重い感染症だね。理由がはっきりしないのに広がる点々は、必ず診てもらおうね。",
-     "visual": {"type": "steps", "title": "Causes a doctor should check", "rows": [["Low platelets", "e.g. ITP, leukaemia", "#ffd166"], ["Medicines", "e.g. blood thinners", "#b9a4ff"], ["Vasculitis", "inflamed small vessels", "#ff9ecf"], ["Infections", "e.g. meningococcal", "#ef476f"]]}
+     "visual": {
+      "type": "steps",
+      "title": "Causes a doctor should check",
+      "rows": [
+       [
+        "Low platelets",
+        "e.g. ITP, leukaemia",
+        "#ffd166"
+       ],
+       [
+        "Medicines",
+        "e.g. blood thinners",
+        "#b9a4ff"
+       ],
+       [
+        "Vasculitis",
+        "inflamed small vessels",
+        "#ff9ecf"
+       ],
+       [
+        "Infections",
+        "e.g. meningococcal",
+        "#ef476f"
+       ]
+      ]
+     }
     },
     {
      "text": "The most urgent cause is meningococcal infection, which can bring meningitis and sepsis. A non-blanching rash with fever, or someone very unwell, needs emergency care now: in Japan, call 119. Not everyone gets a rash, so don't wait for one.",
      "ja": "いちばん急ぐ原因は髄膜炎菌の感染で、髄膜炎や敗血症を起こすことがあるんだ。熱があって押しても消えない発疹があるとき、またはぐったりしているときは、すぐに救急の手当てが必要だよ。日本なら119番だね。発疹が出ない人もいるから、発疹が出るのを待たないでね。",
-     "visual": {"type": "stat", "big": "119", "label": "for a non-blanching rash + fever", "sub": "Japan's emergency number: don't wait", "emo": "🚑", "col": "#ef476f"}
+     "visual": {
+      "type": "stat",
+      "big": "119",
+      "label": "for a non-blanching rash + fever",
+      "sub": "Japan's emergency number: don't wait",
+      "emo": "🚑",
+      "col": "#ef476f"
+     }
     },
     {
      "text": "To find the cause, doctors ask about recent illness, medicines and family bleeding problems, then examine you. Common tests are a full blood count with a platelet count, a blood film, and clotting tests such as PT/INR and APTT.",
      "ja": "原因を見つけるために、お医者さんは最近の病気や飲んでいる薬、家族に出血しやすい人がいるかを聞いてから、体を診察するよ。よくある検査は、血小板の数も含む血球数の検査、血液を顕微鏡で見る検査、そしてPT/INRやAPTTみたいな凝固検査だよ。",
-     "visual": {"type": "steps", "title": "Usual tests", "rows": [["Full blood count", "includes platelet count", "#5cc8ff"], ["Blood film", "cells under a microscope", "#b9a4ff"], ["Clotting tests", "PT/INR, APTT", "#ffd166"], ["Sometimes more", "e.g. bone marrow test", "#8d98b3"]]}
+     "visual": {
+      "type": "steps",
+      "title": "Usual tests",
+      "rows": [
+       [
+        "Full blood count",
+        "includes platelet count",
+        "#5cc8ff"
+       ],
+       [
+        "Blood film",
+        "cells under a microscope",
+        "#b9a4ff"
+       ],
+       [
+        "Clotting tests",
+        "PT/INR, APTT",
+        "#ffd166"
+       ],
+       [
+        "Sometimes more",
+        "e.g. bone marrow test",
+        "#8d98b3"
+       ]
+      ]
+     }
     },
     {
      "text": "Treatment depends on the cause. Straining dots need nothing. Meningococcal disease needs urgent antibiotics in hospital. ITP may just be watched or treated with medicines such as steroids, and a medicine cause means a review with your doctor.",
      "ja": "治療は原因しだいだよ。いきんでできた点々は何もしなくて大丈夫。髄膜炎菌の病気は、病院ですぐに抗生物質が必要なんだ。ITPは様子を見るだけのこともあれば、ステロイドみたいな薬で治療することもあるよ。薬が原因なら、お医者さんと一緒に薬を見直すんだ。",
-     "visual": {"type": "steps", "title": "Treat the cause", "rows": [["Straining dots", "fade on their own", "#06d6a0"], ["Serious infection", "urgent hospital antibiotics", "#ef476f"], ["ITP", "watch, or steroids etc.", "#ffd166"], ["Medicine cause", "doctor reviews the drug", "#b9a4ff"]]}
+     "visual": {
+      "type": "steps",
+      "title": "Treat the cause",
+      "rows": [
+       [
+        "Straining dots",
+        "fade on their own",
+        "#06d6a0"
+       ],
+       [
+        "Serious infection",
+        "urgent hospital antibiotics",
+        "#ef476f"
+       ],
+       [
+        "ITP",
+        "watch, or steroids etc.",
+        "#ffd166"
+       ],
+       [
+        "Medicine cause",
+        "doctor reviews the drug",
+        "#b9a4ff"
+       ]
+      ]
+     }
     },
     {
      "text": "An ordinary bruise changes colour as your body clears the blood: red or purple, then blue, green, yellow and brown over roughly two weeks. Easy bruising for no reason, or bruises in odd places, is worth showing a doctor.",
      "ja": "ふつうのあざは、体が血を片づけていくにつれて色が変わるよ。赤や紫から青、緑、黄色、茶色へと、だいたい2週間くらいで変わっていくんだ。理由もないのにあざができやすいときや、変な場所にあざがあるときは、お医者さんに見せてね。",
-     "visual": {"type": "time", "rows": [["D1", "red or purple"], ["D2-5", "blue to dark purple"], ["D5-10", "green, then yellow"], ["D10-14", "yellow-brown, fading"]]}
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "Early",
+        "red, blue or purple"
+       ],
+       [
+        "Later",
+        "green, then yellow"
+       ],
+       [
+        "Last",
+        "yellow-brown, fading"
+       ],
+       [
+        "~2 weeks",
+        "timing varies"
+       ]
+      ]
+     }
     }
    ],
    "quiz": [
-    ["How big are petechiae?", ["Larger than 1 cm", "Pinpoint, under about 2-3 mm", "About the size of a coin", "Always exactly 5 mm"], 1, "Purpura are about 3 mm to 1 cm, and ecchymoses are bigger than 1 cm."],
-    ["In the glass test, what does a non-blanching rash do?", ["Turns white", "Disappears", "Stays visible through the glass", "Turns green"], 2, "Leaked blood is outside the vessels, so pressing can't push it away."],
-    ["Which is a common harmless cause of petechiae on the face?", ["Violent coughing or vomiting", "Eating carrots", "Wearing sunglasses", "Drinking water"], 0, "Straining raises pressure in the head and neck; the dots fade within days."],
-    ["What should you do about a non-blanching rash with fever?", ["Wait a week", "Put cream on it", "Take a hot bath", "Get emergency care now"], 3, "It can be a sign of meningococcal infection; in Japan, call 119."],
-    ["Which test counts platelets?", ["Chest X-ray", "Full blood count", "Urine test", "Eye test"], 1, "A full blood count includes the platelet count."]
+    [
+     "How big are petechiae?",
+     [
+      "Larger than 1 cm",
+      "Pinpoint, under about 2-3 mm",
+      "About the size of a coin",
+      "Always exactly 5 mm"
+     ],
+     1,
+     "Purpura are about 3 mm to 1 cm, and ecchymoses are bigger than 1 cm."
+    ],
+    [
+     "In the glass test, what does a non-blanching rash do?",
+     [
+      "Turns white",
+      "Disappears",
+      "Stays visible through the glass",
+      "Turns green"
+     ],
+     2,
+     "Leaked blood is outside the vessels, so pressing can't push it away."
+    ],
+    [
+     "Which is a common harmless cause of petechiae on the face?",
+     [
+      "Violent coughing or vomiting",
+      "Eating carrots",
+      "Wearing sunglasses",
+      "Drinking water"
+     ],
+     0,
+     "Straining raises pressure in the head and neck; the dots fade within days."
+    ],
+    [
+     "What should you do about a non-blanching rash with fever?",
+     [
+      "Wait a week",
+      "Put cream on it",
+      "Take a hot bath",
+      "Get emergency care now"
+     ],
+     3,
+     "It can be a sign of meningococcal infection; in Japan, call 119."
+    ],
+    [
+     "Which test counts platelets?",
+     [
+      "Chest X-ray",
+      "Full blood count",
+      "Urine test",
+      "Eye test"
+     ],
+     1,
+     "A full blood count includes the platelet count."
+    ]
    ]
   },
   {
@@ -155,60 +627,311 @@
     {
      "text": "The spleen is a fist-sized organ in the upper left of your belly, tucked behind the lower left ribs next to the stomach. You can live without it, because the liver takes over many of its jobs, but it is very useful.",
      "ja": "脾臓は、おなかの左上にある、こぶしくらいの大きさの臓器だよ。左の下の方の肋骨のうしろ、胃のとなりにかくれているんだ。肝臓が多くの仕事を引き受けてくれるから、脾臓がなくても生きていけるけど、とても役に立つ臓器なんだよ。",
-     "visual": {"type": "cards", "list": [{"name": "Spleen", "e": "🫘", "jp": "脾臓", "ro": "hizō", "kana": "ひぞう", "facts": ["About fist-sized", "Upper left belly", "Behind left ribs"], "c": "#b9a4ff"}]}
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Spleen",
+        "e": "🫘",
+        "jp": "脾臓",
+        "ro": "hizō",
+        "kana": "ひぞう",
+        "facts": [
+         "About fist-sized",
+         "Upper left belly",
+         "Behind left ribs"
+        ],
+        "c": "#b9a4ff"
+       }
+      ]
+     }
     },
     {
      "text": "Its red pulp filters blood, removing old or damaged red cells, which normally last about 120 days. Its white pulp is part of the immune system, making antibodies and catching germs. It also holds about a third of your platelets.",
      "ja": "脾臓の赤脾髄は血液をこして、古くなったり傷んだりした赤血球を取りのぞくよ。赤血球はふつう120日くらい生きるんだ。白脾髄は免疫の一部で、抗体を作ったり、ばい菌をつかまえたりするよ。それに、血小板の約3分の1をためているんだ。",
-     "visual": {"type": "steps", "title": "What the spleen does", "rows": [["Red pulp", "filters out old red cells", "#ef476f"], ["White pulp", "immune cells, antibodies", "#eef3ff"], ["Storage", "holds ~1/3 of platelets", "#ffd166"]]}
+     "visual": {
+      "type": "steps",
+      "title": "What the spleen does",
+      "rows": [
+       [
+        "Red pulp",
+        "filters out old red cells",
+        "#ef476f"
+       ],
+       [
+        "White pulp",
+        "immune cells, antibodies",
+        "#eef3ff"
+       ],
+       [
+        "Storage",
+        "holds ~1/3 of platelets",
+        "#ffd166"
+       ]
+      ]
+     }
     },
     {
      "text": "Splenomegaly means an enlarged spleen. It is almost always a sign of something else: infections like glandular fever, blood disorders, some cancers, liver disease and more. So doctors hunt for the cause, not just the size.",
      "ja": "脾腫は、脾臓が大きくなることだよ。ほとんどいつも、ほかの何かのサインなんだ。伝染性単核球症みたいな感染症、血液の病気、一部のがん、肝臓の病気などだね。だからお医者さんは、大きさだけじゃなくて原因を探すんだよ。",
-     "visual": {"type": "words", "list": [["脾腫", "hishu", "enlarged spleen", "ひしゅ"], ["門脈", "monmyaku", "portal vein", "もんみゃく"], ["肝硬変", "kankōhen", "cirrhosis", "かんこうへん"]]}
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "脾腫",
+        "hishu",
+        "enlarged spleen",
+        "ひしゅ"
+       ],
+       [
+        "門脈",
+        "monmyaku",
+        "portal vein",
+        "もんみゃく"
+       ],
+       [
+        "肝硬変",
+        "kankōhen",
+        "cirrhosis",
+        "かんこうへん"
+       ]
+      ]
+     }
     },
     {
      "text": "In congestive splenomegaly, the spleen swells because its blood can't drain out easily. Blood leaves through the splenic vein into the portal vein, which runs to the liver. If pressure in that system rises, blood backs up into the spleen.",
      "ja": "うっ血性脾腫では、脾臓の血がうまく出ていけないから、脾臓がはれるんだ。血は脾静脈から門脈に入って、肝臓へ流れていくよ。この流れの圧が上がると、血が脾臓にたまってしまうんだ。",
-     "visual": {"type": "steps", "title": "Blood's route out", "rows": [["Spleen", "blood leaves here", "#b9a4ff"], ["Splenic vein", "carries it away", "#5cc8ff"], ["Portal vein", "runs to the liver", "#ffd166"], ["Liver", "then on to the heart", "#06d6a0"]]}
+     "visual": {
+      "type": "steps",
+      "title": "Blood's route out",
+      "rows": [
+       [
+        "Spleen",
+        "blood leaves here",
+        "#b9a4ff"
+       ],
+       [
+        "Splenic vein",
+        "carries it away",
+        "#5cc8ff"
+       ],
+       [
+        "Portal vein",
+        "runs to the liver",
+        "#ffd166"
+       ],
+       [
+        "Liver",
+        "then on to the heart",
+        "#06d6a0"
+       ]
+      ]
+     }
     },
     {
      "text": "The most common cause is portal hypertension from cirrhosis, where a scarred liver resists blood flow. A clot in the splenic or portal vein can do it too, and, less often, severe right-sided heart failure, which backs blood up through the liver.",
      "ja": "いちばん多い原因は、肝硬変による門脈圧亢進症だよ。かたくなった肝臓が血の流れをじゃまするんだ。脾静脈や門脈にできた血栓でも起こるし、まれに重い右心不全でも、肝臓を通って血が逆流するように詰まって起こるんだよ。",
-     "visual": {"type": "steps", "title": "Causes of back-pressure", "rows": [["Cirrhosis", "scarred liver, high pressure", "#ffd166"], ["Vein thrombosis", "clot in splenic/portal vein", "#ef476f"], ["Heart failure", "right side; backs up liver", "#5cc8ff"]]}
+     "visual": {
+      "type": "steps",
+      "title": "Causes of back-pressure",
+      "rows": [
+       [
+        "Cirrhosis",
+        "scarred liver, high pressure",
+        "#ffd166"
+       ],
+       [
+        "Vein thrombosis",
+        "clot in splenic/portal vein",
+        "#ef476f"
+       ],
+       [
+        "Heart failure",
+        "right side; backs up liver",
+        "#5cc8ff"
+       ]
+      ]
+     }
     },
     {
      "text": "A big, congested spleen can trap and destroy too many blood cells. This is called hypersplenism. Platelet counts often fall, with lower white and red cell counts too, so people may bruise easily, feel tired or catch infections.",
      "ja": "大きくうっ血した脾臓は、血球をつかまえて壊しすぎてしまうことがあるんだ。これを脾機能亢進症というよ。血小板が減ることが多くて、白血球や赤血球も減るから、あざができやすくなったり、疲れやすくなったり、感染しやすくなったりするんだ。",
-     "visual": {"type": "vs", "t1": "Normal spleen", "l1": ["holds ~1/3 platelets", "filters old cells"], "t2": "Hypersplenism", "l2": ["traps far more cells", "low platelets", "low white/red cells"]}
+     "visual": {
+      "type": "vs",
+      "t1": "Normal spleen",
+      "l1": [
+       "holds ~1/3 platelets",
+       "filters old cells"
+      ],
+      "t2": "Hypersplenism",
+      "l2": [
+       "traps far more cells",
+       "low platelets",
+       "low white/red cells"
+      ]
+     }
     },
     {
      "text": "Many people notice nothing. Others feel fullness or discomfort under the left ribs, or feel full after only a little food, because the spleen presses on the stomach. Signs of the liver problem behind it may show too.",
      "ja": "何も感じない人も多いよ。左の肋骨の下が張った感じや不快感があったり、脾臓が胃を押すから、少し食べただけでおなかいっぱいになったりする人もいるんだ。原因になっている肝臓の病気のサインが出ることもあるよ。",
-     "visual": {"type": "cards", "list": [{"name": "Possible symptoms", "e": "🍙", "facts": ["Left upper fullness", "Full after small meals", "Tiredness, bruising"], "c": "#ff9ecf"}]}
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Possible symptoms",
+        "e": "🍙",
+        "facts": [
+         "Left upper fullness",
+         "Full after small meals",
+         "Tiredness, bruising"
+        ],
+        "c": "#ff9ecf"
+       }
+      ]
+     }
     },
     {
      "text": "Doctors can often feel an enlarged spleen during an exam. Ultrasound is the usual test to confirm it, and Doppler ultrasound shows blood flow in the portal vein. Blood tests, liver tests, CT or MRI help find the cause.",
      "ja": "お医者さんは診察のときに、大きくなった脾臓を手でさわってわかることが多いよ。確かめるいつもの検査は超音波検査で、ドップラー超音波なら門脈の血の流れも見られるんだ。血液検査、肝機能の検査、CTやMRIで原因を探すよ。",
-     "visual": {"type": "steps", "title": "How it's checked", "rows": [["Exam", "feeling under left ribs", "#5cc8ff"], ["Ultrasound", "size; Doppler for flow", "#06d6a0"], ["Blood tests", "counts, liver function", "#ffd166"], ["CT or MRI", "more detail, clots", "#b9a4ff"]]}
+     "visual": {
+      "type": "steps",
+      "title": "How it's checked",
+      "rows": [
+       [
+        "Exam",
+        "feeling under left ribs",
+        "#5cc8ff"
+       ],
+       [
+        "Ultrasound",
+        "size; Doppler for flow",
+        "#06d6a0"
+       ],
+       [
+        "Blood tests",
+        "counts, liver function",
+        "#ffd166"
+       ],
+       [
+        "CT or MRI",
+        "more detail, clots",
+        "#b9a4ff"
+       ]
+      ]
+     }
     },
     {
      "text": "Treatment targets the cause. For portal hypertension, that can mean treating the liver disease, beta-blockers and endoscopy to prevent bleeding from varices, a TIPS shunt to lower pressure, or a liver transplant for some. Vein clots may need blood thinners.",
      "ja": "治療は原因をねらうよ。門脈圧亢進症なら、肝臓の病気そのものの治療、静脈瘤からの出血を防ぐベータ遮断薬や内視鏡の治療、圧を下げるティップスというシャント、そして一部の人には肝移植があるんだ。静脈の血栓には、血液をサラサラにする薬が必要なこともあるよ。",
-     "visual": {"type": "steps", "title": "Usual treatment: the cause", "rows": [["Treat liver disease", "e.g. alcohol, hepatitis", "#06d6a0"], ["Beta-blockers", "lower portal pressure", "#5cc8ff"], ["Endoscopy", "bands on varices", "#ffd166"], ["TIPS", "stent shunt in the liver", "#b9a4ff"], ["Liver transplant", "for some people", "#ff9ecf"]]}
+     "visual": {
+      "type": "steps",
+      "title": "Usual treatment: the cause",
+      "rows": [
+       [
+        "Treat liver disease",
+        "e.g. alcohol, hepatitis",
+        "#06d6a0"
+       ],
+       [
+        "Beta-blockers",
+        "lower portal pressure",
+        "#5cc8ff"
+       ],
+       [
+        "Endoscopy",
+        "bands on varices",
+        "#ffd166"
+       ],
+       [
+        "TIPS",
+        "stent shunt in the liver",
+        "#b9a4ff"
+       ],
+       [
+        "Liver transplant",
+        "for some people",
+        "#ff9ecf"
+       ]
+      ]
+     }
     },
     {
      "text": "An enlarged spleen ruptures more easily, so doctors usually advise avoiding contact sports. Removing it, called splenectomy, is only for some cases. Afterwards people need vaccines, such as pneumococcal, meningococcal and yearly flu, and often antibiotics.",
      "ja": "大きくなった脾臓は破れやすいから、お医者さんはふつう、ぶつかり合うスポーツをひかえるように言うよ。脾臓をとる手術、脾摘は一部の場合だけなんだ。手術のあとは、肺炎球菌や髄膜炎菌、毎年のインフルエンザのワクチンが必要で、抗生物質を飲むことも多いよ。",
-     "visual": {"type": "vs", "t1": "Enlarged spleen", "l1": ["avoid contact sports", "report left rib pain", "follow-up scans"], "t2": "After removal", "l2": ["pneumococcal vaccine", "MenACWY and MenB", "flu jab every year", "antibiotics as advised"]}
+     "visual": {
+      "type": "vs",
+      "t1": "Enlarged spleen",
+      "l1": [
+       "avoid contact sports",
+       "report left rib pain",
+       "follow-up scans"
+      ],
+      "t2": "After removal",
+      "l2": [
+       "pneumococcal vaccine",
+       "MenACWY and MenB",
+       "flu jab every year",
+       "antibiotics as advised"
+      ]
+     }
     }
    ],
    "quiz": [
-    ["Where is the spleen?", ["Lower right belly", "Upper left belly, behind the ribs", "In the neck", "Behind the breastbone"], 1, "It sits behind the lower left ribs, next to the stomach."],
-    ["What causes congestive splenomegaly?", ["Too much exercise", "Low blood sugar", "Raised pressure in the portal or splenic vein", "A broken arm"], 2, "Blood can't drain from the spleen, often because of cirrhosis."],
-    ["In hypersplenism, which blood counts often fall?", ["Platelets, plus white and red cells", "Only plasma proteins", "Only vitamin levels", "Nothing changes"], 0, "A big spleen traps and destroys too many blood cells."],
-    ["What test usually confirms an enlarged spleen?", ["Hearing test", "Eye exam", "Skin biopsy", "Ultrasound"], 3, "Doppler ultrasound can also show portal vein flow."],
-    ["Why avoid contact sports with an enlarged spleen?", ["It makes you slower", "It can rupture more easily", "It stops digestion", "It lowers blood sugar"], 1, "A rupture can cause dangerous internal bleeding."]
+    [
+     "Where is the spleen?",
+     [
+      "Lower right belly",
+      "Upper left belly, behind the ribs",
+      "In the neck",
+      "Behind the breastbone"
+     ],
+     1,
+     "It sits behind the lower left ribs, next to the stomach."
+    ],
+    [
+     "What causes congestive splenomegaly?",
+     [
+      "Too much exercise",
+      "Low blood sugar",
+      "Raised pressure in the portal or splenic vein",
+      "A broken arm"
+     ],
+     2,
+     "Blood can't drain from the spleen, often because of cirrhosis."
+    ],
+    [
+     "In hypersplenism, which blood counts often fall?",
+     [
+      "Platelets, plus white and red cells",
+      "Only plasma proteins",
+      "Only vitamin levels",
+      "Nothing changes"
+     ],
+     0,
+     "A big spleen traps and destroys too many blood cells."
+    ],
+    [
+     "What test usually confirms an enlarged spleen?",
+     [
+      "Hearing test",
+      "Eye exam",
+      "Skin biopsy",
+      "Ultrasound"
+     ],
+     3,
+     "Doppler ultrasound can also show portal vein flow."
+    ],
+    [
+     "Why avoid contact sports with an enlarged spleen?",
+     [
+      "It makes you slower",
+      "It can rupture more easily",
+      "It stops digestion",
+      "It lowers blood sugar"
+     ],
+     1,
+     "A rupture can cause dangerous internal bleeding."
+    ]
    ]
   },
   {
@@ -222,60 +945,289 @@
     {
      "text": "Your blood type depends on antigens, markers on the surface of your red cells. The ABO system was discovered by the Austrian scientist Karl Landsteiner in 1900, work that won him a Nobel Prize in 1930.",
      "ja": "血液型は、赤血球の表面にある目印、抗原で決まるんだ。ABO式は、オーストリアの科学者カール・ラントシュタイナーが1900年に発見したよ。この研究で、彼は1930年にノーベル賞を受けたんだ。",
-     "visual": {"type": "cards", "list": [{"name": "Karl Landsteiner", "e": "🔬", "jp": "ラントシュタイナー", "ro": "Rantoshutainā", "kana": "ラントシュタイナー", "facts": ["Austrian scientist", "Found ABO in 1900", "Nobel Prize 1930"], "c": "#5cc8ff"}]}
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Karl Landsteiner",
+        "e": "🔬",
+        "jp": "ラントシュタイナー",
+        "ro": "Rantoshutainā",
+        "kana": "ラントシュタイナー",
+        "facts": [
+         "Austrian scientist",
+         "Found ABO in 1900",
+         "Nobel Prize 1930"
+        ],
+        "c": "#5cc8ff"
+       }
+      ]
+     }
     },
     {
      "text": "Type A cells carry A antigens, B cells carry B, AB carry both and O carry neither. Your plasma has antibodies against the ones you lack: type A has anti-B, type B has anti-A, O has both, and AB has none.",
      "ja": "A型の赤血球にはA抗原、B型にはB抗原、AB型には両方、O型にはどちらもないよ。血漿には、自分にない抗原への抗体があるんだ。A型は抗B抗体、B型は抗A抗体、O型は両方、AB型はどちらも持っていないよ。",
-     "visual": {"type": "steps", "title": "ABO at a glance", "rows": [["Type A", "A antigen; anti-B in plasma", "#ff9ecf"], ["Type B", "B antigen; anti-A", "#5cc8ff"], ["Type AB", "A and B; no antibodies", "#b9a4ff"], ["Type O", "none; anti-A and anti-B", "#ffd166"]]}
+     "visual": {
+      "type": "steps",
+      "title": "ABO at a glance",
+      "rows": [
+       [
+        "Type A",
+        "A antigen; anti-B in plasma",
+        "#ff9ecf"
+       ],
+       [
+        "Type B",
+        "B antigen; anti-A",
+        "#5cc8ff"
+       ],
+       [
+        "Type AB",
+        "A and B; no antibodies",
+        "#b9a4ff"
+       ],
+       [
+        "Type O",
+        "none; anti-A and anti-B",
+        "#ffd166"
+       ]
+      ]
+     }
     },
     {
      "text": "RhD is a second important antigen. If your red cells have it, you're RhD positive; if not, you're negative. In Japan only about 0.5% of people, roughly 1 in 200, are RhD negative, compared with about 15% in the UK.",
      "ja": "RhDは、もう1つの大事な抗原だよ。赤血球にあればRhDプラス、なければマイナスなんだ。日本ではRhDマイナスの人はわずか0.5％くらい、だいたい200人に1人だよ。イギリスでは約15％なんだ。",
-     "visual": {"type": "stat", "big": "1 in 200", "label": "people in Japan are RhD negative", "sub": "about 15% in the UK", "emo": "🩸", "col": "#ff9ecf"}
+     "visual": {
+      "type": "stat",
+      "big": "1 in 200",
+      "label": "people in Japan are RhD negative",
+      "sub": "about 15% in the UK",
+      "emo": "🩸",
+      "col": "#ff9ecf"
+     }
     },
     {
      "text": "Group O negative red cells carry no A, B or RhD antigens, so in an emergency they can be given before the patient's type is known. For plasma it flips: group AB plasma has no anti-A or anti-B, so anyone can receive it.",
      "ja": "O型RhDマイナスの赤血球には、A、B、RhDの抗原がどれもないんだ。だから緊急のときは、患者さんの血液型がわかる前でも使えるよ。血漿では逆になるんだ。AB型の血漿には抗Aも抗Bもないから、だれにでも使えるんだよ。",
-     "visual": {"type": "vs", "t1": "Red cells", "l1": ["O negative: anyone", "emergency stock"], "t2": "Plasma", "l2": ["AB: anyone", "no anti-A or anti-B"]}
+     "visual": {
+      "type": "vs",
+      "t1": "Red cells",
+      "l1": [
+       "O negative: anyone",
+       "emergency stock"
+      ],
+      "t2": "Plasma",
+      "l2": [
+       "AB: anyone",
+       "no anti-A or anti-B"
+      ]
+     }
     },
     {
      "text": "Before a planned transfusion, the lab does a type and screen. It checks your ABO and RhD group, and runs an antibody screen for unusual antibodies against other red cell antigens, which can form after past transfusions or pregnancy.",
      "ja": "予定された輸血の前には、検査室が血液型検査と抗体スクリーニングをするよ。ABO型とRhD型を調べて、ほかの赤血球の抗原に対するめずらしい抗体がないかも調べるんだ。こういう抗体は、前の輸血や妊娠のあとにできることがあるんだよ。",
-     "visual": {"type": "steps", "title": "Type and screen", "rows": [["ABO group", "test cells and plasma", "#5cc8ff"], ["RhD", "positive or negative", "#ff9ecf"], ["Antibody screen", "any unusual antibodies?", "#ffd166"]]}
+     "visual": {
+      "type": "steps",
+      "title": "Type and screen",
+      "rows": [
+       [
+        "ABO group",
+        "test cells and plasma",
+        "#5cc8ff"
+       ],
+       [
+        "RhD",
+        "positive or negative",
+        "#ff9ecf"
+       ],
+       [
+        "Antibody screen",
+        "any unusual antibodies?",
+        "#ffd166"
+       ]
+      ]
+     }
     },
     {
      "text": "The cross-match is the final compatibility check for red cells. In a serological cross-match, your plasma is mixed with cells from the actual donor bag, and clumping means danger. If your screen is clear, many hospitals use a computer, or electronic, cross-match instead.",
      "ja": "交差適合試験、クロスマッチは、赤血球が合うかどうかの最後の確認だよ。血清学的クロスマッチでは、患者さんの血漿を、実際に使うドナーのバッグの赤血球とまぜて、固まったら危険のしるしなんだ。抗体スクリーニングが問題なければ、多くの病院ではコンピュータ、つまり電子的なクロスマッチを使うよ。",
-     "visual": {"type": "vs", "t1": "Serological", "l1": ["plasma + donor cells", "look for clumping", "used if antibodies"], "t2": "Electronic", "l2": ["computer checks data", "needs a clear screen", "faster"]}
+     "visual": {
+      "type": "vs",
+      "t1": "Serological",
+      "l1": [
+       "plasma + donor cells",
+       "look for clumping",
+       "used if antibodies"
+      ],
+      "t2": "Electronic",
+      "l2": [
+       "computer checks data",
+       "needs a clear screen",
+       "faster"
+      ]
+     }
     },
     {
      "text": "Most serious mix-ups don't happen in the lab but at the bedside, from a wrongly labelled sample or the wrong patient. So staff check the patient's name, ID band and blood bag together, often with two people or a barcode scanner, before starting.",
      "ja": "大きなまちがいの多くは、検査室じゃなくてベッドのそばで起こるんだ。採血管のラベルのまちがいや、患者さんの取りちがえだね。だからスタッフは、輸血を始める前に、患者さんの名前、リストバンド、血液バッグをいっしょに確かめるよ。2人で確認したり、バーコードを読み取ったりすることが多いんだ。",
-     "visual": {"type": "steps", "title": "Bedside checks", "rows": [["Ask the name", "patient says it if able", "#5cc8ff"], ["Check the ID band", "matches the paperwork", "#06d6a0"], ["Check the bag", "group and unit number", "#ffd166"], ["Two checkers", "or a barcode scan", "#b9a4ff"]]}
+     "visual": {
+      "type": "steps",
+      "title": "Bedside checks",
+      "rows": [
+       [
+        "Ask the name",
+        "patient says it if able",
+        "#5cc8ff"
+       ],
+       [
+        "Check the ID band",
+        "matches the paperwork",
+        "#06d6a0"
+       ],
+       [
+        "Check the bag",
+        "group and unit number",
+        "#ffd166"
+       ],
+       [
+        "Two checkers",
+        "or a barcode scan",
+        "#b9a4ff"
+       ]
+      ]
+     }
     },
     {
      "text": "Why so careful? If ABO-incompatible red cells go in, the patient's antibodies attack them inside the bloodstream: an acute haemolytic transfusion reaction. Fever, chills, back pain, low blood pressure and dark urine can follow, so staff stop the transfusion immediately.",
      "ja": "どうしてこんなに慎重なのかな。ABO型が合わない赤血球が入ると、患者さんの抗体が血管の中でそれを攻撃するんだ。これが急性溶血性輸血反応だよ。熱、寒気、背中の痛み、血圧の低下、こい色の尿が出ることがあるから、スタッフはすぐに輸血を止めるんだ。",
-     "visual": {"type": "cards", "list": [{"name": "Haemolysis", "e": "⚠️", "facts": ["Wrong ABO red cells", "Fever, back pain", "Stop it at once"], "c": "#ef476f"}]}
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Haemolysis",
+        "e": "⚠️",
+        "facts": [
+         "Wrong ABO red cells",
+         "Fever, back pain",
+         "Stop it at once"
+        ],
+        "c": "#ef476f"
+       }
+      ]
+     }
     },
     {
      "text": "In Japan the four ABO groups split roughly 4:3:2:1: about 40% of people are type A, 30% type O, 20% type B and 10% type AB. In the UK, by contrast, O is the most common group, at around 48%.",
      "ja": "日本では、ABO型の割合はだいたい4対3対2対1なんだ。A型が約40％、O型が約30％、B型が約20％、AB型が約10％だよ。イギリスでは反対に、O型がいちばん多くて約48％なんだ。",
-     "visual": {"type": "bars", "title": "ABO groups in Japan", "rows": [["Type A", 40, "#ff9ecf", "~40%"], ["Type O", 30, "#ffd166", "~30%"], ["Type B", 20, "#5cc8ff", "~20%"], ["Type AB", 10, "#b9a4ff", "~10%"]], "foot": "Rounded; surveys give about 37/32/22/9%"}
+     "visual": {
+      "type": "bars",
+      "title": "ABO groups in Japan",
+      "rows": [
+       [
+        "Type A",
+        40,
+        "#ff9ecf",
+        "~40%"
+       ],
+       [
+        "Type O",
+        30,
+        "#ffd166",
+        "~30%"
+       ],
+       [
+        "Type B",
+        20,
+        "#5cc8ff",
+        "~20%"
+       ],
+       [
+        "Type AB",
+        10,
+        "#b9a4ff",
+        "~10%"
+       ]
+      ],
+      "foot": "Rounded; surveys give about 37/32/22/9%"
+     }
     },
     {
      "text": "In Japan, people often joke that blood type shapes personality. The idea grew from a 1927 paper and popular 1970s books, but large studies, including a 2014 study of over 10,000 people in Japan and the US, found no meaningful link.",
      "ja": "日本では、血液型で性格が決まるという話をよく聞くよね。この考えは1927年の論文と、1970年代に人気になった本から広まったんだ。でも、日本とアメリカの1万人以上を調べた2014年の研究をはじめ、大きな研究では意味のあるつながりは見つからなかったんだよ。",
-     "visual": {"type": "vs", "t1": "The myth", "l1": ["A = careful", "B = free spirit", "O = leader", "AB = unique"], "t2": "The science", "l2": ["no meaningful link", "explains under 0.3%", "just a fun stereotype"]}
+     "visual": {
+      "type": "vs",
+      "t1": "The myth",
+      "l1": [
+       "A = careful",
+       "B = free spirit",
+       "O = leader",
+       "AB = unique"
+      ],
+      "t2": "The science",
+      "l2": [
+       "no meaningful link",
+       "explains under 0.3%",
+       "just a fun stereotype"
+      ]
+     }
     }
    ],
    "quiz": [
-    ["Which antibodies are in the plasma of a type A person?", ["Anti-A", "Anti-B", "Both anti-A and anti-B", "Neither"], 1, "You carry antibodies against the antigen you lack."],
-    ["Which red cells can go to almost anyone in an emergency?", ["AB positive", "A negative", "B positive", "O negative"], 3, "O negative cells carry no A, B or RhD antigens."],
-    ["Which plasma can be given to anyone?", ["Group AB plasma", "Group O plasma", "Group A plasma", "Group B plasma"], 0, "AB plasma has no anti-A or anti-B antibodies."],
-    ["Where do most serious transfusion mix-ups happen?", ["In the blood bank freezer", "During donation", "At the bedside, with labels or patient ID", "In the delivery van"], 2, "That's why staff check name, ID band and bag together before starting."],
-    ["What did a large 2014 study find about blood type and personality?", ["Type A people are more careful", "No meaningful link", "Type B people are more creative", "Only type O is linked"], 1, "Blood type explained under 0.3% of the differences in personality."]
+    [
+     "Which antibodies are in the plasma of a type A person?",
+     [
+      "Anti-A",
+      "Anti-B",
+      "Both anti-A and anti-B",
+      "Neither"
+     ],
+     1,
+     "You carry antibodies against the antigen you lack."
+    ],
+    [
+     "Which red cells can go to almost anyone in an emergency?",
+     [
+      "AB positive",
+      "A negative",
+      "B positive",
+      "O negative"
+     ],
+     3,
+     "O negative cells carry no A, B or RhD antigens."
+    ],
+    [
+     "Which plasma can be given to anyone?",
+     [
+      "Group AB plasma",
+      "Group O plasma",
+      "Group A plasma",
+      "Group B plasma"
+     ],
+     0,
+     "AB plasma has no anti-A or anti-B antibodies."
+    ],
+    [
+     "Where do most serious transfusion mix-ups happen?",
+     [
+      "In the blood bank freezer",
+      "During donation",
+      "At the bedside, with labels or patient ID",
+      "In the delivery van"
+     ],
+     2,
+     "That's why staff check name, ID band and bag together before starting."
+    ],
+    [
+     "What did a large 2014 study find about blood type and personality?",
+     [
+      "Type A people are more careful",
+      "No meaningful link",
+      "Type B people are more creative",
+      "Only type O is linked"
+     ],
+     1,
+     "Blood type explained under 0.3% of the differences in personality."
+    ]
    ]
   },
   {
@@ -289,60 +1241,288 @@
     {
      "text": "Whole blood is a mix. About 55% is plasma, a straw-coloured liquid, and about 45% is cells: mostly red cells, plus a small share of white cells and platelets. An average adult has around 5 litres of blood.",
      "ja": "全血はまぜこぜなんだ。約55％は血漿という、わらみたいな黄色の液体で、約45％が細胞だよ。ほとんどが赤血球で、白血球と血小板は少しだけなんだ。ふつうの大人には、だいたい5リットルの血液があるよ。",
-     "visual": {"type": "bars", "title": "What's in blood", "rows": [["Plasma", 55, "#ffd166", "~55%"], ["Red cells", 44, "#ef476f", "~44%"], ["White cells + platelets", 1, "#eef3ff", "about 1%"]], "foot": "Approximate shares by volume"}
+     "visual": {
+      "type": "bars",
+      "title": "What's in blood",
+      "rows": [
+       [
+        "Plasma",
+        55,
+        "#ffd166",
+        "~55%"
+       ],
+       [
+        "Red cells",
+        44,
+        "#ef476f",
+        "~44%"
+       ],
+       [
+        "White cells + platelets",
+        1,
+        "#eef3ff",
+        "about 1%"
+       ]
+      ],
+      "foot": "Approximate shares by volume"
+     }
     },
     {
      "text": "In Japan, the Japanese Red Cross Society runs blood donation. A whole blood donation is either 200 or 400 millilitres, collected into a bag with an anticoagulant so it doesn't clot. Today, most patients receive separated parts, not whole blood.",
      "ja": "日本では、日本赤十字社が献血を行っているよ。全血献血は200ミリリットルか400ミリリットルで、固まらないように抗凝固剤の入ったバッグに集めるんだ。今は、ほとんどの患者さんは全血じゃなくて、分けた成分を受け取るんだよ。",
-     "visual": {"type": "stat", "big": "400 mL", "label": "a whole blood donation in Japan", "sub": "200 mL donations exist too", "emo": "🩸", "col": "#ef476f"}
+     "visual": {
+      "type": "stat",
+      "big": "400 mL",
+      "label": "a whole blood donation in Japan",
+      "sub": "200 mL donations exist too",
+      "emo": "🩸",
+      "col": "#ef476f"
+     }
     },
     {
      "text": "The bag is spun in a large centrifuge at thousands of times the force of gravity. Heavier parts sink: red cells settle at the bottom, golden plasma floats on top, and a thin pale layer between, the buffy coat, holds white cells and platelets.",
      "ja": "バッグは大きな遠心分離機で、重力の何千倍もの力で回されるよ。重いものは沈むんだ。赤血球はいちばん下にたまって、金色の血漿は上に浮かぶよ。そのあいだにある白っぽいうすい層がバフィーコートで、白血球と血小板が入っているんだ。",
-     "visual": {"type": "steps", "title": "After the spin, top to bottom", "rows": [["Plasma", "yellow liquid on top", "#ffd166"], ["Buffy coat", "white cells and platelets", "#eef3ff"], ["Red cells", "heaviest, at the bottom", "#ef476f"]]}
+     "visual": {
+      "type": "steps",
+      "title": "After the spin, top to bottom",
+      "rows": [
+       [
+        "Plasma",
+        "yellow liquid on top",
+        "#ffd166"
+       ],
+       [
+        "Buffy coat",
+        "white cells and platelets",
+        "#eef3ff"
+       ],
+       [
+        "Red cells",
+        "heaviest, at the bottom",
+        "#ef476f"
+       ]
+      ]
+     }
     },
     {
      "text": "The layers are then squeezed into separate linked bags. In Japan, white cells are also filtered out of donated blood before storage, which lowers the risk of fevers and some other reactions in patients.",
      "ja": "分かれた層は、つながった別々のバッグにしぼり出されるよ。日本では、保存する前に献血された血液から白血球もフィルターで取りのぞくんだ。これで、患者さんの発熱やほかの反応が起こりにくくなるんだよ。",
-     "visual": {"type": "cards", "list": [{"name": "Leukoreduction", "e": "🧪", "jp": "白血球除去", "ro": "hakkekkyū jokyo", "kana": "はっけっきゅうじょきょ", "facts": ["Filters white cells", "Done before storage", "Fewer reactions"], "c": "#06d6a0"}]}
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Leukoreduction",
+        "e": "🧪",
+        "jp": "白血球除去",
+        "ro": "hakkekkyū jokyo",
+        "kana": "はっけっきゅうじょきょ",
+        "facts": [
+         "Filters white cells",
+         "Done before storage",
+         "Fewer reactions"
+        ],
+        "c": "#06d6a0"
+       }
+      ]
+     }
     },
     {
      "text": "Each part is stored differently. In Japan, red cells are kept at 2 to 6°C for up to 28 days; platelets at 20 to 24°C, gently shaken, for just 4 days; and plasma frozen at minus 20°C or colder for a year.",
      "ja": "成分ごとに保存のしかたがちがうよ。日本では、赤血球は2〜6度で最長28日、血小板は20〜24度でやさしくゆらしながらたった4日、血漿はマイナス20度以下で凍らせて1年なんだ。",
-     "visual": {"type": "steps", "title": "Storage in Japan", "rows": [["Red cells", "2-6°C, up to 28 days", "#ef476f"], ["Platelets", "20-24°C, shaken, 4 days", "#ffd166"], ["Frozen plasma", "-20°C or colder, 1 year", "#5cc8ff"]]}
+     "visual": {
+      "type": "steps",
+      "title": "Storage in Japan",
+      "rows": [
+       [
+        "Red cells",
+        "2-6°C, up to 28 days",
+        "#ef476f"
+       ],
+       [
+        "Platelets",
+        "20-24°C, shaken, 4 days",
+        "#ffd166"
+       ],
+       [
+        "Frozen plasma",
+        "-20°C or colder, 1 year",
+        "#5cc8ff"
+       ]
+      ]
+     }
     },
     {
-     "text": "Platelets can't go in the fridge, because cold makes the body clear them quickly, and warm storage lets any bacteria grow, so they expire fast. Red cells did gain a week in Japan in 2023, rising from 21 to 28 days.",
-     "ja": "血小板は冷蔵庫に入れられないんだ。冷やすと体がすぐに片づけてしまうし、温かく保存すると細菌がふえやすいから、すぐに期限が来ちゃうんだよ。赤血球は日本で2023年に1週間のびて、21日から28日になったんだ。",
-     "visual": {"type": "stat", "big": "4 days", "label": "platelet shelf life in Japan", "sub": "red cells: 21 to 28 days from 2023", "emo": "⏳", "col": "#ffd166"}
+     "text": "Platelets are usually kept warm, not in the fridge, because chilled platelets are cleared from the body quickly, and warm storage lets any bacteria grow, so they expire fast. Red cells did gain a week in Japan in 2023, rising from 21 to 28 days.",
+     "ja": "血小板はふつう冷蔵庫には入れずに、温かいところで保存するんだ。冷やすと体がすぐに片づけてしまうからだよ。でも温かく保存すると細菌がふえやすいから、すぐに期限が来ちゃうんだ。赤血球は日本で2023年に1週間のびて、21日から28日になったんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "4 days",
+      "label": "platelet shelf life in Japan",
+      "sub": "red cells: 21 to 28 days from 2023",
+      "emo": "⏳",
+      "col": "#ffd166"
+     }
     },
     {
      "text": "Apheresis, or component donation, collects just one part. A machine draws your blood, spins it, keeps the plasma or platelets, and returns the rest to you. In Japan, platelets for patients come mainly from these donations.",
      "ja": "アフェレーシス、つまり成分献血は、1つの成分だけを集めるよ。機械が血を取って回転させて、血漿や血小板だけを残し、残りを体にもどすんだ。日本では、患者さん用の血小板はおもにこの成分献血から作られているよ。",
-     "visual": {"type": "steps", "title": "Apheresis donation", "rows": [["Draw", "blood flows to the machine", "#5cc8ff"], ["Spin", "separates the parts", "#b9a4ff"], ["Keep", "plasma or platelets", "#ffd166"], ["Return", "the rest goes back to you", "#06d6a0"]]}
+     "visual": {
+      "type": "steps",
+      "title": "Apheresis donation",
+      "rows": [
+       [
+        "Draw",
+        "blood flows to the machine",
+        "#5cc8ff"
+       ],
+       [
+        "Spin",
+        "separates the parts",
+        "#b9a4ff"
+       ],
+       [
+        "Keep",
+        "plasma or platelets",
+        "#ffd166"
+       ],
+       [
+        "Return",
+        "the rest goes back to you",
+        "#06d6a0"
+       ]
+      ]
+     }
     },
     {
      "text": "Plasma can also be pooled and split further in factories, a process called fractionation, developed by Edwin Cohn in the 1940s. It yields medicines: albumin, immunoglobulin, and clotting factors for people with haemophilia.",
      "ja": "血漿はたくさん集めて、工場でさらに細かく分けることもできるよ。これを分画といって、1940年代にエドウィン・コーンが開発したんだ。そこからアルブミン、免疫グロブリン、血友病の人のための凝固因子みたいな薬が作られるよ。",
-     "visual": {"type": "cards", "list": [{"name": "Albumin", "e": "💧", "facts": ["Keeps fluid in vessels", "Burns, shock"], "c": "#ffd166"}, {"name": "Immunoglobulin", "e": "🛡️", "facts": ["Pooled antibodies", "Immune disorders"], "c": "#5cc8ff"}, {"name": "Clotting factors", "e": "🩹", "facts": ["Haemophilia", "Bleeding disorders"], "c": "#ef476f"}]}
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Albumin",
+        "e": "💧",
+        "facts": [
+         "Keeps fluid in vessels",
+         "Burns, shock"
+        ],
+        "c": "#ffd166"
+       },
+       {
+        "name": "Immunoglobulin",
+        "e": "🛡️",
+        "facts": [
+         "Pooled antibodies",
+         "Immune disorders"
+        ],
+        "c": "#5cc8ff"
+       },
+       {
+        "name": "Clotting factors",
+        "e": "🩹",
+        "facts": [
+         "Haemophilia",
+         "Bleeding disorders"
+        ],
+        "c": "#ef476f"
+       }
+      ]
+     }
     },
     {
      "text": "Labs spin blood too. Spinning a thin tube shows the haematocrit, the share of blood volume made of red cells. It's roughly 40 to 50% in men and 36 to 44% in women, though ranges vary by lab. Low can mean anaemia.",
      "ja": "検査室でも血を回すよ。細い管を回すと、ヘマトクリット、つまり血液の中で赤血球がしめる割合がわかるんだ。男性でだいたい40〜50％、女性で36〜44％くらいだけど、範囲は検査室によってちがうよ。低いと貧血のことがあるんだ。",
-     "visual": {"type": "stat", "big": "~45%", "label": "a typical haematocrit", "sub": "share of blood volume that's red cells", "emo": "🧪", "col": "#ef476f"}
+     "visual": {
+      "type": "stat",
+      "big": "~45%",
+      "label": "a typical haematocrit",
+      "sub": "share of blood volume that's red cells",
+      "emo": "🧪",
+      "col": "#ef476f"
+     }
     },
     {
      "text": "Each part has its own patients. Red cells help after heavy bleeding or with severe anaemia; platelets help people with very low counts, such as during chemotherapy; and plasma replaces clotting factors. Much donated blood goes to cancer and blood disease care.",
      "ja": "成分ごとに、使われる患者さんがちがうよ。赤血球は大出血のあとや重い貧血に、血小板は抗がん剤治療中みたいに数がとても少ない人に、血漿は凝固因子の補充に使われるんだ。献血された血液の多くは、がんや血液の病気の治療に使われているよ。",
-     "visual": {"type": "steps", "title": "Who gets which part", "rows": [["Red cells", "heavy bleeding, anaemia", "#ef476f"], ["Platelets", "very low counts, chemo", "#ffd166"], ["Plasma", "replaces clotting factors", "#5cc8ff"]]}
+     "visual": {
+      "type": "steps",
+      "title": "Who gets which part",
+      "rows": [
+       [
+        "Red cells",
+        "heavy bleeding, anaemia",
+        "#ef476f"
+       ],
+       [
+        "Platelets",
+        "very low counts, chemo",
+        "#ffd166"
+       ],
+       [
+        "Plasma",
+        "replaces clotting factors",
+        "#5cc8ff"
+       ]
+      ]
+     }
     }
    ],
    "quiz": [
-    ["After centrifuging, which layer sinks to the bottom?", ["Plasma", "Red cells", "Buffy coat", "Albumin"], 1, "Red cells are the heaviest part of blood."],
-    ["What is in the buffy coat?", ["Salt and sugar", "Only plasma", "Vitamin K", "White cells and platelets"], 3, "It's the thin pale layer between plasma and red cells."],
-    ["How long do platelets last in Japan?", ["4 days", "28 days", "1 year", "6 months"], 0, "They're kept at 20 to 24°C, which limits how long they can be stored."],
-    ["In apheresis, what happens to the parts that aren't kept?", ["They're thrown away", "They're frozen", "They're returned to the donor", "They're made into albumin"], 2, "The machine keeps plasma or platelets and returns the rest."],
-    ["What does a haematocrit measure?", ["Blood sugar", "The share of blood that's red cells", "How many viruses you have", "Blood pressure"], 1, "Spinning a thin tube of blood shows the red cell layer."]
+    [
+     "After centrifuging, which layer sinks to the bottom?",
+     [
+      "Plasma",
+      "Red cells",
+      "Buffy coat",
+      "Albumin"
+     ],
+     1,
+     "Red cells are the heaviest part of blood."
+    ],
+    [
+     "What is in the buffy coat?",
+     [
+      "Salt and sugar",
+      "Only plasma",
+      "Vitamin K",
+      "White cells and platelets"
+     ],
+     3,
+     "It's the thin pale layer between plasma and red cells."
+    ],
+    [
+     "How long do platelets last in Japan?",
+     [
+      "4 days",
+      "28 days",
+      "1 year",
+      "6 months"
+     ],
+     0,
+     "They're kept at 20 to 24°C, which limits how long they can be stored."
+    ],
+    [
+     "In apheresis, what happens to the parts that aren't kept?",
+     [
+      "They're thrown away",
+      "They're frozen",
+      "They're returned to the donor",
+      "They're made into albumin"
+     ],
+     2,
+     "The machine keeps plasma or platelets and returns the rest."
+    ],
+    [
+     "What does a haematocrit measure?",
+     [
+      "Blood sugar",
+      "The share of blood that's red cells",
+      "How many viruses you have",
+      "Blood pressure"
+     ],
+     1,
+     "Spinning a thin tube of blood shows the red cell layer."
+    ]
    ]
   },
   {
@@ -356,60 +1536,292 @@
     {
      "text": "Epidemiology studies how diseases and health patterns spread through populations: who gets ill, where, when and why. Instead of treating one patient, it looks at whole groups, so we can find causes and prevent illness.",
      "ja": "疫学は、病気や健康のパターンが集団の中でどう広がるかを調べる学問だよ。だれが、どこで、いつ、なぜ病気になるのかだね。1人の患者さんを治すんじゃなくて、集団全体を見て、原因を見つけて病気を防ぐんだ。",
-     "visual": {"type": "steps", "title": "The four big questions", "rows": [["Who?", "age, job, habits", "#5cc8ff"], ["Where?", "map the cases", "#06d6a0"], ["When?", "plot cases over time", "#ffd166"], ["Why?", "find the cause", "#ef476f"]]}
+     "visual": {
+      "type": "steps",
+      "title": "The four big questions",
+      "rows": [
+       [
+        "Who?",
+        "age, job, habits",
+        "#5cc8ff"
+       ],
+       [
+        "Where?",
+        "map the cases",
+        "#06d6a0"
+       ],
+       [
+        "When?",
+        "plot cases over time",
+        "#ffd166"
+       ],
+       [
+        "Why?",
+        "find the cause",
+        "#ef476f"
+       ]
+      ]
+     }
     },
     {
-     "text": "In 1854, cholera killed hundreds of people around Broad Street in London's Soho. Most experts then blamed bad air, called miasma. The doctor John Snow suspected dirty water, and marked each death on a street map.",
-     "ja": "1854年、ロンドンのソーホー地区のブロード・ストリートのまわりで、コレラによって何百人もの人が亡くなったんだ。当時の専門家の多くは、ミアズマと呼ばれる悪い空気のせいだと考えていたよ。でも医師のジョン・スノウは汚れた水をうたがって、亡くなった人を1人ずつ地図に書きこんだんだ。",
-     "visual": {"type": "time", "rows": [["1854", "Cholera outbreak in Soho"], ["Sep", "Snow maps deaths by house"], ["7 Sep", "He briefs local officials"], ["8 Sep", "The pump handle is removed"]]}
+     "text": "In 1854, cholera killed hundreds of people around Broad Street in London's Soho. Most experts then blamed bad air, called miasma. The doctor John Snow suspected dirty water. He tracked where each victim had lived, and later mapped the deaths.",
+     "ja": "1854年、ロンドンのソーホー地区のブロード・ストリートのまわりで、コレラによって何百人もの人が亡くなったんだ。当時の専門家の多くは、ミアズマと呼ばれる悪い空気のせいだと考えていたよ。でも医師のジョン・スノウは汚れた水をうたがって、亡くなった人がどこに住んでいたかを1人ずつ調べたんだ。あとで、亡くなった人を地図にまとめたよ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "1854",
+        "Cholera outbreak in Soho"
+       ],
+       [
+        "Sep",
+        "Snow lists deaths by address"
+       ],
+       [
+        "7 Sep",
+        "He briefs local officials"
+       ],
+       [
+        "8 Sep",
+        "The pump handle is removed"
+       ]
+      ]
+     }
     },
     {
      "text": "The deaths clustered around one public water pump. Workers at a nearby brewery, who drank beer and had their own well, were largely spared. On 8 September the pump's handle was removed, and Snow became a founding figure of modern epidemiology.",
      "ja": "亡くなった人は、1つの公共の井戸ポンプのまわりに集まっていたんだ。近くのビール工場の人たちは、ビールを飲んで自分たちの井戸を使っていたから、ほとんど無事だったよ。9月8日にポンプの取っ手が外されて、スノウは近代疫学の生みの親の1人になったんだ。",
-     "visual": {"type": "stat", "big": "1 pump", "label": "at the centre of the deaths", "sub": "Broad Street, now Broadwick Street", "emo": "🚰", "col": "#5cc8ff"}
+     "visual": {
+      "type": "stat",
+      "big": "1 pump",
+      "label": "at the centre of the deaths",
+      "sub": "Broad Street, now Broadwick Street",
+      "emo": "🚰",
+      "col": "#5cc8ff"
+     }
     },
     {
      "text": "Two key counts: incidence is the number of new cases in a period, like new flu cases this week. Prevalence is everyone who has the condition at one time. Long-lasting conditions can have low incidence but high prevalence.",
      "ja": "大事な数え方が2つあるよ。罹患率は、ある期間に新しく出た患者さんの数で、たとえば今週のインフルエンザの新しい患者さんだね。有病率は、ある時点でその病気を持っている人全員の数なんだ。長く続く病気は、罹患率が低くても有病率が高くなることがあるよ。",
-     "visual": {"type": "vs", "t1": "Incidence", "l1": ["new cases", "in a time period", "water from the tap"], "t2": "Prevalence", "l2": ["all current cases", "at one point in time", "water in the bathtub"]}
+     "visual": {
+      "type": "vs",
+      "t1": "Incidence",
+      "l1": [
+       "new cases",
+       "in a time period",
+       "water from the tap"
+      ],
+      "t2": "Prevalence",
+      "l2": [
+       "all current cases",
+       "at one point in time",
+       "water in the bathtub"
+      ]
+     }
     },
     {
      "text": "R0, the basic reproduction number, is the average number of people one infected person infects when nobody is immune. Above 1, cases grow; below 1, they shrink. Measles has one of the highest, around 12 to 18.",
      "ja": "R0、基本再生産数は、だれも免疫を持っていないときに、1人の感染者が平均で何人にうつすかを表す数だよ。1より大きいと患者さんはふえて、1より小さいとへっていくんだ。はしかはとても高くて、だいたい12から18なんだよ。",
-     "visual": {"type": "stat", "big": "12-18", "label": "the R0 of measles", "sub": "one case can infect a dozen or more", "emo": "🦠", "col": "#ef476f"}
+     "visual": {
+      "type": "stat",
+      "big": "12-18",
+      "label": "the R0 of measles",
+      "sub": "one case can infect a dozen or more",
+      "emo": "🦠",
+      "col": "#ef476f"
+     }
     },
     {
      "text": "Herd immunity: when enough people are immune, through vaccines or past infection, each case passes it on to fewer than one person and spread fades. The more contagious the disease, the higher the share needed, around 95% for measles.",
      "ja": "集団免疫は、ワクチンや前の感染で十分な人が免疫を持つと、1人の患者さんがうつす人数が1人より少なくなって、広がりが消えていくことだよ。うつりやすい病気ほど、必要な割合は高くなるんだ。はしかなら約95％だよ。",
-     "visual": {"type": "steps", "title": "Herd immunity", "rows": [["Few immune", "disease spreads easily", "#ef476f"], ["More immune", "chains of spread break", "#ffd166"], ["Enough immune", "outbreaks fade out", "#06d6a0"]]}
+     "visual": {
+      "type": "steps",
+      "title": "Herd immunity",
+      "rows": [
+       [
+        "Few immune",
+        "disease spreads easily",
+        "#ef476f"
+       ],
+       [
+        "More immune",
+        "chains of spread break",
+        "#ffd166"
+       ],
+       [
+        "Enough immune",
+        "outbreaks fade out",
+        "#06d6a0"
+       ]
+      ]
+     }
     },
     {
      "text": "Words for scale: an outbreak is more cases than expected in one place or group; an epidemic spreads widely in a region; a pandemic crosses many countries and continents; and an endemic disease is always present at a steady level.",
      "ja": "広がりの大きさを表すことばだよ。アウトブレイクは、ある場所や集団で予想より多く患者さんが出ること。エピデミックは、地域で広く流行すること。パンデミックは、たくさんの国や大陸に広がること。そしてエンデミックは、いつも一定のレベルで存在している病気のことなんだ。",
-     "visual": {"type": "steps", "title": "How big is it?", "rows": [["Outbreak", "more cases than expected", "#ffd166"], ["Epidemic", "widespread in a region", "#ff9ecf"], ["Pandemic", "across countries, continents", "#ef476f"], ["Endemic", "always there, steady level", "#5cc8ff"]]}
+     "visual": {
+      "type": "steps",
+      "title": "How big is it?",
+      "rows": [
+       [
+        "Outbreak",
+        "more cases than expected",
+        "#ffd166"
+       ],
+       [
+        "Epidemic",
+        "widespread in a region",
+        "#ff9ecf"
+       ],
+       [
+        "Pandemic",
+        "across countries, continents",
+        "#ef476f"
+       ],
+       [
+        "Endemic",
+        "always there, steady level",
+        "#5cc8ff"
+       ]
+      ]
+     }
     },
     {
      "text": "To find causes, epidemiologists compare groups. A case-control study starts with sick people and similar healthy people, and looks back at their exposures. A cohort study follows people forward in time, like the British Doctors Study of smoking, which began in 1951.",
      "ja": "原因を見つけるために、疫学者はグループをくらべるよ。症例対照研究は、病気の人と、似ている健康な人から始めて、過去に何にさらされたかをふり返るんだ。コホート研究は、人々を時間にそって追いかけるよ。1951年に始まった、たばこについてのイギリス医師研究がその例だね。",
-     "visual": {"type": "vs", "t1": "Case-control", "l1": ["start with the sick", "compare with healthy", "look back in time"], "t2": "Cohort", "l2": ["start with exposure", "follow forward", "e.g. doctors, 1951"]}
+     "visual": {
+      "type": "vs",
+      "t1": "Case-control",
+      "l1": [
+       "start with the sick",
+       "compare with healthy",
+       "look back in time"
+      ],
+      "t2": "Cohort",
+      "l2": [
+       "start with exposure",
+       "follow forward",
+       "e.g. doctors, 1951"
+      ]
+     }
     },
     {
      "text": "In an outbreak, contact tracing finds people who were near a case, tells them their risk, and asks them to watch for symptoms, get tested or stay home. Breaking chains of spread this way has helped control tuberculosis, Ebola and COVID-19.",
      "ja": "アウトブレイクのときは、接触者追跡で、患者さんの近くにいた人を見つけて、リスクを伝えて、症状に気をつけたり、検査を受けたり、家にいたりしてもらうんだ。こうして感染の鎖を断ち切ることで、結核やエボラ、新型コロナウイルス感染症をおさえるのに役立ってきたよ。",
-     "visual": {"type": "steps", "title": "Contact tracing", "rows": [["Find a case", "confirmed by a test", "#ef476f"], ["List contacts", "who, where, when", "#ffd166"], ["Reach them", "advice and testing", "#5cc8ff"], ["Break the chain", "fewer new cases", "#06d6a0"]]}
+     "visual": {
+      "type": "steps",
+      "title": "Contact tracing",
+      "rows": [
+       [
+        "Find a case",
+        "confirmed by a test",
+        "#ef476f"
+       ],
+       [
+        "List contacts",
+        "who, where, when",
+        "#ffd166"
+       ],
+       [
+        "Reach them",
+        "advice and testing",
+        "#5cc8ff"
+       ],
+       [
+        "Break the chain",
+        "fewer new cases",
+        "#06d6a0"
+       ]
+      ]
+     }
     },
     {
      "text": "Surveillance means watching disease data constantly. In Japan, doctors must report certain infections, and since April 2025 the Japan Institute for Health Security, JIHS, formed by merging NIID with a national medical centre, analyses them. Countries also report serious events to WHO.",
      "ja": "サーベイランスは、病気のデータをいつも見張ることだよ。日本では、お医者さんは決められた感染症を届け出なければならないんだ。2025年4月からは、国立感染症研究所と国の医療センターが統合してできた国立健康危機管理研究機構、JIHSがデータを分析しているよ。国々は、重大なできごとをWHOにも報告するんだ。",
-     "visual": {"type": "steps", "title": "Surveillance chain", "rows": [["Doctors and labs", "report cases", "#5cc8ff"], ["Health centres", "local checks", "#06d6a0"], ["JIHS", "national analysis (Japan)", "#ffd166"], ["WHO", "global alerts", "#b9a4ff"]]}
+     "visual": {
+      "type": "steps",
+      "title": "Surveillance chain",
+      "rows": [
+       [
+        "Doctors and labs",
+        "report cases",
+        "#5cc8ff"
+       ],
+       [
+        "Health centres",
+        "local checks",
+        "#06d6a0"
+       ],
+       [
+        "JIHS",
+        "national analysis (Japan)",
+        "#ffd166"
+       ],
+       [
+        "WHO",
+        "global alerts",
+        "#b9a4ff"
+       ]
+      ]
+     }
     }
    ],
    "quiz": [
-    ["What did John Snow link to the 1854 cholera outbreak?", ["Bad air", "A public water pump", "Rats", "Cold weather"], 1, "Deaths clustered around the Broad Street pump."],
-    ["What does incidence count?", ["New cases in a period", "All current cases", "Only deaths", "Vaccinated people"], 0, "Prevalence counts everyone who has the condition at one time."],
-    ["If R0 is below 1, what happens to an outbreak?", ["Cases grow fast", "Nothing changes", "Cases shrink", "Everyone gets ill"], 2, "Each case infects fewer than one other person on average."],
-    ["What do you call a disease spreading across many countries and continents?", ["Endemic", "Outbreak", "Cluster", "Pandemic"], 3, "An endemic disease stays present at a steady level."],
-    ["What did Japan's NIID become part of in April 2025?", ["WHO", "The Japan Institute for Health Security (JIHS)", "The Japanese Red Cross", "A university"], 1, "JIHS was formed by merging NIID with a national medical centre."]
+    [
+     "What did John Snow link to the 1854 cholera outbreak?",
+     [
+      "Bad air",
+      "A public water pump",
+      "Rats",
+      "Cold weather"
+     ],
+     1,
+     "Deaths clustered around the Broad Street pump."
+    ],
+    [
+     "What does incidence count?",
+     [
+      "New cases in a period",
+      "All current cases",
+      "Only deaths",
+      "Vaccinated people"
+     ],
+     0,
+     "Prevalence counts everyone who has the condition at one time."
+    ],
+    [
+     "If R0 is below 1, what happens to an outbreak?",
+     [
+      "Cases grow fast",
+      "Nothing changes",
+      "Cases shrink",
+      "Everyone gets ill"
+     ],
+     2,
+     "Each case infects fewer than one other person on average."
+    ],
+    [
+     "What do you call a disease spreading across many countries and continents?",
+     [
+      "Endemic",
+      "Outbreak",
+      "Cluster",
+      "Pandemic"
+     ],
+     3,
+     "An endemic disease stays present at a steady level."
+    ],
+    [
+     "What did Japan's NIID become part of in April 2025?",
+     [
+      "WHO",
+      "The Japan Institute for Health Security (JIHS)",
+      "The Japanese Red Cross",
+      "A university"
+     ],
+     1,
+     "JIHS was formed by merging NIID with a national medical centre."
+    ]
    ]
   }
  ]

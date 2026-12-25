@@ -1,0 +1,409 @@
+{
+ "file": "xleft_20",
+ "agreed": [
+  {
+   "id": "reference:bl_epi:0",
+   "lesson": "bl_epi",
+   "where": "visual 2",
+   "claim": "Sep | Snow maps deaths by house",
+   "why": "The timeline puts the map before Snow's 7 September meeting. In early September Snow traced deaths house by house, using death records and talking to residents. Both Wikipedia articles say he 'later used a dot map'; the famous map came out in late 1854 and was printed in his 1855 book. Wikipedia's cited source (Brody et al., Lancet 2000, 'Map-making and myth-making in Broad Street') makes the same point. The beat text ('marked each death on a street map') is fine by itself, but this row gets the order wrong.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Visual row 2: 'Early Sep' | 'Snow traces deaths house by house' (his famous dot map came later).",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Visual 2 row 2: 'Sep' | 'Snow lists deaths by address'",
+     "fix_ja": "",
+     "why": "The claim is wrong. Snow's published map shows deaths from 19 August to 30 September, so it can only have been finished after the handle came off on 8 September. Snow never wrote that he used a map to find the pump. Before 7 September he worked from lists of deaths by address. The same claim was flagged by scholarly:bl_epi:0. Of the proposed wordings, the scholarly one, 'Sep | Snow lists deaths by address', is the shortest and is correct, so use it. An extra row, 'Later | He publishes his map', is optional. Beat 2 (en and ja) needs the matching change (see scholarly:bl_epi:1). Quiz 1 and its explanation are unaffected."
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Sep: Snow lists deaths by address / 7 Sep: he briefs local officials / 8 Sep: the pump handle is removed / Later: he publishes his famous map",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "reference:x_nosnow:0",
+   "lesson": "x_nosnow",
+   "where": "beat 8",
+   "claim": "Park rangers warn it can upset your stomach, so look, but don't eat.",
+   "why": "The en and ja Wikipedia articles on snow algae ('watermelon snow', 赤雪/氷雪藻) describe the algae and their red pigment, but they say nothing about it upsetting your stomach. A news search shows that Yosemite rangers told visitors not to eat it. The 'upset stomach' or laxative claim appears only in secondary news outlets, and Fox News reports it hasn't been shown to harm people. I could not confirm that rangers themselves warn of an upset stomach.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "raised",
+     "fix": "Park rangers advise visitors not to eat it, so look, but don't eat.",
+     "fix_ja": "公園のレンジャーは食べないように呼びかけているから、見るだけにして食べないでね。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Park rangers advise against eating it, and it's said to upset your stomach, so look, but don't eat.",
+     "fix_ja": "公園のレンジャーは食べないようにと呼びかけているし、おなかをこわすともいわれているから、見るだけにして食べないでね。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Agree. The rangers' (NPS Yosemite) wording, as reported, was that watermelon snow 'probably isn't harmful to eat' but they 'don't recommend it'. They did not warn about stomach upset. The laxative claim comes from a botanist's book quoted on a Scientific American blog, not from rangers, and Wikipedia's watermelon snow article does not mention it. The same claim was also flagged by official:x_nosnow:3. Of the two fixes, this one ('Park rangers advise visitors not to eat it, so look, but don't eat.') is the shortest correct one, and I recommend it. The Japanese fix is accurate. Visual 8 ('Look, don't eat') and the quiz 3 explanation ('rangers warn not to eat it') still match."
+    }
+   ]
+  },
+  {
+   "id": "official:bl_clot:0",
+   "lesson": "bl_clot",
+   "where": "visual 8",
+   "claim": "the missing factor, by drip",
+   "why": "NHS says haemophilia is 'usually treated with injections of clotting factor', and the haemophilia team usually teaches people to give these injections themselves at home. 'By drip' makes it sound like a hospital infusion. NHS also lists emicizumab as another medicine. The rest of the lesson (vasoconstriction, VWF, thrombin/fibrin, plasmin, vitamin K factors II/VII/IX/X, haemophilia A/B, VWD as the most common inherited bleeding disorder, warfarin and vitamin K, pressing hard and adding pads on top) matches NHS, MedlinePlus and MSD.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia (Haemophilia A) says factor VIII is given by 'slow intravenous injection', often at home; 'by drip' suggests a hospital infusion. Same claim as scholarly:bl_clot:0. This fix, 'the missing factor, injected into a vein', is the shorter correct one (the other just adds the row title 'Factor replacement:', which is already the row's label). Even shorter if needed: 'missing factor, into a vein'. Beat 8 text and quizzes need no change."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "the missing factor, injected into a vein",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "Factor replacement: the missing factor, injected into a vein",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "official:x_nosnow:0",
+   "lesson": "x_nosnow",
+   "where": "beat 4",
+   "claim": "On average, about 10 cups of fluffy snow melt down to roughly 1 cup of water, though wet, packed snow gives more.",
+   "why": "NOAA/NWS treat 10:1 as the rough AVERAGE snow-to-water ratio. Light, fluffy snow usually has a much higher ratio (often 15:1 to 20:1 or more), so it gives LESS than 1 cup per 10 cups. As written, the sentence mixes 'on average' with 'fluffy' and doesn't match its own visual footnote ('powder less'). (weather.gov and NOAA's main pages were blocked here; the wording was confirmed from NOAA WPC pages in search results.)",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The Avalanche Encyclopedia (avalanche.org) gives about 10-12:1 as a typical average, wet 'Sierra cement' about 5:1, and very light, fluffy powder up to about 30:1. So fluffy snow gives LESS than 1 cup per 10 cups, and 10:1 is the average for fresh snow. The fix and fix_ja are correct. Visual 4 label (official:x_nosnow:1) and quiz 2 question (official:x_nosnow:2) need the same change; the visual footnote and quiz 2 answer/explanation can stay."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "On average, about 10 cups of fresh snow melt down to roughly 1 cup of water. Fluffy powder gives even less; wet, packed snow gives more.",
+     "fix_ja": "平均すると、新雪カップ10杯がとけて、水はやっとカップ1杯くらいだよ。ふわふわの粉雪ならもっと少なくて、湿った、固まった雪なら多めになるんだ。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Agree. 10:1 is the snow-to-liquid ratio forecasters commonly assume as an average. Baxter, Graves and Moore (2005, Weather and Forecasting) found the US average is nearer 13:1. Light, fluffy powder has a higher ratio, so it gives less water, not more. Wet or settled snow is denser (a snowpack settles to about 30% water). The current sentence pins the average on 'fluffy' snow and clashes with the lesson's own footnote ('powder less'). The proposed English and Japanese are correct, and the footnote already matches them. The first sentence ('mostly air, often around 90%') matches a 10:1 average and can stay. Visual 4 and quiz 2 need the same change (official:x_nosnow:1 and :2). The quiz 2 explanation 'Fresh snow is mostly air.' can stay."
+    }
+   ]
+  },
+  {
+   "id": "official:x_nosnow:1",
+   "lesson": "x_nosnow",
+   "where": "visual 4",
+   "claim": "Fluffy fresh snow",
+   "why": "The 10:1 figure is the average ratio, not the ratio for fluffy snow, which gives less water (see beat 4).",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "10:1 is the average, not the fluffy-snow ratio (Avalanche Encyclopedia: fluffy powder up to ~30:1). 'Fresh snow (average)' is correct; the shortest correct label is just 'Fresh snow', since the title says 'roughly' and the footnote covers the variation."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Fresh snow (average)",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Agree. The 10-cups-to-1 bar shows the average ratio, not the ratio for fluffy snow (see official:x_nosnow:0). 'Fresh snow (average)' is short and correct, and it fits the footnote 'Varies: wet snow gives more, powder less'."
+    }
+   ]
+  },
+  {
+   "id": "official:x_nosnow:2",
+   "lesson": "x_nosnow",
+   "where": "quiz 2",
+   "claim": "About how much water do 10 cups of fluffy snow make?",
+   "why": "About 1 cup is right for average fresh snow (10:1). Fluffy powder usually gives less (see beat 4).",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same reason: about 1 cup is right for average fresh snow, not for fluffy powder. The fix is correct; answer 'About 1 cup' and the explanation stay."
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "On average, about how much water do 10 cups of fresh snow make?",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Agree. 'About 1 cup' is the right answer for average fresh snow at roughly 10:1. Fluffy powder usually gives less. The rewording keeps the same answer, and the explanation 'Fresh snow is mostly air.' still fits."
+    }
+   ]
+  },
+  {
+   "id": "official:x_nosnow:3",
+   "lesson": "x_nosnow",
+   "where": "beat 8",
+   "claim": "Park rangers warn it can upset your stomach, so look, but don't eat.",
+   "why": "The NPS (Yosemite) statement reported by AP was 'Although it probably isn't harmful to eat, we certainly don't recommend it', which advises against eating it but does not warn about stomach upset. The laxative/stomach-upset claim comes from a botanist's book (cited by Scientific American), not from rangers. (nps.gov article pages could not be fetched from here; the wording comes from search-result text.)",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Park rangers advise visitors not to eat it, so look, but don't eat.",
+     "fix_ja": "公園のレンジャーは食べないように呼びかけているから、見るだけにして食べないでね。",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "raised",
+     "fix": "Park rangers advise against eating it, and it's said to upset your stomach, so look, but don't eat.",
+     "fix_ja": "公園のレンジャーは食べないようにと呼びかけているし、おなかをこわすともいわれているから、見るだけにして食べないでね。",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Agree that the claim is wrong: rangers advised against eating it but did not warn about stomach upset, and the laxative claim comes from a botanist's book (Scientific American blog). This fix is accurate, but it is longer than reference:x_nosnow:0, and 'it's said to upset your stomach' rests on a single anecdotal source. NPS says it 'probably isn't harmful'. The shorter fix in reference:x_nosnow:0 ('Park rangers advise visitors not to eat it, so look, but don't eat.') is the better choice."
+    }
+   ]
+  },
+  {
+   "id": "scholarly:bl_clot:0",
+   "lesson": "bl_clot",
+   "where": "visual 8",
+   "claim": "Factor replacement: the missing factor, by drip",
+   "why": "Clotting factor concentrates are normally given as injections into a vein (often self-injected at home, up to 3 times a week for prophylaxis), not by a drip. Current usual care for haemophilia A also includes emicizumab, a non-factor injection under the skin. The beat text itself is fine.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Same claim as official:bl_clot:0: factor concentrates are given by intravenous injection (Wikipedia Haemophilia A). The fix is right, but official:bl_clot:0's 'the missing factor, injected into a vein' is shorter for the row text, because 'Factor replacement' is already the row label."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "the missing factor, injected into a vein",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Factor replacement: the missing factor, injected into a vein",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:bl_clot:1",
+   "lesson": "bl_clot",
+   "where": "beat 10",
+   "claim": "In Japan, call 119 if it won't stop.",
+   "why": "For heavy (severe) bleeding, first-aid guidance says to get medical help right away while keeping pressure on, not only once pressure has failed. The pressure, no-peeking and add-cloth-on-top advice matches MedlinePlus. The visual row 'Call 119: if it won't stop (Japan)' has the same issue.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "The MedlinePlus Medical Encyclopedia (A.D.A.M.) says 'Get emergency medical help for severe bleeding' and 'If bleeding is severe... get emergency help', and does not say to wait until pressure fails. The fix and fix_ja are correct; only the last sentence changes. Visual 10's last row should change to match, kept short: ['Call 119', 'right away (Japan)'] (ja not needed for the visual). Quiz 5 needs no change."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Last sentence only: In Japan, call 119 right away, or have someone call while you press. Visual 10 row 4: 'Call 119' | 'right away (Japan)'",
+     "fix_ja": "日本ならすぐに119番に電話しよう。押さえながら、まわりの人に電話してもらってもいいよ。",
+     "why": "MedlinePlus says to call the emergency number if 'the bleeding is severe or cannot be stopped', and to get medical help right away if bleeding is severe. The NHS says to call 999 when blood spurts or the wound is large or deep, not only when it cannot be stopped. This beat is about heavy bleeding, so the call should come straight away. The proposed full-beat fix is correct, but only the last sentence and the matching ja sentence need to change. Visual 10 row 4 needs the same change. The quiz 5 explanation is fine."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "First aid for heavy bleeding: press firmly and directly on the wound with a clean cloth, and keep pressing. If blood soaks through, add more cloth on top instead of lifting it. In Japan, call 119 right away, or have someone call while you press.",
+     "fix_ja": "たくさん出血したときの応急手当ては、きれいな布で傷を直接ぎゅっと押さえて、押さえ続けることだよ。血がしみてきたら、布をはがさずに上から布を重ねてね。日本ならすぐに119番に電話しよう。押さえながら、まわりの人に電話してもらってもいいよ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:bl_spots:0",
+   "lesson": "bl_spots",
+   "where": "visual 10",
+   "claim": "D1 red or purple; D2-5 blue to dark purple; D5-10 green, then yellow; D10-14 yellow-brown, fading",
+   "why": "A systematic review (Maguire et al., Arch Dis Child 2005) found a bruise cannot be aged accurately from its colour; red, blue and purple can appear at any age and yellow/green have been seen within 24-48 hours. Small bruises usually clear within about two weeks, and the colour sequence (haemoglobin to biliverdin green to bilirubin yellow to haemosiderin brown) is right, but fixed day ranges are not supported. The beat text ('roughly two weeks') is fine; the visual should not pin colours to days.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Wikipedia (Bruise) supports the colour order (haemoglobin red-blue, biliverdin green, bilirubin yellow, haemosiderin brown) and healing 'within two weeks', but gives no fixed day ranges, and the cited review says bruises can't be aged by colour. Agree with removing the days. As short time-visual rows: ['First','red, blue or purple'], ['Then','green, then yellow'], ['Last','yellow-brown, fading'], ['~2 weeks','timing varies']. Beat 10 text can stay."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Visual 10 rows: 'Early' | 'red, blue or purple'; 'Later' | 'green, then yellow'; 'Last' | 'yellow-brown, fading'; '~2 weeks' | 'timing varies'",
+     "fix_ja": "",
+     "why": "MedlinePlus gives the colour order (pinkish red, then bluish, then greenish-yellow, then back to normal) but no day ranges. It also says bruises can last 'from days to months', so the fixed D1 to D14 bands are not supported. The proposed fix is right. This version keeps the same content with shorter labels. The beat text ('roughly two weeks') and the quiz can stay."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Early: red, blue or purple / Later: green, then yellow / Last: yellow-brown, fading / About 2 weeks; timing varies a lot",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:bl_spin:0",
+   "lesson": "bl_spin",
+   "where": "beat 6",
+   "claim": "Platelets can't go in the fridge, because cold makes the body clear them quickly",
+   "why": "Standard platelets (including all of Japan's) are stored at 20-24 C because chilled platelets are cleared quickly, so the reason is right. But 'can't' is too absolute: cold-stored platelets (1-6 C, up to 14 days) are now permitted in the US for actively bleeding patients and are being trialled elsewhere. The rest of the beat (bacteria risk, Japan's red cells going from 21 to 28 days in 2023) matches the sources.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "",
+     "fix_ja": "",
+     "why": "Borderline. Wikipedia (Platelet) says platelets are stored at 20-24 C and 'cannot be refrigerated', which matches the original. But US cold-stored platelets for bleeding patients are a real exception, so 'usually kept warm, not in the fridge' is safer and still true for Japan. The fix and fix_ja are fine ('room temperature' would be a bit more exact than 'warm'). The 4-day stat and the 21-to-28-day red-cell sub need no change."
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Platelets are usually kept warm, not in the fridge, because chilled platelets are cleared from the body quickly, and warm storage lets any bacteria grow, so they expire fast. Red cells did gain a week in Japan in 2023, rising from 21 to 28 days.",
+     "fix_ja": "血小板はふつう冷蔵庫には入れずに、温かいところで保存するんだ。冷やすと体がすぐに片づけてしまうからだよ。でも温かく保存すると細菌がふえやすいから、すぐに期限が来ちゃうんだ。赤血球は日本で2023年に1週間のびて、21日から28日になったんだ。",
+     "why": "FDA guidance from June 2023 allows apheresis platelets to be stored at 1 to 6°C for up to 14 days, for patients who are actively bleeding when conventional platelets are not available. That makes 'can't' too absolute. Standard platelets, including Japan's 4-day product kept at 20 to 24°C, are still stored warm. The proposed fix is correct and changes only the first clause. The visual ('4 days') and quiz 3 and its explanation are unaffected."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Platelets are usually kept warm, not in the fridge, because chilled platelets are cleared from the body quickly, and warm storage lets any bacteria grow, so they expire fast. Red cells did gain a week in Japan in 2023, rising from 21 to 28 days.",
+     "fix_ja": "血小板はふつう冷蔵庫には入れずに、温かいところで保存するんだ。冷やすと体がすぐに片づけてしまうからだよ。でも温かく保存すると細菌がふえやすいから、すぐに期限が来ちゃうんだ。赤血球は日本で2023年に1週間のびて、21日から28日になったんだ。",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:bl_epi:0",
+   "lesson": "bl_epi",
+   "where": "visual 2",
+   "claim": "Sep: Snow maps deaths by house",
+   "why": "Snow found the pump by listing deaths by address (from the General Register Office returns and talking to residents), then briefed the St James's Board of Guardians on 7 September; the handle came off on 8 September. His famous dot map was drawn afterwards and published in late 1854 / the 1855 edition of 'On the Mode of Communication of Cholera' (Brody et al., Lancet 2000, 'Map-making and myth-making in Broad Street'). Popular accounts (e.g. the RCS England blog) say he mapped first, so sources disagree, but the scholarly history puts the map later. The 7 and 8 September rows are correct.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Visual row 2: 'Early Sep' | 'Snow traces deaths house by house' (his famous dot map came later).",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "Visual 2 row 2: 'Sep' | 'Snow lists deaths by address' (optional extra row: 'Later' | 'He publishes his map')",
+     "fix_ja": "",
+     "why": "Same claim as reference:bl_epi:0, and this is the shortest correct fix. The 7 Sep and 8 Sep rows stay as they are. Snow's map covers deaths up to 30 September and was printed in the 1855 edition of his book, so it came after the handle was removed."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "Sep: Snow lists deaths by address / 7 Sep: he briefs local officials / 8 Sep: the pump handle is removed / Later: he publishes his famous map",
+     "fix_ja": "",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "scholarly:bl_epi:1",
+   "lesson": "bl_epi",
+   "where": "beat 2",
+   "claim": "The doctor John Snow suspected dirty water, and marked each death on a street map.",
+   "why": "Same timing issue: before the handle was removed Snow tracked where each victim lived and drank; the street map plotting the deaths came later, as a way to show his findings.",
+   "verdict": "unclear",
+   "fixes": [
+    {
+     "role": "reference",
+     "vote": "agree",
+     "fix": "Visual row 2: 'Early Sep' | 'Snow traces deaths house by house' (his famous dot map came later).",
+     "fix_ja": "",
+     "why": ""
+    },
+    {
+     "role": "official",
+     "vote": "agree",
+     "fix": "In 1854, cholera killed hundreds of people around Broad Street in London's Soho. Most experts then blamed bad air, called miasma. The doctor John Snow suspected dirty water. He tracked where each victim had lived, and later mapped the deaths.",
+     "fix_ja": "1854年、ロンドンのソーホー地区のブロード・ストリートのまわりで、コレラによって何百人もの人が亡くなったんだ。当時の専門家の多くは、ミアズマと呼ばれる悪い空気のせいだと考えていたよ。でも医師のジョン・スノウは汚れた水をうたがって、亡くなった人がどこに住んでいたかを1人ずつ調べたんだ。あとで、亡くなった人を地図にまとめたよ。",
+     "why": "The claim is not clearly false, because Snow did mark the deaths on a map. But the order it implies is wrong: the map covers deaths up to 30 September, so it was made after he had found the pump. The proposed fix is correct. This version is a little shorter and keeps the beat in line with the corrected visual row 2. Only the last sentence of the beat and the ja change."
+    },
+    {
+     "role": "scholarly",
+     "vote": "raised",
+     "fix": "In 1854, cholera killed hundreds of people around Broad Street in London's Soho. Most experts then blamed bad air, called miasma. The doctor John Snow suspected dirty water. He tracked down where each victim had lived, and later marked the deaths on a famous street map.",
+     "fix_ja": "1854年、ロンドンのソーホー地区のブロード・ストリートのまわりで、コレラによって何百人もの人が亡くなったんだ。当時の専門家の多くは、ミアズマと呼ばれる悪い空気のせいだと考えていたよ。でも医師のジョン・スノウは汚れた水をうたがって、亡くなった人がどこに住んでいたかを1人ずつ調べたんだ。あとで、亡くなった人を書きこんだ有名な地図も作ったよ。",
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "disputed": []
+}

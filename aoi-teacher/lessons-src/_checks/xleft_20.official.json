@@ -1,0 +1,142 @@
+{
+ "file": "xleft_20",
+ "role": "official",
+ "lessons": {
+  "bl_clot": {
+   "sources": [
+    "https://www.nhs.uk/conditions/haemophilia/",
+    "https://www.nhs.uk/conditions/von-willebrand-disease/",
+    "https://medlineplus.gov/ency/article/000538.htm",
+    "https://medlineplus.gov/ency/article/000544.htm",
+    "https://medlineplus.gov/ency/article/000045.htm",
+    "https://medlineplus.gov/ency/article/002407.htm",
+    "https://www.msdmanuals.com/professional/hematology-and-oncology/hemostasis/overview-of-hemostasis"
+   ],
+   "flags": [
+    {
+     "where": "visual 8",
+     "claim": "the missing factor, by drip",
+     "verdict": "unclear",
+     "why": "NHS says haemophilia is 'usually treated with injections of clotting factor', and the haemophilia team usually teaches people to give these injections themselves at home. 'By drip' makes it sound like a hospital infusion. NHS also lists emicizumab as another medicine. The rest of the lesson (vasoconstriction, VWF, thrombin/fibrin, plasmin, vitamin K factors II/VII/IX/X, haemophilia A/B, VWD as the most common inherited bleeding disorder, warfarin and vitamin K, pressing hard and adding pads on top) matches NHS, MedlinePlus and MSD.",
+     "fix": "the missing factor, injected into a vein",
+     "fix_ja": "",
+     "sources": [
+      "https://www.nhs.uk/conditions/haemophilia/"
+     ]
+    }
+   ]
+  },
+  "bl_spots": {
+   "sources": [
+    "https://www.nhs.uk/conditions/meningitis/symptoms/",
+    "https://www.nhs.uk/conditions/sepsis/",
+    "https://medlineplus.gov/ency/article/003235.htm",
+    "https://medlineplus.gov/ency/article/007213.htm",
+    "https://medlineplus.gov/ency/article/000535.htm",
+    "https://www.msdmanuals.com/professional/dermatologic-disorders/approach-to-the-dermatologic-patient/description-of-skin-lesions"
+   ],
+   "flags": []
+  },
+  "bl_spleen": {
+   "sources": [
+    "https://www.nhs.uk/conditions/spleen-problems-and-spleen-removal/",
+    "https://www.nhs.uk/conditions/cirrhosis/treatment/",
+    "https://medlineplus.gov/ency/article/003276.htm",
+    "https://www.msdmanuals.com/professional/hematology-and-oncology/spleen-disorders/splenomegaly",
+    "https://www.msdmanuals.com/professional/hematology-and-oncology/spleen-disorders/overview-of-the-spleen",
+    "https://www.msdmanuals.com/home/blood-disorders/spleen-disorders/enlarged-spleen"
+   ],
+   "flags": []
+  },
+  "bl_match": {
+   "sources": [
+    "https://www.nhs.uk/conditions/blood-groups/",
+    "https://www.mhlw.go.jp/content/11127000/000611229.pdf",
+    "https://www.jstage.jst.go.jp/article/jjpsy/85/2/85_85.13016/_article/-char/en",
+    "https://www.shotuk.org/wp-content/uploads/2026/07/SHOT-SUMMARY-2025.pdf",
+    "https://www.shotuk.org/wp-content/uploads/2026/07/10.-Incorrect-Blood-Component-Transfused-IBCT-2025.pdf",
+    "https://ja.wikipedia.org/wiki/ABO式血液型"
+   ],
+   "flags": []
+  },
+  "bl_spin": {
+   "sources": [
+    "https://www.mhlw.go.jp/content/11120000/0000078725.pdf",
+    "https://www.mhlw.go.jp/content/11120000/1b.pdf",
+    "https://www.pref.miyagi.jp/documents/40709/13sannkou2.pdf",
+    "https://www.pref.aichi.jp/uploaded/attachment/555454.pdf",
+    "https://medlineplus.gov/lab-tests/hematocrit-test/",
+    "https://medlineplus.gov/ency/article/003646.htm"
+   ],
+   "flags": []
+  },
+  "bl_epi": {
+   "sources": [
+    "https://www.rcseng.ac.uk/library-and-publications/library/blog/mapping-disease-john-snow-and-cholera/",
+    "https://www.who.int/news-room/fact-sheets/detail/measles",
+    "https://www.who.int/news-room/questions-and-answers/item/herd-immunity-lockdowns-and-covid-19",
+    "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/jihs.html",
+    "https://ja.wikipedia.org/wiki/国立健康危機管理研究機構"
+   ],
+   "flags": []
+  },
+  "x_nosnow": {
+   "sources": [
+    "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water",
+    "https://www.wpc.ncep.noaa.gov/research/snow2a/tsld030.htm",
+    "https://www.wpc.ncep.noaa.gov/research/snow2a/tsld028.htm",
+    "https://www.fs.usda.gov/r05/eldorado/safety-ethics/brave-elements",
+    "https://www.pressdemocrat.com/lifestyle/9886327-181/yosemite-rangers-warn-against-eating",
+    "https://www.scientificamerican.com/blog/artful-amoeba/wonderful-things-dont-eat-the-pink-snow/"
+   ],
+   "flags": [
+    {
+     "where": "beat 4",
+     "claim": "On average, about 10 cups of fluffy snow melt down to roughly 1 cup of water, though wet, packed snow gives more.",
+     "verdict": "unclear",
+     "why": "NOAA/NWS treat 10:1 as the rough AVERAGE snow-to-water ratio. Light, fluffy snow usually has a much higher ratio (often 15:1 to 20:1 or more), so it gives LESS than 1 cup per 10 cups. As written, the sentence mixes 'on average' with 'fluffy' and doesn't match its own visual footnote ('powder less'). (weather.gov and NOAA's main pages were blocked here; the wording was confirmed from NOAA WPC pages in search results.)",
+     "fix": "On average, about 10 cups of fresh snow melt down to roughly 1 cup of water. Fluffy powder gives even less; wet, packed snow gives more.",
+     "fix_ja": "平均すると、新雪カップ10杯がとけて、水はやっとカップ1杯くらいだよ。ふわふわの粉雪ならもっと少なくて、湿った、固まった雪なら多めになるんだ。",
+     "sources": [
+      "https://www.wpc.ncep.noaa.gov/research/snow2a/tsld030.htm",
+      "https://www.wpc.ncep.noaa.gov/research/snow2a/tsld028.htm"
+     ]
+    },
+    {
+     "where": "visual 4",
+     "claim": "Fluffy fresh snow",
+     "verdict": "unclear",
+     "why": "The 10:1 figure is the average ratio, not the ratio for fluffy snow, which gives less water (see beat 4).",
+     "fix": "Fresh snow (average)",
+     "fix_ja": "",
+     "sources": [
+      "https://www.wpc.ncep.noaa.gov/research/snow2a/tsld030.htm"
+     ]
+    },
+    {
+     "where": "quiz 2",
+     "claim": "About how much water do 10 cups of fluffy snow make?",
+     "verdict": "unclear",
+     "why": "About 1 cup is right for average fresh snow (10:1). Fluffy powder usually gives less (see beat 4).",
+     "fix": "On average, about how much water do 10 cups of fresh snow make?",
+     "fix_ja": "",
+     "sources": [
+      "https://www.wpc.ncep.noaa.gov/research/snow2a/tsld030.htm"
+     ]
+    },
+    {
+     "where": "beat 8",
+     "claim": "Park rangers warn it can upset your stomach, so look, but don't eat.",
+     "verdict": "unclear",
+     "why": "The NPS (Yosemite) statement reported by AP was 'Although it probably isn't harmful to eat, we certainly don't recommend it', which advises against eating it but does not warn about stomach upset. The laxative/stomach-upset claim comes from a botanist's book (cited by Scientific American), not from rangers. (nps.gov article pages could not be fetched from here; the wording comes from search-result text.)",
+     "fix": "Park rangers advise against eating it, and it's said to upset your stomach, so look, but don't eat.",
+     "fix_ja": "公園のレンジャーは食べないようにと呼びかけているし、おなかをこわすともいわれているから、見るだけにして食べないでね。",
+     "sources": [
+      "https://www.pressdemocrat.com/lifestyle/9886327-181/yosemite-rangers-warn-against-eating",
+      "https://www.scientificamerican.com/blog/artful-amoeba/wonderful-things-dont-eat-the-pink-snow/"
+     ]
+    }
+   ]
+  }
+ }
+}

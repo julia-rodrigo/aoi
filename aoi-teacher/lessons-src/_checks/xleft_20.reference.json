@@ -1,0 +1,109 @@
+{
+ "file": "xleft_20",
+ "role": "reference",
+ "lessons": {
+  "bl_clot": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Von_Willebrand_disease",
+    "https://medlineplus.gov/genetics/condition/von-willebrand-disease/",
+    "https://en.wikipedia.org/wiki/Vitamin_K",
+    "https://en.wikipedia.org/wiki/Haemophilia"
+   ],
+   "flags": []
+  },
+  "bl_spots": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Petechia",
+    "https://en.wikipedia.org/wiki/Purpura",
+    "https://www.nhs.uk/conditions/meningitis/symptoms/",
+    "https://en.wikipedia.org/wiki/Bruise",
+    "https://medlineplus.gov/ency/article/007213.htm"
+   ],
+   "flags": []
+  },
+  "bl_spleen": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Spleen",
+    "https://www.nhs.uk/conditions/spleen-problems-and-spleen-removal/",
+    "https://www.msdmanuals.com/professional/hematology-and-oncology/spleen-disorders/splenomegaly",
+    "https://www.msdmanuals.com/professional/hematology-and-oncology/spleen-disorders/overview-of-the-spleen"
+   ],
+   "flags": []
+  },
+  "bl_match": {
+   "sources": [
+    "https://ja.wikipedia.org/wiki/ABO式血液型",
+    "https://en.wikipedia.org/wiki/Blood_type_distribution_by_country",
+    "https://www.nhs.uk/conditions/blood-groups/",
+    "https://en.wikipedia.org/wiki/ABO_blood_group_system",
+    "https://ja.wikipedia.org/wiki/カール・ラントシュタイナー",
+    "https://en.wikipedia.org/wiki/Rh_blood_group_system",
+    "https://en.wikipedia.org/wiki/Blood_type_personality_theory",
+    "https://ja.wikipedia.org/wiki/血液型性格分類"
+   ],
+   "flags": []
+  },
+  "bl_spin": {
+   "sources": [
+    "https://ja.wikipedia.org/wiki/輸血",
+    "https://ja.wikipedia.org/wiki/献血",
+    "https://en.wikipedia.org/wiki/Platelet_transfusion",
+    "https://en.wikipedia.org/wiki/Blood_plasma",
+    "https://en.wikipedia.org/wiki/Hematocrit",
+    "https://medlineplus.gov/ency/article/003646.htm",
+    "https://en.wikipedia.org/wiki/Edwin_Cohn",
+    "https://www.pref.aichi.jp/uploaded/attachment/507554.pdf"
+   ],
+   "flags": []
+  },
+  "bl_epi": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak",
+    "https://en.wikipedia.org/wiki/John_Snow",
+    "https://en.wikipedia.org/wiki/Herd_immunity",
+    "https://en.wikipedia.org/wiki/Measles",
+    "https://en.wikipedia.org/wiki/British_Doctors_Study",
+    "https://ja.wikipedia.org/wiki/国立健康危機管理研究機構"
+   ],
+   "flags": [
+    {
+     "where": "visual 2",
+     "claim": "Sep | Snow maps deaths by house",
+     "verdict": "unclear",
+     "why": "The timeline puts the map before Snow's 7 September meeting. In early September Snow traced deaths house by house, using death records and talking to residents. Both Wikipedia articles say he 'later used a dot map'; the famous map came out in late 1854 and was printed in his 1855 book. Wikipedia's cited source (Brody et al., Lancet 2000, 'Map-making and myth-making in Broad Street') makes the same point. The beat text ('marked each death on a street map') is fine by itself, but this row gets the order wrong.",
+     "fix": "Visual row 2: 'Early Sep' | 'Snow traces deaths house by house' (his famous dot map came later).",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak",
+      "https://en.wikipedia.org/wiki/John_Snow"
+     ]
+    }
+   ]
+  },
+  "x_nosnow": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Enthalpy_of_fusion",
+    "https://en.wikipedia.org/wiki/Watermelon_snow",
+    "https://ja.wikipedia.org/wiki/赤雪",
+    "https://en.wikipedia.org/wiki/Microplastics",
+    "https://en.wikipedia.org/wiki/Giardia_duodenalis",
+    "https://en.wikipedia.org/wiki/Diuresis"
+   ],
+   "flags": [
+    {
+     "where": "beat 8",
+     "claim": "Park rangers warn it can upset your stomach, so look, but don't eat.",
+     "verdict": "unclear",
+     "why": "The en and ja Wikipedia articles on snow algae ('watermelon snow', 赤雪/氷雪藻) describe the algae and their red pigment, but they say nothing about it upsetting your stomach. A news search shows that Yosemite rangers told visitors not to eat it. The 'upset stomach' or laxative claim appears only in secondary news outlets, and Fox News reports it hasn't been shown to harm people. I could not confirm that rangers themselves warn of an upset stomach.",
+     "fix": "Park rangers advise visitors not to eat it, so look, but don't eat.",
+     "fix_ja": "公園のレンジャーは食べないように呼びかけているから、見るだけにして食べないでね。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Watermelon_snow",
+      "https://ja.wikipedia.org/wiki/赤雪",
+      "https://www.pressdemocrat.com/lifestyle/9886327-181/yosemite-rangers-warn-against-eating"
+     ]
+    }
+   ]
+  }
+ }
+}

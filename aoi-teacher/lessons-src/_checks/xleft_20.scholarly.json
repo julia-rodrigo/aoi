@@ -1,0 +1,150 @@
+{
+ "file": "xleft_20",
+ "role": "scholarly",
+ "lessons": {
+  "bl_clot": {
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-5-hemostasis",
+    "https://www.nhs.uk/conditions/haemophilia/treatment/",
+    "https://medlineplus.gov/ency/article/000045.htm"
+   ],
+   "flags": [
+    {
+     "where": "visual 8",
+     "claim": "Factor replacement: the missing factor, by drip",
+     "verdict": "unclear",
+     "why": "Clotting factor concentrates are normally given as injections into a vein (often self-injected at home, up to 3 times a week for prophylaxis), not by a drip. Current usual care for haemophilia A also includes emicizumab, a non-factor injection under the skin. The beat text itself is fine.",
+     "fix": "Factor replacement: the missing factor, injected into a vein",
+     "fix_ja": "",
+     "sources": [
+      "https://www.nhs.uk/conditions/haemophilia/treatment/"
+     ]
+    },
+    {
+     "where": "beat 10",
+     "claim": "In Japan, call 119 if it won't stop.",
+     "verdict": "unclear",
+     "why": "For heavy (severe) bleeding, first-aid guidance says to get medical help right away while keeping pressure on, not only once pressure has failed. The pressure, no-peeking and add-cloth-on-top advice matches MedlinePlus. The visual row 'Call 119: if it won't stop (Japan)' has the same issue.",
+     "fix": "First aid for heavy bleeding: press firmly and directly on the wound with a clean cloth, and keep pressing. If blood soaks through, add more cloth on top instead of lifting it. In Japan, call 119 right away, or have someone call while you press.",
+     "fix_ja": "たくさん出血したときの応急手当ては、きれいな布で傷を直接ぎゅっと押さえて、押さえ続けることだよ。血がしみてきたら、布をはがさずに上から布を重ねてね。日本ならすぐに119番に電話しよう。押さえながら、まわりの人に電話してもらってもいいよ。",
+     "sources": [
+      "https://medlineplus.gov/ency/article/000045.htm"
+     ]
+    }
+   ]
+  },
+  "bl_spots": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Petechia",
+    "https://www.nhs.uk/conditions/meningitis/symptoms/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1720275",
+    "https://en.wikipedia.org/wiki/Bruise"
+   ],
+   "flags": [
+    {
+     "where": "visual 10",
+     "claim": "D1 red or purple; D2-5 blue to dark purple; D5-10 green, then yellow; D10-14 yellow-brown, fading",
+     "verdict": "unclear",
+     "why": "A systematic review (Maguire et al., Arch Dis Child 2005) found a bruise cannot be aged accurately from its colour; red, blue and purple can appear at any age and yellow/green have been seen within 24-48 hours. Small bruises usually clear within about two weeks, and the colour sequence (haemoglobin to biliverdin green to bilirubin yellow to haemosiderin brown) is right, but fixed day ranges are not supported. The beat text ('roughly two weeks') is fine; the visual should not pin colours to days.",
+     "fix": "Early: red, blue or purple / Later: green, then yellow / Last: yellow-brown, fading / About 2 weeks; timing varies a lot",
+     "fix_ja": "",
+     "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC1720275",
+      "https://en.wikipedia.org/wiki/Bruise"
+     ]
+    }
+   ]
+  },
+  "bl_spleen": {
+   "sources": [
+    "https://www.nhs.uk/conditions/spleen-problems-and-spleen-removal/",
+    "https://en.wikipedia.org/wiki/Splenomegaly",
+    "https://en.wikipedia.org/wiki/Spleen",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+    "https://en.wikipedia.org/wiki/Platelet"
+   ],
+   "flags": []
+  },
+  "bl_match": {
+   "sources": [
+    "https://www.nhs.uk/conditions/blood-groups/",
+    "https://en.wikipedia.org/wiki/Blood_type_distribution_by_country",
+    "https://en.wikipedia.org/wiki/Rh_blood_group_system",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-6-blood-typing",
+    "https://en.wikipedia.org/wiki/Karl_Landsteiner",
+    "https://en.wikipedia.org/wiki/Blood_type_personality_theory"
+   ],
+   "flags": []
+  },
+  "bl_spin": {
+   "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-1-an-overview-of-blood",
+    "https://ja.wikipedia.org/wiki/%E8%BC%B8%E8%A1%80",
+    "https://en.wikipedia.org/wiki/Platelet",
+    "https://medlineplus.gov/ency/article/003646.htm",
+    "https://en.wikipedia.org/wiki/Edwin_Joseph_Cohn",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11224567"
+   ],
+   "flags": [
+    {
+     "where": "beat 6",
+     "claim": "Platelets can't go in the fridge, because cold makes the body clear them quickly",
+     "verdict": "unclear",
+     "why": "Standard platelets (including all of Japan's) are stored at 20-24 C because chilled platelets are cleared quickly, so the reason is right. But 'can't' is too absolute: cold-stored platelets (1-6 C, up to 14 days) are now permitted in the US for actively bleeding patients and are being trialled elsewhere. The rest of the beat (bacteria risk, Japan's red cells going from 21 to 28 days in 2023) matches the sources.",
+     "fix": "Platelets are usually kept warm, not in the fridge, because chilled platelets are cleared from the body quickly, and warm storage lets any bacteria grow, so they expire fast. Red cells did gain a week in Japan in 2023, rising from 21 to 28 days.",
+     "fix_ja": "血小板はふつう冷蔵庫には入れずに、温かいところで保存するんだ。冷やすと体がすぐに片づけてしまうからだよ。でも温かく保存すると細菌がふえやすいから、すぐに期限が来ちゃうんだ。赤血球は日本で2023年に1週間のびて、21日から28日になったんだ。",
+     "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11224567",
+      "https://en.wikipedia.org/wiki/Platelet"
+     ]
+    }
+   ]
+  },
+  "bl_epi": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak",
+    "https://en.wikipedia.org/wiki/John_Snow",
+    "https://www.rcseng.ac.uk/library-and-publications/library/blog/mapping-disease-john-snow-and-cholera/",
+    "https://openstax.org/books/microbiology/pages/16-1-the-language-of-epidemiologists",
+    "https://en.wikipedia.org/wiki/Herd_immunity",
+    "https://en.wikipedia.org/wiki/British_Doctors_Study",
+    "https://ja.wikipedia.org/wiki/%E5%9B%BD%E7%AB%8B%E5%81%A5%E5%BA%B7%E5%8D%B1%E6%A9%9F%E7%AE%A1%E7%90%86%E7%A0%94%E7%A9%B6%E6%A9%9F%E6%A7%8B"
+   ],
+   "flags": [
+    {
+     "where": "visual 2",
+     "claim": "Sep: Snow maps deaths by house",
+     "verdict": "unclear",
+     "why": "Snow found the pump by listing deaths by address (from the General Register Office returns and talking to residents), then briefed the St James's Board of Guardians on 7 September; the handle came off on 8 September. His famous dot map was drawn afterwards and published in late 1854 / the 1855 edition of 'On the Mode of Communication of Cholera' (Brody et al., Lancet 2000, 'Map-making and myth-making in Broad Street'). Popular accounts (e.g. the RCS England blog) say he mapped first, so sources disagree, but the scholarly history puts the map later. The 7 and 8 September rows are correct.",
+     "fix": "Sep: Snow lists deaths by address / 7 Sep: he briefs local officials / 8 Sep: the pump handle is removed / Later: he publishes his famous map",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/John_Snow",
+      "https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak"
+     ]
+    },
+    {
+     "where": "beat 2",
+     "claim": "The doctor John Snow suspected dirty water, and marked each death on a street map.",
+     "verdict": "unclear",
+     "why": "Same timing issue: before the handle was removed Snow tracked where each victim lived and drank; the street map plotting the deaths came later, as a way to show his findings.",
+     "fix": "In 1854, cholera killed hundreds of people around Broad Street in London's Soho. Most experts then blamed bad air, called miasma. The doctor John Snow suspected dirty water. He tracked down where each victim had lived, and later marked the deaths on a famous street map.",
+     "fix_ja": "1854年、ロンドンのソーホー地区のブロード・ストリートのまわりで、コレラによって何百人もの人が亡くなったんだ。当時の専門家の多くは、ミアズマと呼ばれる悪い空気のせいだと考えていたよ。でも医師のジョン・スノウは汚れた水をうたがって、亡くなった人がどこに住んでいたかを1人ずつ調べたんだ。あとで、亡くなった人を書きこんだ有名な地図も作ったよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/John_Snow"
+     ]
+    }
+   ]
+  },
+  "x_nosnow": {
+   "sources": [
+    "https://openstax.org/books/college-physics-2e/pages/14-3-phase-change-and-latent-heat",
+    "https://en.wikipedia.org/wiki/Watermelon_snow",
+    "https://ja.wikipedia.org/wiki/%E5%BD%A9%E9%9B%AA",
+    "https://en.wikipedia.org/wiki/Microplastics",
+    "https://www.msdmanuals.com/home/injuries-and-poisoning/cold-injuries/hypothermia"
+   ],
+   "flags": []
+  }
+ }
+}

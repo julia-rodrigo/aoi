@@ -1,0 +1,124 @@
+{
+ "file": "xleft_20",
+ "role": "official",
+ "flags": [
+  {
+   "where": "visual 2",
+   "claim": "Sep | Snow maps deaths by house",
+   "verdict": "unclear",
+   "why": "The timeline puts the map before Snow's 7 September meeting. In early September Snow traced deaths house by house, using death records and talking to residents. Both Wikipedia articles say he 'later used a dot map'; the famous map came out in late 1854 and was printed in his 1855 book. Wikipedia's cited source (Brody et al., Lancet 2000, 'Map-making and myth-making in Broad Street') makes the same point. The beat text ('marked each death on a street map') is fine by itself, but this row gets the order wrong.",
+   "fix": "Visual row 2: 'Early Sep' | 'Snow traces deaths house by house' (his famous dot map came later).",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak",
+    "https://en.wikipedia.org/wiki/John_Snow"
+   ],
+   "id": "reference:bl_epi:0",
+   "role": "reference",
+   "lesson": "bl_epi"
+  },
+  {
+   "where": "beat 8",
+   "claim": "Park rangers warn it can upset your stomach, so look, but don't eat.",
+   "verdict": "unclear",
+   "why": "The en and ja Wikipedia articles on snow algae ('watermelon snow', 赤雪/氷雪藻) describe the algae and their red pigment, but they say nothing about it upsetting your stomach. A news search shows that Yosemite rangers told visitors not to eat it. The 'upset stomach' or laxative claim appears only in secondary news outlets, and Fox News reports it hasn't been shown to harm people. I could not confirm that rangers themselves warn of an upset stomach.",
+   "fix": "Park rangers advise visitors not to eat it, so look, but don't eat.",
+   "fix_ja": "公園のレンジャーは食べないように呼びかけているから、見るだけにして食べないでね。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Watermelon_snow",
+    "https://ja.wikipedia.org/wiki/赤雪",
+    "https://www.pressdemocrat.com/lifestyle/9886327-181/yosemite-rangers-warn-against-eating"
+   ],
+   "id": "reference:x_nosnow:0",
+   "role": "reference",
+   "lesson": "x_nosnow"
+  },
+  {
+   "where": "visual 8",
+   "claim": "Factor replacement: the missing factor, by drip",
+   "verdict": "unclear",
+   "why": "Clotting factor concentrates are normally given as injections into a vein (often self-injected at home, up to 3 times a week for prophylaxis), not by a drip. Current usual care for haemophilia A also includes emicizumab, a non-factor injection under the skin. The beat text itself is fine.",
+   "fix": "Factor replacement: the missing factor, injected into a vein",
+   "fix_ja": "",
+   "sources": [
+    "https://www.nhs.uk/conditions/haemophilia/treatment/"
+   ],
+   "id": "scholarly:bl_clot:0",
+   "role": "scholarly",
+   "lesson": "bl_clot"
+  },
+  {
+   "where": "beat 10",
+   "claim": "In Japan, call 119 if it won't stop.",
+   "verdict": "unclear",
+   "why": "For heavy (severe) bleeding, first-aid guidance says to get medical help right away while keeping pressure on, not only once pressure has failed. The pressure, no-peeking and add-cloth-on-top advice matches MedlinePlus. The visual row 'Call 119: if it won't stop (Japan)' has the same issue.",
+   "fix": "First aid for heavy bleeding: press firmly and directly on the wound with a clean cloth, and keep pressing. If blood soaks through, add more cloth on top instead of lifting it. In Japan, call 119 right away, or have someone call while you press.",
+   "fix_ja": "たくさん出血したときの応急手当ては、きれいな布で傷を直接ぎゅっと押さえて、押さえ続けることだよ。血がしみてきたら、布をはがさずに上から布を重ねてね。日本ならすぐに119番に電話しよう。押さえながら、まわりの人に電話してもらってもいいよ。",
+   "sources": [
+    "https://medlineplus.gov/ency/article/000045.htm"
+   ],
+   "id": "scholarly:bl_clot:1",
+   "role": "scholarly",
+   "lesson": "bl_clot"
+  },
+  {
+   "where": "visual 10",
+   "claim": "D1 red or purple; D2-5 blue to dark purple; D5-10 green, then yellow; D10-14 yellow-brown, fading",
+   "verdict": "unclear",
+   "why": "A systematic review (Maguire et al., Arch Dis Child 2005) found a bruise cannot be aged accurately from its colour; red, blue and purple can appear at any age and yellow/green have been seen within 24-48 hours. Small bruises usually clear within about two weeks, and the colour sequence (haemoglobin to biliverdin green to bilirubin yellow to haemosiderin brown) is right, but fixed day ranges are not supported. The beat text ('roughly two weeks') is fine; the visual should not pin colours to days.",
+   "fix": "Early: red, blue or purple / Later: green, then yellow / Last: yellow-brown, fading / About 2 weeks; timing varies a lot",
+   "fix_ja": "",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1720275",
+    "https://en.wikipedia.org/wiki/Bruise"
+   ],
+   "id": "scholarly:bl_spots:0",
+   "role": "scholarly",
+   "lesson": "bl_spots"
+  },
+  {
+   "where": "beat 6",
+   "claim": "Platelets can't go in the fridge, because cold makes the body clear them quickly",
+   "verdict": "unclear",
+   "why": "Standard platelets (including all of Japan's) are stored at 20-24 C because chilled platelets are cleared quickly, so the reason is right. But 'can't' is too absolute: cold-stored platelets (1-6 C, up to 14 days) are now permitted in the US for actively bleeding patients and are being trialled elsewhere. The rest of the beat (bacteria risk, Japan's red cells going from 21 to 28 days in 2023) matches the sources.",
+   "fix": "Platelets are usually kept warm, not in the fridge, because chilled platelets are cleared from the body quickly, and warm storage lets any bacteria grow, so they expire fast. Red cells did gain a week in Japan in 2023, rising from 21 to 28 days.",
+   "fix_ja": "血小板はふつう冷蔵庫には入れずに、温かいところで保存するんだ。冷やすと体がすぐに片づけてしまうからだよ。でも温かく保存すると細菌がふえやすいから、すぐに期限が来ちゃうんだ。赤血球は日本で2023年に1週間のびて、21日から28日になったんだ。",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11224567",
+    "https://en.wikipedia.org/wiki/Platelet"
+   ],
+   "id": "scholarly:bl_spin:0",
+   "role": "scholarly",
+   "lesson": "bl_spin"
+  },
+  {
+   "where": "visual 2",
+   "claim": "Sep: Snow maps deaths by house",
+   "verdict": "unclear",
+   "why": "Snow found the pump by listing deaths by address (from the General Register Office returns and talking to residents), then briefed the St James's Board of Guardians on 7 September; the handle came off on 8 September. His famous dot map was drawn afterwards and published in late 1854 / the 1855 edition of 'On the Mode of Communication of Cholera' (Brody et al., Lancet 2000, 'Map-making and myth-making in Broad Street'). Popular accounts (e.g. the RCS England blog) say he mapped first, so sources disagree, but the scholarly history puts the map later. The 7 and 8 September rows are correct.",
+   "fix": "Sep: Snow lists deaths by address / 7 Sep: he briefs local officials / 8 Sep: the pump handle is removed / Later: he publishes his famous map",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/John_Snow",
+    "https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak"
+   ],
+   "id": "scholarly:bl_epi:0",
+   "role": "scholarly",
+   "lesson": "bl_epi"
+  },
+  {
+   "where": "beat 2",
+   "claim": "The doctor John Snow suspected dirty water, and marked each death on a street map.",
+   "verdict": "unclear",
+   "why": "Same timing issue: before the handle was removed Snow tracked where each victim lived and drank; the street map plotting the deaths came later, as a way to show his findings.",
+   "fix": "In 1854, cholera killed hundreds of people around Broad Street in London's Soho. Most experts then blamed bad air, called miasma. The doctor John Snow suspected dirty water. He tracked down where each victim had lived, and later marked the deaths on a famous street map.",
+   "fix_ja": "1854年、ロンドンのソーホー地区のブロード・ストリートのまわりで、コレラによって何百人もの人が亡くなったんだ。当時の専門家の多くは、ミアズマと呼ばれる悪い空気のせいだと考えていたよ。でも医師のジョン・スノウは汚れた水をうたがって、亡くなった人がどこに住んでいたかを1人ずつ調べたんだ。あとで、亡くなった人を書きこんだ有名な地図も作ったよ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/John_Snow"
+   ],
+   "id": "scholarly:bl_epi:1",
+   "role": "scholarly",
+   "lesson": "bl_epi"
+  }
+ ]
+}

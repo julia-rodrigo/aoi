@@ -1,0 +1,125 @@
+{
+ "file": "xleft_18",
+ "role": "official",
+ "flags": [
+  {
+   "where": "beat 2",
+   "claim": "This gas giant, about half Jupiter's mass, races around its star in just 4 days.",
+   "verdict": "unclear",
+   "why": "Wikipedia's text says the radial-velocity discovery gave a MINIMUM mass of about half Jupiter's (the source of its name 'Dimidium', 'half'), but its infobox now gives a true mass of 0.61 (+0.06/-0.05) Jupiter masses from a 2026 study. So 'about half' is the minimum, and the real mass may be closer to 60%. 'At least half' is right under both figures. Low-stakes wording point.",
+   "fix": "This gas giant, at least half Jupiter's mass, races around its star in just 4 days.",
+   "fix_ja": "木星の半分以上の重さがあるガス惑星で、たった4日で星を1周するんだ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/51_Pegasi_b"
+   ],
+   "id": "reference:x_exoplanet:0",
+   "role": "reference",
+   "lesson": "x_exoplanet"
+  },
+  {
+   "where": "visual 2",
+   "claim": "~half Jupiter's mass",
+   "verdict": "unclear",
+   "why": "Same point as beat 2: about half is the minimum mass. Wikipedia's infobox gives a true mass of about 0.61 Jupiter masses.",
+   "fix": "at least half Jupiter's mass",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/51_Pegasi_b"
+   ],
+   "id": "reference:x_exoplanet:1",
+   "role": "reference",
+   "lesson": "x_exoplanet"
+  },
+  {
+   "where": "beat 2",
+   "claim": "When the core reaches about 15 million °C, hydrogen nuclei fuse into helium and release enormous energy.",
+   "verdict": "unclear",
+   "why": "OpenStax Astronomy 2e (21.2) says a new star starts fusing hydrogen into helium when its centre reaches about 12 million K, and other textbooks give about 10 million K. About 15 million K is the Sun's core temperature today (OpenStax 16.2). So 15 million °C is not the temperature where fusion starts. The visual label 'temperature in the Sun's core' is correct. The figures of 600 million tonnes of hydrogen and about 4 million tonnes turned into energy each second match OpenStax 16.2.",
+   "fix": "When the core gets hotter than about 10 million °C, hydrogen nuclei fuse into helium and release enormous energy. This is nuclear fusion. The Sun's core is about 15 million °C. Every second the Sun fuses about 600 million tonnes of hydrogen, and about 4 million tonnes turns into pure energy.",
+   "fix_ja": "中心が約1000万度をこえると、水素の原子核がくっついてヘリウムになり、ものすごいエネルギーを出すんだ。これが核融合だよ。太陽の中心は約1500万度。太陽は毎秒約6億トンの水素を核融合させていて、そのうち約400万トンが、まるごとエネルギーに変わっているんだ。",
+   "sources": [
+    "https://openstax.org/books/astronomy-2e/pages/21-2-the-h-r-diagram-and-the-study-of-stellar-evolution",
+    "https://openstax.org/books/astronomy-2e/pages/16-2-mass-energy-and-the-theory-of-relativity"
+   ],
+   "id": "scholarly:x_starlife:0",
+   "role": "scholarly",
+   "lesson": "x_starlife"
+  },
+  {
+   "where": "beat 8",
+   "claim": "three of them in its habitable zone. Proxima b, the nearest known exoplanet at about 4.2 light-years",
+   "verdict": "unclear",
+   "why": "Sources give three (e, f, g) or four (d to g) TRAPPIST-1 planets in the habitable zone, depending on which model of the zone is used. Proxima b is not the only nearest exoplanet: Proxima d orbits the same star, so the two are equally close. Published sources call them together 'the closest known exoplanets'. The 40 light-years, the seven roughly Earth-sized rocky planets and the flaring red dwarf are all supported.",
+   "fix": "TRAPPIST-1, about 40 light-years away, has seven rocky, roughly Earth-sized planets, and three or four of them are in its habitable zone. Proxima b is one of the nearest known exoplanets, about 4.2 light-years away. It orbits a red dwarf that often blasts out strong flares.",
+   "fix_ja": "約40光年先のトラピスト1には、地球くらいの大きさの岩石惑星が7つあって、そのうち3つか4つがハビタブルゾーンにあるよ。プロキシマbは、いちばん近い系外惑星のひとつで、約4.2光年先にあるんだ。強いフレアをよく出す赤色矮星のまわりを回っているよ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/TRAPPIST-1",
+    "https://en.wikipedia.org/wiki/Proxima_Centauri_b"
+   ],
+   "id": "scholarly:x_exoplanet:0",
+   "role": "scholarly",
+   "lesson": "x_exoplanet"
+  },
+  {
+   "where": "visual 8",
+   "claim": "3 in habitable zone / nearest known one",
+   "verdict": "unclear",
+   "why": "Same issue as beat 8: published counts are three or four, and Proxima d is just as close as Proxima b.",
+   "fix": "TRAPPIST-1 card: '3-4 in habitable zone'. Proxima b card: 'one of the nearest'.",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/TRAPPIST-1",
+    "https://en.wikipedia.org/wiki/Proxima_Centauri_b"
+   ],
+   "id": "scholarly:x_exoplanet:1",
+   "role": "scholarly",
+   "lesson": "x_exoplanet"
+  },
+  {
+   "where": "beat 10",
+   "claim": "K2-18b, about 124 light-years away, shows methane and carbon dioxide, and a 2025 claim of a possible life-linked gas is still debated.",
+   "verdict": "unclear",
+   "why": "Madhusudhan et al. (2023) reported both methane and CO2. Later reanalyses of the JWST data confirm methane (about 4 sigma) but find no reliable or only weak, model-dependent evidence for CO2 (comprehensive NIRISS+NIRSpec reanalysis, AJ 2025; A&A 2026). One study (Hu et al.) does detect both. Joint NIRISS/NIRSpec/MIRI analyses (A&A 2025) find insufficient evidence for the 2025 DMS/DMDS claim. 'Debated' is fair, but CO2 should not be stated as certain. The 124 light-years and 'no life confirmed' are correct.",
+   "fix": "So far, no life has been confirmed beyond Earth. K2-18b, about 124 light-years away, shows methane and maybe carbon dioxide. A 2025 claim of a possible life-linked gas is still debated, and several re-checks found the evidence too weak. Scientists wait for strong, repeated evidence before saying yes.",
+   "fix_ja": "いまのところ、地球の外で生き物が確かめられたことはまだないよ。約124光年先のK2-18bではメタンが見つかっていて、二酸化炭素もあるかもしれないんだ。2025年には生き物に関係するかもしれない気体のヒントが報告されたけど、まだ議論が続いていて、調べなおした研究の多くは証拠が弱いと考えているよ。科学者たちは、しっかりした証拠がくり返し確かめられるまで、落ち着いて待つんだよ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/K2-18b",
+    "https://iopscience.iop.org/article/10.3847/1538-3881/ae019a",
+    "https://www.aanda.org/articles/aa/full_html/2025/08/aa55580-25/aa55580-25.html"
+   ],
+   "id": "scholarly:x_exoplanet:2",
+   "role": "scholarly",
+   "lesson": "x_exoplanet"
+  },
+  {
+   "where": "visual 10",
+   "claim": "Seen on K2-18b: methane, carbon dioxide, in habitable zone",
+   "verdict": "unclear",
+   "why": "Methane is robust, but later reanalyses question CO2 (see beat 10).",
+   "fix": "Left column: 'methane', 'maybe carbon dioxide', 'in habitable zone'.",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/K2-18b",
+    "https://iopscience.iop.org/article/10.3847/1538-3881/ae019a"
+   ],
+   "id": "scholarly:x_exoplanet:3",
+   "role": "scholarly",
+   "lesson": "x_exoplanet"
+  },
+  {
+   "where": "ja 6",
+   "claim": "2025年9月、ナサが確認した系外惑星の数は6000個をこえたよ。",
+   "verdict": "unclear",
+   "why": "The English says NASA's count (tally) of confirmed exoplanets. 'ナサが確認した' says NASA itself confirmed all of them, but the planets were confirmed by many teams around the world, and NASA's archive only lists them. The figure is correct: Wikipedia, citing the NASA Exoplanet Archive, gives 6,477 confirmed as of 11 December 2026, so 'over 6,400' is supported.",
+   "fix": "",
+   "fix_ja": "2025年9月、ナサが数えている、確認ずみの系外惑星の数は6000個をこえたよ。2026年12月には、ナサの系外惑星アーカイブに6400個以上がのっているんだ。その多くは身近な惑星とはちがっていて、灼熱のホットジュピターや、スーパーアース、ミニネプチューンなど、太陽系にはない大きさのものも多いんだよ。",
+   "sources": [
+    "https://science.nasa.gov/exoplanets/",
+    "https://en.wikipedia.org/wiki/Exoplanet"
+   ],
+   "id": "scholarly:x_exoplanet:4",
+   "role": "scholarly",
+   "lesson": "x_exoplanet"
+  }
+ ]
+}

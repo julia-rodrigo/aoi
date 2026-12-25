@@ -1,0 +1,46 @@
+{
+ "file": "xleft_19",
+ "role": "reference",
+ "lessons": {
+  "x_percent": {
+   "sources": [
+    "https://www.merriam-webster.com/dictionary/percent",
+    "https://ja.wikipedia.org/wiki/消費税法",
+    "https://ja.wikipedia.org/wiki/心付け"
+   ],
+   "flags": []
+  },
+  "x_chance": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gambler%27s_fallacy",
+    "https://en.wikipedia.org/wiki/Birthday_problem",
+    "https://ja.wikipedia.org/wiki/当せん金付証票法",
+    "https://ja.wikipedia.org/wiki/宝くじ"
+   ],
+   "flags": []
+  },
+  "x_newsnum": {
+   "sources": [
+    "https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa25/dl/03.pdf",
+    "https://en.wikipedia.org/wiki/The_Literary_Digest",
+    "https://en.wikipedia.org/wiki/Margin_of_error",
+    "https://en.wikipedia.org/wiki/Correlation_does_not_imply_causation",
+    "https://en.wikipedia.org/wiki/Desogestrel",
+    "https://www.stat.berkeley.edu/~aldous/157/Papers/health_stats.pdf"
+   ],
+   "flags": [
+    {
+     "where": "beat 6",
+     "claim": "The Literary Digest got about 2.4 million replies, mostly from better-off readers",
+     "verdict": "unclear",
+     "why": "Wikipedia: the Digest mailed about 10 million ballots to its own readers plus car-owner and telephone lists (groups richer than average) and 2.38 million replied. So the replies were not mostly from 'readers', and later research (Squire 1988, cited there) says the bigger cause of the error was non-response bias: Roosevelt's opponents were keener to send ballots back. The 2.4 million and Gallup's sample of about 50,000 are both confirmed.",
+     "fix": "In 1936, The Literary Digest got about 2.4 million replies, from lists that leaned towards better-off people, and Roosevelt's opponents were keener to reply. It wrongly predicted Roosevelt would lose. Gallup's far smaller sample got it right.",
+     "fix_ja": "1936年、雑誌「リテラリー・ダイジェスト」は約240万人から回答を集めたけど、送り先の名簿は裕福な人にかたよっていて、ルーズベルトに反対の人ほど返事をよこしたんだ。だから、ルーズベルトが負けると予想してはずれたんだよ。ギャラップは、ずっと少ない人数で正しく当てたんだ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/The_Literary_Digest"
+     ]
+    }
+   ]
+  }
+ }
+}

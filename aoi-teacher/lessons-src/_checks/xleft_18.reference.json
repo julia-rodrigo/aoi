@@ -1,0 +1,74 @@
+{
+ "file": "xleft_18",
+ "role": "reference",
+ "lessons": {
+  "x_starlife": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sun",
+    "https://en.wikipedia.org/wiki/Orion_Nebula",
+    "https://en.wikipedia.org/wiki/Betelgeuse",
+    "https://en.wikipedia.org/wiki/Neutron_star",
+    "https://en.wikipedia.org/wiki/Red_dwarf",
+    "https://en.wikipedia.org/wiki/Gold",
+    "https://en.wikipedia.org/wiki/Carl_Sagan",
+    "https://ja.wikipedia.org/wiki/ベテルギウス",
+    "https://science.nasa.gov/sun/facts/"
+   ],
+   "flags": []
+  },
+  "x_blackhole": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Schwarzschild_radius",
+    "https://en.wikipedia.org/wiki/Sagittarius_A*",
+    "https://en.wikipedia.org/wiki/Event_Horizon_Telescope",
+    "https://en.wikipedia.org/wiki/First_observation_of_gravitational_waves",
+    "https://en.wikipedia.org/wiki/LIGO",
+    "https://en.wikipedia.org/wiki/KAGRA",
+    "https://en.wikipedia.org/wiki/Spaghettification",
+    "https://ja.wikipedia.org/wiki/イベントホライズンテレスコープ",
+    "https://ja.wikipedia.org/wiki/スパースモデリング",
+    "https://ja.wikipedia.org/wiki/本間希樹",
+    "https://science.nasa.gov/universe/black-holes/"
+   ],
+   "flags": []
+  },
+  "x_exoplanet": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Exoplanet",
+    "https://en.wikipedia.org/wiki/51_Pegasi_b",
+    "https://en.wikipedia.org/wiki/Kepler_space_telescope",
+    "https://en.wikipedia.org/wiki/TRAPPIST-1",
+    "https://en.wikipedia.org/wiki/Proxima_Centauri_b",
+    "https://en.wikipedia.org/wiki/WASP-39b",
+    "https://en.wikipedia.org/wiki/K2-18b",
+    "https://ja.wikipedia.org/wiki/太陽系外惑星",
+    "https://www.nasa.gov/universe/exoplanets/nasas-tally-of-planets-outside-our-solar-system-reaches-6000/",
+    "https://science.nasa.gov/exoplanets/"
+   ],
+   "flags": [
+    {
+     "where": "beat 2",
+     "claim": "This gas giant, about half Jupiter's mass, races around its star in just 4 days.",
+     "verdict": "unclear",
+     "why": "Wikipedia's text says the radial-velocity discovery gave a MINIMUM mass of about half Jupiter's (the source of its name 'Dimidium', 'half'), but its infobox now gives a true mass of 0.61 (+0.06/-0.05) Jupiter masses from a 2026 study. So 'about half' is the minimum, and the real mass may be closer to 60%. 'At least half' is right under both figures. Low-stakes wording point.",
+     "fix": "This gas giant, at least half Jupiter's mass, races around its star in just 4 days.",
+     "fix_ja": "木星の半分以上の重さがあるガス惑星で、たった4日で星を1周するんだ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/51_Pegasi_b"
+     ]
+    },
+    {
+     "where": "visual 2",
+     "claim": "~half Jupiter's mass",
+     "verdict": "unclear",
+     "why": "Same point as beat 2: about half is the minimum mass. Wikipedia's infobox gives a true mass of about 0.61 Jupiter masses.",
+     "fix": "at least half Jupiter's mass",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/51_Pegasi_b"
+     ]
+    }
+   ]
+  }
+ }
+}

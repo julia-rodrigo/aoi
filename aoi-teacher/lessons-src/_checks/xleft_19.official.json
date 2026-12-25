@@ -1,0 +1,49 @@
+{
+ "file": "xleft_19",
+ "role": "official",
+ "lessons": {
+  "x_percent": {
+   "sources": [
+    "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE342E.htm",
+    "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g22209001.htm",
+    "https://www.sangiin.go.jp/jpn/ugoki/r8/261214.html",
+    "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6102.htm",
+    "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/01.pdf",
+    "https://www.mof.go.jp/tax_policy/summary/consumption/keigen_02.pdf"
+   ],
+   "flags": []
+  },
+  "x_chance": {
+   "sources": [
+    "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00219480712144.htm",
+    "https://www.soumu.go.jp/main_content/001041166.pdf",
+    "https://ja.wikipedia.org/wiki/当せん金付証票法",
+    "https://en.wikipedia.org/wiki/Birthday_problem",
+    "https://en.wikipedia.org/wiki/Gambler%27s_fallacy"
+   ],
+   "flags": []
+  },
+  "x_newsnum": {
+   "sources": [
+    "https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa25/dl/03.pdf",
+    "https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa25/index.html",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC27461",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1120766",
+    "https://en.wikipedia.org/wiki/The_Literary_Digest"
+   ],
+   "flags": [
+    {
+     "where": "beat 6",
+     "claim": "about 2.4 million replies, mostly from better-off readers",
+     "verdict": "unclear",
+     "why": "The 2.4 million (2.38 million of 10 million mailed) is right, but the ballots did not go only to the magazine's readers: it also used lists of car owners and telephone users, all groups richer than average in 1936. 'Better-off readers' is too narrow. (Low-stakes wording point; the same wording is in the visual 'Mostly better-off' and the ja '多くは裕福な読者'.)",
+     "fix": "In 1936, The Literary Digest got about 2.4 million replies, mostly from better-off people (its readers, car owners and phone owners), and wrongly predicted Roosevelt would lose. Gallup's far smaller sample got it right.",
+     "fix_ja": "1936年、雑誌「リテラリー・ダイジェスト」は約240万人から回答を集めたけど、多くは読者や車・電話の持ち主といった裕福な人たちで、ルーズベルトが負けると予想してはずれたんだ。ギャラップは、ずっと少ない人数で正しく当てたんだよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/The_Literary_Digest"
+     ]
+    }
+   ]
+  }
+ }
+}

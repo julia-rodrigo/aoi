@@ -1,0 +1,136 @@
+{
+ "file": "xleft_21",
+ "role": "scholarly",
+ "lessons": {
+  "x_ailearn": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Perceptron",
+    "https://en.wikipedia.org/wiki/Arthur_Samuel_(computer_scientist)",
+    "https://en.wikipedia.org/wiki/Joy_Buolamwini",
+    "https://proceedings.mlr.press/v81/buolamwini18a.html",
+    "https://www.media.mit.edu/projects/gender-shades/results/",
+    "https://en.wikipedia.org/wiki/Mata_v._Avianca,_Inc.",
+    "https://en.wikipedia.org/wiki/Human_brain",
+    "https://en.wikipedia.org/wiki/List_of_Nobel_laureates_in_Physics",
+    "https://en.wikipedia.org/wiki/List_of_Nobel_laureates_in_Chemistry",
+    "https://en.wikipedia.org/wiki/Artificial_Intelligence_Act",
+    "https://ja.wikipedia.org/wiki/人工知能関連技術の研究開発及び活用の推進に関する法律",
+    "https://en.wikipedia.org/wiki/ChatGPT",
+    "https://en.wikipedia.org/wiki/GPT-3",
+    "https://en.wikipedia.org/wiki/Stochastic_gradient_descent"
+   ],
+   "flags": [
+    {
+     "where": "beat 5",
+     "claim": "The network makes a guess, checks how wrong it was, then nudges millions of weights a tiny bit to do better next time. Repeat this billions of times, and the patterns slowly appear.",
+     "verdict": "unclear",
+     "why": "In standard training (minibatch stochastic gradient descent, as in Goodfellow et al.), the weights are nudged once per batch of many examples, not once per guess. Big models make billions or trillions of individual predictions, but the guess-check-adjust loop described here runs roughly hundreds of thousands to about a million times (GPT-3: about 300 billion tokens in batches of about 3.2 million tokens, so roughly 100,000 updates). Also, big models have billions of weights (GPT-3 has 175 billion), so 'millions' undersells it. The idea is right; the numbers attached to the loop are off.",
+     "fix": "Training is a loop. The network makes guesses, checks how wrong they were, then nudges its weights (millions, or even billions of them) a tiny bit to do better next time. Repeat this over and over, and the patterns slowly appear.",
+     "fix_ja": "訓練は、くり返しなんだ。ネットワークが答えを予想して、どれくらいまちがえたかを調べて、次はもっとうまくいくように、重みをほんの少しずつ調整するよ。重みの数は何百万、大きなモデルだと何十億以上にもなるんだ。これを何度も何度もくり返すと、だんだんパターンが見えてくるんだ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Stochastic_gradient_descent",
+      "https://en.wikipedia.org/wiki/GPT-3"
+     ]
+    },
+    {
+     "where": "visual 5",
+     "claim": "4. Repeat | billions of times",
+     "verdict": "unclear",
+     "why": "Same issue as beat 5: the guess-check-adjust step (one weight update per batch) is repeated far fewer than billions of times, typically hundreds of thousands to about a million times even for very large models.",
+     "fix": "4. Repeat | again and again",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Stochastic_gradient_descent",
+      "https://en.wikipedia.org/wiki/GPT-3"
+     ]
+    }
+   ]
+  },
+  "x_safeweb": {
+   "sources": [
+    "https://www.npa.go.jp/english/bureau/cyber/document/Threats_in_cyberspace_in_2025.pdf",
+    "https://www.npa.go.jp/bureau/safetylife/sos47/case/international-phone/",
+    "https://www.npa.go.jp/bureau/safetylife/sos47/new-topics/241218/02.html",
+    "https://www.npa.go.jp/bureau/safetylife/sos47/case/support/",
+    "https://www.npa.go.jp/bureau/safetylife/sos47/case/",
+    "https://ja.wikipedia.org/wiki/特殊詐欺",
+    "https://ja.wikipedia.org/wiki/スミッシング",
+    "https://en.wikipedia.org/wiki/Password_strength",
+    "https://en.wikipedia.org/wiki/Password_policy",
+    "https://en.wikipedia.org/wiki/SIM_swap_scam",
+    "https://en.wikipedia.org/wiki/Passkey_(authentication)",
+    "https://en.wikipedia.org/wiki/SMS_phishing",
+    "https://en.wikipedia.org/wiki/Backup"
+   ],
+   "flags": []
+  },
+  "x_crypto": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Caesar_cipher",
+    "https://en.wikipedia.org/wiki/Advanced_Encryption_Standard",
+    "https://ja.wikipedia.org/wiki/Advanced_Encryption_Standard",
+    "https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange",
+    "https://en.wikipedia.org/wiki/RSA_cryptosystem",
+    "https://en.wikipedia.org/wiki/HTTPS",
+    "https://en.wikipedia.org/wiki/Transport_Layer_Security",
+    "https://en.wikipedia.org/wiki/Signal_Protocol",
+    "https://en.wikipedia.org/wiki/WhatsApp",
+    "https://en.wikipedia.org/wiki/Line_(software)",
+    "https://en.wikipedia.org/wiki/Bcrypt",
+    "https://en.wikipedia.org/wiki/Salt_(cryptography)",
+    "https://en.wikipedia.org/wiki/Crypto_Wars",
+    "https://en.wikipedia.org/wiki/Shor%27s_algorithm",
+    "https://en.wikipedia.org/wiki/NIST_Post-Quantum_Cryptography_Standardization",
+    "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards",
+    "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf"
+   ],
+   "flags": [
+    {
+     "where": "beat 5",
+     "claim": "RSA ... rests on a simple fact: multiplying two huge prime numbers is easy, but splitting the result back into those primes would take ordinary computers far too long.",
+     "verdict": "unclear",
+     "why": "That factoring is hard is not a proven fact. It is an unproven assumption: nobody knows a fast classical method, but nobody has proved one cannot exist (Katz & Lindell treat it as the 'factoring assumption'). RSA's security is also only 'related to' factoring; whether breaking RSA is exactly as hard as factoring is still an open question. Calling it a 'simple fact' overstates this, and it sits oddly next to beat 10, where a quantum computer could do the splitting. The 61 x 53 = 3233 example and 'primes hundreds of digits long' are correct.",
+     "fix": "RSA, named after Rivest, Shamir and Adleman, rests on a one-way puzzle: multiplying two huge prime numbers is easy, but nobody knows a fast way for ordinary computers to split the result back into those primes.",
+     "fix_ja": "RSAは、リベスト、シャミア、エーデルマンの3人の名前からついたよ。しくみのもとは、一方通行のパズルなんだ。2つの大きな素数をかけるのはかんたんだけど、その答えを元の素数に分ける速い方法は、ふつうのコンピューターではだれも知らないんだよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/RSA_cryptosystem"
+     ]
+    },
+    {
+     "where": "beat 6",
+     "claim": "then encrypts everything with a fast cipher like AES",
+     "verdict": "unclear",
+     "why": "HTTPS encrypts the page content, the full URL path, form data, headers and cookies, but not everything. The server's IP address and port, and often the site's domain name (through DNS and the TLS Server Name Indication), stay visible to anyone watching the network. So 'everything' overstates what HTTPS hides; an eavesdropper can usually tell which site you visit, just not what you do there. The rest of the beat (certificate check, public-key key agreement, then a symmetric cipher; padlock does not mean honest) is correct.",
+     "fix": "HTTPS uses TLS: your browser checks the site's certificate, agrees a fresh key with public-key maths, then encrypts the pages and what you send with a fast cipher like AES. The padlock means a private connection, not an honest site: scam sites have padlocks too.",
+     "fix_ja": "HTTPSは、TLSっていうしくみを使っているよ。ブラウザはサイトの証明書を確かめて、公開鍵の数学で新しいカギを決めて、そのあとはAESみたいな速い暗号で、ページの中身や送るデータを暗号化するんだ。かぎのマークは、通信がひみつに守られているってことで、サイトが正直だって意味じゃないよ。詐欺サイトにも、かぎのマークはあるんだ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/HTTPS"
+     ]
+    },
+    {
+     "where": "visual 7",
+     "claim": "The app's servers | see only scrambled data",
+     "verdict": "wrong",
+     "why": "End-to-end encryption hides the message content from the servers, but not the metadata. The Signal Protocol 'does not prevent a company from retaining information about when and with whom users communicate', and WhatsApp hands such metadata (contacts, account information) to police on request. So the servers see more than scrambled data: they usually see who is messaging whom and when. The beat text ('even the app company can't read it') is correct; adding 'though it may still see who you talk to and when' would make the point clearer.",
+     "fix": "The app's servers | can't read it, but may see who and when",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Signal_Protocol",
+      "https://en.wikipedia.org/wiki/WhatsApp"
+     ]
+    },
+    {
+     "where": "visual 8",
+     "claim": "# one letter changed, a totally new hash",
+     "verdict": "wrong",
+     "why": "The demo changes 'cat123' to 'cat124', which changes a digit, not a letter. The hashes shown are correct (SHA-256 of 'cat123' starts 36515a322efde414, of 'cat124' starts 799875b5bd373fec, checked by running sha256sum).",
+     "fix": "# one character changed, a totally new hash",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/SHA-2"
+     ]
+    }
+   ]
+  }
+ }
+}

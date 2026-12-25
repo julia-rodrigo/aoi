@@ -1,0 +1,38 @@
+{
+ "file": "xleft_21",
+ "role": "scholarly",
+ "flags": [
+  {
+   "where": "beat 7",
+   "claim": "Signal and WhatsApp use the Signal Protocol, and LINE has turned it on by default since July 2016.",
+   "verdict": "unclear",
+   "why": "The date checks out: LINE switched end-to-end encryption on by default in July 2016 (opt-in since October 2015). But 'it' reads as if LINE uses the Signal Protocol. LINE uses its own protocol, Letter Sealing (ECDH-based). LINE's 2021 statement, quoted on en/ja Wikipedia, also says Letter Sealing covers text messages and one-to-one calls, while images and videos are only encrypted in transit. It does not work if the person you send to has turned it off.",
+   "fix": "Signal and WhatsApp use the Signal Protocol. LINE uses its own system, Letter Sealing, switched on by default since July 2016 for text chats and calls.",
+   "fix_ja": "シグナルやワッツアップは、シグナル・プロトコルを使っているよ。ラインは、自分たちで作った「レターシーリング」っていうしくみを、2016年7月から最初からオンにしていて、文字のトークや通話を守っているんだ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Line_(software)",
+    "https://ja.wikipedia.org/wiki/LINE_(アプリケーション)"
+   ],
+   "id": "reference:x_crypto:0",
+   "role": "reference",
+   "lesson": "x_crypto"
+  },
+  {
+   "where": "beat 7",
+   "claim": "Signal and WhatsApp use the Signal Protocol, and LINE has turned it on by default since July 2016.",
+   "verdict": "unclear",
+   "why": "The July 2016 date is right: LINE made its end-to-end encryption the default that month (group chats on 5 July, 1-to-1 calls on 26 July). But LINE does not use the Signal Protocol. LY Corporation's encryption reports and whitepaper say LINE uses its own protocol, called Letter Sealing. In the English, 'it' could mean the Signal Protocol, and the Japanese 'ラインも' reads as if LINE uses it too. (lycorp.co.jp and linecorp.com could not be fetched from here, so their wording comes from search results and from the ja.wikipedia article that cites LINE's help centre.)",
+   "fix": "Signal and WhatsApp use the Signal Protocol. LINE uses its own system, Letter Sealing, and has had it on by default since July 2016.",
+   "fix_ja": "シグナルやワッツアップはシグナル・プロトコルを使っているよ。ラインは自分たちで作った「レターシーリング」っていうしくみを使っていて、2016年7月から最初からオンになっているんだ。",
+   "sources": [
+    "https://www.lycorp.co.jp/en/privacy-security/security/transparency/encryption-report/2025/",
+    "https://www.lycorp.co.jp/en/privacy-security/line-encryption-whitepaper-ver2.2.pdf",
+    "https://linepluscorp.com/pr/news/en/2016/1464",
+    "https://ja.wikipedia.org/wiki/LINE_(%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3)"
+   ],
+   "id": "official:x_crypto:0",
+   "role": "official",
+   "lesson": "x_crypto"
+  }
+ ]
+}

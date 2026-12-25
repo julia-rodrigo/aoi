@@ -1,0 +1,63 @@
+{
+ "file": "xleft_21",
+ "role": "official",
+ "lessons": {
+  "x_ailearn": {
+   "sources": [
+    "https://www.nobelprize.org/prizes/physics/2024/press-release/",
+    "https://www.nobelprize.org/prizes/chemistry/2024/press-release/",
+    "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/217/meisai/m217080217029.htm",
+    "https://en.wikipedia.org/wiki/Artificial_Intelligence_Act",
+    "https://en.wikipedia.org/wiki/Arthur_Samuel_(computer_scientist)",
+    "https://en.wikipedia.org/wiki/Perceptron",
+    "https://en.wikipedia.org/wiki/Mata_v._Avianca,_Inc.",
+    "https://en.wikipedia.org/wiki/Joy_Buolamwini"
+   ],
+   "flags": []
+  },
+  "x_safeweb": {
+   "sources": [
+    "https://www.npa.go.jp/bureau/criminal/souni/tokusyusagi/hurikomesagi_toukei2025.pdf",
+    "https://www.npa.go.jp/bureau/criminal/souni/tokusyusagi/sagi_keihatsu2025.pdf",
+    "https://www.npa.go.jp/bureau/safetylife/sos47/new-topics/241218/02.html",
+    "https://www.npa.go.jp/bureau/safetylife/sos47/new-topics/250428/01.html",
+    "https://www.npa.go.jp/bureau/safetylife/sos47/case/support/",
+    "https://www.npa.go.jp/publications/statistics/cybersecurity/data/R7/R07_cyber_jousei_eng.pdf",
+    "https://www.ncsc.gov.uk/news/most-hacked-passwords-revealed-as-uk-cyber-survey-exposes-gaps-in-online-security",
+    "https://csrc.nist.gov/pubs/sp/800/63/b/4/final",
+    "https://www.fsa.go.jp/ordinary/chuui/chuui_phishing.html"
+   ],
+   "flags": []
+  },
+  "x_crypto": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Post-quantum_cryptography",
+    "https://en.wikipedia.org/wiki/Advanced_Encryption_Standard",
+    "https://en.wikipedia.org/wiki/Caesar_cipher",
+    "https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange",
+    "https://en.wikipedia.org/wiki/RSA_cryptosystem",
+    "https://en.wikipedia.org/wiki/Shor%27s_algorithm",
+    "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf",
+    "https://www.lycorp.co.jp/en/privacy-security/security/transparency/encryption-report/2025/",
+    "https://linepluscorp.com/pr/news/en/2016/1464",
+    "https://ja.wikipedia.org/wiki/LINE_(%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3)"
+   ],
+   "flags": [
+    {
+     "where": "beat 7",
+     "claim": "Signal and WhatsApp use the Signal Protocol, and LINE has turned it on by default since July 2016.",
+     "verdict": "unclear",
+     "why": "The July 2016 date is right: LINE made its end-to-end encryption the default that month (group chats on 5 July, 1-to-1 calls on 26 July). But LINE does not use the Signal Protocol. LY Corporation's encryption reports and whitepaper say LINE uses its own protocol, called Letter Sealing. In the English, 'it' could mean the Signal Protocol, and the Japanese 'ラインも' reads as if LINE uses it too. (lycorp.co.jp and linecorp.com could not be fetched from here, so their wording comes from search results and from the ja.wikipedia article that cites LINE's help centre.)",
+     "fix": "Signal and WhatsApp use the Signal Protocol. LINE uses its own system, Letter Sealing, and has had it on by default since July 2016.",
+     "fix_ja": "シグナルやワッツアップはシグナル・プロトコルを使っているよ。ラインは自分たちで作った「レターシーリング」っていうしくみを使っていて、2016年7月から最初からオンになっているんだ。",
+     "sources": [
+      "https://www.lycorp.co.jp/en/privacy-security/security/transparency/encryption-report/2025/",
+      "https://www.lycorp.co.jp/en/privacy-security/line-encryption-whitepaper-ver2.2.pdf",
+      "https://linepluscorp.com/pr/news/en/2016/1464",
+      "https://ja.wikipedia.org/wiki/LINE_(%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3)"
+     ]
+    }
+   ]
+  }
+ }
+}

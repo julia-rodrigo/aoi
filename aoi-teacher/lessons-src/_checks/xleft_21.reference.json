@@ -1,0 +1,70 @@
+{
+ "file": "xleft_21",
+ "role": "reference",
+ "lessons": {
+  "x_ailearn": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Machine_learning",
+    "https://en.wikipedia.org/wiki/Perceptron",
+    "https://en.wikipedia.org/wiki/Mata_v._Avianca,_Inc.",
+    "https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)",
+    "https://en.wikipedia.org/wiki/Joy_Buolamwini",
+    "https://en.wikipedia.org/wiki/Algorithmic_bias",
+    "https://en.wikipedia.org/wiki/AlphaFold",
+    "https://en.wikipedia.org/wiki/Nobel_Prize_in_Physics",
+    "https://en.wikipedia.org/wiki/Human_brain",
+    "https://en.wikipedia.org/wiki/ChatGPT",
+    "https://en.wikipedia.org/wiki/Attention_Is_All_You_Need",
+    "https://en.wikipedia.org/wiki/Artificial_Intelligence_Act",
+    "https://en.wikipedia.org/wiki/BLOOM_(language_model)",
+    "https://ja.wikipedia.org/wiki/人工知能関連技術の研究開発及び活用の推進に関する法律"
+   ],
+   "flags": []
+  },
+  "x_safeweb": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Password_strength",
+    "https://en.wikipedia.org/wiki/Password_policy",
+    "https://en.wikipedia.org/wiki/List_of_the_most_common_passwords",
+    "https://ja.wikipedia.org/wiki/パスキー",
+    "https://www.npa.go.jp/publications/statistics/cybersecurity/data/R7/R07_cyber_jousei_eng.pdf",
+    "https://www.npa.go.jp/bureau/criminal/souni/tokusyusagi/hurikomesagi_toukei2025.pdf",
+    "https://www.npa.go.jp/bureau/criminal/souni/tokusyusagi/sagi_keihatsu2025.pdf",
+    "https://www.npa.go.jp/bureau/safetylife/sos47/new-topics/",
+    "https://www.fsa.go.jp/ordinary/chuui/chuui_phishing.html"
+   ],
+   "flags": []
+  },
+  "x_crypto": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/Caesar_cipher",
+    "https://en.wikipedia.org/wiki/Advanced_Encryption_Standard",
+    "https://en.wikipedia.org/wiki/Public-key_cryptography",
+    "https://en.wikipedia.org/wiki/RSA_cryptosystem",
+    "https://en.wikipedia.org/wiki/Shor%27s_algorithm",
+    "https://en.wikipedia.org/wiki/NIST_Post-Quantum_Cryptography_Standardization",
+    "https://en.wikipedia.org/wiki/Post-quantum_cryptography",
+    "https://en.wikipedia.org/wiki/Signal_Protocol",
+    "https://en.wikipedia.org/wiki/Line_(software)",
+    "https://ja.wikipedia.org/wiki/LINE_(アプリケーション)",
+    "https://en.wikipedia.org/wiki/Bcrypt",
+    "https://ja.wikipedia.org/wiki/FIPS",
+    "https://postquantum.com/security-pqc/nist-ir-8547-final/"
+   ],
+   "flags": [
+    {
+     "where": "beat 7",
+     "claim": "Signal and WhatsApp use the Signal Protocol, and LINE has turned it on by default since July 2016.",
+     "verdict": "unclear",
+     "why": "The date checks out: LINE switched end-to-end encryption on by default in July 2016 (opt-in since October 2015). But 'it' reads as if LINE uses the Signal Protocol. LINE uses its own protocol, Letter Sealing (ECDH-based). LINE's 2021 statement, quoted on en/ja Wikipedia, also says Letter Sealing covers text messages and one-to-one calls, while images and videos are only encrypted in transit. It does not work if the person you send to has turned it off.",
+     "fix": "Signal and WhatsApp use the Signal Protocol. LINE uses its own system, Letter Sealing, switched on by default since July 2016 for text chats and calls.",
+     "fix_ja": "シグナルやワッツアップは、シグナル・プロトコルを使っているよ。ラインは、自分たちで作った「レターシーリング」っていうしくみを、2016年7月から最初からオンにしていて、文字のトークや通話を守っているんだ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Line_(software)",
+      "https://ja.wikipedia.org/wiki/LINE_(アプリケーション)"
+     ]
+    }
+   ]
+  }
+ }
+}

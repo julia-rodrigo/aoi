@@ -1,0 +1,108 @@
+{
+ "file": "xleft_23",
+ "role": "reference",
+ "flags": [
+  {
+   "where": "beat 6",
+   "claim": "Japan's health ministry published its sleep guide in 2023.",
+   "verdict": "wrong",
+   "why": "The guide is titled 健康づくりのための睡眠ガイド2023 (it belongs to fiscal year 2023 / Health Japan 21, third term), but its cover is dated 令和6年2月, i.e. it was issued in February 2024. The Japanese repeats the same date error (2023年に…出したよ). The quiz 4 wording 'Japan's 2023 sleep guide' is fine as a title.",
+   "fix": "Japan's health ministry issued its Sleep Guide 2023 in early 2024.",
+   "fix_ja": "日本では、厚生労働省が2024年2月に「健康づくりのための睡眠ガイド2023」を出したよ。",
+   "sources": [
+    "https://www.mhlw.go.jp/content/001305530.pdf"
+   ],
+   "id": "official:x_bodyclock:0",
+   "role": "official",
+   "lesson": "x_bodyclock"
+  },
+  {
+   "where": "beat 6",
+   "claim": "children 9 to 12",
+   "verdict": "unclear",
+   "why": "The MHLW guide gives 9-12 hours specifically for primary school children (小学生は9〜12時間); it quotes different ranges for younger children (1-2 years 11-14 h, 3-5 years 10-13 h). The visual and the Japanese already say primary school / 小学生, so only the English beat is too broad.",
+   "fix": "It asks adults to aim for at least 6 hours, primary school children 9 to 12, middle and high school students 8 to 10, and older adults to spend no more than 8 hours in bed.",
+   "fix_ja": "",
+   "sources": [
+    "https://www.mhlw.go.jp/content/001305530.pdf"
+   ],
+   "id": "official:x_bodyclock:1",
+   "role": "official",
+   "lesson": "x_bodyclock"
+  },
+  {
+   "where": "beat 10",
+   "claim": "students who forgave themselves for putting off one exam procrastinated less before the next",
+   "verdict": "unclear",
+   "why": "In Wohl, Pychyl and Bennett (2010) the students forgave themselves for procrastinating on studying for the first midterm, not for putting off the exam itself; those with high self-forgiveness procrastinated less when preparing for the second exam. The Japanese (テスト勉強を先のばしした) already says this correctly. (Abstract and APS summary seen via search results.)",
+   "fix": "And students who forgave themselves for putting off studying for one exam procrastinated less before the next.",
+   "fix_ja": "",
+   "sources": [
+    "https://www.sciencedirect.com/science/article/abs/pii/S0191886910000474",
+    "https://www.psychologicalscience.org/observer/why-wait-the-science-behind-procrastination"
+   ],
+   "id": "official:x_habits:0",
+   "role": "official",
+   "lesson": "x_habits"
+  },
+  {
+   "where": "beat 6",
+   "claim": "Japan's health ministry published its sleep guide in 2023.",
+   "verdict": "wrong",
+   "why": "The guide is called 'Sleep Guide for Health Promotion 2023' (健康づくりのための睡眠ガイド2023), but the ministry's own PDF cover is dated 令和6年2月, which is February 2024. The '2023' is part of its name, not the year it came out. The numbers in the beat (adults 6+ hours, primary school 9-12, middle and high school 8-10, older adults under 8 hours in bed) match the guide. The quiz and visual only call it the '2023' guide, so they are fine.",
+   "fix": "Japan's health ministry released its Sleep Guide 2023 in early 2024. It asks adults to aim for at least 6 hours, children 9 to 12, middle and high school students 8 to 10, and older adults to spend no more than 8 hours in bed.",
+   "fix_ja": "日本では、厚生労働省が2024年のはじめに「健康づくりのための睡眠ガイド2023」を出したよ。大人は6時間以上を目安に、小学生は9時間から12時間、中学生と高校生は8時間から10時間だね。高齢の人は、寝床にいる時間を8時間以内にしようっていっているんだ。",
+   "sources": [
+    "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/suimin/index.html",
+    "https://www.mhlw.go.jp/content/001305530.pdf"
+   ],
+   "id": "scholarly:x_bodyclock:0",
+   "role": "scholarly",
+   "lesson": "x_bodyclock"
+  },
+  {
+   "where": "ja 1",
+   "claim": "眠くなる時間も、元気な時間も、おなかがすく時間も、この時計が決めているんだ。",
+   "verdict": "unclear",
+   "why": "The English says the clock 'shapes' when you feel sleepy, alert and hungry. The Japanese 決めている ('decides') says more than that. Light, meals, sleep pressure and habits also play a part, so the softer English wording is the accurate one, and the Japanese should match it.",
+   "fix": "",
+   "fix_ja": "眠くなる時間も、元気な時間も、おなかがすく時間も、この時計が大きくかかわっているんだ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Circadian_rhythm"
+   ],
+   "id": "scholarly:x_bodyclock:1",
+   "role": "scholarly",
+   "lesson": "x_bodyclock"
+  },
+  {
+   "where": "ja 2",
+   "claim": "だから復習は、間かくを少しずつ広げてばらばらにやろう。",
+   "verdict": "unclear",
+   "why": "The meaning is right, but ばらばらにやろう reads as 'do it in a scattered, messy way', which sounds odd here. The English means 'spread your reviews out'. Something like 何回かに分けて reads more naturally. The facts in the English are fine: spacing has strong support (Dunlosky et al. 2013; Cepeda et al. 2006). Studies differ on whether growing gaps beat equal gaps, but the beat only gives growing gaps as an example ('say'), so it does not overclaim.",
+   "fix": "",
+   "fix_ja": "だから復習は、間かくを少しずつ広げながら、何回かに分けてやろう。",
+   "sources": [
+    "https://www.readingrockets.org/resources/resource-library/improving-students-learning-effective-learning-techniques-promising"
+   ],
+   "id": "scholarly:x_learnwell:0",
+   "role": "scholarly",
+   "lesson": "x_learnwell"
+  },
+  {
+   "where": "beat 3",
+   "claim": "Reaching near-automatic took a median of 66 days, but anywhere from 18 to 254 days, depending on the person and the habit.",
+   "verdict": "unclear",
+   "why": "Lally et al. (2010) followed people for only 84 days (12 weeks). The 254-day upper end is a model prediction, not something anyone was seen to reach, and about half the participants had not reached habit-level automaticity by the end. Also, 96 people signed up but only 82 finished. The visual already marks 254 as '(estimated)', so the beat text should too. The 66-day median and the 18-day low end are right.",
+   "fix": "How long does a habit take? In a 2010 study by Phillippa Lally's team, 96 people set out to repeat a daily healthy action. Reaching near-automatic took a median of 66 days, but it ranged from 18 days to an estimated 254, depending on the person and the habit.",
+   "fix_ja": "習慣になるまで、どれくらいかかるのかな？2010年のラリーたちの研究では、96人が健康的な行動を毎日くり返すことにちょうせんしたんだ。ほとんど自動でできるようになるまで、真ん中の値で66日かかったけど、人や習慣によって18日から、推定で254日までばらばらだったんだよ。",
+   "sources": [
+    "https://bps.org.uk/research-digest/how-form-habit",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3505409/",
+    "https://en.wikipedia.org/wiki/Habit"
+   ],
+   "id": "scholarly:x_habits:0",
+   "role": "scholarly",
+   "lesson": "x_habits"
+  }
+ ]
+}

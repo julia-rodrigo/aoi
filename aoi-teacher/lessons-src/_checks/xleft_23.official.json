@@ -1,0 +1,90 @@
+{
+ "file": "xleft_23",
+ "role": "official",
+ "note": "cdc.gov, nigms.nih.gov, ninds.nih.gov, publications.aap.org, pubmed/NCBI Bookshelf (captcha), psychologicalscience.org and ucl.ac.uk could not be fetched from here; their content was confirmed through WebSearch result text. MHLW guide PDF, NHS, NHLBI, MedlinePlus, MSD Manuals and PMC (Dresler 2017) were read directly.",
+ "lessons": {
+  "x_bodyclock": {
+   "sources": [
+    "https://www.mhlw.go.jp/content/001305530.pdf",
+    "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/suimin/index.html",
+    "https://www.nhs.uk/conditions/insomnia/",
+    "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/",
+    "https://www.nhs.uk/conditions/obstructive-sleep-apnoea/",
+    "https://www.nhs.uk/conditions/jet-lag/",
+    "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep",
+    "https://www.nhlbi.nih.gov/health/sleep/sleep-wake-cycle",
+    "https://www.nhlbi.nih.gov/health/insomnia/treatment",
+    "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/sleep-disorders/overview-of-sleep",
+    "https://www.msdmanuals.com/professional/neurologic-disorders/sleep-and-wakefulness-disorders/circadian-rhythm-sleep-disorders",
+    "https://www.cdc.gov/sleep/about/index.html",
+    "https://cdc.gov/yellow-book/hcp/travel-air-sea/jet-lag-disorder.html",
+    "https://pubmed.ncbi.nlm.nih.gov/10381883/",
+    "https://news.harvard.edu/gazette/story/1999/07/human-biological-clock-set-back-an-hour/"
+   ],
+   "flags": [
+    {
+     "where": "beat 6",
+     "claim": "Japan's health ministry published its sleep guide in 2023.",
+     "verdict": "wrong",
+     "why": "The guide is titled 健康づくりのための睡眠ガイド2023 (it belongs to fiscal year 2023 / Health Japan 21, third term), but its cover is dated 令和6年2月, i.e. it was issued in February 2024. The Japanese repeats the same date error (2023年に…出したよ). The quiz 4 wording 'Japan's 2023 sleep guide' is fine as a title.",
+     "fix": "Japan's health ministry issued its Sleep Guide 2023 in early 2024.",
+     "fix_ja": "日本では、厚生労働省が2024年2月に「健康づくりのための睡眠ガイド2023」を出したよ。",
+     "sources": [
+      "https://www.mhlw.go.jp/content/001305530.pdf"
+     ]
+    },
+    {
+     "where": "beat 6",
+     "claim": "children 9 to 12",
+     "verdict": "unclear",
+     "why": "The MHLW guide gives 9-12 hours specifically for primary school children (小学生は9〜12時間); it quotes different ranges for younger children (1-2 years 11-14 h, 3-5 years 10-13 h). The visual and the Japanese already say primary school / 小学生, so only the English beat is too broad.",
+     "fix": "It asks adults to aim for at least 6 hours, primary school children 9 to 12, middle and high school students 8 to 10, and older adults to spend no more than 8 hours in bed.",
+     "fix_ja": "",
+     "sources": [
+      "https://www.mhlw.go.jp/content/001305530.pdf"
+     ]
+    }
+   ]
+  },
+  "x_learnwell": {
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5439266/",
+    "https://medlineplus.gov/healthysleep.html",
+    "https://www.nhlbi.nih.gov/health/sleep/why-sleep-important",
+    "https://pubmed.ncbi.nlm.nih.gov/26173288/",
+    "https://www.psychologicalscience.org/observer/which-study-strategies-make-the-grade-2",
+    "https://psycnet.apa.org/record/2013-00960-002",
+    "https://journals.sagepub.com/doi/10.1111/j.1467-9280.2006.01693.x",
+    "https://www.psychologicalscience.org/observer/test-enhanced-learning",
+    "https://journals.sagepub.com/doi/10.1111/j.1539-6053.2009.01038.x"
+   ],
+   "flags": []
+  },
+  "x_habits": {
+   "sources": [
+    "https://psycnet.apa.org/doiLanding?doi=10.1037%2F0022-3514.83.6.1281",
+    "https://www.apa.org/monitor/2020/11/career-lab-habits",
+    "https://bjgp.org/content/62/605/664.full",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3505409/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8149892/",
+    "https://www.sciencedirect.com/science/article/abs/pii/S0191886910000474",
+    "https://www.psychologicalscience.org/observer/why-wait-the-science-behind-procrastination",
+    "https://compass.onlinelibrary.wiley.com/doi/abs/10.1111/spc3.12011"
+   ],
+   "flags": [
+    {
+     "where": "beat 10",
+     "claim": "students who forgave themselves for putting off one exam procrastinated less before the next",
+     "verdict": "unclear",
+     "why": "In Wohl, Pychyl and Bennett (2010) the students forgave themselves for procrastinating on studying for the first midterm, not for putting off the exam itself; those with high self-forgiveness procrastinated less when preparing for the second exam. The Japanese (テスト勉強を先のばしした) already says this correctly. (Abstract and APS summary seen via search results.)",
+     "fix": "And students who forgave themselves for putting off studying for one exam procrastinated less before the next.",
+     "fix_ja": "",
+     "sources": [
+      "https://www.sciencedirect.com/science/article/abs/pii/S0191886910000474",
+      "https://www.psychologicalscience.org/observer/why-wait-the-science-behind-procrastination"
+     ]
+    }
+   ]
+  }
+ }
+}

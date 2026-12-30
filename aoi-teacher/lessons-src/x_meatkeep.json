@@ -1,0 +1,978 @@
+{
+ "append_to": "SURVIVAL",
+ "append_sec": "survival",
+ "lessons": [
+  {
+   "id": "x_meatsalt",
+   "ch": "",
+   "title": "Salting, curing and drying",
+   "icon": "shield",
+   "blurb": "People have kept meat for thousands of years with salt and dry air. Let's learn how they take away the water germs need, and how to make jerky safely.",
+   "blurb_ja": "人は何千年も前から、塩とかわいた空気で肉を保存してきたんだ。塩と乾燥が、ばい菌に必要な水をどうやってうばうのか、そしてジャーキーを安全に作る方法を学ぼう。",
+   "beats": [
+    {
+     "text": "Fresh meat is about three-quarters water, a perfect home for bacteria and moulds. Every old way of keeping meat works by making life hard for germs: less water, more salt, more acid, or less warmth.",
+     "ja": "生の肉は、だいたい4分の3が水分なんだ。細菌やカビにとって、最高のすみかだよ。昔からの肉の保存方法はどれも、ばい菌が暮らしにくくするしくみなんだ。水を減らす、塩を増やす、酸を増やす、それか温度を下げる、というふうにね。",
+     "visual": {
+      "type": "steps",
+      "title": "Ways to beat germs",
+      "rows": [
+       [
+        "Take away water",
+        "salting, drying",
+        "#5cc8ff"
+       ],
+       [
+        "Add acid",
+        "fermenting, vinegar",
+        "#ffd166"
+       ],
+       [
+        "Smoke",
+        "surface chemicals",
+        "#8d98b3"
+       ],
+       [
+        "Cold",
+        "fridge, freezer",
+        "#b9a4ff"
+       ],
+       [
+        "Heat",
+        "cooking, canning",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Scientists measure the 'free' water germs can use as water activity, from 0 to 1. Raw meat is about 0.99. Most bacteria stop growing below about 0.91, Staphylococcus near 0.86, and most moulds near 0.80.",
+     "ja": "ばい菌が使える「自由な水」の量を、科学者は水分活性という0から1の数字ではかるんだ。生の肉はだいたい0.99だよ。ほとんどの細菌は約0.91より下で増えなくなって、ブドウ球菌は約0.86、ほとんどのカビは約0.80で止まるんだ。",
+     "visual": {
+      "type": "bars",
+      "title": "Water activity limits (aw)",
+      "rows": [
+       [
+        "Raw meat",
+        99,
+        "#ef476f",
+        "0.99"
+       ],
+       [
+        "Botulism germ stops",
+        94,
+        "#ffd166",
+        "0.94"
+       ],
+       [
+        "Most bacteria stop",
+        91,
+        "#5cc8ff",
+        "0.91"
+       ],
+       [
+        "Staphylococcus stops",
+        86,
+        "#b9a4ff",
+        "0.86"
+       ],
+       [
+        "Most moulds stop",
+        80,
+        "#06d6a0",
+        "0.80"
+       ]
+      ],
+      "foot": "Pure water is 1.00; nothing grows below 0.60"
+     }
+    },
+    {
+     "text": "Salt pulls water out of meat by osmosis, and it pulls water out of germs too. It also binds the water that's left, lowering water activity. That's why sailors once lived on barrels of salt pork and salt beef.",
+     "ja": "塩は浸透圧で肉から水を引き出すんだ。そして、ばい菌からも水をうばうよ。残った水もしばりつけて、水分活性を下げるんだ。だから昔の船乗りは、たるに入った塩漬けの豚肉や牛肉を食べて暮らしていたんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "How salt protects meat",
+      "rows": [
+       [
+        "Draws out water",
+        "osmosis pulls it from cells",
+        "#5cc8ff"
+       ],
+       [
+        "Binds what's left",
+        "water activity drops",
+        "#b9a4ff"
+       ],
+       [
+        "Dries out germs",
+        "they can't multiply",
+        "#06d6a0"
+       ],
+       [
+        "Adds flavour",
+        "and firms the meat",
+        "#ffd166"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "There are two main ways to cure. A dry cure rubs salt and seasonings straight onto the meat, as for prosciutto or country ham. A wet cure, or brine, soaks the meat in salt water; big hams are often injected with brine.",
+     "ja": "塩漬けには、おもに2つのやり方があるよ。ドライキュアは、塩と調味料を肉に直接すりこむ方法で、プロシュートやカントリーハムがそうなんだ。ウェットキュア、つまりブラインは、肉を塩水につける方法だよ。大きなハムには、塩水を注射することも多いんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Dry cure",
+      "l1": [
+       "salt rubbed on",
+       "slow: weeks to months",
+       "e.g. prosciutto",
+       "firm, intense taste"
+      ],
+      "t2": "Wet cure (brine)",
+      "l2": [
+       "soaked in salt water",
+       "faster, more even",
+       "often injected",
+       "moister meat"
+      ]
+     }
+    },
+    {
+     "text": "Most cured meats also get nitrite, or nitrate, which bacteria in the meat slowly turn into nitrite. Nitrite stops Clostridium botulinum, the germ behind deadly botulism, from growing. It also gives ham and bacon their pink colour and cured taste.",
+     "ja": "ほとんどの加工肉には、亜硝酸塩か硝酸塩も使われるんだ。硝酸塩は、肉の中の細菌がゆっくり亜硝酸塩に変えるよ。亜硝酸塩は、命にかかわるボツリヌス症の原因菌、クロストリジウム・ボツリヌムが増えるのをおさえるんだ。ハムやベーコンのピンク色と、独特の味も作るんだよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Nitrite",
+        "e": "🥓",
+        "jp": "亜硝酸塩",
+        "ro": "ashōsan'en",
+        "kana": "あしょうさんえん",
+        "facts": [
+         "Blocks botulism germ",
+         "Pink cured colour",
+         "Cured flavour",
+         "Slows rancid fat"
+        ],
+        "c": "#ff9ecf"
+       }
+      ]
+     }
+    },
+    {
+     "text": "More is not better. Too much nitrite is poisonous, so curing salt is premixed with ordinary salt and dyed pink so no one mistakes it for table salt. Follow tested recipes exactly. Very hot frying of cured meat can also form nitrosamines, linked to cancer.",
+     "ja": "多ければいいわけじゃないよ。亜硝酸塩は多すぎると毒になるんだ。だから塩漬け用の塩は、ふつうの塩とあらかじめまぜてあって、食卓塩とまちがえないようにピンク色にしてあるよ。試されたレシピをきっちり守ってね。それから、加工肉をとても高温で焼くと、がんと関係するニトロソアミンができることもあるんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Pink curing salt",
+        "e": "🧂",
+        "facts": [
+         "Dyed pink on purpose",
+         "Measure exactly",
+         "Not for table use"
+        ],
+        "c": "#ff9ecf"
+       },
+       {
+        "name": "Too much nitrite",
+        "e": "⚠️",
+        "facts": [
+         "Poisonous",
+         "Very hot frying:",
+         "nitrosamines form"
+        ],
+        "c": "#ef476f"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Drying is the oldest trick of all: thin strips of lean meat dried by wind, sun or gentle heat. Fat is trimmed off because it goes rancid. The word jerky comes from ch'arki, a Quechua word from the Andes for dried, salted meat.",
+     "ja": "乾燥は、いちばん古いわざなんだ。脂の少ない肉をうすく切って、風や太陽、おだやかな熱でかわかすよ。脂はいたんでくさくなるから、切り落とすんだ。ジャーキーという言葉は、アンデスのケチュア語で、塩をした干し肉を意味するチャルキから来ているんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Good drying basics",
+      "rows": [
+       [
+        "Lean meat",
+        "trim fat: it goes rancid",
+        "#ffd166"
+       ],
+       [
+        "Slice thin",
+        "dries before germs grow",
+        "#5cc8ff"
+       ],
+       [
+        "Moving air",
+        "carries water away",
+        "#06d6a0"
+       ],
+       [
+        "Keep it dry",
+        "damp jerky can grow mould",
+        "#8d98b3"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "South Africa's biltong is different. Thicker strips are soaked in vinegar, rubbed with salt and spices like coriander, then air-dried for days without cooking. The vinegar adds acid, a second barrier against germs.",
+     "ja": "南アフリカのビルトンは、ちょっとちがうんだ。厚めに切った肉をお酢につけて、塩とコリアンダーなどのスパイスをすりこんで、加熱しないで何日も空気でかわかすよ。お酢が酸を加えて、ばい菌をふせぐ2つ目のかべになるんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Jerky",
+      "l1": [
+       "thin strips",
+       "heated, dried fast",
+       "often smoked or sweet"
+      ],
+      "t2": "Biltong",
+      "l2": [
+       "thicker strips",
+       "vinegar, salt, spice",
+       "air-dried for days"
+      ]
+     }
+    },
+    {
+     "text": "Making jerky at home? A dehydrator may not get hot enough to kill germs before the meat dries. So the USDA advises heating meat to 160°F (71°C), and poultry to 165°F (74°C), first, then drying at 130 to 140°F (54 to 60°C).",
+     "ja": "家でジャーキーを作るなら、気をつけてね。食品乾燥機だけだと、肉がかわく前にばい菌を殺せるほど熱くならないことがあるんだ。だからアメリカ農務省は、まず牛肉などは71℃、鶏肉などは74℃まで加熱してから、54〜60℃でかわかすようにすすめているよ。",
+     "visual": {
+      "type": "steps",
+      "title": "Safe home jerky (USDA)",
+      "rows": [
+       [
+        "Marinate in fridge",
+        "never on the counter",
+        "#5cc8ff"
+       ],
+       [
+        "Heat it first",
+        "meat 71°C, poultry 74°C",
+        "#ef476f"
+       ],
+       [
+        "Dry steadily",
+        "54-60°C (130-140°F)",
+        "#ffd166"
+       ],
+       [
+        "Store dry, sealed",
+        "cool, dark place",
+        "#06d6a0"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Japan has its own salted and dried foods. 塩鮭 shiozake is salted salmon, and a whole salted 新巻鮭 aramaki-zake is a classic year-end gift. Hokkaido's 鮭とば are wind-dried salmon strips, and 干し肉 hoshiniku simply means dried meat.",
+     "ja": "日本にも、塩漬けや干した食べ物があるよ。塩鮭は塩をした鮭で、まるごと塩をした新巻鮭は、年末の贈り物の定番なんだ。北海道の鮭とばは、風でかわかした鮭の細切りで、干し肉は、そのまま「かわかした肉」という意味だよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "塩漬け",
+        "shiozuke",
+        "salt-curing, salting",
+        "しおづけ"
+       ],
+       [
+        "塩鮭",
+        "shiozake",
+        "salted salmon",
+        "しおざけ"
+       ],
+       [
+        "鮭とば",
+        "sake toba",
+        "wind-dried salmon strips",
+        "さけとば"
+       ],
+       [
+        "干し肉",
+        "hoshiniku",
+        "dried meat",
+        "ほしにく"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What does 'water activity' measure?",
+     [
+      "The meat's temperature",
+      "How salty it tastes",
+      "The free water germs can use",
+      "How heavy the meat is"
+     ],
+     2,
+     "Raw meat is about 0.99; most bacteria stop below about 0.91."
+    ],
+    [
+     "Which germ does nitrite in cured meat mainly stop?",
+     [
+      "Clostridium botulinum, the botulism germ",
+      "Flu virus",
+      "Bread mould",
+      "Baker's yeast"
+     ],
+     0,
+     "Nitrite blocks the growth of the germ that causes botulism."
+    ],
+    [
+     "What is a dry cure?",
+     [
+      "Soaking meat in salt water",
+      "Rubbing salt and seasonings onto the meat",
+      "Freezing meat",
+      "Smoking meat over a fire"
+     ],
+     1,
+     "A wet cure, or brine, is the one that soaks meat in salt water."
+    ],
+    [
+     "Why is curing salt dyed pink?",
+     [
+      "To make ham taste sweet",
+      "To show it has expired",
+      "Because nitrite is naturally pink",
+      "So no one mistakes it for table salt"
+     ],
+     3,
+     "Too much nitrite is poisonous, so it must be measured exactly."
+    ],
+    [
+     "Before drying homemade beef jerky, what does the USDA advise?",
+     [
+      "Leave it out overnight",
+      "Nothing: the dehydrator is enough",
+      "Heat it to 160°F (71°C) first",
+      "Freeze it for an hour"
+     ],
+     2,
+     "A dehydrator may not get hot enough to kill germs; poultry goes to 165°F (74°C)."
+    ]
+   ]
+  },
+  {
+   "id": "x_meatsmoke",
+   "ch": "",
+   "title": "Smoking and fermenting",
+   "icon": "cloud",
+   "blurb": "Smoke and friendly bacteria have guarded meat for ages. Let's see what smoke really does, why cold smoking isn't enough on its own, and how salami keeps.",
+   "blurb_ja": "けむりと、体にやさしい細菌は、ずっと昔から肉を守ってきたんだ。けむりが本当は何をしているのか、冷燻だけではなぜ足りないのか、そしてサラミがなぜ長持ちするのかを見ていこう。",
+   "beats": [
+    {
+     "text": "Smoking probably goes back to the Stone Age, when meat hung near fires kept longer. For most of history it was mainly for preserving, with heavy salt and days of smoke. Today it's mostly for flavour, but the science still matters.",
+     "ja": "燻製は、たぶん石器時代までさかのぼるんだ。火のそばにつるした肉が長持ちしたんだね。歴史のほとんどの間、燻製はおもに保存のためで、たっぷりの塩と何日ものけむりを使っていたよ。今はおもに風味のためだけど、その科学は今も大事なんだ。",
+     "visual": {
+      "type": "time",
+      "rows": [
+       [
+        "Early",
+        "Stone Age: meat hung near fires"
+       ],
+       [
+        "Ancient",
+        "salt pork shipped to Rome"
+       ],
+       [
+        "1800s+",
+        "canning, then fridges, spread"
+       ],
+       [
+        "Today",
+        "smoke used mostly for flavour"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Wood smoke works in several ways. Heat and moving air dry the surface. Phenols slow bacteria and stop fat going rancid. Acids and formaldehyde in smoke kill germs, and carbonyls give the brown colour and smoky aroma.",
+     "ja": "木のけむりは、いくつものはたらきをするんだ。熱と流れる空気が表面をかわかすよ。フェノール類は細菌をおさえて、脂がいたむのをふせぐんだ。けむりの中の酸やホルムアルデヒドはばい菌を殺して、カルボニル化合物が茶色い色とスモーキーな香りをつけるんだよ。",
+     "visual": {
+      "type": "steps",
+      "title": "What smoke does",
+      "rows": [
+       [
+        "Heat and air",
+        "dry the surface",
+        "#ffd166"
+       ],
+       [
+        "Phenols",
+        "slow germs and rancid fat",
+        "#06d6a0"
+       ],
+       [
+        "Acids",
+        "smoke is acidic, ~pH 2.5",
+        "#ef476f"
+       ],
+       [
+        "Carbonyls",
+        "brown colour, aroma",
+        "#b9a4ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "But smoke doesn't soak far into meat. It protects mainly the outside, so it has always been paired with salting or drying. On its own, smoke cannot make the inside of a piece of meat safe.",
+     "ja": "でも、けむりは肉の奥までしみこまないんだ。守れるのはおもに外側だけだから、昔からいつも塩漬けや乾燥と組み合わせてきたんだよ。けむりだけでは、肉の中まで安全にはできないんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "Surface",
+      "label": "where smoke mostly works",
+      "sub": "pair it with salt, drying or cooking",
+      "emo": "🥩",
+      "col": "#8d98b3"
+     }
+    },
+    {
+     "text": "Cold smoking uses smoke at about 20 to 30°C, so the meat stays raw. Hot smoking runs hot enough to cook the meat, often around 52 to 80°C or more. Same smoke, very different safety.",
+     "ja": "冷燻は、だいたい20〜30℃のけむりを使うから、肉は生のままなんだ。温度の高い燻製は、肉に火が通るくらい熱くて、ふつう52〜80℃くらいか、それ以上だよ。同じけむりでも、安全性はぜんぜんちがうんだ。",
+     "visual": {
+      "type": "vs",
+      "t1": "Cold smoking",
+      "l1": [
+       "about 20-30°C",
+       "meat stays raw",
+       "hours to weeks",
+       "cure it first"
+      ],
+      "t2": "Hot smoking",
+      "l2": [
+       "about 52-80°C or more",
+       "meat gets cooked",
+       "a few hours",
+       "check inside temp"
+      ]
+     }
+    },
+    {
+     "text": "Cold smoke sits right in the temperature range where germs grow fastest. That's why meat is fully cured with salt, and usually nitrite, before cold smoking. US home-preserving experts don't recommend cold smoking at home.",
+     "ja": "冷燻のけむりは、ちょうどばい菌がいちばん速く増える温度なんだ。だから冷燻の前には、塩と、ふつうは亜硝酸塩で、肉をしっかり塩漬けにするんだよ。アメリカの家庭保存の専門家は、家での冷燻はすすめていないんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "Cold smoking needs help",
+      "rows": [
+       [
+        "Cure first",
+        "salt, usually nitrite",
+        "#ff9ecf"
+       ],
+       [
+        "Keep it cool",
+        "smoke under about 30°C",
+        "#5cc8ff"
+       ],
+       [
+        "Or cook later",
+        "like bacon before eating",
+        "#ffd166"
+       ],
+       [
+        "At home",
+        "experts advise against",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Cold-smoked salmon shows the risk. It is never cooked, and Listeria bacteria can grow even in the fridge. The UK's NHS says that during pregnancy, cold-smoked fish should be cooked until steaming hot.",
+     "ja": "冷燻のスモークサーモンを例に考えてみよう。これは加熱されていなくて、リステリア菌は冷蔵庫の中でも増えることがあるんだ。イギリスのNHSは、妊娠中は冷燻の魚を湯気が出るまで加熱して食べるように言っているよ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Cold-smoked salmon",
+        "e": "🐟",
+        "facts": [
+         "Never cooked",
+         "Listeria can grow cold",
+         "Pregnant: cook it hot"
+        ],
+        "c": "#ff9ecf"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Hot smoking still needs a food thermometer in the thickest part. US advice: poultry 74°C (165°F), minced meat 71°C (160°F), whole beef or pork cuts 63°C (145°F) plus a 3-minute rest. Japan advises 75°C at the centre for 1 minute.",
+     "ja": "高温の燻製でも、いちばん厚いところに食品用の温度計をさしてね。アメリカのめやすは、鶏肉74℃、ひき肉71℃、牛肉や豚肉のかたまりは63℃で、そのあと3分休ませるんだ。日本では、中心部を75℃で1分以上加熱するのがめやすだよ。",
+     "visual": {
+      "type": "bars",
+      "title": "Safe inside temps (US)",
+      "rows": [
+       [
+        "Poultry",
+        74,
+        "#ef476f",
+        "74°C"
+       ],
+       [
+        "Minced meat",
+        71,
+        "#ffd166",
+        "71°C"
+       ],
+       [
+        "Whole cuts + 3 min rest",
+        63,
+        "#06d6a0",
+        "63°C"
+       ]
+      ],
+      "foot": "Japan: 75°C at the centre for 1 minute"
+     }
+    },
+    {
+     "text": "Fermented sausages like salami use friendly lactic acid bacteria. They eat sugar mixed into the meat and make lactic acid, dropping the pH from about 6 to around 4.5 to 5. Acid holds back harmful germs and gives the tangy taste.",
+     "ja": "サラミのような発酵ソーセージは、体にやさしい乳酸菌を使うんだ。乳酸菌は肉にまぜた砂糖を食べて乳酸を作り、pHをだいたい6から4.5〜5くらいまで下げるよ。酸は悪いばい菌をおさえて、あの酸っぱい味も作るんだ。",
+     "visual": {
+      "type": "steps",
+      "title": "How salami keeps",
+      "rows": [
+       [
+        "Mix",
+        "meat, salt, sugar, nitrite",
+        "#ff9ecf"
+       ],
+       [
+        "Add culture",
+        "lactic acid bacteria",
+        "#06d6a0"
+       ],
+       [
+        "Ferment",
+        "acid builds up",
+        "#ffd166"
+       ],
+       [
+        "pH drops",
+        "from ~6 to ~4.5-5",
+        "#ef476f"
+       ],
+       [
+        "Dry for weeks",
+        "water activity falls",
+        "#5cc8ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "No single step does it all. Salt, nitrite, acid and drying stack up like hurdles a germ must jump, so salami ends near 0.87 water activity. The white coat on many salamis is a chosen mould that adds flavour and guards the surface.",
+     "ja": "ひとつの工程だけで守っているわけじゃないんだ。塩、亜硝酸塩、酸、乾燥が、ばい菌がこえなきゃいけないハードルみたいに重なって、サラミの水分活性は0.87くらいになるよ。多くのサラミの白い粉は、わざとつけたカビで、風味をよくして表面を守るんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Salami's hurdles",
+        "e": "🥖",
+        "facts": [
+         "Salt and nitrite",
+         "Acid: pH ~4.5-5",
+         "Dried: aw ~0.87",
+         "Friendly white mould"
+        ],
+        "c": "#ffd166"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Japan smokes food too. 燻製 kunsei means smoked food, often made with cherry-wood chips. Japanese guides split it into 冷燻 cold smoking, 温燻 warm smoking and 熱燻 hot smoking, by smoke temperature.",
+     "ja": "日本でも燻製を作るよ。燻製は、けむりでいぶした食べ物のことで、よく桜のチップが使われるんだ。日本では、けむりの温度によって、冷燻、温燻、熱燻に分けて説明することが多いよ。",
+     "visual": {
+      "type": "words",
+      "list": [
+       [
+        "燻製",
+        "kunsei",
+        "smoked food",
+        "くんせい"
+       ],
+       [
+        "冷燻",
+        "reikun",
+        "cold smoke, ~15-30°C",
+        "れいくん"
+       ],
+       [
+        "温燻",
+        "onkun",
+        "warm smoke, ~30-80°C",
+        "おんくん"
+       ],
+       [
+        "熱燻",
+        "nekkun",
+        "hot smoke, ~120-140°C",
+        "ねっくん"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "Why isn't cold smoking enough to make meat safe on its own?",
+     [
+      "The smoke is far too hot",
+      "It adds too much sugar",
+      "Meat stays raw and smoke mainly works on the surface",
+      "It freezes the meat"
+     ],
+     2,
+     "Meat for cold smoking is cured first with salt and usually nitrite."
+    ],
+    [
+     "About what temperature is cold smoke?",
+     [
+      "About 20-30°C",
+      "About 100°C",
+      "About 150°C",
+      "Below 0°C"
+     ],
+     0,
+     "At 20-30°C the meat stays raw."
+    ],
+    [
+     "What do lactic acid bacteria do in salami?",
+     [
+      "Add salt",
+      "Make acid that lowers the pH",
+      "Turn the meat green",
+      "Cook the meat"
+     ],
+     1,
+     "The pH falls from about 6 to around 4.5-5."
+    ],
+    [
+     "Which smoke compounds slow bacteria and rancid fat?",
+     [
+      "Sugars",
+      "Vitamins",
+      "Proteins",
+      "Phenols"
+     ],
+     3,
+     "Acids and formaldehyde in smoke also kill germs."
+    ],
+    [
+     "What does 燻製 (kunsei) mean?",
+     [
+      "Salted salmon",
+      "Fermented rice",
+      "Smoked food",
+      "Frozen meat"
+     ],
+     2,
+     "Japanese guides split it into 冷燻, 温燻 and 熱燻."
+    ]
+   ]
+  },
+  {
+   "id": "x_meatcold",
+   "ch": "",
+   "title": "Cold, heat and air",
+   "icon": "gauge",
+   "blurb": "Fridges, freezers and jars keep most meat today. Let's learn the key temperatures, how to thaw safely, why meat needs a pressure canner, and how to spot spoilage.",
+   "blurb_ja": "今では、ほとんどの肉を冷蔵庫や冷凍庫、びんづめで保存しているね。大事な温度、安全な解凍のしかた、肉に圧力がまが必要なわけ、それから肉がいたんだときの見分け方を学ぼう。",
+   "beats": [
+    {
+     "text": "Most food-poisoning bacteria multiply fastest between about 5°C and 60°C, the 'danger zone'. The WHO uses 5 to 60°C; the USDA says 40 to 140°F (4 to 60°C). In that range, bacteria can double in as little as 20 minutes.",
+     "ja": "食中毒を起こす細菌のほとんどは、だいたい5℃から60℃の間でいちばん速く増えるんだ。これが「危険温度帯」だよ。WHOは5〜60℃、アメリカ農務省は4〜60℃としているんだ。この温度だと、細菌はたった20分で2倍になることもあるよ。",
+     "visual": {
+      "type": "stat",
+      "big": "5-60°C",
+      "label": "the danger zone for food",
+      "sub": "USDA: 40-140°F (4-60°C)",
+      "emo": "🌡️",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "So keep raw meat out of the danger zone. Don't leave perishable food at room temperature for more than 2 hours, or 1 hour above 32°C (90°F), like a hot car or picnic. Buy meat last and chill it quickly.",
+     "ja": "だから、生の肉は危険温度帯に置かないようにしよう。いたみやすい食べ物は、室温に2時間以上置かないでね。暑い車の中やピクニックみたいに32℃をこえるときは1時間までだよ。肉は買い物の最後に買って、すぐに冷やそう。",
+     "visual": {
+      "type": "steps",
+      "title": "Time out of the fridge",
+      "rows": [
+       [
+        "Up to 2 hours",
+        "at room temperature",
+        "#ffd166"
+       ],
+       [
+        "Up to 1 hour",
+        "above 32°C (90°F)",
+        "#ef476f"
+       ],
+       [
+        "Longer?",
+        "throw it away",
+        "#8d98b3"
+       ],
+       [
+        "Shopping",
+        "buy meat last, chill fast",
+        "#5cc8ff"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "A fridge slows bacteria but doesn't stop all of them. The USDA says keep it at 4°C (40°F) or below. Japan's health ministry says 10°C or below for the fridge and minus 15°C or below for the freezer. A fridge thermometer shows the truth.",
+     "ja": "冷蔵庫は細菌が増えるのをおそくするけど、ぜんぶを止めるわけじゃないんだ。アメリカ農務省は4℃以下をすすめているよ。日本の厚生労働省は、冷蔵庫は10℃以下、冷凍庫はマイナス15℃以下をめやすにしているんだ。冷蔵庫用の温度計があれば、本当の温度がわかるよ。",
+     "visual": {
+      "type": "vs",
+      "t1": "USA (USDA)",
+      "l1": [
+       "fridge ≤ 4°C (40°F)",
+       "freezer ≤ -18°C (0°F)"
+      ],
+      "t2": "Japan (MHLW)",
+      "l2": [
+       "fridge ≤ 10°C",
+       "freezer ≤ -15°C"
+      ]
+     }
+    },
+    {
+     "text": "Even in the fridge, raw meat keeps only a few days. US guidance: raw mince and poultry 1 to 2 days; steaks, chops and roasts 3 to 5 days. Keep raw meat wrapped on the bottom shelf so juices can't drip onto other food.",
+     "ja": "冷蔵庫に入れても、生の肉がもつのは数日だけなんだ。アメリカのめやすでは、生のひき肉と鶏肉は1〜2日、ステーキやチョップ、ローストは3〜5日だよ。生の肉は包んでいちばん下の段に置いて、汁がほかの食べ物にたれないようにしてね。",
+     "visual": {
+      "type": "bars",
+      "title": "Fridge times, raw (USDA)",
+      "rows": [
+       [
+        "Mince",
+        2,
+        "#ef476f",
+        "1-2 days"
+       ],
+       [
+        "Poultry",
+        2,
+        "#ffd166",
+        "1-2 days"
+       ],
+       [
+        "Steaks, chops, roasts",
+        5,
+        "#06d6a0",
+        "3-5 days"
+       ]
+      ],
+      "foot": "Cooked leftovers: about 3-4 days"
+     }
+    },
+    {
+     "text": "Freezing at minus 18°C (0°F) stops bacteria growing, so food kept frozen stays safe, though quality slowly drops. But freezing doesn't kill most bacteria; they become active again as meat thaws. It can kill some parasites, such as Anisakis in fish.",
+     "ja": "マイナス18℃で冷凍すると細菌は増えなくなるから、凍ったままなら安全なんだ。でも、味や食感は少しずつ落ちていくよ。それに、冷凍してもほとんどの細菌は死なないんだ。とけると、また動き出すよ。ただ、魚のアニサキスみたいな寄生虫は、冷凍で死ぬものもあるんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Freezing",
+        "e": "🧊",
+        "jp": "冷凍",
+        "ro": "reitō",
+        "kana": "れいとう",
+        "facts": [
+         "Stops growth",
+         "Most germs survive",
+         "Kills some parasites",
+         "Quality slowly drops"
+        ],
+        "c": "#5cc8ff"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Never thaw meat on the counter: the outside warms into the danger zone while the middle is still frozen. Thaw it in the fridge, in cold water in a sealed bag changed every 30 minutes, or in the microwave, then cook it right away.",
+     "ja": "肉を台所の台の上で解凍するのはやめてね。まん中がまだ凍っているうちに、外側が危険温度帯まであたたまっちゃうんだ。解凍は冷蔵庫の中か、密閉した袋に入れて冷たい水につけて30分ごとに水をかえるか、電子レンジでしよう。水や電子レンジで解凍したら、すぐに調理してね。",
+     "visual": {
+      "type": "steps",
+      "title": "Safe thawing",
+      "rows": [
+       [
+        "In the fridge",
+        "safest; plan ahead",
+        "#06d6a0"
+       ],
+       [
+        "Cold water",
+        "sealed bag, change every 30 min",
+        "#5cc8ff"
+       ],
+       [
+        "Microwave",
+        "then cook right away",
+        "#ffd166"
+       ],
+       [
+        "Not on the counter",
+        "outside gets too warm",
+        "#ef476f"
+       ]
+      ]
+     }
+    },
+    {
+     "text": "Canning seals food in jars and kills germs with heat. But Clostridium botulinum spores survive boiling, and inside a sealed, airless jar of low-acid food they can make a deadly toxin. Meat is low-acid, so a boiling water bath is never safe for it.",
+     "ja": "びんづめは、食べ物をびんに密閉して、熱でばい菌を殺す方法だよ。でもボツリヌス菌の芽胞は、沸とうしても生き残るんだ。酸の少ない食べ物を密閉して空気がないびんの中だと、命にかかわる毒を作ることがあるよ。肉は酸が少ないから、熱湯につけるだけの方法は、ぜったいに安全じゃないんだ。",
+     "visual": {
+      "type": "stat",
+      "big": "100°C",
+      "label": "the most a water bath can reach",
+      "sub": "not enough for botulism spores in meat",
+      "emo": "⚠️",
+      "col": "#ef476f"
+     }
+    },
+    {
+     "text": "A pressure canner traps steam, raising the temperature to about 116°C (240°F), hot enough to destroy the spores in the tested time. Home canners should follow tested recipes, such as USDA guides, and adjust for altitude.",
+     "ja": "圧力がまは蒸気を閉じこめて、温度をだいたい116℃まで上げるんだ。決められた時間なら、芽胞をこわせる熱さだよ。家でびんづめをする人は、アメリカ農務省のガイドのような試されたレシピを守って、標高に合わせて調整してね。",
+     "visual": {
+      "type": "vs",
+      "t1": "Water bath",
+      "l1": [
+       "reaches 100°C",
+       "high-acid foods only",
+       "jam, fruit, pickles"
+      ],
+      "t2": "Pressure canner",
+      "l2": [
+       "about 116°C",
+       "low-acid foods",
+       "meat, vegetables"
+      ]
+     }
+    },
+    {
+     "text": "Vacuum packing removes air and prevents freezer burn. But botulism and Listeria germs grow without oxygen, so vacuum-packed meat still needs the fridge or freezer. In Japan in 1984, vacuum-packed karashi renkon caused botulism: 36 people fell ill and 11 died.",
+     "ja": "真空パックは空気をぬいて、冷凍やけもふせげるんだ。でもボツリヌス菌やリステリア菌は、酸素がなくても増えるよ。だから真空パックの肉も、冷蔵庫か冷凍庫に入れてね。1984年の日本では、真空パックの辛子れんこんでボツリヌス食中毒が起きて、36人が発症し、11人が亡くなったんだ。",
+     "visual": {
+      "type": "cards",
+      "list": [
+       {
+        "name": "Vacuum packing",
+        "e": "📦",
+        "facts": [
+         "Slows spoilage",
+         "Stops freezer burn",
+         "Botulism still grows",
+         "Keep it cold"
+        ],
+        "c": "#b9a4ff"
+       },
+       {
+        "name": "Japan, 1984",
+        "e": "⚠️",
+        "jp": "辛子蓮根",
+        "ro": "karashi renkon",
+        "kana": "からしれんこん",
+        "facts": [
+         "Vacuum-packed",
+         "Botulism",
+         "36 ill, 11 died"
+        ],
+        "c": "#ef476f"
+       }
+      ]
+     }
+    },
+    {
+     "text": "Spoiled meat often smells sour or bad, feels slimy or sticky, or turns grey-green. A bulging can is a warning too. But germs like Salmonella and Listeria usually cause no smell or slime, so follow time and temperature rules. If in doubt, throw it out.",
+     "ja": "いたんだ肉は、すっぱいにおいや変なにおいがしたり、ぬるぬる、べたべたしたり、灰色っぽい緑になったりすることが多いよ。ふくらんだかんづめも危険のサインだよ。でも、サルモネラ菌やリステリア菌みたいな菌は、ふつうにおいもぬめりも出さないんだ。だから時間と温度のルールを守ろう。迷ったら、捨てようね。",
+     "visual": {
+      "type": "vs",
+      "t1": "Spoilage signs",
+      "l1": [
+       "sour or bad smell",
+       "slimy or sticky",
+       "grey-green colour",
+       "bulging can or lid"
+      ],
+      "t2": "But remember",
+      "l2": [
+       "sick-making germs hide",
+       "no smell, no slime",
+       "follow time and temp",
+       "if in doubt, throw out"
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    [
+     "What is the food 'danger zone'?",
+     [
+      "Below -18°C",
+      "About 5-60°C (40-140°F)",
+      "Above 100°C",
+      "Exactly 0°C"
+     ],
+     1,
+     "Bacteria can double in as little as 20 minutes in this range."
+    ],
+    [
+     "What is Japan's MHLW guideline for a home fridge?",
+     [
+      "20°C or below",
+      "0°C exactly",
+      "10°C or below",
+      "-18°C or below"
+     ],
+     2,
+     "The freezer guideline is -15°C or below."
+    ],
+    [
+     "Does freezing at -18°C kill most bacteria?",
+     [
+      "No: it stops growth, but most survive",
+      "Yes, all of them",
+      "Yes, after one hour",
+      "Only in poultry"
+     ],
+     0,
+     "Bacteria become active again as the meat thaws."
+    ],
+    [
+     "Which is a safe way to thaw meat?",
+     [
+      "On the kitchen counter",
+      "In the sun",
+      "In a warm car",
+      "In the fridge"
+     ],
+     3,
+     "Cold water in a sealed bag or the microwave also work, then cook right away."
+    ],
+    [
+     "Why must home-canned meat use a pressure canner?",
+     [
+      "Meat is low-acid and botulism spores survive boiling",
+      "Water baths are too slow",
+      "Jars break in boiling water",
+      "It makes meat tender"
+     ],
+     0,
+     "A pressure canner reaches about 116°C (240°F)."
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "file": "xleft_28",
+ "role": "reference",
+ "lessons": {
+  "x_budsave": {
+   "sources": [
+    "https://en.wikipedia.org/wiki/SMART_criteria",
+    "https://en.wikipedia.org/wiki/Personal_budget",
+    "https://en.wikipedia.org/wiki/Kakeibo",
+    "https://en.wikipedia.org/wiki/Impulse_purchase",
+    "https://ja.wikipedia.org/wiki/金融経済教育推進機構",
+    "https://www.dir.co.jp/report/research/capital-mkt/securities/20261221_026267.html",
+    "https://www.kanaloco.jp/news/economy/article-1305114.html",
+    "https://www.businessinsider.jp/article/2610-flow-of-funds-account-2026-2q/"
+   ],
+   "flags": [
+    {
+     "where": "beat 5",
+     "claim": "A popular test is SMART, first proposed by George Doran in 1981: specific, measurable, achievable, relevant and time-bound.",
+     "verdict": "unclear",
+     "why": "Wikipedia (citing Doran's Nov 1981 Management Review paper) says Doran first proposed SMART, but his letters were specific, measurable, assignable, realistic and time-related. 'Achievable, relevant, time-bound' is a later, now common version. As written, the sentence says Doran used today's words.",
+     "fix": "A popular test is SMART, first proposed by George Doran in 1981. Today it usually means specific, measurable, achievable, relevant and time-bound.",
+     "fix_ja": "よく使われるのが、1981年にジョージ・ドランが最初に提案したスマートっていう考え方なんだ。今はふつう、具体的、測れる、達成できる、自分に関係がある、期限がある、の5つを指すよ。",
+     "sources": [
+      "https://en.wikipedia.org/wiki/SMART_criteria"
+     ]
+    }
+   ]
+  },
+  "x_debtsafe": {
+   "sources": [
+    "https://ja.wikipedia.org/wiki/利息制限法",
+    "https://ja.wikipedia.org/wiki/グレーゾーン金利",
+    "https://ja.wikipedia.org/wiki/闇金融",
+    "https://ja.wikipedia.org/wiki/ファクタリング",
+    "https://ja.wikipedia.org/wiki/成年",
+    "https://ja.wikipedia.org/wiki/日本学生支援機構",
+    "https://ja.wikipedia.org/wiki/日本司法支援センター",
+    "https://en.wikipedia.org/wiki/Rule_of_72",
+    "https://www.moj.go.jp/KANBOU/KOHOSHI/no82/8.html",
+    "https://www.gov-online.go.jp/article/202103/entry-9958.html"
+   ],
+   "flags": [
+    {
+     "where": "ja 2",
+     "claim": "ただし、これはおおまかな目安だよ。",
+     "verdict": "unclear",
+     "why": "The Japanese adds a sentence ('this is only a rough guide') that is not in the English beat. The caveat is true (Wikipedia: the rule of 72 is an approximation), but the two versions do not say the same thing.",
+     "fix": "Compound interest also charges interest on unpaid interest. Leave ¥100,000 at 18% for 4 years: simple interest makes it ¥172,000, yearly compounding about ¥194,000. The rule of 72 agrees: 72 divided by 18 is about 4 years to double. It's a rough guide.",
+     "fix_ja": "",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Rule_of_72"
+     ]
+    }
+   ]
+  },
+  "x_inflinv": {
+   "sources": [
+    "https://ja.wikipedia.org/wiki/消費者物価指数",
+    "https://en.wikipedia.org/wiki/Core_inflation",
+    "https://en.wikipedia.org/wiki/Bank_of_Japan",
+    "https://en.wikipedia.org/wiki/Abenomics",
+    "https://en.wikipedia.org/wiki/Nikkei_225",
+    "https://ja.wikipedia.org/wiki/日経平均株価",
+    "https://en.wikipedia.org/wiki/Asset_allocation",
+    "https://en.wikipedia.org/wiki/Rebalancing_investments",
+    "https://ja.wikipedia.org/wiki/少額投資非課税制度",
+    "https://en.wikipedia.org/wiki/Charles_Ponzi",
+    "https://en.wikipedia.org/wiki/Bernie_Madoff",
+    "https://en.wikipedia.org/wiki/Ponzi_scheme",
+    "https://www.oanda.jp/lab-education/market_news/kn_2026121801000277/",
+    "https://www.dir.co.jp/report/research/economics/japan/20261218_026264.html"
+   ],
+   "flags": [
+    {
+     "where": "beat 2",
+     "claim": "'Core-core' also leaves out energy.",
+     "verdict": "unclear",
+     "why": "Japanese Wikipedia defines Japan's 'core-core' CPI as excluding food (except alcohol) and energy, not just fresh food and energy. The 'excluding fresh food and energy' index is also widely called core-core in the news (Nov 2026: +2.2%), so both uses exist. The simple wording is not wrong, but it hides that a second definition exists.",
+     "fix": "'Core-core' also leaves out energy, and in one version all food too.",
+     "fix_ja": "「コアコア」は、さらにエネルギーものぞいたもので、食料をぜんぶのぞく計算方法もあるよ。",
+     "sources": [
+      "https://ja.wikipedia.org/wiki/消費者物価指数",
+      "https://www.oanda.jp/lab-education/market_news/kn_2026121801000277/"
+     ]
+    }
+   ]
+  }
+ }
+}

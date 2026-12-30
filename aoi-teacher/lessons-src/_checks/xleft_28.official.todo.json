@@ -1,0 +1,79 @@
+{
+ "file": "xleft_28",
+ "role": "official",
+ "flags": [
+  {
+   "where": "beat 5",
+   "claim": "A popular test is SMART, first proposed by George Doran in 1981: specific, measurable, achievable, relevant and time-bound.",
+   "verdict": "unclear",
+   "why": "Wikipedia (citing Doran's Nov 1981 Management Review paper) says Doran first proposed SMART, but his letters were specific, measurable, assignable, realistic and time-related. 'Achievable, relevant, time-bound' is a later, now common version. As written, the sentence says Doran used today's words.",
+   "fix": "A popular test is SMART, first proposed by George Doran in 1981. Today it usually means specific, measurable, achievable, relevant and time-bound.",
+   "fix_ja": "よく使われるのが、1981年にジョージ・ドランが最初に提案したスマートっていう考え方なんだ。今はふつう、具体的、測れる、達成できる、自分に関係がある、期限がある、の5つを指すよ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/SMART_criteria"
+   ],
+   "id": "reference:x_budsave:0",
+   "role": "reference",
+   "lesson": "x_budsave"
+  },
+  {
+   "where": "ja 2",
+   "claim": "ただし、これはおおまかな目安だよ。",
+   "verdict": "unclear",
+   "why": "The Japanese adds a sentence ('this is only a rough guide') that is not in the English beat. The caveat is true (Wikipedia: the rule of 72 is an approximation), but the two versions do not say the same thing.",
+   "fix": "Compound interest also charges interest on unpaid interest. Leave ¥100,000 at 18% for 4 years: simple interest makes it ¥172,000, yearly compounding about ¥194,000. The rule of 72 agrees: 72 divided by 18 is about 4 years to double. It's a rough guide.",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rule_of_72"
+   ],
+   "id": "reference:x_debtsafe:0",
+   "role": "reference",
+   "lesson": "x_debtsafe"
+  },
+  {
+   "where": "beat 2",
+   "claim": "'Core-core' also leaves out energy.",
+   "verdict": "unclear",
+   "why": "Japanese Wikipedia defines Japan's 'core-core' CPI as excluding food (except alcohol) and energy, not just fresh food and energy. The 'excluding fresh food and energy' index is also widely called core-core in the news (Nov 2026: +2.2%), so both uses exist. The simple wording is not wrong, but it hides that a second definition exists.",
+   "fix": "'Core-core' also leaves out energy, and in one version all food too.",
+   "fix_ja": "「コアコア」は、さらにエネルギーものぞいたもので、食料をぜんぶのぞく計算方法もあるよ。",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/消費者物価指数",
+    "https://www.oanda.jp/lab-education/market_news/kn_2026121801000277/"
+   ],
+   "id": "reference:x_inflinv:0",
+   "role": "reference",
+   "lesson": "x_inflinv"
+  },
+  {
+   "where": "beat 5",
+   "claim": "A popular test is SMART, first proposed by George Doran in 1981: specific, measurable, achievable, relevant and time-bound.",
+   "verdict": "wrong",
+   "why": "Doran's November 1981 Management Review article used Specific, Measurable, Assignable, Realistic and Time-related. 'Achievable' and 'relevant' came from later versions. The current version is fine to teach, but it is not what Doran first proposed.",
+   "fix": "A popular test is SMART, first proposed by George Doran in 1981. Today it usually means specific, measurable, achievable, relevant and time-bound.",
+   "fix_ja": "よく使われるのが、1981年にジョージ・ドランが最初に提案したスマートっていう考え方なんだ。いまはふつう、具体的、測れる、達成できる、自分に関係がある、期限がある、の5つを指すよ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/SMART_criteria",
+    "https://ask.ifas.ufl.edu/publication/FE577",
+    "https://www.projectsmart.co.uk/brief-history-of-smart-goals.php"
+   ],
+   "id": "scholarly:x_budsave:0",
+   "role": "scholarly",
+   "lesson": "x_budsave"
+  },
+  {
+   "where": "ja 2",
+   "claim": "ただし、これはおおまかな目安だよ。",
+   "verdict": "unclear",
+   "why": "The Japanese adds a sentence ('but this is only a rough guide') that the English beat does not have. The sentence is true, but the two versions should match.",
+   "fix": "Compound interest also charges interest on unpaid interest. Leave ¥100,000 at 18% for 4 years: simple interest makes it ¥172,000, yearly compounding about ¥194,000. The rule of 72 agrees: 72 divided by 18 is about 4 years to double. It's only a rough guide.",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rule_of_72"
+   ],
+   "id": "scholarly:x_debtsafe:0",
+   "role": "scholarly",
+   "lesson": "x_debtsafe"
+  }
+ ]
+}

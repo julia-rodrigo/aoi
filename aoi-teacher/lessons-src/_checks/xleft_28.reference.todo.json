@@ -1,0 +1,95 @@
+{
+ "file": "xleft_28",
+ "role": "reference",
+ "flags": [
+  {
+   "where": "beat 5",
+   "claim": "A popular test is SMART, first proposed by George Doran in 1981: specific, measurable, achievable, relevant and time-bound.",
+   "verdict": "wrong",
+   "why": "Doran's November 1981 Management Review article did coin S.M.A.R.T., but his letters stood for specific, measurable, assignable, realistic and time-related. 'Achievable' and 'relevant' came later. University extension and course pages describe it this way.",
+   "fix": "A popular test is SMART, first written down by George Doran in 1981. Today it usually means specific, measurable, achievable, relevant and time-bound.",
+   "fix_ja": "よく使われるのが、1981年にジョージ・ドランが最初に書いたスマートっていう考え方なんだ。いまはふつう、具体的、測れる、達成できる、自分に関係がある、期限がある、の5つを指すよ。",
+   "sources": [
+    "https://ask.ifas.ufl.edu/publication/FE577",
+    "https://courses.worldcampus.psu.edu/welcome/wfed585/001/content/08_lesson/09_page.html"
+   ],
+   "id": "official:x_budsave:0",
+   "role": "official",
+   "lesson": "x_budsave"
+  },
+  {
+   "where": "beat 4",
+   "claim": "caps loan interest at 20% a year under ¥100,000, 18% up to ¥1 million and 15% above",
+   "verdict": "unclear",
+   "why": "The Interest Rate Restriction Act sets 18% for ¥100,000 to under ¥1 million and 15% for ¥1 million or more. 'Up to ¥1 million' could be read as including exactly ¥1 million, which is actually capped at 15%. The Japanese (100万円未満) is already precise.",
+   "fix": "Japan's Interest Rate Restriction Act caps loan interest at 20% a year under ¥100,000, 18% from ¥100,000 to under ¥1 million, and 15% from ¥1 million up.",
+   "fix_ja": "",
+   "sources": [
+    "https://www.fsa.go.jp/news/newsj/17/20060331-7/02.pdf",
+    "https://www.city.shizuoka.lg.jp/documents/1783/000692586.pdf"
+   ],
+   "id": "official:x_debtsafe:0",
+   "role": "official",
+   "lesson": "x_debtsafe"
+  },
+  {
+   "where": "ja 2",
+   "claim": "ただし、これはおおまかな目安だよ。",
+   "verdict": "unclear",
+   "why": "The Japanese adds a caveat ('this is only a rough guide') that the English beat does not have. The caveat is true, since 1.18^4 ≈ 1.94, not exactly 2, but the two versions do not match. Either add it to the English or drop it from the Japanese.",
+   "fix": "Compound interest also charges interest on unpaid interest. Leave ¥100,000 at 18% for 4 years: simple interest makes it ¥172,000, yearly compounding about ¥194,000. The rule of 72 agrees: 72 divided by 18 is about 4 years to double. It's only a rough guide.",
+   "fix_ja": "",
+   "sources": [
+    "https://www.fsa.go.jp/news/newsj/17/20060331-7/02.pdf"
+   ],
+   "id": "official:x_debtsafe:1",
+   "role": "official",
+   "lesson": "x_debtsafe"
+  },
+  {
+   "where": "beat 9",
+   "claim": "From 2024 you can invest up to ¥3.6 million a year, ¥18 million in total, from age 18.",
+   "verdict": "unclear",
+   "why": "This is true for 2024-2026. But the FY2026 tax reform, promulgated 31 March 2026, removes the age limit for the tsumitate frame from 1 January 2027. A children's NISA for under-18s starts then, with ¥600,000 a year and ¥6 million in total. So 'from age 18' goes out of date in days.",
+   "fix": "From 2024, adults 18 and over can invest up to ¥3.6 million a year, ¥18 million in total. From 2027, under-18s can use a smaller children's version. Gains are tax-free, but a loss inside NISA can't offset taxable gains elsewhere.",
+   "fix_ja": "2024年から、18歳以上なら1年に360万円まで、合計で1800万円まで投資できるよ。2027年からは、18歳未満でも小さめの「こどもNISA」が使えるようになるんだ。もうけには税金がかからないけど、ニーサの中で出た損は、ほかの口座のもうけと相殺できないんだ。",
+   "sources": [
+    "https://www.mof.go.jp/tax_policy/summary/income/nisa_2.pdf",
+    "https://www.fsa.go.jp/news/r8/sonota/fsa_trps_r9.pdf"
+   ],
+   "id": "official:x_inflinv:0",
+   "role": "official",
+   "lesson": "x_inflinv"
+  },
+  {
+   "where": "beat 5",
+   "claim": "A popular test is SMART, first proposed by George Doran in 1981: specific, measurable, achievable, relevant and time-bound.",
+   "verdict": "wrong",
+   "why": "Doran's November 1981 Management Review article used Specific, Measurable, Assignable, Realistic and Time-related. 'Achievable' and 'relevant' came from later versions. The current version is fine to teach, but it is not what Doran first proposed.",
+   "fix": "A popular test is SMART, first proposed by George Doran in 1981. Today it usually means specific, measurable, achievable, relevant and time-bound.",
+   "fix_ja": "よく使われるのが、1981年にジョージ・ドランが最初に提案したスマートっていう考え方なんだ。いまはふつう、具体的、測れる、達成できる、自分に関係がある、期限がある、の5つを指すよ。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/SMART_criteria",
+    "https://ask.ifas.ufl.edu/publication/FE577",
+    "https://www.projectsmart.co.uk/brief-history-of-smart-goals.php"
+   ],
+   "id": "scholarly:x_budsave:0",
+   "role": "scholarly",
+   "lesson": "x_budsave"
+  },
+  {
+   "where": "ja 2",
+   "claim": "ただし、これはおおまかな目安だよ。",
+   "verdict": "unclear",
+   "why": "The Japanese adds a sentence ('but this is only a rough guide') that the English beat does not have. The sentence is true, but the two versions should match.",
+   "fix": "Compound interest also charges interest on unpaid interest. Leave ¥100,000 at 18% for 4 years: simple interest makes it ¥172,000, yearly compounding about ¥194,000. The rule of 72 agrees: 72 divided by 18 is about 4 years to double. It's only a rough guide.",
+   "fix_ja": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rule_of_72"
+   ],
+   "id": "scholarly:x_debtsafe:0",
+   "role": "scholarly",
+   "lesson": "x_debtsafe"
+  }
+ ]
+}

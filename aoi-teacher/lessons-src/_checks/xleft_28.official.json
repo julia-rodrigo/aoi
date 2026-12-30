@@ -1,0 +1,64 @@
+{"file":"xleft_28","role":"official","lessons":{
+"x_budsave":{"sources":[
+ "https://www.boj.or.jp/en/statistics/sj/sjexp.pdf",
+ "https://www.boj.or.jp/statistics/sj/index.htm",
+ "https://j-flec.go.jp/wpimages/uploads/kouen_240826_JFLEC_kickoff.pdf",
+ "https://lfb.mof.go.jp/tohoku/rizai/j-flec.html",
+ "https://www.kokusen.go.jp/news/data/n-20240312_1.html",
+ "https://ask.ifas.ufl.edu/publication/FE577",
+ "https://courses.worldcampus.psu.edu/welcome/wfed585/001/content/08_lesson/09_page.html"],
+ "flags":[
+  {"where":"beat 5","claim":"A popular test is SMART, first proposed by George Doran in 1981: specific, measurable, achievable, relevant and time-bound.",
+   "verdict":"wrong",
+   "why":"Doran's November 1981 Management Review article did coin S.M.A.R.T., but his letters stood for specific, measurable, assignable, realistic and time-related. 'Achievable' and 'relevant' came later. University extension and course pages describe it this way.",
+   "fix":"A popular test is SMART, first written down by George Doran in 1981. Today it usually means specific, measurable, achievable, relevant and time-bound.",
+   "fix_ja":"よく使われるのが、1981年にジョージ・ドランが最初に書いたスマートっていう考え方なんだ。いまはふつう、具体的、測れる、達成できる、自分に関係がある、期限がある、の5つを指すよ。",
+   "sources":["https://ask.ifas.ufl.edu/publication/FE577","https://courses.worldcampus.psu.edu/welcome/wfed585/001/content/08_lesson/09_page.html"]}
+ ]},
+"x_debtsafe":{"sources":[
+ "https://www.fsa.go.jp/news/newsj/17/20060331-7/02.pdf",
+ "https://www.fsa.go.jp/user/factoring.html",
+ "https://www.fsa.go.jp/ordinary/chuui/kinyu_chuui2.html",
+ "https://www.city.shizuoka.lg.jp/documents/1783/000692586.pdf",
+ "https://www.moj.go.jp/KANBOU/KOHOSHI/no82/8.html",
+ "https://www.police.pref.miyagi.jp/cyber/pdf/houterasu.pdf",
+ "https://www.mext.go.jp/content/20260928-mxt_daigakuc02-000052178_5-20.pdf",
+ "https://www.jasso.go.jp/shogakukin/about/taiyo/taiyo_2shu/riritsu/index.html",
+ "https://www.metro.tokyo.lg.jp/documents/d/tosei/2022_0401_02",
+ "https://www.city.shinjuku.lg.jp/seikatsu/shohi01_000001_00014.html",
+ "https://www.kokusen.go.jp/wakamono/data/wk-support01.html",
+ "https://www.caa.go.jp/policies/policy/local_cooperation/local_consumer_administration/damage/"],
+ "flags":[
+  {"where":"beat 4","claim":"caps loan interest at 20% a year under ¥100,000, 18% up to ¥1 million and 15% above",
+   "verdict":"unclear",
+   "why":"The Interest Rate Restriction Act sets 18% for ¥100,000 to under ¥1 million and 15% for ¥1 million or more. 'Up to ¥1 million' could be read as including exactly ¥1 million, which is actually capped at 15%. The Japanese (100万円未満) is already precise.",
+   "fix":"Japan's Interest Rate Restriction Act caps loan interest at 20% a year under ¥100,000, 18% from ¥100,000 to under ¥1 million, and 15% from ¥1 million up.",
+   "fix_ja":"",
+   "sources":["https://www.fsa.go.jp/news/newsj/17/20060331-7/02.pdf","https://www.city.shizuoka.lg.jp/documents/1783/000692586.pdf"]},
+  {"where":"ja 2","claim":"ただし、これはおおまかな目安だよ。",
+   "verdict":"unclear",
+   "why":"The Japanese adds a caveat ('this is only a rough guide') that the English beat does not have. The caveat is true, since 1.18^4 ≈ 1.94, not exactly 2, but the two versions do not match. Either add it to the English or drop it from the Japanese.",
+   "fix":"Compound interest also charges interest on unpaid interest. Leave ¥100,000 at 18% for 4 years: simple interest makes it ¥172,000, yearly compounding about ¥194,000. The rule of 72 agrees: 72 divided by 18 is about 4 years to double. It's only a rough guide.",
+   "fix_ja":"",
+   "sources":["https://www.fsa.go.jp/news/newsj/17/20060331-7/02.pdf"]}
+ ]},
+"x_inflinv":{"sources":[
+ "https://www.jil.go.jp/kokunai/statistics/shuyo/0107.html",
+ "https://news.web.nhk/newsweb/na/nd-20261218de93417",
+ "https://www.boj.or.jp/en/statistics/sj/sjexp.pdf",
+ "https://www.mof.go.jp/tax_policy/summary/income/nisa_2.pdf",
+ "https://www.fsa.go.jp/news/r8/sonota/fsa_trps_r9.pdf",
+ "https://www.investor.gov/additional-resources/general-resources/publications-research/info-sheets/beginners-guide-asset",
+ "https://www.sec.gov/investor/pubs/financialnavigating.htm",
+ "https://www.smithsonianmag.com/history/in-ponzi-we-trust-64016168/",
+ "https://archives.fbi.gov/archives/news/stories/2007/march/ponzi_031207",
+ "https://indexes.nikkei.co.jp/atoz/2024/03/202402.html"],
+ "flags":[
+  {"where":"beat 9","claim":"From 2024 you can invest up to ¥3.6 million a year, ¥18 million in total, from age 18.",
+   "verdict":"unclear",
+   "why":"This is true for 2024-2026. But the FY2026 tax reform, promulgated 31 March 2026, removes the age limit for the tsumitate frame from 1 January 2027. A children's NISA for under-18s starts then, with ¥600,000 a year and ¥6 million in total. So 'from age 18' goes out of date in days.",
+   "fix":"From 2024, adults 18 and over can invest up to ¥3.6 million a year, ¥18 million in total. From 2027, under-18s can use a smaller children's version. Gains are tax-free, but a loss inside NISA can't offset taxable gains elsewhere.",
+   "fix_ja":"2024年から、18歳以上なら1年に360万円まで、合計で1800万円まで投資できるよ。2027年からは、18歳未満でも小さめの「こどもNISA」が使えるようになるんだ。もうけには税金がかからないけど、ニーサの中で出た損は、ほかの口座のもうけと相殺できないんだ。",
+   "sources":["https://www.mof.go.jp/tax_policy/summary/income/nisa_2.pdf","https://www.fsa.go.jp/news/r8/sonota/fsa_trps_r9.pdf"]}
+ ]}
+}}

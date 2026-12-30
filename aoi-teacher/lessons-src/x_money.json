@@ -288,7 +288,7 @@
      "visual": {
       "type": "stat",
       "big": "~45%",
-      "label": "of household money in cash and deposits",
+      "label": "held as cash and deposits",
       "sub": "Japan, 2026, Bank of Japan flow of funds",
       "emo": "🏦",
       "col": "#5cc8ff"
@@ -397,8 +397,8 @@
      }
     },
     {
-     "text": "Simple interest charges only on what you first borrowed. Compound interest also charges on unpaid interest. Leave ¥100,000 at 18% for 4 years: simple gives ¥172,000; compounding yearly gives about ¥194,000.",
-     "ja": "単利は、最初に借りた金額にだけ利息がつくよ。複利は、払っていない利息にも、さらに利息がつくんだ。10万円を年18%で4年間ほうっておくと、単利なら17万2000円、1年ごとの複利だとおよそ19万4000円になるよ。",
+     "text": "Compound interest also charges interest on unpaid interest. Leave ¥100,000 at 18% for 4 years: simple interest makes it ¥172,000, yearly compounding about ¥194,000. The rule of 72 agrees: 72 divided by 18 is about 4 years to double.",
+     "ja": "複利だと、払っていない利息にも、さらに利息がつくんだ。10万円を年18%で4年間ほうっておくと、単利なら17万2000円、1年ごとの複利だとおよそ19万4000円になるよ。72の法則でも、72を18で割ると約4年で2倍になるって出るね。ただし、これはおおまかな目安だよ。",
      "visual": {
       "type": "bars",
       "title": "¥100,000 owed at 18%, 4 years",
@@ -422,19 +422,7 @@
         "~¥194,000"
        ]
       ],
-      "foot": "1.18 × 1.18 × 1.18 × 1.18 ≈ 1.94"
-     }
-    },
-    {
-     "text": "The rule of 72 works for debt too: divide 72 by the rate to estimate how fast an unpaid balance doubles. At 18%, that's about 4 years, which matches the example. It's a rough guide, not an exact answer.",
-     "ja": "72の法則は、借金にも使えるよ。72を金利で割ると、払わないままの借金が何年で2倍になるか、だいたいわかるんだ。18%なら約4年で、さっきの例とぴったりだね。ただし、おおまかな目安で、正確な答えじゃないよ。",
-     "visual": {
-      "type": "stat",
-      "big": "72÷18=4",
-      "label": "years for unpaid debt to double",
-      "sub": "the rule of 72 is an approximation",
-      "emo": "⚠️",
-      "col": "#ef476f"
+      "foot": "Rule of 72: 72 ÷ 18 ≈ 4 years to double"
      }
     },
     {
@@ -472,7 +460,7 @@
        ],
        [
         "2006",
-        "Supreme Court ruling backs borrowers"
+        "Court ruling backs borrowers"
        ],
        [
         "2010",
@@ -810,8 +798,8 @@
         "BOJ ends negative rates"
        ],
        [
-        "Nov 2026",
-        "core CPI about +2.6% a year"
+        "2026",
+        "Nov: core CPI about +2.6% a year"
        ]
       ]
      }
@@ -830,7 +818,8 @@
       "t2": "Cost-push",
       "l2": [
        "energy costs more",
-       "weak yen, pricier imports",
+       "a weak yen",
+       "pricier imports",
        "rice prices in 2024-25"
       ]
      }
@@ -890,8 +879,8 @@
      }
     },
     {
-     "text": "The US regulator's site, Investor.gov, says your mix should depend on your time horizon and risk tolerance. Money you need within a few years is usually kept safe. Build an emergency fund and clear high-interest debt before investing.",
-     "ja": "アメリカの規制当局SECの投資家向けサイトは、お金の組み合わせは、使うまでの期間と、どれだけリスクにたえられるかで決めようって言っているよ。数年以内に使うお金は、ふつう安全なところに置いておくんだ。投資の前に、まず緊急用の貯金を作って、高い利息の借金を返しておこうね。",
+     "text": "The US regulator's site, Investor.gov, says your mix should depend on your time horizon and risk tolerance. Money you need within a few years is usually kept safe. Many guides suggest building an emergency fund and clearing high-interest debt first.",
+     "ja": "アメリカの規制当局SECの投資家向けサイトは、お金の組み合わせは、使うまでの期間と、どれだけリスクにたえられるかで決めようって言っているよ。数年以内に使うお金は、ふつう安全なところに置いておくんだ。投資の前に、まず緊急用の貯金を作って、高い利息の借金を返しておくのがいいって、多くのガイドがすすめているよ。",
      "visual": {
       "type": "steps",
       "title": "A sensible order",
@@ -924,7 +913,7 @@
      "ja": "現金、債券、株をどんな割合でもつかを、資産配分っていうよ。時間がたつと、値上がりしたものが増えて、割合がずれていくんだ。リバランスは、それを元にもどすことで、たとえば6か月か12か月ごとにするよ。ひとつの業界だけに投資するような、せまい投資信託は、分散にはならないから注意してね。",
      "visual": {
       "type": "bars",
-      "title": "A 50/50 plan after a stock rise",
+      "title": "After stocks rise: 50/50 plan",
       "rows": [
        [
         "Stocks (target 50%)",
@@ -977,7 +966,7 @@
         "e": "🎯",
         "facts": [
          "¥18m in total",
-         "no time limit on tax-free"
+         "tax-free for life"
         ],
         "c": "#ffd166"
        }
